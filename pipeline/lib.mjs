@@ -37,15 +37,18 @@ export const normText = s => String(s || '').toLowerCase()
   .replace(/[\u2018\u2019\u201B]/g, "'").replace(/[\u201C\u201D]/g, '"')
   .replace(/[\u2013\u2014]/g, '-').replace(/\u00a0/g, ' ')
   .replace(/\s+/g, ' ').trim();
+const ENTITIES = { nbsp: ' ', amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', ndash: '\u2013', mdash: '\u2014', hellip: '\u2026', rsquo: "'", lsquo: "'", ldquo: '"', rdquo: '"', bull: '\u2022', middot: '\u00b7', copy: '\u00a9', reg: '\u00ae', deg: '\u00b0', frac12: '\u00bd' };
+function decodeEntity(m, body) {
+  if (body[0] === '#') { const n = body[1].toLowerCase() === 'x' ? parseInt(body.slice(2), 16) : parseInt(body.slice(1), 10); return n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : m; }
+  const v = ENTITIES[body.toLowerCase()]; return v === undefined ? m : v;
+}
 export function stripHtml(html) {
   return html
     .replace(/<(script|style|noscript|svg)[\s\S]*?<\/\1>/gi, ' ')
     .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/<\/(p|div|li|h[1-6]|tr|section|article)>|<br\s*\/?>/gi, '\n')
     .replace(/<[^>]+>/g, ' ')
-    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"')
-    .replace(/&#0?39;|&rsquo;|&lsquo;/g, "'").replace(/&ldquo;|&rdquo;/g, '"')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+    .replace(/&(#x[0-9a-f]+|#\d+|[a-z][a-z0-9]*);/gi, decodeEntity)   // F-07: one pass, so &amp;lt; is not decoded twice
     .replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
 }
 export const readJSON = f => JSON.parse(fs.readFileSync(f, 'utf8'));
