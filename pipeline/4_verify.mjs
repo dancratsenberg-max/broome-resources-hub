@@ -4,6 +4,7 @@
 //
 // Outputs:
 //   out/verified_services.json   confirmed services (as before)
+//   out/outside_candidates.csv   situation answers for orgs with NO listing ids: state NEW CANDIDATE, quote verified on the org's own page (R-3); 7_enrich stages them for review
 //   out/situation_matches.csv    confirmed situation answers: county, situation id, org, listing ids, quote, source url, date
 //   out/verified_details.json    confirmed details per org (hours, phone, address, email, who, how_to_get) — only what is published
 //   out/holds.csv                every org that could not be confirmed, with ONE of the four valid hold reasons
@@ -18,7 +19,7 @@ const tax = readJSON(arg('taxonomy', 'taxonomy.json')).tags;
 const orgs = readJSON('data/orgs.json');
 const queue = fs.existsSync(arg('queue', 'out/queue.json')) ? readJSON(arg('queue', 'out/queue.json')) : {};
 const today = dateNY();   // R-2: America/New_York
-const verified = [], rejected = [], sits = [], details = {}, holds = [], flags = [];
+const verified = [], rejected = [], sits = [], outside = [], details = {}, holds = [], flags = [];
 const DETAIL_FIELDS = ['hours', 'phone', 'address', 'email', 'who', 'how_to_get'];
 const digitsIn = s => String(s || '').replace(/\D/g, '');
 // phone numbers found in a text, each as exactly 10 digits, with number boundaries (so "607-555-1234 ext. 5678" can't yield 5551234567)
@@ -73,7 +74,9 @@ for (const o of orgs) {
     const bad = onPage(s.quote, s.url); if (bad) { rejected.push({ org_id: o.org_id, situation: s.id, quote: s.quote, reason: bad, hold: HOLD.UNSUPPORTED }); continue; }
     // desk patch (canonical v2.2.5p, Dec 6): a "yes" for an org with NO listing ids can never be a match — there is no listing to match it to.
     // Reject the item with the named reason and keep the evidence; never write a MATCHED row with blank listing_ids.
-    if (!(o.listing_ids || []).map(String).filter(id => id.trim()).length) { rejected.push({ org_id: o.org_id, org: o.name, county: o.county, situation: s.id, situation_title: q.title, quote: s.quote, source_url: s.url, reason: 'blank listing IDs' }); continue; }
+    // R-3 mechanism fix: the evidence is kept as a NEW CANDIDATE row in its own file (out/outside_candidates.csv) so 7_enrich can stage it for review.
+    if (!(o.listing_ids || []).map(String).filter(id => id.trim()).length) { rejected.push({ org_id: o.org_id, org: o.name, county: o.county, situation: s.id, situation_title: q.title, quote: s.quote, source_url: s.url, reason: 'blank listing IDs' });
+      outside.push({ county: q.county, situation_id: s.id, situation: q.title, state: 'NEW CANDIDATE', org_id: o.org_id, org: o.name, quote: s.quote, source_url: s.url, verified_on: today }); continue; }
     sits.push({ county: q.county, situation_id: s.id, situation: q.title, state: 'MATCHED', org_id: o.org_id, org: o.name, listing_ids: (o.listing_ids || []).join(' '), quote: s.quote, source_url: s.url, verified_on: today });
   }
   // details: the quote must be on the page AND must actually contain the value (phones compared by digits)
@@ -110,6 +113,7 @@ fs.mkdirSync('out', { recursive: true });
 writeJSON('out/verified_services.json', verified);
 writeJSON('out/verified_details.json', details);
 writeJSON('out/rejected.json', rejected);
+fs.writeFileSync('out/outside_candidates.csv', toCSV(outside, ['county', 'situation_id', 'situation', 'state', 'org_id', 'org', 'quote', 'source_url', 'verified_on']));
 fs.writeFileSync('out/situation_matches.csv', toCSV(sits, ['county', 'situation_id', 'situation', 'state', 'org_id', 'org', 'listing_ids', 'quote', 'source_url', 'verified_on']));
 fs.writeFileSync('out/holds.csv', toCSV(holds, ['org_id', 'org', 'county', 'listing_ids', 'hold_reason', 'detail']));
 fs.writeFileSync('out/flags.csv', toCSV(flags, ['org_id', 'org', 'county', 'field', 'values', 'urls', 'note']));

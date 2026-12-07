@@ -66,9 +66,10 @@ for (const s of vs) for (const id of bestListing(s.listing_ids, s.evidence_quote
   push({ listing_id: id, county: s.county, title: m.title, field: 'what', action: 'add', current: String(m.what || '').slice(0, 300), proposed: s.evidence_quote, quote: s.evidence_quote, source_url: s.source_url, verified_on: s.verified_on, tag: s.tag });
 }
 // situation matches -> ledger rows (+ add the quote to the description if it isn't already there)
-const outsideCandidates = sm
-  .filter(r => r.state === 'MATCHED' && !String(r.listing_ids || '').trim())
-  .map(r => ({ ...r, state: 'NEW CANDIDATE' }));
+// R-3: 4_verify now files these in out/outside_candidates.csv (it never writes a blank-ID MATCHED row). The old derivation stays as a fallback for older runs.
+const outsideFile = fs.existsSync('out/outside_candidates.csv') ? P(fs.readFileSync('out/outside_candidates.csv', 'utf8')) : [];
+const outsideCandidates = [...outsideFile, ...sm.filter(r => r.state === 'MATCHED' && !String(r.listing_ids || '').trim()).map(r => ({ ...r, state: 'NEW CANDIDATE' }))]
+  .filter((r, i, a) => a.findIndex(x => x.county === r.county && x.situation_id === r.situation_id && x.org_id === r.org_id) === i);
 const led = [];
 for (const r of sm) for (const id of bestListing(String(r.listing_ids).split(/\s+/).filter(Boolean), r.quote + ' ' + r.situation)) {
   const m = M.get(id); if (!m) continue;
