@@ -51,7 +51,7 @@ Standalone: 0_intake (piles vs masters) · 6_blind_spots (search findability)
 Browser-side: query_bridge.js
 ```
 
-Findings register: `docs/mechanic-report.md` (F-01 to F-23). Read it before changing any pipeline script, so you don't rediscover known defects. If the file is missing from the repo, say so in your return; don't rebuild it from memory.
+Findings register: `docs/mechanic-report.md` (F-01 to F-25). Read it before changing any pipeline script, so you don't rediscover known defects. If the file is missing from the repo, say so in your return; don't rebuild it from memory.
 
 **Masters policy (adopted Dec 6): fixtures plus a manifest in the repo, NEVER the full masters.** The manifest carries the 36,316 ids and per-county counts. One authoritative copy stays desk-side. `.gitignore` blocks master and ledger CSVs; do not override it.
 
@@ -86,6 +86,10 @@ Inputs that are NOT in the repo: the three master CSVs, the Section 59 ledger CS
   1. Every master listing id is permanent. No renumbering, no reuse. Deletions tombstone into `brh_deleted_ids_v1`.
   2. Pipeline output never writes the `id` or `website`/source field on any master row. The fence test enforces this.
   3. In the bundles, Quick Exit and the crisis numbers (988 / 911 / 741741) live ONLY in the homepage block of `index.html`. `brh_mylist` is owned by `window.BRHMyList`, implemented in `assets/my-list-drawer.js` and `apps/my-list/`; `restore69.js` is the one known direct writer. All of it is hands-off for pipeline work. There is no other secret list: the ids themselves are the protected thing. **Open mismatch (Q-1, Q-2):** in the Dec 6 bundle the crisis numbers and Quick Exit text appear in more files than `index.html`, and `mylist-store.js` also writes `brh_mylist`. Until the desk rules, the fence protects by PATTERN across the whole tree.
+
+## 5c. The fence guard (`pipeline/fence.mjs`)
+
+Scripts call it before they write: proposal files never carry a protected field (`id`, `website`, `source`); outputs stay under `data/` or `out/`; no output overwrites an input; a derived `website` in `orgs.json` must be a copy of the master's (R-8). `1_group` runs that last check in **warn** mode until F-01 is fixed, then it flips to `enforce`. Do not weaken or bypass it; if it blocks you, report why.
 
 ## 6. How you test
 

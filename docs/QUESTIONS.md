@@ -22,5 +22,9 @@ Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `
 
 **Q-9 (Dec 6) Layout.** I put the pipeline under `pipeline/` and left `watcher/` alone. `CLAUDE.md` is at the repo root. Say if you want a different layout.
 
+**Q-10 (Dec 6) Which "generic" domains count as the org's own source?** The fence guard (warn mode) found **598** orgs on the real masters whose `website` `1_group` blanks, not the 256 I reported in the mechanic report (256 was Facebook/Instagram only). By domain: facebook.com 201, yellowpages.com 69, instagram.com 42, linktr.ee 37, sites.google.com 31, m.facebook.com 10, plus a long tail. By county: Broome 384, Jefferson 161, Tioga 53. `yellowpages.com` is a directory, not the org's own page. `linktr.ee` and `sites.google.com` can be the org's own page. R-1 covers social-only orgs; it does not say what to do for the rest. *Assumed:* the F-01 fix carries `social_url` for Facebook/Instagram only and leaves the other generics as they are today, until ruled.
+
+**Q-11 (Dec 6) `9_ledger` dropped-argument quirk.** `9_ledger` filters out any positional argument equal to the `--out` value, so `node 9_ledger.mjs ledger.csv --out ledger.csv` prints the usage message instead of running. Harmless, and the new fence guard still blocks `./ledger.csv`. Fix it in the F-18 batch? *Assumed:* yes, later, low priority.
+
 ## Answered
 See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).
