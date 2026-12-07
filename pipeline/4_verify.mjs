@@ -12,7 +12,7 @@
 //                                canonical v2.2.5p adds: a situation "yes" for an org with no listing ids is rejected here
 //                                with reason "blank listing IDs" (org, situation, quote and url preserved) — never a blank MATCHED row
 import fs from 'node:fs';
-import { readJSON, writeJSON, normText, toCSV, HOLD, arg } from './lib.mjs';
+import { readJSON, writeJSON, normText, toCSV, HOLD, arg, parseReply } from './lib.mjs';
 
 const tax = readJSON(arg('taxonomy', 'taxonomy.json')).tags;
 const orgs = readJSON('data/orgs.json');
@@ -25,12 +25,6 @@ const digitsIn = s => String(s || '').replace(/\D/g, '');
 const PHONE_RX = /(?<![\d-])(?:\+?1[\s.-]?)?\(?(\d{3})\)?[\s.-]?(\d{3})[\s.-]?(\d{4})(?![\d])/g;
 const phonesIn = s => [...String(s || '').matchAll(PHONE_RX)].map(m => m[1] + m[2] + m[3]);
 const MAXQ = 300;
-function parseReply(t) { // fenced, bare, or with a sentence before/after (manual pastes)
-  t = t.trim().replace(/^```(?:json)?\s*|\s*```$/g, '').trim();
-  try { return JSON.parse(t); } catch {}
-  const a = t.indexOf('{'), b = t.lastIndexOf('}'); if (a < 0 || b <= a) throw new Error('no json');
-  return JSON.parse(t.slice(a, b + 1));
-}
 
 for (const o of orgs) {
   const pf = `data/pages/${o.org_id}.json`, rf = `data/responses/${o.org_id}.json`;
@@ -44,8 +38,16 @@ for (const o of orgs) {
   }
   if (!fs.existsSync(rf)) { holds.push({ org_id: o.org_id, org: o.name, county: o.county, listing_ids: (o.listing_ids || []).join(' '), hold_reason: HOLD.NOT_READ, detail: 'pages fetched, not yet extracted (run 3_extract)' }); continue; }
   let resp;
-  try { resp = parseReply(fs.readFileSync(rf, 'utf8')); }
+  try { resp = parseReply(fs.readFileSync(rf, 'utf8')); if (!resp || typeof resp !== 'object' || Array.isArray(resp)) throw new Error('reply is not an object'); }
   catch { rejected.push({ org_id: o.org_id, reason: 'response_not_valid_json' }); holds.push({ org_id: o.org_id, org: o.name, county: o.county, listing_ids: (o.listing_ids || []).join(' '), hold_reason: HOLD.NOT_READ, detail: 'extractor reply was not valid JSON; re-run 3_extract for this org' }); continue; }
+  // F-03: a reply with the wrong shape never aborts the run. A wrong-typed field is dropped as one item; list entries that are not objects are skipped.
+  for (const f of ['services', 'situations', 'conflicts']) {
+    if (resp[f] === undefined) continue;
+    if (!Array.isArray(resp[f])) { rejected.push({ org_id: o.org_id, field: f, reason: 'response_field_not_a_list', hold: HOLD.UNSUPPORTED }); resp[f] = []; }
+    resp[f] = resp[f].filter(x => x && typeof x === 'object' && !Array.isArray(x));
+  }
+  if (resp.details !== undefined && (!resp.details || typeof resp.details !== 'object' || Array.isArray(resp.details))) { rejected.push({ org_id: o.org_id, field: 'details', reason: 'response_field_not_an_object', hold: HOLD.UNSUPPORTED }); resp.details = {}; }
+  for (const c of resp.conflicts || []) { if (!Array.isArray(c.values)) c.values = []; if (!Array.isArray(c.urls)) c.urls = []; }
   const pageText = new Map(rec.pages.map(p => [p.url.replace(/\/$/, ''), normText(p.text)]));
   const onPage = (quote, url) => {
     const q = normText(quote);

@@ -95,3 +95,16 @@ export function readIdList(f) {
   }
   return new Set(t.split(/\r?\n/).map(s => s.trim()).filter(Boolean));
 }
+
+// Parse an extractor reply: fenced, bare, or with a sentence before/after (manual pastes). Throws if there is no JSON.
+// Moved here from 4_verify so 3_extract judges a saved reply by the SAME rule 4_verify does (F-04).
+export function parseReply(t) {
+  t = String(t).trim().replace(/^```(?:json)?\s*|\s*```$/g, '').trim();
+  try { return JSON.parse(t); } catch {}
+  const a = t.indexOf('{'), b = t.lastIndexOf('}'); if (a < 0 || b <= a) throw new Error('no json');
+  return JSON.parse(t.slice(a, b + 1));
+}
+// A reply is usable only if it parses to a plain object (not null, not a list, not a bare value).
+export function usableReply(text) {
+  try { const r = parseReply(text); return !!r && typeof r === 'object' && !Array.isArray(r); } catch { return false; }
+}
