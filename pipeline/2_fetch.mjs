@@ -241,14 +241,20 @@ console.log(`${orgs.length} orgs in scope${graded ? ` (${graded} skipped as alre
 
 // orgs sharing one homepage are fetched once (first one fetches, the rest copy)
 const inflight = new Map(); let i = 0; const t0 = Date.now();
+const tally = { statuses: {}, unread_pdfs: {} };   // F-16: the run summary counts what could not be read, so a missing system binary is never silent
 await pool(pending, workers, async o => {
   const key = o.website ? normUrl(o.website) : null;
   const terms = queue?.[o.org_id]?.terms || [];
   let rec;
   if (key && inflight.has(key)) { const r = await inflight.get(key); rec = { ...r, org_id: o.org_id, notes: [...(r.notes || []), 'shared_fetch'] }; }
   else { const p = crawl(o, terms, has('refresh') ? null : prevOf(o)); if (key) inflight.set(key, p); rec = await p; if (key && String(rec.status).startsWith('unfinished')) inflight.delete(key); }
+  { const st = String(rec.status).startsWith('unfinished') ? 'unfinished' : rec.status; tally.statuses[st] = (tally.statuses[st] || 0) + 1; for (const p of rec.unread_pdfs || []) tally.unread_pdfs[p.why] = (tally.unread_pdfs[p.why] || 0) + 1; }
   atomicWrite(`data/pages/${o.org_id}.json`, rec);                                   // checkpoint 1: the result itself
   fs.appendFileSync('data/fetch_done.jsonl', JSON.stringify({ org_id: o.org_id, status: rec.status, pages: rec.pages.length, at: rec.fetched_at }) + '\n'); // checkpoint 2
   console.log(`[${++i}/${pending.length}] ${String(rec.status).padEnd(26)} ${String(rec.pages.length).padStart(2)} pages${rec.unread_pdfs?.length ? ' (' + rec.unread_pdfs.length + ' PDFs unread)' : ''}${rec.terms_missing?.length ? ' missing: ' + rec.terms_missing.join(',') : ''}  ${o.name}`);
 });
 console.log(`done in ${Math.round((Date.now() - t0) / 1000)}s`);
+console.log('Summary: ' + (Object.entries(tally.statuses).map(([k, v]) => `${k} ${v}`).join(' · ') || 'nothing fetched'));
+if (Object.keys(tally.unread_pdfs).length) console.log('PDFs not read: ' + Object.entries(tally.unread_pdfs).map(([k, v]) => `${k} ${v}`).join(' · '));
+if (tally.unread_pdfs.pdftotext_not_installed) console.warn(`WARNING (F-16): ${tally.unread_pdfs.pdftotext_not_installed} PDF(s) were NOT read because pdftotext is not installed on this machine. "unfinished" means we don't know, not "no services".`);
+fs.mkdirSync('out', { recursive: true }); fs.writeFileSync('out/fetch_summary.json', JSON.stringify({ statuses: tally.statuses, unread_pdfs: tally.unread_pdfs, seconds: Math.round((Date.now() - t0) / 1000) }, null, 2));
