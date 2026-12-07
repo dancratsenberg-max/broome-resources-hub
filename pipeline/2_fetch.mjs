@@ -26,7 +26,7 @@ import { promisify } from 'node:util';
 import { readJSON, stripHtml, arg, pool, isSocialUrl, readIdList, normText } from './lib.mjs';
 
 const run = promisify(execFile);
-const UA = 'BroomeResourcesHub-coverage-check/0.3 (+https://broome-resources-hub.pages.dev)';
+const UA = 'BroomeResourcesHub coverage-check v2.2.5p (+https://broome.resourcehubs.org)';   // R-4
 const has = f => process.argv.includes('--' + f);
 const county = arg('county', null), tier = arg('tier', null), only = arg('only', null);
 const limit = +arg('limit', Infinity), maxPages = +arg('max-pages', 12), staleDays = +arg('stale-days', 0);

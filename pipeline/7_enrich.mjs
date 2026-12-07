@@ -30,7 +30,7 @@ const GENERIC = new Set(('service services program programs center centre resour
   + 'with from that this their they your will available including also more about other each through which') .split(/\s+/));
 const words = (s, drop = new Set()) => new Set(normText(s).split(/[^a-z0-9]+/).filter(w => w.length > 3 && !GENERIC.has(w) && !drop.has(w)));
 
-// v2.2.6 (found by Otis's live hand test, Dec 6): an org with several listings (an office AND its shelter, say) must not have every finding
+// v2.2.5p (found by Otis's live hand test, Dec 6): an org with several listings (an office AND its shelter, say) must not have every finding
 // copied onto every listing. Each quote goes to the ONE listing whose own words fit it best; org-wide details may only FILL blanks there,
 // never "correct" a program listing (the shelter's 24-hour line is not wrong just because the office number differs).
 const pageText = org_id => { const f = `data/pages/${org_id}.json`; try { return normText(readJSON(f).pages.map(p => p.text).join(' ')); } catch { return ''; } };
