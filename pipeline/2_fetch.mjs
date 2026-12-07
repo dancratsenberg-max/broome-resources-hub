@@ -138,6 +138,7 @@ async function renderHtml(url) { // optional: needs `npm i playwright && npx pla
 
 async function crawl(o, terms, prev) {
   const rec = { org_id: o.org_id, website: o.website, fetched_at: new Date().toISOString(), status: '', pages: [], unread_pdfs: [], notes: [] };
+  if (!o.website && o.social_url) { rec.status = 'needs_person'; rec.notes.push('social_page_only: the org\'s own Facebook/Instagram counts as its source; a person reads it'); rec.social_url = o.social_url; return rec; }
   if (!o.website) { rec.status = 'no_site'; return rec; }
   if (isSocialUrl(o.website)) { rec.status = 'needs_person'; rec.notes.push('social_page_only: the org\'s own Facebook/Instagram counts as its source; a person reads it'); return rec; }
   // quick re-check: one conditional request on the homepage

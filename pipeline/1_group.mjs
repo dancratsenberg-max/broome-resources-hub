@@ -11,7 +11,7 @@
 // Anything suspicious goes to out/review_queue.csv instead of merging silently.
 import fs from 'node:fs';
 import path from 'node:path';
-import { parseCSV, toCSV, domainOf, digits, slug, writeJSON, arg, normalizeListing } from './lib.mjs';
+import { parseCSV, toCSV, domainOf, digits, slug, writeJSON, arg, normalizeListing, isSocialUrl } from './lib.mjs';
 import { guardDerivedWebsite } from './fence.mjs';
 
 const files = process.argv.slice(2).filter((a, i, arr) => !a.startsWith('--') && !(arr[i - 1] || '').startsWith('--'));
@@ -132,8 +132,11 @@ const orgs = final.map(rs => {
   const county = rs[0].county;
   let id = slug(name + '-' + county); const n = (used.get(id) || 0) + 1; used.set(id, n); if (n > 1) id += '-' + n;
   const site = rs.find(r => r.__dom)?.website || '';
+  // R-1 / F-01: carry the org's own Facebook/Instagram page in an ADDITIVE field, so a social-only org reads as needs_person, not no_site. `website` is unchanged.
+  const social = rs.map(r => String(r.website || '').trim()).find(w => w && isSocialUrl(/^https?:/i.test(w) ? w : 'https://' + w)) || '';
   return {
     org_id: id, name, county, website: site && (/^https?:/i.test(site) ? site : 'https://' + site),
+    social_url: social && (/^https?:/i.test(social) ? social : 'https://' + social),
     phones: [...new Set(rs.map(r => r.__phone).filter(Boolean))], addresses: [...new Set(rs.map(r => r.address).filter(Boolean))],
     listing_ids: rs.map(r => r.id || r.__i + 1), listing_names: names, what: [...new Set(rs.map(r => String(r.what || '').slice(0, 140)).filter(Boolean))].slice(0, 4), categories: [...new Set(rs.map(r => r.category).filter(Boolean))]
   };

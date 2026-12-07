@@ -108,7 +108,7 @@ describe('1_group: ids and counts reconcile', () => {
 });
 
 describe('1_group: known defects (TODO until fixed)', () => {
-  test('F-01 / R-1: a Facebook-only org carries its social page in an additive social_url field', { todo: 'F-01: website is blanked for social-only orgs and nothing carries the page, so 2_fetch reports no_site instead of needs_person' }, () => {
+  test('F-01 / R-1: a Facebook-only org carries its social page in an additive social_url field', () => {
     const g = group({ [BR]: [row('P-1', 'Sunrise Pantry', { website: 'https://www.facebook.com/sunrisepantry' })] });
     assert.equal(g.orgs[0].social_url, 'https://www.facebook.com/sunrisepantry');
   });
