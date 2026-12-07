@@ -4,10 +4,10 @@
 // Prints the reconcile line: rows = MATCHED + NEW CANDIDATE + STILL OPEN.
 import fs from 'node:fs';
 import path from 'node:path';
-import { parseCSV, toCSV, arg } from './lib.mjs';
+import { parseCSV, toCSV, arg, positionals } from './lib.mjs';
 import { guardOutputPath } from './fence.mjs';
 
-const pos = process.argv.slice(2).filter(a => !a.startsWith('--') && a !== arg('out', ''));
+const pos = positionals(['out']);   // F-18: a file whose name equals the --out value is still a file (the fence then refuses to overwrite it)
 const [ledgerFile, updFile = 'out/ledger_updates.csv'] = pos;
 if (!ledgerFile) { console.error('usage: node 9_ledger.mjs ledger.csv [out/ledger_updates.csv] [--out out/ledger_new.csv]'); process.exit(1); }
 const outFile = arg('out', 'out/ledger_new.csv');
@@ -30,4 +30,9 @@ const count = rows.reduce((m, r) => (m[r.state] = (m[r.state] || 0) + 1, m), {})
 fs.mkdirSync(path.dirname(outFile), { recursive: true });   // F-08
 fs.writeFileSync(outFile, toCSV(rows.map(r => Object.fromEntries(cols.map((c, k) => [c, r[lc[k]]]))), cols));
 console.log(`${turned} situation rows turned MATCHED, ${added} already-matched rows gained listings. New ledger: ${outFile}`);
-console.log(`Reconcile: ${rows.length} rows = MATCHED ${count['MATCHED'] || 0} + NEW CANDIDATE ${count['NEW CANDIDATE'] || 0} + STILL OPEN ${count['STILL OPEN'] || 0}` + ((count['MATCHED'] || 0) + (count['NEW CANDIDATE'] || 0) + (count['STILL OPEN'] || 0) === rows.length ? ' ✓' : '  ✗ DOES NOT ADD UP'));
+// F-18: every state present is listed, so a ledger with OUT OF AREA (or anything else) reconciles. Only a blank or unrecognised state is flagged.
+const KNOWN = ['MATCHED', 'NEW CANDIDATE', 'STILL OPEN', 'OUT OF AREA'];
+const others = Object.keys(count).filter(k => !KNOWN.includes(k));
+const shown = [...KNOWN.filter(k => count[k]), ...others];
+const sum = Object.values(count).reduce((a, b) => a + b, 0);
+console.log(`Reconcile: ${rows.length} rows = ${shown.map(k => `${k || '(blank state)'} ${count[k]}`).join(' + ') || '0'}` + (sum === rows.length && !others.length ? ' ✓' : others.length ? `  ✗ UNRECOGNISED STATE: ${others.map(k => k || '(blank)').join(', ')}` : '  ✗ DOES NOT ADD UP'));
