@@ -30,5 +30,7 @@ Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `
 
 **Q-13 (Dec 6) R-3 mechanism fix, for grading.** Proposed: `4_verify` still rejects a blank-ID "yes" as `blank listing IDs` (patch kept) and now ALSO writes it to `out/outside_candidates.csv` as `NEW CANDIDATE`; `7_enrich` reads that file into `outside_candidates_review.csv`. The old derivation from blank-ID MATCHED rows stays only as a fallback. Open: does the desk want `9_ledger` to count these rows in its reconcile line (today it only counts rows already in the ledger)? *Assumed:* no, review-only.
 
+**Q-14 (Dec 6) Bundle protected-set inventory (adds to Q-1/Q-2).** Pattern scan of the Dec 6 bundle (read-only): "Quick Exit" appears in **1,007** files (the listing pages carry it too), 988 in 37, 911 in 28, 741741 in 5, `brh_mylist` in 14 (the BRHMyList files, `restore69.js`, `mylist-store.js`, plus `backup56.js`, `dashboard49.js`, `workspace18.js`, `workspace50.js`, `planner39.js`, `phase20-search.js`, `assets/volunteer318.js`, `assets/events-calendar.js`, `assets/situations-matcher.js`, `assets/brh-pass2-workspace.js`, `apps/my-list/help-finder.html`). R-5 item 3 names far fewer. *Assumed:* fence by pattern across the whole tree; `tests/fixtures/bundle_protected_baseline.json` records the 1,029 files and their hashes and only the desk regenerates it.
+
 ## Answered
 See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).
