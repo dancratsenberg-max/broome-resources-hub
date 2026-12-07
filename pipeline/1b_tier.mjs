@@ -38,7 +38,9 @@ const counties = [...new Set(orgs.map(o => o.county))];
 console.log('county'.padEnd(14), 'tier1'.padStart(7), 'tier2'.padStart(7), 'tier3'.padStart(7), '  (tier 1 with a website)');
 counties.forEach(c => console.log(c.padEnd(14), ...[1, 2, 3].map(t => String(orgs.filter(o => o.county === c && o.tier === t).length).padStart(7)), '  ', orgs.filter(o => o.county === c && o.tier === 1 && o.website).length));
 // Review aid: a random sample of each tier so you can spot wrong placements fast.
-const rnd = (a, n) => a.map(x => [Math.sin(x.org_id.length * 9301 + x.org_id.charCodeAt(0) * 49297), x]).sort((p, q) => p[0] - q[0]).slice(0, n).map(p => p[1]);
+// F-20: a stable pseudo-random order from a hash of the WHOLE org_id (FNV-1a). The old key used only the id's length and first letter, so most orgs tied and the "sample" was just the first rows of the file.
+const fnv = str => { let h = 0x811c9dc5; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h; };
+const rnd = (a, n) => a.map(x => [fnv(String(x.org_id)), x]).sort((p, q) => p[0] - q[0] || String(p[1].org_id).localeCompare(String(q[1].org_id))).slice(0, n).map(p => p[1]);
 fs.mkdirSync('out', { recursive: true });
 const sample = [1, 2, 3].flatMap(t => rnd(orgs.filter(o => o.tier === t), 40).map(o => ({ tier: t, county: o.county, name: o.name, what: (o.what || [])[0] || '', has_site: o.website ? 'yes' : '' })));
 fs.writeFileSync('out/tier_sample.csv', toCSV(sample, ['tier', 'county', 'name', 'what', 'has_site']));
