@@ -23,7 +23,7 @@ for (const r of rows) {
   const ids = [...new Set(u.map(x => x.listing_id))];
   const ev = u.slice(0, 3).map(x => `${x.listing_id}: "${x.quote}" ${x.source_url} (${x.verified_on})`).join(' | ');
   if (r.state === 'MATCHED') { r.listings = [...new Set([...(r.listings || '').split(/;\s*/).filter(Boolean), ...ids])].join('; '); added++; }
-  else { r.state = 'MATCHED'; r.basis = 'pipeline v2.2: quote found on the org\'s own page'; r.listings = ids.join('; '); r.evidence = ev; turned++; }
+  else { r.state = 'MATCHED'; r.basis = 'pipeline v2.2.5p: quote found on the org\'s own page'; r.listings = ids.join('; '); r.evidence = ev; turned++; }
 }
 const count = rows.reduce((m, r) => (m[r.state] = (m[r.state] || 0) + 1, m), {});
 fs.writeFileSync(outFile, toCSV(rows.map(r => Object.fromEntries(cols.map((c, k) => [c, r[lc[k]]]))), cols));
