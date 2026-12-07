@@ -2,5 +2,8 @@
   "name": "broome-resources-hub-tools",
   "private": true,
   "description": "Test runner entry only. No dependencies, by Dan's fence: node:test and built-ins.",
-  "scripts": { "test": "node --test" }
+  "scripts": {
+    "test": "node --test",
+    "preflight": "node --test tests/preflight.test.mjs"
+  }
 }

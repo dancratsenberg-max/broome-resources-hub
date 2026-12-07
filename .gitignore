@@ -9,3 +9,6 @@ ledger*.csv
 # Local tooling and backups
 .wrangler/
 *.bak-*
+
+# Synthetic fixtures are the one exception (fictional names, .invalid domains); real masters stay blocked
+!/tests/fixtures/masters/*.csv
