@@ -18,11 +18,15 @@ const SLANG_TO_SITUATION_ID = {
   "shelter": ["S0003"]
 };
 
+// F-12: words, not substrings. Punctuation is not part of a word ("hungry?" is "hungry"), and filler words never match anything.
+const STOPWORDS = new Set(["i", "a", "an", "the", "and", "or", "of", "to", "in", "on", "at", "for", "my", "me", "is", "am", "are", "be", "do", "need", "needs", "want", "help", "with", "can", "get", "find"]);
+const wordsOf = text => String(text).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+
 export function expandQueryTerms(rawQuery = "") {
   const cleaned = String(rawQuery).toLowerCase().trim();
   if (!cleaned) return { terms: [], situationIds: [] };
 
-  const tokens = cleaned.split(/\s+/).filter(Boolean);
+  const tokens = wordsOf(cleaned);
   const terms = new Set(tokens);
   const situationIds = new Set();
 
@@ -67,9 +71,12 @@ export function searchListingsWithSemantics(listings = [], rawQuery = "", option
       .join(" ")
       .toLowerCase();
 
+    // a term hits a whole word of the listing; a term of 3+ letters also hits the start of a word ("pantr" finds "pantry")
+    const words = wordsOf(haystack);
     let textHits = 0;
     for (const term of terms) {
-      if (haystack.includes(term)) textHits += 1;
+      if (STOPWORDS.has(term)) continue;
+      if (words.some(w => w === term || (term.length >= 3 && w.startsWith(term)))) textHits += 1;
     }
 
     let bestSemanticScore = 0;
