@@ -1,5 +1,6 @@
 // Shared helpers. No dependencies. Needs Node 18+.
 import fs from 'node:fs';
+import path from 'node:path';
 
 export function parseCSV(text) {
   const rows = []; let row = [], cell = '', q = false;
@@ -48,7 +49,11 @@ export function stripHtml(html) {
     .replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n').trim();
 }
 export const readJSON = f => JSON.parse(fs.readFileSync(f, 'utf8'));
-export const writeJSON = (f, o) => fs.writeFileSync(f, JSON.stringify(o, null, 2));
+// F-08: creates the folder if it is missing (fresh checkout / cloud routine) and writes atomically (temp file, then rename), so a crash never leaves half a file.
+export const writeJSON = (f, o) => {
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  const tmp = `${f}.tmp-${process.pid}`; fs.writeFileSync(tmp, JSON.stringify(o, null, 2)); fs.renameSync(tmp, f);
+};
 export const arg = (name, def) => {
   const i = process.argv.indexOf('--' + name);
   return i > -1 ? (process.argv[i + 1]?.startsWith('--') || process.argv[i + 1] === undefined ? true : process.argv[i + 1]) : def;
