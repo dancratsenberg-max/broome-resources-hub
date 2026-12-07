@@ -3,6 +3,7 @@
 // A row turns MATCHED only from a quote-verified update (4_verify + 7_enrich). Rows already MATCHED keep their evidence and gain the new listings.
 // Prints the reconcile line: rows = MATCHED + NEW CANDIDATE + STILL OPEN.
 import fs from 'node:fs';
+import path from 'node:path';
 import { parseCSV, toCSV, arg } from './lib.mjs';
 import { guardOutputPath } from './fence.mjs';
 
@@ -26,6 +27,7 @@ for (const r of rows) {
   else { r.state = 'MATCHED'; r.basis = 'pipeline v2.2.5p: quote found on the org\'s own page'; r.listings = ids.join('; '); r.evidence = ev; turned++; }
 }
 const count = rows.reduce((m, r) => (m[r.state] = (m[r.state] || 0) + 1, m), {});
+fs.mkdirSync(path.dirname(outFile), { recursive: true });   // F-08
 fs.writeFileSync(outFile, toCSV(rows.map(r => Object.fromEntries(cols.map((c, k) => [c, r[lc[k]]]))), cols));
 console.log(`${turned} situation rows turned MATCHED, ${added} already-matched rows gained listings. New ledger: ${outFile}`);
 console.log(`Reconcile: ${rows.length} rows = MATCHED ${count['MATCHED'] || 0} + NEW CANDIDATE ${count['NEW CANDIDATE'] || 0} + STILL OPEN ${count['STILL OPEN'] || 0}` + ((count['MATCHED'] || 0) + (count['NEW CANDIDATE'] || 0) + (count['STILL OPEN'] || 0) === rows.length ? ' ✓' : '  ✗ DOES NOT ADD UP'));
