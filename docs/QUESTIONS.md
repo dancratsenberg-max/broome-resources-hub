@@ -28,5 +28,7 @@ Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `
 
 **Q-12 (Dec 6) Flip `1_group` fence to enforce?** R-1 is done (`social_url`, 256 social-only orgs now `needs_person`). The R-8 check still flags **598** orgs because `website` stays blank for generic domains, so enforce mode would stop `1_group` on the real masters. Flipping needs a ruling on Q-5 and Q-10. *Assumed:* stays in warn mode.
 
+**Q-13 (Dec 6) R-3 mechanism fix, for grading.** Proposed: `4_verify` still rejects a blank-ID "yes" as `blank listing IDs` (patch kept) and now ALSO writes it to `out/outside_candidates.csv` as `NEW CANDIDATE`; `7_enrich` reads that file into `outside_candidates_review.csv`. The old derivation from blank-ID MATCHED rows stays only as a fallback. Open: does the desk want `9_ledger` to count these rows in its reconcile line (today it only counts rows already in the ledger)? *Assumed:* no, review-only.
+
 ## Answered
 See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).
