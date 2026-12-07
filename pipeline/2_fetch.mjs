@@ -23,6 +23,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { parseRobots, robotsAllows } from './robots.mjs';
 import { readJSON, stripHtml, arg, pool, isSocialUrl, readIdList, normText, hostClass } from './lib.mjs';
 
 const run = promisify(execFile);
@@ -51,7 +52,7 @@ async function politeTurn(url) {
   let h; try { h = baseDomain(new URL(url).hostname); } catch { return; }
   for (;;) {
     const t = hostNext.get(h) || 0, now = Date.now();
-    if (now >= t) { hostNext.set(h, now + 1000); return; }
+    if (now >= t) { hostNext.set(h, now + (hostDelay.get(h) || 1000)); return; }
     await delay(t - now);
   }
 }
@@ -85,16 +86,20 @@ async function get(url, { binary = false, tries = 2, cond = null } = {}) {
   }
   return last;
 }
-async function robotsBlocks(origin) {
-  const r = await get(origin + '/robots.txt', { tries: 1 }); if (!r.ok || !r.html) return false;
-  let applies = false;
-  for (const line of r.html.split('\n')) {
-    const l = line.trim().toLowerCase();
-    if (l.startsWith('user-agent:')) applies = l.includes('*');
-    else if (applies && l.replace(/\s/g, '') === 'disallow:/') return true;
-  }
-  return false;
+// F-11: robots.txt is read BEFORE any page of a site, once per origin, and its rules are applied to every URL we request there:
+// path-level Allow/Disallow (longest match wins), the group naming us or "*", and Crawl-delay (capped: a site that asks for more than MAX_DELAY seconds is left alone).
+const MAX_DELAY = 10, robotsCache = new Map(), hostDelay = new Map();
+function robotsFor(origin) {
+  if (!robotsCache.has(origin)) robotsCache.set(origin, (async () => {
+    const r = await get(origin + '/robots.txt', { tries: 1 });
+    const parsed = r.ok && r.html ? parseRobots(r.html) : { rules: [], delay: null };
+    if (parsed.delay) hostDelay.set(baseDomain(new URL(origin).hostname), Math.max(1000, parsed.delay * 1000));
+    return parsed;
+  })());
+  return robotsCache.get(origin);
 }
+const pathOf = u => { const x = new URL(u); return x.pathname + x.search; };
+async function mayFetch(u) { try { const o = new URL(u).origin; return robotsAllows(await robotsFor(o), pathOf(u)); } catch { return true; } }
 // hints = base hints + this org's situation words (from the queue). Situation words weigh double.
 const scorer = extra => s => { s = s.toLowerCase(); return BASE_HINTS.reduce((n, h) => n + (s.includes(h) ? 1 : 0), 0) + extra.reduce((n, h) => n + (s.includes(h) ? 2 : 0), 0); };
 function linksOf(html, base, scoreOf) {
@@ -112,7 +117,8 @@ function linksOf(html, base, scoreOf) {
 async function sitemapUrls(origin, scoreOf) {
   const out = []; const todo = [origin + '/sitemap.xml', origin + '/sitemap_index.xml', origin + '/wp-sitemap.xml']; let n = 0;
   while (todo.length && n++ < 4) {
-    const r = await get(todo.shift(), { tries: 1 }); if (!r.ok || !r.html) continue;
+    const u0 = todo.shift(); if (!(await mayFetch(u0))) continue;
+    const r = await get(u0, { tries: 1 }); if (!r.ok || !r.html) continue;
     for (const m of r.html.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/gi)) {
       const u = m[1]; if (/\.xml(\.gz)?$/i.test(u)) todo.push(u); else out.push(u);
     }
@@ -147,6 +153,11 @@ async function crawl(o, terms, prev) {
     rec.status = 'no_site'; rec.notes.push('directory_only: phone-fallback tier. It can corroborate a published phone; it never verifies a listing'); return rec; }
   if (hc === 'other_generic') { rec.status = 'needs_person'; rec.notes.push('generic_host: a person decides whether this page is the org\'s own'); return rec; }
   if (isSocialUrl(o.website)) { rec.status = 'needs_person'; rec.notes.push('social_page_only: the org\'s own Facebook/Instagram counts as its source; a person reads it'); return rec; }
+  // F-11: robots.txt first, before ANY page of the site (the homepage included)
+  let origin0; try { origin0 = new URL(o.website).origin; } catch { rec.status = 'unfinished: bad_url'; return rec; }
+  const rb0 = await robotsFor(origin0);
+  if (rb0.delay > MAX_DELAY) { rec.status = 'blocked_by_robots'; rec.notes.push(`crawl_delay_too_long: robots.txt asks for ${rb0.delay}s between requests`); return rec; }
+  if (!robotsAllows(rb0, pathOf(o.website))) { rec.status = 'blocked_by_robots'; return rec; }
   // quick re-check: one conditional request on the homepage
   if (prev && prev.status === 'ok' && (prev.etag || prev.last_modified)) {
     const r = await get(o.website, { tries: 1, cond: { etag: prev.etag, lastModified: prev.last_modified } });
@@ -156,8 +167,8 @@ async function crawl(o, terms, prev) {
   if (!home.ok) { rec.status = home.dead ? 'dead_site' : 'unfinished: ' + (home.reason || 'unknown'); return rec; }
   rec.etag = home.etag || null; rec.last_modified = home.lastModified || null;
   const origin = new URL(home.url).origin;
-  if (await robotsBlocks(origin)) { rec.status = 'blocked_by_robots'; return rec; }
-  const scoreOf = scorer(terms);
+  if (origin !== origin0 && !(await mayFetch(home.url))) { rec.status = 'blocked_by_robots'; return rec; }   // the homepage redirected to another site: its robots.txt applies
+  const scoreOf = scorer(terms); let skipped = 0;
   rec.pages.push({ url: home.url, status: home.status, text: stripHtml(home.html) });
   const seen = new Set([normUrl(home.url)]); const pdfs = new Map();
   const first = linksOf(home.html, home.url, scoreOf); first.pdfs.forEach((v, k) => pdfs.set(k, v));
@@ -168,6 +179,7 @@ async function crawl(o, terms, prev) {
   for (const u of [...sm.slice(0, 4), ...order, ...sm.slice(4, 10), ...targeted]) {
     if (rec.pages.length >= maxPages) break;
     if (seen.has(u)) continue; seen.add(u);
+    if (!(await mayFetch(u))) { skipped++; continue; }
     const p = await get(u, { tries: 1 });
     if (p.ok && p.html) {
       rec.pages.push({ url: p.url, status: p.status, text: stripHtml(p.html) });
@@ -178,6 +190,7 @@ async function crawl(o, terms, prev) {
   if (has('site-search') && terms.length && /wp-content|wp-json/i.test(home.html)) {
     const all = normText(rec.pages.map(p => p.text).join(' '));
     for (const t of terms.filter(t => !all.includes(t)).slice(0, 3)) {
+      if (!(await mayFetch(origin + '/?s=' + encodeURIComponent(t)))) { skipped++; continue; }
       const p = await get(origin + '/?s=' + encodeURIComponent(t), { tries: 1 });
       if (p.ok && p.html) {
         const hits = [...linksOf(p.html, p.url, scorer([t])).pages.keys()].filter(u => !seen.has(u) && !/[?&]s=/.test(u)).slice(0, 2);
@@ -185,7 +198,8 @@ async function crawl(o, terms, prev) {
       }
     }
   }
-  for (const [u] of [...pdfs.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3)) {
+  for (const [u] of [...pdfs.entries()].sort((a, b) => b[1] - a[1]).filter(([u]) => true).slice(0, 3)) {
+    if (!(await mayFetch(u))) { skipped++; continue; }
     const t = await pdfText(u);
     if (t.text.length > 100) rec.pages.push({ url: u, status: 200, text: t.text, kind: 'pdf' }); else rec.unread_pdfs.push({ url: u, why: t.why || 'no_text' });
   }
@@ -196,6 +210,7 @@ async function crawl(o, terms, prev) {
     if (!named && !phoned) { rec.status = 'needs_person'; rec.notes.push('generic_host_not_identified: the page shows neither the org\'s name nor a phone from its record'); return rec; }
     rec.notes.push('generic_host_identified');
   }
+  if (skipped) rec.notes.push('robots_skipped:' + skipped);
   const chars = rec.pages.reduce((n, p) => n + p.text.length, 0);
   if (chars < minChars) {
     const h = has('render') ? await renderHtml(home.url) : null;
