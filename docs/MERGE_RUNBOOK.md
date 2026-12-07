@@ -34,7 +34,7 @@ The PASS/FAIL gate is the desk's own regression-manifest signatures (Q-21, answe
 All counties (10):
 - **Crisis strip:** `741741` on the homepage.
 - **Quick Exit:** `quick-exit` or `Quick Exit` on the homepage.
-- **Help Right Now:** `help-right-now` or `Help Right Now` on the homepage.
+- **Situations / urgent-needs door:** any one of `help-right-now`, `Help Right Now`, `Real-Life Situations`, `Find My Situation`, `urgent-needs` on the homepage. (Changed Dec 7: the door was renamed. Live Broome shows "Real-Life Situations" per Sally's browser check; the next build is "Find My Situation".)
 - **Crisis interception:** `urgent66.js` present, plus any of `crisis-help`, `want to die`, `don't want to be alive` in the tree.
 - **Translate hook:** `page-translate` in the tree.
 - **Footer contact:** `mailto:` on the homepage.

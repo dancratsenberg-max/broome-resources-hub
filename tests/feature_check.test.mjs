@@ -90,6 +90,14 @@ describe('each missing feature fails by name', () => {
 });
 
 describe('the desk markers, one by one', () => {
+  test('the renamed door passes under the live name and the next name, and fails with none', () => {
+    for (const name of ['Real-Life Situations', 'Find My Situation', 'urgent-needs']) {
+      const w = goodTree(); edit(w, 'index.html', h => h.replace('Help Right Now', name));
+      assert.equal(status(check(w), 'help_right_now'), 'PASS', name);
+    }
+    const w = goodTree(); edit(w, 'index.html', h => h.replace('Help Right Now', 'Get help'));
+    assert.equal(status(check(w), 'help_right_now'), 'FAIL');
+  });
   test('either form of an either/or marker passes', () => {
     const w = goodTree(); edit(w, 'index.html', h => h.replace('Quick Exit', 'x').replace('class="quick-exit"', 'class="quick-exit"').replace('Help Right Now', 'x').replace('class="tile"', 'class="help-right-now"'));
     assert.equal(status(check(w), 'quick_exit'), 'PASS'); assert.equal(status(check(w), 'help_right_now'), 'PASS');

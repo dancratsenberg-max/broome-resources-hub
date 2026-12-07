@@ -59,6 +59,7 @@ const bad = reason => ({ ok: false, reason });
 // First text file (optionally limited by `only`) that contains any of the exact strings. Strings are case-sensitive, as in the desk's signatures.
 const findText = (t, strs, only = () => true) => { for (const [r, s] of t.text) if (only(r) && strs.some(x => s.includes(x))) return { file: r, str: strs.find(x => s.includes(x)) }; return null; };
 const hasFile = (t, ...names) => t.files.find(r => names.some(n => r === n || r.endsWith('/' + n)));
+const DOOR_MARKERS = ['help-right-now', 'Help Right Now', 'Real-Life Situations', 'Find My Situation', 'urgent-needs'];
 const inIndex = (t, strs) => strs.find(x => t.read(INDEX).includes(x));
 const dataLayer = r => /\.(json|js)$/i.test(r);
 
@@ -77,8 +78,11 @@ export const FEATURES = {
   quick_exit: { label: 'Quick Exit', check(t) {
     const m = inIndex(t, ['quick-exit', 'Quick Exit']); return m ? ok(`"${m}" on index.html`) : bad('neither "quick-exit" nor "Quick Exit" on index.html');
   } },
-  help_right_now: { label: 'Help Right Now tile', check(t) {
-    const m = inIndex(t, ['help-right-now', 'Help Right Now']); return m ? ok(`"${m}" on index.html`) : bad('neither "help-right-now" nor "Help Right Now" on index.html');
+  // Key kept as help_right_now so reports and tests stay stable. The door's name changed:
+  // Sally's live check (Dec 7) shows "Real-Life Situations" on Broome today, and the next build (JOB 0)
+  // is named "Find My Situation". Any one of the marker strings passes.
+  help_right_now: { label: 'Situations / urgent-needs door', check(t) {
+    const m = inIndex(t, DOOR_MARKERS); return m ? ok(`"${m}" on index.html`) : bad(`none of ${DOOR_MARKERS.map(x => '"' + x + '"').join(' / ')} on index.html`);
   } },
   crisis_interception: { label: 'Crisis interception on search (urgent66.js)', check(t) {
     if (!hasFile(t, 'urgent66.js')) return bad('urgent66.js missing');
