@@ -10,7 +10,7 @@
 // Rules carried in code: never write "unknown"; an unpublished detail produces no row; one listing = one row per field.
 import fs from 'node:fs';
 import path from 'node:path';
-import { parseCSV, readJSON, toCSV, normText, digits, dateNY } from './lib.mjs';
+import { parseCSV, readJSON, toCSV, normText, digits, dateNY, countyOfId } from './lib.mjs';
 import { guardProposals, guardOutputPath } from './fence.mjs';
 const P = parseCSV;
 
@@ -70,12 +70,13 @@ for (const s of vs) for (const id of bestListing(s.listing_ids, s.evidence_quote
 const outsideFile = fs.existsSync('out/outside_candidates.csv') ? P(fs.readFileSync('out/outside_candidates.csv', 'utf8')) : [];
 const outsideCandidates = [...outsideFile, ...sm.filter(r => r.state === 'MATCHED' && !String(r.listing_ids || '').trim()).map(r => ({ ...r, state: 'NEW CANDIDATE' }))]
   .filter((r, i, a) => a.findIndex(x => x.county === r.county && x.situation_id === r.situation_id && x.org_id === r.org_id) === i);
-const led = [];
+const led = []; const noCounty = new Set();
 for (const r of sm) for (const id of bestListing(String(r.listing_ids).split(/\s+/).filter(Boolean), r.quote + ' ' + r.situation)) {
   const m = M.get(id); if (!m) continue;
   // county comes from which master file the listing sits in (not from the id prefix); only if the file name says nothing, fall back to the prefix
   const fc = /jefferson/i.test(m.__file) ? 'Jefferson' : /tioga/i.test(m.__file) ? 'Tioga' : /broome/i.test(m.__file) ? 'Broome'
-    : id.startsWith('JE-') ? 'Jefferson' : id.startsWith('TI-') ? 'Tioga' : id.startsWith('P-') ? 'Broome' : '';
+    : countyOfId(id);   // F-21: one prefix table in lib.mjs
+  if (!fc) { noCounty.add(id); continue; }   // F-21: reported below, not dropped silently
   if (fc !== r.county) continue; // a listing answers a situation only in its own county's ledger
   led.push({ county: r.county, situation_id: r.situation_id, situation: r.situation, state: 'MATCHED', listing_id: id, listing: m.title, quote: r.quote, source_url: r.source_url, verified_on: r.verified_on });
   if (!normText(m.what).includes(normText(r.quote).slice(0, 60)))
@@ -94,4 +95,5 @@ console.log(`${outsideCandidates.length} outside situation matches staged for ca
 fs.writeFileSync('out/ledger_updates.csv', toCSV(led, ['county', 'situation_id', 'situation', 'state', 'listing_id', 'listing', 'quote', 'source_url', 'verified_on']));
 const by = out.reduce((m, r) => (m[r.action] = (m[r.action] || 0) + 1, m), {});
 console.log(`${out.length} proposed changes on ${new Set(out.map(r => r.listing_id)).size} listings (fill ${by.fill || 0} · add ${by.add || 0} · correct ${by.correct || 0}). ${led.length} situation x listing rows now MATCHED.`);
+if (noCounty.size) console.warn(`WARNING (F-21): ${noCounty.size} listing id(s) have no county (file name and id prefix both unknown): ${[...noCounty].slice(0, 5).join(', ')}. Their situation rows were NOT written.`);
 console.log('Nothing was changed in any master. Review file: out/enrichment_review.csv');

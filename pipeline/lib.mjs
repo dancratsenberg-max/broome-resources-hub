@@ -141,3 +141,12 @@ export function hostClass(u) {
 // F-19: file arguments of a script. An argument is skipped only if it is a --flag, or the VALUE of one of the flags that take a value;
 // a file listed straight after a boolean flag is no longer eaten.
 export const positionals = valueFlags => process.argv.slice(2).filter((a, i, arr) => !a.startsWith('--') && !(i > 0 && arr[i - 1].startsWith('--') && valueFlags.includes(arr[i - 1].slice(2))));
+
+// F-21: the master id prefixes live in ONE place. A new prefix is added here (by a desk order), not in regexes scattered through the scripts.
+export const ID_PREFIX_COUNTY = { P: 'Broome', JE: 'Jefferson', TI: 'Tioga' };
+const PFX = Object.keys(ID_PREFIX_COUNTY).join('|');
+// master ids: P-123, JE-10001 and the lettered ones (TI-K055, TI-DSS, JE-AER, JE-FRC)
+export const idRegex = () => new RegExp(`\\b(?:${PFX})-[A-Z0-9]+\\b`, 'g');
+export const countyOfId = id => ID_PREFIX_COUNTY[String(id).split('-')[0]] || '';
+// something that LOOKS like a listing id (letters, hyphen, code) but has a prefix we do not know: never dropped silently
+export const strayIds = text => [...new Set((String(text || '').match(/\b[A-Z]{1,3}-[A-Z0-9]*\d[A-Z0-9]*\b/g) || []).filter(x => !(x.split('-')[0] in ID_PREFIX_COUNTY)))];
