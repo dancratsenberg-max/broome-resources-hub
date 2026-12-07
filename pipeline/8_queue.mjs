@@ -116,12 +116,15 @@ if (DICT) {
 }
 
 // F-23: master ids are P-123, JE-10001 AND lettered ones (TI-K055, TI-DSS, JE-AER, JE-FRC); the pattern must take them all
-const confirmedIds = new Set(); parseCSV(fs.readFileSync(ledgerFile, 'utf8')).filter(r => r.state === 'MATCHED').forEach(r => ((r.listings || '').match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []).forEach(x => confirmedIds.add(x)));
+// R-7: the ledger's desk columns govern where present; the worker columns (listings, evidence) fill only where the desk column is empty.
+const deskOr = (r, desk, worker) => String(r[desk] || '').trim() ? r[desk] : (r[worker] || '');
+const listingsOf = r => deskOr(r, 'desk_listings', 'listings'), evidenceOf = r => deskOr(r, 'desk_evidence', 'evidence');
+const confirmedIds = new Set(); parseCSV(fs.readFileSync(ledgerFile, 'utf8')).filter(r => r.state === 'MATCHED').forEach(r => (listingsOf(r).match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []).forEach(x => confirmedIds.add(x)));
 const rows = parseCSV(fs.readFileSync(ledgerFile, 'utf8')).filter(r => states.has(String(r.state).toUpperCase()) && (!countyF || r.county === countyF));
 const Q = {}; let noCand = 0, pairs = 0, trimmed = 0; const cand = new Map(); // org_id -> [{prio, sit}]
 for (const r of rows) {
-  const crew = new Set((r.listings || '').match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []);
-  const ev = new Set((r.evidence || '').match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []);
+  const crew = new Set(listingsOf(r).match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []);
+  const ev = new Set(evidenceOf(r).match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []);
   const e = engine.get(r.county + '|' + r.id);
   const eng = new Map((e?.top || []).slice(0, top).map((t, k) => [t.id, (top - k) * 2 + t.score / 2 + String(t.hits || '').split(';').filter(Boolean).length * 3]));
   const dc = dictCands(r.situation || '', r.county);
