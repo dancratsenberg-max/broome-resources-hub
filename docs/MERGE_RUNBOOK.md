@@ -29,14 +29,38 @@ Who does what: the **desk** builds the merged tree (in staging, on the desk's ma
 
 ## What the check verifies
 
-All counties (11): crisis strip (988, 911, 741741 together in one element on the homepage, one spot only, no number loose elsewhere on `index.html`) · Quick Exit · Help Right Now tile · crisis interception on search (`/urgent66.js` present, loaded, carries crisis terms) · translate hook (`/page-translate.js` present and loaded) · footer contact route · events feed · working tools section (every local link in it resolves to a file in the tree) · voice search (SpeechRecognition in the tree) · My List store interface (`/mylist-store.js` present, `window.BRHMyList` defined, no direct `brh_mylist` writer outside the baseline set) · County Today.
+The PASS/FAIL gate is the desk's own regression-manifest signatures (Q-21, answered Dec 7): exact, case-sensitive strings and files. "Homepage" means `index.html`; "tree" means any text file in the build.
 
-Broome only (6; reported `NOT_APPLICABLE` for Tioga and Jefferson): My Town one-pagers (`--min-my-town N`, default 1) · dedicated Spanish page (`/ayuda`, `lang="es"`, linked from `index.html`) · EV charging page · anxiety and comfort tags in the data layer (`--tags-file` to point at one file) · Suggested-sites sections · invite-only alerts sign-up.
+All counties (10):
+- **Crisis strip:** `741741` on the homepage.
+- **Quick Exit:** `quick-exit` or `Quick Exit` on the homepage.
+- **Help Right Now:** `help-right-now` or `Help Right Now` on the homepage.
+- **Crisis interception:** `urgent66.js` present, plus any of `crisis-help`, `want to die`, `don't want to be alive` in the tree.
+- **Translate hook:** `page-translate` in the tree.
+- **Footer contact:** `mailto:` on the homepage.
+- **Events feed:** `events-calendar.html` present, or `events.json` or `Live Events` in the tree.
+- **Tools:** `community-tools.html`, `group-tools.html` or `tools/index.html` present, or `mini-apps-index` or `All tools` in the tree.
+- **Voice search:** `SpeechRecognition` in the tree.
+- **My List store:** `BRHMyList` in the tree, and the store law below.
 
-Overlay checks (with `--live`): the root scripts above byte-identical (sha256) and the `index.html` insertion rule.
+Broome scope (7, reported `NOT_APPLICABLE` for Tioga and Jefferson):
+- **County Today:** `today.html` present, or `county-today`, `County Today` or `Community & Live Events` in the tree.
+- **My Town:** `my-town.html` present and carrying `My Town`, plus **18** one-pagers (a complete Broome tree; `--min-my-town N` to change).
+- **Spanish page:** `ayuda.html` present and carrying `Llame al 211`.
+- **EV charging:** `ev-charging.html` or `ev-map.html` present, carrying `EV charging` or `Electric Vehicle`.
+- **Anxiety tag:** `anxiety` in a `.json`/`.js` data-layer file (an HTML page does not count).
+- **Suggested sites:** `Suggested` in the tree.
+- **Alerts sign-up (new-build trees):** `alerts/index.html` present and carrying `Hub Alerts`. Required on Broome; on another county tree only with `--new-build`.
+
+**Store law (a FAIL, not a desk string marker):** the set of files that write `brh_mylist` directly must not grow past the baseline in `tests/fixtures/bundle_protected_baseline.json`. A new writer is named in the failure.
+
+**Warnings (`!` lines, never a failure):** my stricter structural observations: crisis strip not exactly one element holding 988, 911 and 741741 (the "one spot only" rule), a crisis number loose elsewhere on the homepage, `index.html` not loading `urgent66.js`, tools-section links that do not resolve, no `comfort` tag in the data layer. Read them. The desk decides whether any is a real problem.
+
+**Overlay checks (with `--live`, each a FAIL):** the root scripts above byte-identical (sha256), and the `index.html` insertion rule.
 
 ## Limits (read before trusting a PASS)
 
-- The detectors are **pattern checks written without the real build in hand**. They prove a feature's markers are present and wired (loaded, linked, resolving). They do not prove it works in a browser. The desk's review of the staged tree stays the final grade. The patterns are one table (`FEATURES` in `tools/feature_check_lib.mjs`); the desk can tell Vinny what the real markers are (Q-21) and the table gets fixed on a branch.
-- A FAIL on the first real run may be a wrong pattern, not a missing feature. Treat the named reason as the lead, and route a wrong pattern to Vinny rather than loosening the tree.
-- "Ships no listings data" (rule 1) is not machine-checked: there is no agreed marker for what counts as listings data in the build. See Q-21.
+- **A PASS proves markers present and wired, not browser behavior.** The desk's render check is a separate step and stays a separate step. A tree is not ready to deploy on this tool's PASS alone.
+- A string marker can be satisfied by the wrong file. The evidence on each line names where the marker was found; read it.
+- "Ships no listings data" (rule 1) is not machine-checked: there is no agreed marker for it.
+- First real run: the desk runs this checker against the merged staging tree with `--live` set to the current live tree, and sends Vinny the output. Any FAIL that turns out to be a wrong pattern is fixed on a branch against that evidence, not by guessing. Until then the detectors have only run against synthetic trees.

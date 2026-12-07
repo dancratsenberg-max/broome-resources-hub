@@ -1,7 +1,8 @@
 // Feature check for a site build tree (desk job, Dec 7). READ-ONLY: nothing here writes to the tree it inspects.
-// A tree missing a live-expected feature fails BY NAME. Detectors are PATTERN checks written without the real build in hand
-// (it lives on the desk's machine), so every detector is a plain entry in FEATURES below: the desk edits a pattern, not the logic.
-// Assumptions are logged in docs/QUESTIONS.md (Q-21). Node built-ins only.
+// A tree missing a live-expected feature fails BY NAME. The PASS/FAIL gate is the desk's own regression-manifest signatures
+// (Q-21 answered Dec 7): string and file markers, not browser behavior. Stricter structural checks of mine (one-spot crisis strip,
+// tool links resolving, load wiring) are WARNINGS only: they never fail a tree. Open assumptions: docs/QUESTIONS.md Q-22.
+// Every detector is a plain entry in FEATURES below. Node built-ins only.
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
@@ -18,8 +19,11 @@ export function* walk(dir, base = dir) {
 }
 
 export const COUNTIES = ['broome', 'tioga', 'jefferson'];
-// Features that exist only in the Broome build (the last five in the desk's list). Other counties report NOT_APPLICABLE.
-export const BROOME_ONLY = new Set(['my_town', 'spanish_page', 'ev_charging', 'anxiety_comfort_tags', 'suggested_sites', 'invite_only_alerts']);
+// Scope. 'all' = every county tree. 'broome' = Broome-build features (reported NOT_APPLICABLE for other counties).
+// 'new-build' = required on Broome and on any tree checked with --new-build (alerts sign-up).
+export const SCOPE = { county_today: 'broome', my_town: 'broome', spanish_page: 'broome', ev_charging: 'broome', anxiety_comfort_tags: 'broome', suggested_sites: 'broome', invite_only_alerts: 'new-build' };
+export const BROOME_SCOPE = new Set(Object.keys(SCOPE));
+export const DEFAULT_MIN_MY_TOWN = 18; // the desk's count for a complete Broome tree
 
 export function loadTree(dir) {
   const files = [...walk(dir)];
@@ -50,101 +54,101 @@ const NUM = { n988: /(?<![\d.])988(?!\d)/, n911: /(?<![\d.])911(?!\d)/, n741741:
 const hasAllCrisis = s => NUM.n988.test(s) && NUM.n911.test(s) && NUM.n741741.test(s);
 const INDEX = 'index.html';
 const refsScript = (t, name) => new RegExp(`<script\\b[^>]*src=["'][^"']*${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(\\?[^"']*)?["']`, 'i').test(t.read(INDEX));
-const ok = evidence => ({ ok: true, evidence });
+const ok = (evidence, warn = []) => ({ ok: true, evidence, warn });
 const bad = reason => ({ ok: false, reason });
+// First text file (optionally limited by `only`) that contains any of the exact strings. Strings are case-sensitive, as in the desk's signatures.
+const findText = (t, strs, only = () => true) => { for (const [r, s] of t.text) if (only(r) && strs.some(x => s.includes(x))) return { file: r, str: strs.find(x => s.includes(x)) }; return null; };
+const hasFile = (t, ...names) => t.files.find(r => names.some(n => r === n || r.endsWith('/' + n)));
+const inIndex = (t, strs) => strs.find(x => t.read(INDEX).includes(x));
+const dataLayer = r => /\.(json|js)$/i.test(r);
 
-// ---- Detectors. Each returns { ok, evidence } or { ok:false, reason }. -------------------------------------------------------
+// ---- Detectors: the PASS/FAIL gate is the desk's marker; `warn` carries my stricter structural observations. ---------------------
 export const FEATURES = {
-  crisis_strip: { label: 'Crisis strip (988 / 741741 / 911, homepage, one spot only)', check(t) {
-    const h = t.read(INDEX); if (!h) return bad('index.html missing');
+  crisis_strip: { label: 'Crisis strip (741741 on the homepage)', check(t) {
+    if (!t.read(INDEX)) return bad('index.html missing');
+    if (!t.read(INDEX).includes('741741')) return bad('"741741" not found on index.html');
+    const warn = [], h = t.read(INDEX);
     const strips = elementsWhere(h, /\b(id|class)=["'][^"']*crisis[^"']*["']/i).filter(e => hasAllCrisis(stripTags(e)));
-    // Nested matches (an element and its own child carrying the same words) count as one spot: keep only outermost.
     const outer = strips.filter(a => !strips.some(b => b !== a && b.includes(a)));
-    if (outer.length === 0) return bad('no element with "crisis" in its id/class holds all of 988, 911 and 741741 on index.html');
-    if (outer.length > 1) return bad(`crisis strip appears in ${outer.length} places on index.html; it must be one spot only`);
-    const bare = ['n988', 'n911', 'n741741'].filter(k => (stripTags(h).match(new RegExp(NUM[k].source, 'g')) || []).length > (stripTags(outer[0]).match(new RegExp(NUM[k].source, 'g')) || []).length);
-    return bare.length ? bad(`crisis number(s) ${bare.map(k => k.slice(1)).join(', ')} also appear in index.html text outside the strip (one spot only)`) : ok('one strip on index.html');
+    if (outer.length !== 1) warn.push(`one-spot check: ${outer.length} crisis-strip element(s) holding 988+911+741741 on index.html (expected exactly 1)`);
+    else if (['n988', 'n911', 'n741741'].some(k => (stripTags(h).match(new RegExp(NUM[k].source, 'g')) || []).length > (stripTags(outer[0]).match(new RegExp(NUM[k].source, 'g')) || []).length)) warn.push('one-spot check: a crisis number also appears on index.html outside the strip');
+    return ok('"741741" on index.html', warn);
   } },
   quick_exit: { label: 'Quick Exit', check(t) {
-    const h = t.read(INDEX);
-    const els = elementsWhere(h, /^<(a|button)\b/i).filter(e => /quick[\s_-]?exit/i.test(stripTags(e)) || /quick[\s_-]?exit/i.test(e.slice(0, e.indexOf('>') + 1)));
-    return els.length ? ok(`${els.length} Quick Exit control(s) on index.html`) : bad('no <a>/<button> labelled Quick Exit on index.html');
+    const m = inIndex(t, ['quick-exit', 'Quick Exit']); return m ? ok(`"${m}" on index.html`) : bad('neither "quick-exit" nor "Quick Exit" on index.html');
   } },
   help_right_now: { label: 'Help Right Now tile', check(t) {
-    return /help\s+right\s+now/i.test(stripTags(t.read(INDEX))) ? ok('text present on index.html') : bad('"Help Right Now" not found on index.html');
+    const m = inIndex(t, ['help-right-now', 'Help Right Now']); return m ? ok(`"${m}" on index.html`) : bad('neither "help-right-now" nor "Help Right Now" on index.html');
   } },
   crisis_interception: { label: 'Crisis interception on search (urgent66.js)', check(t) {
-    if (!t.fileSet.has('urgent66.js')) return bad('/urgent66.js missing');
-    if (!refsScript(t, 'urgent66.js')) return bad('index.html does not load /urgent66.js');
-    return /741741|988|suicid/i.test(t.read('urgent66.js')) ? ok('urgent66.js present and loaded') : bad('urgent66.js carries no crisis terms or numbers');
+    if (!hasFile(t, 'urgent66.js')) return bad('urgent66.js missing');
+    const m = findText(t, ['crisis-help', 'want to die', "don't want to be alive"]);
+    if (!m) return bad('urgent66.js present, but none of "crisis-help" / "want to die" / "don\'t want to be alive" found in the tree');
+    return ok(`urgent66.js present; "${m.str}" in ${m.file}`, refsScript(t, 'urgent66.js') ? [] : ['index.html has no <script src> for urgent66.js']);
   } },
   translate_hook: { label: 'Translate hook (page-translate)', check(t) {
-    if (!t.fileSet.has('page-translate.js')) return bad('/page-translate.js missing');
-    return refsScript(t, 'page-translate.js') ? ok('page-translate.js present and loaded') : bad('index.html does not load /page-translate.js');
+    const m = findText(t, ['page-translate']); return m ? ok(`"page-translate" in ${m.file}`) : bad('"page-translate" not found anywhere in the tree');
   } },
-  footer_contact: { label: 'Footer contact route', check(t) {
-    const f = elementsWhere(t.read(INDEX), /^<footer\b/i)[0]; if (!f) return bad('no <footer> on index.html');
-    return /href=["'](mailto:|[^"']*contact)/i.test(f) ? ok('footer links to a contact route') : bad('footer has no mailto: or contact link');
+  footer_contact: { label: 'Footer contact route (mailto:)', check(t) {
+    return t.read(INDEX).includes('mailto:') ? ok('"mailto:" on index.html') : bad('"mailto:" not found on index.html');
   } },
   events_feed: { label: 'Events feed', check(t) {
-    const f = t.files.filter(r => /(^|\/)events?[^/]*\.(js|json|ics)$/i.test(r));
-    const linked = /events/i.test(stripTags(t.read(INDEX))) || /href=["'][^"']*events/i.test(t.read(INDEX));
-    if (!f.length) return bad('no events feed file (events*.js / .json / .ics) in the tree');
-    return linked ? ok(`feed file(s): ${f.slice(0, 3).join(', ')}`) : bad('events feed file exists but index.html never mentions or links Events');
+    const f = hasFile(t, 'events-calendar.html'); if (f) return ok(f);
+    const m = findText(t, ['events.json', 'Live Events']); return m ? ok(`"${m.str}" in ${m.file}`) : bad('no events-calendar.html, and no "events.json" or "Live Events" anywhere in the tree');
   } },
   tools_section: { label: 'Working tools section', check(t) {
-    const secs = elementsWhere(t.read(INDEX), /\b(id|class)=["'][^"']*\btools?\b[^"']*["']/i);
-    if (!secs.length) return bad('no tools section (id/class containing "tools") on index.html');
-    const hrefs = [...secs[0].matchAll(/href=["']([^"'#?]+)/gi)].map(m => m[1]).filter(h => !/^([a-z]+:|\/\/)/i.test(h));
-    if (!hrefs.length) return bad('tools section has no local links');
-    const missing = hrefs.filter(h => { const r = h.replace(/^\//, ''); return !(t.fileSet.has(r) || t.fileSet.has(r.replace(/\/?$/, '/index.html')) || t.fileSet.has(r + '.html')); });
-    return missing.length ? bad(`tools section links do not resolve: ${[...new Set(missing)].join(', ')}`) : ok(`${hrefs.length} tool link(s) all resolve`);
+    const f = hasFile(t, 'community-tools.html', 'group-tools.html', 'tools/index.html'), m = f ? null : findText(t, ['mini-apps-index', 'All tools']);
+    if (!f && !m) return bad('none of community-tools.html / group-tools.html / tools/index.html, and no "mini-apps-index" or "All tools" in the tree');
+    const warn = [], sec = elementsWhere(t.read(INDEX), /\b(id|class)=["'][^"']*\btools?\b[^"']*["']/i)[0];
+    if (sec) {
+      const hrefs = [...sec.matchAll(/href=["']([^"'#?]+)/gi)].map(x => x[1]).filter(h => !/^([a-z]+:|\/\/)/i.test(h));
+      const missing = hrefs.filter(h => { const r = h.replace(/^\//, ''); return !(t.fileSet.has(r) || t.fileSet.has(r.replace(/\/?$/, '/index.html')) || t.fileSet.has(r + '.html')); });
+      if (missing.length) warn.push(`tools section on index.html links to missing local target(s): ${[...new Set(missing)].join(', ')}`);
+    }
+    return ok(f || `"${m.str}" in ${m.file}`, warn);
   } },
   voice_search: { label: 'Voice search', check(t) {
-    const hit = [...t.text].filter(([r, s]) => /\.(js|html?)$/.test(r) && /(webkit)?SpeechRecognition/.test(s)).map(([r]) => r);
-    return hit.length ? ok(`SpeechRecognition in ${hit.slice(0, 3).join(', ')}`) : bad('no SpeechRecognition use anywhere in the tree');
+    const m = findText(t, ['SpeechRecognition']); return m ? ok(`"SpeechRecognition" in ${m.file}`) : bad('"SpeechRecognition" not found anywhere in the tree');
   } },
-  mylist_store: { label: 'My List store interface (window.BRHMyList; store law)', check(t, ctx) {
-    if (!t.fileSet.has('mylist-store.js')) return bad('/mylist-store.js missing');
-    if (!/window\.BRHMyList\s*=|BRHMyList\s*=\s*/.test(t.read('mylist-store.js')) && ![...t.text].some(([r, s]) => /window\.BRHMyList\s*=/.test(s))) return bad('nothing in the tree defines window.BRHMyList');
+  mylist_store: { label: 'My List store interface (BRHMyList; store law)', check(t, ctx) {
+    const m = findText(t, ['BRHMyList']); if (!m) return bad('"BRHMyList" not found anywhere in the tree');
+    // Store law is not a desk string marker; it is the protected set (R-5 / Q-2): the brh_mylist writer set must not grow past the baseline.
     const WRITE = /(setItem|removeItem)\(\s*['"]brh_mylist['"]|localStorage\s*\[\s*['"]brh_mylist['"]\s*\]\s*=/;
     const writers = [...t.text].filter(([r, s]) => /\.(js|html?)$/.test(r) && WRITE.test(s)).map(([r]) => r).sort();
-    const allowed = new Set(ctx.mylistWriters);
-    const rogue = writers.filter(w => !allowed.has(w));
-    return rogue.length ? bad(`direct brh_mylist writer(s) outside the known set: ${rogue.join(', ')}`) : ok(`BRHMyList defined; ${writers.length} writer(s), all in the known set`);
+    const rogue = writers.filter(w => !ctx.mylistWriters.includes(w));
+    return rogue.length ? bad(`store law: direct brh_mylist writer(s) outside the known set: ${rogue.join(', ')}`) : ok(`"BRHMyList" in ${m.file}; ${writers.length} direct writer(s), all in the known set`);
   } },
+  // ---- Broome scope ----
   county_today: { label: 'County Today', check(t) {
-    const f = t.files.filter(r => /county[-_ ]?today/i.test(r));
-    return f.length || /county\s+today/i.test(stripTags(t.read(INDEX))) ? ok(f[0] || 'County Today on index.html') : bad('no County Today page or section');
+    const f = hasFile(t, 'today.html'); if (f) return ok(f);
+    const m = findText(t, ['county-today', 'County Today', 'Community & Live Events', 'Community &amp; Live Events']);
+    return m ? ok(`"${m.str}" in ${m.file}`) : bad('no today.html, and no "county-today" / "County Today" / "Community & Live Events" in the tree');
   } },
-  // ---- Broome-build scope ----
   my_town: { label: 'My Town one-pagers', check(t, ctx) {
-    const f = t.files.filter(r => /(^|\/)my[-_]?town\/.+\.html?$/i.test(r) && !/(^|\/)index\.html$/i.test(r));
-    return f.length >= ctx.minMyTown ? ok(`${f.length} one-pager(s)`) : bad(`${f.length} My Town one-pager(s) found, expected at least ${ctx.minMyTown}`);
+    const hub = hasFile(t, 'my-town.html'); if (!hub) return bad('my-town.html missing');
+    if (!t.read(hub).includes('My Town')) return bad(`${hub} present but "My Town" not found in it`);
+    const pages = t.files.filter(r => r !== hub && !/(^|\/)index\.html?$/i.test(r) && /(^|\/)my[-_]?town([-_][^/]+\.html?|\/[^/]+\.html?)$/i.test(r));
+    return pages.length >= ctx.minMyTown ? ok(`${hub} + ${pages.length} one-pager(s) (minimum ${ctx.minMyTown})`) : bad(`${pages.length} My Town one-pager(s) found, a complete Broome tree carries ${ctx.minMyTown}`);
   } },
   spanish_page: { label: 'Dedicated Spanish page (Ayuda)', check(t) {
-    const f = t.files.find(r => /^(ayuda\.html?|ayuda\/index\.html?)$/i.test(r)); if (!f) return bad('no /ayuda page');
-    if (!/<html\b[^>]*\blang=["']es/i.test(t.read(f))) return bad(`${f} exists but is not lang="es"`);
-    return /href=["']\/?ayuda/i.test(t.read(INDEX)) ? ok(`${f}, linked from index.html`) : bad(`${f} exists but index.html does not link to it`);
+    if (!t.fileSet.has('ayuda.html')) return bad('ayuda.html missing');
+    return t.read('ayuda.html').includes('Llame al 211') ? ok('ayuda.html carries "Llame al 211"') : bad('ayuda.html present but "Llame al 211" not found in it');
   } },
   ev_charging: { label: 'EV charging page', check(t) {
-    const f = t.files.find(r => /ev[-_]?charging[^/]*\.html?$|ev[-_]?charging\/index\.html?$/i.test(r));
-    return f ? ok(f) : bad('no EV charging page');
+    const f = hasFile(t, 'ev-charging.html', 'ev-map.html'); if (!f) return bad('neither ev-charging.html nor ev-map.html present');
+    return /EV charging|Electric Vehicle/.test(t.read(f)) ? ok(f) : bad(`${f} present but neither "EV charging" nor "Electric Vehicle" found in it`);
   } },
-  anxiety_comfort_tags: { label: 'Anxiety / comfort tags in the data layer', check(t, ctx) {
-    const pool = [...t.text].filter(([r]) => /\.(json|js)$/i.test(r) && (!ctx.tagsFile || r === ctx.tagsFile));
-    const a = pool.filter(([, s]) => /["']anxiety["']/i.test(s)).map(([r]) => r), c = pool.filter(([, s]) => /["']comfort["']/i.test(s)).map(([r]) => r);
-    if (!a.length) return bad('no data-layer file carries the "anxiety" tag');
-    if (!c.length) return bad('no data-layer file carries the "comfort" tag');
-    return ok(`anxiety in ${a[0]}, comfort in ${c[0]}`);
+  anxiety_comfort_tags: { label: 'Anxiety tag in the data layer', check(t, ctx) {
+    const m = findText(t, ['anxiety'], r => dataLayer(r) && (!ctx.tagsFile || r === ctx.tagsFile));
+    if (!m) return bad('"anxiety" not found in any .json/.js data-layer file (html pages do not count)');
+    return ok(`"anxiety" in ${m.file}`, findText(t, ['comfort'], dataLayer) ? [] : ['no "comfort" tag in the data layer (the desk marker asks for "anxiety" only)']);
   } },
   suggested_sites: { label: 'Suggested-sites sections', check(t) {
-    const f = [...t.text].filter(([r, s]) => /\.html?$/.test(r) && /suggested\s+sites/i.test(stripTags(s))).map(([r]) => r);
-    return f.length ? ok(`${f.length} page(s) carry a Suggested sites section`) : bad('no page carries a "Suggested sites" section');
+    const m = findText(t, ['Suggested']); return m ? ok(`"Suggested" in ${m.file}`) : bad('"Suggested" not found anywhere in the tree');
   } },
-  invite_only_alerts: { label: 'Invite-only alerts sign-up', check(t) {
-    const f = [...t.text].filter(([r, s]) => /\.html?$/.test(r) && /alerts?/i.test(stripTags(s)) && /invite[\s-]?only|by invitation/i.test(stripTags(s)) && /<form\b|<input\b[^>]*type=["']email/i.test(s)).map(([r]) => r);
-    return f.length ? ok(f[0]) : bad('no page with an alerts sign-up form marked invite-only');
+  invite_only_alerts: { label: 'Alerts sign-up (Hub Alerts)', check(t) {
+    if (!t.fileSet.has('alerts/index.html')) return bad('alerts/index.html missing');
+    return t.read('alerts/index.html').includes('Hub Alerts') ? ok('alerts/index.html carries "Hub Alerts"') : bad('alerts/index.html present but "Hub Alerts" not found in it');
   } },
 };
 
@@ -177,15 +181,17 @@ export function loadMylistWriters(baselineFile) {
   return Object.keys(b.files).filter(f => b.files[f].counts.brh_mylist);
 }
 
-export function runFeatureCheck(dir, { county = 'broome', mylistWriters = [], minMyTown = 1, tagsFile = null, liveDir = null } = {}) {
+export function runFeatureCheck(dir, { county = 'broome', mylistWriters = [], minMyTown = DEFAULT_MIN_MY_TOWN, tagsFile = null, liveDir = null, newBuild = false } = {}) {
   if (!COUNTIES.includes(county)) throw new Error(`unknown county "${county}" (expected ${COUNTIES.join(', ')})`);
   const tree = loadTree(dir), ctx = { mylistWriters, minMyTown, tagsFile }, results = [];
   for (const [key, f] of Object.entries(FEATURES)) {
-    if (BROOME_ONLY.has(key) && county !== 'broome') { results.push({ key, label: f.label, status: 'NOT_APPLICABLE', note: 'Broome-build scope' }); continue; }
+    const scope = SCOPE[key] || 'all';
+    const applies = scope === 'all' || (scope === 'broome' && county === 'broome') || (scope === 'new-build' && (county === 'broome' || newBuild));
+    if (!applies) { results.push({ key, label: f.label, status: 'NOT_APPLICABLE', note: scope === 'new-build' ? 'new-build trees only (pass --new-build to require it)' : 'Broome-build scope', warnings: [] }); continue; }
     let r; try { r = f.check(tree, ctx); } catch (e) { r = bad(`detector crashed: ${e.message}`); }
-    results.push({ key, label: f.label, status: r.ok ? 'PASS' : 'FAIL', note: r.ok ? r.evidence : r.reason });
+    results.push({ key, label: f.label, status: !r.ok ? 'FAIL' : r.warn.length ? 'WARN' : 'PASS', note: r.ok ? r.evidence : r.reason, warnings: r.ok ? r.warn : [] });
   }
-  const overlay = liveDir ? overlayChecks(dir, liveDir).map(r => ({ key: r.name, label: r.name, status: r.ok ? 'PASS' : 'FAIL', note: r.ok ? r.evidence : r.reason })) : [];
+  const overlay = liveDir ? overlayChecks(dir, liveDir).map(r => ({ key: r.name, label: r.name, status: r.ok ? 'PASS' : 'FAIL', note: r.ok ? r.evidence : r.reason, warnings: [] })) : [];
   const all = [...results, ...overlay];
-  return { county, tree: dir, passed: all.every(r => r.status !== 'FAIL'), failed: all.filter(r => r.status === 'FAIL').map(r => r.label), results, overlay, overlayRun: !!liveDir };
+  return { county, tree: dir, passed: all.every(r => r.status !== 'FAIL'), failed: all.filter(r => r.status === 'FAIL').map(r => r.label), warnings: all.flatMap(r => r.warnings.map(w => `${r.label}: ${w}`)), results, overlay, overlayRun: !!liveDir };
 }
