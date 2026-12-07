@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseCSV, readJSON, toCSV, normText, digits } from './lib.mjs';
+import { guardProposals, guardOutputPath } from './fence.mjs';
 const P = parseCSV;
 
 const files = process.argv.slice(2).filter(a => !a.startsWith('--'));
@@ -83,6 +84,7 @@ for (const r of sm) for (const id of bestListing(String(r.listing_ids).split(/\s
 for (let k = out.length - 1; k >= 0; k--) { const r = out[k]; if (r.action !== 'add') continue;
   if (out.some((x, j) => j !== k && x.listing_id === r.listing_id && x.action === 'add' && normText(x.proposed).length > normText(r.proposed).length && normText(x.proposed).includes(normText(r.proposed)))) out.splice(k, 1); }
 fs.mkdirSync('out', { recursive: true });
+guardProposals(out, 'enrichment_review'); for (const f of ['out/enrichment_review.csv', 'out/outside_candidates_review.csv', 'out/ledger_updates.csv']) guardOutputPath(f, files);
 fs.writeFileSync('out/enrichment_review.csv', toCSV(out, ['listing_id', 'county', 'title', 'field', 'action', 'current', 'proposed', 'quote', 'source_url', 'verified_on', 'tag', 'situation_id']));
 fs.writeFileSync('out/outside_candidates_review.csv', toCSV(outsideCandidates, [
   'county', 'situation_id', 'situation', 'state', 'org_id', 'org', 'quote', 'source_url', 'verified_on'

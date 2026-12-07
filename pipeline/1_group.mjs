@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseCSV, toCSV, domainOf, digits, slug, writeJSON, arg, normalizeListing } from './lib.mjs';
+import { guardDerivedWebsite } from './fence.mjs';
 
 const files = process.argv.slice(2).filter((a, i, arr) => !a.startsWith('--') && !(arr[i - 1] || '').startsWith('--'));
 const HIGH = +arg('high', 10);
@@ -137,7 +138,10 @@ const orgs = final.map(rs => {
     listing_ids: rs.map(r => r.id || r.__i + 1), listing_names: names, what: [...new Set(rs.map(r => String(r.what || '').slice(0, 140)).filter(Boolean))].slice(0, 4), categories: [...new Set(rs.map(r => r.category).filter(Boolean))]
   };
 });
+// fence (R-8): the derived website must be a copy of the master's. WARN mode until F-01 is fixed (then flip to 'enforce').
+const fenceHits = guardDerivedWebsite(orgs, new Map(rows.filter(r => r.id).map(r => [String(r.id), r.website])), { mode: 'warn' });
 writeJSON('data/orgs.json', orgs);
+if (fenceHits.length) fs.writeFileSync('out/fence_violations.csv', toCSV(fenceHits, ['org_id', 'name', 'county', 'derived_website', 'master_websites', 'problem']));
 fs.writeFileSync('out/review_queue.csv', toCSV(review, ['reason', 'listings', 'domains', 'names']));
 fs.writeFileSync('out/mega_domains.csv', toCSV([...megaLog.values()].map(m => ({ county: m.county, domain: m.domain, listings: m.listings, distinct_base_names: m.base_names.size, reason: m.reason })).sort((a, b) => b.listings - a.listings), ['county', 'domain', 'listings', 'distinct_base_names', 'reason']));
 fs.writeFileSync('out/merge_candidates.csv', toCSV(cand, ['county', 'domain', 'names']));
@@ -150,3 +154,4 @@ console.log(`\nshared phones auto-detected (never used as merge evidence): ${aut
 console.log(`mega/umbrella domains (merged by full title only): ${megaLog.size}  -> out/mega_domains.csv`);
 console.log(`human review queue: ${review.length}  -> out/review_queue.csv`);
 console.log(`same-site-different-name suggestions (NOT merged): ${cand.length}  -> out/merge_candidates.csv`);
+if (fenceHits.length) console.log(`FENCE WARNING: ${fenceHits.length} org(s) carry a website that is not a copy of the master's (R-8; see F-01) -> out/fence_violations.csv`);

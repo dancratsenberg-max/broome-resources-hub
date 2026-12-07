@@ -4,11 +4,13 @@
 // Prints the reconcile line: rows = MATCHED + NEW CANDIDATE + STILL OPEN.
 import fs from 'node:fs';
 import { parseCSV, toCSV, arg } from './lib.mjs';
+import { guardOutputPath } from './fence.mjs';
 
 const pos = process.argv.slice(2).filter(a => !a.startsWith('--') && a !== arg('out', ''));
 const [ledgerFile, updFile = 'out/ledger_updates.csv'] = pos;
 if (!ledgerFile) { console.error('usage: node 9_ledger.mjs ledger.csv [out/ledger_updates.csv] [--out out/ledger_new.csv]'); process.exit(1); }
 const outFile = arg('out', 'out/ledger_new.csv');
+guardOutputPath(outFile, [ledgerFile, updFile], { requireDir: false });   // writes a NEW file; never overwrites the input ledger
 const text = fs.readFileSync(ledgerFile, 'utf8');
 const cols = text.split(/\r?\n/)[0].split(',').map(c => c.trim());
 const rows = parseCSV(text);                      // parseCSV lower-cases headers; map back to the file's own header names on write

@@ -208,3 +208,14 @@ Inputs now in hand: three master CSVs, a 200-row sample of ledger v11, the rulin
 - R-7: should `8_queue` read the ledger's `desk_listings` / `desk_evidence` columns, or are they deliberately outside the engine?
 - R-8: R-5(2) says pipeline output never writes `id` or `website`/source on "any row." `orgs.json` carries an org-level `website` derived from listings. My reading: the rule covers master rows and review/proposal files, not the derived `orgs.json`. Confirm or correct.
 - R-9: the bundle. See the return.
+
+
+---
+
+## Addendum B — fence guard findings (2026-12-06, branch `claude/2026-12-06-fence-guard`)
+
+**F-01 re-sized (correction).** Addendum A said 256 orgs. That was Facebook/Instagram only. With the fence guard in warn mode on the real masters, `1_group` blanks `website` for **598** orgs (Broome 384, Jefferson 161, Tioga 53): facebook.com 201, yellowpages.com 69, instagram.com 42, linktr.ee 37, sites.google.com 31, m.facebook.com 10, and a tail. See Q-10 for the ruling needed.
+
+**F-25 (LOW, new): `9_ledger` drops a positional argument equal to the `--out` value** (the `pos` filter compares every argument to `arg('out')`), so `9_ledger.mjs ledger.csv --out ledger.csv` prints usage and runs nothing. Harmless; the fence guard separately refuses to overwrite an input ledger.
+
+**Also checked:** `9_ledger` still stamps `basis` as "pipeline v2.2" (R-4 wants "pipeline v2.2.5p"); R-4 relabel pending.
