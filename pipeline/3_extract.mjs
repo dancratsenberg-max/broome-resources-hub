@@ -8,7 +8,9 @@
 //   api:   ANTHROPIC_API_KEY=... node 3_extract.mjs --mode api --workers 4      (several orgs at once; skips orgs already answered)
 //   batch: writes out/batch_requests.jsonl, one request per org, for a bulk/batch submission instead of one call at a time
 import fs from 'node:fs';
-import { readJSON, arg, pool } from './lib.mjs';
+import { readJSON, arg, pool, usableReply } from './lib.mjs';
+// F-04: an org counts as answered only if its saved reply parses to a usable object; an invalid or cut-off reply is queued again
+const answered = o => { const f = `data/responses/${o.org_id}.json`; return fs.existsSync(f) && usableReply(fs.readFileSync(f, 'utf8')); };
 
 const mode = arg('mode', 'prompts'), topic = arg('topic', null), queueFile = arg('queue', null), workers = +arg('workers', 4);
 const tax = readJSON(arg('taxonomy', 'taxonomy.json')).tags;
@@ -73,7 +75,7 @@ const ready = orgs.filter(o => { const f = `data/pages/${o.org_id}.json`; return
 fs.mkdirSync('data/prompts', { recursive: true }); fs.mkdirSync('data/responses', { recursive: true }); fs.mkdirSync('out', { recursive: true });
 let n = 0, failed = 0;
 if (mode === 'api') {
-  const todo = ready.filter(o => !fs.existsSync(`data/responses/${o.org_id}.json`));
+  const todo = ready.filter(o => !answered(o));
   console.log(`${ready.length} orgs read OK, ${ready.length - todo.length} already answered, extracting ${todo.length} with ${workers} workers`);
   await pool(todo, workers, async o => {
     try { const out = await callAPI(buildPrompt(o, readJSON(`data/pages/${o.org_id}.json`))); fs.writeFileSync(`data/responses/${o.org_id}.json`, out); n++; console.log('extracted', o.name); }
@@ -81,7 +83,7 @@ if (mode === 'api') {
   });
   console.log(`${n} orgs extracted via API${failed ? `, ${failed} failed and will be retried on the next run` : ''}.`);
 } else if (mode === 'batch') {
-  const todo = ready.filter(o => !fs.existsSync(`data/responses/${o.org_id}.json`));
+  const todo = ready.filter(o => !answered(o));
   const index = {}; // short request id -> org_id (org ids can be long)
   const lines = todo.map((o, k) => { const id = 'req' + String(k).padStart(6, '0'); index[id] = o.org_id;
     return JSON.stringify({ custom_id: id, params: { model: process.env.MODEL || 'claude-sonnet-5-5', max_tokens: 3000, messages: [{ role: 'user', content: buildPrompt(o, readJSON(`data/pages/${o.org_id}.json`)) }] } }); });
