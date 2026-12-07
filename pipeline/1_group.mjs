@@ -11,10 +11,10 @@
 // Anything suspicious goes to out/review_queue.csv instead of merging silently.
 import fs from 'node:fs';
 import path from 'node:path';
-import { parseCSV, toCSV, domainOf, digits, slug, writeJSON, arg, normalizeListing, isSocialUrl, GENERIC } from './lib.mjs';
+import { parseCSV, toCSV, domainOf, digits, slug, writeJSON, arg, normalizeListing, isSocialUrl, GENERIC, positionals } from './lib.mjs';
 import { enforceDerivedWebsite } from './fence.mjs';
 
-const files = process.argv.slice(2).filter((a, i, arr) => !a.startsWith('--') && !(arr[i - 1] || '').startsWith('--'));
+const files = positionals(['high', 'mega']);   // F-19
 const HIGH = +arg('high', 10);
 // Institutional domains hold MANY unrelated programs; their listings are never merged by program-prefix.
 const INSTITUTIONAL = /\.(edu|gov|mil|us)$/;

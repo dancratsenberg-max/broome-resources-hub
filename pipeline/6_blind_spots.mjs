@@ -5,10 +5,10 @@
 //               Category column: hub_category|suggested_hub_category|suggested_category|category.
 //               Only fills listings whose own category is empty.
 import fs from 'node:fs';
-import { parseCSV, toCSV, readJSON, arg, normalizeListing } from './lib.mjs';
+import { parseCSV, toCSV, readJSON, arg, normalizeListing, positionals } from './lib.mjs';
 import path from 'node:path';
 
-const files = process.argv.slice(2).filter((a, i, arr) => !a.startsWith('--') && !(arr[i - 1] || '').startsWith('--'));
+const files = positionals(['top', 'sample', 'situations', 'category-terms', 'categories', 'plain']);   // F-19
 const TOP = +arg('top', 10), SAMPLE = +arg('sample', 0);
 const STOP = new Set(('a an and the of for to in on at with by or our your we you is are be as from this that it inc llc corp co ltd ' +
   'i me my mine can t s not no do does did need needs want how where what who get got find have has am im dont cant').split(' '));
@@ -125,7 +125,9 @@ if (sitFile) {
   const sheet = parseCSV(fs.readFileSync(sitFile, 'utf8')); const cols = Object.keys(sheet[0] || {});
   const tcol = ['title', 'situation', 'name', 'query'].find(c => cols.includes(c)), ccol = cols.find(c => /categor/.test(c));
   if (!tcol || !ccol) { console.error(`--situations needs a title column and a category column. Found: ${cols.join(', ')}`); process.exit(1); }
-  const terms = readJSON(arg('category-terms', 'category_terms.json'));
+  const termsFile = arg('category-terms', 'category_terms.json');
+  if (!fs.existsSync(termsFile)) { console.error(`${termsFile} not found. It is a canonical input that is not in the repo (CLAUDE.md section 4): stop and ask the desk; never invent one.`); process.exit(1); }   // F-19
+  const terms = readJSON(termsFile);
   const hayOf = id => (docs[id].r.name + ' ' + (docs[id].r.category || '') + ' ' + (docs[id].r.description || '')).toLowerCase();
   for (const row of sheet) {
     const cats = String(row[ccol]).split(';').map(x => x.trim()).filter(Boolean);
@@ -137,7 +139,7 @@ if (sitFile) {
 }
 
 fs.mkdirSync('out', { recursive: true });
-fs.writeFileSync('out/blind_spots.csv', toCSV(out, Object.keys(out[0])));
+fs.writeFileSync('out/blind_spots.csv', toCSV(out, out.length ? Object.keys(out[0]) : ['id', 'name', 'county', 'category', 'category_source', 'flags', 'probe_basis', 'title_only_hits', 'full_text_hits', 'found_by_description', 'found_by_category', 'found_by_city_category', 'status']));   // F-19: zero rows
 if (plain.length) fs.writeFileSync('out/plain_language.csv', toCSV(plain, Object.keys(plain[0])));
 const c = s => out.filter(o => o.status === s).length;
 console.log(`\n${N} listings (${withCat} have a category${catFile ? `, ${attached} attached from the situations sheet` : ''}), top-${TOP} per probe`);
