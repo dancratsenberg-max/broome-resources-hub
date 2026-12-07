@@ -10,7 +10,7 @@
 // Rules carried in code: never write "unknown"; an unpublished detail produces no row; one listing = one row per field.
 import fs from 'node:fs';
 import path from 'node:path';
-import { parseCSV, readJSON, toCSV, normText, digits } from './lib.mjs';
+import { parseCSV, readJSON, toCSV, normText, digits, dateNY } from './lib.mjs';
 import { guardProposals, guardOutputPath } from './fence.mjs';
 const P = parseCSV;
 
@@ -21,7 +21,7 @@ for (const f of files) for (const r of parseCSV(fs.readFileSync(f, 'utf8'))) M.s
 const vs = fs.existsSync('out/verified_services.json') ? readJSON('out/verified_services.json') : [];
 const vd = fs.existsSync('out/verified_details.json') ? readJSON('out/verified_details.json') : {};
 const sm = fs.existsSync('out/situation_matches.csv') ? P(fs.readFileSync('out/situation_matches.csv', 'utf8')) : [];
-const today = new Date().toISOString().slice(0, 10);
+const today = dateNY();   // R-2: America/New_York
 const out = []; const seen = new Set();
 const push = r => { const k = r.listing_id + '|' + r.field + '|' + normText(r.proposed); if (!seen.has(k)) { seen.add(k); out.push({ ...r, verified_on: r.verified_on || today }); } };
 const FIELD = { hours: 'hours', phone: 'phone', address: 'address', email: 'email', who: 'who' };
