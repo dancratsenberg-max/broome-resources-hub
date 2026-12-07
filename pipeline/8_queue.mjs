@@ -9,7 +9,7 @@
 // Writes: out/queue.json  { org_id: { county, name, website, listing_ids, situations:[{id,title,county}], terms:[...] } }
 //         out/queue_orgs.txt (one org_id per line, most situations first) and out/queue_summary.txt
 import fs from 'node:fs';
-import { parseCSV, readJSON, arg } from './lib.mjs';
+import { parseCSV, readJSON, arg, idRegex, strayIds } from './lib.mjs';
 
 const ledgerFile = process.argv.slice(2).find(a => !a.startsWith('--') && /\.csv$/i.test(a));
 if (!ledgerFile) { console.error('usage: node 8_queue.mjs ledger.csv [--engine pass1.json] [--top 5]'); process.exit(1); }
@@ -119,12 +119,13 @@ if (DICT) {
 // R-7: the ledger's desk columns govern where present; the worker columns (listings, evidence) fill only where the desk column is empty.
 const deskOr = (r, desk, worker) => String(r[desk] || '').trim() ? r[desk] : (r[worker] || '');
 const listingsOf = r => deskOr(r, 'desk_listings', 'listings'), evidenceOf = r => deskOr(r, 'desk_evidence', 'evidence');
-const confirmedIds = new Set(); parseCSV(fs.readFileSync(ledgerFile, 'utf8')).filter(r => r.state === 'MATCHED').forEach(r => (listingsOf(r).match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []).forEach(x => confirmedIds.add(x)));
+const confirmedIds = new Set(); parseCSV(fs.readFileSync(ledgerFile, 'utf8')).filter(r => r.state === 'MATCHED').forEach(r => (listingsOf(r).match(idRegex()) || []).forEach(x => confirmedIds.add(x)));
 const rows = parseCSV(fs.readFileSync(ledgerFile, 'utf8')).filter(r => states.has(String(r.state).toUpperCase()) && (!countyF || r.county === countyF));
-const Q = {}; let noCand = 0, pairs = 0, trimmed = 0; const cand = new Map(); // org_id -> [{prio, sit}]
+const stray = new Set(); const Q = {}; let noCand = 0, pairs = 0, trimmed = 0; const cand = new Map(); // org_id -> [{prio, sit}]
 for (const r of rows) {
-  const crew = new Set(listingsOf(r).match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []);
-  const ev = new Set(evidenceOf(r).match(/\b(?:P|JE|TI)-[A-Z0-9]+\b/g) || []);
+  strayIds(listingsOf(r) + ' ' + evidenceOf(r)).forEach(x => stray.add(x));   // F-21: an id with an unknown prefix is reported, never dropped silently
+  const crew = new Set(listingsOf(r).match(idRegex()) || []);
+  const ev = new Set(evidenceOf(r).match(idRegex()) || []);
   const e = engine.get(r.county + '|' + r.id);
   const eng = new Map((e?.top || []).slice(0, top).map((t, k) => [t.id, (top - k) * 2 + t.score / 2 + String(t.hits || '').split(';').filter(Boolean).length * 3]));
   const dc = dictCands(r.situation || '', r.county);
@@ -160,6 +161,7 @@ fs.mkdirSync('out', { recursive: true });
 fs.writeFileSync('out/queue.json', JSON.stringify(Object.fromEntries(order), null, 1));
 fs.writeFileSync('out/queue_orgs.txt', order.map(([k]) => k).join('\n') + '\n');
 const withSite = order.filter(([, q]) => q.website).length;
+if (stray.size) console.warn(`WARNING (F-21): ${stray.size} ledger id(s) have a prefix the pipeline does not know (${[...stray].slice(0, 5).join(', ')}${stray.size > 5 ? ', ...' : ''}). They were NOT used. Prefixes live in lib.mjs ID_PREFIX_COUNTY; a new one needs a desk order.`);
 const msg = `${rows.length} open situation rows read; ${rows.length - noCand} have candidate listings, ${noCand} have none (outside hunt).
 ${order.length} organizations queued (${withSite} with a website, ${order.length - withSite} without -> person or phone), ${pairs} org-situation pairs to check (${trimmed} weaker pairs trimmed by --max-per-org ${maxPer}).`;
 const dmsg = DICT ? `\nDictionary: needs spotted in ${dictStats.spotted} situation rows; ${dictStats.newCand} listing candidates added that the engine/crew did not have; ${dictStats.rescued} situations now have a candidate ONLY because of the dictionary; ${dictStats.crisis} crisis-worded rows left unexpanded. Names with no master match: out/dict_names_not_in_masters.txt` : '';

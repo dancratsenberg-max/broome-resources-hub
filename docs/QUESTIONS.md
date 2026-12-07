@@ -42,5 +42,7 @@ Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `
 
 **Q-18 (Dec 7) F-11 politeness.** Honoring path-level `Disallow` rules, `Crawl-delay`, and checking robots BEFORE the homepage fetch changes what real runs do. It touches `2_fetch` only and is blocked by the real-fetch HOLD anyway. *Assumed:* I build it with localhost tests only, ships behind your grading.
 
+**Q-19 (Dec 7) What are the `GF-###` ids in the ledger?** The F-21 warning found 8 ids with an unknown prefix in the real `ledger_sample_v11.csv` (GF-168, GF-373, GF-552, GF-660, GF-661, ...). They match no master listing id (no `GF-` id exists in any of the three masters) and were being silently ignored by `8_queue` before. I did NOT add a prefix or map them to a county. Are they another source's ids (a worker's pile)? Should they be ignored, or routed somewhere? *Assumed:* ignored with a warning until ruled.
+
 ## Answered
 See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).
