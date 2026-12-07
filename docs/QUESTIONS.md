@@ -26,5 +26,7 @@ Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `
 
 **Q-11 (Dec 6) `9_ledger` dropped-argument quirk.** `9_ledger` filters out any positional argument equal to the `--out` value, so `node 9_ledger.mjs ledger.csv --out ledger.csv` prints the usage message instead of running. Harmless, and the new fence guard still blocks `./ledger.csv`. Fix it in the F-18 batch? *Assumed:* yes, later, low priority.
 
+**Q-12 (Dec 6) Flip `1_group` fence to enforce?** R-1 is done (`social_url`, 256 social-only orgs now `needs_person`). The R-8 check still flags **598** orgs because `website` stays blank for generic domains, so enforce mode would stop `1_group` on the real masters. Flipping needs a ruling on Q-5 and Q-10. *Assumed:* stays in warn mode.
+
 ## Answered
 See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).
