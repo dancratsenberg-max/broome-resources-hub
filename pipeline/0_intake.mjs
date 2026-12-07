@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { parseCSV, toCSV, readJSON, normText, HOLD, domainOf, digits } from './lib.mjs';
 
@@ -19,7 +20,7 @@ const argv = process.argv.slice(2);
 const grab = flag => { const i = argv.indexOf(flag); if (i < 0) return []; const out = []; for (let k = i + 1; k < argv.length && !argv[k].startsWith('--'); k++) out.push(argv[k]); return out; };
 const masters = grab('--masters'), piles = grab('--piles');
 if (!masters.length || !piles.length) { console.error('usage: node 0_intake.mjs --masters m1.csv m2.csv m3.csv --piles p1.csv [p2.csv ...]'); process.exit(1); }
-const HERE = path.dirname(new URL(import.meta.url).pathname);
+const HERE = path.dirname(fileURLToPath(import.meta.url));   // F-09: a path with a space or non-ASCII character (or Windows) is not URL-encoded
 const AREA = new Set(['Broome', 'Tioga', 'Jefferson']);
 const STOPW = new Set('the inc llc corp corporation co company of and ny new york county a an at in for dba pllc pc ltd'.split(' '));
 const toks = s => new Set(normText(s).replace(/&/g, ' and ').split(/[^a-z0-9]+/).filter(w => w && !STOPW.has(w)));
@@ -42,13 +43,16 @@ for (const f of piles) {
   const name = path.basename(f, '.csv');
   parseCSV(fs.readFileSync(f, 'utf8')).forEach((r, k) => {
     const id = r.id || r.rec || `${name}-${k + 2}`;
-    pileRows.push({ ...r, __id: 'PILE:' + id, __rec: id, __pile: r.pile || name, county: (r.county || '').trim() });
+    pileRows.push({ ...r, __id: `PILE:${name}:${id}`, __rec: id, __pile: r.pile || name, county: (r.county || '').trim() });
   });
 }
 // 2) run the pipeline's own grouper on masters + pile rows together, in a scratch folder (nothing here touches data/orgs.json)
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'intake-'));
-for (const f of ['lib.mjs', '1_group.mjs']) fs.copyFileSync(path.join(HERE, f), path.join(tmp, f));
+// every file 1_group imports must be copied (1_group.mjs imports fence.mjs since the fence guard: forgetting it broke this step)
+for (const f of ['lib.mjs', 'fence.mjs', '1_group.mjs']) fs.copyFileSync(path.join(HERE, f), path.join(tmp, f));
+if (fs.existsSync('shared_phones.txt')) fs.copyFileSync('shared_phones.txt', path.join(tmp, 'shared_phones.txt'));   // F-10(a): same switchboard stoplist as the real run
 fs.mkdirSync(path.join(tmp, 'data'), { recursive: true });
+for (const f of masters) { const first = parseCSV(fs.readFileSync(f, 'utf8'))[0]; if (first && !('id' in first)) { console.error(`${f} has no id column: every listing would look new. Stop and ask the desk (F-10b).`); process.exit(1); } }
 const masterIds = new Map(); const near = new Map(); // second look: same county + same website/phone/street, AND a matching title
 for (const f of masters) {
   const stem = path.basename(f).toLowerCase().replace(/\.csv$/, '');
