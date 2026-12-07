@@ -86,8 +86,13 @@ for (const o of orgs) {
       : normText(x.quote).includes(normText(x.value));
     if (!inQuote) { rejected.push({ org_id: o.org_id, detail: f, value: x.value, reason: 'value_not_in_its_quote', hold: HOLD.UNSUPPORTED }); continue; }
     // field guards: a fax number is not the phone; a PO box is not a street address
-    const nq = normText(x.quote), at = nq.indexOf(normText(x.value).slice(0, 12));
-    const before = at > -1 ? nq.slice(Math.max(0, at - 25), at) : '';
+    // F-02: for a phone, locate the number inside the quote BY ITS DIGITS (so 607-555-0199 and (607) 555-0199 are the same number), then look at the words just before it
+    let nq = normText(x.quote), at = nq.indexOf(normText(x.value).slice(0, 12)), before;
+    if (f === 'phone') {
+      const want = digitsIn(x.value).slice(-10), q = String(x.quote);
+      const hit = [...q.matchAll(PHONE_RX)].find(m => m[1] + m[2] + m[3] === want);
+      before = hit ? normText(q.slice(Math.max(0, hit.index - 25), hit.index)) : '';
+    } else before = at > -1 ? nq.slice(Math.max(0, at - 25), at) : '';
     if (f === 'phone' && /fax|facsimile/.test(before)) { rejected.push({ org_id: o.org_id, detail: f, value: x.value, reason: 'fax_number_not_phone', hold: HOLD.UNSUPPORTED }); continue; }
     if (f === 'address' && /\bp\.?\s?o\.?\s?box\b/.test(normText(x.value))) { rejected.push({ org_id: o.org_id, detail: f, value: x.value, reason: 'po_box_is_mailing_only', hold: HOLD.UNSUPPORTED }); continue; }
     d[f] = { value: x.value, quote: x.quote, source_url: x.url, verified_on: today };
