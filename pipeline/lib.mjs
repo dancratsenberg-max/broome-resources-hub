@@ -108,3 +108,6 @@ export function parseReply(t) {
 export function usableReply(text) {
   try { const r = parseReply(text); return !!r && typeof r === 'object' && !Array.isArray(r); } catch { return false; }
 }
+
+// R-2: record dates (verified_on) are America/New_York calendar days, not UTC. 03:30Z on Dec 7 is still Dec 6 in New York.
+export const dateNY = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);

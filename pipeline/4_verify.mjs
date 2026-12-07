@@ -12,12 +12,12 @@
 //                                canonical v2.2.5p adds: a situation "yes" for an org with no listing ids is rejected here
 //                                with reason "blank listing IDs" (org, situation, quote and url preserved) — never a blank MATCHED row
 import fs from 'node:fs';
-import { readJSON, writeJSON, normText, toCSV, HOLD, arg, parseReply } from './lib.mjs';
+import { readJSON, writeJSON, normText, toCSV, HOLD, arg, parseReply, dateNY } from './lib.mjs';
 
 const tax = readJSON(arg('taxonomy', 'taxonomy.json')).tags;
 const orgs = readJSON('data/orgs.json');
 const queue = fs.existsSync(arg('queue', 'out/queue.json')) ? readJSON(arg('queue', 'out/queue.json')) : {};
-const today = new Date().toISOString().slice(0, 10);
+const today = dateNY();   // R-2: America/New_York
 const verified = [], rejected = [], sits = [], details = {}, holds = [], flags = [];
 const DETAIL_FIELDS = ['hours', 'phone', 'address', 'email', 'who', 'how_to_get'];
 const digitsIn = s => String(s || '').replace(/\D/g, '');
