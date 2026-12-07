@@ -48,12 +48,12 @@ describe('3_extract: batch mode', () => {
     run('3_extract.mjs', ['--mode', 'batch'], dir);
     assert.deepEqual(batchIds(dir), ['X1', 'X2']);
   });
-  test('F-04: an org whose saved reply is invalid JSON is queued again', { todo: 'F-04: any existing response file is treated as answered, valid or not, so a bad reply is never retried' }, () => {
+  test('F-04: an org whose saved reply is invalid JSON is queued again', () => {
     const dir = setup({ responses: { X1: 'Sorry, I cannot help with that.', X2: GOOD } });
     run('3_extract.mjs', ['--mode', 'batch'], dir);
     assert.deepEqual(batchIds(dir), ['X1', 'X3'], 'X1 (bad reply) and X3 (none) are queued; X2 (valid) is not');
   });
-  test('F-04: an org whose saved reply was cut off mid-JSON is queued again', { todo: 'F-04: truncated replies (max_tokens) are never retried' }, () => {
+  test('F-04: an org whose saved reply was cut off mid-JSON is queued again', () => {
     const dir = setup({ responses: { X1: '{"org_id":"X1","services":[{"tag":"food_pantry","na', X2: GOOD } });
     run('3_extract.mjs', ['--mode', 'batch'], dir);
     assert.deepEqual(batchIds(dir), ['X1', 'X3']);

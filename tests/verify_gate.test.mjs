@@ -125,7 +125,7 @@ describe('4_verify: details', () => {
     assert.ok(r.rejected.some(x => x.reason === 'fax_number_not_phone'));
     assert.equal(r.details && r.details.A1, undefined);
   });
-  test('F-02: a fax number is rejected even when the value is formatted differently from the quote', { todo: 'F-02: guard looks for the value text inside the quote, so 607-555-0199 vs (607) 555-0199 slips through' }, () => {
+  test('F-02: a fax number is rejected even when the value is formatted differently from the quote', () => {
     const p = 'Fax 607-555-0199 for referrals';
     const r = runVerify([{ org: org('F2'), page: okPage(URL1, p), reply: det('phone', '(607) 555-0199', p) }]);
     assert.ok(r.rejected.some(x => x.reason === 'fax_number_not_phone'), 'fax must not be confirmed as the phone');
@@ -145,14 +145,14 @@ describe('4_verify: own-source conflicts', () => {
 });
 
 describe('4_verify: robustness', () => {
-  test('F-03: a reply that parses to null must not abort the whole run', { todo: 'F-03: resp.services on null throws a TypeError at 4_verify line 60 and no outputs are written' }, () => {
+  test('F-03: a reply that parses to null must not abort the whole run', () => {
     const r = runVerify([
       { org: org('E1'), page: okPage(URL1, PAGE), reply: 'null' },
       { org: org('E2'), page: okPage(URL1, PAGE), reply: { services: [svc('We run a Food Pantry every Tuesday')] } }]);
     assert.equal(r.res.status, 0, r.res.stderr.split('\n').slice(0, 3).join(' | '));
     assert.equal(r.services && r.services.length, 1, 'the good org still files');
   });
-  test('F-03: a reply whose fields are the wrong type must not abort the whole run', { todo: 'F-03: a non-array services field is not iterable and throws' }, () => {
+  test('F-03: a reply whose fields are the wrong type must not abort the whole run', () => {
     const r = runVerify([
       { org: org('E3'), page: okPage(URL1, PAGE), reply: { services: 5 } },
       { org: org('E4'), page: okPage(URL1, PAGE), reply: { services: [svc('We run a Food Pantry every Tuesday')] } }]);
