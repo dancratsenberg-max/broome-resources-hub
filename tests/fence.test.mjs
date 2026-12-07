@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { mkWork, put, get, exists, run, parseCsv, PIPELINE } from './helpers.mjs';
-import { guardProposals, guardOutputPath, derivedWebsiteViolations, guardDerivedWebsite, FenceError } from '../pipeline/fence.mjs';
+import { guardProposals, guardOutputPath, derivedWebsiteViolations, guardDerivedWebsite, enforceDerivedWebsite, FenceError } from '../pipeline/fence.mjs';
 
 describe('fence: proposals never write a protected master field', () => {
   test('hours, phone, address, email, who, what are proposable', () => {
@@ -53,12 +53,21 @@ describe('fence: a derived website is a read-only copy of the master (R-8)', () 
 
 describe('fence: wired into the scripts', () => {
   const HEAD = 'id,title,what,who,address,phone,hours,website,email\n';
-  test('1_group (warn mode) reports a blanked website for a Facebook-only org and still exits 0', () => {
+  test('1_group: a Facebook-only org keeps the master website (a copy), no violation, nothing blanked', () => {
     const dir = mkWork('brh-fence-'); put(dir, 'data/.keep', '');
     put(dir, 'broome_master.csv', HEAD + 'P-1,Sunrise Pantry,x,,,,,https://www.facebook.com/sunrise,\nP-2,Plain Garage,x,,,,,https://garage.invalid,\n');
     const r = run('1_group.mjs', ['broome_master.csv'], dir);
-    assert.equal(r.status, 0); assert.match(r.stdout, /FENCE WARNING: 1 org/);
-    const v = parseCsv(get(dir, 'out/fence_violations.csv')); assert.equal(v.length, 1); assert.equal(v[0].master_websites, 'facebook.com/sunrise');
+    assert.equal(r.status, 0); assert.doesNotMatch(r.stdout, /FENCE/); assert.ok(!exists(dir, 'out/fence_violations.csv'));
+    const o = JSON.parse(get(dir, 'data/orgs.json')).find(x => /sunrise/i.test(x.name));
+    assert.equal(o.website, 'https://www.facebook.com/sunrise'); assert.equal(o.social_url, 'https://www.facebook.com/sunrise');
+  });
+  test('enforce: a tampered derived website is restored from the master, routed to review, and no org is dropped', () => {
+    const orgs = [{ org_id: 'a', name: 'A', listing_ids: ['P-1'], website: '' }, { org_id: 'b', name: 'B', listing_ids: ['P-2'], website: 'https://evil.invalid' }];
+    const m = new Map([['P-1', 'http://www.yellowpages.com/acme'], ['P-2', 'https://b.invalid']]);
+    const hits = enforceDerivedWebsite(orgs, m);
+    assert.equal(orgs.length, 2); assert.equal(hits.length, 2); assert.ok(hits.every(h => h.action === 'restored the master website'));
+    assert.equal(orgs[0].website, 'http://www.yellowpages.com/acme'); assert.equal(orgs[1].website, 'https://b.invalid');
+    assert.deepEqual(derivedWebsiteViolations(orgs, m), []);
   });
   test('1_group on clean data prints no warning and writes no violations file', () => {
     const dir = mkWork('brh-fence-'); put(dir, 'data/.keep', '');

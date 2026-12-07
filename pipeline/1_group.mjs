@@ -11,15 +11,11 @@
 // Anything suspicious goes to out/review_queue.csv instead of merging silently.
 import fs from 'node:fs';
 import path from 'node:path';
-import { parseCSV, toCSV, domainOf, digits, slug, writeJSON, arg, normalizeListing, isSocialUrl } from './lib.mjs';
-import { guardDerivedWebsite } from './fence.mjs';
+import { parseCSV, toCSV, domainOf, digits, slug, writeJSON, arg, normalizeListing, isSocialUrl, GENERIC } from './lib.mjs';
+import { enforceDerivedWebsite } from './fence.mjs';
 
 const files = process.argv.slice(2).filter((a, i, arr) => !a.startsWith('--') && !(arr[i - 1] || '').startsWith('--'));
 const HIGH = +arg('high', 10);
-const GENERIC = ['facebook.com', 'instagram.com', 'linkedin.com', 'twitter.com', 'x.com', 'yelp.com', 'google.com', 'goo.gl', 'bit.ly',
-  '211.org', 'findhelp.org', 'unitedway.org', 'linktr.ee', 'eventbrite.com', 'wixsite.com', 'weebly.com', 'sites.google.com',
-  'yellowpages.com', 'mapquest.com', 'bbb.org', 'manta.com', 'tripadvisor.com', 'nextdoor.com', 'youtube.com', 'amazon.com', 'etsy.com',
-  'ebay.com', 'patch.com', 'chamberofcommerce.com', 'opentable.com', 'doordash.com', 'grubhub.com', 'zillow.com', 'indeed.com', 'glassdoor.com'];
 // Institutional domains hold MANY unrelated programs; their listings are never merged by program-prefix.
 const INSTITUTIONAL = /\.(edu|gov|mil|us)$/;
 const MEGA = +arg('mega', 6); // a base name with >= this many distinct full titles on one domain is treated as an umbrella, not one org
@@ -131,7 +127,8 @@ const orgs = final.map(rs => {
   const name = names.slice().sort((a, b) => a.length - b.length)[0];
   const county = rs[0].county;
   let id = slug(name + '-' + county); const n = (used.get(id) || 0) + 1; used.set(id, n); if (n > 1) id += '-' + n;
-  const site = rs.find(r => r.__dom)?.website || '';
+  // R-8 / desk ruling Dec 7: `website` is ALWAYS a copy of the master's. An own-domain site is preferred; otherwise the first website the master has (a generic host is classified later by 2_fetch, not blanked here).
+  const site = rs.find(r => r.__dom)?.website || rs.map(r => String(r.website || '').trim()).find(Boolean) || '';
   // R-1 / F-01: carry the org's own Facebook/Instagram page in an ADDITIVE field, so a social-only org reads as needs_person, not no_site. `website` is unchanged.
   const social = rs.map(r => String(r.website || '').trim()).find(w => w && isSocialUrl(/^https?:/i.test(w) ? w : 'https://' + w)) || '';
   return {
@@ -141,10 +138,10 @@ const orgs = final.map(rs => {
     listing_ids: rs.map(r => r.id || r.__i + 1), listing_names: names, what: [...new Set(rs.map(r => String(r.what || '').slice(0, 140)).filter(Boolean))].slice(0, 4), categories: [...new Set(rs.map(r => r.category).filter(Boolean))]
   };
 });
-// fence (R-8): the derived website must be a copy of the master's. WARN mode until F-01 is fixed (then flip to 'enforce').
-const fenceHits = guardDerivedWebsite(orgs, new Map(rows.filter(r => r.id).map(r => [String(r.id), r.website])), { mode: 'warn' });
+// fence (R-8, ENFORCED Dec 7): the derived website must be a copy of the master's; a violation is repaired and routed to out/fence_violations.csv (review queue).
+const fenceHits = enforceDerivedWebsite(orgs, new Map(rows.filter(r => r.id).map(r => [String(r.id), r.website])));
 writeJSON('data/orgs.json', orgs);
-if (fenceHits.length) fs.writeFileSync('out/fence_violations.csv', toCSV(fenceHits, ['org_id', 'name', 'county', 'derived_website', 'master_websites', 'problem']));
+if (fenceHits.length) fs.writeFileSync('out/fence_violations.csv', toCSV(fenceHits, ['org_id', 'name', 'county', 'derived_website', 'master_websites', 'problem', 'action']));
 fs.writeFileSync('out/review_queue.csv', toCSV(review, ['reason', 'listings', 'domains', 'names']));
 fs.writeFileSync('out/mega_domains.csv', toCSV([...megaLog.values()].map(m => ({ county: m.county, domain: m.domain, listings: m.listings, distinct_base_names: m.base_names.size, reason: m.reason })).sort((a, b) => b.listings - a.listings), ['county', 'domain', 'listings', 'distinct_base_names', 'reason']));
 fs.writeFileSync('out/merge_candidates.csv', toCSV(cand, ['county', 'domain', 'names']));
@@ -157,4 +154,4 @@ console.log(`\nshared phones auto-detected (never used as merge evidence): ${aut
 console.log(`mega/umbrella domains (merged by full title only): ${megaLog.size}  -> out/mega_domains.csv`);
 console.log(`human review queue: ${review.length}  -> out/review_queue.csv`);
 console.log(`same-site-different-name suggestions (NOT merged): ${cand.length}  -> out/merge_candidates.csv`);
-if (fenceHits.length) console.log(`FENCE WARNING: ${fenceHits.length} org(s) carry a website that is not a copy of the master's (R-8; see F-01) -> out/fence_violations.csv`);
+if (fenceHits.length) console.log(`FENCE: ${fenceHits.length} org(s) carried a website that was not a copy of the master's (R-8); restored and routed to out/fence_violations.csv for review`);

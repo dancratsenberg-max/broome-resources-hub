@@ -89,7 +89,7 @@ Inputs that are NOT in the repo: the three master CSVs, the Section 59 ledger CS
 
 ## 5c. The fence guard (`pipeline/fence.mjs`)
 
-Scripts call it before they write: proposal files never carry a protected field (`id`, `website`, `source`); outputs stay under `data/` or `out/`; no output overwrites an input; a derived `website` in `orgs.json` must be a copy of the master's (R-8). `1_group` runs that last check in **warn** mode until F-01 is fixed, then it flips to `enforce`. Do not weaken or bypass it; if it blocks you, report why.
+Scripts call it before they write: proposal files never carry a protected field (`id`, `website`, `source`); outputs stay under `data/` or `out/`; no output overwrites an input; a derived `website` in `orgs.json` must be a copy of the master's (R-8). `1_group` ENFORCES that check (desk ruling Dec 7): a violation is repaired to the master's value and routed to `out/fence_violations.csv`; no record is dropped. Do not weaken or bypass it; if it blocks you, report why.
 
 ## 6. How you test
 

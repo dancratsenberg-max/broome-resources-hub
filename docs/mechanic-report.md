@@ -219,3 +219,8 @@ Inputs now in hand: three master CSVs, a 200-row sample of ledger v11, the rulin
 **F-25 (LOW, new): `9_ledger` drops a positional argument equal to the `--out` value** (the `pos` filter compares every argument to `arg('out')`), so `9_ledger.mjs ledger.csv --out ledger.csv` prints usage and runs nothing. Harmless; the fence guard separately refuses to overwrite an input ledger.
 
 **Also checked:** `9_ledger` still stamps `basis` as "pipeline v2.2" (R-4 wants "pipeline v2.2.5p"); R-4 relabel pending.
+
+
+## Addendum C: rulings round 2 implemented (2026-12-07, branch `claude/2026-12-07-fence-enforce`)
+
+Real masters now: 36,316 listings -> 33,838 orgs, every id once, **0 fence violations**. `website` is an exact master copy for every org. Host classes of the 33,838: own 19,467 · no website 13,774 · social 256 · org-controlled generic 188 · directory 121 · other generic 32. `2_fetch` now sends directory-only orgs to `no_site` (phone-fallback, never an own source), unknown generics and social pages to `needs_person`, and reads org-controlled generic pages only when they show the org's name or a record phone (otherwise `needs_person`). F-01 is closed by this plus R-1.

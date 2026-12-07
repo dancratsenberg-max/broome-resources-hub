@@ -111,3 +111,20 @@ export function usableReply(text) {
 
 // R-2: record dates (verified_on) are America/New_York calendar days, not UTC. 03:30Z on Dec 7 is still Dec 6 in New York.
 export const dateNY = (d = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+
+// ---- source classes (desk ruling Dec 7, Q-10: CONTROL decides, not the host) ---------------------------------------
+export const GENERIC = ['facebook.com', 'instagram.com', 'linkedin.com', 'twitter.com', 'x.com', 'yelp.com', 'google.com', 'goo.gl', 'bit.ly',
+  '211.org', 'findhelp.org', 'unitedway.org', 'linktr.ee', 'eventbrite.com', 'wixsite.com', 'weebly.com', 'sites.google.com',
+  'yellowpages.com', 'mapquest.com', 'bbb.org', 'manta.com', 'tripadvisor.com', 'nextdoor.com', 'youtube.com', 'amazon.com', 'etsy.com',
+  'ebay.com', 'patch.com', 'chamberofcommerce.com', 'opentable.com', 'doordash.com', 'grubhub.com', 'zillow.com', 'indeed.com', 'glassdoor.com'];
+// Directory entries the org did not publish: phone-fallback tier only. They can corroborate a published phone; they NEVER verify a listing.
+export const DIRECTORY = /(^|\.)(yellowpages\.com|yelp\.com|bbb\.org|manta\.com|mapquest\.com|chamberofcommerce\.com|tripadvisor\.com|211\.org|findhelp\.org|nextdoor\.com|opentable\.com|doordash\.com|grubhub\.com|zillow\.com|indeed\.com|glassdoor\.com|patch\.com)$/i;
+// Pages an org itself controls on a generic host: they count as its own source ONLY when identifiably its own (name or phone on the page).
+export const ORG_GENERIC = /(^|\.)(linktr\.ee|sites\.google\.com|wixsite\.com|weebly\.com|linkedin\.com|twitter\.com|x\.com|youtube\.com|eventbrite\.com)$/i;
+const isGenericHost = d => !!d && GENERIC.some(g => d === g || d.endsWith('.' + g));
+// 'social' | 'directory' | 'org_generic' | 'other_generic' | 'own' | ''
+export function hostClass(u) {
+  const d = domainOf(u); if (!d) return '';
+  if (SOCIAL.test(d)) return 'social'; if (DIRECTORY.test(d)) return 'directory'; if (ORG_GENERIC.test(d)) return 'org_generic';
+  return isGenericHost(d) ? 'other_generic' : 'own';
+}

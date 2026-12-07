@@ -23,3 +23,12 @@ Source: the desk (Deeds), on Dan's word. Worker material is PROPOSED until grade
 
 ## Record counts (grade against these, never against old notes)
 Masters: 36,316 = Broome 23,053 + Tioga 3,758 + Jefferson 9,505 (crew rulebook, Dec 6). `1_group` on the real masters gives 33,838 orgs (21,119 + 3,595 + 9,124).
+
+
+## Second round (Dec 7, from Deeds; `vinny-rulings-2-dec7.md` in Pen Pals)
+- **Q-10 (generic domains): control decides, not the host.** An org-controlled page on a generic host (linktr.ee, sites.google.com/view/<org>, the org's own Facebook page) is the org's OWN source when identifiably its own: its name, its phone/address matching the record, or linked from the org's other channels. A directory entry the org did not publish (yellowpages, Yelp, BBB, chamber listings) is NOT an own source: phone-fallback tier only. It can corroborate a published phone; it cannot verify a listing.
+- **Q-5 / Q-12: ENFORCE the `1_group` fence.** Enforce means route the violation to the review queue, never silently drop a record. If the QUESTIONS.md text is narrower, that text governs and the desk corrects at grading.
+- **Q-1 / Q-2 / Q-14: confirmed.** The protected set is fenced by PATTERN across the whole bundle, not by file list: the ID shapes (P-, TI-, JE-), the id/website field names, the Quick Exit and crisis strings (988 / 911 / 741741), and brh_mylist / BRHMyList. The 1,029-file baseline is the foundation.
+- **8_queue jump: HOLD.** No real `2_fetch` until the desk checks the 244 -> 1,432 jump with Vinny. Likely R-7 expansion (desk_listings carries several listings per situation row); likely is not verified.
+- **BRH_MASTERS_DIR:** desk-side, in the master-build folder (Broome/Tioga/Jefferson VERIFIED MASTER.csv). Real-count preflight runs desk-side.
+- **Next work approved:** F-05..F-22 remainder in severity order.
