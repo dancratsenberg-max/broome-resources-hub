@@ -23,7 +23,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { readJSON, stripHtml, arg, pool, isSocialUrl, readIdList, normText } from './lib.mjs';
+import { readJSON, stripHtml, arg, pool, isSocialUrl, readIdList, normText, hostClass } from './lib.mjs';
 
 const run = promisify(execFile);
 const UA = 'BroomeResourcesHub coverage-check v2.2.5p (+https://broome.resourcehubs.org)';   // R-4
@@ -140,6 +140,12 @@ async function crawl(o, terms, prev) {
   const rec = { org_id: o.org_id, website: o.website, fetched_at: new Date().toISOString(), status: '', pages: [], unread_pdfs: [], notes: [] };
   if (!o.website && o.social_url) { rec.status = 'needs_person'; rec.notes.push('social_page_only: the org\'s own Facebook/Instagram counts as its source; a person reads it'); rec.social_url = o.social_url; return rec; }
   if (!o.website) { rec.status = 'no_site'; return rec; }
+  // desk ruling Dec 7 (Q-10): CONTROL decides, not the host.
+  const hc = hostClass(o.website);
+  if (hc === 'directory') {   // a directory entry the org did not publish: phone-fallback tier only, never an own source
+    if (o.social_url) { rec.status = 'needs_person'; rec.notes.push('directory_only_site; the org\'s own social page is read by a person'); rec.social_url = o.social_url; return rec; }
+    rec.status = 'no_site'; rec.notes.push('directory_only: phone-fallback tier. It can corroborate a published phone; it never verifies a listing'); return rec; }
+  if (hc === 'other_generic') { rec.status = 'needs_person'; rec.notes.push('generic_host: a person decides whether this page is the org\'s own'); return rec; }
   if (isSocialUrl(o.website)) { rec.status = 'needs_person'; rec.notes.push('social_page_only: the org\'s own Facebook/Instagram counts as its source; a person reads it'); return rec; }
   // quick re-check: one conditional request on the homepage
   if (prev && prev.status === 'ok' && (prev.etag || prev.last_modified)) {
@@ -182,6 +188,13 @@ async function crawl(o, terms, prev) {
   for (const [u] of [...pdfs.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3)) {
     const t = await pdfText(u);
     if (t.text.length > 100) rec.pages.push({ url: u, status: 200, text: t.text, kind: 'pdf' }); else rec.unread_pdfs.push({ url: u, why: t.why || 'no_text' });
+  }
+  if (hc === 'org_generic') {   // an org-controlled page on a generic host counts only when identifiably the org's (its name, or a phone from the record, is on the page)
+    const all = normText(rec.pages.map(p => p.text).join(' ')), digitsAll = all.replace(/\D/g, '');
+    const named = [o.name, ...(o.listing_names || [])].filter(Boolean).some(n => all.includes(normText(n)));
+    const phoned = (o.phones || []).some(ph => String(ph).replace(/\D/g, '').length >= 10 && digitsAll.includes(String(ph).replace(/\D/g, '').slice(-10)));
+    if (!named && !phoned) { rec.status = 'needs_person'; rec.notes.push('generic_host_not_identified: the page shows neither the org\'s name nor a phone from its record'); return rec; }
+    rec.notes.push('generic_host_identified');
   }
   const chars = rec.pages.reduce((n, p) => n + p.text.length, 0);
   if (chars < minChars) {

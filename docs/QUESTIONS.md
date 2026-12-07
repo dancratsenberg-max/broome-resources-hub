@@ -32,5 +32,11 @@ Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `
 
 **Q-14 (Dec 6) Bundle protected-set inventory (adds to Q-1/Q-2).** Pattern scan of the Dec 6 bundle (read-only): "Quick Exit" appears in **1,007** files (the listing pages carry it too), 988 in 37, 911 in 28, 741741 in 5, `brh_mylist` in 14 (the BRHMyList files, `restore69.js`, `mylist-store.js`, plus `backup56.js`, `dashboard49.js`, `workspace18.js`, `workspace50.js`, `planner39.js`, `phase20-search.js`, `assets/volunteer318.js`, `assets/events-calendar.js`, `assets/situations-matcher.js`, `assets/brh-pass2-workspace.js`, `apps/my-list/help-finder.html`). R-5 item 3 names far fewer. *Assumed:* fence by pattern across the whole tree; `tests/fixtures/bundle_protected_baseline.json` records the 1,029 files and their hashes and only the desk regenerates it.
 
+**ANSWERED Dec 7 (details in docs/RULINGS.md, second round):** Q-1, Q-2, Q-14 (protected set fenced by pattern); Q-5, Q-12 (enforce the fence); Q-10 (control decides). Implemented on branch `claude/2026-12-07-fence-enforce`. Still open: Q-3, Q-4, Q-6, Q-7, Q-8, Q-9, Q-11, Q-13.
+
+**Q-15 (Dec 7) Org-controlled generic pages: is name-or-phone enough?** I implemented "identifiably theirs" as: the page text shows the org's name (or a listing name) OR a phone from its record. The ruling also names "address matching" and "linked from the org's other channels"; I did not implement those two. A page that fails the check goes to `needs_person`, never silently accepted or dropped. *Assumed:* name-or-phone is the floor; desk widens if wanted.
+
+**Q-16 (Dec 7) Which hosts are directories?** Directory (phone-fallback only): yellowpages, yelp, bbb, manta, mapquest, chamberofcommerce, tripadvisor, 211.org, findhelp, nextdoor, opentable, doordash, grubhub, zillow, indeed, glassdoor, patch. Org-controlled generic: linktr.ee, sites.google.com, wixsite, weebly, linkedin, twitter/x, youtube, eventbrite. Any other generic host (bit.ly, google.com, amazon, etsy, ebay...) goes to `needs_person`. *Assumed:* these lists; the desk edits `DIRECTORY` / `ORG_GENERIC` in `lib.mjs`.
+
 ## Answered
 See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).

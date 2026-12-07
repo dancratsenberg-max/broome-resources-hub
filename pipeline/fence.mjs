@@ -44,3 +44,16 @@ export function guardDerivedWebsite(orgs, masterSite, { mode = 'enforce' } = {})
   if (v.length && mode === 'enforce') throw new FenceError(`${v.length} org(s) carry a website that is not a copy of the master's (R-8), e.g. ${v[0].org_id}`);
   return v;
 }
+
+// ENFORCE (desk ruling Dec 7): a derived website that is not a copy of the master's is REPAIRED (restored to the master's value) and the
+// violation is routed to the review queue. A record is never dropped and the run is never silently green: the caller writes the returned rows.
+export function enforceDerivedWebsite(orgs, masterSite) {
+  const hits = derivedWebsiteViolations(orgs, masterSite);
+  const byId = new Map(orgs.map(o => [o.org_id, o]));
+  for (const h of hits) {
+    const o = byId.get(h.org_id), first = (o.listing_ids || []).map(i => String(masterSite.get(String(i)) || '').trim()).find(Boolean) || '';
+    o.website = first && (/^https?:/i.test(first) ? first : 'https://' + first);
+    h.action = 'restored the master website';
+  }
+  return hits;
+}
