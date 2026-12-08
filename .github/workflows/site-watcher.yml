@@ -1,0 +1,35 @@
+# Site watcher — GitHub Actions workflow.
+# Runs ONLY when started by hand from the Actions tab (workflow_dispatch).
+# There is deliberately NO schedule/cron trigger: the run cadence was never
+# set, and setting it is a later decision. Do not add a cron trigger until
+# the cadence is decided.
+name: Site watcher
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Check only the first N sites (0 = all of them)"
+        required: false
+        default: "5"
+permissions:
+  contents: write
+concurrency:
+  group: site-watcher
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - run: python watcher/site_watcher.py --sites watcher/sites.csv --db watcher/watcher.db --out-dir watcher/reports --limit "${{ inputs.limit }}" --contact "https://broome-resources-hub.pages.dev"
+      - name: Save history and report
+        run: |
+          git config user.name "site-watcher"
+          git config user.email "site-watcher@users.noreply.github.com"
+          git add watcher/watcher.db watcher/reports/
+          git commit -m "Site watcher run" || echo "nothing to commit"
+          git push
