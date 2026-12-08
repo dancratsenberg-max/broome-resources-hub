@@ -90,6 +90,20 @@ describe('each missing feature fails by name', () => {
 });
 
 describe('the desk markers, one by one', () => {
+  test('EV page wording passes regardless of capitals', () => {
+    const w = goodTree(); const f = fs.existsSync(path.join(w, 'ev-charging.html')) ? 'ev-charging.html' : 'ev-map.html';
+    edit(w, f, () => '<h1>EV Charging</h1>');
+    assert.equal(status(check(w), 'ev_charging'), 'PASS');
+  });
+  test('a ./ link in the tools section is not reported missing', () => {
+    const w = goodTree(); fs.mkdirSync(path.join(w, 'tools'), { recursive: true }); fs.writeFileSync(path.join(w, 'tools', 'index.html'), 'All tools');
+    edit(w, 'index.html', h => '<div class="tools"><a href="./tools/index.html">All tools</a></div>' + h);
+    assert.equal(status(check(w), 'tools_section'), 'PASS');
+  });
+  test('a variable-key write in a brh_mylist script warns and does not fail', () => {
+    const w = goodTree(); fs.writeFileSync(path.join(w, 'restore-x.js'), "const K='brh_mylist'; localStorage.setItem(K, v);");
+    assert.equal(status(check(w), 'mylist_store'), 'WARN');
+  });
   test('the renamed door passes under the live name and the next name, and fails with none', () => {
     for (const name of ['Real-Life Situations', 'Find My Situation', 'urgent-needs']) {
       const w = goodTree(); edit(w, 'index.html', h => h.replace('Help Right Now', name));
