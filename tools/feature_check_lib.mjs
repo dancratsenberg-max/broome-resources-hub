@@ -106,7 +106,7 @@ export const FEATURES = {
     const warn = [], sec = elementsWhere(t.read(INDEX), /\b(id|class)=["'][^"']*\btools?\b[^"']*["']/i)[0];
     if (sec) {
       const hrefs = [...sec.matchAll(/href=["']([^"'#?]+)/gi)].map(x => x[1]).filter(h => !/^([a-z]+:|\/\/)/i.test(h));
-      const missing = hrefs.filter(h => { const r = h.replace(/^\//, ''); return !(t.fileSet.has(r) || t.fileSet.has(r.replace(/\/?$/, '/index.html')) || t.fileSet.has(r + '.html')); });
+      const missing = hrefs.filter(h => { const r = path.posix.normalize(h).replace(/^\//, ''); return !(t.fileSet.has(r) || t.fileSet.has(r.replace(/\/?$/, '/index.html')) || t.fileSet.has(r + '.html')); });
       if (missing.length) warn.push(`tools section on index.html links to missing local target(s): ${[...new Set(missing)].join(', ')}`);
     }
     return ok(f || `"${m.str}" in ${m.file}`, warn);
@@ -120,7 +120,12 @@ export const FEATURES = {
     const WRITE = /(setItem|removeItem)\(\s*['"]brh_mylist['"]|localStorage\s*\[\s*['"]brh_mylist['"]\s*\]\s*=/;
     const writers = [...t.text].filter(([r, s]) => /\.(js|html?)$/.test(r) && WRITE.test(s)).map(([r]) => r).sort();
     const rogue = writers.filter(w => !ctx.mylistWriters.includes(w));
-    return rogue.length ? bad(`store law: direct brh_mylist writer(s) outside the known set: ${rogue.join(', ')}`) : ok(`"BRHMyList" in ${m.file}; ${writers.length} direct writer(s), all in the known set`);
+    if (rogue.length) return bad(`store law: direct brh_mylist writer(s) outside the known set: ${rogue.join(', ')}`);
+    // A script can also write through a variable key (restore69.js does). A string scan cannot prove which key is written, so warn, never fail.
+    const INDIRECT = /(setItem|removeItem)\(\s*[A-Za-z_$][\w$.]*\s*[,)]/;
+    const indirect = [...t.text].filter(([r, s]) => /\.(js|html?)$/.test(r) && !writers.includes(r) && s.includes('brh_mylist') && INDIRECT.test(s)).map(([r]) => r).sort();
+    return ok(`"BRHMyList" in ${m.file}; ${writers.length} direct writer(s), all in the known set`,
+      indirect.length ? [`possible brh_mylist writer(s) through a variable key, check by hand: ${indirect.join(', ')}`] : []);
   } },
   // ---- Broome scope ----
   county_today: { label: 'County Today', check(t) {
@@ -140,7 +145,7 @@ export const FEATURES = {
   } },
   ev_charging: { label: 'EV charging page', check(t) {
     const f = hasFile(t, 'ev-charging.html', 'ev-map.html'); if (!f) return bad('neither ev-charging.html nor ev-map.html present');
-    return /EV charging|Electric Vehicle/.test(t.read(f)) ? ok(f) : bad(`${f} present but neither "EV charging" nor "Electric Vehicle" found in it`);
+    return /EV charging|Electric Vehicle/i.test(t.read(f)) ? ok(f) : bad(`${f} present but neither "EV charging" nor "Electric Vehicle" found in it`);
   } },
   anxiety_comfort_tags: { label: 'Anxiety tag in the data layer', check(t, ctx) {
     const m = findText(t, ['anxiety'], r => dataLayer(r) && (!ctx.tagsFile || r === ctx.tagsFile));
