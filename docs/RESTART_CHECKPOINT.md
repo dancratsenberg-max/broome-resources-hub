@@ -6,7 +6,7 @@ Read first: `CLAUDE.md` (fences, return format), then this file, then `docs/DEPS
 Zero production pushes; never commit to main, merge, or force-push; draft PRs only, branch `claude/<date>-<slug>`, one concern each; no new dependencies, paid APIs, spending, external messages or sign-ins; never run `3_extract --mode api` or `2_fetch` on real sites; resource ids, source links, Quick Exit, crisis numbers 988/911/741741, `brh_mylist`, `urgent66.js` and other root scripts are untouched. Never fabricate a result; say "not run". Master CSVs never enter the repo.
 
 ## 2. Three tracks (Johnny, Dec 9): none gates another
-1. **Crisis correction = PR #37 only.** Based on `main`; needs none of the other 36 PRs and none needs it. Proposed code, tests, blind grading sheets; changes no live file.
+1. **Crisis correction = PR #37 only.** Based on `main`; needs none of the other PRs and none needs it. Proposed code, tests, blind grading sheets; changes no live file.
 2. **General search improvement = #33, #36** (evaluator v1/v2, combined-search draft, trades case). Waiting on the independent library (Frank).
 3. **Resource Intelligence**: no PR. The design file is not located (D-15).
 The rest (#1-#32, #34) is the integration backlog: pipeline fixes, checkers, watcher review tool, docs.
@@ -58,7 +58,7 @@ Merge order for simulation: #1..#24, #25, #27, #28, #29, #30, #31, #32, #33, #36
 Raw TAP output is saved (Drive, my folder): `merged_tree_37_tap.txt`, `pr37_alone_tap.txt`; lists: `todo_defects_list.txt`, `skipped_list.txt`.
 | Run | tests | pass | fail | skipped | todo |
 |---|---|---|---|---|---|
-| Simulated merge of all 37 PRs | 382 | 365 | 0 | 1 | 16 |
+| Simulated merge of all 39 PRs (Dec 9 18:20) | 400 | 383 | 0 | 1 | 16 |
 | PR #37 alone (on main) | 23 | 15 | 0 | 0 | 8 |
 | PR #36 evaluator tests | 13 | 13 | 0 | 0 | 0 |
 - **The 16 todo are NOT passes.** They are the same 8 confirmed defects of the DEPLOYED `urgent66.js`, listed once in #35 (`DEPLOYED gate must catch: ...`) and once in #37 (`OPEN DEFECT on the deployed gate: ...`): "I wish I was dead", "everyone would be better off without me", "I took too many pills", "he said he will kill me and I am scared", "he hit me again", "I was sexually assaulted", "he put a knife to my throat", "he slapped me". They stay todo until a graded fix is applied to the live file.

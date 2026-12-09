@@ -10,8 +10,8 @@ Vinny, Wed Dec 9 2026. Prepared for Otis. **Nothing here is merged or deployed. 
 
 ## Counts
 
-- Ready for integration: **24**  (#1, #2, #3, #5, #6, #7, #8, #9, #10, #12, #13, #14, #15, #16, #17, #19, #20, #21, #22, #23, #26, #27, #28, #39)
-- Requires correction: **1**  (#34)
+- Ready for integration: **25** (24 originally + #34 after correction)  (#1, #2, #3, #5, #6, #7, #8, #9, #10, #12, #13, #14, #15, #16, #17, #19, #20, #21, #22, #23, #26, #27, #28, #34, #39)
+- Requires correction: **0** (#34 corrected)
 - Requires independent testing: **7**  (#11, #18, #24, #30, #36, #37, #38)
 - Missing source dependency: **3**  (#29, #31, #32)
 - Superseded or duplicated: **4**  (#4, #25, #33, #35)
@@ -53,7 +53,7 @@ Vinny, Wed Dec 9 2026. Prepared for Otis. **Nothing here is merged or deployed. 
 | #31 | Missing source dependency | 3 | Pre-deploy check | Without --live it prints "NOT a full pre-deploy check". Needs deployed and staging trees (D-1, D-2). |
 | #32 | Missing source dependency | 3 | Watcher findings-to-review tool (fixtures only; no live D1 yet) | Fixtures only; needs the D1 findings export (D-5) and Worker source (D-4). |
 | #33 | Superseded or duplicated | 5 | Search evaluator v1: listing-level, held-out, multi-intent; combined-search draft | Evaluator v1 is extended by #36 (same file). Merge #33 then #36; #33 alone is the weaker evaluator. Combined search also needs D-3 and the independent library (D-14). |
-| #34 | Requires correction | 6 | Owner's manual v2, merge sequence, stack checker, dependency file for Deeds | Counts say 37 PRs and 36/36 simulation text in places; now 39. Update after the new PRs merge into the sequence (this branch carries pr_stack.json update). |
+| #34 | Ready for integration (corrected Dec 9 18:30) | 6 | Owner's manual v2, merge sequence, stack checker, dependency file for Deeds | Counts corrected to 39 PRs, 39/39 simulation, 400 tests in the sequence, restart and dependency docs. |
 | #35 | Superseded or duplicated | 6 | Crisis gate findings and tests (misses on deployed gate; fix proposal NOT applied) | Its 8 TODO tests duplicate the 8 in #37 (the 16 todo in the merged tree are the same 8 defects counted twice). Findings stay; todos resolve only when the gate is fixed. |
 | #36 | Requires independent testing | 12 | Search evaluator v2: journeys, eligibility, related, exclusions, fallback | Needs Frank's independent 100+ library and sealed held-out set (D-14). Combined search is NOT shown superior until it improves unseen queries. |
 | #37 | Requires independent testing | 13 | Crisis safety patch (independent track, based on main) | Crisis track. Needs Sally's independent grading (193+20 sentences), Deeds' six rulings (D-9) and Tioga/Jefferson urgent66.js (D-7). Grading may turn disagreements into corrections; none are known yet. |
