@@ -8,7 +8,7 @@ Prepared Dec 9 2026 by Vinny. Nothing in this package merges into main, pushes, 
 | Stage | Command | PRs | Measured result (Dec 9) |
 |---|---|---|---|
 | A. Clean ready chain | `tools/otis_preview_build.sh --through 10` | #1 to #10 (includes #4 as a unit) | 113 tests, 112 pass, 0 fail, 1 skipped, 0 todo |
-| B. Whole stack (everything) | `tools/otis_preview_build.sh` | all 39 | 403 tests, 386 pass, 0 fail, 1 skipped, 16 todo |
+| B. Whole stack (everything) | `tools/otis_preview_build.sh` | all 40 | 418 tests, 401 pass, 0 fail, 1 skipped, 16 todo |
 Stage A is the largest prefix with no PR needing a desk grade (#11 is next and needs one). Stage B is for comparison with the desk's tree. Anything between A and B requires the desk's grading of #11, #18, #24 first. The 16 todo are the 8 crisis-gate defects counted twice (see `docs/SUPERSEDED_PRS.md`); the skipped test needs `BRH_MASTERS_DIR`.
 
 ## Exact steps

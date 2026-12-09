@@ -1,4 +1,4 @@
-# Integration manifest: all 39 draft PRs (the 37 asked for, plus #38 trade vocabulary and #39 security package)
+# Integration manifest: all 40 draft PRs (the 37 asked for, plus #38 trade vocabulary, #39 security package and #40 CI job)
 Vinny, Wed Dec 9 2026. Prepared for Otis. **Nothing here is merged or deployed. Dan keeps merge and production decisions; Deeds merges on his word.** My labels below are my own judgment, not independent grading.
 
 ## How to read the classes
@@ -12,10 +12,10 @@ Vinny, Wed Dec 9 2026. Prepared for Otis. **Nothing here is merged or deployed. 
 
 - Ready for integration: **25** (24 originally + #34 after correction)  (#1, #2, #3, #5, #6, #7, #8, #9, #10, #12, #13, #14, #15, #16, #17, #19, #20, #21, #22, #23, #26, #27, #28, #34, #39)
 - Requires correction: **0** (#34 corrected)
-- Requires independent testing: **7**  (#11, #18, #24, #30, #36, #37, #38)
+- Requires independent testing: **8**  (#11, #18, #24, #30, #36, #37, #38, #40)
 - Missing source dependency: **3**  (#29, #31, #32)
 - Superseded or duplicated: **4**  (#4, #25, #33, #35)
-- Total 39. Counts reconcile: 39 PRs in `docs/pr_stack.json`.
+- Total 40. Counts reconcile: 40 PRs in `docs/pr_stack.json` (25 + 8 + 3 + 4 = 40).
 
 ## Per-PR table
 | PR | Class | Files | Title | Why |
@@ -58,7 +58,8 @@ Vinny, Wed Dec 9 2026. Prepared for Otis. **Nothing here is merged or deployed. 
 | #36 | Requires independent testing | 12 | Search evaluator v2: journeys, eligibility, related, exclusions, fallback | Needs Frank's independent 100+ library and sealed held-out set (D-14). Combined search is NOT shown superior until it improves unseen queries. |
 | #37 | Requires independent testing | 13 | Crisis safety patch (independent track, based on main) | Crisis track. Needs Sally's independent grading (193+20 sentences), Deeds' six rulings (D-9) and Tioga/Jefferson urgent66.js (D-7). Grading may turn disagreements into corrections; none are known yet. |
 | #38 | Requires independent testing | new | Trade vocabulary: plain trade words to listing words (independent of crisis patch) | Trade vocabulary. Needs Otis to seat it and an evaluator trades run; not the electrician transportation case. |
-| #39 | Ready for integration | new | Security package: secret/PII/master-CSV scanner and controls inventory | Security scanner; wired into nothing. Gaps listed in docs/SECURITY_PACKAGE.md. |
+| #39 | Ready for integration | new | Security package: secret/PII/master-CSV scanner and controls inventory | Security scanner; wired into nothing. Gaps listed in docs/SECURITY_PACKAGE.md. Dec 9 evening: exact-line allowlist for the public robots user-agent token. |
+| #40 | Requires independent testing | new | CI job: tests plus security scanner (zero dependencies), stacked on #39 | GitHub workflow not yet seen running on GitHub; only the local `node ci/run.mjs` is proven. The desk raises the test-count floor at merge. |
 
 ## Three independent tracks (none gates another)
 1. **Crisis correction: PR #37 only** (based on main). Graded by Sally, ruled by Deeds/Dan, previewed by Otis. Replaces nothing live until Dan authorizes a desk-made change to the live file.
@@ -68,21 +69,21 @@ Kept separate on purpose: the trades vocabulary test (#38) is **not** the electr
 
 ## Exact integration instructions (desk and Otis; no step deploys)
 Prerequisites: a clean clone, `git fetch origin '+refs/heads/claude/*:refs/remotes/origin/claude/*'`.
-1. **Simulate first (no branch, no push):** `node tools/pr_stack_check.mjs --export /tmp/sim` (run from the recovery-docs branch). Expected: `39/39 PRs merge in this order with no conflict.`
-2. **Test the simulated tree:** `cd /tmp/sim && node --test`. Expected (Dec 9, measured): **400 tests, 383 pass, 0 fail, 1 skipped, 16 todo.** Skipped test needs `BRH_MASTERS_DIR`. The 16 todo are 8 unresolved deployed-gate defects counted twice (#35 and #37): they are open defects, **not passes**. Any `fail` stops the process.
+1. **Simulate first (no branch, no push):** `node tools/pr_stack_check.mjs --export /tmp/sim` (run from the recovery-docs branch). Expected: `40/40 PRs merge in this order with no conflict.`
+2. **Test the simulated tree:** `cd /tmp/sim && node --test`. Expected (Dec 9 evening, measured, after the crisis corrections): **418 tests, 401 pass, 0 fail, 1 skipped, 16 todo.** In an exported tree (which is not a git checkout) run `git init && git add -A` first, because the scanner and CI read git's file list. Evidence: `docs/evidence_merged_tree_40_tap.txt`. Skipped test needs `BRH_MASTERS_DIR`. The 16 todo are 8 unresolved deployed-gate defects counted twice (#35 and #37): they are open defects, **not passes**. Any `fail` stops the process.
 3. **Merge as merge commits, not squash**, in the order of `docs/PR_MERGE_SEQUENCE.md` (squash changes a base's hash and breaks every PR stacked on it). After each merge re-target the next PR's base to main. Mark each PR ready only when its turn comes.
 4. **Production-equivalent check** (needs D-1, D-2): `node tools/predeploy_check.mjs <staging-tree> --county broome --live <deployed-tree>`; repeat for tioga and jefferson. A last line saying "NOT a full pre-deploy check" means `--live` was missing: not a pass.
 5. **Preview only:** the desk's deploy script to a preview branch. Production waits for Dan.
 
 Independent packages (merge anytime; they do not touch the stack):
-- #37 crisis: `git checkout claude/2026-12-09-crisis-safety-patch && node --test`. Expected **26 tests: 18 pass, 0 fail, 8 todo** (the 8 are deployed-gate defects).
+- #37 crisis: `git checkout claude/2026-12-09-crisis-safety-patch && node --test`. Expected **31 tests: 23 pass, 0 fail, 8 todo** (the 8 are deployed-gate defects). The per-sentence reconciliation is `docs/CRISIS_RECONCILIATION.md`.
 - #38 trades: `node --test tests/trade_vocabulary.test.mjs`. Expected **9 pass**.
-- #39 security: `node --test tests/security_scan.test.mjs` (expected **6 pass**) and `node security/scan.mjs` (expected `clean`).
+- #39 security: `node --test tests/security_scan.test.mjs` (expected **7 pass** in `security_scan.test.mjs`; the whole branch has 12) and `node security/scan.mjs` (expected `clean`).
 
 ## Test commands by area
 | Area | Command | Expected |
 |---|---|---|
-| Whole merged tree | `node --test` in the exported tree | 400 / 383 pass / 0 fail / 1 skipped / 16 todo |
+| Whole merged tree | `node --test` in the exported tree | 418 / 401 pass / 0 fail / 1 skipped / 16 todo |
 | Crisis grading return | `node tools/crisis_grade_diff.mjs <filled sheets>` | lists UNDER (patch below grader) then OVER; writes `out/crisis_grade_diff.csv` |
 | Search evaluator | `node tools/search_eval.mjs --help` on the #36 tree | five separate scores, never blended; `--sealed` prints aggregate only |
 | Pre-deploy | see step 4 | PASS and no "NOT a full pre-deploy check" |

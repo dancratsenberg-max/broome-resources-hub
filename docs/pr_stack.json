@@ -232,5 +232,11 @@
   "head": "claude/2026-12-09-security-package",
   "base": "main",
   "title": "Security package: secret/PII/master-CSV scanner and controls inventory"
+ },
+ {
+  "n": 40,
+  "head": "claude/2026-12-09-ci-job",
+  "base": "claude/2026-12-09-security-package",
+  "title": "CI job: tests plus security scanner (zero dependencies)"
  }
 ]
