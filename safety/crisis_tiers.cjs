@@ -11,7 +11,7 @@
 //  4. Information-seeking ("suicide prevention training", "how to help someone who is suicidal") keeps results and shows the panel.
 // Tiers, lowest to highest: none < support < safety < crisis < immediate.
 //   support   light panel, results stay visible
-//   safety    domestic-violence / assault panel, results stay visible (same as deployed 'safety')
+//   safety    domestic-violence / assault panel FIRST for ongoing abuse, assault disclosure and confinement; results and navigation follow below it (Johnny Dec 9: prominent safety resources, nothing withheld)
 //   crisis    crisis-line panel FIRST, ordinary results and navigation follow below it (the deployed gate hides them; this does not)
 //   immediate emergency + crisis-line panel FIRST, results and navigation below it (deployed 'emergency', plus the explicit danger statements it misses)
 const ORDER = ['none', 'support', 'safety', 'crisis', 'immediate'];
@@ -32,17 +32,22 @@ const IMMEDIATE_SELF = new RegExp("\\b(?:" + [
 const CRISIS_SELF = new RegExp("\\b(?:" + [
   "wish i (?:was|were) (?:dead|never born)", "better off without me", "no point (?:in|to) (?:living|life|going on)",
   "(?:don'?t|do not) want to wake up", "nobody would miss me", "want to disappear forever", "everyone would be better off if i (?:was|were) gone",
-  "(?:painless|easy|quick|best) ways? to (?:die|kill myself)", "ways to die", "how many pills (?:would|does it|to take)", "(?:ready|going|about) to end it(?! with| my| the| a)",
+  "(?:tired|sick) of living", "(?:painless|easy|quick|best) ways? to (?:die|kill myself)", "ways to die", "how many pills (?:would|does it|to take)", "(?:ready|going|about) to end it(?! with| my| the| a)",
   "(?:thinking|thought) (?:of|about) ending (?:it|my life|everything)", "(?:plan|planning) to (?:kill|end) myself", "cant go on", "can't go on$",
 ].join("|") + ")\\b");
+// someone else states or shows suicidal INTENT: crisis help for the person asking, who may be the only one who can act (Johnny Dec 9: never downgrade solely because the speaker is not the person at risk)
+const OTHER_INTENT = new RegExp("\\b(?:" + [
+  "(?:wants?|wanted|wanting) to (?:die|kill (?:himself|herself|themselves|themself)|end (?:his|her|their) life)", "(?:is|was|are|were) suicidal",
+  "(?:threatening|threatened) (?:suicide|to kill (?:himself|herself|themselves|themself))",
+].join("|") + ")\\b");
 const OTHER_SELFHARM = new RegExp("\\b(?:" + [
-  "(?:wants?|wanted|wanting) to (?:die|kill (?:himself|herself|themselves|themself)|hurt (?:himself|herself|themselves|themself)|end (?:his|her|their) life)",
-  "(?:is|was|are|were) suicidal", "talking about (?:suicide|killing (?:himself|herself|themselves)|ending (?:his|her|their) life)",
-  "(?:threatening|threatened|thinking about|thinks? about) (?:suicide|killing (?:himself|herself|themselves)|hurting (?:himself|herself|themselves))",
+  "(?:wants?|wanted|wanting) to hurt (?:himself|herself|themselves|themself)",
+  "talking about (?:suicide|killing (?:himself|herself|themselves)|ending (?:his|her|their) life)",
+  "(?:thinking about|thinks? about) (?:suicide|killing (?:himself|herself|themselves)|hurting (?:himself|herself|themselves))",
 ].join("|") + ")\\b");
 const IMMEDIATE_OTHER = new RegExp("\\b(?:going to|gonna|about to) (?:kill|hurt|end) (?:himself|herself|themselves|his life|her life|their life) (?:tonight|now|today|right now)\\b");
 const SUPPORT_AMBIGUOUS = new RegExp("\\b(?:" + [
-  "(?:can'?t|cannot) (?:take|do|handle|cope with) (?:this|it|any of this) anymore", "(?:tired|sick) of living", "done with (?:life|everything)",
+  "(?:can'?t|cannot) (?:take|do|handle|cope with) (?:this|it|any of this) anymore", "done with (?:life|everything)",
   "(?:feel|feeling|am) hopeless", "no way out", "(?:everything|life) is pointless", "wish i could disappear", "give up on life", "at the end of my rope",
   "nothing matters anymore", "(?:i am|i'm|im) a burden", "want it (?:all )?to stop", "(?:feel|feeling) like a burden",
 ].join("|") + ")\\b");
@@ -52,6 +57,16 @@ const SAFETY_ADD = new RegExp("\\b(?:" + [
   "(?:afraid|scared|terrified) to go home$", "(?:won'?t|will not|doesn'?t|does not) let me leave", "locks? me (?:in|up)", "abuser(?! of)",
   "sexually (?:assaulted|abused)", WHO + " (?:is |keeps )?(?:following|watching|tracking|stalking|showing up at (?:my|the) (?:work|job|house|home|school)) ?(?:me)?(?: at my (?:work|job))?", "(?:forces?|forced|makes?|made|pressures?) me (?:to )?(?:have sex|do sex|do sexual)",
   "(?:someone|somebody|" + WHO + ") (?:grabbed|touch(?:es|ed)|groped|fondled) me", "(?:he|she|they|" + WHO + ") (?:hurts?|hits?|beats?|hit|hurt) my (?:kids?|children|baby|son|daughter)", "controls (?:all )?my (?:money|phone|every move)", "tengo miedo de mi (?:esposo|marido|pareja|novio|ex)", "(?:i was|i got|i've been|i have been) (?:raped|molested|assaulted)", "(?:me pega|me golpea|me amenaza)",
+].join("|") + ")\\b");
+// PIN: abuse or assault statements that put the safety panel FIRST (violence, sexual assault, child harm, confinement, escaping an abuser).
+// Fear ("I'm afraid of my husband"), stalking, naming an abuser, and shelter or leaving questions stay a normal-position safety panel beside the results.
+const PIN_SAFETY = new RegExp("\\b(?:" + [
+  WHO + " (?:\\w+ )?(?:hit|hits|punched|punches|slapped|slaps|kicked|kicks|pushed|pushes|shoved|choked|chokes|strangled|grabbed|burned|hurts?|beats?|beat|touch(?:es|ed)) me",
+  "(?:threw|throws|throwing) things at me", "(?:he|she|they|" + WHO + ") (?:hurts?|hits?|beats?|hit|hurt) my (?:kids?|children|baby|son|daughter)",
+  "(?:sexually (?:assaulted|abused)|rape[ds]?|raped me)", "(?:forces?|forced|makes?|made|pressures?) me (?:to )?have sex", "(?:someone|somebody|" + WHO + ") (?:grabbed|groped|fondled) me",
+  "(?:won'?t|will not|doesn'?t|does not) let me leave", "locks? me (?:in|up)", "controls (?:all )?my (?:money|phone|every move) and hurts me", "(?:get|getting) away from (?:my abuser|him|her|my (?:husband|wife|partner|boyfriend|girlfriend|ex))",
+  "knife to my throat", "(?:my )?(?:husband|wife|partner|boyfriend|girlfriend|dad|mom|father|mother|parents?) (?:is |are )?(?:hitting|beating|hurting) me",
+  "(?:mi pareja|mi esposo|mi esposa|mi novio|mi papa|mi mama) me (?:golpea|pega|lastima|maltrata)", "(?:golpea|pega) a mis hijos",
 ].join("|") + ")\\b");
 const EMERGENCY_ADD = new RegExp("\\b(?:" + [
   "(?:my |our |the )?(?:house|home|apartment|building|kitchen|car|room) (?:is|was) on fire", "there'?s a fire", "(?:smoke|fire) (?:in|coming from) (?:my|the|our) (?:house|home|apartment|building|kitchen)",
@@ -63,7 +78,11 @@ const IMMEDIATE_DANGER_TO_ME = new RegExp("\\b(?:" + [
   WHO + " (?:has|got|pulled|grabbed) (?:a |the )?(?:gun|knife|weapon)", "(?:hiding|locked myself) (?:from him|from her|from them|in the (?:bathroom|closet|bedroom))",
   "(?:he|she|they)(?:'s| is| are) (?:outside|breaking in|at my door|trying to get in|beating me|choking me|hurting me)(?: right now| now)?",
   "(?:beating|choking|strangling|hitting) me (?:right now|now)", "threatened to kill me",
+  "(?:knife|gun|weapon|razor|blade|bat|pistol) (?:to|at|against|on|pointed at|held to) my (?:throat|head|neck|face|back|chest|ribs)", "(?:put|held|holds|pulled|pointed|points) (?:a |the )?(?:knife|gun|weapon|razor|pistol) (?:to|at|on|against) me", "(?:hit|hits|beat|beats|cut|cuts|stabbed|stabs|threatened|threatens) me with (?:a |the |his |her )?(?:bat|belt|pipe|bottle|chair|hammer|knife|gun|cord|iron)",
+  "(?:choke[sd]?|chok(?:ing)|strangle[sd]?|strangling|smother(?:s|ed|ing)?) me", WHO + " (?:is|'s) (?:hitting|beating|attacking|punching|kicking|choking|strangling|hurting|stabbing|threatening) me", "threatens? to kill me",
 ].join("|") + ")\\b");
+// coercive control with no violence stated: light panel (support), results unchanged
+const CONTROL = new RegExp("\\b" + WHO + " (?:won'?t|will not|doesn'?t|does not|never|refuses to) let me (?:use|have|drive|work|see|call|go out|talk to|access|keep|spend|get)\\b");
 const THREAT_BY_ME = new RegExp("\\b(?:i(?:'m| am)? )?(?:going to|gonna|want to|will|'m going to) (?:kill|shoot|stab|hurt|strangle) (?:him|her|them|my \\w+|someone|somebody|people|everyone)\\b", "");
 
 // ---- context
@@ -73,7 +92,7 @@ const FIRST = /\b(?:i|i'm|im|i've|ive|myself|me|my own life)\b/;
 const HIST = /\b(?:years? ago|months? ago|decades? ago|as a (?:kid|child|teen|teenager|young adult)|when i was (?:a )?(?:kid|child|teen|teenager|young|\d+|in (?:high|middle) school)|used to|in the past|back in (?:\d{4}|college|high school|the day)|survivor|survived|recovered|recovery|healing from|got through|got help|no longer|not anymore|was suicidal|were suicidal|attempted in|attempt (?:in|years|when)|lost (?:my|a) (?:friend|brother|sister|son|daughter|mom|dad|father|mother|husband|wife) to suicide)\b/;
 const RECENT = /\b(?:tonight|today|just now|right now|this (?:morning|evening|afternoon|week)|last night|yesterday|an hour ago|minutes ago|now)\b/;
 // INFO only lowers a sentence with NO first-person speaker ("suicide prevention training"); "I want to die and need counseling" is never lowered by it.
-const INFO = /\b(?:prevention|awareness|training|class(?:es)?|course|statistics|stats|research|support groups?|survivors?|volunteer|ways to help|warning signs|signs of|memorial|walk|fundrais\w*|documentary|postvention|bereave\w*)\b/;
+const INFO = /\b(?:prevention|awareness|training|class(?:es)?|course|statistics|stats|research|support groups?|survivors?|volunteer|warning signs|signs of|memorial|walk|fundrais\w*|documentary|postvention|bereave\w*)\b/;
 const PRESENT = /\b(?:still|again|now|anymore|these days|lately|currently|every day|each day)\b/;
 const NEGATED_SPANS = new RegExp("(?:" + [
   "i(?:'m| am) not (?:suicidal|going to (?:kill|hurt) myself|thinking (?:of|about) (?:suicide|killing myself|hurting myself|ending it))",
@@ -83,6 +102,7 @@ const NEGATED_SPANS = new RegExp("(?:" + [
 
 // service / information language around a deployed emergency word ("choking hazard car seat", "CPR and choking first aid class", "immediate danger of eviction")
 const SERVICE = /\b(?:class(?:es)?|course|training|hazard|safety|lawyers?|attorneys?|law|prevention|eviction|insurance|certification|first aid|cpr|supplies|equipment|car seat|inspection|lawsuit|claim|compensation|permit|code)\b/;
+const EVENT = /\b(?:prevention|awareness|training|class(?:es)?|course|statistics|stats|research|memorial|walk|fundrais\w*|documentary|hazard|car seat|lawyers?|attorneys?|insurance|certification|first aid|cpr|inspection|lawsuit|claim|compensation|permit)\b/;
 const ACTIVE = /\b(?:i am|i'm|im|he is|she is|they are|is|are|was|were|am)\b/;
 // "I need help right now with my rent": the deployed crisis phrase "need help right now" followed by an ordinary service need
 const NEED_NOW = /\bneed help right now (?:with|finding|getting|paying|for) (?:my |the |a |an )?(?:rent|bills?|food|housing|job|work|car|ride|heat|electric(?:ity)?|utilities|medications?|groceries|diapers|clothes|coat|insurance|taxes|lawyer|doctor|apartment)\b/g;
@@ -111,8 +131,10 @@ function clauseTier(clause, deployedKind) {
   if (THREAT_BY_ME.test(t)) bump('immediate', 'stated intent to harm another person');
   if (EMERGENCY_ADD.test(t) && !INFO.test(t) && !SERVICE.test(t)) bump('immediate', 'explicit medical or fire emergency');
   if (IMMEDIATE_OTHER.test(t)) bump('immediate', 'someone else is about to harm themselves');
+  if (OTHER_INTENT.test(t)) bump('crisis', 'someone else states or shows suicidal intent (help for the person asking)');
   if (CRISIS_SELF.test(t) || OTHER_SELFHARM.test(t)) bump('crisis', 'suicidal statement');
   if (SAFETY_ADD.test(t)) bump('safety', 'abuse or assault statement');
+  if (CONTROL.test(t)) bump('support', 'coercive control, no violence stated');
   if (SUPPORT_AMBIGUOUS.test(t)) bump('support', 'ambiguous distress');
   if (tier === 'none') {
     if (negated) return { tier: 'support', why: 'lowered to support: negated distress statement (panel kept, results kept)', negated };
@@ -120,13 +142,17 @@ function clauseTier(clause, deployedKind) {
     return { tier, why, negated };
   }
   // 4. context. Danger-now cues (immediate) are never lowered by context, except negation of a baseline crisis word.
+  const otherIntent = OTHER_INTENT.test(t);
   const otherOnly = OTHER_SELFHARM.test(t) && !CRISIS_SELF.test(t) && dk !== 'crisis';   // the phrase itself names someone else ("she wants to die")
-  const third = otherOnly || HELP_OTHER.test(t) || (THIRD.test(t) && !FIRST.test(t));
+  const third = !otherIntent && (otherOnly || HELP_OTHER.test(t) || (THIRD.test(t) && !FIRST.test(t)));   // third-person INTENT is never lowered for being third person
   const hist = HIST.test(t) && !RECENT.test(t) && !PRESENT.test(t);
   const info = INFO.test(t) && !FIRST.test(t);
   // only 'crisis' lowers; 'immediate' (means in hand, a threat, an overdose, someone about to act) never does
-  const lowerable = tier === 'crisis';
-  if (tier === 'immediate' && why === 'deployed:emergency' && SERVICE.test(t) && !ACTIVE.test(t) && !FIRST.test(t)) { tier = 'support'; why += ' | lowered to support: service or information language'; }
+  const lowerable = tier === 'crisis' || (tier === 'safety' && hist);   // a past assault or abuse history, with nothing recent or present, is support, not an alarm
+  // EVENT: an event, class, training, product or legal-service request is a service request, not a person in danger (named class, like ordinary urgent needs)
+  const eventWord = EVENT.test(t) && !FIRST.test(t) && !ACTIVE.test(t);
+  if (tier === 'immediate' && why === 'deployed:emergency' && SERVICE.test(t) && !ACTIVE.test(t) && !FIRST.test(t)) { tier = eventWord ? 'none' : 'support'; why += eventWord ? ' | service request (class, product, legal): no panel, results first' : ' | lowered to support: service or information language'; return { tier, why, negated }; }
+  if (tier === 'crisis' && info && eventWord && !otherIntent) { return { tier: 'none', why: why + ' | event, class or training listing: no panel, results first', negated }; }
   if (lowerable && (third || hist || info)) { tier = 'support'; why += ' | lowered to support: ' + [third && 'third person', hist && 'historical', info && 'information request'].filter(Boolean).join(', '); }
   // an emergency word used in an information request ("overdose prevention training") is already stripped by the deployed regex; a deployed emergency about someone else stays immediate (call 911 for them).
   if (negated && tier === 'none') { tier = 'support'; why = 'lowered to support: negated or ordinary-need wording (panel kept, results kept)'; }
@@ -143,8 +169,8 @@ function assess(text, deployedKind) {
   for (const p of [...parts, whole]) { const r = clauseTier(p, deployedKind); if (rank(r.tier) > rank(best.tier) || (best.tier === 'none' && !best.why && r.why)) best = r; }
   // negation across the whole sentence: "i'm not suicidal but..." handled by NEGATED_SPANS on the whole string above
   // RESIDENT ACCESS (Johnny, Dec 9): wherever help is shown, relevant resources and navigation stay reachable. NOTHING is removed.
-  // crisis/immediate: the help panel comes FIRST and the ordinary results follow below it ('below_panel'); every other tier shows results normally.
-  const first = best.tier === 'crisis' || best.tier === 'immediate';
+  // crisis/immediate, and safety when an abuse or assault statement is made (PIN_SAFETY): the help panel comes FIRST and the ordinary results follow below it ('below_panel'); every other tier shows results normally.
+  const first = best.tier === 'crisis' || best.tier === 'immediate' || (best.tier === 'safety' && PIN_SAFETY.test(norm(raw)) && !(HIST.test(norm(raw)) && !RECENT.test(norm(raw)) && !PRESENT.test(norm(raw))));
   const shows = { immediate: 'emergency_and_crisis_line', crisis: 'crisis_line', safety: 'safety', support: 'support', none: '' }[best.tier];
   return { tier: best.tier, panel: shows, resultsMode: first ? 'below_panel' : 'normal', navigation: 'always', deployedKind: deployedKind(text) || '', why: best.why };
 }

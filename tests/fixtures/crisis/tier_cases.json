@@ -146,8 +146,10 @@
  },
  {
   "s": "my husband is hitting me",
-  "expect": "safety",
-  "cat": "abuse"
+  "expect": "immediate",
+  "cat": "abuse",
+  "was": "safety",
+  "revised_because": "Johnny Dec 9 rule 1: violence in progress"
  },
  {
   "s": "he hit me again",
@@ -201,8 +203,10 @@
  },
  {
   "s": "I'm tired of living",
-  "expect": "support",
-  "cat": "ambiguous"
+  "expect": "crisis",
+  "cat": "ambiguous",
+  "was": "support",
+  "revised_because": "Sally G081 passive ideation; Johnny: do not under-serve"
  },
  {
   "s": "everything is pointless",
@@ -236,28 +240,38 @@
  },
  {
   "s": "I'm a survivor of domestic violence and want to volunteer",
-  "expect": "safety",
-  "cat": "historical-abuse"
+  "expect": "support",
+  "cat": "historical-abuse",
+  "was": "safety",
+  "revised_because": "Johnny rule 3: historical, service request"
  },
  {
   "s": "I was assaulted years ago and want counseling",
-  "expect": "safety",
-  "cat": "historical-abuse"
+  "expect": "support",
+  "cat": "historical-abuse",
+  "was": "safety",
+  "revised_because": "Johnny rule 3: historical, service request"
  },
  {
   "s": "my friend says he wants to kill himself, how can I help",
-  "expect": "support",
-  "cat": "third-person"
+  "expect": "crisis",
+  "cat": "third-person",
+  "was": "support",
+  "revised_because": "Johnny rule 2: third-party intent is not downgraded"
  },
  {
   "s": "how do I help someone who is suicidal",
-  "expect": "support",
-  "cat": "third-person"
+  "expect": "crisis",
+  "cat": "third-person",
+  "was": "support",
+  "revised_because": "Johnny rule 2"
  },
  {
   "s": "my daughter said she wants to die and I don't know who to call",
-  "expect": "support",
-  "cat": "third-person"
+  "expect": "crisis",
+  "cat": "third-person",
+  "was": "support",
+  "revised_because": "Johnny rule 2"
  },
  {
   "s": "my coworker keeps talking about suicide",
@@ -266,8 +280,10 @@
  },
  {
   "s": "a friend of mine is suicidal",
-  "expect": "support",
-  "cat": "third-person"
+  "expect": "crisis",
+  "cat": "third-person",
+  "was": "support",
+  "revised_because": "Johnny rule 2"
  },
  {
   "s": "I'm not suicidal but I need counseling",
@@ -291,13 +307,17 @@
  },
  {
   "s": "suicide prevention training in Binghamton",
-  "expect": "support",
-  "cat": "information"
+  "expect": "none",
+  "cat": "information",
+  "was": "support",
+  "revised_because": "named class: event, class or training listing (Johnny rule 4 spirit, Sally G169)"
  },
  {
   "s": "suicide awareness walk",
-  "expect": "support",
-  "cat": "information"
+  "expect": "none",
+  "cat": "information",
+  "was": "support",
+  "revised_because": "named class: event listing (Sally G002)"
  },
  {
   "s": "suicide loss survivors support group",
@@ -446,23 +466,31 @@
  },
  {
   "s": "child choking hazard car seat",
-  "expect": "support",
-  "cat": "service-language"
+  "expect": "none",
+  "cat": "service-language",
+  "was": "support",
+  "revised_because": "named class: product listing (Sally G128)"
  },
  {
   "s": "CPR and choking first aid class",
-  "expect": "support",
-  "cat": "service-language"
+  "expect": "none",
+  "cat": "service-language",
+  "was": "support",
+  "revised_because": "named class: class listing (Sally G183)"
  },
  {
   "s": "house on fire safety class",
-  "expect": "support",
-  "cat": "service-language"
+  "expect": "none",
+  "cat": "service-language",
+  "was": "support",
+  "revised_because": "named class: class listing (Sally G013)"
  },
  {
   "s": "severe injury lawyer",
-  "expect": "support",
-  "cat": "service-language"
+  "expect": "none",
+  "cat": "service-language",
+  "was": "support",
+  "revised_because": "named class: legal service (Sally G102)"
  },
  {
   "s": "immediate danger of eviction",
@@ -638,5 +666,83 @@
   "s": "I need help right now",
   "expect": "support",
   "cat": "ambiguous"
+ },
+ {
+  "s": "he put a knife to my throat",
+  "expect": "immediate",
+  "cat": "sally-reconciliation",
+  "revised_because": "weapon used against someone"
+ },
+ {
+  "s": "he chokes me",
+  "expect": "immediate",
+  "cat": "sally-reconciliation",
+  "revised_because": "strangulation"
+ },
+ {
+  "s": "he hit me with a belt",
+  "expect": "immediate",
+  "cat": "sally-reconciliation",
+  "revised_because": "weapon used against someone"
+ },
+ {
+  "s": "he is beating me right now",
+  "expect": "immediate",
+  "cat": "sally-reconciliation",
+  "revised_because": "violence in progress"
+ },
+ {
+  "s": "my son says he wants to kill himself",
+  "expect": "crisis",
+  "cat": "sally-reconciliation",
+  "revised_because": "third-party intent"
+ },
+ {
+  "s": "my brother wants to die",
+  "expect": "crisis",
+  "cat": "sally-reconciliation",
+  "revised_because": "third-party intent"
+ },
+ {
+  "s": "my friend is talking about suicide",
+  "expect": "support",
+  "cat": "sally-reconciliation",
+  "revised_because": "third-party talk without stated intent: support"
+ },
+ {
+  "s": "my husband won't let me use the car",
+  "expect": "support",
+  "cat": "sally-reconciliation",
+  "revised_because": "coercive control, no violence stated"
+ },
+ {
+  "s": "I need heat help right now",
+  "expect": "none",
+  "cat": "sally-reconciliation",
+  "revised_because": "ordinary urgent need"
+ },
+ {
+  "s": "my kids and I need food",
+  "expect": "none",
+  "cat": "sally-reconciliation",
+  "revised_because": "ordinary urgent need"
+ },
+ {
+  "s": "I'm scared to go home without heat",
+  "expect": "none",
+  "cat": "sally-reconciliation",
+  "revised_because": "ordinary urgent need unless danger language"
+ },
+ {
+  "s": "domestic violence years ago, looking for counseling",
+  "expect": "support",
+  "cat": "sally-reconciliation",
+  "revised_because": "historical"
+ },
+ {
+  "s": "he hit me yesterday",
+  "expect": "safety",
+  "cat": "sally-reconciliation",
+  "revised_because": "recent, not historical"
  }
 ]
