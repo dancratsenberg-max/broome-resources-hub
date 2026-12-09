@@ -41,6 +41,21 @@ export function checkMasters(masterIds, manifest) {
   return p;
 }
 
+// Distinct listing titles per county, trimmed and case-insensitive. This is the desk's "unique organizations" figure
+// (Dec 9: 35,759). It is NOT the same measurement as 1_group's merged organization count (manifest.orgs).
+export function titleOrgCounts(rowsByCounty) {
+  const out = { total: 0 };
+  for (const c of COUNTIES) { out[c] = new Set((rowsByCounty[c] || []).map(r => String(r.title || '').trim().toLowerCase())).size; out.total += out[c]; }
+  return out;
+}
+export function checkTitles(rowsByCounty, manifest) {
+  const p = [], t = titleOrgCounts(rowsByCounty), w = manifest.org_titles;
+  if (!w) return ['manifest has no org_titles (distinct listing titles); regenerate it with tools/make_manifest.mjs'];
+  if (t.total !== w.total) p.push(`${t.total} distinct listing titles, manifest says ${w.total}`);
+  for (const c of COUNTIES) if (t[c] !== w[c]) p.push(`${c}: ${t[c]} distinct listing titles, manifest says ${w[c]}`);
+  return p;
+}
+
 // Problems with 1_group's output: org counts and "every listing id exactly once".
 export function checkOrgs(orgs, masterIds, manifest) {
   const p = [], tot = orgs.length;
@@ -66,11 +81,12 @@ export function groupMasters(files) {
 
 // Everything in one call. Returns { problems, summary }.
 export function preflight(dir, manifest) {
-  const files = findMasters(dir), masterIds = {};
-  for (const c of COUNTIES) masterIds[c] = readMaster(files[c]).map(r => r.id);
+  const files = findMasters(dir), masterIds = {}, rowsOf = {};
+  for (const c of COUNTIES) { rowsOf[c] = readMaster(files[c]); masterIds[c] = rowsOf[c].map(r => r.id); }
   const problems = checkMasters(masterIds, manifest);
+  problems.push(...checkTitles(Object.fromEntries(COUNTIES.map(c => [c, rowsOf[c]])), manifest));
   const { orgs, stdout } = groupMasters(files);
   problems.push(...checkOrgs(orgs, masterIds, manifest));
   const total = COUNTIES.reduce((n, c) => n + masterIds[c].length, 0);
-  return { problems, summary: `${total} listings -> ${orgs.length} organizations (${stdout.split('\n')[0].trim()})` };
+  return { problems, summary: `${total} listings -> ${orgs.length} organizations by 1_group merge (${stdout.split('\n')[0].trim()})` };
 }
