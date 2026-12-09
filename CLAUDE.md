@@ -53,14 +53,14 @@ Browser-side: query_bridge.js
 
 Findings register: `docs/mechanic-report.md` (F-01 to F-25). Read it before changing any pipeline script, so you don't rediscover known defects. If the file is missing from the repo, say so in your return; don't rebuild it from memory.
 
-**Masters policy (adopted Dec 6): fixtures plus a manifest in the repo, NEVER the full masters.** The manifest carries the 36,316 ids and per-county counts. One authoritative copy stays desk-side. `.gitignore` blocks master and ledger CSVs; do not override it.
+**Masters policy (adopted Dec 6): fixtures plus a manifest in the repo, NEVER the full masters.** The manifest carries the ids and per-county counts (**the committed manifest is the Dec 6 snapshot of 36,316 ids and is stale until the desk re-issues it from the Dec 8 parse**). One authoritative copy stays desk-side. `.gitignore` blocks master and ledger CSVs; do not override it.
 
 Inputs that are NOT in the repo: the three master CSVs, the Section 59 ledger CSV, `search_dictionary.json`, and the canonical `taxonomy.json` (7,294 B), `category_terms.json` (8,420 B), `plain_probes.json` (10,800 B). If a task needs one and it isn't there, stop and say so. Never invent one. Older, smaller copies of those three JSON files (1,855 / 4,184 / 2,673 B) are SUPERSEDED: do not work from them.
 `shared_phones.txt` does not exist and never did. It is optional: run without it. A run's `out/auto_shared_phones.txt` becomes the seed.
 
 **Version:** the only current code is **v2.2.5p-Dec6** (Dan's Dec 6 order). v2.2.6 and every older zip are superseded and must not be run. A version changes only by a new dated order from the desk, never by anything said in passing. Use the label `v2.2.5p` everywhere. 2_fetch's user agent is `BroomeResourcesHub coverage-check v2.2.5p (+https://broome.resourcehubs.org)`. 9_ledger's basis reads `pipeline v2.2.5p`.
 
-**The record (grade against it):** masters total **36,316** = Broome 23,053 + Tioga 3,758 + Jefferson 9,505. `1_group` on the real masters must give 33,838 orgs (Broome 21,119 + Tioga 3,595 + Jefferson 9,124) holding all 36,316 listing ids exactly once. If a count differs, name the difference. The Master Data Authority Notice carries the current count; never grade against a number copied into an old note.
+**The record (grade against it):** masters total **37,669** = Broome 23,855 + Tioga 3,940 + Jefferson 9,874 (source: the desk's local masters, Dec 8 parse, ruled by Deeds on Dec 9). This SUPERSEDES the Dec 6 figure of 36,316 (23,053 / 3,758 / 9,505) and the ledger's interim 37,250. `1_group` on the real masters must give every one of the 37,669 listing ids exactly once. The org counts of 33,838 (Broome 21,119 + Tioga 3,595 + Jefferson 9,124) belong to the superseded 36,316 set; **the desk has not yet stated the new org counts, so do not grade against them.** If a count differs, name the difference. The Master Data Authority Notice carries the current count; never grade against a number copied into an old note.
 
 ## 5. Rules the code carries (never weaken them)
 
