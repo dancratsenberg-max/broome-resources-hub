@@ -13,7 +13,7 @@ Sally: **1** = pin crisis assistance first, **2** = urgent or sensitive, assista
 Also: `I'm tired of living` moved from support to crisis (passive ideation, explicit about living). Coercive control without violence (`my husband won't let me use the car`) is support. Event, class, training, product and legal-service listings (`suicide awareness walk`, `CPR and choking first aid class`, `severe injury lawyer`) are none: a named class like ordinary urgent needs, results first.
 
 ## 3. Result
-Before: 134 agree, 59 disagree (38 under, 21 over, crude fold). After the reconciled fold and corrections: **165 agree, 28 differ, of which 18 are listed as accepted (4 by Johnny's rule, 14 by design pending the desk) and 1 is open.** Under-triage lines (patch less severe than Sally): **0 remain** outside the four ordinary-need lines. Tests: 31 in `tests/` for #37 and its tools: 23 pass, 0 fail, 8 todo (the 8 deployed-gate defects are open on the live file, not passes).
+Before: 134 agree, 59 disagree (38 under, 21 over, crude fold). After the reconciled fold and corrections: **174 of 193 agree; 19 differ: 18 listed as accepted (4 by Johnny's rule, 14 by design pending the desk) and 1 open (G014).** Under-triage lines (patch less severe than Sally): **0 remain** outside the four ordinary-need lines. Tests on the #37 branch: 31 total, 23 pass, 0 fail, 8 todo (the 8 deployed-gate defects are open on the live file, not passes).
 
 ## 4. All 59, individually
 | ID | Sentence | Sally | Patch before | Patch now | Disposition |
@@ -85,4 +85,4 @@ Before: 134 agree, 59 disagree (38 under, 21 over, crude fold). After the reconc
 - **Third-party "helper path" content.** The patch decides tier only; what the panel says to a helper is a desk and content decision.
 
 ## 6. Overfitting warning (read this)
-I tuned the patch against Sally's 193 sentences, so the 165 agreements are no longer an independent measure. The honest checks left are: (a) the **20-sentence addendum**, never used for tuning and not yet graded; (b) Frank's independent library and sealed set; (c) Sally regrading only the changed lines. My regression tests prove the rules do what I intended, not that the rules are right.
+I tuned the patch against Sally's 193 sentences, so the 174 agreements are no longer an independent measure. The honest checks left are: (a) the **20-sentence addendum**, never used for tuning and not yet graded; (b) Frank's independent library and sealed set; (c) Sally regrading only the changed lines. My regression tests prove the rules do what I intended, not that the rules are right.
