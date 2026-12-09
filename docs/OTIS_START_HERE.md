@@ -2,7 +2,7 @@
 Dec 9 2026. We are moving from development to **website integration**. Nothing below deploys. Dan decides production; Deeds merges.
 
 ## The situation in five lines
-- 39 draft PRs on `dancratsenberg-max/broome-resources-hub`, none merged. Three more drafts on top: **#40 CI job**, built on the security package (#39).
+- 39 draft PRs on `dancratsenberg-max/broome-resources-hub`, none merged. One more draft on top: **#40 CI job**, built on the security package (#39).
 - They are **stacked** (each builds on the one before). Merge as merge commits, never squash.
 - Three independent tracks: crisis (#37, waiting on Sally's grading), search (#33, #36, trades #38, waiting on Frank's library and your seating), security (#39).
 - Your own file: `search-plus.js`. The trade vocabulary in #38 (`search/trade_vocabulary.cjs`, `expand(sentence)` returns `terms`) is for you to seat; the electric-bill guard must stay.
