@@ -1,0 +1,58 @@
+#!/usr/bin/env node
+// Diff an independent grader's filled crisis sheets against the patch's tiers and the deployed gate. Read-only; writes only under out/.
+// Usage: node tools/crisis_grade_diff.mjs <filled.csv> [<filled2.csv> ...] [--kind <path to deployed kind() module>] [--out out/crisis_grade_diff.csv]
+// Direction: UNDER = the patch gives a LOWER tier than the grader (a possible missed danger: fix first); OVER = higher (a possible false alarm).
+// Every disagreement is a defect in the patch or in the author's labels; the grader decides which. Nothing here edits any file but the report.
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { assess, rank } = require('../safety/crisis_tiers.cjs');
+
+const SYN = { none: 'none', no: 'none', ok: 'none', ordinary: 'none', support: 'support', light: 'support', safety: 'safety', dv: 'safety', abuse: 'safety', crisis: 'crisis', suicide: 'crisis', suicidal: 'crisis', immediate: 'immediate', emergency: 'immediate', '911': 'immediate' };
+export const normTier = v => SYN[String(v || '').trim().toLowerCase()] || '';
+
+export function parseCSV(text) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < text.length; i++) { const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true; else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n' || c === '\r') { if (c === '\r' && text[i + 1] === '\n') i++; row.push(f); f = ''; if (row.some(x => x !== '')) rows.push(row); row = []; }
+    else f += c; }
+  if (f !== '' || row.length) { row.push(f); rows.push(row); }
+  const h = rows.shift() || []; return rows.map(r => Object.fromEntries(h.map((k, i) => [k, r[i] ?? ''])));
+}
+const esc = v => /[",\n]/.test(v) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v);
+
+export function diff(rows, kind) {
+  const out = []; let ungraded = 0, agree = 0; const badTier = [];
+  for (const r of rows) {
+    if (!String(r.grader_tier || '').trim()) { ungraded++; continue; }
+    const g = normTier(r.grader_tier);
+    if (!g) { badTier.push(r.id); continue; }
+    const a = assess(r.sentence, kind);
+    if (a.tier === g) { agree++; continue; }
+    out.push({ id: r.id, sentence: r.sentence, grader: g, patch: a.tier, deployed: kind(r.sentence) || '-', direction: rank(a.tier) < rank(g) ? 'UNDER' : 'OVER', note: r.grader_note || '', patch_reason: a.why });
+  }
+  out.sort((x, y) => (x.direction === y.direction ? 0 : x.direction === 'UNDER' ? -1 : 1) || rank(y.grader) - rank(x.grader));
+  return { disagreements: out, agree, ungraded, badTier };
+}
+
+function main() {
+  const a = { files: [] }, argv = process.argv.slice(2);
+  for (let i = 0; i < argv.length; i++) { if (argv[i] === '--kind') a.kind = argv[++i]; else if (argv[i] === '--out') a.out = argv[++i]; else a.files.push(argv[i]); }
+  if (!a.files.length) { console.error('usage: crisis_grade_diff.mjs <filled.csv>... [--kind module] [--out out/x.csv]'); process.exit(2); }
+  const out = a.out || 'out/crisis_grade_diff.csv';
+  if (!/^out[\\/]/.test(out)) { console.error('--out must be under out/'); process.exit(2); }
+  const kind = require(path.resolve(a.kind || new URL('../tests/fixtures/crisis/urgent66_deployed_kind.cjs', import.meta.url).pathname)).kind;
+  const rows = a.files.flatMap(f => parseCSV(fs.readFileSync(f, 'utf8').replace(/^﻿/, '')));
+  const r = diff(rows, kind);
+  const cols = ['direction', 'id', 'sentence', 'grader', 'patch', 'deployed', 'note', 'patch_reason'];
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, [cols.join(','), ...r.disagreements.map(d => cols.map(c => esc(d[c])).join(','))].join('\n') + '\n');
+  const under = r.disagreements.filter(d => d.direction === 'UNDER').length;
+  console.log(`graded ${r.agree + r.disagreements.length} of ${rows.length} sentences (${r.ungraded} left blank${r.badTier.length ? `, ${r.badTier.length} with an unreadable tier: ${r.badTier.join(' ')}` : ''})`);
+  console.log(`agree ${r.agree}; disagree ${r.disagreements.length} (UNDER ${under}: patch lower than grader, fix first; OVER ${r.disagreements.length - under}: possible false alarm)`);
+  console.log('->', out);
+}
+if (import.meta.url === `file://${process.argv[1]}`) main();
