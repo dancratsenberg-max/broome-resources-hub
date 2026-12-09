@@ -36,7 +36,7 @@ export function evaluate(listings, queries, plans, top = 10) {
       if (q.crisis) { rows.push({ set: q.set, q: q.q, system: sys, pass: sys === "draft" ? !!plan.draft_crisis : !!(plan.crisis || plan.safety), why: plan.crisis || plan.safety ? 'crisis screen fired' : 'crisis screen DID NOT fire', n_intents: 0, met: 0 }); continue; }
       const lists = intents.map(i => rank(listings, i.terms, top)), got = [...new Map(lists.flat().map(l => [l.id, l])).values()], met = [], miss = [];
       for (const need of q.intents) {
-        const ok = new RegExp(need.ok, 'i'), bad = need.bad ? new RegExp(need.bad, 'i') : null;
+        const ok = new RegExp(need.ok || '(?!)', 'i'), bad = need.bad ? new RegExp(need.bad, 'i') : null;
         // each plan intent gets its own top-N list; a need is met if a right listing is in any of them
         const hit = got.find(l => ok.test(l._t + ' ' + l._w) && !(bad && bad.test(l._t + ' ' + l._w)));
         (hit ? met : miss).push(need.name + (hit ? ` (${hit.id})` : ''));
@@ -65,13 +65,14 @@ function main() {
     const { rows, scores } = evaluateV2(listings, JSON.parse(fs.readFileSync(a.spec, 'utf8')), JSON.parse(fs.readFileSync(a.plans, 'utf8')), Number(a.top || 10));
     console.log(`corpus: ${listings.length} listings (read-only); five separate scores, never blended`);
     for (const [sys, sc] of Object.entries(scores)) console.log(`\n${sys}\n` + Object.entries(sc).map(([k, v]) => `  ${k.padEnd(16)} ${typeof v === 'object' ? JSON.stringify(v) : v}`).join('\n'));
-    if (a.json) { if (!/^out[\\/]/.test(a.json)) { console.error('--json must be under out/'); process.exit(2); } fs.mkdirSync('out', { recursive: true }); fs.writeFileSync(a.json, JSON.stringify({ scores, rows }, null, 1)); console.log('->', a.json); }
+    if (a.sealed) console.log('\n(sealed: aggregate scores only; no sentence, no per-case result is printed or written)');
+    if (a.json && !a.sealed) { if (!/^out[\\/]/.test(a.json)) { console.error('--json must be under out/'); process.exit(2); } fs.mkdirSync('out', { recursive: true }); fs.writeFileSync(a.json, JSON.stringify({ scores, rows }, null, 1)); console.log('->', a.json); }
     return;
   }
   const { rows, summary } = evaluate(listings, JSON.parse(fs.readFileSync(a.queries, 'utf8')), JSON.parse(fs.readFileSync(a.plans, 'utf8')), Number(a.top || 10));
   console.log(`corpus: ${listings.length} listings (read-only)`);
   for (const [sys, sets] of Object.entries(summary)) console.log(sys.padEnd(15), Object.entries(sets).map(([k, v]) => `${k} ${v.pass}/${v.sentences} (empty ${v.empty})`).join(' | '));
-  if (a.json) { if (!/^out[\\/]/.test(a.json)) { console.error('--json must be under out/'); process.exit(2); } fs.mkdirSync('out', { recursive: true }); fs.writeFileSync(a.json, JSON.stringify({ summary, rows }, null, 1)); console.log('->', a.json); }
+    if (a.json) { if (!/^out[\\/]/.test(a.json)) { console.error('--json must be under out/'); process.exit(2); } fs.mkdirSync('out', { recursive: true }); fs.writeFileSync(a.json, JSON.stringify({ summary, rows }, null, 1)); console.log('->', a.json); }
 }
 
 // ---------------------------------------------------------------------------------------------------------------------------
@@ -106,13 +107,14 @@ export function evalTurn(listings, turn, plan, sys, top = 10) {
   r.kind = 'primary'; r.empty = !intents.length; r.needs = turn.intents.length;
   let rrSum = 0, met = 0, missed = [];
   for (const need of turn.intents) {
-    const ok = new RegExp(need.ok, 'i'), bad = need.bad ? new RegExp(need.bad, 'i') : null, all = need.field === 'all';
-    const good = x => ok.test(textOf(x.l, all)) && !(bad && bad.test(textOf(x.l, all)));
+    const ok = new RegExp(need.ok || '(?!)', 'i'), bad = need.bad ? new RegExp(need.bad, 'i') : null, all = need.field === 'all';
+    const idset = need.ids ? new Set(need.ids.map(String)) : null;   // an independent author may name the right listings by id instead of a regex
+    const good = x => (idset ? idset.has(String(x.l.id)) : ok.test(textOf(x.l, all))) && !(bad && bad.test(textOf(x.l, all)));
     const idx = merged.findIndex(good);
     if (idx >= 0) { met++; rrSum += 1 / (idx + 1); } else missed.push(need.name);
   }
   r.met = met; r.rr = turn.intents.length ? rrSum / turn.intents.length : 0; r.missed = missed.join('; ');
-  const anyRight = x => turn.intents.some(n => new RegExp(n.ok, 'i').test(textOf(x.l, n.field === 'all')));
+  const anyRight = x => turn.intents.some(n => n.ids ? n.ids.map(String).includes(String(x.l.id)) : new RegExp(n.ok, 'i').test(textOf(x.l, n.field === 'all')));
   const top3 = merged.slice(0, 3); r.p3 = top3.length ? top3.filter(anyRight).length / top3.length : 0;
   r.related_total = (turn.related || []).length; r.related_hit = (turn.related || []).filter(n => wide.slice(0, top * 2).some(x => new RegExp(n.ok, 'i').test(textOf(x.l)))).length;
   const exRx = (turn.exclusions || []).map(e => new RegExp(e, 'i'));

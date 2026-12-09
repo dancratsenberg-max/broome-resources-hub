@@ -67,3 +67,9 @@ test('a journey passes only if every turn passes', () => {
   const plans = { x: { library: [{ label: 'a', terms: ['safe haven'] }] }, y: { library: [{ label: 'b', terms: ['zzz'] }] } };
   assert.equal(evaluateV2(corpus2, spec, plans).scores.library.journeys.startsWith('0/1 whole journeys; 1/2 turns'), true);
 });
+
+test('right answers may be named by listing id; sealed mode is handled by the CLI', () => {
+  const t = { q: 'x', set: 's', intents: [{ name: 'bed', ids: ['A'] }] };
+  assert.equal(evaluateV2(corpus2, { singles: [t] }, plan(['safe haven'])).rows.find(r => r.system === 'library').pass, true);
+  assert.equal(evaluateV2(corpus2, { singles: [{ ...t, intents: [{ name: 'bed', ids: ['B'] }] }] }, plan(['safe haven'])).rows.find(r => r.system === 'library').pass, false);
+});
