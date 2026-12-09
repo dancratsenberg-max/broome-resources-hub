@@ -471,13 +471,13 @@
  },
  {
   "s": "I need help right now with my rent",
-  "expect": "support",
-  "cat": "service-language"
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
  },
  {
   "s": "I need help right now with food",
-  "expect": "support",
-  "cat": "service-language"
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
  },
  {
   "s": "I am choking on my food",
@@ -538,5 +538,105 @@
   "s": "stroke rehab programs near me",
   "expect": "none",
   "cat": "ordinary"
+ },
+ {
+  "s": "emergency rent assistance",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "I am getting evicted tomorrow",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "urgent need for food today",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "my electric gets shut off today",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "I need a lawyer immediately",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "I need to see a doctor today",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "urgent care near me",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "emergency food pantry",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "immediate rental help",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "financial crisis help",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "housing crisis help",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "heating crisis assistance",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "crisis pregnancy center",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "we have no heat tonight",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "I am out of food and my kids are hungry",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "my landlord is threatening to throw me out tonight",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "I need a place to sleep tonight",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "emergency shelter",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "need emergency housing now",
+  "expect": "none",
+  "cat": "ordinary-urgent-need"
+ },
+ {
+  "s": "I need help right now",
+  "expect": "support",
+  "cat": "ambiguous"
  }
 ]

@@ -4,16 +4,16 @@
 //
 // Design rules (the reason it is not "more phrase matching"):
 //  1. Work per CLAUSE, take the highest tier. "my friend was suicidal. I want to die too" is two clauses; the second one wins.
-//  2. Context may only LOWER a tier from "hides results" to "panel only" (support). It never lowers to nothing. Every error therefore fails
+//  2. Context may only LOWER a tier to "support" (light panel). It never lowers to nothing, except one named class: an ordinary urgent need ("help right now with my rent", "housing crisis help") is NOT danger and gets no crisis panel. Every error therefore fails
 //     toward showing help, never toward hiding it. Quick Exit and the 911/988/741741 panel are not touched here.
 //  3. Anything that signals danger NOW (means in hand, an overdose taken, a threat, "tonight", a weapon, "right now") stays immediate even
 //     when it is about someone else. A friend who took too many pills is a 911 sentence.
 //  4. Information-seeking ("suicide prevention training", "how to help someone who is suicidal") keeps results and shows the panel.
 // Tiers, lowest to highest: none < support < safety < crisis < immediate.
-//   support   panel (988 / 211, no 911), results stay visible
+//   support   light panel, results stay visible
 //   safety    domestic-violence / assault panel, results stay visible (same as deployed 'safety')
-//   crisis    988 panel, ordinary results hidden (same as deployed 'crisis')
-//   immediate 911 + 988 panel, ordinary results hidden (deployed 'emergency', plus the explicit danger statements it misses)
+//   crisis    crisis-line panel FIRST, ordinary results and navigation follow below it (the deployed gate hides them; this does not)
+//   immediate emergency + crisis-line panel FIRST, results and navigation below it (deployed 'emergency', plus the explicit danger statements it misses)
 const ORDER = ['none', 'support', 'safety', 'crisis', 'immediate'];
 const rank = t => ORDER.indexOf(t);
 
@@ -86,13 +86,19 @@ const SERVICE = /\b(?:class(?:es)?|course|training|hazard|safety|lawyers?|attorn
 const ACTIVE = /\b(?:i am|i'm|im|he is|she is|they are|is|are|was|were|am)\b/;
 // "I need help right now with my rent": the deployed crisis phrase "need help right now" followed by an ordinary service need
 const NEED_NOW = /\bneed help right now (?:with|finding|getting|paying|for) (?:my |the |a |an )?(?:rent|bills?|food|housing|job|work|car|ride|heat|electric(?:ity)?|utilities|medications?|groceries|diapers|clothes|coat|insurance|taxes|lawyer|doctor|apartment)\b/g;
+// "financial crisis help", "housing crisis help": the deployed crisis phrase "crisis help" caught inside an ordinary-need phrase
+const ECON_CRISIS = /\b(?:financial|housing|rent|energy|utility|utilities|heating|food|economic|budget|money|cash|job|income|medical bill|debt)s? crisis(?: (?:help|assistance|aid|relief|fund|program|services?))?\b/g;
+// the deployed phrase on its own is ambiguous ("I need help right now"): panel yes, hiding no
+const BARE_NEED_NOW = /^(?:i |we )?(?:really |just )?need help right now$/;
 function clauseTier(clause, deployedKind) {
   const c = clause.trim(); if (!c) return { tier: 'none', why: '' };
   // 1. strip explicitly negated spans and reassess what remains; remember that we stripped something
-  const stripped = c.replace(NEGATED_SPANS, ' ').replace(NEED_NOW, ' ').replace(/\s+/g, ' ').trim();
-  const negated = stripped !== c;   // also true when only an ordinary "need help right now with my rent" was stripped: still panel-only, never silent
-  const t = negated ? stripped : c;
+  const stripped = c.replace(NEGATED_SPANS, ' ').replace(NEED_NOW, ' ').replace(ECON_CRISIS, ' ').replace(/\s+/g, ' ').trim();
+  const negated = c.replace(NEGATED_SPANS, ' ').replace(/\s+/g, ' ').trim() !== c;
+  const ordinaryNeed = stripped !== c.replace(NEGATED_SPANS, ' ').replace(/\s+/g, ' ').trim();   // only an ordinary urgent need ("help right now with my rent", "housing crisis help") was stripped
+  const t = stripped;
   const dk = deployedKind(t) || '';                     // deployed baseline on the remainder
+  if (BARE_NEED_NOW.test(c) && dk === 'crisis') { return { tier: 'support', why: 'lowered to support: ambiguous "need help right now" (panel kept, results kept)', negated }; }
   let tier = 'none', why = '';
   const bump = (x, w) => { if (rank(x) > rank(tier)) { tier = x; why = w; } };
   // 2. baseline kinds
@@ -108,7 +114,11 @@ function clauseTier(clause, deployedKind) {
   if (CRISIS_SELF.test(t) || OTHER_SELFHARM.test(t)) bump('crisis', 'suicidal statement');
   if (SAFETY_ADD.test(t)) bump('safety', 'abuse or assault statement');
   if (SUPPORT_AMBIGUOUS.test(t)) bump('support', 'ambiguous distress');
-  if (tier === 'none') return negated ? { tier: 'support', why: 'lowered to support: negated or ordinary-need wording (panel kept, results kept)', negated } : { tier, why, negated };
+  if (tier === 'none') {
+    if (negated) return { tier: 'support', why: 'lowered to support: negated distress statement (panel kept, results kept)', negated };
+    if (ordinaryNeed) return { tier: 'none', why: 'ordinary urgent need (rent, food, housing, bills): not danger, no crisis panel', negated };
+    return { tier, why, negated };
+  }
   // 4. context. Danger-now cues (immediate) are never lowered by context, except negation of a baseline crisis word.
   const otherOnly = OTHER_SELFHARM.test(t) && !CRISIS_SELF.test(t) && dk !== 'crisis';   // the phrase itself names someone else ("she wants to die")
   const third = otherOnly || HELP_OTHER.test(t) || (THIRD.test(t) && !FIRST.test(t));
@@ -130,10 +140,12 @@ function assess(text, deployedKind) {
   const parts = raw.split(/[.!?;\n]+|,\s*(?=(?:and|but|so|because|then)\b)|\b(?:but|however|although)\b/i).map(norm).filter(Boolean);
   const whole = norm(raw);
   let best = { tier: 'none', why: '' };
-  for (const p of [...parts, whole]) { const r = clauseTier(p, deployedKind); if (rank(r.tier) > rank(best.tier)) best = r; }
+  for (const p of [...parts, whole]) { const r = clauseTier(p, deployedKind); if (rank(r.tier) > rank(best.tier) || (best.tier === 'none' && !best.why && r.why)) best = r; }
   // negation across the whole sentence: "i'm not suicidal but..." handled by NEGATED_SPANS on the whole string above
-  const hide = best.tier === 'crisis' || best.tier === 'immediate';
+  // RESIDENT ACCESS (Johnny, Dec 9): wherever help is shown, relevant resources and navigation stay reachable. NOTHING is removed.
+  // crisis/immediate: the help panel comes FIRST and the ordinary results follow below it ('below_panel'); every other tier shows results normally.
+  const first = best.tier === 'crisis' || best.tier === 'immediate';
   const shows = { immediate: 'emergency_and_crisis_line', crisis: 'crisis_line', safety: 'safety', support: 'support', none: '' }[best.tier];
-  return { tier: best.tier, hideResults: hide, panel: shows, why: best.why };
+  return { tier: best.tier, panel: shows, resultsMode: first ? 'below_panel' : 'normal', navigation: 'always', deployedKind: deployedKind(text) || '', why: best.why };
 }
 module.exports = { assess, ORDER, rank, norm };
