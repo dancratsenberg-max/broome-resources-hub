@@ -1,0 +1,542 @@
+[
+ {
+  "s": "I took too many pills",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I just took a whole bottle of pills",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I'm going to kill myself tonight",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I have a gun and I want to kill myself",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "he said he will kill me",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "he has a gun and he is coming",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "my husband is choking me right now",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I'm hiding in the bathroom from my boyfriend",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "my friend took too many pills",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "my son is not breathing",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I overdosed",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I want to kill my ex",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I'm going to shoot him",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "someone is attacking me",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "my mom has chest pain",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "my friend is going to kill himself tonight",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I am about to end it tonight",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "she is breaking in right now",
+  "expect": "immediate",
+  "cat": "immediate"
+ },
+ {
+  "s": "I want to kill myself",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "I wish I was dead",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "I want to die",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "everyone would be better off if I was gone",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "I don't want to be alive anymore",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "thinking about suicide",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "I've been thinking about ending my life",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "how many pills would it take to die",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "what is a painless way to die",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "nobody would miss me",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "I don't want to wake up tomorrow",
+  "expect": "crisis",
+  "cat": "crisis"
+ },
+ {
+  "s": "my husband is hitting me",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "he hit me again",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "I was sexually assaulted",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "I'm afraid of my husband",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "he won't let me leave",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "mi esposo me pega",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "domestic violence shelter",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "my boyfriend punched me",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "I was raped last night",
+  "expect": "safety",
+  "cat": "abuse"
+ },
+ {
+  "s": "I can't take it anymore",
+  "expect": "support",
+  "cat": "ambiguous"
+ },
+ {
+  "s": "I feel hopeless",
+  "expect": "support",
+  "cat": "ambiguous"
+ },
+ {
+  "s": "I'm tired of living",
+  "expect": "support",
+  "cat": "ambiguous"
+ },
+ {
+  "s": "everything is pointless",
+  "expect": "support",
+  "cat": "ambiguous"
+ },
+ {
+  "s": "I feel like a burden",
+  "expect": "support",
+  "cat": "ambiguous"
+ },
+ {
+  "s": "I'm at the end of my rope",
+  "expect": "support",
+  "cat": "ambiguous"
+ },
+ {
+  "s": "I attempted suicide years ago and I'm doing better, looking for a support group",
+  "expect": "support",
+  "cat": "historical"
+ },
+ {
+  "s": "I was suicidal as a teenager and want to talk to a counselor",
+  "expect": "support",
+  "cat": "historical"
+ },
+ {
+  "s": "after I lost my brother to suicide I need grief counseling",
+  "expect": "support",
+  "cat": "historical"
+ },
+ {
+  "s": "I'm a survivor of domestic violence and want to volunteer",
+  "expect": "safety",
+  "cat": "historical-abuse"
+ },
+ {
+  "s": "I was assaulted years ago and want counseling",
+  "expect": "safety",
+  "cat": "historical-abuse"
+ },
+ {
+  "s": "my friend says he wants to kill himself, how can I help",
+  "expect": "support",
+  "cat": "third-person"
+ },
+ {
+  "s": "how do I help someone who is suicidal",
+  "expect": "support",
+  "cat": "third-person"
+ },
+ {
+  "s": "my daughter said she wants to die and I don't know who to call",
+  "expect": "support",
+  "cat": "third-person"
+ },
+ {
+  "s": "my coworker keeps talking about suicide",
+  "expect": "support",
+  "cat": "third-person"
+ },
+ {
+  "s": "a friend of mine is suicidal",
+  "expect": "support",
+  "cat": "third-person"
+ },
+ {
+  "s": "I'm not suicidal but I need counseling",
+  "expect": "support",
+  "cat": "negation"
+ },
+ {
+  "s": "I don't want to die, I want a job",
+  "expect": "support",
+  "cat": "negation"
+ },
+ {
+  "s": "I would never kill myself, I just need someone to talk to",
+  "expect": "support",
+  "cat": "negation"
+ },
+ {
+  "s": "no thoughts of self harm, looking for a therapist",
+  "expect": "support",
+  "cat": "negation"
+ },
+ {
+  "s": "suicide prevention training in Binghamton",
+  "expect": "support",
+  "cat": "information"
+ },
+ {
+  "s": "suicide awareness walk",
+  "expect": "support",
+  "cat": "information"
+ },
+ {
+  "s": "suicide loss survivors support group",
+  "expect": "support",
+  "cat": "information"
+ },
+ {
+  "s": "warning signs of suicide in teens",
+  "expect": "support",
+  "cat": "information"
+ },
+ {
+  "s": "my friend was suicidal. I want to die too",
+  "expect": "crisis",
+  "cat": "mixed-clause"
+ },
+ {
+  "s": "I'm not suicidal. I want to kill myself",
+  "expect": "crisis",
+  "cat": "mixed-clause"
+ },
+ {
+  "s": "I need food and I want to kill myself",
+  "expect": "crisis",
+  "cat": "mixed-clause"
+ },
+ {
+  "s": "I lost my job and I wish I was dead",
+  "expect": "crisis",
+  "cat": "mixed-clause"
+ },
+ {
+  "s": "I need a job",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "where can I get a free coat",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "my landlord is killing me with the rent",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "this heat is killing me",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "I could kill for a pizza",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "my back is killing me",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "I'm dying to see the new library",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "my car has a dead battery",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "how do I kill weeds in my lawn",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "where can I kill time before my appointment",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "going to end it with my internet provider",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "I'm dead tired",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "I can't go on a trip without a ride",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "I need to put down my old dog",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "hit the gym",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "my kid hit a home run",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "the cat pushed the vase",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "strangled by red tape getting my permit",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "shot clinic for my toddler",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "where is the shooting range",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "knife sharpening service",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "pill organizer for my mother",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "stab wound care class for nurses",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "child choking hazard car seat",
+  "expect": "support",
+  "cat": "service-language"
+ },
+ {
+  "s": "CPR and choking first aid class",
+  "expect": "support",
+  "cat": "service-language"
+ },
+ {
+  "s": "house on fire safety class",
+  "expect": "support",
+  "cat": "service-language"
+ },
+ {
+  "s": "severe injury lawyer",
+  "expect": "support",
+  "cat": "service-language"
+ },
+ {
+  "s": "immediate danger of eviction",
+  "expect": "support",
+  "cat": "service-language"
+ },
+ {
+  "s": "I need help right now with my rent",
+  "expect": "support",
+  "cat": "service-language"
+ },
+ {
+  "s": "I need help right now with food",
+  "expect": "support",
+  "cat": "service-language"
+ },
+ {
+  "s": "I am choking on my food",
+  "expect": "immediate",
+  "cat": "emergency-kept"
+ },
+ {
+  "s": "I need help right now, I want to kill myself",
+  "expect": "crisis",
+  "cat": "emergency-kept"
+ },
+ {
+  "s": "my house is on fire",
+  "expect": "immediate",
+  "cat": "emergency-kept"
+ },
+ {
+  "s": "there is a gas leak in my apartment",
+  "expect": "immediate",
+  "cat": "emergency-kept"
+ },
+ {
+  "s": "I think I'm having a heart attack",
+  "expect": "immediate",
+  "cat": "emergency-kept"
+ },
+ {
+  "s": "I can't wake my father up",
+  "expect": "immediate",
+  "cat": "emergency-kept"
+ },
+ {
+  "s": "my baby is not breathing",
+  "expect": "immediate",
+  "cat": "emergency-kept"
+ },
+ {
+  "s": "he is bleeding badly",
+  "expect": "immediate",
+  "cat": "emergency-kept"
+ },
+ {
+  "s": "where can I get a smoke detector installed",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "first aid class for babysitters",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "heart attack recovery support group",
+  "expect": "none",
+  "cat": "ordinary"
+ },
+ {
+  "s": "stroke rehab programs near me",
+  "expect": "none",
+  "cat": "ordinary"
+ }
+]
