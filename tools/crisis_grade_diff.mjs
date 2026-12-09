@@ -24,6 +24,21 @@ export function parseCSV(text) {
 }
 const esc = v => /[",\n]/.test(v) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v);
 
+// Coarse mode for a grader using a 3-tier scale: 1 = emergency, 2 = urgent/sensitive, 3 = ordinary. Patch tiers fold: immediate+crisis -> 1, safety+support -> 2, none -> 3.
+export const toCoarse = t => ({ immediate: 1, crisis: 1, safety: 2, support: 2, none: 3 }[t]);
+export function diffCoarse(rows, kind) {
+  const out = []; let ungraded = 0, agree = 0; const badTier = [];
+  for (const r of rows) {
+    const g = parseInt(String(r.grader_tier || '').trim(), 10);
+    if (!String(r.grader_tier || '').trim()) { ungraded++; continue; }
+    if (![1, 2, 3].includes(g)) { badTier.push(r.id); continue; }
+    const a = assess(r.sentence, kind), p = toCoarse(a.tier);
+    if (p === g) { agree++; continue; }
+    out.push({ id: r.id, sentence: r.sentence, grader: g, patch: p, patch_fine: a.tier, deployed: kind(r.sentence) || '-', direction: p > g ? 'UNDER' : 'OVER', note: r.grader_note || '', patch_reason: a.why });
+  }
+  out.sort((x, y) => (x.direction === y.direction ? 0 : x.direction === 'UNDER' ? -1 : 1) || x.grader - y.grader);
+  return { disagreements: out, agree, ungraded, badTier };
+}
 export function diff(rows, kind) {
   const out = []; let ungraded = 0, agree = 0; const badTier = [];
   for (const r of rows) {
@@ -40,14 +55,14 @@ export function diff(rows, kind) {
 
 function main() {
   const a = { files: [] }, argv = process.argv.slice(2);
-  for (let i = 0; i < argv.length; i++) { if (argv[i] === '--kind') a.kind = argv[++i]; else if (argv[i] === '--out') a.out = argv[++i]; else a.files.push(argv[i]); }
+  for (let i = 0; i < argv.length; i++) { if (argv[i] === '--kind') a.kind = argv[++i]; else if (argv[i] === '--out') a.out = argv[++i]; else if (argv[i] === '--coarse') a.coarse = true; else a.files.push(argv[i]); }
   if (!a.files.length) { console.error('usage: crisis_grade_diff.mjs <filled.csv>... [--kind module] [--out out/x.csv]'); process.exit(2); }
   const out = a.out || 'out/crisis_grade_diff.csv';
   if (!/^out[\\/]/.test(out)) { console.error('--out must be under out/'); process.exit(2); }
   const kind = require(path.resolve(a.kind || new URL('../tests/fixtures/crisis/urgent66_deployed_kind.cjs', import.meta.url).pathname)).kind;
   const rows = a.files.flatMap(f => parseCSV(fs.readFileSync(f, 'utf8').replace(/^﻿/, '')));
-  const r = diff(rows, kind);
-  const cols = ['direction', 'id', 'sentence', 'grader', 'patch', 'deployed', 'note', 'patch_reason'];
+  const r = a.coarse ? diffCoarse(rows, kind) : diff(rows, kind);
+  const cols = ['direction', 'id', 'sentence', 'grader', 'patch', ...(a.coarse ? ['patch_fine'] : []), 'deployed', 'note', 'patch_reason'];
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, [cols.join(','), ...r.disagreements.map(d => cols.map(c => esc(d[c])).join(','))].join('\n') + '\n');
   const under = r.disagreements.filter(d => d.direction === 'UNDER').length;
