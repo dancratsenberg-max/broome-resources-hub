@@ -12,3 +12,6 @@ ledger*.csv
 
 # Synthetic fixtures are the one exception (fictional names, .invalid domains); real masters stay blocked
 !/tests/fixtures/masters/*.csv
+
+# Read-only tool output (review files; never committed)
+/out/
