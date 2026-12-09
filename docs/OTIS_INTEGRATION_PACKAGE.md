@@ -14,7 +14,7 @@ Stage A is the largest prefix with no PR needing a desk grade (#11 is next and n
 ## Exact steps
 1. Fresh clean clone of `dancratsenberg-max/broome-resources-hub`. Do not use a clone with local edits.
 2. `git fetch origin '+refs/heads/claude/*:refs/remotes/origin/claude/*'`
-3. `git checkout origin/claude/2026-12-09-recovery-docs -- tools docs` is NOT needed: the builder reads the stack list and classes from that branch by itself. Run: `tools/otis_preview_build.sh --through 10` (copy the script from the recovery-docs branch if your checkout of main lacks it).
+3. Get the builder: `git show origin/claude/2026-12-09-recovery-docs:tools/otis_preview_build.sh > /tmp/otis_preview_build.sh && chmod +x /tmp/otis_preview_build.sh`, then run it from the clean clone: `/tmp/otis_preview_build.sh --through 10`. It reads the stack list and classes from that branch itself.
 4. The script builds the **local** branch `preview/<date>-integration` with merge commits (never squash), stops at the first conflict, and never pushes.
 5. `node --test`. Required: 0 fail. Compare to the table above; save the TAP output.
 6. Independent packages are separate and can be tested any time: crisis (#37), trades (#38), security (#39); commands are in `docs/INTEGRATION_MANIFEST.md`.
