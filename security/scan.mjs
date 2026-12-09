@@ -19,7 +19,7 @@ export const RULES = [
 export const FORBIDDEN_FILES = [/(^|\/)master[^/]*\.csv$/i, /(^|\/)\.env(\.|$)/, /\.pem$/i, /\.p12$/i, /(^|\/)id_rsa$/];
 // Exact, reviewed false positives (public identifiers, not secrets). Matched on the whole trimmed line, so a real secret added to the same file is still caught.
 export const ALLOWED_LINES = [
-  { rule: 'generic-secret-assign', text: "export const TOKEN = 'broomeresourceshub';", why: 'robots.txt user-agent product token (public; appears in the published User-Agent string)' },
+  { rule: 'generic-secret-assign', text: "export const TOKEN = 'broomeresourceshub';", why: 'robots.txt user-agent product token (public; appears in the published User-Agent string)' }, // scan-allow: the allowlist entry itself
 ];
 export function luhnOk(m) { const d = m.replace(/\D/g, ''); let s = 0, alt = false; for (let i = d.length - 1; i >= 0; i--) { let n = +d[i]; if (alt) { n *= 2; if (n > 9) n -= 9; } s += n; alt = !alt; } return d.length >= 13 && s % 10 === 0; }
 
