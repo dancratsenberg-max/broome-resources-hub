@@ -1,0 +1,20 @@
+# CI: tests plus the security scanner. No third-party actions, no npm install, no secrets, read-only token.
+name: ci
+on:
+  pull_request:
+  push:
+    branches: ['claude/**']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Fetch the commit (plain git, no marketplace action)
+        run: |
+          git init -q .
+          git fetch -q --depth=1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "${{ github.sha }}"
+          git checkout -q FETCH_HEAD
+      - name: Tests and security scanner
+        run: node ci/run.mjs
