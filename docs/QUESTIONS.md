@@ -65,3 +65,10 @@ See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).
 
 ## Dec 9 desk note: why Broome went 23,855 to 23,854
 Desk correction (Dec 9, 15:32 ET): the Dec 8 pass count of 23,855 was correct on Dec 8. P-8700 (junk placeholder, description was a raw execution log) and P-9105 (a worker task note filed as a listing) were removed Dec 9 by the contamination fix. Governing figures: 23,854 / 3,940 / 9,874 = 37,668. Checked: neither id is in `manifest/masters_manifest.json`. The ids are permanent under R-5; these two are removals by the desk, not renumbering. Not run: a check that the removals are tombstoned in `brh_deleted_ids_v1` (that store is not in this repo).
+
+## Dec 9 desk rulings (pass 4 grading)
+- **911 screen (closed, part of Q-24):** Dan ruled Dec 9: no 911 emergency panel in Ask, because a non-emergency phrase could trigger it. The 988 panel stays as it is. Frank's 24 crisis phrases (fire, gas, carbon monoxide, stroke, choking, overdose, Spanish medical) stay out of any 911 screen permanently and route to shelves like every other phrase. Nothing for me to change.
+- **Frank's numbers:** my grading stands: 62 need ids not in r231 (he claimed 47), 0 split-word rows (he claimed 12). The desk's old seating figures (1,319 / 1,320) vs my measured 1,323 stay an open discrepancy; nobody adjusts to match.
+- **54 generic phrases:** held for a desk ruling.
+- **Evidence for Q-24:** the library alone routes 13 of the 15 failing census sentences, fish sandwich included (Node run of the library alone, not the live page). Q-24 (wiring into live Ask), Q-23 (Patch B Tioga/Jefferson) and Q-27 (Quick Exit) stay open for Dan.
+- **Registers:** targeted read stands; the desk names any register that needs a full read. P-8700 / P-9105 tombstone check belongs to the desk.
