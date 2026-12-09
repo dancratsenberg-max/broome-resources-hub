@@ -7,8 +7,8 @@ Merge **in this order, as merge commits (not squash)**: squashing a base changes
 Machine-readable list: `docs/pr_stack.json`.
 
 ## What was tested (Dec 9) — measured
-- `node tools/pr_stack_check.mjs --export <empty-dir>` merges the 31 heads in order inside git objects (no branch, no checkout, no push): **37/37 clean, no conflicts** (re-run Dec 9 after adding #32-#37). Final simulated tree `fd1ae4cb…`.
-- `node --test` on that exported tree: **377 tests: 360 pass, 0 fail, 1 skipped, 16 todo** (the same 8 deployed-gate defects listed once in #35 and once in #37) The 8 todo are the confirmed misses of the deployed crisis gate (#35): they stay `todo` until the desk grades the fix; they are not hidden failures. The skip needs `BRH_MASTERS_DIR` (all three masters); with it set, the manifest/preflight check runs against the real masters.
+- `node tools/pr_stack_check.mjs --export <empty-dir>` merges the 31 heads in order inside git objects (no branch, no checkout, no push): **37/37 clean, no conflicts** (re-run Dec 9 after adding #32-#37). Final simulated tree `248e378c…` (re-run after the resident-access change to #37).
+- `node --test` on that exported tree: **382 tests: 365 pass, 0 fail, 1 skipped (runner summary; two SKIP lines in the TAP), 16 todo** (the same 8 deployed-gate defects listed once in #35 and once in #37) The 8 todo are the confirmed misses of the deployed crisis gate (#35): they stay `todo` until the desk grades the fix; they are not hidden failures. The skip needs `BRH_MASTERS_DIR` (all three masters); with it set, the manifest/preflight check runs against the real masters.
 - Run on SYNTHETIC fixtures and the Dec 9 Broome master only. **Not run on a production-equivalent tree**, because that tree is desk-local (see `docs/DEPS_FOR_DEEDS.md`).
 
 ## When the production-equivalent tree arrives (the full test, desk steps in bold)
