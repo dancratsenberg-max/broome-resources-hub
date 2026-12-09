@@ -17,13 +17,17 @@ export const RULES = [
 ];
 // Master catalog CSVs hold client/resource data and must never be committed (standing rule).
 export const FORBIDDEN_FILES = [/(^|\/)master[^/]*\.csv$/i, /(^|\/)\.env(\.|$)/, /\.pem$/i, /\.p12$/i, /(^|\/)id_rsa$/];
+// Exact, reviewed false positives (public identifiers, not secrets). Matched on the whole trimmed line, so a real secret added to the same file is still caught.
+export const ALLOWED_LINES = [
+  { rule: 'generic-secret-assign', text: "export const TOKEN = 'broomeresourceshub';", why: 'robots.txt user-agent product token (public; appears in the published User-Agent string)' },
+];
 export function luhnOk(m) { const d = m.replace(/\D/g, ''); let s = 0, alt = false; for (let i = d.length - 1; i >= 0; i--) { let n = +d[i]; if (alt) { n *= 2; if (n > 9) n -= 9; } s += n; alt = !alt; } return d.length >= 13 && s % 10 === 0; }
 
 export function scanText(name, text) {
   const out = [];
   text.split('\n').forEach((line, i) => {
     if (/scan-allow:/.test(line)) return;
-    for (const r of RULES) { const m = line.match(r.re); if (m && (!r.check || r.check(m[0]))) out.push({ file: name, line: i + 1, rule: r.id }); }
+    for (const r of RULES) { const m = line.match(r.re); if (m && (!r.check || r.check(m[0])) && !ALLOWED_LINES.some(a => a.rule === r.id && a.text === line.trim())) out.push({ file: name, line: i + 1, rule: r.id }); }
   });
   return out;
 }

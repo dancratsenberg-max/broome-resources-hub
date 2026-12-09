@@ -32,3 +32,10 @@ test('CLI: clean tree exits 0, planted secret exits 1 and the value is never pri
   fs.writeFileSync(path.join(d, 'b.txt'), 'ssn 123-45-6789\n'); // scan-allow: fixture
   const r = run(); assert.equal(r.code, 1); assert.match(r.out, /ssn\tb\.txt:1/); assert.doesNotMatch(r.out, /123-45-6789/); // scan-allow: fixture
 });
+
+test('allowlist: the one reviewed public token line passes; a real secret on a similar line is still caught', async () => {
+  const { scanText } = await import('../security/scan.mjs');
+  assert.equal(scanText('pipeline/robots.mjs', "export const TOKEN = 'broomeresourceshub';").length, 0); // scan-allow: fixture
+  assert.equal(scanText('pipeline/robots.mjs', "export const TOKEN = 'abcd1234efgh5678ijkl';").length, 1); // scan-allow: fixture
+  assert.equal(scanText('x.js', "const token = 'broomeresourceshub';").length, 1); // scan-allow: fixture
+});
