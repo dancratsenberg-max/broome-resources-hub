@@ -62,3 +62,6 @@ Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `
 
 ## Answered
 See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).
+
+## Dec 9 desk note: why Broome went 23,855 to 23,854
+Desk correction (Dec 9, 15:32 ET): the Dec 8 pass count of 23,855 was correct on Dec 8. P-8700 (junk placeholder, description was a raw execution log) and P-9105 (a worker task note filed as a listing) were removed Dec 9 by the contamination fix. Governing figures: 23,854 / 3,940 / 9,874 = 37,668. Checked: neither id is in `manifest/masters_manifest.json`. The ids are permanent under R-5; these two are removals by the desk, not renumbering. Not run: a check that the removals are tombstoned in `brh_deleted_ids_v1` (that store is not in this repo).
