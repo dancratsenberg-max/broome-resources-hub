@@ -1,4 +1,4 @@
-# PR merge sequence (37 draft PRs, #1-#37; three tracks) — prepared, tested by simulation, NOT merged
+# PR merge sequence (39 draft PRs, #1-#39; three tracks plus the security package; see docs/INTEGRATION_MANIFEST.md) — prepared, tested by simulation, NOT merged
 Vinny, Dec 9 2026. Nothing here merges into main or deploys. Merging is the desk's, on Dan's authorization.
 
 ## Order
