@@ -16,6 +16,10 @@ Client data isolation, access controls and reliable automated testing matter mor
 ## What this package adds
 `node security/scan.mjs [--staged]` scans tracked and untracked files for private keys, cloud/GitHub/Slack/Anthropic tokens, quoted secret assignments, SSNs and Luhn-valid card numbers, and flags master CSVs, `.env`, `.pem` and key files by name. It never prints a matched value. A line marked `scan-allow:` is skipped (used only on its own test fixtures). Result on current main plus this package: clean. 6 tests pass.
 
+## Companion documents in this package
+- `docs/CLIENT_ISOLATION_ARCHITECTURE.md` (proposal) with `security/tenant_guard.mjs` (tested reference, used by nothing live)
+- `docs/BRANCH_PROTECTION_RECOMMENDATIONS.md` (advice only)
+
 ## Gaps I am NOT closing (stated plainly)
 1. **Branch protection and required reviews**: GitHub settings are Dan's; I cannot see or change them. Recommended: protect main, require a PR, forbid force-push.
 2. **Client data isolation**: the repo contains no multi-client data model. Before any second client's data is stored, there needs to be a design (separate storage per client, no shared D1 table without a client key, Worker auth). That design does not exist yet.
