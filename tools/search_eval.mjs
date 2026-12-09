@@ -53,7 +53,7 @@ export function evaluate(listings, queries, plans, top = 10) {
 }
 
 export function loadListings(csvText) {
-  return parseCSV(csvText.replace(/^﻿/, '')).map(r => ({ id: r.id, _t: String(r.title || '').toLowerCase(), _w: String(r.what || '').toLowerCase(), _o: String(r.who || '').toLowerCase() }));
+  return parseCSV(csvText.replace(/^﻿/, '')).map(r => ({ id: r.id, _t: String(r.title || '').toLowerCase(), _w: String(r.what || '').toLowerCase(), _o: String(r.who || '').toLowerCase(), phone: String(r.phone || '').trim() }));
 }
 
 function main() {
@@ -109,7 +109,7 @@ export function evalTurn(listings, turn, plan, sys, top = 10) {
   for (const need of turn.intents) {
     const ok = new RegExp(need.ok || '(?!)', 'i'), bad = need.bad ? new RegExp(need.bad, 'i') : null, all = need.field === 'all';
     const idset = need.ids ? new Set(need.ids.map(String)) : null;   // an independent author may name the right listings by id instead of a regex
-    const good = x => (idset ? idset.has(String(x.l.id)) : ok.test(textOf(x.l, all))) && !(bad && bad.test(textOf(x.l, all)));
+    const good = x => (need.phone ? !!x.l.phone : true) && (idset ? idset.has(String(x.l.id)) : ok.test(textOf(x.l, all))) && !(bad && bad.test(textOf(x.l, all)));
     const idx = merged.findIndex(good);
     if (idx >= 0) { met++; rrSum += 1 / (idx + 1); } else missed.push(need.name);
   }
@@ -140,6 +140,7 @@ export function evaluateV2(listings, spec, plans, top = 10) {
       related: `${rel[0]}/${rel[1]}`,
       ranking: { mean_reciprocal_rank: +(P.reduce((a, r) => a + r.rr, 0) / (P.length || 1)).toFixed(3), precision_at_3: +(P.reduce((a, r) => a + r.p3, 0) / (P.length || 1)).toFixed(3) },
       exclusions: `${ex.reduce((a, r) => a + r.exclusion_hits, 0)} wrong-kind hits in top 5 across ${ex.length} guarded sentences`,
+      trades: (() => { const T = P.filter(r => r.set === 'trades'); return `${T.filter(r => r.pass).length}/${T.length} direct-name trade searches (right trade AND a phone number: basic info only, per Dan's trades rulings)`; })(),
       fallback_honest: `${F.filter(r => r.pass).length}/${F.length}`,
       crisis: `${C.filter(r => r.pass).length}/${C.length}`,
       journeys: `${Object.values(J).filter(ts => ts.every(r => r.pass)).length}/${Object.keys(J).length} whole journeys; ${Object.values(J).flat().filter(r => r.pass).length}/${Object.values(J).flat().length} turns`,

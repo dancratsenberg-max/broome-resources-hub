@@ -30,3 +30,20 @@ Crisis is graded against the DEPLOYED `urgent66.js` `kind()` logic (fixture on t
 - Exclusion guards found 0 wrong-kind hits (5 guarded sentences), so the animal-shelter risk did not show up here; the test exists to catch it if it does.
 
 Not run: Tioga and Jefferson corpora, the live phase20 index, or a ranker trained by anyone but me. Spec answers are my regexes for "right listing", not desk grading.
+
+## Electrician case (Dan's trades rulings, RULINGS-LEDGER, "Trades: same search parameters, BASIC INFO ONLY" and "lean capture for direct trades")
+Source: Dan, rulings ledger entries of the ~11:58 AM sitting and the ~11:30 PM sitting: plumbers, electricians, mechanics, dentists are found by their plain name through the same search; their listings carry basic info only (name, trade, town, phone/address, link). So the test is: a resident types the plain trade word and gets the right trade WITH a phone number. Spec: `tests/fixtures/search_eval/spec_trades.json` (12 direct-name searches, 2 short journeys, 5 turns). Scored separately as `trades`.
+
+| System | trades (direct name + phone) | MRR | whole journeys |
+|---|---|---|---|
+| library alone | 3/17 | .18 | 0/2 |
+| search-plus (filed) | 4/17 | .24 | 0/2 |
+| combined (filed) | 7/17 | .41 | 0/2 |
+| search-plus (my fixes) | 6/17 | .35 | 0/2 |
+| combined (my fixes) | 9/17 | .53 | 0/2 |
+
+Passes: electrician, mechanic, dentist ("I need an electrician", "dentist near me" too). Fails: plumber, roofer, HVAC, locksmith, "someone to look at my roof".
+**These are not data gaps.** The Dec 9 Broome master holds 120 plumbing listings (105 with a phone), 132 roofing (120), 151 heating/HVAC (139), 12 locksmith (12). The evaluator matches whole words, and the plans say "plumber"/"roofer" while listings say "plumbing"/"roofing". Whether the live ranker stems is unknown (the phase20 index is not available, D-3), so this shows a vocabulary gap in the plan terms, not a measured live failure. Fix for Otis: map plumber->plumbing, roofer->roofing, HVAC->heating/furnace, locksmith->locksmith, and re-run.
+
+## Resource Intelligence
+Johnny says the design was filed today by Deeds/Frank. I searched Drive (titles, full text, today's filings), Notion and past chats and could not locate it. No journey was invented; the evaluator already accepts any journey in the spec format, so adding it is a spec file, not code. See `docs/RESTART_CHECKPOINT.md` for the ask.

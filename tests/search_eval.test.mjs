@@ -73,3 +73,10 @@ test('right answers may be named by listing id; sealed mode is handled by the CL
   assert.equal(evaluateV2(corpus2, { singles: [t] }, plan(['safe haven'])).rows.find(r => r.system === 'library').pass, true);
   assert.equal(evaluateV2(corpus2, { singles: [{ ...t, intents: [{ name: 'bed', ids: ['B'] }] }] }, plan(['safe haven'])).rows.find(r => r.system === 'library').pass, false);
 });
+
+test('trades score: a direct-name trade search needs the right trade AND a phone number (basic info only)', () => {
+  const c = loadListings('id,title,what,who,phone\nA,Bright Electric LLC,Electrician,,607-555-0100\nB,Spark Electric Inc,Electrician,,\n');
+  const t = { q: 'x', set: 'trades', intents: [{ name: 'electrician', ok: 'electric', phone: true }] };
+  assert.equal(evaluateV2(c, { singles: [t] }, { x: { library: [{ label: 'l', terms: ['bright electric'] }] } }).scores.library.trades.startsWith('1/1'), true);
+  assert.equal(evaluateV2(c, { singles: [t] }, { x: { library: [{ label: 'l', terms: ['spark electric'] }] } }).scores.library.trades.startsWith('0/1'), true);
+});

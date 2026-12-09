@@ -1,0 +1,203 @@
+{
+ "singles": [
+  {
+   "q": "electrician",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "electrician",
+     "ok": "electrician|electrical contractor|electric(?:al)? (?:contractors?|services?|inc|llc|co\\b)|\\belectric\\b",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "plumber",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "plumber",
+     "ok": "plumb",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "mechanic",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "mechanic",
+     "ok": "mechanic|auto repair|automotive|garage|car repair",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "dentist",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "dentist",
+     "ok": "dentist|dental",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "locksmith",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "locksmith",
+     "ok": "locksmith",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "roofer",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "roofer",
+     "ok": "roof",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "HVAC",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "HVAC",
+     "ok": "hvac|heating|furnace|air conditioning",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "I need an electrician",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "electrician",
+     "ok": "electrician|electrical contractor|electric(?:al)? (?:contractors?|services?|inc|llc|co\\b)|\\belectric\\b",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "need a plumber",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "plumber",
+     "ok": "plumb",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "my furnace stopped working",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "heating",
+     "ok": "hvac|heating|furnace|air conditioning",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "I need a good mechanic",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "mechanic",
+     "ok": "mechanic|auto repair|automotive|garage|car repair",
+     "phone": true
+    }
+   ]
+  },
+  {
+   "q": "dentist near me",
+   "set": "trades",
+   "intents": [
+    {
+     "name": "dentist",
+     "ok": "dentist|dental",
+     "phone": true
+    }
+   ]
+  }
+ ],
+ "journeys": [
+  {
+   "id": "new-house",
+   "turns": [
+    {
+     "q": "I need an electrician to rewire my kitchen",
+     "set": "trades",
+     "intents": [
+      {
+       "name": "electrician",
+       "ok": "electrician|electrical contractor|electric(?:al)? (?:contractors?|services?|inc|llc|co\\b)|\\belectric\\b",
+       "phone": true
+      }
+     ]
+    },
+    {
+     "q": "and a plumber for the same job",
+     "set": "trades",
+     "intents": [
+      {
+       "name": "plumber",
+       "ok": "plumb",
+       "phone": true
+      }
+     ]
+    },
+    {
+     "q": "and someone to look at my roof",
+     "set": "trades",
+     "intents": [
+      {
+       "name": "roofer",
+       "ok": "roof",
+       "phone": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "car-and-teeth",
+   "turns": [
+    {
+     "q": "my car is making a noise",
+     "set": "trades",
+     "intents": [
+      {
+       "name": "mechanic",
+       "ok": "mechanic|auto repair|automotive|garage|car repair",
+       "phone": true
+      }
+     ]
+    },
+    {
+     "q": "also my tooth hurts",
+     "set": "trades",
+     "intents": [
+      {
+       "name": "dentist",
+       "ok": "dentist|dental",
+       "phone": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
