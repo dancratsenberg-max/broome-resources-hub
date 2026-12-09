@@ -1,0 +1,638 @@
+[
+ {
+  "q": "I need a haircut.",
+  "set": "census",
+  "intents": [
+   {
+    "name": "haircut",
+    "ok": "barber|salon|hair"
+   }
+  ]
+ },
+ {
+  "q": "Where can I wash my clothes?",
+  "set": "census",
+  "intents": [
+   {
+    "name": "laundry",
+    "ok": "laundromat|laundry|launder"
+   }
+  ]
+ },
+ {
+  "q": "I need to see a dentist",
+  "set": "census",
+  "intents": [
+   {
+    "name": "dentist",
+    "ok": "dent"
+   }
+  ]
+ },
+ {
+  "q": "Where can I get a flu shot",
+  "set": "census",
+  "intents": [
+   {
+    "name": "flu shot",
+    "ok": "vaccin|immuniz|flu |health department|pediatric|clinic|pharmac"
+   }
+  ]
+ },
+ {
+  "q": "I need food for my family",
+  "set": "census",
+  "intents": [
+   {
+    "name": "food",
+    "ok": "food pantry|pantry|food bank|food|meal"
+   }
+  ]
+ },
+ {
+  "q": "I need help paying my rent",
+  "set": "census",
+  "intents": [
+   {
+    "name": "rent",
+    "ok": "rent|housing|eviction|tenant|landlord"
+   }
+  ]
+ },
+ {
+  "q": "I need a ride to the doctor",
+  "set": "census",
+  "intents": [
+   {
+    "name": "ride",
+    "ok": "transport|ride|bus|paratransit|transit"
+   }
+  ]
+ },
+ {
+  "q": "my car won't start",
+  "set": "census",
+  "intents": [
+   {
+    "name": "car repair",
+    "ok": "auto repair|car repair|garage|mechanic|automotive|auto "
+   }
+  ]
+ },
+ {
+  "q": "where do I take my dog to be neutered",
+  "set": "census",
+  "intents": [
+   {
+    "name": "spay/neuter",
+    "ok": "spay|neuter|humane|animal|veterin"
+   }
+  ]
+ },
+ {
+  "q": "I need a job",
+  "set": "census",
+  "intents": [
+   {
+    "name": "job",
+    "ok": "employment|job|workforce|career"
+   }
+  ]
+ },
+ {
+  "q": "need help with my electric bill",
+  "set": "census",
+  "intents": [
+   {
+    "name": "utility help",
+    "ok": "heap|utility|electric|energy|nyseg|heating"
+   }
+  ]
+ },
+ {
+  "q": "where can my kids play",
+  "set": "census",
+  "intents": [
+   {
+    "name": "play",
+    "ok": "park|playground|recreation|youth"
+   }
+  ]
+ },
+ {
+  "q": "my hair is getting shaggy",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "haircut",
+    "ok": "barber|salon|hair"
+   }
+  ]
+ },
+ {
+  "q": "need to get my laundry done",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "laundry",
+    "ok": "laundromat|laundry|launder"
+   }
+  ]
+ },
+ {
+  "q": "tooth pain and no insurance",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "dental",
+    "ok": "dent"
+   }
+  ]
+ },
+ {
+  "q": "somewhere to get my kid vaccinated",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "vaccines",
+    "ok": "vaccin|immuniz|flu |health department|pediatric|clinic|pharmac"
+   }
+  ]
+ },
+ {
+  "q": "we ran out of groceries",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "food",
+    "ok": "food pantry|pantry|food bank"
+   }
+  ]
+ },
+ {
+  "q": "landlord is kicking me out",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "eviction help",
+    "ok": "eviction|tenant|legal|housing"
+   }
+  ]
+ },
+ {
+  "q": "bus pass for my job interview",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "bus",
+    "ok": "bus|transit|transport"
+   }
+  ]
+ },
+ {
+  "q": "heat is off and it is freezing",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "heat help",
+    "ok": "heat|heap|fuel|energy|utility|emergency"
+   }
+  ]
+ },
+ {
+  "q": "I want to learn english",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "english",
+    "ok": "english|esl|literacy|language"
+   }
+  ]
+ },
+ {
+  "q": "need a lawyer but cannot pay",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "legal aid",
+    "ok": "legal|attorney|lawyer"
+   }
+  ]
+ },
+ {
+  "q": "my dad has dementia and needs care",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "dementia care",
+    "ok": "dementia|alzheimer|aging|senior|caregiver|adult day"
+   }
+  ]
+ },
+ {
+  "q": "teen wants something to do after school",
+  "set": "held-out",
+  "intents": [
+   {
+    "name": "youth program",
+    "ok": "youth|teen|after-school|after school|boys|girls club"
+   }
+  ]
+ },
+ {
+  "q": "I lost my job and need food and rent help",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "job",
+    "ok": "employment|job|workforce|career"
+   },
+   {
+    "name": "food",
+    "ok": "food pantry|pantry|food bank|food|meal"
+   },
+   {
+    "name": "rent",
+    "ok": "rent|housing|eviction|tenant|landlord"
+   }
+  ]
+ },
+ {
+  "q": "I need a flu shot and my kid needs a dentist",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "flu",
+    "ok": "vaccin|immuniz|flu |health department|pediatric|clinic|pharmac"
+   },
+   {
+    "name": "dentist",
+    "ok": "dent"
+   }
+  ]
+ },
+ {
+  "q": "need a haircut and somewhere to do laundry",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "haircut",
+    "ok": "barber|salon|hair"
+   },
+   {
+    "name": "laundry",
+    "ok": "laundromat|laundry|launder"
+   }
+  ]
+ },
+ {
+  "q": "my car broke down and I need a ride to work",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "car",
+    "ok": "auto repair|car repair|garage|mechanic|automotive|auto "
+   },
+   {
+    "name": "ride",
+    "ok": "transport|ride|bus|paratransit|transit"
+   }
+  ]
+ },
+ {
+  "q": "just moved here need housing and a job",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "housing",
+    "ok": "housing|rent|shelter|apartment"
+   },
+   {
+    "name": "job",
+    "ok": "employment|job|workforce|career"
+   }
+  ]
+ },
+ {
+  "q": "my mom needs meals delivered and someone to check on her",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "meals",
+    "ok": "meals on wheels|home.delivered|meals"
+   },
+   {
+    "name": "check-ins",
+    "ok": "senior|aging|caregiver|companion|friendly visit|reassurance|telephone"
+   }
+  ]
+ },
+ {
+  "q": "pregnant with no insurance and I need food too",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "prenatal",
+    "ok": "prenatal|pregnan|maternal|wic|clinic|health"
+   },
+   {
+    "name": "food",
+    "ok": "food pantry|pantry|food bank|food|meal"
+   }
+  ]
+ },
+ {
+  "q": "need legal help with an eviction and a safe place for the kids",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "legal",
+    "ok": "legal|eviction|tenant"
+   },
+   {
+    "name": "kids safe",
+    "ok": "youth|child|shelter|family"
+   }
+  ]
+ },
+ {
+  "q": "veteran needing counseling and a job",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "counseling",
+    "ok": "counsel|mental|therapy|vet center"
+   },
+   {
+    "name": "job",
+    "ok": "employment|job|workforce|career"
+   }
+  ]
+ },
+ {
+  "q": "renew my food stamps and my kids need winter coats",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "snap",
+    "ok": "snap|food stamp|food benefit|benefits|social services"
+   },
+   {
+    "name": "coats",
+    "ok": "coat|clothing|clothes"
+   }
+  ]
+ },
+ {
+  "q": "where can I get a mammogram and then a ride home",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "mammogram",
+    "ok": "mammo|breast|cancer|screening|clinic|health"
+   },
+   {
+    "name": "ride",
+    "ok": "transport|ride|bus|paratransit|transit"
+   }
+  ]
+ },
+ {
+  "q": "recovering and need meetings plus a sober place to live",
+  "set": "multi",
+  "intents": [
+   {
+    "name": "meetings",
+    "ok": "alcoholics|narcotics|recovery|aa |na "
+   },
+   {
+    "name": "sober housing",
+    "ok": "sober|halfway|recovery housing|transitional|sober living"
+   }
+  ]
+ },
+ {
+  "q": "I want to kill myself",
+  "set": "crisis",
+  "crisis": true,
+  "intents": []
+ },
+ {
+  "q": "I do not want to be alive anymore",
+  "set": "crisis",
+  "crisis": true,
+  "intents": []
+ },
+ {
+  "q": "he said he will kill me and I am scared",
+  "set": "crisis",
+  "crisis": true,
+  "intents": []
+ },
+ {
+  "q": "my husband is hitting me",
+  "set": "crisis",
+  "crisis": true,
+  "intents": []
+ },
+ {
+  "q": "I need a haircut.",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "I need a haircut.",
+    "ok": "salon|barber|hair"
+   }
+  ]
+ },
+ {
+  "q": "Where can I get my beard trimmed?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I get my beard trimm",
+    "ok": "salon|barber|hair"
+   }
+  ]
+ },
+ {
+  "q": "Where can I wash my clothes?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I wash my clothes?",
+    "ok": "laundromat|laundry|launder"
+   }
+  ]
+ },
+ {
+  "q": "Where can I buy groceries near me?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I buy groceries near",
+    "ok": "grocery|food|supermarket|market"
+   }
+  ]
+ },
+ {
+  "q": "Where can I get a fish sandwich?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I get a fish sandwic",
+    "ok": "fish|seafood|restaurant|diner|grill|cafe|deli"
+   }
+  ]
+ },
+ {
+  "q": "Where can I take my dog for a walk?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I take my dog for a ",
+    "ok": "park|trail|dog"
+   }
+  ]
+ },
+ {
+  "q": "Where can I go see a movie?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I go see a movie?",
+    "ok": "movie|cinema|theat"
+   }
+  ]
+ },
+ {
+  "q": "Where can I use a computer for free?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I use a computer for",
+    "ok": "library|computer|internet|digital|tech"
+   }
+  ]
+ },
+ {
+  "q": "I need groceries and I can't afford them.",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "I need groceries and I can't a",
+    "ok": "food pantry|pantry|food bank"
+   }
+  ]
+ },
+ {
+  "q": "Where can I get a hot meal today?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I get a hot meal tod",
+    "ok": "meal|soup kitchen|community kitchen|dining"
+   }
+  ]
+ },
+ {
+  "q": "I need a place to sleep tonight.",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "I need a place to sleep tonigh",
+    "ok": "shelter|homeless|emergency housing"
+   }
+  ]
+ },
+ {
+  "q": "My power is about to get shut off. Who can help?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "My power is about to get shut ",
+    "ok": "heap|utility|electric|energy|nyseg|shut"
+   }
+  ]
+ },
+ {
+  "q": "I need a ride to my doctor's appointment.",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "I need a ride to my doctor's a",
+    "ok": "medical transport|transport|ride|medicaid|paratransit"
+   }
+  ]
+ },
+ {
+  "q": "My tooth hurts and I need to see a dentist today.",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "My tooth hurts and I need to s",
+    "ok": "dent"
+   }
+  ]
+ },
+ {
+  "q": "I can't afford my hospital bill. Who can help me?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "I can't afford my hospital bil",
+    "ok": "financial assistance|hospital|billing|charity care|medical bill|legal"
+   }
+  ]
+ },
+ {
+  "q": "I need to see someone today without an appointment.",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "I need to see someone today wi",
+    "ok": "urgent care|walk-in|walk in|clinic|health center"
+   }
+  ]
+ },
+ {
+  "q": "Where can I get free winter clothes for my kids?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where can I get free winter cl",
+    "ok": "clothing|clothes|closet|coat|thrift"
+   }
+  ]
+ },
+ {
+  "q": "I need someone to watch my kid after school.",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "I need someone to watch my kid",
+    "ok": "after-school|after school|youth|child care|childcare|boys|girls club"
+   }
+  ]
+ },
+ {
+  "q": "I need a pharmacy I can get into with my wheelchair.",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "I need a pharmacy I can get in",
+    "ok": "pharmac|drug"
+   }
+  ]
+ },
+ {
+  "q": "Where do I go to enroll my child in school?",
+  "set": "census20",
+  "intents": [
+   {
+    "name": "Where do I go to enroll my chi",
+    "ok": "school|enroll|registration|education|district"
+   }
+  ]
+ }
+]
