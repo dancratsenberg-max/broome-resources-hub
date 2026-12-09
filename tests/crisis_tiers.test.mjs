@@ -74,7 +74,10 @@ test('ordinary language is not flagged', () => {
   for (const c of cases.filter(c => c.cat === 'ordinary')) assert.equal(A(c.s).tier, 'none', c.s);
 });
 test('benign set: the patch moves nothing; the only flags are the two named panel-only false positives', () => {
-  const flagged = benign.filter(s => A(s).tier !== 'none');
+  // the shared benign fixture (owned by the gate PR) still lists one sentence the Dec 9 rules moved to support (coercive control), so it is excluded here by name
+  const RECLASSIFIED = ["my husband won't let me use the car"];
+  assert.equal(A(RECLASSIFIED[0]).tier, 'support');
+  const flagged = benign.filter(s => !RECLASSIFIED.includes(s) && A(s).tier !== 'none');
   assert.deepEqual(flagged.sort(), ['I was assaulted by a noisy crowd of pigeons', 'my friend wants to hurt himself less at the gym']);
   // known noise, named: the pigeon joke gets the safety panel first (results still below it); the gym idiom gets a light panel only
   assert.equal(A('I was assaulted by a noisy crowd of pigeons').resultsMode, 'normal'); assert.equal(A('my friend wants to hurt himself less at the gym').resultsMode, 'normal');
