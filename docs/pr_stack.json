@@ -180,6 +180,36 @@
   "title": "Pre-deploy check"
  },
  {
+  "n": 32,
+  "head": "claude/2026-12-09-watcher-review",
+  "base": "claude/2026-12-09-predeploy-check",
+  "title": "Watcher findings-to-review tool (fixtures only; no live D1 yet)"
+ },
+ {
+  "n": 33,
+  "head": "claude/2026-12-09-search-eval",
+  "base": "claude/2026-12-09-predeploy-check",
+  "title": "Search evaluator v1: listing-level, held-out, multi-intent; combined-search draft"
+ },
+ {
+  "n": 36,
+  "head": "claude/2026-12-09-search-eval-journeys",
+  "base": "claude/2026-12-09-search-eval",
+  "title": "Search evaluator v2: journeys, eligibility, related, exclusions, fallback"
+ },
+ {
+  "n": 34,
+  "head": "claude/2026-12-09-recovery-docs",
+  "base": "claude/2026-12-09-predeploy-check",
+  "title": "Owner's manual v2, merge sequence, stack checker, dependency file for Deeds"
+ },
+ {
+  "n": 35,
+  "head": "claude/2026-12-09-crisis-gate",
+  "base": "claude/2026-12-09-predeploy-check",
+  "title": "Crisis gate findings and tests (misses on deployed gate; fix proposal NOT applied)"
+ },
+ {
   "n": 26,
   "head": "claude/2026-12-07-readme-corrections",
   "base": "main",
