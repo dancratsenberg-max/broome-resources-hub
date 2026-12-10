@@ -117,6 +117,8 @@ describe('the desk markers, one by one', () => {
     const w = goodTree();
     put(w, 'ayuda.html', '<html lang="es">Llame al 911</html>'); assert.equal(status(check(w), 'spanish_page'), 'FAIL');
     put(w, 'ev-charging.html', '<h1>Chargers</h1>'); assert.equal(status(check(w), 'ev_charging'), 'FAIL');
+    put(w, 'ev-charging.html', '<h1>EV Charging Finder</h1>'); assert.equal(status(check(w), 'ev_charging'), 'PASS'); // case-insensitive (Dec 9)
+    put(w, 'ev-charging.html', '<h1>Chargers</h1>');
     put(w, 'ev-map.html', 'Electric Vehicle map'); fs.rmSync(path.join(w, 'ev-charging.html')); assert.equal(status(check(w), 'ev_charging'), 'PASS');
     put(w, 'alerts/index.html', '<h1>Alerts</h1>'); assert.equal(status(check(w), 'invite_only_alerts'), 'FAIL');
   });
@@ -247,4 +249,29 @@ describe('CLI', () => {
   test('bad arguments exit 2, never a pass', () => {
     assert.equal(cli().status, 2); assert.equal(cli('/nonexistent/path').status, 2); assert.equal(cli(goodTree(), '--county', 'cortland').status, 2);
   });
+});
+
+describe('approved homepage redesign (--approved-redesign)', () => {
+  const mk = (liveIdx, buildIdx) => { const live = goodTree(), build = goodTree(); put(live, 'index.html', liveIdx); put(build, 'index.html', buildIdx); return { live, build }; };
+  const run = (b, l, on) => runFeatureCheck(b, { mylistWriters: WRITERS, liveDir: l, approvedRedesign: on }).overlay.find(x => x.label.startsWith('index.html'));
+  const LIVE = INDEX;
+  const REDESIGN = `<!doctype html><html><head><title>New</title></head><body><main><h1>New home</h1></main>
+<div class="crisis"><a href="tel:911">911</a> <a href="tel:988">988</a> text HOME to 741741</div><a class="quick-exit" href="https://weather.com">Quick Exit</a></body></html>`;
+  test('a redesign fails the strict rule without the flag and passes with it when the protected block survives', () => {
+    const { live, build } = mk(LIVE, REDESIGN);
+    assert.equal(run(build, live, false).status, 'FAIL'); assert.equal(run(build, live, true).status, 'PASS');
+  });
+  test('the flag never excuses a dropped crisis number, tel link, or a changed Quick Exit destination', () => {
+    for (const bad of [REDESIGN.replace('741741', '74174'), REDESIGN.replace('tel:988', 'tel:000'), REDESIGN.replace('https://weather.com', 'https://example.invalid'), REDESIGN.replace(/<a class="quick-exit"[^>]*>Quick Exit<\/a>/, '')]) {
+      const { live, build } = mk(LIVE, bad); assert.equal(run(build, live, true).status, 'FAIL');
+    }
+  });
+});
+
+test('redesign: a button-style Quick Exit (as on the real pages) must keep its hooks', () => {
+  const L = INDEX.replace(/<a class="quick-exit"[^>]*>Quick Exit<\/a>/, '<button id="brh-quick-exit">Quick Exit</button><button data-quick-exit>Quick Exit</button>');
+  const ok = '<body><div>911 988 741741 <a href="tel:911">a</a><a href="tel:988">b</a></div><button id="brh-quick-exit">Quick Exit</button><button data-quick-exit>Quick Exit</button></body>';
+  const w1 = goodTree(), w2 = goodTree(), w3 = goodTree(); put(w1, 'index.html', L); put(w2, 'index.html', ok); put(w3, 'index.html', ok.replace(' data-quick-exit', ''));
+  const r = (b) => runFeatureCheck(b, { mylistWriters: WRITERS, liveDir: w1, approvedRedesign: true }).overlay.find(x => x.label.startsWith('index.html')).status;
+  assert.equal(r(w2), 'PASS'); assert.equal(r(w3), 'FAIL');
 });
