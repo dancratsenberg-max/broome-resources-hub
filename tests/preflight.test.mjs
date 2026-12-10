@@ -1,14 +1,17 @@
 // Preflight: runs 1_group on the masters and FAILS unless every listing id is present once and the counts match the manifest.
 //   Real masters:  BRH_MASTERS_DIR=/path/to/three/master/csvs node --test tests/preflight.test.mjs   (npm run preflight)
 //   Without BRH_MASTERS_DIR the real-masters test is SKIPPED and says so. The synthetic fixtures always run.
-// Expected on the real masters (crew rulebook, Dec 6): 36,316 listings -> 33,838 organizations.
+// Expected on the real masters (desk record, Dec 9, file governs): 37,668 listings (Broome 23,854 / Tioga 3,940 / Jefferson 9,874).
+// Two DIFFERENT organization figures, both checked and labelled:
+//   distinct listing titles (trimmed, case-insensitive) = 35,759 (22,496 / 3,834 / 9,429), the desk's unique-organizations number;
+//   1_group merged organizations = 34,818 (21,634 / 3,753 / 9,431), what the pipeline's grouping produces.
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { COUNTIES, findMasters, readMaster, checkMasters, checkOrgs, preflight } from './preflight_lib.mjs';
+import { COUNTIES, findMasters, readMaster, checkMasters, checkOrgs, checkTitles, titleOrgCounts, preflight } from './preflight_lib.mjs';
 import { mkWork } from './helpers.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -30,6 +33,25 @@ describe('preflight on the synthetic fixtures (always runs)', () => {
   test('the masters are never modified by a preflight run', () => {
     const before = COUNTIES.map(c => sha(findMasters(FIX)[c])); preflight(FIX, fixManifest);
     assert.deepEqual(COUNTIES.map(c => sha(findMasters(FIX)[c])), before);
+  });
+});
+
+describe('the two organization figures are separate measurements (always runs)', () => {
+  const rows = () => Object.fromEntries(COUNTIES.map(c => [c, readMaster(findMasters(FIX)[c])]));
+  test('distinct titles are counted trimmed and case-insensitively, and the manifest agrees', () => {
+    assert.deepEqual(checkTitles(rows(), fixManifest), []);
+    const r = rows(); r.Broome = [...r.Broome, { ...r.Broome[0], id: 'P-9998', title: '  ' + r.Broome[0].title.toUpperCase() + ' ' }];
+    assert.equal(titleOrgCounts(r).Broome, titleOrgCounts(rows()).Broome, 'same title, different case and padding, is one organization');
+  });
+  test('a new distinct title is not silently accepted', () => {
+    const r = rows(); r.Tioga = [...r.Tioga, { id: 'TI-9999', title: 'A brand new organization' }];
+    assert.ok(checkTitles(r, fixManifest).some(x => /distinct listing titles, manifest says/.test(x)));
+  });
+  test('the fixture shows the two figures differ: 19 distinct titles, 17 merged organizations', () => {
+    assert.equal(fixManifest.org_titles.total, 19); assert.equal(fixManifest.orgs.total, 17);
+  });
+  test('a manifest without org_titles is refused, not skipped', () => {
+    const m = clone(fixManifest); delete m.org_titles; assert.ok(checkTitles(rows(), m).some(x => /no org_titles/.test(x)));
   });
 });
 
@@ -60,10 +82,12 @@ describe('preflight catches the failures it exists to catch', () => {
 
 describe('preflight on the REAL masters (needs BRH_MASTERS_DIR)', () => {
   const dir = process.env.BRH_MASTERS_DIR;
-  test('36,316 listings give 33,838 organizations with every id present exactly once', { skip: dir ? false : 'BRH_MASTERS_DIR is not set: real masters are never stored in the repo. Set it to the folder holding the three master CSVs.' }, () => {
+  test('37,668 listings; 35,759 distinct titles; 34,818 1_group organizations; every id present exactly once', { skip: dir ? false : 'BRH_MASTERS_DIR is not set: real masters are never stored in the repo. Set it to the folder holding the three master CSVs.' }, () => {
     const before = COUNTIES.map(c => sha(findMasters(dir)[c]));
     const m = JSON.parse(fs.readFileSync(realManifest, 'utf8'));
-    assert.equal(m.counts.total, 36316, 'manifest total is the record'); assert.equal(m.orgs.total, 33838);
+    assert.deepEqual([m.counts.Broome, m.counts.Tioga, m.counts.Jefferson, m.counts.total], [23854, 3940, 9874, 37668], 'listings: the file governs (desk, Dec 9)');
+    assert.deepEqual([m.org_titles.Broome, m.org_titles.Tioga, m.org_titles.Jefferson, m.org_titles.total], [22496, 3834, 9429, 35759], 'distinct listing titles');
+    assert.deepEqual([m.orgs.Broome, m.orgs.Tioga, m.orgs.Jefferson, m.orgs.total], [21634, 3753, 9431, 34818], '1_group merged organizations');
     const r = preflight(dir, m);
     assert.deepEqual(r.problems, [], r.problems.join('\n'));
     assert.deepEqual(COUNTIES.map(c => sha(findMasters(dir)[c])), before, 'masters untouched');
