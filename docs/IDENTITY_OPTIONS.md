@@ -32,13 +32,28 @@ Part of the security package. Advice only. I did not sign in to, configure or in
 ## Security requirements for any option (checklist, regardless of library)
 Verify the RS256 signature against the team's published keys; require `aud` equal to the Access application's audience tag, `iss` equal to our team domain, and an unexpired `exp`; pin allowed algorithms (never accept `none` or an unexpected one); read the token from the `Cf-Access-Jwt-Assertion` header (Cloudflare advises the header over the cookie); cache the key set with a short lifetime and refetch on an unknown key id; **fail closed** (any error means 403, never a default tenant); never trust a tenant id from the request body; log the verified subject, never the token; no secrets in the repo.
 
-## Dependency governance (the rule conflict, stated)
-Repo policy since Dec 6 is **zero new dependencies** (CLAUDE.md fence 3, which was not found in my latest session start; I am treating it as still in force, the stricter reading). A `jose` or plugin install is a new dependency, **in the Worker's own repo and bundle, not the hub site repo.** It needs an explicit waiver from Dan or the desk before anyone installs it. If granted, conditions I recommend: pin an exact version with a lockfile, review the changelog on each upgrade, turn on GitHub's dependency alerts, run `npm audit` in the CI job once the Worker has one, and no other dependencies pulled in alongside. If not granted: option D with the isolation tests, accepting the review risk.
+## Recommended library for the later security decision (NOT installed; Johnny, Dec 9 19:04)
+**Recommendation: `jose` (npm package `jose`, by Filip Skokan, "panva").** Not installed, not added to any package.json, no account change. Dan or the desk decides later.
+
+**Justification (what I could check on Dec 9; verify at install time):**
+- Purpose-built for this job: JWT signature verification and claim validation, with remote key-set support (`jwtVerify`, `createRemoteJWKSet`). Cloudflare's own documentation for validating the Access token in a Worker uses it.
+- Runs on Cloudflare Workers, browsers, Node, Deno and Bun through Web Crypto (stated in its README), so it fits the Worker without Node-only shims.
+- It declares no dependencies of its own (README: "Dependencies: 0"), so the supply-chain footprint is one package.
+- Actively maintained: the registry pages I read show a 6.x line current in 2026, a published security policy and a supported-versions table, and a public test suite using the RFC 7520 vectors.
+- Demonstrably safer than our own code on the points that fail in practice: algorithm pinning, `exp`/`nbf`/`iss`/`aud` checks, key-id handling and refetch, constant-time handling inside Web Crypto, and years of outside review. A homemade verifier gets none of that review.
+
+**Not checked (unknown, do not assume):** the exact current version and licence text (I believe MIT; confirm in `package.json` at install), its open advisories on install day, and its bundle size in our Worker.
+
+**Conditions I recommend if approved:** one package only; exact version pinned with a lockfile; read the changelog on each upgrade; turn on GitHub dependency alerts and run `npm audit` in CI (#40) once the Worker repo has a package.json; no other dependency added alongside; the token check stays behind our tenant-guard tests (`security/tenant_guard.mjs`), with fail-closed behaviour.
+**Fallback if the dependency is refused:** Cloudflare's Pages Access plugin (also a dependency, Cloudflare-maintained, Pages Functions only), then a minimal Web Crypto verifier of our own with mutation tests, which is the weakest option.
+
+## Dependency governance (updated Dec 9 evening)
+Johnny's direction: **zero dependencies is not an absolute rule when an established security library is demonstrably safer.** The older CLAUDE.md fence ("zero new dependencies") still stands for the hub site repo and the pipeline (they have no packages and need none). For security-critical code in a separate Worker repo, the recommended exception is the single `jose` dependency above, pending the desk's written ruling that amends the fence for that case. Until that ruling exists I install nothing and build nothing that needs it.
 
 ## Questions only Dan or the desk can answer
 - Is a Google Workspace domain in use, or only gmail.com accounts?
 - Is Cloudflare Zero Trust already enabled on the account, and does enabling it ask for a payment method? (I did not look; I will not enable it.)
-- May the Worker repo take **one** dependency (`jose`, or Cloudflare's Pages plugin) under the conditions above? (Default if unanswered: no install; nothing is built that needs it.)
+- Ruling wanted later: approve `jose` for the Worker repo under the conditions above? (Until then: nothing installed.)
 - Do clients without Google accounts get the email PIN?
 
 ## Unknown account settings (documented as unknown, not guessed)
