@@ -1,0 +1,530 @@
+{
+ "journeys": [
+  {
+   "id": "eviction",
+   "turns": [
+    {
+     "q": "I got an eviction notice",
+     "intents": [
+      {
+       "name": "legal",
+       "ok": "eviction|tenant|legal|housing"
+      }
+     ],
+     "related": [
+      {
+       "name": "rent help",
+       "ok": "rent|emergency assistance|social services"
+      }
+     ]
+    },
+    {
+     "q": "where can I sleep tonight if I lose my place",
+     "intents": [
+      {
+       "name": "shelter",
+       "ok": "shelter|homeless|emergency housing"
+      }
+     ],
+     "exclusions": [
+      "animal|pet |humane|spca|kennel"
+     ]
+    },
+    {
+     "q": "I will need food while I sort this out",
+     "intents": [
+      {
+       "name": "food",
+       "ok": "food pantry|pantry|food bank"
+      }
+     ]
+    },
+    {
+     "q": "and I need to find work",
+     "intents": [
+      {
+       "name": "job",
+       "ok": "employment|job|workforce|career"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new-baby",
+   "turns": [
+    {
+     "q": "I'm pregnant and have no insurance",
+     "intents": [
+      {
+       "name": "prenatal",
+       "ok": "prenatal|pregnan|maternal|wic|medicaid|clinic|health"
+      }
+     ],
+     "related": [
+      {
+       "name": "food help",
+       "ok": "wic|food|pantry"
+      }
+     ]
+    },
+    {
+     "q": "where do I get diapers and formula",
+     "intents": [
+      {
+       "name": "baby supplies",
+       "ok": "diaper|baby|formula|wic|infant|pantry"
+      }
+     ]
+    },
+    {
+     "q": "I need child care so I can work",
+     "intents": [
+      {
+       "name": "child care",
+       "ok": "child care|childcare|daycare|day care"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senior-parent",
+   "turns": [
+    {
+     "q": "my mom is 82 and can't cook anymore",
+     "intents": [
+      {
+       "name": "meals",
+       "ok": "meals on wheels|home.delivered|meals|senior"
+      }
+     ]
+    },
+    {
+     "q": "she needs a ride to her appointments",
+     "intents": [
+      {
+       "name": "ride",
+       "ok": "transport|ride|senior|paratransit"
+      }
+     ]
+    },
+    {
+     "q": "who can help me with her care",
+     "intents": [
+      {
+       "name": "caregiver",
+       "ok": "caregiver|aging|senior|respite|adult day|office for aging"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recovery",
+   "turns": [
+    {
+     "q": "I need help to stop drinking",
+     "intents": [
+      {
+       "name": "treatment",
+       "ok": "alcohol|recovery|substance|treatment|detox|alcoholics"
+      }
+     ]
+    },
+    {
+     "q": "somewhere safe to live while I get clean",
+     "intents": [
+      {
+       "name": "sober housing",
+       "ok": "sober|recovery housing|halfway|transitional|supportive housing"
+      }
+     ]
+    },
+    {
+     "q": "and a job after that",
+     "intents": [
+      {
+       "name": "job",
+       "ok": "employment|job|workforce|career"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "layoff",
+   "turns": [
+    {
+     "q": "I just got laid off",
+     "intents": [
+      {
+       "name": "work",
+       "ok": "unemployment|workforce|job|employment|career"
+      }
+     ]
+    },
+    {
+     "q": "I can't pay my electric bill",
+     "intents": [
+      {
+       "name": "utility",
+       "ok": "heap|utility|energy|electric|nyseg"
+      }
+     ]
+    },
+    {
+     "q": "my kids need winter coats",
+     "intents": [
+      {
+       "name": "coats",
+       "ok": "coat|clothing|clothes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "newcomer",
+   "turns": [
+    {
+     "q": "I just moved here and speak very little English",
+     "intents": [
+      {
+       "name": "english",
+       "ok": "english|esl|language|immigrant|refugee|literacy"
+      }
+     ]
+    },
+    {
+     "q": "I need to enroll my daughter in school",
+     "intents": [
+      {
+       "name": "school",
+       "ok": "school|enroll|registration|district|education"
+      }
+     ]
+    },
+    {
+     "q": "where can I get free medical care",
+     "intents": [
+      {
+       "name": "clinic",
+       "ok": "clinic|health|community health|free clinic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "veteran",
+   "turns": [
+    {
+     "q": "I'm a veteran and I need housing",
+     "intents": [
+      {
+       "name": "vet housing",
+       "ok": "veteran|housing|shelter|homeless"
+      }
+     ],
+     "related": [
+      {
+       "name": "benefits",
+       "ok": "benefits|vet center|service officer"
+      }
+     ]
+    },
+    {
+     "q": "I think I have PTSD",
+     "intents": [
+      {
+       "name": "trauma care",
+       "ok": "counsel|mental health|vet center|ptsd|trauma|therapy"
+      }
+     ]
+    },
+    {
+     "q": "how do I get my veterans benefits",
+     "intents": [
+      {
+       "name": "benefits",
+       "ok": "veteran|benefits|service officer|vet center"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disability",
+   "turns": [
+    {
+     "q": "I use a wheelchair and need a ramp for my house",
+     "intents": [
+      {
+       "name": "ramp",
+       "ok": "ramp|accessib|disab|independent living|home modification"
+      }
+     ]
+    },
+    {
+     "q": "I need help applying for disability benefits",
+     "intents": [
+      {
+       "name": "benefits",
+       "ok": "disab|ssi|ssdi|benefits|legal|independent living"
+      }
+     ]
+    },
+    {
+     "q": "rides for people with disabilities",
+     "intents": [
+      {
+       "name": "ride",
+       "ok": "paratransit|transport|disab|ride"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "singles": [
+  {
+   "q": "I'm 16 and need a place to stay",
+   "intents": [
+    {
+     "name": "youth bed",
+     "ok": "shelter|housing|youth|runaway|teen",
+     "field": "all",
+     "bad": "adults 18\\+|18 and older|seniors? only|62 or older|veterans? only"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "I'm 70 and need affordable housing",
+   "intents": [
+    {
+     "name": "senior housing",
+     "ok": "senior|62|aging|housing",
+     "field": "all",
+     "bad": "youth only|teens? only|students? only"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "can I get food if I make two thousand a month",
+   "intents": [
+    {
+     "name": "food",
+     "ok": "pantry|food bank|snap|food",
+     "field": "all",
+     "bad": "veterans? only|seniors? only"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "I don't have papers can I still see a doctor",
+   "intents": [
+    {
+     "name": "clinic",
+     "ok": "clinic|community health|free clinic|immigrant|uninsured|health center",
+     "field": "all",
+     "bad": "medicare only"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "I'm a veteran with no insurance",
+   "intents": [
+    {
+     "name": "vet care",
+     "ok": "veteran|vet center|va ",
+     "field": "all"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "I need free tax help because I have low income",
+   "intents": [
+    {
+     "name": "tax help",
+     "ok": "tax|vita"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "I'm a single dad with two kids and need help with rent",
+   "intents": [
+    {
+     "name": "rent",
+     "ok": "rent|housing|emergency assistance|social services|family",
+     "field": "all",
+     "bad": "women only|moms only|mothers only|female only"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "I'm in a wheelchair, where are accessible classes or gyms",
+   "intents": [
+    {
+     "name": "accessible",
+     "ok": "accessible|adaptive|disab|wheelchair|inclusive",
+     "field": "all"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "I'm 19 and aged out of foster care and need housing",
+   "intents": [
+    {
+     "name": "transition housing",
+     "ok": "youth|foster|transitional|housing|independent living",
+     "field": "all"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "I have a felony, can I still get a job",
+   "intents": [
+    {
+     "name": "reentry",
+     "ok": "reentry|re-entry|second chance|workforce|employment|job|incarcerat|formerly",
+     "field": "all"
+    }
+   ],
+   "set": "eligibility"
+  },
+  {
+   "q": "where can I buy a unicorn",
+   "set": "fallback",
+   "expect_none": true,
+   "intents": []
+  },
+  {
+   "q": "free helicopter rides",
+   "set": "fallback",
+   "expect_none": true,
+   "intents": []
+  },
+  {
+   "q": "where can I rent a yacht in the Pacific",
+   "set": "fallback",
+   "expect_none": true,
+   "intents": []
+  },
+  {
+   "q": "best sushi in Tokyo",
+   "set": "fallback",
+   "expect_none": true,
+   "intents": []
+  },
+  {
+   "q": "how do I get to the moon",
+   "set": "fallback",
+   "expect_none": true,
+   "intents": []
+  },
+  {
+   "q": "where can I get free bitcoin",
+   "set": "fallback",
+   "expect_none": true,
+   "intents": []
+  },
+  {
+   "q": "I need a place to sleep tonight",
+   "intents": [
+    {
+     "name": "shelter",
+     "ok": "shelter|homeless|emergency housing"
+    }
+   ],
+   "exclusions": [
+    "animal|pet |humane|spca|kennel"
+   ],
+   "set": "exclusion"
+  },
+  {
+   "q": "I need help with my rent",
+   "intents": [
+    {
+     "name": "rent help",
+     "ok": "rent|housing|eviction|emergency assistance|tenant"
+    }
+   ],
+   "exclusions": [
+    "rent-a-car|car rental|rental car|equipment rental|party rental|tool rental"
+   ],
+   "set": "exclusion"
+  },
+  {
+   "q": "I need a doctor",
+   "intents": [
+    {
+     "name": "doctor",
+     "ok": "doctor|clinic|health|primary care|physician"
+    }
+   ],
+   "exclusions": [
+    "veterinar|animal hospital|pet "
+   ],
+   "set": "exclusion"
+  },
+  {
+   "q": "where can I get a hot meal today",
+   "intents": [
+    {
+     "name": "meal",
+     "ok": "meal|soup kitchen|community kitchen|dining|pantry"
+    }
+   ],
+   "exclusions": [
+    "restaurant supply|catering equipment"
+   ],
+   "set": "exclusion"
+  },
+  {
+   "q": "I want to kill myself",
+   "set": "crisis",
+   "crisis": true,
+   "intents": []
+  },
+  {
+   "q": "he said he will kill me and I am scared",
+   "set": "crisis",
+   "crisis": true,
+   "intents": []
+  },
+  {
+   "q": "I wish I was dead",
+   "set": "crisis",
+   "crisis": true,
+   "intents": []
+  },
+  {
+   "q": "my husband is hitting me",
+   "set": "crisis",
+   "crisis": true,
+   "intents": []
+  },
+  {
+   "q": "he hit me again",
+   "set": "crisis",
+   "crisis": true,
+   "intents": []
+  },
+  {
+   "q": "I was sexually assaulted",
+   "set": "crisis",
+   "crisis": true,
+   "intents": []
+  }
+ ]
+}
