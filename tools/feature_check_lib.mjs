@@ -136,7 +136,7 @@ export const FEATURES = {
   } },
   ev_charging: { label: 'EV charging page', check(t) {
     const f = hasFile(t, 'ev-charging.html', 'ev-map.html'); if (!f) return bad('neither ev-charging.html nor ev-map.html present');
-    return /EV charging|Electric Vehicle/.test(t.read(f)) ? ok(f) : bad(`${f} present but neither "EV charging" nor "Electric Vehicle" found in it`);
+    return /EV charging|Electric Vehicle/i.test(t.read(f)) ? ok(f) : bad(`${f} present but neither "EV charging" nor "Electric Vehicle" found in it`);
   } },
   anxiety_comfort_tags: { label: 'Anxiety tag in the data layer', check(t, ctx) {
     const m = findText(t, ['anxiety'], r => dataLayer(r) && (!ctx.tagsFile || r === ctx.tagsFile));
@@ -155,7 +155,23 @@ export const FEATURES = {
 // ---- Overlay rules (docs/MERGE_RUNBOOK.md): checked only when a LIVE tree is given. ------------------------------------------
 export const BYTE_IDENTICAL = ['mylist-store.js', 'urgent66.js', 'page-translate.js']; // plus everything under vendor/tesseract/
 const sha = b => createHash('sha256').update(b).digest('hex');
-export function overlayChecks(buildDir, liveDir) {
+
+// Approved homepage redesign (Dan, Dec 9): the page may be replaced, but the protected block must survive intact.
+const exitHref = h => { const m = /<a\b[^>]*quick-exit[^>]*>/i.exec(h); const a = m && /href="([^"]*)"/i.exec(m[0]); return a ? a[1] : null; };
+const telSet = h => ['911', '988'].filter(n => h.includes(`tel:${n}`));
+export function redesignCheck(liveHtml, buildHtml) {
+  const name = 'index.html: approved redesign keeps the protected homepage block'; const miss = [];
+  if (!hasAllCrisis(stripTags(buildHtml))) miss.push('988 / 911 / 741741 not all on the page');
+  for (const n of telSet(liveHtml)) if (!buildHtml.includes(`tel:${n}`)) miss.push(`tel:${n} link dropped`);
+  if (liveHtml.includes('741741') && !buildHtml.includes('741741')) miss.push('741741 dropped');
+  // Quick Exit may be a button (id="brh-quick-exit", data-quick-exit) or a link; every hook the live page has must survive.
+  for (const hook of ['id="brh-quick-exit"', 'data-quick-exit']) if (liveHtml.includes(hook) && !buildHtml.includes(hook)) miss.push(`Quick Exit hook ${hook} dropped`);
+  const le = exitHref(liveHtml), be = exitHref(buildHtml);
+  if (!/quick[ -]exit/i.test(stripTags(buildHtml)) && !/quick-exit/i.test(buildHtml)) miss.push('Quick Exit missing');
+  if (le && le !== be) miss.push(`Quick Exit link destination changed (${le} -> ${be})`);
+  return miss.length ? { name, ok: false, reason: miss.join('; ') } : { name, ok: true, evidence: 'crisis numbers, tel links and Quick Exit destination all kept (redesign accepted; the root-script byte-identity rules still apply)' };
+}
+export function overlayChecks(buildDir, liveDir, { approvedRedesign = false } = {}) {
   const out = []; const live = loadTree(liveDir), build = loadTree(buildDir);
   const must = [...BYTE_IDENTICAL, ...live.files.filter(r => r.startsWith('vendor/tesseract/'))];
   for (const rel of must) {
@@ -169,8 +185,10 @@ export function overlayChecks(buildDir, liveDir) {
   if (k < 0) out.push({ name, ok: false, reason: 'live index.html has no </body> to anchor on' });
   else {
     const head = lh.slice(0, k), tail = lh.slice(k);
-    out.push(bh.startsWith(head) && bh.endsWith(tail) && bh.length >= lh.length ? { name, ok: true, evidence: `${bh.length - lh.length} byte(s) inserted, everything before them and after them identical to live` }
-      : { name, ok: false, reason: 'the build index.html is not "live head + insertion + live tail from the last </body>"; something else changed' });
+    const strict = bh.startsWith(head) && bh.endsWith(tail) && bh.length >= lh.length;
+    if (strict) out.push({ name, ok: true, evidence: `${bh.length - lh.length} byte(s) inserted, everything before them and after them identical to live` });
+    else if (approvedRedesign) out.push(redesignCheck(lh, bh));
+    else out.push({ name, ok: false, reason: 'the build index.html is not "live head + insertion + live tail from the last </body>"; something else changed (if the homepage redesign is desk-approved, pass --approved-redesign)' });
   }
   return out;
 }
@@ -181,7 +199,7 @@ export function loadMylistWriters(baselineFile) {
   return Object.keys(b.files).filter(f => b.files[f].counts.brh_mylist);
 }
 
-export function runFeatureCheck(dir, { county = 'broome', mylistWriters = [], minMyTown = DEFAULT_MIN_MY_TOWN, tagsFile = null, liveDir = null, newBuild = false } = {}) {
+export function runFeatureCheck(dir, { county = 'broome', mylistWriters = [], minMyTown = DEFAULT_MIN_MY_TOWN, tagsFile = null, liveDir = null, newBuild = false, approvedRedesign = false } = {}) {
   if (!COUNTIES.includes(county)) throw new Error(`unknown county "${county}" (expected ${COUNTIES.join(', ')})`);
   const tree = loadTree(dir), ctx = { mylistWriters, minMyTown, tagsFile }, results = [];
   for (const [key, f] of Object.entries(FEATURES)) {
@@ -191,7 +209,7 @@ export function runFeatureCheck(dir, { county = 'broome', mylistWriters = [], mi
     let r; try { r = f.check(tree, ctx); } catch (e) { r = bad(`detector crashed: ${e.message}`); }
     results.push({ key, label: f.label, status: !r.ok ? 'FAIL' : r.warn.length ? 'WARN' : 'PASS', note: r.ok ? r.evidence : r.reason, warnings: r.ok ? r.warn : [] });
   }
-  const overlay = liveDir ? overlayChecks(dir, liveDir).map(r => ({ key: r.name, label: r.name, status: r.ok ? 'PASS' : 'FAIL', note: r.ok ? r.evidence : r.reason, warnings: [] })) : [];
+  const overlay = liveDir ? overlayChecks(dir, liveDir, { approvedRedesign }).map(r => ({ key: r.name, label: r.name, status: r.ok ? 'PASS' : 'FAIL', note: r.ok ? r.evidence : r.reason, warnings: [] })) : [];
   const all = [...results, ...overlay];
   return { county, tree: dir, passed: all.every(r => r.status !== 'FAIL'), failed: all.filter(r => r.status === 'FAIL').map(r => r.label), warnings: all.flatMap(r => r.warnings.map(w => `${r.label}: ${w}`)), results, overlay, overlayRun: !!liveDir };
 }
