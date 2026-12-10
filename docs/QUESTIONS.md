@@ -38,5 +38,9 @@ Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `
 
 **Q-16 (Dec 7) Which hosts are directories?** Directory (phone-fallback only): yellowpages, yelp, bbb, manta, mapquest, chamberofcommerce, tripadvisor, 211.org, findhelp, nextdoor, opentable, doordash, grubhub, zillow, indeed, glassdoor, patch. Org-controlled generic: linktr.ee, sites.google.com, wixsite, weebly, linkedin, twitter/x, youtube, eventbrite. Any other generic host (bit.ly, google.com, amazon, etsy, ebay...) goes to `needs_person`. *Assumed:* these lists; the desk edits `DIRECTORY` / `ORG_GENERIC` in `lib.mjs`.
 
+**Q-17 (Dec 7) F-06: how should `org_id` become stable?** `org_id` is built from the shortest listing name plus county, so adding a listing with a shorter title renames the org and orphans its saved pages, responses and queue entries. A fix changes every org_id once (a migration). Options: (a) key on the smallest master listing id of the org (stable, since ids are permanent); (b) keep the slug but freeze it in a committed id map. *Assumed:* nothing built until ruled; I recommend (a) with a one-time old-to-new map file.
+
+**Q-18 (Dec 7) F-11 politeness.** Honoring path-level `Disallow` rules, `Crawl-delay`, and checking robots BEFORE the homepage fetch changes what real runs do. It touches `2_fetch` only and is blocked by the real-fetch HOLD anyway. *Assumed:* I build it with localhost tests only, ships behind your grading.
+
 ## Answered
 See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).

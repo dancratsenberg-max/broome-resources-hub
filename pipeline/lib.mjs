@@ -18,6 +18,7 @@ export function parseCSV(text) {
     } else cell += c;
   }
   if (cell !== '' || row.length) { row.push(cell); rows.push(row); }
+  if (!rows.length) return [];   // F-19: an empty file is an empty table, not a crash
   const head = rows.shift().map(h => h.trim().toLowerCase());
   return rows.map(r => Object.fromEntries(head.map((h, i) => [h, (r[i] ?? '').trim()])));
 }
@@ -136,3 +137,7 @@ export function hostClass(u) {
   if (SOCIAL.test(d)) return 'social'; if (DIRECTORY.test(d)) return 'directory'; if (ORG_GENERIC.test(d)) return 'org_generic';
   return isGenericHost(d) ? 'other_generic' : 'own';
 }
+
+// F-19: file arguments of a script. An argument is skipped only if it is a --flag, or the VALUE of one of the flags that take a value;
+// a file listed straight after a boolean flag is no longer eaten.
+export const positionals = valueFlags => process.argv.slice(2).filter((a, i, arr) => !a.startsWith('--') && !(i > 0 && arr[i - 1].startsWith('--') && valueFlags.includes(arr[i - 1].slice(2))));
