@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community &amp; Live Events</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/hub-glass.css">
+<style>:root{--brhg-crackle-gold:url("/images/brh-crackle-gold.webp");--brhg-crackle-gold-size:660px 660px}</style>
+<style>
+
+/* Category template layout. Colours, glass, pills and tiles come from hub-glass.css (Scott's locked spec).
+   VOICE everyday civic tool, calm and readable
+   IDEA a frosted-ice-blue hub page: river photo at the top, glass controls, picture tiles
+   PICTURE the working three-column page on real Employment & Careers listings
+   COLOUR our royal blue only, in depths; cream ink; gold accent; smoked crimson for urgent help only
+   TYPE Schibsted Grotesk
+   LAYOUT laptop: river header, three columns (topics 290 / feed / tools 270); 1080px tools drop under; phone stacks */
+:root{color-scheme:dark;--ink:var(--brhg-cream);--mute:var(--brhg-ice-2);--line:rgba(185,220,248,.24);--pan:rgba(1,30,120,.42);--pan2:rgba(1,30,120,.62);--hi:rgba(241,214,162,.42);--acc:var(--brhg-gold)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--brhg-gold)}
+:focus-visible{outline:3px solid var(--brhg-gold);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(2vw,16px)}
+/* header over the river */
+.top{position:relative;color:#fff;padding:16px 0 22px;overflow:hidden}
+.river{position:absolute;inset:0;z-index:0}
+.river svg{position:absolute;inset:0;width:100%;height:100%}
+.river::before{content:"";position:absolute;inset:0;z-index:1;background:url("/images/scenic-river.webp") center 38%/cover}
+.river::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(rgba(1,42,170,.22),rgba(1,42,170,.55) 60%,rgba(1,42,170,.92))}
+.rin{position:relative;z-index:1}
+.brand{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:start}
+.brand a{color:#fff;text-decoration:none}
+.brand b{font-size:clamp(22px,3vw,30px);font-weight:800;display:block;line-height:1.1;text-shadow:0 1px 4px rgba(0,0,0,.45)}
+.tag{font-size:14px;opacity:.95}
+.tr-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;padding:18px 0 6px}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance;color:var(--brhg-cream);text-shadow:0 2px 10px rgba(1,20,80,.6)}
+.stats{display:flex;gap:22px;flex-wrap:wrap}
+.stats div{font-size:13px;color:var(--brhg-gold)}
+.stats b{display:block;font-size:26px;color:#fff;line-height:1.1}
+.sbox{position:relative;margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+.sbox .brhg-pill{min-height:52px}
+.sug{position:absolute;left:0;right:0;top:60px;z-index:20;max-height:420px;overflow:auto;display:none;padding:6px}
+.sug.on{display:block}
+.sug h6{margin:0;padding:10px 14px 4px;font-size:13px;color:var(--brhg-gold);font-weight:500}
+.sug button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:9999px;padding:8px 14px;font-size:15px;color:var(--ink)}
+.sug button:hover{background:rgba(127,190,240,.18)}
+.sug small{color:var(--mute)}
+mark{background:var(--hi);color:inherit;border-radius:3px}
+.hrow,.fl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.wx{font-size:14px;margin-left:auto;color:var(--brhg-cream)}
+.hpanel{padding:12px 16px;margin-top:10px;font-size:15px}
+.hpanel[hidden]{display:none}
+.hpanel label{display:inline-flex;gap:6px;align-items:center;margin:4px 14px 4px 0;min-height:32px}
+.hpanel input[type=checkbox]{width:18px;height:18px;accent-color:var(--brhg-gold)}
+.hpanel p{margin:6px 0 0}
+.tp{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tp h4{margin:0 0 6px;font-size:13px;color:var(--brhg-gold);font-weight:600}
+.tp .brhg-pill{display:flex;justify-content:flex-start;margin-bottom:6px;min-height:40px;font-size:14px}
+.hnote{font-size:13px;color:var(--mute);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips .brhg-pill{min-height:36px;padding:4px 14px;font-size:14px}
+.samp{font-size:13px;color:var(--mute);margin:14px 0 12px}
+/* columns */
+.grid{display:grid;grid-template-columns:290px minmax(0,1fr) 270px;gap:20px;align-items:start;padding-bottom:30px}
+.rail{padding:12px}
+.rail h2,.mid h2{font-size:15px;margin:2px 4px 10px;font-weight:700;color:var(--brhg-cream)}
+.left{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto}
+/* topics: oval pills with a round picture */
+.shelf{margin-bottom:8px}
+.topic{width:100%;justify-content:flex-start;text-align:left;padding:6px 14px 6px 6px;min-height:54px}
+.topic .lbl{flex:1;font-size:15px;line-height:1.2}
+.topic .lbl small{display:block;font-weight:400;font-size:12.5px;color:var(--brhg-gold);margin-top:1px}
+.topic[aria-expanded=true] .lbl small{color:var(--brhg-gold-ink)}
+.topic i{flex:none;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 4px 4px 0;transition:transform .15s}
+.shelf.open .topic i{transform:rotate(-135deg);margin:4px 4px 0 0}
+.shelf.sel .topic{outline:2px solid var(--brhg-gold);outline-offset:2px}
+.pic{position:absolute;inset:0;overflow:hidden;background:var(--brhg-royal-deep)}
+.pic svg,.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic img{opacity:0;transition:opacity .3s}
+.pic img.ok{opacity:1}
+.sbody{display:none;padding:8px 2px 4px}
+.shelf.open .sbody{display:block}
+.sbody input{min-height:42px;font-size:16px}
+.vl{position:relative;overflow:auto;margin-top:8px;border-radius:18px;background:rgba(1,24,100,.35)}
+.vl button{position:absolute;left:4px;right:4px;height:34px;margin-top:2px;border:1px solid transparent;border-radius:9999px;background:none;text-align:left;padding:0 12px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.vl button:hover{background:rgba(127,190,240,.16);border-color:var(--line)}
+.sfoot{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute);margin-top:8px;align-items:center;flex-wrap:wrap}
+.sfoot .brhg-pill{min-height:36px;font-size:13.5px;padding:4px 14px}
+.lnk{background:none;border:0;color:var(--brhg-gold);font-weight:700;padding:4px 0;font-size:14px}
+.empty{font-size:14px;color:var(--mute);padding:6px 2px}
+/* middle */
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tabs .brhg-pill{flex:1}
+.opt{font-size:13px;color:var(--mute);margin:-2px 4px 12px}
+.bar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px;font-size:14px;color:var(--mute)}
+.card{margin-bottom:10px;border-radius:20px}
+.card>button{display:block;width:100%;text-align:left;background:none;border:0;padding:14px 18px;color:var(--ink);border-radius:20px}
+.card .nm{font-weight:700;font-size:16.5px}
+.card .meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mute);margin-top:2px}
+.card .meta .sh{color:var(--brhg-gold)}
+.card .sn{font-size:14.5px;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--brhg-cream-soft)}
+.card.open .sn{display:none}
+.det{display:none;padding:0 18px 16px;font-size:15px}
+.card.open .det{display:block}
+.det p{margin:6px 0}
+.det b{color:var(--brhg-gold);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.open-now{color:var(--brhg-gold);font-weight:700}
+.more{width:100%;margin-top:6px}
+.sits{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.sit{flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;padding:16px 28px;min-height:96px}
+.sit b{font-size:16.5px}
+.sit span{font-size:13.5px;font-weight:400;color:var(--brhg-ice-2)}
+/* open hours (kept as Dan approved it) */
+.wk{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr);gap:6px 10px;font-size:14px;align-items:center;padding:14px;border-radius:20px}
+.wk .tr{position:relative;height:22px;background:rgba(1,24,100,.5);border-radius:9999px}
+.wk .tr s{position:absolute;top:3px;bottom:3px;background:linear-gradient(var(--brhg-ice-3),var(--brhg-ice-4));border-radius:9999px}
+.wk .tr s.now{background:linear-gradient(#fbe7bf,var(--brhg-gold))}
+.wk .tr u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--brhg-cream)}
+.wk .nmw{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)!important}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);grid-column:2}
+.days{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.days .brhg-pill{min-height:40px;padding:4px 14px;font-size:14px}
+/* tools */
+.tools{display:grid;gap:10px}
+.tool{width:100%;height:100px;padding:0;text-align:left}
+.tool .pic{z-index:0}
+.tool .brhg-label b{display:block;font-size:16px}
+.tool .brhg-label span{color:var(--brhg-gold);font-size:12.5px;font-weight:400}
+.rnote{font-size:13px;color:var(--mute);margin:10px 4px 2px}
+/* overlay */
+.scrim{position:fixed;inset:0;background:rgba(1,12,48,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.scrim.on{display:flex}
+.dlg{width:min(760px,100%);max-height:min(88vh,900px);display:flex;flex-direction:column;background:var(--brhg-sheen),var(--brhg-glass-deep)}
+.dlg header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.dlg header h3{margin:0;font-size:20px}
+.dlg .bd{padding:16px 18px;overflow:auto}
+.frm{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:12px}
+.frm label{font-size:13px;color:var(--mute);display:grid;gap:4px}
+.frm input,.frm select{min-height:44px;border:var(--brhg-border);border-radius:9999px;padding:0 16px;background:rgba(1,24,100,.6);color:var(--ink);font-size:16px}
+.frm select option,.bd select option{color:#102746;background:#fff}
+.frm textarea{min-height:84px;border:var(--brhg-border);border-radius:18px;padding:10px 16px;background:rgba(1,24,100,.6);color:var(--ink)}
+.bd td select{border:var(--brhg-border);border-radius:9999px;background:rgba(1,24,100,.6);min-height:36px;padding:0 10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+pre.out{white-space:pre-wrap;background:rgba(1,24,100,.55);border:var(--brhg-border);border-radius:18px;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.qcard{border-radius:24px;padding:28px 26px;font-size:22px;line-height:1.3;min-height:150px;display:flex;align-items:center}
+/* builder notes */
+.notes{padding:clamp(24px,4vw,48px) 0}
+.notes .in{padding:22px}
+.notes h2{font-size:26px;line-height:1.1;margin:0 0 6px}
+.ncols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;margin-top:16px}
+.notes h3{font-size:18px;margin:0 0 8px;color:var(--brhg-gold)}
+.notes li{margin-bottom:6px}
+.bad{color:#ffb3bd;font-weight:700}
+/* access options */
+html.a-big body{font-size:18.5px}
+html.a-small body{font-size:14.5px}
+html.a-plain body{filter:grayscale(1) contrast(1.15)}
+html.a-night body.brhg-backdrop{background-color:#011a66;filter:brightness(.82)}
+html.a-calm *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+@media(max-width:1080px){.grid{grid-template-columns:270px minmax(0,1fr)}.right{grid-column:1/-1}.tools{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.left{position:static;max-height:420px}.ncols{grid-template-columns:minmax(0,1fr)}.sbox{grid-template-columns:minmax(0,1fr) auto}.sbox select{grid-column:1/-1}.sbox .brhg-pill{min-height:46px}.wx{margin-left:0;width:100%}.tabs .brhg-pill{flex:1 1 30%;padding:6px 10px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.hb select{background:transparent;border:0;color:inherit;font-weight:650;min-height:40px;padding:0 4px}
+.hb select option{color:#102746;background:#fff}
+</style>
+<style>
+/* ===== Specials only (peer advocates, volunteering, community groups, community & live events). Everything else comes from hub-glass.css and the template. ===== */
+.lede{margin:2px 0 0;color:var(--brhg-cream);font-size:17px;max-width:60ch;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.doors.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.door{height:118px;width:100%;padding:0;text-align:left}
+.door[aria-selected=true]{outline:3px solid var(--brhg-gold);outline-offset:3px}
+.dpic{position:absolute;inset:0}
+.d1{background:radial-gradient(circle at 80% 32%,var(--brhg-gold) 0 13%,transparent 14%),radial-gradient(circle at 66% 40%,#cfe6fb 0 10%,transparent 11%),linear-gradient(135deg,#007eca,#012aaa)}
+.d2{background:radial-gradient(circle at 76% 36%,#9fd2f6 0 17%,transparent 18%),radial-gradient(circle at 90% 56%,#5fb4ea 0 11%,transparent 12%),linear-gradient(135deg,#0174c7,#0038bb)}
+.d3{background:radial-gradient(circle at 70% 30%,var(--brhg-gold) 0 9%,transparent 10%),radial-gradient(circle at 82% 30%,#fbe7bf 0 9%,transparent 10%),radial-gradient(circle at 94% 30%,var(--brhg-gold) 0 9%,transparent 10%),linear-gradient(135deg,#0038bb,#011a6e)}
+.d4{background:radial-gradient(circle at 80% 35%,#cfe6fb 0 14%,transparent 15%),radial-gradient(circle at 66% 45%,#7fc2ef 0 11%,transparent 12%),linear-gradient(135deg,#012aaa,#00145a)}
+.door .brhg-label b{display:block;font-size:19px;line-height:1.15}
+.door .brhg-label span{color:var(--brhg-gold);font-size:13.5px;font-weight:400}
+.topic .pic,.tool .pic{position:absolute;inset:0;background:linear-gradient(135deg,hsl(var(--h),85%,42%),hsl(var(--h),95%,20%))}
+.topic .pic svg{position:absolute;inset:8px;width:auto;height:auto;stroke:#fff;fill:none;stroke-width:1.8;opacity:.85}
+.tool .pic svg{position:absolute;inset:10px 12px auto auto;width:46px;height:46px;stroke:#fff;fill:none;stroke-width:1.6;opacity:.35}
+.pic img{opacity:0;transition:opacity .3s}.pic img.ok{opacity:1}
+.topic .lbl small.z{color:var(--brhg-ice-2)}
+.grp{font-size:13px;color:var(--brhg-gold);margin:16px 4px 8px;font-weight:700}
+.mid .vh{font-size:21px;margin:6px 0 4px;color:var(--brhg-cream)}
+.vsub{margin:0 0 12px;color:var(--mute);font-size:15px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin-bottom:14px}
+.strip .brhg-pill{justify-content:flex-start;text-align:left;min-height:60px;padding:8px 20px}
+.tag2{display:inline-block;font-size:12px;border-radius:9999px;padding:1px 9px;background:var(--pan2);color:var(--ink);margin-left:4px;font-weight:400}
+.tag2.ex{background:var(--brhg-gold);color:#102746}
+.req{border:1px solid var(--line);border-radius:22px;background:var(--pan);padding:12px 16px;margin-bottom:8px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start}
+.req .need{background:var(--brhg-glass-deep,#011a6e);border:1px solid var(--line);color:var(--brhg-cream);border-radius:18px;text-align:center;padding:8px 4px;font-size:12px;line-height:1.1}
+.req .need b{display:block;font-size:24px;color:#fff}
+.req h4{margin:0;font-size:16px}.req p{margin:4px 0 0;font-size:14.5px}.req .meta{font-size:13px;color:var(--mute);margin-top:2px}
+.ask{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+.ask .frm{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.ask .frm .w{grid-column:1/-1}
+.frm textarea{min-height:90px;border:var(--brhg-border);border-radius:22px;padding:10px 16px;background:rgba(1,24,100,.6);color:var(--ink);font-size:16px}
+.frm input[type=checkbox]{min-height:auto;width:20px;height:20px;accent-color:var(--brhg-gold)}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.seg .brhg-pill{flex:1 1 220px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0}
+.steps li{counter-increment:s;position:relative;padding-left:34px;margin-bottom:8px;font-size:14.5px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--brhg-gold);color:#102746;font-size:13px;font-weight:700;display:grid;place-items:center}
+.warn{background:var(--pan);border:1px solid var(--line);border-radius:20px;padding:10px 16px;font-size:14px;margin:10px 0}
+.ok{color:var(--brhg-gold);font-weight:700}
+.mq{font-size:18px;font-weight:700;margin:0 0 10px}
+.mopts{display:grid;gap:8px}.mopts .brhg-pill{justify-content:flex-start}
+.scan{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;border:2px dashed var(--brhg-gold);border-radius:28px;padding:12px 18px;margin-bottom:14px;background:var(--pan)}
+.scan svg{width:44px;height:44px;stroke:var(--brhg-gold);fill:none;stroke-width:1.6}
+.scan b{display:block;font-size:17px}.scan span.t{font-size:14px;color:var(--mute)}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.app{border:var(--brhg-border);border-radius:22px;background:var(--pan);padding:10px 16px}
+.app summary{cursor:pointer;list-style:none;min-height:44px}
+.app summary b{display:block;font-size:16px}.app summary span{font-size:13px;color:var(--mute)}
+.app ol{padding-left:18px;font-size:14px;margin:8px 0}
+body.lead .mid{border-radius:28px;padding:18px;background:var(--brhg-sheen,none),rgba(1,20,90,.55);border:1px solid rgba(241,214,162,.55);box-shadow:0 0 0 1px rgba(241,214,162,.25),0 18px 44px rgba(1,10,60,.55)}
+.joinl{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.joinl .brhg-pill{flex-direction:column;align-items:flex-start;text-decoration:none;min-height:64px;padding:8px 20px}
+.joinl .brhg-pill span{font-size:13px;color:var(--brhg-ice-2);font-weight:400}
+@media(max-width:900px){.ask{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.doors,.doors.two{grid-template-columns:minmax(0,1fr);gap:8px}.door{height:74px}.door .brhg-label b{font-size:17px}.scan{grid-template-columns:44px minmax(0,1fr)}.scan .brhg-pill{grid-column:1/-1}}
+/* ===== Community & Live Events only ===== */
+.doors.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.d5{background:radial-gradient(circle at 78% 34%,#fbe7bf 0 15%,transparent 16%),radial-gradient(circle at 78% 34%,var(--brhg-gold) 0 22%,transparent 23%),linear-gradient(135deg,#0174c7,#012aaa)}
+.d6{background:repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,255,255,.12) 22px 24px),repeating-linear-gradient(0deg,transparent 0 22px,rgba(255,255,255,.12) 22px 24px),linear-gradient(135deg,#0038bb,#00145a)}
+.d7{background:radial-gradient(circle at 80% 40%,transparent 0 10%,rgba(207,230,251,.55) 11% 13%,transparent 14% 20%,rgba(207,230,251,.4) 21% 23%,transparent 24% 30%,rgba(207,230,251,.25) 31% 33%,transparent 34%),linear-gradient(135deg,#007eca,#012aaa)}
+.d8{background:radial-gradient(circle at 74% 30%,var(--brhg-gold) 0 8%,transparent 9%),linear-gradient(160deg,transparent 0 55%,rgba(251,231,191,.5) 56% 58%,transparent 59%),linear-gradient(135deg,#012aaa,#00145a)}
+.fbar{display:grid;gap:8px;margin-bottom:12px;padding:12px 14px;border-radius:24px}
+.frow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.frow .lab{font-size:13px;color:var(--brhg-gold);min-width:70px;font-weight:600}
+.frow .brhg-pill{min-height:38px;padding:4px 14px;font-size:14px}
+.frow select,.frow input[type=date]{min-height:38px;border:var(--brhg-border);border-radius:9999px;background:rgba(1,24,100,.6);padding:0 12px;color:var(--ink)}
+.frow select option{color:#102746;background:#fff}
+.dayh{font-size:14px;color:var(--brhg-gold);font-weight:700;margin:16px 4px 6px;letter-spacing:.02em}
+.ev{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;border-radius:22px;padding:12px 14px;margin-bottom:8px}
+.ev .when{text-align:center;border-radius:18px;background:rgba(1,24,100,.55);border:1px solid var(--line);padding:6px 2px;line-height:1.1}
+.ev .when b{display:block;font-size:22px;color:#fff}
+.ev .when span{font-size:12px;color:var(--brhg-ice-2)}
+.ev .when i{display:block;font-style:normal;font-size:12.5px;color:var(--brhg-gold);margin-top:3px}
+.ev h4{margin:0;font-size:16.5px;line-height:1.25}
+.ev .meta{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:13px;color:var(--mute);margin-top:2px}
+.ev .meta .sh{color:var(--brhg-gold)}
+.ev p{margin:5px 0 0;font-size:14.5px;color:var(--brhg-cream-soft)}
+.ev .acts{margin-top:8px}.ev .acts .brhg-pill{min-height:36px;padding:4px 14px;font-size:13.5px;text-decoration:none}
+.tag2.fr{background:#cfe6fb;color:#0a2a6b}
+.tag2.hl{background:rgba(241,214,162,.25);color:var(--brhg-gold)}
+.hero{border-radius:26px;padding:16px 20px;margin-bottom:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
+.hero h2{margin:0;font-size:24px;color:var(--brhg-cream)}
+.hero p{margin:2px 0 0;color:var(--mute);font-size:14.5px}
+.hero .wxb{text-align:right;font-size:14px}.hero .wxb b{display:block;font-size:28px;color:#fff}
+.quick{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin:12px 0}
+.quick .brhg-pill{flex-direction:column;align-items:flex-start;justify-content:center;min-height:64px;padding:8px 20px;text-decoration:none;text-align:left}
+.quick .brhg-pill span{font-size:12.5px;color:var(--brhg-ice-2);font-weight:400}
+.ribbon{border:1px solid rgba(241,214,162,.55);border-radius:24px;padding:12px 16px;margin:12px 0;background:rgba(1,20,90,.5)}
+.ribbon h3{margin:0 0 6px;font-size:16px;color:var(--brhg-gold)}
+.ribbon ul{margin:0;padding-left:18px;font-size:14.5px}.ribbon li{margin-bottom:3px}
+.open-l{display:grid;gap:6px}
+.open-l div{border:1px solid var(--line);border-radius:18px;padding:8px 14px;background:var(--pan);font-size:14.5px}
+.open-l div b{display:block}.open-l div span{font-size:13px;color:var(--mute)}
+.media{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin-bottom:6px}
+.mcard{border:var(--brhg-border);border-radius:22px;background:var(--pan);padding:10px 16px;text-decoration:none;color:var(--ink);display:block}
+.mcard b{display:block;font-size:15.5px}.mcard span{font-size:13px;color:var(--mute)}
+.mcard em{display:block;font-style:normal;font-size:12px;color:var(--brhg-gold);margin-top:2px}
+a.mcard:hover{border-color:var(--brhg-gold)}
+.listen{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:12px;align-items:center;border-radius:24px;padding:12px 16px;margin-bottom:12px}
+.listen svg{width:44px;height:44px;stroke:var(--brhg-gold);fill:none;stroke-width:1.6}
+.wk .tr s.dash{background:repeating-linear-gradient(90deg,var(--brhg-ice-3) 0 6px,transparent 6px 10px)}
+.wk .tr s.all{background:linear-gradient(90deg,rgba(241,214,162,.35),rgba(241,214,162,.6))}
+@media(max-width:900px){.doors.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.doors.four{grid-template-columns:minmax(0,1fr)}.ev{grid-template-columns:62px minmax(0,1fr)}.hero{grid-template-columns:minmax(0,1fr)}.hero .wxb{text-align:left}.listen{grid-template-columns:40px minmax(0,1fr)}.listen .brhg-pill{grid-column:1/-1}}
+</style>
+</head>
+<body class="brhg-backdrop">
+<header class="top">
+ <div class="river" aria-hidden="true"><svg viewBox="0 0 1600 420" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa6c9"/><stop offset="1" stop-color="#d9c7a3"/></linearGradient><linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb9cf"/><stop offset="1" stop-color="#3f6584"/></linearGradient></defs><rect width="1600" height="420" fill="url(#sky)"/><path d="M0 200 C200 150 360 175 520 160 S880 120 1040 150 1380 130 1600 165 V260 H0Z" fill="#6f8aa0" opacity=".7"/><path d="M0 230 C180 200 330 225 520 205 S900 185 1100 215 1420 190 1600 210 V300 H0Z" fill="#3f5f4d"/><path d="M0 290 C300 270 520 300 800 285 S1300 265 1600 290 V420 H0Z" fill="url(#wat)"/><path d="M120 330 h220 M520 350 h300 M980 320 h260 M1300 360 h200" stroke="#e8eef3" stroke-width="3" opacity=".5" stroke-linecap="round"/><path d="M0 250 C140 240 260 262 380 300 L0 420Z" fill="#2c4636"/><path d="M1600 245 C1460 250 1330 275 1240 310 L1600 420Z" fill="#2c4636"/></svg></div>
+ <div class="wrap rin">
+  <div class="brand"><div><a href="https://broome-resources-hub.pages.dev/index.html"><b>Broome Resources Hub</b></a><span class="tag">Local help, all in one place · Broome County, NY</span></div><div class="tr-top"><a class="sup brhg-pill" href="https://broome-resources-hub.pages.dev/support.html">Support the Hub</a><button class="qx brhg-pill brhg-pill--crimson" id="qx" type="button">Quick Exit</button></div></div>
+  <div class="head"><h1>Community &amp; Live Events</h1><div class="stats" id="stats"></div></div>
+  <p class="lede">What's happening, what's on and what's local, today and all month.</p>
+  <form class="sbox" id="sform" role="search" autocomplete="off">
+   <input class="brhg-input" id="q" type="search" placeholder="Search: try concert, Hanukkah, free, Saturday, radio…" aria-label="Search this section">
+   <button type="button" class="hb brhg-pill" id="mic" aria-label="Speak your search"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Speak</span></button>
+   <select class="brhg-pill" id="scope" aria-label="Search scope"><option value="cat">This section</option><option value="hub">Whole hub</option></select>
+  </form>
+  <div class="hrow">
+   <button type="button" class="hb brhg-pill" id="accBtn" aria-expanded="false" aria-controls="accP"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M5 8.5l7 1.5 7-1.5M12 10v5l-3 6M12 15l3 6"/></svg><span>Access</span></button>
+   <label class="hb brhg-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="lang" aria-label="Choose your language"><option value="en">English</option><option>Español</option><option>Français</option><option>Deutsch</option><option>Italiano</option><option>Português</option><option>Polski</option><option>Українська</option><option>Русский</option><option>العربية</option><option>Kreyòl Ayisyen</option><option>中文 (简体)</option><option>한국어</option><option>日本語</option></select></label>
+   <button type="button" class="hb brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsP"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Hub tools</span></button>
+   <span class="wx" id="wx">Binghamton 44°, cloudy</span>
+  </div>
+  <div class="hpanel brhg-glass" id="accP" hidden>
+   <label><input type="checkbox" data-a="big"> Bigger text</label><label><input type="checkbox" data-a="small"> Smaller text</label><label><input type="checkbox" data-a="plain"> Plainer colors (black &amp; white)</label><label><input type="checkbox" data-a="night"> Night view</label><label><input type="checkbox" data-a="calm"> Calm motion</label>
+   <p>¿Español? Llame al 211, ayuda gratis en su idioma. · <a href="https://broome-resources-hub.pages.dev/translator.html">Translator / Traductor</a></p>
+  </div>
+  <div class="hpanel tp brhg-glass" id="toolsP" hidden>
+   <div><h4>My workspace</h4><a href="https://broome-resources-hub.pages.dev/tools/my-list.html">My List</a><a href="https://broome-resources-hub.pages.dev/apps/tools/personal-calendar.html">My Calendar</a><a href="https://broome-resources-hub.pages.dev/apps/my-list/my-day-my-path.html">My Day</a><a href="https://broome-resources-hub.pages.dev/apps/my-list/letter-helper.html">Help Me Write</a></div>
+   <div><h4>Get there</h4><a href="https://broome-resources-hub.pages.dev/bus-planner.html">Find a Bus</a><a href="https://broome-resources-hub.pages.dev/whats-open-now.html">Find Open Now</a><a href="https://broome-resources-hub.pages.dev/guide/schedule-finder.html">Schedule Finder</a><a href="https://broome-resources-hub.pages.dev/weather.html">Weather</a></div>
+   <div><h4>Find help</h4><a href="https://broome-resources-hub.pages.dev/door/101-situations.html">101 Situations</a><a href="https://broome-resources-hub.pages.dev/tools/guides-index.html">Step-by-Step Guides</a><a href="https://broome-resources-hub.pages.dev/guide/community-navigator.html">Navigator</a><a href="https://broome-resources-hub.pages.dev/tools/ayuda.html" lang="es">Ayuda en español</a></div>
+   <div><h4>Community</h4><a href="https://broome-resources-hub.pages.dev/tools/upcoming.html">Upcoming Events</a><a href="https://broome-resources-hub.pages.dev/tools/volunteer.html">Volunteering</a><a href="https://broome-resources-hub.pages.dev/residents/groups.html">Groups</a><a href="https://broome-resources-hub.pages.dev/tools/contact.html">Contact &amp; Corrections</a></div>
+  </div>
+  <div class="doors four" role="tablist" aria-label="What brings you here"><button class="door brhg-tile" role="tab" data-v="today" aria-selected="true"><span class="dpic d5"></span><span class="brhg-shade"></span><span class="brhg-label"><b>Today in the county</b><span>What's on, what's open, weather</span></span></button><button class="door brhg-tile" role="tab" data-v="cal" aria-selected="false"><span class="dpic d6"></span><span class="brhg-shade"></span><span class="brhg-label"><b>Events calendar</b><span>Pick a day and a time</span></span></button><button class="door brhg-tile" role="tab" data-v="local" aria-selected="false"><span class="dpic d7"></span><span class="brhg-shade"></span><span class="brhg-label"><b>Radio, news &amp; sports</b><span>Listen live, headlines, scores</span></span></button><button class="door brhg-tile" role="tab" data-v="post" aria-selected="false"><span class="dpic d8"></span><span class="brhg-shade"></span><span class="brhg-label"><b>Share an event</b><span>Post it, or snap a flyer</span></span></button></div>
+</header>
+<p class="hnote wrap" id="hnote" hidden></p>
+
+<div class="wrap">
+ <p class="samp brhg-on-backdrop" style="margin-top:14px">Mockup, Dec 6, 2026. All 95 events are the real ones on the live Events Calendar today. Radio, news and alert names are real Hub listings. Weather and the “Example” event in Share an event are made up to show the layout. Nothing on this page sends or posts anything.</p>
+ <div class="grid">
+  <aside class="rail left brhg-glass" aria-label="Browse by topic">
+   <h2 id="railH">Browse by topic</h2>
+   <div id="topics"></div>
+  </aside>
+  <main class="mid" id="view" aria-live="polite"></main>
+  <aside class="rail right brhg-glass" aria-label="Tools for this section">
+   <h2>Tools for what's on</h2>
+   <div class="tools" id="tools"></div>
+   <p class="rnote">Each tool opens over the page, so you keep your place.</p>
+  </aside>
+ </div>
+</div>
+
+<section class="notes">
+ <div class="wrap"><div class="in brhg-panel">
+  <h2>Builder notes (not part of the live page)</h2>
+  <p>One special for “what's happening, what's on, what's local.” It merges today's three live pages (County Info &amp; Today, the Events Calendar, and the Upcoming Events tool) with the Community Information &amp; Media section (§27: radio, TV, newspapers, alerts, public calendars) and the dated holiday events from §24. Same top, look and day/time filter as the template.</p>
+  <div class="ncols"><div>
+   <h3>Every working part on today's site, and where it lands</h3>
+   <ul>
+    <li><b>Today page:</b> today's events, “Open / happening today” from the listings, Binghamton weather line, radio (Radio Garden, WNBF, WBDY), Local News tab (WSKG, WBNG 12, WIVT), Local Sports tab (Black Bears, Rumble Ponies, Bearcats), What's Open Now, Events Calendar, Trash &amp; Recycling, Report a Problem → all on the <i>Today</i> and <i>Radio, news &amp; sports</i> doors.</li>
+    <li><b>Events Calendar:</b> search, When (All / Today / This weekend), Category, Clear filters, Surprise me, More info, Download .ics, Save to My List, Send us your event (email), Browse public calendars, the “not a complete live calendar” disclaimer → all kept on the <i>Events calendar</i> door. When now adds tomorrow, next 7 days, pick a day, time of day, free only and town.</li>
+    <li><b>Upcoming Events tool:</b> its list and the month-view link (community-calendar-gemini-nov26) → the “Month view” tool.</li>
+    <li><b>Community tiles on the Today page</b> (Leaders &amp; Groups, Our Community Groups, Holiday Help, Community Organizations, Community tools, Share the Hub, Support the Hub, Contact) → the Hub tools drop box and the “More community” tool. Groups live in the Community Groups special.</li>
+    <li><b>Kept from the shell:</b> Speak, Access, 14 languages, Quick Exit, Support the Hub, Hub tools. The language picker waits on the desk's translator fix, so it is not rebuilt here.</li>
+   </ul>
+  </div><div>
+   <h3>Problems found in the live data</h3>
+   <ul>
+    <li><span class="bad">Wrong category:</span> all 7 Black Bears hockey games and the Harlem Globetrotters are filed as “Arts.” Moved to Sports here.</li>
+    <li><span class="bad">Wrong time:</span> Black Bears on Jan 9 shows 18:59. Shown as 7:00 PM here; check with the arena.</li>
+    <li><span class="bad">Wrong “open today”:</span> the live Today page says Faithful Feast Community Supper is on today because its hours name Sunday, but it is the 2nd Sunday (Dec 13), not Dec 6. The live list also fills with stores like BJ's and nail salons. Needs a “which Sunday” check and a filter to community places.</li>
+    <li><span class="bad">Missing:</span> the live calendar says “Some event records could not be displayed.” YWCA Santa's Helpers is still missing from the site (Audit 008, Dec 6).</li>
+    <li><b>Dan's flyers (toy drive, concerts, workshops, holiday sales):</b> transcribed at the desk (flyer-finds-dec5) but not in Drive, so they are not in this mockup. Per the desk's record brief they stay <b>leads</b> until each one is checked on the organizer's own site. Once graded they load in the same shape as the calendar rows.</li>
+    <li><span class="bad">Month calendar not wired:</span> the live month view (community-calendar-gemini-nov26) shows “No events scheduled” on Dec 6 while the calendar has 6. Its public-events list is empty (Nov 29 build, left for the desk to fill). The Month view tool here is fed by the same event list.</li>
+    <li><b>Lost-parts check:</b> this page covers Events (485 ran on the old build, still in the r231 trees), County Today, What's Open Right Now, Trash &amp; recycling, weather and the Deadlines idea (the “This December” box). My Town one-pagers (18 towns) are linked, not rebuilt.</li>
+    <li><b>Posting events</b> reuses the Community Groups review queue (one more request type). Not built or deployed.</li>
+    <li><b>House rules followed:</b> no counts on topic tiles, an empty topic reads “We don't have these yet,” no crisis content on this page, and Save to My List goes through <code>window.BRHMyList</code> on the live site (the preview keeps its own list).</li>
+   </ul>
+  </div></div>
+  <h3 style="margin-top:18px">Free plumbing to keep it fresh (proposal only, nothing set up)</h3>
+  <ul>
+   <li><b>One event list for every view.</b> <code>events.json</code> feeds Today, the calendar, the month view, Upcoming Events and Surprise me, so they can never disagree again.</li>
+   <li><b>GitHub Actions, nightly:</b> pull the organizers' own calendar feeds (library, WSKG community calendar, Anderson Center, the Forum, Broome County Parks), drop past events, and open a pull request with new rows. New rows wait as leads for the desk to grade; graded rows go on by default.</li>
+   <li><b>Cloudflare Worker + D1 (free tier):</b> the event-posting door and flyer uploads land in the existing review queue; an hourly cron refreshes the weather from the National Weather Service; <code>/events.ics</code> lets people subscribe in their phone calendar.</li>
+   <li><b>Radio, TV and sports</b> stay links (station sites, Radio Garden, team schedules). No streams are hosted, so there is nothing to license or pay for.</li>
+  </ul>
+ </div></div>
+</section>
+
+<div class="scrim" id="scrim"><div class="dlg brhg-glass" role="dialog" aria-modal="true" aria-labelledby="dlgt"><header><h3 id="dlgt"></h3><button class="brhg-pill brhg-pill--icon" id="dlgx" aria-label="Close">×</button></header><div class="bd" id="dlgb"></div></div></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SITE='https://broome-resources-hub.pages.dev/';
+const G={person:'<circle cx="12" cy="7" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>',two:'<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c1-4 3-6 6-6s5 2 6 6M10 20c1-4 3-6 6-6s5 2 6 6"/>',heart:'<path d="M12 20s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/>',house:'<path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-5h4v5"/>',doc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',hand:'<path d="M7 12V5a1.5 1.5 0 0 1 3 0v6M10 11V3.5a1.5 1.5 0 0 1 3 0V11M13 11V5a1.5 1.5 0 0 1 3 0v8c0 4-2 7-6 7-3 0-5-2-6-5l-1-3a1.5 1.5 0 0 1 3-1z"/>',ask:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/>',star:'<path d="M12 3l2.6 5.6 6 .6-4.5 4 1.3 6-5.4-3.2L6.6 19l1.3-6-4.5-4 6-.6z"/>',bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/>',bus:'<rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16M7 20v-3M17 20v-3"/>',phone:'<path d="M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',shield:'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>',box:'<path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',bank:'<path d="M3 10l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 21h18"/>',flag:'<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>'};
+const svg=g=>`<svg viewBox="0 0 24 24" aria-hidden="true">${G[g]||G.box}</svg>`;
+const hue=k=>{let h=7;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;return [214,206,220,200,225,210][h%6]};
+function tiles(list,sel,img,unit){return list.map(t=>{const n=t.n??t.it.length,im=img?`<img src="${img+t.s}.jpg" alt="" loading="lazy" onload="this.classList.add('ok')">`:'';
+ return `<div class="shelf${sel===t.s?' sel':''}"><button class="topic brhg-pill" data-t="${t.s}" aria-pressed="${sel===t.s}" style="--h:${hue(t.s)}"><span class="brhg-thumb"><span class="pic">${svg(t.g)}${im}</span></span><span class="lbl">${esc(t.l)}<small${n?'':' class="z"'}>${n?n.toLocaleString()+' '+(n===1?unit[0]:unit[1]):'Coming soon'}</small></span></button></div>`}).join('')}
+function card(r,tl){const[n,town,ph,d]=r;return `<div class="card brhg-panel"><button><div class="nm">${esc(n)}</div><div class="meta">${town?`<span>${esc(town)}</span>`:''}${ph?`<span>${esc(ph)}</span>`:''}${tl?`<span class="sh">${esc(tl)}</span>`:''}</div>${d?`<div class="sn">${esc(d)}</div>`:''}</button></div>`}
+const match=(r,q)=>!q||r.join(' ').toLowerCase().includes(q.toLowerCase());
+let lastF;const open=(t,h)=>{lastF=document.activeElement;$('#dlgt').textContent=t;$('#dlgb').innerHTML=h;$('#scrim').classList.add('on');$('#dlgx').focus()};
+const close=()=>{$('#scrim').classList.remove('on');lastF&&lastF.focus()};
+$('#dlgx').onclick=close;$('#scrim').onclick=e=>{if(e.target.id==='scrim')close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+function toolTiles(T,h){$('#tools').innerHTML=T.map(t=>`<button class="tool brhg-tile" data-tool="${t.id}" style="--h:${hue(t.id)}"><span class="pic">${svg(t.g)}</span><span class="brhg-shade"></span><span class="brhg-label"><b>${esc(t.t)}</b><span>${esc(t.d)}</span></span></button>`).join('');
+ document.querySelectorAll('#tools .tool').forEach(b=>b.onclick=()=>h[b.dataset.tool]())}
+const linkTool=(t,txt,href,label)=>()=>open(t,`<p>${txt}</p><p><a class="brhg-pill brhg-pill--gold" href="${SITE+href}">${label}</a></p>`);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function logTool(title,key,cols,note){let L=store.get(key,[]);
+ const draw=()=>{$('#ll').innerHTML=L.map((r,i)=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}<td><button class="lnk" data-i="${i}">Remove</button></td></tr>`).join('')||`<tr><td colspan="${cols.length+1}" class="empty">Nothing yet.</td></tr>`;
+  $('#ll').querySelectorAll('button').forEach(b=>b.onclick=()=>{L.splice(b.dataset.i,1);store.set(key,L);draw()})};
+ open(title,`<form class="frm" id="lf">${cols.map((c,i)=>`<label>${esc(c[0])}<input id="lc${i}" ${i?'':'required'} placeholder="${esc(c[1])}"></label>`).join('')}<label>&nbsp;<button class="brhg-pill brhg-pill--gold">Add</button></label></form><div class="scroll"><table><thead><tr>${cols.map(c=>`<th>${esc(c[0])}</th>`).join('')}<th></th></tr></thead><tbody id="ll"></tbody></table></div><p class="samp">${note}</p><p id="lx"></p>`);
+ $('#lf').onsubmit=e=>{e.preventDefault();L.push(cols.map((c,i)=>$('#lc'+i).value));store.set(key,L);$('#lc0').value='';draw();if(key==='brh-hours')$('#lx').innerHTML=`<b>Total: ${L.reduce((a,r)=>a+(+r[2]||0),0)} hours</b>`};draw()}
+$('#sform').onsubmit=e=>e.preventDefault();
+$('#qx').onclick=()=>{location.href='https://www.google.com/search?q=weather'};
+const note=m=>{const n=$('#hnote');n.textContent=m;n.hidden=!m};
+const tog=(btn,pan)=>{const o=$(btn).getAttribute('aria-expanded')!=='true';['#accBtn','#toolsBtn'].forEach(b=>$(b).setAttribute('aria-expanded','false'));$('#accP').hidden=$('#toolsP').hidden=true;$(btn).setAttribute('aria-expanded',o);$(pan).hidden=!o};
+$('#accBtn').onclick=()=>tog('#accBtn','#accP');$('#toolsBtn').onclick=()=>tog('#toolsBtn','#toolsP');
+const acc=store.get('brh-acc',{});
+document.querySelectorAll('#accP input').forEach(c=>{c.checked=!!acc[c.dataset.a];document.documentElement.classList.toggle('a-'+c.dataset.a,c.checked);c.onchange=()=>{if(c.checked&&(c.dataset.a==='big'||c.dataset.a==='small')){const o=c.dataset.a==='big'?'small':'big';const oc=document.querySelector(`#accP [data-a=${o}]`);oc.checked=false;acc[o]=false;document.documentElement.classList.remove('a-'+o)}acc[c.dataset.a]=c.checked;store.set('brh-acc',acc);document.documentElement.classList.toggle('a-'+c.dataset.a,c.checked);if(c.dataset.a==='night')document.documentElement.dataset.theme=c.checked?'dark':''}});
+if(acc.night)document.documentElement.dataset.theme='dark';
+$('#lang').onchange=e=>note(e.target.value==='en'?'':`On the live site this switches the whole page to ${e.target.value} using the hub's existing translator. The preview stays in English.`);
+$('#mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){note('Voice search works on the live site in Chrome, Edge and Safari. This preview cannot use the microphone.');return}try{const r=new SR();r.lang='en-US';$('#mic').classList.add('rec');r.onresult=e=>{$('#q').value=e.results[0][0].transcript;$('#q').dispatchEvent(new Event('input'))};r.onerror=()=>note('Voice search works on the live site. This preview is not allowed to use the microphone.');r.onend=()=>$('#mic').classList.remove('rec');r.start()}catch(err){$('#mic').classList.remove('rec');note('Voice search works on the live site. This preview cannot use the microphone.')}};
+function doors(cur){document.querySelectorAll('.door').forEach(d=>d.setAttribute('aria-selected',d.dataset.v===cur))}
+function reqForm(o){/* o: {fields:[[id,label,type,ph,wide,opts]], preview:fn(vals), steps:[], done:''} */
+ return `<div class="ask"><form class="frm" id="rf">${o.fields.map(f=>{const[id,l,ty,ph,w,opts]=f;const cls=w?' class="w"':'';
+  if(ty==='select')return `<label${cls}>${esc(l)}<select id="f-${id}">${opts.map(x=>`<option>${esc(x)}</option>`).join('')}</select></label>`;
+  if(ty==='area')return `<label${cls}>${esc(l)}<textarea id="f-${id}" placeholder="${esc(ph)}"></textarea></label>`;
+  if(ty==='check')return `<label${cls}><span><input type="checkbox" id="f-${id}" required> ${esc(l)}</span></label>`;
+  return `<label${cls}>${esc(l)}<input id="f-${id}" type="${ty||'text'}" placeholder="${esc(ph||'')}" ${ty==='number'?'min="1" value="'+ph+'"':''}></label>`}).join('')}<button class="brhg-pill brhg-pill--gold">${esc(o.btn)}</button></form>
+ <div><h3 class="grp" style="margin-top:0">How it will look</h3><div id="pv"></div><ol class="steps">${o.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p id="sent"></p></div></div>`}
+function bindForm(o){const f=$('#rf');if(!f)return;const vals=()=>{const v={};o.fields.forEach(x=>{const el=$('#f-'+x[0]);v[x[0]]=el?(el.type==='number'||el.tagName==='SELECT'?el.value:el.value):''});return v};
+ const pv=()=>$('#pv').innerHTML=o.preview(vals());f.oninput=pv;f.onchange=pv;pv();
+ f.onsubmit=e=>{e.preventDefault();$('#sent').innerHTML=`<span class="ok">Mockup only: nothing was sent.</span> ${esc(o.done)}`}}
+
+
+/* ===== Community & Live Events ===== */
+const EV=[{"id":"ev1","d":"2026-11-20","e":"2027-01-03","t":"Broome County Festival of Lights","k":"festive","s":"","en":"","town":"Binghamton","loc":"Otsiningo Park, Binghamton, NY","desc":"Drive-through holiday light display, nightly evenings through the season. Tickets per vehicle. Season runs Nov 20, 2026 – Jan 3, 2027.","url":"https://bcfestivaloflights.com/","free":null,"live":"Community"},{"id":"ev2","d":"2026-12-01","e":"2027-01-08","t":"Home for the Holidays","k":"history","s":"11:00","en":"","town":"Binghamton","loc":"Roberson Museum, 30 Front St, Binghamton, NY","desc":"","url":"https://roberson.org/event/home-for-the-holidays-2026/","free":null,"live":"Community"},{"id":"ev3","d":"2026-12-03","e":"2026-12-27","t":"Jungle Bells Walk-Through","k":"festive","s":"16:00","en":"","town":"Harpursville","loc":"Animal Adventure Park, 85 Martin Hill Rd, Harpursville, NY","desc":"Walk-through holiday lights at the zoo, running select dates Dec 3-27 (Dec 3-6, 10-13, 17-20, 22-23, 26-27). General admission; free for annual members. One-night drive-through version on Dec 16. Jungle Bells season also listed on the Hub (Animal Adventure Park listings).","url":"https://www.iloveny.com/event/jungle-bells/67389/","free":true,"live":"Family"},{"id":"ev4","d":"2026-12-04","e":"2026-12-06","t":"Christmas Village at The Cider Mill","k":"festive","s":"","en":"","town":"Endicott","loc":"The Cider Mill, 2 Nanticoke Ave, Endicott, NY","desc":"Free-admission Christmas Village weekend. Hours: Fri 3–8 PM, Sat 10 AM–8 PM, Sun 11 AM–6 PM.","url":"https://cidermillendicott.com/","free":true,"live":"Community"},{"id":"ev5","d":"2026-12-06","e":"2026-12-06","t":"Southern Tier Singers Collective at Phelps Mansion","k":"shows","s":"15:00","en":"17:00","town":"Binghamton","loc":"Phelps Mansion Museum, 191 Court St, Binghamton, NY","desc":"Holiday performance at the museum.","url":"http://www.phelpsmansion.org/","free":null,"live":"Arts"},{"id":"ev6","d":"2026-12-06","e":"2026-12-06","t":"Jazz Vespers","k":"faith","s":"16:00","en":"","town":"Endicott","loc":"Union Presbyterian Church, 200 E Main St, Endicott, NY","desc":"Free jazz vespers service with the Presbybop Dudes.","url":"https://presbybop.com/calendar","free":true,"live":"Arts"},{"id":"ev7","d":"2026-12-07","e":"2026-12-07","t":"Peek-a-Book Baby Storytime","k":"library","s":"10:00","en":"11:00","town":"Vestal","loc":"Vestal Public Library, Vestal, NY","desc":"Baby storytime at the library.","url":"http://www.vestalpubliclibrary.org/","free":null,"live":"Library"},{"id":"ev8","d":"2026-12-07","e":"2026-12-07","t":"Monday Matinee: Home Alone","k":"library","s":"14:30","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Free library movie matinee. Registration required; cost not posted.","url":"https://www.thebcpl.org/events/list?page=1","free":true,"live":"Family"},{"id":"ev9","d":"2026-12-07","e":"2026-12-07","t":"Hanukkah Community Celebration","k":"faith","s":"17:15","en":"","town":"Vestal","loc":"Jewish Community Center, 500 Clubhouse Rd, Vestal, NY","desc":"Community Hanukkah celebration at the JCC. Free admission; food available for purchase.","url":"https://www.binghamtonjcc.org/hanukkah","free":true,"live":"Family"},{"id":"ev10","d":"2026-12-08","e":"2026-12-08","t":"Broome Holiday Backpack Repack (Volunteer Event)","k":"volunteer","s":"16:00","en":"17:30","town":"Conklin","loc":"F.P. Donnelly Elementary School, 1168 Conklin Rd, Conklin, NY","desc":"Volunteer packing event for the Food Bank of the Southern Tier's Holiday Backpack program, with tours. Check-in 4:00 PM, ends 5:30 PM. Register through the Food Bank's Eventbrite page.","url":"https://www.eventbrite.com/e/broome-holiday-backpack-repack-event-tickets-2003987752313","free":null,"live":"Food"},{"id":"ev11","d":"2026-12-08","e":"2026-12-08","t":"Chenango Valley Grade 6 Winter Concert","k":"shows","s":"18:30","en":"","town":"Chenango Bridge","loc":"CV Middle/High School auditorium, 221 Chenango Bridge Rd, Chenango Bridge, NY","desc":"Chenango Valley grade 6 winter concert. Cost not posted.","url":"https://www.cvcsd.stier.org/2026-2027DistrictCalendar.aspx","free":null,"live":"Arts"},{"id":"ev12","d":"2026-12-10","e":"2026-12-10","t":"Chenango Valley Grades 7 and 8 Winter Concert","k":"shows","s":"18:30","en":"","town":"Chenango Bridge","loc":"CV Middle/High School auditorium, 221 Chenango Bridge Rd, Chenango Bridge, NY","desc":"Chenango Valley grades 7 and 8 winter concert. Cost not posted.","url":"https://www.cvcsd.stier.org/2026-2027DistrictCalendar.aspx","free":null,"live":"Arts"},{"id":"ev13","d":"2026-12-10","e":"2026-12-10","t":"Union-Endicott Girls Varsity Basketball vs Mountain View","k":"sports","s":"19:15","en":"","town":"Endicott","loc":"Union-Endicott High School Main Gym, Endicott, NY","desc":"High school girls varsity basketball game.","url":"","free":null,"live":"Sports"},{"id":"ev14","d":"2026-12-10","e":"2026-12-10","t":"A Christmas Carol — Sensory-Friendly Performance","k":"shows","s":"19:30","en":"","town":"Endicott","loc":"Cider Mill Stage, 2 Nanticoke Ave, Endicott, NY","desc":"Sensory-friendly performance of A Christmas Carol.","url":"http://cidermillstage.com/","free":null,"live":"Arts"},{"id":"ev15","d":"2026-12-11","e":"2026-12-13","t":"Studio Ceramics Sale","k":"shows","s":"17:00","en":"","town":"Binghamton","loc":"Roberson Clayworks studio, Roberson Museum campus, Binghamton, NY","desc":"Ceramics sale at Roberson Clayworks, Dec 11-13 (Fri 5:00 PM, Sat and Sun 10:00 AM). Items priced individually; admission fee not posted.","url":"https://roberson.org/events/month/2026-12/","free":null,"live":"Arts"},{"id":"ev16","d":"2026-12-11","e":"2026-12-11","t":"7th Annual Windsor Santa Parade","k":"festive","s":"18:30","en":"","town":"Windsor","loc":"Main St to Chapel St and Dewey Rd, Windsor, NY","desc":"Annual Santa parade through the Village of Windsor, sponsored by West Windsor Baptist Church. Free public parade. (Village flyer time used; a local radio report said 6:00 PM.)","url":"https://villageofwindsor.org/","free":true,"live":"Community"},{"id":"ev17","d":"2026-12-11","e":"2026-12-11","t":"The Nutcracker — Endicott Performing Arts Center","k":"shows","s":"19:00","en":"","town":"Endicott","loc":"Endicott Performing Arts Center, 102 Washington Ave, Endicott, NY","desc":"The Nutcracker ballet.","url":"http://www.endicottarts.com/","free":null,"live":"Arts"},{"id":"ev18","d":"2026-12-11","e":"2026-12-11","t":"Tim & Scrooge — Radio Play","k":"shows","s":"19:00","en":"","town":"Johnson City","loc":"Firehouse Stage / Goodwill Theatre, 48 Willow St, Johnson City, NY","desc":"Tim & Scrooge radio play performance.","url":"http://goodwilltheatre.org/","free":null,"live":"Arts"},{"id":"ev19","d":"2026-12-11","e":"2026-12-11","t":"A Red, White & Blue Christmas — Tri-Cities Opera","k":"shows","s":"19:30","en":"","town":"Binghamton","loc":"Tri-Cities Opera Center, 315 Clinton St, Binghamton, NY","desc":"Holiday opera performance. Tickets required; veterans and active-duty service members admitted free.","url":"https://www.tricitiesopera.com/","free":false,"live":"Arts"},{"id":"ev20","d":"2026-12-11","e":"2026-12-13","t":"Christmas Village at The Cider Mill","k":"festive","s":"","en":"","town":"Endicott","loc":"The Cider Mill, 2 Nanticoke Ave, Endicott, NY","desc":"Free-admission Christmas Village weekend. Hours: Fri 3–8 PM, Sat 10 AM–8 PM, Sun 11 AM–6 PM.","url":"https://cidermillendicott.com/","free":true,"live":"Community"},{"id":"ev21","d":"2026-12-11","e":"2026-12-11","t":"Hanukkah Potluck Dinner","k":"faith","s":"","en":"","town":"Binghamton","loc":"Temple Concord, 9 Riverside Dr, Binghamton, NY","desc":"Hanukkah potluck dinner. Time not posted — check with the temple before traveling.","url":"http://www.templeconcord.com/","free":null,"live":"Community"},{"id":"ev22","d":"2026-12-12","e":"2026-12-12","t":"Book Sale - $5 Bag Sale","k":"library","s":"10:00","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Library book sale: fill a bag for $5, bring your own bag.","url":"https://www.thebcpl.org/events/list","free":false,"live":"Community"},{"id":"ev23","d":"2026-12-12","e":"2026-12-12","t":"Holiday Craft Corner","k":"family","s":"12:00","en":"","town":"Binghamton","loc":"Roberson Museum M&T Activity Lab, 30 Front St, Binghamton, NY","desc":"Weekly holiday crafts in the M&T Activity Lab. Included in museum admission; the Dec 12 ornament painting has an additional fee.","url":"https://roberson.org/series/holiday-craft-corner-home-for-the-holidays/","free":null,"live":"Family"},{"id":"ev24","d":"2026-12-12","e":"2026-12-12","t":"Holiday Hamper — Free Clothing, Haircuts & Toys","k":"meals","s":"12:00","en":"16:00","town":"Port Crane","loc":"First Baptist Church of Port Crane, 38 Canal St, Port Crane, NY","desc":"9th annual one-day event for those in need: free clothing and household items, free haircuts, free toys, children's craft table, and Christmas stockings.","url":"","free":true,"live":"Help"},{"id":"ev25","d":"2026-12-12","e":"2026-12-12","t":"Family Gingerbread House Decorating","k":"family","s":"13:00","en":"","town":"Vestal","loc":"Vestal Town Hall board room, 605 Vestal Pkwy W, Vestal, NY","desc":"Town of Vestal Recreation family gingerbread house decorating. $25 per house; advance registration required.","url":"https://www.vestalny.gov/page/special-events/","free":false,"live":"Family"},{"id":"ev26","d":"2026-12-12","e":"2026-12-12","t":"Family Game Day","k":"library","s":"14:00","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Family game day at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev27","d":"2026-12-12","e":"2026-12-12","t":"The Nutcracker — Endicott Performing Arts Center","k":"shows","s":"14:00","en":"","town":"Endicott","loc":"Endicott Performing Arts Center, 102 Washington Ave, Endicott, NY","desc":"The Nutcracker ballet (matinee).","url":"http://www.endicottarts.com/","free":null,"live":"Arts"},{"id":"ev28","d":"2026-12-12","e":"2026-12-12","t":"Tim & Scrooge — Radio Play","k":"shows","s":"14:00","en":"","town":"Johnson City","loc":"Firehouse Stage / Goodwill Theatre, 48 Willow St, Johnson City, NY","desc":"Tim & Scrooge radio play performance (matinee).","url":"http://goodwilltheatre.org/","free":null,"live":"Arts"},{"id":"ev29","d":"2026-12-12","e":"2026-12-12","t":"Winter Wonderland — Binghamton Philharmonic","k":"shows","s":"15:30","en":"","town":"Binghamton","loc":"Broome County Forum Theatre, Binghamton, NY","desc":"Binghamton Philharmonic Orchestra holiday concert.","url":"","free":null,"live":"Arts"},{"id":"ev30","d":"2026-12-12","e":"2026-12-12","t":"A Doo Wop Christmas","k":"shows","s":"19:30","en":"21:30","town":"Vestal","loc":"Anderson Center for the Performing Arts, 4400 Vestal Parkway East, Vestal, NY","desc":"Doo wop Christmas concert at Binghamton University's Anderson Center.","url":"","free":null,"live":"Arts"},{"id":"ev31","d":"2026-12-12","e":"2026-12-12","t":"A Red, White & Blue Christmas — Tri-Cities Opera","k":"shows","s":"19:30","en":"","town":"Binghamton","loc":"Tri-Cities Opera Center, 315 Clinton St, Binghamton, NY","desc":"Holiday opera performance. Tickets required; veterans and active-duty service members admitted free.","url":"https://www.tricitiesopera.com/","free":false,"live":"Arts"},{"id":"ev32","d":"2026-12-12","e":"2026-12-12","t":"Toys for Tots Pickup — Deposit","k":"meals","s":"","en":"","town":"Deposit","loc":"98 2nd St, Deposit, NY","desc":"Pickup day for children registered with the Deposit Foundation's Toys for Tots program (registration closed Dec 3).","url":"","free":null,"live":"Help"},{"id":"ev33","d":"2026-12-13","e":"2026-12-13","t":"Breakfast with Santa — American Legion Post 82","k":"family","s":"09:00","en":"12:00","town":"Endicott","loc":"American Legion Post 82, 1305 Riverview Dr, Endicott, NY","desc":"Breakfast buffet with Santa. Kids under 12 free; 12 and above $10. Each child receives a gift from Santa.","url":"","free":false,"live":"Family"},{"id":"ev34","d":"2026-12-13","e":"2026-12-13","t":"Discover Hanukkah","k":"faith","s":"10:30","en":"","town":"Binghamton","loc":"The Discovery Center, 60 Morgan Rd, Binghamton, NY","desc":"Discover Hanukkah program presented by the Jewish Federation of Greater Binghamton, PJ Library, JCC, Hillel Academy and The Discovery Center. NOTE: admission language conflicts between sources (Federation says free with registration by Dec 9; museum lists free for pre-registered Jewish families and members, $10 other guests) - confirm before going.","url":"https://thediscoverycenter.org/event/discover-hanukkah-2026/","free":false,"live":"Family"},{"id":"ev35","d":"2026-12-13","e":"2026-12-13","t":"2026 Binghamton Santa Run","k":"festive","s":"11:00","en":"","town":"Binghamton","loc":"Binghamton, NY","desc":"Annual Santa Run. Start location not posted in the source listing.","url":"","free":null,"live":"Community"},{"id":"ev36","d":"2026-12-13","e":"2026-12-13","t":"Holiday High Tea at Phelps Mansion Museum","k":"history","s":"14:00","en":"16:00","town":"Binghamton","loc":"Phelps Mansion Museum, 191 Court St, Binghamton, NY","desc":"Holiday high tea at the mansion.","url":"http://www.phelpsmansion.org/","free":null,"live":"Community"},{"id":"ev37","d":"2026-12-13","e":"2026-12-13","t":"The Nutcracker — Endicott Performing Arts Center","k":"shows","s":"14:00","en":"","town":"Endicott","loc":"Endicott Performing Arts Center, 102 Washington Ave, Endicott, NY","desc":"The Nutcracker ballet (matinee).","url":"http://www.endicottarts.com/","free":null,"live":"Arts"},{"id":"ev38","d":"2026-12-13","e":"2026-12-13","t":"A Red, White & Blue Christmas — Tri-Cities Opera","k":"shows","s":"15:00","en":"","town":"Binghamton","loc":"Tri-Cities Opera Center, 315 Clinton St, Binghamton, NY","desc":"Holiday opera performance. Tickets required; veterans and active-duty service members admitted free.","url":"https://www.tricitiesopera.com/","free":false,"live":"Arts"},{"id":"ev39","d":"2026-12-14","e":"2026-12-14","t":"Monday Matinee: It's a Wonderful Life","k":"library","s":"14:30","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Free library movie matinee. Registration required; cost not posted.","url":"https://www.thebcpl.org/events/list","free":true,"live":"Family"},{"id":"ev40","d":"2026-12-14","e":"2026-12-14","t":"Truth Pharm Rainmaker Meeting","k":"civic","s":"18:00","en":"20:00","town":"Binghamton","loc":"Truth Pharm, 49 Pine St, Binghamton, NY","desc":"Public Rainmaker volunteer meeting.","url":"https://truthpharm.org/","free":null,"live":"Community"},{"id":"ev41","d":"2026-12-15","e":"2026-12-15","t":"Town of Binghamton Seniors Christmas Dinner","k":"seniors","s":"13:00","en":"14:00","town":"Binghamton","loc":"Richard T. Stank Middle School, 1040 Conklin Rd, Binghamton, NY","desc":"Annual $3 seniors' holiday dinner. Tickets at the school office or pay at the door.","url":"https://townofbinghamton.gov/","free":false,"live":"Seniors"},{"id":"ev42","d":"2026-12-16","e":"2026-12-16","t":"Love & Leaf Chapter 3","k":"family","s":"16:00","en":"","town":"Port Crane","loc":"New Leaf Cider Co., 840 Nowlan Road, Port Crane, NY","desc":"Love & Leaf Chapter 3 gathering at the cidery.","url":"","free":null,"live":"Community"},{"id":"ev43","d":"2026-12-16","e":"2026-12-16","t":"Union-Endicott Boys Varsity Basketball vs Vestal","k":"sports","s":"19:15","en":"","town":"Endicott","loc":"Union-Endicott High School Main Gym, Endicott, NY","desc":"High school boys varsity basketball game.","url":"","free":null,"live":"Sports"},{"id":"ev44","d":"2026-12-16","e":"2026-12-16","t":"Holiday Senior Luncheon & Ugly Sweater Contest","k":"seniors","s":"","en":"","town":"Endicott","loc":"Southern Tier Community Center, 1 Clubhouse Rd, Endicott, NY","desc":"Holiday senior luncheon and ugly sweater contest. Time not posted — check with the Center before traveling.","url":"https://thestcc.org/","free":null,"live":"Seniors"},{"id":"ev45","d":"2026-12-17","e":"2026-12-17","t":"Tiny Tots Storytime","k":"library","s":"10:00","en":"11:00","town":"Vestal","loc":"Vestal Public Library, Vestal, NY","desc":"Storytime for tiny tots at the library.","url":"http://www.vestalpubliclibrary.org/","free":null,"live":"Library"},{"id":"ev46","d":"2026-12-17","e":"2026-12-17","t":"Diverse Abilities Events","k":"library","s":"13:00","en":"","town":"Vestal","loc":"Vestal Public Library, Vestal, NY","desc":"Library program series for people of diverse abilities. Cost not posted.","url":"https://vestalpubliclibrary.libcal.com/event/17253401","free":null,"live":"Family"},{"id":"ev47","d":"2026-12-17","e":"2026-12-17","t":"Chenango Bridge Elementary Winter Concert","k":"shows","s":"18:30","en":"","town":"Chenango Bridge","loc":"CV Middle/High School auditorium, 221 Chenango Bridge Rd, Chenango Bridge, NY","desc":"Chenango Bridge Elementary winter concert. Cost not posted.","url":"https://www.cvcsd.stier.org/2026-2027DistrictCalendar.aspx","free":null,"live":"Arts"},{"id":"ev48","d":"2026-12-17","e":"2026-12-17","t":"Beetlejuice — The Musical","k":"shows","s":"19:30","en":"","town":"Binghamton","loc":"Broome County Forum, Binghamton, NY","desc":"Beetlejuice — The Musical at the Forum.","url":"","free":null,"live":"Arts"},{"id":"ev49","d":"2026-12-18","e":"2026-12-18","t":"Union-Endicott Girls Varsity Basketball vs Binghamton","k":"sports","s":"19:15","en":"","town":"Endicott","loc":"Union-Endicott High School Main Gym, Endicott, NY","desc":"High school girls varsity basketball game.","url":"","free":null,"live":"Sports"},{"id":"ev50","d":"2026-12-18","e":"2026-12-18","t":"Historic Bundy House Ghost Tours","k":"history","s":"20:00","en":"22:00","town":"Binghamton","loc":"Bundy Museum of History & Art, 129 Main Street, Binghamton, NY","desc":"Ghost tours hosted by Phantom Visions Paranormal.","url":"","free":null,"live":"Community"},{"id":"ev51","d":"2026-12-18","e":"2026-12-18","t":"Naughty & Nice: A Burlesque Holiday Spectacular","k":"shows","s":"20:00","en":"","town":"Endicott","loc":"Endicott Performing Arts Center, 102 Washington Ave, Endicott, NY","desc":"Holiday burlesque spectacular (adults).","url":"http://www.endicottarts.com/","free":null,"live":"Arts"},{"id":"ev52","d":"2026-12-18","e":"2026-12-20","t":"Christmas Village at The Cider Mill","k":"festive","s":"","en":"","town":"Endicott","loc":"The Cider Mill, 2 Nanticoke Ave, Endicott, NY","desc":"Free-admission Christmas Village weekend. Hours: Fri 3–8 PM, Sat 10 AM–8 PM, Sun 11 AM–6 PM.","url":"https://cidermillendicott.com/","free":true,"live":"Community"},{"id":"ev53","d":"2026-12-19","e":"2026-12-19","t":"Holiday Craft Corner","k":"family","s":"12:00","en":"","town":"Binghamton","loc":"Roberson Museum M&T Activity Lab, 30 Front St, Binghamton, NY","desc":"Weekly holiday crafts in the M&T Activity Lab. Included in museum admission; the Dec 12 ornament painting has an additional fee.","url":"https://roberson.org/series/holiday-craft-corner-home-for-the-holidays/","free":null,"live":"Family"},{"id":"ev54","d":"2026-12-19","e":"2026-12-19","t":"Wreaths Across America — Ceremony","k":"veterans","s":"14:00","en":"","town":"Binghamton","loc":"Savage-DeMarco Funeral Service, 338 Conklin Ave, Binghamton, NY","desc":"Annual wreath-laying ceremony for veteran graves at Shawsville Cemetery; wreath placement immediately following.","url":"","free":null,"live":"Veterans"},{"id":"ev55","d":"2026-12-19","e":"2026-12-19","t":"Deck the Park","k":"festive","s":"17:00","en":"21:00","town":"Endicott","loc":"Grippen County Park, Endicott, NY","desc":"Broome County Parks' December seasonal holiday event at Grippen Park.","url":"","free":null,"live":"Community"},{"id":"ev56","d":"2026-12-19","e":"2026-12-19","t":"Naughty & Nice: A Burlesque Holiday Spectacular","k":"shows","s":"20:00","en":"","town":"Endicott","loc":"Endicott Performing Arts Center, 102 Washington Ave, Endicott, NY","desc":"Holiday burlesque spectacular (adults).","url":"http://www.endicottarts.com/","free":null,"live":"Arts"},{"id":"ev57","d":"2026-12-20","e":"2026-12-20","t":"Phelps Mansion Cookie Exchange","k":"history","s":"11:00","en":"16:00","town":"Binghamton","loc":"Phelps Mansion Museum, 191 Court St, Binghamton, NY","desc":"Annual cookie exchange at the mansion.","url":"http://www.phelpsmansion.org/","free":null,"live":"Community"},{"id":"ev58","d":"2026-12-21","e":"2026-12-21","t":"Peek-a-Book Baby Storytime","k":"library","s":"10:00","en":"11:00","town":"Vestal","loc":"Vestal Public Library, Vestal, NY","desc":"Baby storytime at the library.","url":"http://www.vestalpubliclibrary.org/","free":null,"live":"Library"},{"id":"ev59","d":"2026-12-21","e":"2026-12-21","t":"Family Enrichment Network Drop-In Parenting Support","k":"library","s":"12:00","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Drop-in parenting support session with the Family Enrichment Network at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev60","d":"2026-12-21","e":"2026-12-21","t":"Read to a Therapy Dog","k":"library","s":"18:00","en":"19:30","town":"Vestal","loc":"Vestal Public Library, Vestal, NY","desc":"Kids read to a therapy dog at the library.","url":"http://www.vestalpubliclibrary.org/","free":null,"live":"Library"},{"id":"ev61","d":"2026-12-23","e":"2026-12-23","t":"Winterfest","k":"festive","s":"","en":"","town":"Endicott","loc":"Southern Tier Community Center, 1 Clubhouse Rd, Endicott, NY","desc":"Winterfest gathering. Time not posted — check with the Center before traveling.","url":"https://thestcc.org/","free":null,"live":"Community"},{"id":"ev62","d":"2026-12-24","e":"2026-12-24","t":"Christmas Eve and Day Masses at St. Thomas Aquinas","k":"faith","s":"16:00","en":"","town":"Binghamton","loc":"St. Thomas Aquinas Church, Binghamton, NY","desc":"Christmas Masses: Dec 24 at 4:00 PM; Dec 25 at 11:00 AM. Free.","url":"https://events.syracusediocese.org/view/7794/christmas-eve-and-day-masses-at-st-thomas-aquinas","free":true,"live":"Community"},{"id":"ev63","d":"2026-12-24","e":"2026-12-24","t":"Christmas Masses at St. Patrick's","k":"faith","s":"16:00","en":"","town":"Binghamton","loc":"St. Patrick's Church, 9 Leroy St, Binghamton, NY","desc":"Christmas Masses: Dec 24 at 4:00 PM; Dec 25 at midnight and 9:00 AM. Free.","url":"https://events.syracusediocese.org/view/7793/christmas-masses-at-st-patrick-s-church","free":true,"live":"Community"},{"id":"ev64","d":"2026-12-24","e":"2026-12-24","t":"Shepherd's Bowl — Free Community Meal","k":"meals","s":"17:30","en":"18:30","town":"Binghamton","loc":"Church of the Good Shepherd, 360 Conklin Ave, Binghamton, NY","desc":"Free community meal, open to the wider community.","url":"http://goodshepherdbinghamton.org/","free":true,"live":"Food"},{"id":"ev65","d":"2026-12-25","e":"2026-12-25","t":"Christmas Day Mass at Holy Trinity","k":"faith","s":"08:45","en":"","town":"Binghamton","loc":"Church of the Holy Trinity, 346 Prospect St, Binghamton, NY","desc":"Christmas Day Mass. Free.","url":"https://events.syracusediocese.org/view/7796/christmas-day-mass-church-of-the-holy-trinity","free":true,"live":"Community"},{"id":"ev66","d":"2026-12-25","e":"2026-12-25","t":"Bandera Christmas Dinner","k":"meals","s":"12:00","en":"14:00","town":"Binghamton","loc":"American Legion Post 80, 76 Main St, Binghamton, NY","desc":"Free annual Christmas Day dinner — eat in or take out; delivery or pickup meals available if ordered through 211 (Dec 1–22). Additional sites in Endicott and elsewhere — see the website.","url":"https://www.banderachristmas.com/","free":true,"live":"Food"},{"id":"ev67","d":"2026-12-26","e":"2026-12-26","t":"Holiday Craft Corner","k":"family","s":"12:00","en":"","town":"Binghamton","loc":"Roberson Museum M&T Activity Lab, 30 Front St, Binghamton, NY","desc":"Weekly holiday crafts in the M&T Activity Lab. Included in museum admission; the Dec 12 ornament painting has an additional fee.","url":"https://roberson.org/series/holiday-craft-corner-home-for-the-holidays/","free":null,"live":"Family"},{"id":"ev68","d":"2026-12-30","e":"2026-12-30","t":"Kids New Year's Eve Extravaganza","k":"family","s":"10:00","en":"","town":"Binghamton","loc":"The Discovery Center, 60 Morgan Rd, Binghamton, NY","desc":"Kids' New Year's Eve celebration. Included in museum admission ($10 nonmembers); free for infants under 1.","url":"https://thediscoverycenter.org/event/kids-new-years-eve-extravaganza-2026/","free":false,"live":"Family"},{"id":"ev69","d":"2026-12-31","e":"2026-12-31","t":"Shepherd's Bowl — Free Community Meal","k":"meals","s":"17:30","en":"18:30","town":"Binghamton","loc":"Church of the Good Shepherd, 360 Conklin Ave, Binghamton, NY","desc":"Free community meal, open to the wider community.","url":"http://goodshepherdbinghamton.org/","free":true,"live":"Food"},{"id":"ev70","d":"2026-12-31","e":"2026-12-31","t":"Masquerade in the Mansion","k":"shows","s":"21:00","en":"","town":"Binghamton","loc":"Roberson Museum, 30 Front St, Binghamton, NY","desc":"New Year's Eve masquerade ball at the Roberson mansion. $150.","url":"https://roberson.org/event/masquerade-in-the-mansion/","free":false,"live":"Arts"},{"id":"ev71","d":"2027-01-02","e":"2027-01-02","t":"Harlem Globetrotters Rivalry Tour","k":"sports","s":"14:00","en":"","town":"Binghamton","loc":"Visions Veterans Memorial Arena, 1 Stuart St, Binghamton, NY","desc":"Harlem Globetrotters at the arena. Tickets $30-$325 before online fees.","url":"https://broomearenaforum.com/events/harlem-globetrotters-2-796/","free":false,"live":"Arts"},{"id":"ev72","d":"2027-01-08","e":"2027-01-08","t":"Binghamton Black Bears vs. Port Huron Prowlers","k":"sports","s":"19:00","en":"","town":"Binghamton","loc":"Visions Veterans Memorial Arena, 1 Stuart St, Binghamton, NY","desc":"Black Bears home game. Paid tickets; prices vary.","url":"https://www.axs.com/teams/1118479/binghamton-black-bears-tickets","free":false,"live":"Arts"},{"id":"ev73","d":"2027-01-09","e":"2027-01-09","t":"Binghamton Black Bears vs. Port Huron Prowlers","k":"sports","s":"19:00","en":"","town":"Binghamton","loc":"Visions Veterans Memorial Arena, 1 Stuart St, Binghamton, NY","desc":"Black Bears home game. Paid tickets; prices vary.","url":"https://www.axs.com/teams/1118479/binghamton-black-bears-tickets","free":false,"live":"Arts"},{"id":"ev74","d":"2027-01-13","e":"2027-01-13","t":"Gentle Yoga","k":"library","s":"16:15","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Gentle yoga session at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev75","d":"2027-01-13","e":"2027-01-13","t":"Beginner / Advanced Beginner Yoga","k":"library","s":"17:15","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Yoga session for beginner and advanced beginner levels at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev76","d":"2027-01-14","e":"2027-01-14","t":"Library Board of Trustees Meeting","k":"civic","s":"17:30","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Public meeting of the Broome County Public Library Board of Trustees. No fee posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Community"},{"id":"ev77","d":"2027-01-15","e":"2027-01-15","t":"PBS Screening with WSKG","k":"library","s":"10:00","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"PBS screening presented with WSKG at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev78","d":"2027-01-15","e":"2027-01-15","t":"Tween Craft & Chat","k":"library","s":"15:30","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Craft and social session for tweens at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev79","d":"2027-01-16","e":"2027-01-16","t":"Binghamton University Crosbys A Cappella","k":"shows","s":"19:00","en":"","town":"Johnson City","loc":"Firehouse Stage, 46 Willow St, Johnson City, NY","desc":"A cappella performance by the Binghamton University Crosbys at the Firehouse Stage (Goodwill Theatre). $11 standard.","url":"https://greaterbinghamtonchamberofcommerce.growthzoneapp.com/member-events-calendar/Details/binghamton-university-crosbys-a-capella-group-1950092","free":false,"live":"Arts"},{"id":"ev80","d":"2027-01-19","e":"2027-01-19","t":"Bookaneers! Elementary Book Club","k":"library","s":"16:00","en":"","town":"Vestal","loc":"Vestal Public Library, Vestal, NY","desc":"Book club for ages 8-9. Registration required; cost not posted.","url":"https://vestalpubliclibrary.libcal.com/event/17283828","free":null,"live":"Family"},{"id":"ev81","d":"2027-01-20","e":"2027-01-20","t":"SPARK 2027 - Eighth-Grade Career Exploration","k":"civic","s":"08:00","en":"","town":"Dickinson","loc":"SUNY Broome, 907 Upper Front St, Town of Dickinson, NY","desc":"Eighth-grade career exploration day hosted by the Greater Binghamton Chamber and partners. School participation; student fee not posted.","url":"https://greaterbinghamtonchamberofcommerce.growthzoneapp.com/member-events-calendar/Details/spark-2027-1890361","free":null,"live":"Community"},{"id":"ev82","d":"2027-01-20","e":"2027-01-20","t":"Gentle Yoga","k":"library","s":"16:15","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Gentle yoga session at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev83","d":"2027-01-20","e":"2027-01-20","t":"Beginner / Advanced Beginner Yoga","k":"library","s":"17:15","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Yoga session for beginner and advanced beginner levels at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev84","d":"2027-01-20","e":"2027-01-20","t":"The Marconi Tower — Broome County Historical Society","k":"history","s":"18:30","en":"","town":"Binghamton","loc":"Phelps Mansion Museum, 191 Court St, Binghamton, NY","desc":"Historical Society program on the Marconi Tower in Binghamton. Refreshments at 6:15 PM; program at 6:30 PM.","url":"http://broomehistory.org/","free":null,"live":"History"},{"id":"ev85","d":"2027-01-20","e":"2027-01-20","t":"The Wiz","k":"shows","s":"19:30","en":"","town":"Binghamton","loc":"Broome County Forum Theatre, 236 Washington St, Binghamton, NY","desc":"Broadway in Binghamton presents The Wiz at the Forum Theatre. Paid tickets.","url":"https://broomearenaforum.com/events/the-wiz/","free":false,"live":"Arts"},{"id":"ev86","d":"2027-01-21","e":"2027-01-21","t":"The Wiz","k":"shows","s":"19:30","en":"","town":"Binghamton","loc":"Broome County Forum Theatre, 236 Washington St, Binghamton, NY","desc":"Broadway in Binghamton presents The Wiz at the Forum Theatre. Paid tickets.","url":"https://broomearenaforum.com/events/the-wiz/","free":false,"live":"Arts"},{"id":"ev87","d":"2027-01-22","e":"2027-01-22","t":"Tween Craft & Chat","k":"library","s":"15:30","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Craft and social session for tweens at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev88","d":"2027-01-22","e":"2027-01-22","t":"Binghamton Black Bears vs. Danbury Hat Tricks","k":"sports","s":"19:00","en":"","town":"Binghamton","loc":"Visions Veterans Memorial Arena, 1 Stuart St, Binghamton, NY","desc":"Black Bears home game. Paid tickets; prices vary.","url":"https://www.axs.com/teams/1118479/binghamton-black-bears-tickets","free":false,"live":"Arts"},{"id":"ev89","d":"2027-01-23","e":"2027-01-23","t":"Binghamton Black Bears vs. Blue Ridge Bobcats","k":"sports","s":"19:00","en":"","town":"Binghamton","loc":"Visions Veterans Memorial Arena, 1 Stuart St, Binghamton, NY","desc":"Black Bears home game. Paid tickets; prices vary.","url":"https://www.ticketmaster.com/binghamton-black-bears-vs-blue-ridge-bobcats-binghamton-01-23-2027/event/00006504AD44D982","free":false,"live":"Arts"},{"id":"ev90","d":"2027-01-24","e":"2027-01-24","t":"Leland Ko, Cello","k":"shows","s":"15:00","en":"","town":"Binghamton","loc":"Phelps Mansion Museum, 191 Court St, Binghamton, NY","desc":"","url":"https://binghamtonphilharmonic.org/calendar-list","free":null,"live":"Arts"},{"id":"ev91","d":"2027-01-27","e":"2027-01-27","t":"Gentle Yoga","k":"library","s":"16:15","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Gentle yoga session at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev92","d":"2027-01-27","e":"2027-01-27","t":"Beginner / Advanced Beginner Yoga","k":"library","s":"17:15","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Yoga session for beginner and advanced beginner levels at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev93","d":"2027-01-27","e":"2027-01-27","t":"Queer Tea Hour","k":"library","s":"18:00","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Queer Tea Hour social at the library. Cost not posted. (The library's recurring LGBTQ social also appears on the Hub as Queer Coffee Hours, P-787 - check name at build.)","url":"https://www.thebcpl.org/events/list","free":null,"live":"Community"},{"id":"ev94","d":"2027-01-29","e":"2027-01-29","t":"Tween Craft & Chat","k":"library","s":"15:30","en":"","town":"Binghamton","loc":"Broome County Public Library, 185 Court St, Binghamton, NY","desc":"Craft and social session for tweens at the library. Cost not posted.","url":"https://www.thebcpl.org/events/list","free":null,"live":"Family"},{"id":"ev95","d":"2027-01-30","e":"2027-01-30","t":"Binghamton Black Bears vs. Danbury Hat Tricks","k":"sports","s":"19:00","en":"","town":"Binghamton","loc":"Visions Veterans Memorial Arena, 1 Stuart St, Binghamton, NY","desc":"Black Bears home game. Paid tickets; prices vary.","url":"https://www.axs.com/teams/1118479/binghamton-black-bears-tickets","free":false,"live":"Arts"}];
+const TOP=[
+ {s:'festive',l:'Lights, parades & festivals',g:'star',d:'Light shows, Santa parades, villages'},
+ {s:'shows',l:'Music, theater & shows',g:'bell',d:'Concerts, ballet, opera, plays'},
+ {s:'family',l:'Kids & family',g:'heart',d:'Crafts, games, kids days'},
+ {s:'library',l:'Library programs',g:'doc',d:'Storytimes, movies, yoga, clubs'},
+ {s:'sports',l:'Sports & games',g:'flag',d:'Black Bears, school games'},
+ {s:'meals',l:'Free meals & help days',g:'house',d:'Holiday dinners, free clothing, toys'},
+ {s:'faith',l:'Faith & holidays',g:'star',d:'Hanukkah, Christmas services'},
+ {s:'history',l:'History & museums',g:'bank',d:'Mansion teas, tours, talks'},
+ {s:'seniors',l:'Seniors',g:'person',d:'Dinners, luncheons, socials'},
+ {s:'veterans',l:'Veterans',g:'shield',d:'Ceremonies and gatherings'},
+ {s:'civic',l:'Meetings & public life',g:'two',d:'Public boards, town meetings'},
+ {s:'volunteer',l:'Volunteer events',g:'hand',d:'Pack, sort, pitch in'}];
+function ttiles(list,sel){return list.map(t=>`<div class="shelf${sel===t.s?' sel':''}"><button class="topic brhg-pill" data-t="${t.s}" aria-pressed="${sel===t.s}" style="--h:${hue(t.s)}"><span class="brhg-thumb"><span class="pic">${svg(t.g)}</span></span><span class="lbl">${esc(t.l)}<small${t.empty?' class="z"':''}>${t.empty?'We don\'t have these yet':esc(t.d||'')}</small></span></button></div>`).join('')}
+const TL=Object.fromEntries(TOP.map(t=>[t.s,t.l]));
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const add=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return iso(d)};
+const real=new Date();const TODAY=(iso(real)>='2026-11-20'&&iso(real)<='2027-01-31')?iso(real):'2026-12-06';
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const long=s=>{const d=pd(s);return `${DN[d.getDay()]}, ${['January','February','March','April','May','June','July','August','September','October','November','December'][d.getMonth()]} ${d.getDate()}`};
+const t12=s=>{if(!s)return '';let[h,m]=s.split(':').map(Number);const ap=h<12?'AM':'PM';h=h%12||12;return m?`${h}:${String(m).padStart(2,'0')} ${ap}`:`${h} ${ap}`};
+const on=(e,day)=>e.d<=day&&e.e>=day;
+const weekend=()=>{const d=pd(TODAY),w=d.getDay();const sat=w===0?add(TODAY,-1):add(TODAY,6-w);return w===0?[TODAY]:[add(sat,-1),sat,add(sat,1)]};
+const tod=e=>{if(!e.s)return 'none';const h=+e.s.slice(0,2);return h<12?'am':h<17?'pm':'eve'};
+const SAVED=new Set(store.get('brh-ce-saved',[]));
+let st={v:store.get('brh-ce-v','today'),topic:'',q:'',when:'week',pick:TODAY,time:'any',free:false,town:'',tab:store.get('brh-ce-tab','list'),day:TODAY,local:''};
+
+function inWhen(e){const w=st.when;if(e.e<TODAY)return false;
+ if(w==='today')return on(e,TODAY);if(w==='tomorrow')return on(e,add(TODAY,1));
+ if(w==='weekend')return weekend().some(d=>on(e,d));if(w==='week')return e.d<=add(TODAY,6);
+ if(w==='pick')return on(e,st.pick);return true}
+const qm=(e,q)=>!q||[e.t,e.loc,e.desc,TL[e.k]].join(' ').toLowerCase().includes(q.toLowerCase());
+function filtered(useTopic=true){return EV.filter(e=>inWhen(e)&&(!useTopic||!st.topic||e.k===st.topic)&&(st.time==='any'||tod(e)===st.time)&&(!st.free||e.free)&&(!st.town||e.town===st.town)&&qm(e,st.q))}
+function evCard(e,show){const d=pd(e.d),multi=e.d!==e.e;
+ const tags=`${e.free?'<span class="tag2 fr">Free</span>':''}${multi?`<span class="tag2 hl">Runs to ${MN[pd(e.e).getMonth()]} ${pd(e.e).getDate()}</span>`:''}`;
+ return `<div class="ev brhg-panel"><div class="when"><span>${MN[d.getMonth()]}</span><b>${d.getDate()}</b><span>${DN[d.getDay()].slice(0,3)}</span><i>${e.s?t12(e.s):'Time TBA'}</i></div>
+ <div><h4>${esc(e.t)} ${tags}</h4><div class="meta"><span class="sh">${esc(TL[e.k])}</span><span>${esc(e.loc)}</span>${e.en?`<span>Ends ${t12(e.en)}</span>`:''}</div>${e.desc?`<p>${esc(e.desc)}</p>`:''}
+ <div class="acts"><button class="brhg-pill${SAVED.has(e.id)?' brhg-pill--gold':''}" data-save="${e.id}">${SAVED.has(e.id)?'Saved':'Save to My List'}</button>${e.s?`<button class="brhg-pill" data-ics="${e.id}">Add to calendar</button>`:''}<a class="brhg-pill" href="${SITE}bus-planner.html" target="_blank" rel="noopener">Bus there</a>${e.url?`<a class="brhg-pill" href="${esc(e.url)}" target="_blank" rel="noopener">More info</a>`:''}</div></div></div>`}
+function bindCards(){document.querySelectorAll('[data-save]').forEach(b=>b.onclick=()=>{const id=b.dataset.save;SAVED.has(id)?SAVED.delete(id):SAVED.add(id);store.set('brh-ce-saved',[...SAVED]);b.textContent=SAVED.has(id)?'Saved':'Save to My List';b.classList.toggle('brhg-pill--gold',SAVED.has(id));note(SAVED.has(id)?'Saved. On the live site this goes into My List with the event date, so it shows in My Day.':'')});
+ document.querySelectorAll('[data-ics]').forEach(b=>b.onclick=()=>ics(EV.find(x=>x.id===b.dataset.ics)))}
+function ics(e){const dt=(d,t)=>d.replace(/-/g,'')+'T'+t.replace(':','')+'00';const end=e.en||String(Math.min(23,+e.s.slice(0,2)+2)).padStart(2,'0')+e.s.slice(2);
+ const body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Broome Resources Hub//Events//EN','BEGIN:VEVENT',`UID:${e.id}@broome-resources-hub`,`DTSTART;TZID=America/New_York:${dt(e.d,e.s)}`,`DTEND;TZID=America/New_York:${dt(e.d,end)}`,`SUMMARY:${e.t.replace(/[,;]/g,' ')}`,`LOCATION:${e.loc.replace(/[,;]/g,' ')}`,`DESCRIPTION:${(e.desc+' '+e.url).replace(/[,;\n]/g,' ')}`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/calendar'}));a.download=e.t.replace(/[^\w]+/g,'-').slice(0,40)+'.ics';document.body.appendChild(a);a.click();a.remove()}
+function grouped(list){const by={};list.forEach(e=>{const k=e.d<TODAY?TODAY:e.d;(by[k]=by[k]||[]).push(e)});
+ return Object.keys(by).sort().map(k=>`<h3 class="dayh">${k===TODAY?'Today · ':k===add(TODAY,1)?'Tomorrow · ':''}${long(k)}</h3>${by[k].sort((a,b)=>(a.s||'99').localeCompare(b.s||'99')).map(e=>evCard(e)).join('')}`).join('')}
+const chip=(k,v,l)=>`<button class="brhg-pill" data-f="${k}" data-val="${v}" aria-pressed="${String(st[k])===String(v)}">${l}</button>`;
+function fbar(){const towns=[...new Set(EV.map(e=>e.town))].sort();
+ return `<div class="fbar brhg-glass"><div class="frow"><span class="lab">When</span>${chip('when','today','Today')}${chip('when','tomorrow','Tomorrow')}${chip('when','weekend','This weekend')}${chip('when','week','Next 7 days')}${chip('when','all','All upcoming')}${chip('when','pick','Pick a day')}${st.when==='pick'?`<input type="date" id="pick" value="${st.pick}" min="${TODAY}" aria-label="Pick a day">`:''}</div>
+ <div class="frow"><span class="lab">Time</span>${chip('time','any','Any time')}${chip('time','am','Morning')}${chip('time','pm','Afternoon')}${chip('time','eve','Evening')}<span class="lab" style="margin-left:8px">Cost</span><button class="brhg-pill" id="freeB" aria-pressed="${st.free}">Free only</button><select id="town" aria-label="Town"><option value="">All towns</option>${towns.map(t=>`<option${t===st.town?' selected':''}>${esc(t)}</option>`).join('')}</select>${(st.topic||st.q||st.free||st.town||st.time!=='any')?'<button class="lnk" id="clr">Clear filters</button>':''}</div></div>`}
+function bindF(){document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{st[b.dataset.f]=b.dataset.val;render()});
+ const p=$('#pick');if(p)p.onchange=()=>{st.pick=p.value||TODAY;render()};$('#freeB').onclick=()=>{st.free=!st.free;render()};$('#town').onchange=e=>{st.town=e.target.value;render()};
+ const c=$('#clr');if(c)c.onclick=()=>{Object.assign(st,{topic:'',q:'',free:false,town:'',time:'any'});$('#q').value='';render()}}
+const TABS=()=>`<div class="tabs" role="tablist"><button class="brhg-pill" role="tab" data-tab="list" aria-selected="${st.tab==='list'}">Upcoming list</button><button class="brhg-pill" role="tab" data-tab="hours" aria-selected="${st.tab==='hours'}">Day &amp; time view</button></div>`;
+function dayView(){const days=[...Array(7)].map((_,i)=>add(TODAY,i));if(!days.includes(st.day))st.day=TODAY;
+ const rows=EV.filter(e=>on(e,st.day)&&(!st.topic||e.k===st.topic)&&(!st.free||e.free)&&(!st.town||e.town===st.town)&&qm(e,st.q));
+ const a=8*60,z=23*60,pct=m=>(Math.max(0,Math.min(1,(m-a)/(z-a)))*100).toFixed(1),mm=s=>{const[h,m]=s.split(':').map(Number);return h*60+m};
+ const now=new Date(),nm=now.getHours()*60+now.getMinutes(),isT=st.day===TODAY&&iso(now)===TODAY;
+ const bar=e=>{if(!e.s)return `<s class="all" style="left:0;right:0" title="Time not posted"></s>`;const s=mm(e.s),en=e.en?mm(e.en):s+120;return `<s class="${e.en?'':'dash'}${isT&&nm>=s&&nm<en?' now':''}" style="left:${pct(s)}%;width:${Math.max(2,pct(en)-pct(s))}%" title="${t12(e.s)}${e.en?' to '+t12(e.en):''}"></s>`};
+ return `<div class="days">${days.map((d,i)=>`<button class="brhg-pill" data-d="${d}" aria-pressed="${d===st.day}">${i?DN[pd(d).getDay()].slice(0,3)+' '+pd(d).getDate():'Today'}</button>`).join('')}</div>
+ ${rows.length?`<div class="wk brhg-panel">${rows.sort((x,y)=>(x.s||'00').localeCompare(y.s||'00')).map(e=>`<span class="nmw" title="${esc(e.t)}">${e.s?t12(e.s)+' · ':''}${esc(e.t)}</span><span class="tr">${bar(e)}${isT?`<u style="left:${pct(nm)}%"></u>`:''}</span>`).join('')}<span></span><div class="axis"><span>8 AM</span><span>noon</span><span>4 PM</span><span>8 PM</span><span>11 PM</span></div></div>
+ <p class="hnote">Solid bars have a posted end time. Dashed bars assume about two hours. Full-width gold bars run all day or have no time posted. Gold means happening right now.</p>`:`<p class="empty">Nothing on the list for ${long(st.day)}${st.topic?' in '+TL[st.topic]:''}. Try another day, or clear the topic.</p>`}`}
+
+/* County Info & Today */
+const OPEN=[['Red Hen Farm to Table','Farm · Binghamton','Sunday 11 AM to 4 PM','(607) 608-0277'],['Country Wagon Produce','Produce and baked goods · Maine','Saturday and Sunday 8 AM to 5 PM','(607) 862-3985'],['Coles Maple Syrup','Maple producer · Whitney Point','Every day 7 AM to 9 PM','(607) 692-4630']];
+const DEC=[['Sat Dec 12','Holiday Hamper: free clothing, haircuts and toys, First Baptist Church of Port Crane, noon to 4 PM'],['Sat Dec 12','Toys for Tots pickup in Deposit (for children already registered)'],['Sat Dec 19','Breakfast with Santa, Newark Valley Fire Station'],['Sun Dec 20','Broome County Holiday Toy Drive & Give Away, 8th annual'],['Thu Dec 24 and 31','Shepherd\'s Bowl free community meal, Church of the Good Shepherd, 5:30 PM'],['Fri Dec 25','Bandera Christmas Dinner, free, eat in or take out, American Legion Post 80']];
+function todayView(){const list=EV.filter(e=>on(e,TODAY)&&(!st.topic||e.k===st.topic)&&qm(e,st.q));const wk=weekend().filter(d=>d>TODAY);const soon=EV.filter(e=>e.d>TODAY&&e.d<=add(TODAY,3)&&(!st.topic||e.k===st.topic)&&qm(e,st.q)).slice(0,4);
+ return `<div class="hero brhg-glass"><div><h2>${long(TODAY)}</h2><p>Broome County · what's on, what's open, and who to call.</p></div><div class="wxb"><b>44°</b>Cloudy, high 47° · <a href="${SITE}weather.html" target="_blank" rel="noopener">Full forecast</a></div></div>
+ <div class="quick"><a class="brhg-pill" href="${SITE}whats-open-now.html" target="_blank" rel="noopener"><b>What's open now</b><span>Live open and closed times</span></a><a class="brhg-pill" href="${SITE}trash-schedule.html" target="_blank" rel="noopener"><b>Trash &amp; recycling</b><span>Pickup days by town</span></a><a class="brhg-pill" href="${SITE}report-town-issue.html" target="_blank" rel="noopener"><b>Report a problem</b><span>Pothole, streetlight, water</span></a><a class="brhg-pill" href="${SITE}town-info.html" target="_blank" rel="noopener"><b>Town info</b><span>Your town's offices and pages</span></a></div>
+ <h3 class="grp">Happening today${st.topic?' · '+esc(TL[st.topic]):''}</h3>${list.length?list.sort((a,b)=>(a.s||'99').localeCompare(b.s||'99')).map(e=>evCard(e)).join(''):'<p class="empty">Nothing else on the list for today. Check the calendar for the rest of the week.</p>'}
+ ${soon.length?`<h3 class="grp">Coming up${wk.length?' this weekend':''}</h3>${soon.map(e=>evCard(e)).join('')}<button class="brhg-pill more" id="toCal">See the whole calendar</button>`:''}
+ <div class="ribbon"><h3>This December: holiday help with a date</h3><ul>${DEC.map(([d,t])=>`<li><b>${esc(d)}:</b> ${esc(t)}</li>`).join('')}</ul><p class="hnote" style="margin:6px 0 0">Call ahead. All of it is in <a href="${SITE}door/holidays.html" target="_blank" rel="noopener">Holiday Help</a>.</p></div>
+ <h3 class="grp">Open today, from the listings</h3><div class="open-l">${OPEN.map(o=>`<div><b>${esc(o[0])}</b><span>${esc(o[1])} · ${esc(o[2])} · ${esc(o[3])}</span></div>`).join('')}</div><p class="hnote">Pulled from each listing's own hours. Call ahead to be sure.</p>`}
+
+/* Radio, news & sports */
+const LOC=[
+ {s:'radio',l:'Listen live: local radio',g:'bell',d:'News, community and music stations',it:[['WNBF News Radio 1290 AM & 92.1 FM','News, talk and local sports','https://wnbf.com/','P-9907'],['WBDY-LP 99.5 FM','Binghamton Community Radio, from the Bundy Museum. Free, around the clock','https://wbdy.online/','P-24543'],['WSKG Public Media','Public radio and Southern Tier news','https://wskg.org/','P-23970'],['WHRW 90.5','Binghamton University student radio','','P-9908'],['Fox Sports 1430 (WENE)','Sports radio','','P-23997'],['Mix 103.3 FM','Music','','P-24016'],['New Country B107.5','Country','','P-24022'],['US969 Country','Country','','P-24021'],['99.1 The Whale','Rock','','P-24641'],['100.5 The Drive','Music','','P-24431'],['Cool 106.7','Music','','P-24432'],['Solid Gold 104.5','Oldies','','P-24433'],['Magic 101.7','Music, and community giveaways','','P-959']]},
+ {s:'news',l:'Local news',g:'doc',d:'Headlines and county government',it:[['WSKG Public Media','Southern Tier news and county government','https://wskg.org/',''],['WBNG 12 News','Headlines, First Alert weather, closings','https://wbng.com/',''],['WIVT NewsChannel 34','Broome and Tioga community news','https://binghamtonhomepage.com/','']]},
+ {s:'tv',l:'Local TV',g:'clock',d:'Watch the local stations',it:[['WBNG 12','Local newscasts and First Alert weather','https://wbng.com/',''],['WIVT NewsChannel 34','Local newscasts','https://binghamtonhomepage.com/',''],['Fox 40 WICZ','Local TV station','','P-24388'],['WSKG TV','Public television, PBS shows and local programs','https://wskg.org/','P-23970']]},
+ {s:'sports',l:'Local sports',g:'flag',d:'Teams, schedules and school games',it:[['Binghamton Black Bears','FPHL hockey at Visions Veterans Memorial Arena','https://binghamtonblackbears.com/',''],['Binghamton Rumble Ponies','Double-A baseball at Mirabito Stadium','https://milb.com/',''],['Binghamton Bearcats','Binghamton University Division I teams','https://bubearcats.com/','']]},
+ {s:'alerts',l:'Emergency alerts',g:'shield',d:'Storms, closings, road news',it:[['Ready Broome NY','Broome County emergency alerts app','','P-8548'],['NY-Alert','New York State emergency alerts, including text 333111','','P-1153']]},
+ {s:'papers',l:'Newspapers & shoppers',g:'list',d:'Print and online papers',it:[['B.C. Pennysaver','Local shopper','','P-7348'],['Johnson City Publishing','Local publisher','','P-17852']]},
+ {s:'cals',l:'Other public calendars',g:'cal',d:'More places that list events',it:[['WSKG Community Calendar','Regional events','','P-1376'],['Binghamton University Events','Public events on campus','','P-1372'],['Macaroni KID Binghamton','Family events','','P-1374']]},
+ {s:'history',l:'Town historians & history',g:'bank',d:'Every town has a historian',it:[['35 town historians and historical societies','From Endicott and Vestal to Windsor and Deposit',SITE+'cat/community-information-and-media.html','']]}];
+function localView(){const L=LOC.filter(t=>!st.local||t.s===st.local),q=st.q.toLowerCase();
+ const sportsNext=EV.filter(e=>e.k==='sports'&&e.e>=TODAY).slice(0,3);
+ return `<h2 class="vh">Radio, news &amp; sports</h2><p class="vsub">Local voices in one place: listen live, read the headlines, catch a game, get the alerts.</p>
+ <div class="listen brhg-glass">${svg('bell')}<div><b>Listen live now</b><span class="hnote" style="display:block;margin:0">Spin the Radio Garden globe to Binghamton and tap a local station.</span></div><a class="brhg-pill brhg-pill--gold" href="https://radio.garden/" target="_blank" rel="noopener">Open Radio Garden</a></div>
+ ${L.map(t=>{const it=t.it.filter(r=>!q||r.join(' ').toLowerCase().includes(q));if(!it.length)return '';
+  return `<h3 class="grp">${esc(t.l)}</h3><div class="media">${it.map(r=>{const id=r[3]?` data-id="${esc(r[3])}"`:'';return r[2]?`<a class="mcard"${id} href="${esc(r[2])}" target="_blank" rel="noopener"><b>${esc(r[0])}</b><span>${esc(r[1])}</span></a>`:`<div class="mcard"${id}><b>${esc(r[0])}</b><span>${esc(r[1])}</span><em>Details on the Hub listing</em></div>`}).join('')}</div>${t.s==='sports'&&sportsNext.length?`<h3 class="grp">Next games on the calendar</h3>${sportsNext.map(e=>evCard(e)).join('')}`:''}`}).join('')}`}
+
+/* Share an event */
+const FORM={btn:'Send for review',done:'On the live site this goes to the Hub\'s review queue (the same one Community Groups uses).',
+ steps:['You send the event.','The Hub checks it with the organizer, usually within a day.','It shows on the calendar, on Today, and in the topic it fits.','It comes down by itself the day after it ends.'],
+ fields:[['t','Event name','text','Holiday craft fair',1],['d','Date','date',''],['s','Starts','time',''],['en','Ends (if known)','time',''],['loc','Place and address','text','Fire hall, 12 Main St',1],['town','Town','select','',0,['Binghamton','Johnson City','Endicott','Vestal','Conklin','Kirkwood','Port Dickinson','Whitney Point','Deposit','Windsor','Harpursville','Chenango Bridge']],['k','Topic','select','',0,TOP.map(t=>t.l)],['cost','Cost','select','',0,['Free','Under $10','Paid, tickets','Donation welcome']],['desc','What happens, who it is for, access','area','Crafts, cocoa and Santa photos. Ground floor, on the Route 7 bus.',1],['c','Public contact (phone, email or link)','text','Organizer phone or event page',1],['ok','I am the organizer or have their OK to post this','check']],
+ preview:v=>evCard({id:'pv',d:v.d||TODAY,e:v.d||TODAY,t:v.t||'Your event name',k:(TOP.find(t=>t.l===v.k)||TOP[0]).s,s:v.s,en:v.en,loc:[v.loc||'Place',v.town].join(', '),desc:[v.cost,v.desc].filter(Boolean).join('. '),url:'',free:v.cost==='Free'})};
+function postView(){return `<h2 class="vh">Share an event</h2><p class="vsub">Free, and no sign-in. The Hub checks every event before it goes up.</p>
+ <div class="scan brhg-glass">${svg('doc')}<div><b>Got a flyer? Snap it.</b><span class="t">Take a picture of a flyer from a store window, a church board or the library. The Hub reads the date, time and place and fills in this form for you to check.</span></div><button class="brhg-pill brhg-pill--gold" id="snap">Take a picture</button></div>
+ ${reqForm(FORM)}`}
+
+function railFor(){if(st.v==='local'){$('#railH').textContent='Find it fast';$('#topics').innerHTML=ttiles(LOC,st.local);document.querySelectorAll('#topics .topic').forEach(b=>b.onclick=()=>{st.local=st.local===b.dataset.t?'':b.dataset.t;render()});return}
+ if(st.v==='post'){$('#railH').textContent='What an event post needs';$('#topics').innerHTML=`<ol class="steps"><li>Name, date and start time.</li><li>Place with a street address and the town.</li><li>Cost, even if it is free.</li><li>Who it is for, and access: stairs, parking, bus line.</li><li>A public contact: a phone, email or event page.</li><li>The organizer's OK.</li></ol><p class="hnote">Yard sales and private parties stay off. Help days (free clothing, meals, toy pickups) also show under Today.</p>`;return}
+ $('#railH').textContent='Browse by topic';const counts=TOP.map(t=>({...t,empty:!EV.some(e=>e.k===t.s&&e.e>=TODAY)}));
+ $('#topics').innerHTML=ttiles(counts,st.topic);document.querySelectorAll('#topics .topic').forEach(b=>b.onclick=()=>{st.topic=st.topic===b.dataset.t?'':b.dataset.t;if(st.v==='today'){st.v='cal';st.when='all'}render()})}
+function render(){store.set('brh-ce-v',st.v);store.set('brh-ce-tab',st.tab);doors(st.v);
+ const up=EV.filter(e=>e.e>=TODAY),wk=up.filter(e=>weekend().some(d=>on(e,d)));
+ $('#stats').innerHTML=`<div><b>${up.length}</b>upcoming events</div><div><b>${EV.filter(e=>on(e,TODAY)).length}</b>on today</div><div><b>${wk.length}</b>this weekend</div><div><b>${LOC[0].it.length}</b>radio stations</div>`;
+ railFor();
+ if(st.v==='today'){$('#view').innerHTML=todayView();bindCards();const b=$('#toCal');if(b)b.onclick=()=>{st.v='cal';render()};return}
+ if(st.v==='local'){$('#view').innerHTML=localView();bindCards();return}
+ if(st.v==='post'){$('#view').innerHTML=postView();bindForm(FORM);$('#snap').onclick=()=>open('Snap a flyer',`<p class="warn"><b>Coming with Dan's paper idea.</b> Nothing is uploaded from this preview.</p><p>Same engine as “Take a picture of a paper” on the Peer Advocates page: the picture is read on the phone, the date, time, place and cost land in the form, and the person checks it before sending. Flyers Dan collected (toy drive, concerts, workshops, holiday sales) go in the same way once the desk files them.</p>`);return}
+ const list=filtered();
+ $('#view').innerHTML=`<h2 class="vh">Events calendar${st.topic?' · '+esc(TL[st.topic]):''}</h2>${fbar()}${TABS()}${st.tab==='hours'?dayView():`<div class="bar"><span>${list.length} event${list.length===1?'':'s'}</span><span>Check with the organizer before you go.</span></div>${list.length?grouped(list):'<p class="empty">Nothing matches. Try “All upcoming” or clear the filters.</p>'}<p class="hnote">These are the events the Hub holds, not every event in the county. Missing one? <button class="lnk" id="share">Share an event</button></p>`}`;
+ bindF();document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{st.tab=b.dataset.tab;render()});document.querySelectorAll('.days button').forEach(b=>b.onclick=()=>{st.day=b.dataset.d;render()});bindCards();const sh=$('#share');if(sh)sh.onclick=()=>{st.v='post';render()}}
+document.querySelectorAll('.door').forEach(d=>d.onclick=()=>{st.v=d.dataset.v;st.topic='';st.local='';render()});
+$('#q').oninput=e=>{st.q=e.target.value.trim();if(st.v==='post')st.v='cal';if(st.v==='cal'&&st.q)st.when='all';render()};
+toolTiles([
+ {id:'surprise',t:'Surprise me',d:'One thing to do this week',g:'star'},
+ {id:'plan',t:'Plan a fun day',d:'Pick events, see the day in order',g:'clock'},
+ {id:'month',t:'Month view',d:'The whole month at a glance',g:'cal'},
+ {id:'radio',t:'Broome radio',d:'Listen live',g:'bell'},
+ {id:'wx',t:'Weather',d:'Forecast and closings',g:'clock'},
+ {id:'alerts',t:'Event alerts',d:'Hear about new events',g:'bell'},
+ {id:'bus',t:'Plan a trip there',d:'Bus routes to any event',g:'bus'},
+ {id:'more',t:'More community',d:'Groups, volunteering, holiday help',g:'two'}],{
+ surprise:()=>{const L=EV.filter(e=>e.e>=TODAY&&e.d<=add(TODAY,6));const e=L[Math.floor(Math.random()*L.length)];open('Surprise me',evCard(e)+`<button class="brhg-pill" id="again">Another one</button>`);bindCards();$('#again').onclick=()=>$("[data-tool=surprise]").click()},
+ plan:()=>{const days=[...Array(7)].map((_,i)=>add(TODAY,i));let day=TODAY;const draw=()=>{const L=EV.filter(e=>on(e,day)&&e.s).sort((a,b)=>a.s.localeCompare(b.s));const P=new Set(store.get('brh-ce-plan-'+day,[]));
+  $('#dlgb').innerHTML=`<div class="days">${days.map(d=>`<button class="brhg-pill" data-pd="${d}" aria-pressed="${d===day}">${d===TODAY?'Today':DN[pd(d).getDay()].slice(0,3)+' '+pd(d).getDate()}</button>`).join('')}</div>${L.length?`<table><tbody>${L.map(e=>`<tr><td><input type="checkbox" data-p="${e.id}" ${P.has(e.id)?'checked':''} aria-label="Add ${esc(e.t)}"></td><td class="n">${t12(e.s)}</td><td>${esc(e.t)}<br><small>${esc(e.loc)}</small></td></tr>`).join('')}</tbody></table>`:'<p class="empty">No timed events that day.</p>'}<h4 class="grp">My day</h4><ol class="steps">${L.filter(e=>P.has(e.id)).map(e=>`<li>${t12(e.s)}: ${esc(e.t)}, ${esc(e.town)}</li>`).join('')||'<li>Tick events above.</li>'}</ol><p class="hnote">Saved on this device. On the live site this feeds My Day in My List.</p>`;
+  $('#dlgb').querySelectorAll('[data-pd]').forEach(b=>b.onclick=()=>{day=b.dataset.pd;draw()});$('#dlgb').querySelectorAll('[data-p]').forEach(c=>c.onchange=()=>{c.checked?P.add(c.dataset.p):P.delete(c.dataset.p);store.set('brh-ce-plan-'+day,[...P]);draw()})};open('Plan a fun day','');draw()},
+ month:()=>{let m=pd(TODAY);m.setDate(1);const draw=()=>{const y=m.getFullYear(),mo=m.getMonth(),first=new Date(y,mo,1).getDay(),n=new Date(y,mo+1,0).getDate();let cells='';for(let i=0;i<first;i++)cells+='<span></span>';
+  for(let d=1;d<=n;d++){const k=iso(new Date(y,mo,d)),c=EV.filter(e=>on(e,k)&&e.d===k||e.d===k).length,all=EV.filter(e=>on(e,k)).length;cells+=`<button class="brhg-pill" data-md="${k}" aria-pressed="${k===TODAY}" ${k<TODAY?'disabled':''} aria-label="${long(k)}, ${all} events">${d}${all?`<small style="display:block;font-size:11px;color:var(--brhg-gold)">${all}</small>`:''}</button>`}
+  $('#dlgb').innerHTML=`<div class="bar"><button class="brhg-pill" id="mp" aria-label="Previous month">‹</button><b>${['January','February','March','April','May','June','July','August','September','October','November','December'][mo]} ${y}</b><button class="brhg-pill" id="mn" aria-label="Next month">›</button></div><div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:13px">${DN.map(x=>`<span>${x.slice(0,3)}</span>`).join('')}${cells}</div><p class="hnote">The gold number is how many events are on that day. Tap a day to see them. This is the Hub's existing month calendar, now fed by the same event list.</p>`;
+  $('#mp').onclick=()=>{m.setMonth(m.getMonth()-1);draw()};$('#mn').onclick=()=>{m.setMonth(m.getMonth()+1);draw()};
+  $('#dlgb').querySelectorAll('[data-md]').forEach(b=>b.onclick=()=>{st.v='cal';st.when='pick';st.pick=b.dataset.md;st.tab='list';close();render()})};open('Month view','');draw()},
+ radio:()=>{st.v='local';st.local='radio';render();window.scrollTo({top:$('.grid').offsetTop-10,behavior:'smooth'})},
+ wx:linkTool('Weather','On the live site this opens the Broome County forecast inside this box, with the town picker.','weather.html','Open the forecast'),
+ alerts:()=>open('Event alerts',`<p class="warn"><b>Sketch only.</b> Nothing is set up and nothing is collected.</p><p>Pick topics and towns, and get a weekly “what's on” text or email. Needs the Hub's own text number and the submission service, the same pieces Volunteering's call alerts need.</p>`),
+ bus:linkTool('Plan a trip there','On the live site this opens the Bus Planner inside this box.','bus-planner.html','Open Bus Planner'),
+ more:()=>open('More community',`<div class="joinl"><a class="brhg-pill" href="${SITE}door/holidays.html" target="_blank" rel="noopener">Holiday Help<span>Toys, meals, coats</span></a><a class="brhg-pill" href="../community-groups/index.html">Community Groups<span>Find or run a group</span></a><a class="brhg-pill" href="../volunteering/index.html">Volunteering<span>Give your time</span></a><a class="brhg-pill" href="${SITE}tools/community-tools.html" target="_blank" rel="noopener">Community tools<span>Exchange, navigator and more</span></a><a class="brhg-pill" href="${SITE}share-hub.html" target="_blank" rel="noopener">Share the Hub<span>Flyers and QR codes</span></a><a class="brhg-pill" href="${SITE}report-problem.html" target="_blank" rel="noopener">Contact &amp; corrections<span>Report outdated info</span></a></div>`)});
+render();
+// Approved events from the event-feed Worker (feed-worker/). It only ever serves events the desk approved.
+// Set window.BRH_EVENTS_FEED to the Worker's URL, or route the Worker at /api/events on this site.
+(function(){const url=window.BRH_EVENTS_FEED||'/api/events?county=broome';
+ fetch(url,{headers:{accept:'application/json'}}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!Array.isArray(j.events))return;
+  const seen=new Set(EV.map(e=>e.d+'|'+e.t.toLowerCase()));let n=0;
+  for(const f of j.events){if(!f.d||!f.t||seen.has(f.d+'|'+f.t.toLowerCase()))continue;seen.add(f.d+'|'+f.t.toLowerCase());
+   EV.push({id:f.id,d:f.d,e:f.e||f.d,t:f.t,k:f.k||'shows',s:f.s||'',en:f.en||'',town:f.town||'',loc:f.loc||'',desc:f.desc||'',url:f.url||'',free:f.free===true?true:(f.free===false?false:null),live:'Checked by the Hub desk'});n++}
+  if(n){EV.sort((a,b)=>(a.d+(a.s||'')).localeCompare(b.d+(b.s||'')));render()}}).catch(()=>{});})();
+
+}
+</script>
+</body>
+</html>
