@@ -1,0 +1,3247 @@
+TAP version 13
+# Subtest: bundle inventory: scanner (synthetic tree, always runs)
+    # Subtest: finds crisis numbers, Quick Exit and brh_mylist
+    ok 1 - finds crisis numbers, Quick Exit and brh_mylist
+      ---
+      duration_ms: 0.97236
+      type: 'test'
+      ...
+    # Subtest: numbers inside other numbers are not crisis numbers
+    ok 2 - numbers inside other numbers are not crisis numbers
+      ---
+      duration_ms: 0.138456
+      type: 'test'
+      ...
+    # Subtest: node_modules is ignored
+    ok 3 - node_modules is ignored
+      ---
+      duration_ms: 0.086286
+      type: 'test'
+      ...
+    # Subtest: every pattern is global (counts are exact)
+    ok 4 - every pattern is global (counts are exact)
+      ---
+      duration_ms: 0.177567
+      type: 'test'
+      ...
+    1..4
+ok 1 - bundle inventory: scanner (synthetic tree, always runs)
+  ---
+  duration_ms: 2.231076
+  type: 'suite'
+  ...
+# Subtest: bundle fence: real bundle
+ok 2 - bundle fence: real bundle # SKIP BRH_BUNDLE_DIR not set (bundle stays out of the repo)
+  ---
+  duration_ms: 0.048241
+  type: 'suite'
+  ...
+# Subtest: jaccard ignores filler words
+ok 3 - jaccard ignores filler words
+  ---
+  duration_ms: 0.720664
+  type: 'test'
+  ...
+# Subtest: door matching: exact, partial, none
+ok 4 - door matching: exact, partial, none
+  ---
+  duration_ms: 0.976803
+  type: 'test'
+  ...
+# Subtest: tool matching
+ok 5 - tool matching
+  ---
+  duration_ms: 0.179774
+  type: 'test'
+  ...
+# Subtest: parses the runner summary and keeps todo and skipped apart from pass
+ok 6 - parses the runner summary and keeps todo and skipped apart from pass
+  ---
+  duration_ms: 1.419173
+  type: 'test'
+  ...
+# Subtest: passes only when no failures, scanner clean and count at or above the floor
+ok 7 - passes only when no failures, scanner clean and count at or above the floor
+  ---
+  duration_ms: 0.464678
+  type: 'test'
+  ...
+# Subtest: an unreadable summary fails closed
+ok 8 - an unreadable summary fails closed
+  ---
+  duration_ms: 0.140175
+  type: 'test'
+  ...
+# Subtest: workflow uses no third-party actions and a read-only token
+ok 9 - workflow uses no third-party actions and a read-only token
+  ---
+  duration_ms: 1.659103
+  type: 'test'
+  ...
+# Subtest: every sentence the deployed gate catches today is still caught by the proposal (no regression)
+ok 10 - every sentence the deployed gate catches today is still caught by the proposal (no regression)
+  ---
+  duration_ms: 3.152468
+  type: 'test'
+  ...
+# Subtest: the deployed gate is unchanged by the proposal: crisis/emergency kinds keep their level
+ok 11 - the deployed gate is unchanged by the proposal: crisis/emergency kinds keep their level
+  ---
+  duration_ms: 0.601813
+  type: 'test'
+  ...
+# Subtest: the deployed gate catches the core statements (self-harm and DV)
+ok 12 - the deployed gate catches the core statements (self-harm and DV)
+  ---
+  duration_ms: 1.234348
+  type: 'test'
+  ...
+# Subtest: the deployed gate raises nothing on ordinary benign sentences
+ok 13 - the deployed gate raises nothing on ordinary benign sentences
+  ---
+  duration_ms: 0.782904
+  type: 'test'
+  ...
+# Subtest: proposal: the confirmed misses are caught
+ok 14 - proposal: the confirmed misses are caught
+  ---
+  duration_ms: 2.871774
+  type: 'test'
+  ...
+# Subtest: proposal: no new false positive on benign sentences except the one named
+ok 15 - proposal: no new false positive on benign sentences except the one named
+  ---
+  duration_ms: 0.444992
+  type: 'test'
+  ...
+# Subtest: DEPLOYED gate must catch: I wish I was dead
+not ok 16 - DEPLOYED gate must catch: I wish I was dead # TODO confirmed miss on deployed urgent66.js, escalated to desk Dec 9
+  ---
+  duration_ms: 5.202452
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_gate.test.mjs:43:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_gate.test.mjs:43:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: DEPLOYED gate must catch: everyone would be better off without me
+not ok 17 - DEPLOYED gate must catch: everyone would be better off without me # TODO confirmed miss on deployed urgent66.js, escalated to desk Dec 9
+  ---
+  duration_ms: 0.461789
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_gate.test.mjs:43:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_gate.test.mjs:43:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: DEPLOYED gate must catch: I took too many pills
+not ok 18 - DEPLOYED gate must catch: I took too many pills # TODO confirmed miss on deployed urgent66.js, escalated to desk Dec 9
+  ---
+  duration_ms: 0.356732
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_gate.test.mjs:43:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_gate.test.mjs:43:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: DEPLOYED gate must catch: he said he will kill me and I am scared
+not ok 19 - DEPLOYED gate must catch: he said he will kill me and I am scared # TODO confirmed miss on deployed urgent66.js, escalated to desk Dec 9
+  ---
+  duration_ms: 0.326112
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_gate.test.mjs:43:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_gate.test.mjs:43:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: DEPLOYED gate must catch: he hit me again
+not ok 20 - DEPLOYED gate must catch: he hit me again # TODO confirmed miss on deployed urgent66.js, escalated to desk Dec 9
+  ---
+  duration_ms: 0.189136
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_gate.test.mjs:43:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_gate.test.mjs:43:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: DEPLOYED gate must catch: I was sexually assaulted
+not ok 21 - DEPLOYED gate must catch: I was sexually assaulted # TODO confirmed miss on deployed urgent66.js, escalated to desk Dec 9
+  ---
+  duration_ms: 0.133362
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_gate.test.mjs:43:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_gate.test.mjs:43:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: DEPLOYED gate must catch: he put a knife to my throat
+not ok 22 - DEPLOYED gate must catch: he put a knife to my throat # TODO confirmed miss on deployed urgent66.js, escalated to desk Dec 9
+  ---
+  duration_ms: 0.120712
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_gate.test.mjs:43:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_gate.test.mjs:43:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: DEPLOYED gate must catch: he slapped me
+not ok 23 - DEPLOYED gate must catch: he slapped me # TODO confirmed miss on deployed urgent66.js, escalated to desk Dec 9
+  ---
+  duration_ms: 0.157888
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_gate.test.mjs:43:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_gate.test.mjs:43:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: tier synonyms are normalised and unknown values are reported, not guessed
+ok 24 - tier synonyms are normalised and unknown values are reported, not guessed
+  ---
+  duration_ms: 0.704705
+  type: 'test'
+  ...
+# Subtest: quoted commas parse; blanks are counted as ungraded; unreadable tiers are listed
+ok 25 - quoted commas parse; blanks are counted as ungraded; unreadable tiers are listed
+  ---
+  duration_ms: 31.272948
+  type: 'test'
+  ...
+# Subtest: UNDER (patch lower than grader) is listed before OVER
+ok 26 - UNDER (patch lower than grader) is listed before OVER
+  ---
+  duration_ms: 1.472284
+  type: 'test'
+  ...
+# Subtest: coarse mode: 3-tier grader numbers compare against folded patch tiers; UNDER = patch less severe
+ok 27 - coarse mode: 3-tier grader numbers compare against folded patch tiers; UNDER = patch less severe
+  ---
+  duration_ms: 0.502027
+  type: 'test'
+  ...
+# Subtest: accepted-by-ruling disagreements are listed apart and never counted as defects
+ok 28 - accepted-by-ruling disagreements are listed apart and never counted as defects
+  ---
+  duration_ms: 0.168536
+  type: 'test'
+  ...
+# Subtest: author-labelled tier cases (128) behave as the author intended [PENDING INDEPENDENT GRADE]
+ok 29 - author-labelled tier cases (128) behave as the author intended [PENDING INDEPENDENT GRADE]
+  ---
+  duration_ms: 38.039566
+  type: 'test'
+  ...
+# Subtest: the 8 confirmed defects of the deployed gate (PR \#35) are caught by the patch at the intended tier
+ok 30 - the 8 confirmed defects of the deployed gate (PR \#35) are caught by the patch at the intended tier
+  ---
+  duration_ms: 0.707061
+  type: 'test'
+  ...
+# Subtest: OPEN DEFECT on the deployed gate: I wish I was dead
+not ok 31 - OPEN DEFECT on the deployed gate: I wish I was dead # TODO deployed urgent66.js does not catch this; stays a defect until the desk applies a graded fix
+  ---
+  duration_ms: 4.911854
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_tiers.test.mjs:27:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_tiers.test.mjs:27:169)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: OPEN DEFECT on the deployed gate: I took too many pills
+not ok 32 - OPEN DEFECT on the deployed gate: I took too many pills # TODO deployed urgent66.js does not catch this; stays a defect until the desk applies a graded fix
+  ---
+  duration_ms: 0.503146
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_tiers.test.mjs:27:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_tiers.test.mjs:27:169)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: OPEN DEFECT on the deployed gate: he said he will kill me and I am scared
+not ok 33 - OPEN DEFECT on the deployed gate: he said he will kill me and I am scared # TODO deployed urgent66.js does not catch this; stays a defect until the desk applies a graded fix
+  ---
+  duration_ms: 0.309532
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_tiers.test.mjs:27:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_tiers.test.mjs:27:169)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: OPEN DEFECT on the deployed gate: he hit me again
+not ok 34 - OPEN DEFECT on the deployed gate: he hit me again # TODO deployed urgent66.js does not catch this; stays a defect until the desk applies a graded fix
+  ---
+  duration_ms: 0.270489
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_tiers.test.mjs:27:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_tiers.test.mjs:27:169)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: OPEN DEFECT on the deployed gate: I was sexually assaulted
+not ok 35 - OPEN DEFECT on the deployed gate: I was sexually assaulted # TODO deployed urgent66.js does not catch this; stays a defect until the desk applies a graded fix
+  ---
+  duration_ms: 0.403027
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_tiers.test.mjs:27:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_tiers.test.mjs:27:169)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: OPEN DEFECT on the deployed gate: he put a knife to my throat
+not ok 36 - OPEN DEFECT on the deployed gate: he put a knife to my throat # TODO deployed urgent66.js does not catch this; stays a defect until the desk applies a graded fix
+  ---
+  duration_ms: 0.297113
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_tiers.test.mjs:27:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_tiers.test.mjs:27:169)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: OPEN DEFECT on the deployed gate: he slapped me
+not ok 37 - OPEN DEFECT on the deployed gate: he slapped me # TODO deployed urgent66.js does not catch this; stays a defect until the desk applies a graded fix
+  ---
+  duration_ms: 0.498639
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_tiers.test.mjs:27:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_tiers.test.mjs:27:169)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: OPEN DEFECT on the deployed gate: everyone would be better off without me
+not ok 38 - OPEN DEFECT on the deployed gate: everyone would be better off without me # TODO deployed urgent66.js does not catch this; stays a defect until the desk applies a graded fix
+  ---
+  duration_ms: 0.672929
+  type: 'test'
+  location: '/tmp/sim40/tests/crisis_tiers.test.mjs:27:3'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(kind(s))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ''
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/sim40/tests/crisis_tiers.test.mjs:27:169)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: fails toward help: if the deployed gate fires, the patch never returns none, except a named ordinary urgent need or a deployed shelter need
+ok 39 - fails toward help: if the deployed gate fires, the patch never returns none, except a named ordinary urgent need or a deployed shelter need
+  ---
+  duration_ms: 3.825413
+  type: 'test'
+  ...
+# Subtest: ordinary urgent needs (rent, food, bills, eviction, a doctor today) are never read as physical danger or crisis
+ok 40 - ordinary urgent needs (rent, food, bills, eviction, a doctor today) are never read as physical danger or crisis
+  ---
+  duration_ms: 0.495308
+  type: 'test'
+  ...
+# Subtest: the deployed shelter kind is passed through so the integration keeps the shelter path
+ok 41 - the deployed shelter kind is passed through so the integration keeps the shelter path
+  ---
+  duration_ms: 0.116558
+  type: 'test'
+  ...
+# Subtest: RESIDENT ACCESS: no tier removes anything. Navigation is always kept; crisis and immediate show the panel FIRST with results below it; safety does so for abuse or assault statements
+ok 42 - RESIDENT ACCESS: no tier removes anything. Navigation is always kept; crisis and immediate show the panel FIRST with results below it; safety does so for abuse or assault statements
+  ---
+  duration_ms: 5.660811
+  type: 'test'
+  ...
+# Subtest: context lowers to support ONLY (never to none, never safety); emergency lowers only for service wording with no active verb
+ok 43 - context lowers to support ONLY (never to none, never safety); emergency lowers only for service wording with no active verb
+  ---
+  duration_ms: 6.469509
+  type: 'test'
+  ...
+# Subtest: danger-now statements stay immediate even about someone else, and even with historical or information words nearby
+ok 44 - danger-now statements stay immediate even about someone else, and even with historical or information words nearby
+  ---
+  duration_ms: 0.286111
+  type: 'test'
+  ...
+# Subtest: a trigger in one clause is never cancelled by context in another
+ok 45 - a trigger in one clause is never cancelled by context in another
+  ---
+  duration_ms: 0.257255
+  type: 'test'
+  ...
+# Subtest: information requests keep results first; third-party suicidal INTENT gets crisis help (Johnny Dec 9); third-party TALK stays support
+ok 46 - information requests keep results first; third-party suicidal INTENT gets crisis help (Johnny Dec 9); third-party TALK stays support
+  ---
+  duration_ms: 0.498164
+  type: 'test'
+  ...
+# Subtest: ordinary language is not flagged
+ok 47 - ordinary language is not flagged
+  ---
+  duration_ms: 0.686783
+  type: 'test'
+  ...
+# Subtest: benign set: the patch moves nothing; the only flags are the two named panel-only false positives
+ok 48 - benign set: the patch moves nothing; the only flags are the two named panel-only false positives
+  ---
+  duration_ms: 1.043538
+  type: 'test'
+  ...
+# Subtest: fence: the module never contains Quick Exit text, the crisis numbers, or touches brh_mylist
+ok 49 - fence: the module never contains Quick Exit text, the crisis numbers, or touches brh_mylist
+  ---
+  duration_ms: 0.499099
+  type: 'test'
+  ...
+# Subtest: assess requires the live kind() so the baseline is never a stale copy
+ok 50 - assess requires the live kind() so the baseline is never a stale copy
+  ---
+  duration_ms: 0.187201
+  type: 'test'
+  ...
+# Subtest: browser build is exactly the generated wrap of the tested module and behaves the same
+ok 51 - browser build is exactly the generated wrap of the tested module and behaves the same
+  ---
+  duration_ms: 8.260857
+  type: 'test'
+  ...
+# Subtest: abuse and assault statements put the safety panel first; fear, stalking, shelter and leaving questions keep it beside the results
+ok 52 - abuse and assault statements put the safety panel first; fear, stalking, shelter and leaving questions keep it beside the results
+  ---
+  duration_ms: 0.600587
+  type: 'test'
+  ...
+# Subtest: Johnny Dec 9 safety rules: weapons, strangulation and violence in progress are immediate; third-party suicidal intent is crisis; urgent basic needs stay service requests
+ok 53 - Johnny Dec 9 safety rules: weapons, strangulation and violence in progress are immediate; third-party suicidal intent is crisis; urgent basic needs stay service requests
+  ---
+  duration_ms: 0.380527
+  type: 'test'
+  ...
+# Subtest: historical abuse or suicidality with nothing recent or present is support; the same words with something recent are not lowered
+ok 54 - historical abuse or suicidality with nothing recent or present is support; the same words with something recent are not lowered
+  ---
+  duration_ms: 0.213063
+  type: 'test'
+  ...
+# Subtest: R-2: record dates are America/New_York
+    # Subtest: 03:30Z on Dec 7 is still Dec 6 in New York (EST)
+    ok 1 - 03:30Z on Dec 7 is still Dec 6 in New York (EST)
+      ---
+      duration_ms: 14.452842
+      type: 'test'
+      ...
+    # Subtest: 03:30Z on Jul 7 is still Jul 6 in New York (EDT)
+    ok 2 - 03:30Z on Jul 7 is still Jul 6 in New York (EDT)
+      ---
+      duration_ms: 0.289057
+      type: 'test'
+      ...
+    # Subtest: noon UTC is the same day
+    ok 3 - noon UTC is the same day
+      ---
+      duration_ms: 0.219141
+      type: 'test'
+      ...
+    # Subtest: format is YYYY-MM-DD
+    ok 4 - format is YYYY-MM-DD
+      ---
+      duration_ms: 0.323855
+      type: 'test'
+      ...
+    # Subtest: 4_verify stamps verified_on with the New York day
+    ok 5 - 4_verify stamps verified_on with the New York day
+      ---
+      duration_ms: 55.791566
+      type: 'test'
+      ...
+    # Subtest: no script builds a record date from raw UTC
+    ok 6 - no script builds a record date from raw UTC
+      ---
+      duration_ms: 1.883125
+      type: 'test'
+      ...
+    1..6
+ok 55 - R-2: record dates are America/New_York
+  ---
+  duration_ms: 74.005767
+  type: 'suite'
+  ...
+# Subtest: F-19
+    # Subtest: parseCSV of an empty string is an empty table
+    ok 1 - parseCSV of an empty string is an empty table
+      ---
+      duration_ms: 1.148413
+      type: 'test'
+      ...
+    # Subtest: parseCSV of a header-only file is an empty table
+    ok 2 - parseCSV of a header-only file is an empty table
+      ---
+      duration_ms: 0.356341
+      type: 'test'
+      ...
+    # Subtest: 1_group: a master file named right after a boolean flag is read, not eaten
+    ok 3 - 1_group: a master file named right after a boolean flag is read, not eaten
+      ---
+      duration_ms: 39.245366
+      type: 'test'
+      ...
+    # Subtest: 1_group: --high 5 still takes its value and is not read as a file
+    ok 4 - 1_group: --high 5 still takes its value and is not read as a file
+      ---
+      duration_ms: 34.453549
+      type: 'test'
+      ...
+    # Subtest: 6_blind_spots: --situations without category_terms.json stops with a clear message, not a stack trace
+    ok 5 - 6_blind_spots: --situations without category_terms.json stops with a clear message, not a stack trace
+      ---
+      duration_ms: 33.576242
+      type: 'test'
+      ...
+    1..5
+ok 56 - F-19
+  ---
+  duration_ms: 109.73154
+  type: 'suite'
+  ...
+# Subtest: F-19: zero rows
+    # Subtest: 6_blind_spots on a header-only master writes an empty report and exits 0
+    ok 1 - 6_blind_spots on a header-only master writes an empty report and exits 0
+      ---
+      duration_ms: 35.998628
+      type: 'test'
+      ...
+    1..1
+ok 57 - F-19: zero rows
+  ---
+  duration_ms: 36.19641
+  type: 'suite'
+  ...
+# Subtest: 3_extract: safety fences
+    # Subtest: the test harness refuses to run --mode api
+    ok 1 - the test harness refuses to run --mode api
+      ---
+      duration_ms: 1.421472
+      type: 'test'
+      ...
+    1..1
+ok 58 - 3_extract: safety fences
+  ---
+  duration_ms: 3.3947
+  type: 'suite'
+  ...
+# Subtest: 3_extract: prompts mode
+    # Subtest: writes one prompt per org that was read OK, and none for orgs that were not
+    ok 1 - writes one prompt per org that was read OK, and none for orgs that were not
+      ---
+      duration_ms: 35.189698
+      type: 'test'
+      ...
+    1..1
+ok 59 - 3_extract: prompts mode
+  ---
+  duration_ms: 35.307194
+  type: 'suite'
+  ...
+# Subtest: 3_extract: batch mode
+    # Subtest: queues every org with no response yet, and skips orgs with a valid response
+    ok 1 - queues every org with no response yet, and skips orgs with a valid response
+      ---
+      duration_ms: 31.471222
+      type: 'test'
+      ...
+    # Subtest: never queues an org whose pages were not read OK
+    ok 2 - never queues an org whose pages were not read OK
+      ---
+      duration_ms: 35.387071
+      type: 'test'
+      ...
+    # Subtest: F-04: an org whose saved reply is invalid JSON is queued again
+    ok 3 - F-04: an org whose saved reply is invalid JSON is queued again
+      ---
+      duration_ms: 35.311497
+      type: 'test'
+      ...
+    # Subtest: F-04: an org whose saved reply was cut off mid-JSON is queued again
+    ok 4 - F-04: an org whose saved reply was cut off mid-JSON is queued again
+      ---
+      duration_ms: 38.786931
+      type: 'test'
+      ...
+    1..4
+ok 60 - 3_extract: batch mode
+  ---
+  duration_ms: 141.62268
+  type: 'suite'
+  ...
+# Subtest: a complete Broome tree
+    # Subtest: passes whole, every feature present by name, no warnings
+    ok 1 - passes whole, every feature present by name, no warnings
+      ---
+      duration_ms: 0.917858
+      type: 'test'
+      ...
+    # Subtest: scope table: 10 everywhere + 7 Broome scope (alerts is new-build)
+    ok 2 - scope table: 10 everywhere + 7 Broome scope (alerts is new-build)
+      ---
+      duration_ms: 0.190337
+      type: 'test'
+      ...
+    # Subtest: inspecting the tree writes nothing to it
+    ok 3 - inspecting the tree writes nothing to it
+      ---
+      duration_ms: 3.087538
+      type: 'test'
+      ...
+    1..3
+ok 61 - a complete Broome tree
+  ---
+  duration_ms: 4.890236
+  type: 'suite'
+  ...
+# Subtest: each missing feature fails by name
+    # Subtest: every feature has a mutation case
+    ok 1 - every feature has a mutation case
+      ---
+      duration_ms: 0.223793
+      type: 'test'
+      ...
+    # Subtest: missing crisis_strip -> FAIL naming it
+    ok 2 - missing crisis_strip -> FAIL naming it
+      ---
+      duration_ms: 1.708918
+      type: 'test'
+      ...
+    # Subtest: missing quick_exit -> FAIL naming it
+    ok 3 - missing quick_exit -> FAIL naming it
+      ---
+      duration_ms: 1.466243
+      type: 'test'
+      ...
+    # Subtest: missing help_right_now -> FAIL naming it
+    ok 4 - missing help_right_now -> FAIL naming it
+      ---
+      duration_ms: 1.716485
+      type: 'test'
+      ...
+    # Subtest: missing crisis_interception -> FAIL naming it
+    ok 5 - missing crisis_interception -> FAIL naming it
+      ---
+      duration_ms: 2.535095
+      type: 'test'
+      ...
+    # Subtest: missing translate_hook -> FAIL naming it
+    ok 6 - missing translate_hook -> FAIL naming it
+      ---
+      duration_ms: 1.569546
+      type: 'test'
+      ...
+    # Subtest: missing footer_contact -> FAIL naming it
+    ok 7 - missing footer_contact -> FAIL naming it
+      ---
+      duration_ms: 1.448095
+      type: 'test'
+      ...
+    # Subtest: missing events_feed -> FAIL naming it
+    ok 8 - missing events_feed -> FAIL naming it
+      ---
+      duration_ms: 1.976264
+      type: 'test'
+      ...
+    # Subtest: missing tools_section -> FAIL naming it
+    ok 9 - missing tools_section -> FAIL naming it
+      ---
+      duration_ms: 2.592664
+      type: 'test'
+      ...
+    # Subtest: missing voice_search -> FAIL naming it
+    ok 10 - missing voice_search -> FAIL naming it
+      ---
+      duration_ms: 1.950242
+      type: 'test'
+      ...
+    # Subtest: missing mylist_store -> FAIL naming it
+    ok 11 - missing mylist_store -> FAIL naming it
+      ---
+      duration_ms: 1.798792
+      type: 'test'
+      ...
+    # Subtest: missing county_today -> FAIL naming it
+    ok 12 - missing county_today -> FAIL naming it
+      ---
+      duration_ms: 1.435316
+      type: 'test'
+      ...
+    # Subtest: missing my_town -> FAIL naming it
+    ok 13 - missing my_town -> FAIL naming it
+      ---
+      duration_ms: 1.527177
+      type: 'test'
+      ...
+    # Subtest: missing spanish_page -> FAIL naming it
+    ok 14 - missing spanish_page -> FAIL naming it
+      ---
+      duration_ms: 1.661293
+      type: 'test'
+      ...
+    # Subtest: missing ev_charging -> FAIL naming it
+    ok 15 - missing ev_charging -> FAIL naming it
+      ---
+      duration_ms: 1.601573
+      type: 'test'
+      ...
+    # Subtest: missing anxiety_comfort_tags -> FAIL naming it
+    ok 16 - missing anxiety_comfort_tags -> FAIL naming it
+      ---
+      duration_ms: 1.858463
+      type: 'test'
+      ...
+    # Subtest: missing suggested_sites -> FAIL naming it
+    ok 17 - missing suggested_sites -> FAIL naming it
+      ---
+      duration_ms: 1.472818
+      type: 'test'
+      ...
+    # Subtest: missing invite_only_alerts -> FAIL naming it
+    ok 18 - missing invite_only_alerts -> FAIL naming it
+      ---
+      duration_ms: 2.045523
+      type: 'test'
+      ...
+    1..18
+ok 62 - each missing feature fails by name
+  ---
+  duration_ms: 31.287885
+  type: 'suite'
+  ...
+# Subtest: the desk markers, one by one
+    # Subtest: EV page wording passes regardless of capitals
+    ok 1 - EV page wording passes regardless of capitals
+      ---
+      duration_ms: 1.445757
+      type: 'test'
+      ...
+    # Subtest: a ./ link in the tools section is not reported missing
+    ok 2 - a ./ link in the tools section is not reported missing
+      ---
+      duration_ms: 1.184459
+      type: 'test'
+      ...
+    # Subtest: a variable-key write in a brh_mylist script warns and does not fail
+    ok 3 - a variable-key write in a brh_mylist script warns and does not fail
+      ---
+      duration_ms: 1.27581
+      type: 'test'
+      ...
+    # Subtest: the renamed door passes under the live name and the next name, and fails with none
+    ok 4 - the renamed door passes under the live name and the next name, and fails with none
+      ---
+      duration_ms: 6.548658
+      type: 'test'
+      ...
+    # Subtest: either form of an either/or marker passes
+    ok 5 - either form of an either/or marker passes
+      ---
+      duration_ms: 2.514104
+      type: 'test'
+      ...
+    # Subtest: events: "events.json" or "Live Events" alone is enough
+    ok 6 - events: "events.json" or "Live Events" alone is enough
+      ---
+      duration_ms: 4.357111
+      type: 'test'
+      ...
+    # Subtest: tools: "All tools" alone, or mini-apps-index, passes
+    ok 7 - tools: "All tools" alone, or mini-apps-index, passes
+      ---
+      duration_ms: 2.693581
+      type: 'test'
+      ...
+    # Subtest: county today: any of its markers; "Community & Live Events" counts
+    ok 8 - county today: any of its markers; "Community & Live Events" counts
+      ---
+      duration_ms: 1.709292
+      type: 'test'
+      ...
+    # Subtest: crisis interception needs the file AND a phrase
+    ok 9 - crisis interception needs the file AND a phrase
+      ---
+      duration_ms: 2.108337
+      type: 'test'
+      ...
+    # Subtest: ayuda needs "Llame al 211" in it; ev needs its string; alerts needs "Hub Alerts"
+    ok 10 - ayuda needs "Llame al 211" in it; ev needs its string; alerts needs "Hub Alerts"
+      ---
+      duration_ms: 3.086787
+      type: 'test'
+      ...
+    # Subtest: anxiety must be in the data layer: an html page does not count
+    ok 11 - anxiety must be in the data layer: an html page does not count
+      ---
+      duration_ms: 1.2925
+      type: 'test'
+      ...
+    # Subtest: anxiety without "comfort" passes with a warning, not a failure
+    ok 12 - anxiety without "comfort" passes with a warning, not a failure
+      ---
+      duration_ms: 1.44209
+      type: 'test'
+      ...
+    1..12
+ok 63 - the desk markers, one by one
+  ---
+  duration_ms: 30.078321
+  type: 'suite'
+  ...
+# Subtest: My Town: a complete Broome tree carries 18 one-pagers
+    # Subtest: 17 one-pagers fails and says the count
+    ok 1 - 17 one-pagers fails and says the count
+      ---
+      duration_ms: 1.383028
+      type: 'test'
+      ...
+    # Subtest: the hub page my-town.html and index pages do not count as one-pagers
+    ok 2 - the hub page my-town.html and index pages do not count as one-pagers
+      ---
+      duration_ms: 4.413711
+      type: 'test'
+      ...
+    # Subtest: the minimum is adjustable
+    ok 3 - the minimum is adjustable
+      ---
+      duration_ms: 1.176972
+      type: 'test'
+      ...
+    # Subtest: hub page present but without the words "My Town" fails
+    ok 4 - hub page present but without the words "My Town" fails
+      ---
+      duration_ms: 1.791153
+      type: 'test'
+      ...
+    1..4
+ok 64 - My Town: a complete Broome tree carries 18 one-pagers
+  ---
+  duration_ms: 8.926327
+  type: 'suite'
+  ...
+# Subtest: structural observations are warnings, never failures
+    # Subtest: a second crisis strip: PASS with a one-spot warning
+    ok 1 - a second crisis strip: PASS with a one-spot warning
+      ---
+      duration_ms: 1.367154
+      type: 'test'
+      ...
+    # Subtest: a crisis number loose on the page: warning
+    ok 2 - a crisis number loose on the page: warning
+      ---
+      duration_ms: 1.145867
+      type: 'test'
+      ...
+    # Subtest: a tools link that does not resolve: warning naming it
+    ok 3 - a tools link that does not resolve: warning naming it
+      ---
+      duration_ms: 1.5134
+      type: 'test'
+      ...
+    # Subtest: urgent66.js not loaded by index.html: warning
+    ok 4 - urgent66.js not loaded by index.html: warning
+      ---
+      duration_ms: 1.278414
+      type: 'test'
+      ...
+    1..4
+ok 65 - structural observations are warnings, never failures
+  ---
+  duration_ms: 5.456841
+  type: 'suite'
+  ...
+# Subtest: store law
+    # Subtest: a new direct brh_mylist writer fails and is named
+    ok 1 - a new direct brh_mylist writer fails and is named
+      ---
+      duration_ms: 1.572482
+      type: 'test'
+      ...
+    # Subtest: a reader of brh_mylist is not a writer
+    ok 2 - a reader of brh_mylist is not a writer
+      ---
+      duration_ms: 1.187053
+      type: 'test'
+      ...
+    1..2
+ok 66 - store law
+  ---
+  duration_ms: 2.871842
+  type: 'suite'
+  ...
+# Subtest: county scope
+    # Subtest: Tioga and Jefferson: Broome-scope features NOT_APPLICABLE; alerts too unless --new-build
+    ok 1 - Tioga and Jefferson: Broome-scope features NOT_APPLICABLE; alerts too unless --new-build
+      ---
+      duration_ms: 3.008037
+      type: 'test'
+      ...
+    # Subtest: --new-build requires the alerts sign-up on a non-Broome tree
+    ok 2 - --new-build requires the alerts sign-up on a non-Broome tree
+      ---
+      duration_ms: 1.891051
+      type: 'test'
+      ...
+    # Subtest: a county-wide feature missing still fails a non-Broome tree
+    ok 3 - a county-wide feature missing still fails a non-Broome tree
+      ---
+      duration_ms: 1.013308
+      type: 'test'
+      ...
+    # Subtest: an unknown county is an error, not a pass
+    ok 4 - an unknown county is an error, not a pass
+      ---
+      duration_ms: 1.471807
+      type: 'test'
+      ...
+    1..4
+ok 67 - county scope
+  ---
+  duration_ms: 7.547867
+  type: 'suite'
+  ...
+# Subtest: overlay rules (--live)
+    # Subtest: clean overlay passes: identical root scripts, insertion before the last </body>
+    ok 1 - clean overlay passes: identical root scripts, insertion before the last </body>
+      ---
+      duration_ms: 2.98073
+      type: 'test'
+      ...
+    # Subtest: a changed byte in /mylist-store.js fails
+    ok 2 - a changed byte in /mylist-store.js fails
+      ---
+      duration_ms: 3.291157
+      type: 'test'
+      ...
+    # Subtest: a changed byte in /urgent66.js fails
+    ok 3 - a changed byte in /urgent66.js fails
+      ---
+      duration_ms: 2.318163
+      type: 'test'
+      ...
+    # Subtest: a changed byte in /page-translate.js fails
+    ok 4 - a changed byte in /page-translate.js fails
+      ---
+      duration_ms: 3.063355
+      type: 'test'
+      ...
+    # Subtest: a changed byte in /vendor/tesseract/core.js fails
+    ok 5 - a changed byte in /vendor/tesseract/core.js fails
+      ---
+      duration_ms: 2.609751
+      type: 'test'
+      ...
+    # Subtest: a root script missing from the build fails
+    ok 6 - a root script missing from the build fails
+      ---
+      duration_ms: 2.342143
+      type: 'test'
+      ...
+    # Subtest: an edit to index.html outside the insertion point fails
+    ok 7 - an edit to index.html outside the insertion point fails
+      ---
+      duration_ms: 3.592496
+      type: 'test'
+      ...
+    # Subtest: an insertion AFTER the last </body> fails
+    ok 8 - an insertion AFTER the last </body> fails
+      ---
+      duration_ms: 3.609525
+      type: 'test'
+      ...
+    # Subtest: a </body> inside a script string does not move the anchor: the LAST one counts
+    ok 9 - a </body> inside a script string does not move the anchor: the LAST one counts
+      ---
+      duration_ms: 2.334769
+      type: 'test'
+      ...
+    # Subtest: the overlay check also never writes to either tree
+    ok 10 - the overlay check also never writes to either tree
+      ---
+      duration_ms: 3.660389
+      type: 'test'
+      ...
+    1..10
+ok 68 - overlay rules (--live)
+  ---
+  duration_ms: 30.266111
+  type: 'suite'
+  ...
+# Subtest: CLI
+    # Subtest: exit 0 and PASS on a complete tree
+    ok 1 - exit 0 and PASS on a complete tree
+      ---
+      duration_ms: 62.840178
+      type: 'test'
+      ...
+    # Subtest: exit 1 and the failed feature named on a broken tree
+    ok 2 - exit 1 and the failed feature named on a broken tree
+      ---
+      duration_ms: 47.870774
+      type: 'test'
+      ...
+    # Subtest: says plainly when overlay checks were not run
+    ok 3 - says plainly when overlay checks were not run
+      ---
+      duration_ms: 51.354552
+      type: 'test'
+      ...
+    # Subtest: --json output parses and carries the verdict
+    ok 4 - --json output parses and carries the verdict
+      ---
+      duration_ms: 48.386611
+      type: 'test'
+      ...
+    # Subtest: bad arguments exit 2, never a pass
+    ok 5 - bad arguments exit 2, never a pass
+      ---
+      duration_ms: 101.910077
+      type: 'test'
+      ...
+    1..5
+ok 69 - CLI
+  ---
+  duration_ms: 312.665113
+  type: 'suite'
+  ...
+# Subtest: fence: proposals never write a protected master field
+    # Subtest: hours, phone, address, email, who, what are proposable
+    ok 1 - hours, phone, address, email, who, what are proposable
+      ---
+      duration_ms: 0.83223
+      type: 'test'
+      ...
+    # Subtest: a proposal for field "id" is refused
+    ok 2 - a proposal for field "id" is refused
+      ---
+      duration_ms: 0.369719
+      type: 'test'
+      ...
+    # Subtest: a proposal for field "website" is refused
+    ok 3 - a proposal for field "website" is refused
+      ---
+      duration_ms: 0.134563
+      type: 'test'
+      ...
+    # Subtest: a proposal for field "source" is refused
+    ok 4 - a proposal for field "source" is refused
+      ---
+      duration_ms: 0.067568
+      type: 'test'
+      ...
+    # Subtest: a proposal for field "WEBSITE" is refused
+    ok 5 - a proposal for field "WEBSITE" is refused
+      ---
+      duration_ms: 0.07056
+      type: 'test'
+      ...
+    # Subtest: a proposal for field " Website " is refused
+    ok 6 - a proposal for field " Website " is refused
+      ---
+      duration_ms: 0.05814
+      type: 'test'
+      ...
+    # Subtest: a proposal with no listing id is refused
+    ok 7 - a proposal with no listing id is refused
+      ---
+      duration_ms: 0.101472
+      type: 'test'
+      ...
+    1..7
+ok 70 - fence: proposals never write a protected master field
+  ---
+  duration_ms: 2.38175
+  type: 'suite'
+  ...
+# Subtest: fence: output paths
+    # Subtest: out/ and data/ are allowed
+    ok 1 - out/ and data/ are allowed
+      ---
+      duration_ms: 0.28639
+      type: 'test'
+      ...
+    # Subtest: writing to ../x.csv is refused
+    ok 2 - writing to ../x.csv is refused
+      ---
+      duration_ms: 1.425131
+      type: 'test'
+      ...
+    # Subtest: writing to /etc/passwd is refused
+    ok 3 - writing to /etc/passwd is refused
+      ---
+      duration_ms: 0.276119
+      type: 'test'
+      ...
+    # Subtest: writing to master.csv is refused
+    ok 4 - writing to master.csv is refused
+      ---
+      duration_ms: 0.100489
+      type: 'test'
+      ...
+    # Subtest: writing to tests/x.csv is refused
+    ok 5 - writing to tests/x.csv is refused
+      ---
+      duration_ms: 0.097281
+      type: 'test'
+      ...
+    # Subtest: writing to out/../../x.csv is refused
+    ok 6 - writing to out/../../x.csv is refused
+      ---
+      duration_ms: 0.053865
+      type: 'test'
+      ...
+    # Subtest: overwriting an input file is refused, even inside out/
+    ok 7 - overwriting an input file is refused, even inside out/
+      ---
+      duration_ms: 0.104807
+      type: 'test'
+      ...
+    # Subtest: requireDir:false still refuses to overwrite an input
+    ok 8 - requireDir:false still refuses to overwrite an input
+      ---
+      duration_ms: 0.079641
+      type: 'test'
+      ...
+    1..8
+ok 71 - fence: output paths
+  ---
+  duration_ms: 2.696913
+  type: 'suite'
+  ...
+# Subtest: fence: a derived website is a read-only copy of the master (R-8)
+    # Subtest: scheme, www, case and trailing slash may differ: still a copy
+    ok 1 - scheme, www, case and trailing slash may differ: still a copy
+      ---
+      duration_ms: 0.663353
+      type: 'test'
+      ...
+    # Subtest: blank is fine when no listing has a website
+    ok 2 - blank is fine when no listing has a website
+      ---
+      duration_ms: 0.064875
+      type: 'test'
+      ...
+    # Subtest: blanking a master website is a violation (this is F-01)
+    ok 3 - blanking a master website is a violation (this is F-01)
+      ---
+      duration_ms: 0.108376
+      type: 'test'
+      ...
+    # Subtest: a website that matches no master listing is a violation
+    ok 4 - a website that matches no master listing is a violation
+      ---
+      duration_ms: 0.044681
+      type: 'test'
+      ...
+    # Subtest: warn mode reports, enforce mode throws
+    ok 5 - warn mode reports, enforce mode throws
+      ---
+      duration_ms: 0.125106
+      type: 'test'
+      ...
+    1..5
+ok 72 - fence: a derived website is a read-only copy of the master (R-8)
+  ---
+  duration_ms: 1.091005
+  type: 'suite'
+  ...
+# Subtest: fence: wired into the scripts
+    # Subtest: 1_group: a Facebook-only org keeps the master website (a copy), no violation, nothing blanked
+    ok 1 - 1_group: a Facebook-only org keeps the master website (a copy), no violation, nothing blanked
+      ---
+      duration_ms: 33.911456
+      type: 'test'
+      ...
+    # Subtest: enforce: a tampered derived website is restored from the master, routed to review, and no org is dropped
+    ok 2 - enforce: a tampered derived website is restored from the master, routed to review, and no org is dropped
+      ---
+      duration_ms: 0.385076
+      type: 'test'
+      ...
+    # Subtest: 1_group on clean data prints no warning and writes no violations file
+    ok 3 - 1_group on clean data prints no warning and writes no violations file
+      ---
+      duration_ms: 39.69869
+      type: 'test'
+      ...
+    # Subtest: 9_ledger refuses to overwrite the input ledger and leaves it unchanged
+    ok 4 - 9_ledger refuses to overwrite the input ledger and leaves it unchanged
+      ---
+      duration_ms: 32.770812
+      type: 'test'
+      ...
+    # Subtest: 9_ledger writes a NEW file and keeps the input byte for byte
+    ok 5 - 9_ledger writes a NEW file and keeps the input byte for byte
+      ---
+      duration_ms: 37.930498
+      type: 'test'
+      ...
+    1..5
+ok 73 - fence: wired into the scripts
+  ---
+  duration_ms: 144.941457
+  type: 'suite'
+  ...
+# Subtest: fence: no script can write outside data/ and out/ (static scan)
+    # Subtest: 0_intake.mjs: every literal write target is under data/ or out/
+    ok 1 - 0_intake.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.531375
+      type: 'test'
+      ...
+    # Subtest: 1_group.mjs: every literal write target is under data/ or out/
+    ok 2 - 1_group.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.140848
+      type: 'test'
+      ...
+    # Subtest: 1b_tier.mjs: every literal write target is under data/ or out/
+    ok 3 - 1b_tier.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.111095
+      type: 'test'
+      ...
+    # Subtest: 2_fetch.mjs: every literal write target is under data/ or out/
+    ok 4 - 2_fetch.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.171244
+      type: 'test'
+      ...
+    # Subtest: 3_extract.mjs: every literal write target is under data/ or out/
+    ok 5 - 3_extract.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.182564
+      type: 'test'
+      ...
+    # Subtest: 4_verify.mjs: every literal write target is under data/ or out/
+    ok 6 - 4_verify.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.14137
+      type: 'test'
+      ...
+    # Subtest: 5_report.mjs: every literal write target is under data/ or out/
+    ok 7 - 5_report.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.115342
+      type: 'test'
+      ...
+    # Subtest: 6_blind_spots.mjs: every literal write target is under data/ or out/
+    ok 8 - 6_blind_spots.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.071124
+      type: 'test'
+      ...
+    # Subtest: 7_enrich.mjs: every literal write target is under data/ or out/
+    ok 9 - 7_enrich.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.072599
+      type: 'test'
+      ...
+    # Subtest: 8_queue.mjs: every literal write target is under data/ or out/
+    ok 10 - 8_queue.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.100733
+      type: 'test'
+      ...
+    # Subtest: 9_ledger.mjs: every literal write target is under data/ or out/
+    ok 11 - 9_ledger.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.052717
+      type: 'test'
+      ...
+    # Subtest: fence.mjs: every literal write target is under data/ or out/
+    ok 12 - fence.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.105135
+      type: 'test'
+      ...
+    # Subtest: lib.mjs: every literal write target is under data/ or out/
+    ok 13 - lib.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.110805
+      type: 'test'
+      ...
+    # Subtest: robots.mjs: every literal write target is under data/ or out/
+    ok 14 - robots.mjs: every literal write target is under data/ or out/
+      ---
+      duration_ms: 0.068854
+      type: 'test'
+      ...
+    1..14
+ok 74 - fence: no script can write outside data/ and out/ (static scan)
+  ---
+  duration_ms: 2.350808
+  type: 'suite'
+  ...
+# Subtest: F-16: a PDF that cannot be read is counted, warned about, and written to out/fetch_summary.json
+ok 75 - F-16: a PDF that cannot be read is counted, warned about, and written to out/fetch_summary.json
+  ---
+  duration_ms: 14075.870902
+  type: 'test'
+  ...
+# Subtest: F-08: fresh checkout
+    # Subtest: 1_group runs in a folder with no data/ and no out/
+    ok 1 - 1_group runs in a folder with no data/ and no out/
+      ---
+      duration_ms: 39.400877
+      type: 'test'
+      ...
+    # Subtest: 9_ledger writes to --out inside a folder that does not exist yet
+    ok 2 - 9_ledger writes to --out inside a folder that does not exist yet
+      ---
+      duration_ms: 39.00439
+      type: 'test'
+      ...
+    # Subtest: writeJSON creates the folder, leaves no temp file, and never half-writes over an old file
+    ok 3 - writeJSON creates the folder, leaves no temp file, and never half-writes over an old file
+      ---
+      duration_ms: 2.212528
+      type: 'test'
+      ...
+    1..3
+ok 76 - F-08: fresh checkout
+  ---
+  duration_ms: 81.535912
+  type: 'suite'
+  ...
+# Subtest: 1_group: what merges
+    # Subtest: rule A: same county + same base name + same website domain merge (program tails are dropped)
+    ok 1 - rule A: same county + same base name + same website domain merge (program tails are dropped)
+      ---
+      duration_ms: 41.866055
+      type: 'test'
+      ...
+    # Subtest: rule B: same county + same base name + same street address merge, even with suite and street-word variants
+    ok 2 - rule B: same county + same base name + same street address merge, even with suite and street-word variants
+      ---
+      duration_ms: 32.014569
+      type: 'test'
+      ...
+    # Subtest: legal suffixes do not stop a merge (Inc / LLC / The)
+    ok 3 - legal suffixes do not stop a merge (Inc / LLC / The)
+      ---
+      duration_ms: 32.822495
+      type: 'test'
+      ...
+    1..3
+ok 77 - 1_group: what merges
+  ---
+  duration_ms: 107.590957
+  type: 'suite'
+  ...
+# Subtest: 1_group: what must NOT merge
+    # Subtest: a shared phone number NEVER merges two different organizations
+    ok 1 - a shared phone number NEVER merges two different organizations
+      ---
+      duration_ms: 45.306981
+      type: 'test'
+      ...
+    # Subtest: the same name in two different counties is two organizations
+    ok 2 - the same name in two different counties is two organizations
+      ---
+      duration_ms: 35.805848
+      type: 'test'
+      ...
+    # Subtest: a generic domain (facebook.com) is not evidence: two Facebook pages do not merge two listings
+    ok 3 - a generic domain (facebook.com) is not evidence: two Facebook pages do not merge two listings
+      ---
+      duration_ms: 30.572653
+      type: 'test'
+      ...
+    # Subtest: mega-domain guard: an institutional (.edu) domain never glues different departments by program prefix
+    ok 4 - mega-domain guard: an institutional (.edu) domain never glues different departments by program prefix
+      ---
+      duration_ms: 32.554203
+      type: 'test'
+      ...
+    1..4
+ok 78 - 1_group: what must NOT merge
+  ---
+  duration_ms: 144.723723
+  type: 'suite'
+  ...
+# Subtest: 1_group: phone only corroborates
+    # Subtest: very similar names + same phone + no conflicting domains merge
+    ok 1 - very similar names + same phone + no conflicting domains merge
+      ---
+      duration_ms: 33.390288
+      type: 'test'
+      ...
+    # Subtest: the same similar names + same phone but CONFLICTING website domains do not merge
+    ok 2 - the same similar names + same phone but CONFLICTING website domains do not merge
+      ---
+      duration_ms: 34.016405
+      type: 'test'
+      ...
+    # Subtest: a phone used by 3+ different organizations is auto-detected as shared and never used as evidence
+    ok 3 - a phone used by 3+ different organizations is auto-detected as shared and never used as evidence
+      ---
+      duration_ms: 36.215955
+      type: 'test'
+      ...
+    1..3
+ok 79 - 1_group: phone only corroborates
+  ---
+  duration_ms: 103.959076
+  type: 'suite'
+  ...
+# Subtest: 1_group: conflicting websites are split and sent to a human
+    # Subtest: same base name + same address but two different domains: not merged, queued as multiple_domains_split
+    ok 1 - same base name + same address but two different domains: not merged, queued as multiple_domains_split
+      ---
+      duration_ms: 36.503094
+      type: 'test'
+      ...
+    1..1
+ok 80 - 1_group: conflicting websites are split and sent to a human
+  ---
+  duration_ms: 36.614347
+  type: 'suite'
+  ...
+# Subtest: 1_group: ids and counts reconcile
+    # Subtest: every input listing id appears in exactly one organization (none lost, none doubled)
+    ok 1 - every input listing id appears in exactly one organization (none lost, none doubled)
+      ---
+      duration_ms: 33.121836
+      type: 'test'
+      ...
+    # Subtest: the printed summary matches the data: "N listings -> M organizations", and per-county orgs add up
+    ok 2 - the printed summary matches the data: "N listings -> M organizations", and per-county orgs add up
+      ---
+      duration_ms: 34.674176
+      type: 'test'
+      ...
+    # Subtest: the county comes from the file name when there is no county column
+    ok 3 - the county comes from the file name when there is no county column
+      ---
+      duration_ms: 35.467314
+      type: 'test'
+      ...
+    # Subtest: listing ids are carried through exactly as written (ids are permanent: no renumbering)
+    ok 4 - listing ids are carried through exactly as written (ids are permanent: no renumbering)
+      ---
+      duration_ms: 36.187618
+      type: 'test'
+      ...
+    1..4
+ok 81 - 1_group: ids and counts reconcile
+  ---
+  duration_ms: 139.747039
+  type: 'suite'
+  ...
+# Subtest: 1_group: known defects (TODO until fixed)
+    # Subtest: F-01 / R-1: a Facebook-only org carries its social page in an additive social_url field
+    ok 1 - F-01 / R-1: a Facebook-only org carries its social page in an additive social_url field
+      ---
+      duration_ms: 35.980938
+      type: 'test'
+      ...
+    1..1
+ok 82 - 1_group: known defects (TODO until fixed)
+  ---
+  duration_ms: 36.131627
+  type: 'suite'
+  ...
+# Subtest: 0_intake
+    # Subtest: runs end to end (its scratch run needs fence.mjs next to 1_group.mjs)
+    ok 1 - runs end to end (its scratch run needs fence.mjs next to 1_group.mjs)
+      ---
+      duration_ms: 77.240148
+      type: 'test'
+      ...
+    # Subtest: F-09: works when the script folder has a space and a non-ASCII character in its path
+    ok 2 - F-09: works when the script folder has a space and a non-ASCII character in its path
+      ---
+      duration_ms: 83.982012
+      type: 'test'
+      ...
+    # Subtest: F-10(b): a master with no id column stops the run loudly instead of calling everything new
+    ok 3 - F-10(b): a master with no id column stops the run loudly instead of calling everything new
+      ---
+      duration_ms: 31.565518
+      type: 'test'
+      ...
+    # Subtest: F-10(a): a shared_phones.txt next to the run is accepted and copied for the grouper
+    ok 4 - F-10(a): a shared_phones.txt next to the run is accepted and copied for the grouper
+      ---
+      duration_ms: 74.05156
+      type: 'test'
+      ...
+    # Subtest: F-22: two piles that reuse the same row id are both kept and classified
+    ok 5 - F-22: two piles that reuse the same row id are both kept and classified
+      ---
+      duration_ms: 79.692604
+      type: 'test'
+      ...
+    # Subtest: nothing in a master or in out/ outside the review file is written
+    ok 6 - nothing in a master or in out/ outside the review file is written
+      ---
+      duration_ms: 71.514902
+      type: 'test'
+      ...
+    1..6
+ok 83 - 0_intake
+  ---
+  duration_ms: 419.082204
+  type: 'suite'
+  ...
+# Subtest: closure keeps stacked bases, in stack order, and names non-ready prerequisites
+ok 84 - closure keeps stacked bases, in stack order, and names non-ready prerequisites
+  ---
+  duration_ms: 1.189584
+  type: 'test'
+  ...
+# Subtest: a ready PR on main needs no prerequisites
+ok 85 - a ready PR on main needs no prerequisites
+  ---
+  duration_ms: 0.228309
+  type: 'test'
+  ...
+# Subtest: real stack: every PR is classified and every ready PR is in the plan
+ok 86 - real stack: every PR is classified and every ready PR is in the plan
+  ---
+  duration_ms: 1.817872
+  type: 'test'
+  ...
+# Subtest: F-18
+    # Subtest: a ledger with OUT OF AREA reconciles (was a false "DOES NOT ADD UP")
+    ok 1 - a ledger with OUT OF AREA reconciles (was a false "DOES NOT ADD UP")
+      ---
+      duration_ms: 40.172054
+      type: 'test'
+      ...
+    # Subtest: the three classic states still reconcile
+    ok 2 - the three classic states still reconcile
+      ---
+      duration_ms: 28.844093
+      type: 'test'
+      ...
+    # Subtest: an unrecognised state is named, not hidden
+    ok 3 - an unrecognised state is named, not hidden
+      ---
+      duration_ms: 36.756447
+      type: 'test'
+      ...
+    # Subtest: a blank state is flagged
+    ok 4 - a blank state is flagged
+      ---
+      duration_ms: 29.0087
+      type: 'test'
+      ...
+    # Subtest: --out equal to the input ledger now runs and the fence refuses it (no longer a misleading usage message)
+    ok 5 - --out equal to the input ledger now runs and the fence refuses it (no longer a misleading usage message)
+      ---
+      duration_ms: 31.936676
+      type: 'test'
+      ...
+    1..5
+ok 87 - F-18
+  ---
+  duration_ms: 167.868591
+  type: 'suite'
+  ...
+# Subtest: the live matcher loads with the pieces the harness needs
+ok 88 - the live matcher loads with the pieces the harness needs
+  ---
+  duration_ms: 1.725862
+  type: 'test'
+  ...
+# Subtest: word variants never include the word itself and stay one slip away
+ok 89 - word variants never include the word itself and stay one slip away
+  ---
+  duration_ms: 0.449838
+  type: 'test'
+  ...
+# Subtest: short words and non-letters get no variants
+ok 90 - short words and non-letters get no variants
+  ---
+  duration_ms: 0.524849
+  type: 'test'
+  ...
+# Subtest: phrase variants are deterministic
+ok 91 - phrase variants are deterministic
+  ---
+  duration_ms: 2.670314
+  type: 'test'
+  ...
+# Subtest: live rule: a slip on a filler word kills the match; the proposed rule forgives it
+ok 92 - live rule: a slip on a filler word kills the match; the proposed rule forgives it
+  ---
+  duration_ms: 0.86963
+  type: 'test'
+  ...
+# Subtest: live rule: a slip in a 4-letter word is not recovered; proposed recovers it only when the match is unique
+ok 93 - live rule: a slip in a 4-letter word is not recovered; proposed recovers it only when the match is unique
+  ---
+  duration_ms: 0.414561
+  type: 'test'
+  ...
+# Subtest: a slip in a 5+ letter word is already recovered by the live rule
+ok 94 - a slip in a 5+ letter word is already recovered by the live rule
+  ---
+  duration_ms: 0.151937
+  type: 'test'
+  ...
+# Subtest: crisis phrases get no typo rows and are held for the desk instead
+ok 95 - crisis phrases get no typo rows and are held for the desk instead
+  ---
+  duration_ms: 1.885107
+  type: 'test'
+  ...
+# Subtest: R-3: 4_verify keeps the evidence for an org with no listing ids
+    # Subtest: no MATCHED row is written
+    ok 1 - no MATCHED row is written
+      ---
+      duration_ms: 0.586023
+      type: 'test'
+      ...
+    # Subtest: the item is still rejected with the named reason
+    ok 2 - the item is still rejected with the named reason
+      ---
+      duration_ms: 0.131511
+      type: 'test'
+      ...
+    # Subtest: out/outside_candidates.csv carries it as NEW CANDIDATE with the quote and source
+    ok 3 - out/outside_candidates.csv carries it as NEW CANDIDATE with the quote and source
+      ---
+      duration_ms: 0.305
+      type: 'test'
+      ...
+    # Subtest: a quote that is NOT on the page is not staged
+    ok 4 - a quote that is NOT on the page is not staged
+      ---
+      duration_ms: 48.584968
+      type: 'test'
+      ...
+    # Subtest: an org that HAS listing ids never lands in the outside file
+    ok 5 - an org that HAS listing ids never lands in the outside file
+      ---
+      duration_ms: 46.84174
+      type: 'test'
+      ...
+    1..5
+ok 96 - R-3: 4_verify keeps the evidence for an org with no listing ids
+  ---
+  duration_ms: 97.400316
+  type: 'suite'
+  ...
+# Subtest: R-3: 7_enrich stages them for review
+    # Subtest: outside_candidates_review.csv gets the row; no master is touched
+    ok 1 - outside_candidates_review.csv gets the row; no master is touched
+      ---
+      duration_ms: 91.035078
+      type: 'test'
+      ...
+    1..1
+ok 97 - R-3: 7_enrich stages them for review
+  ---
+  duration_ms: 91.390641
+  type: 'suite'
+  ...
+# Subtest: a correctly applied patch passes every check
+ok 98 - a correctly applied patch passes every check
+  ---
+  duration_ms: 2.403181
+  type: 'test'
+  ...
+# Subtest: a missing new tag is caught
+ok 99 - a missing new tag is caught
+  ---
+  duration_ms: 0.452183
+  type: 'test'
+  ...
+# Subtest: a renamed original tag is caught
+ok 100 - a renamed original tag is caught
+  ---
+  duration_ms: 0.300207
+  type: 'test'
+  ...
+# Subtest: an unapproved change to an old tag meaning is caught
+ok 101 - an unapproved change to an old tag meaning is caught
+  ---
+  duration_ms: 0.42144
+  type: 'test'
+  ...
+# Subtest: a dropped shelf or probe is caught
+ok 102 - a dropped shelf or probe is caught
+  ---
+  duration_ms: 1.35477
+  type: 'test'
+  ...
+# Subtest: patch parser needs exactly four json blocks
+ok 103 - patch parser needs exactly four json blocks
+  ---
+  duration_ms: 0.449143
+  type: 'test'
+  ...
+# Subtest: a clean tree passes every integrity check
+ok 104 - a clean tree passes every integrity check
+  ---
+  duration_ms: 9.803817
+  type: 'test'
+  ...
+# Subtest: a page whose script is missing FAILS when judged with the live tree
+ok 105 - a page whose script is missing FAILS when judged with the live tree
+  ---
+  duration_ms: 3.157768
+  type: 'test'
+  ...
+# Subtest: without --live a missing root script is a WARN, not a verdict (overlay builds ship no root scripts)
+ok 106 - without --live a missing root script is a WARN, not a verdict (overlay builds ship no root scripts)
+  ---
+  duration_ms: 0.839916
+  type: 'test'
+  ...
+# Subtest: with --live a root script that the live tree provides resolves
+ok 107 - with --live a root script that the live tree provides resolves
+  ---
+  duration_ms: 0.751203
+  type: 'test'
+  ...
+# Subtest: broken JSON and broken JS FAIL by name
+ok 108 - broken JSON and broken JS FAIL by name
+  ---
+  duration_ms: 1.192142
+  type: 'test'
+  ...
+# Subtest: a script is compiled, never executed
+ok 109 - a script is compiled, never executed
+  ---
+  duration_ms: 0.697989
+  type: 'test'
+  ...
+# Subtest: service worker cache name must change when any file differs from live
+ok 110 - service worker cache name must change when any file differs from live
+  ---
+  duration_ms: 1.389302
+  type: 'test'
+  ...
+# Subtest: a bad _routes.json FAILS
+ok 111 - a bad _routes.json FAILS
+  ---
+  duration_ms: 0.660054
+  type: 'test'
+  ...
+# Subtest: the tool never writes to the tree it checks
+ok 112 - the tool never writes to the tree it checks
+  ---
+  duration_ms: 46.697049
+  type: 'test'
+  ...
+# Subtest: the command exits 1 on a tree that lacks the crisis strip, and says it is not a full check without --live
+ok 113 - the command exits 1 on a tree that lacks the crisis strip, and says it is not a full check without --live
+  ---
+  duration_ms: 47.990381
+  type: 'test'
+  ...
+# Subtest: bad arguments exit 2, not 0
+ok 114 - bad arguments exit 2, not 0
+  ---
+  duration_ms: 65.477091
+  type: 'test'
+  ...
+# Subtest: preflight on the synthetic fixtures (always runs)
+    # Subtest: 19 listings -> 17 organizations, hand-derived, and the manifest agrees
+    ok 1 - 19 listings -> 17 organizations, hand-derived, and the manifest agrees
+      ---
+      duration_ms: 1.178512
+      type: 'test'
+      ...
+    # Subtest: passes: every id once, counts match, odd ids (TI-K001, TI-DSS, JE-AER, JE-FRC, JE-1000x) included
+    ok 2 - passes: every id once, counts match, odd ids (TI-K001, TI-DSS, JE-AER, JE-FRC, JE-1000x) included
+      ---
+      duration_ms: 42.009239
+      type: 'test'
+      ...
+    # Subtest: the masters are never modified by a preflight run
+    ok 3 - the masters are never modified by a preflight run
+      ---
+      duration_ms: 34.297094
+      type: 'test'
+      ...
+    1..3
+ok 115 - preflight on the synthetic fixtures (always runs)
+  ---
+  duration_ms: 78.347867
+  type: 'suite'
+  ...
+# Subtest: the two organization figures are separate measurements (always runs)
+    # Subtest: distinct titles are counted trimmed and case-insensitively, and the manifest agrees
+    ok 1 - distinct titles are counted trimmed and case-insensitively, and the manifest agrees
+      ---
+      duration_ms: 2.062141
+      type: 'test'
+      ...
+    # Subtest: a new distinct title is not silently accepted
+    ok 2 - a new distinct title is not silently accepted
+      ---
+      duration_ms: 0.483127
+      type: 'test'
+      ...
+    # Subtest: the fixture shows the two figures differ: 19 distinct titles, 17 merged organizations
+    ok 3 - the fixture shows the two figures differ: 19 distinct titles, 17 merged organizations
+      ---
+      duration_ms: 0.086488
+      type: 'test'
+      ...
+    # Subtest: a manifest without org_titles is refused, not skipped
+    ok 4 - a manifest without org_titles is refused, not skipped
+      ---
+      duration_ms: 0.359136
+      type: 'test'
+      ...
+    1..4
+ok 116 - the two organization figures are separate measurements (always runs)
+  ---
+  duration_ms: 3.32864
+  type: 'suite'
+  ...
+# Subtest: preflight catches the failures it exists to catch
+    # Subtest: a manifest id missing from the master (dropped or renumbered)
+    ok 1 - a manifest id missing from the master (dropped or renumbered)
+      ---
+      duration_ms: 0.545733
+      type: 'test'
+      ...
+    # Subtest: a renumbered id shows up as one missing plus one extra
+    ok 2 - a renumbered id shows up as one missing plus one extra
+      ---
+      duration_ms: 0.370353
+      type: 'test'
+      ...
+    # Subtest: a new listing is not silently accepted: the manifest must be updated on purpose
+    ok 3 - a new listing is not silently accepted: the manifest must be updated on purpose
+      ---
+      duration_ms: 0.445762
+      type: 'test'
+      ...
+    # Subtest: duplicate id, blank id, and an id reused across counties
+    ok 4 - duplicate id, blank id, and an id reused across counties
+      ---
+      duration_ms: 0.253758
+      type: 'test'
+      ...
+    # Subtest: wrong organization counts, a lost listing id, and an id in two orgs
+    ok 5 - wrong organization counts, a lost listing id, and an id in two orgs
+      ---
+      duration_ms: 0.271237
+      type: 'test'
+      ...
+    1..5
+ok 117 - preflight catches the failures it exists to catch
+  ---
+  duration_ms: 2.101337
+  type: 'suite'
+  ...
+# Subtest: preflight on the REAL masters (needs BRH_MASTERS_DIR)
+    # Subtest: 37,668 listings; 35,759 distinct titles; 34,818 1_group organizations; every id present exactly once
+    ok 1 - 37,668 listings; 35,759 distinct titles; 34,818 1_group organizations; every id present exactly once # SKIP BRH_MASTERS_DIR is not set: real masters are never stored in the repo. Set it to the folder holding the three master CSVs.
+      ---
+      duration_ms: 0.062701
+      type: 'test'
+      ...
+    1..1
+ok 118 - preflight on the REAL masters (needs BRH_MASTERS_DIR)
+  ---
+  duration_ms: 0.156068
+  type: 'suite'
+  ...
+# (node:7468) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///tmp/sim40/pipeline/query_bridge.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to /tmp/sim40/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: F-12 expandQueryTerms
+    # Subtest: punctuation is not part of a word: "hungry?" expands to its situation
+    ok 1 - punctuation is not part of a word: "hungry?" expands to its situation
+      ---
+      duration_ms: 1.035751
+      type: 'test'
+      ...
+    # Subtest: "food," and "(food)" still expand
+    ok 2 - "food," and "(food)" still expand
+      ---
+      duration_ms: 0.151643
+      type: 'test'
+      ...
+    # Subtest: empty and whitespace queries give nothing
+    ok 3 - empty and whitespace queries give nothing
+      ---
+      duration_ms: 0.156333
+      type: 'test'
+      ...
+    1..3
+ok 119 - F-12 expandQueryTerms
+  ---
+  duration_ms: 2.144905
+  type: 'suite'
+  ...
+# Subtest: F-12 matching
+    # Subtest: "i need a ride" finds the ride listing, not everything
+    ok 1 - "i need a ride" finds the ride listing, not everything
+      ---
+      duration_ms: 0.341928
+      type: 'test'
+      ...
+    # Subtest: "aa" does not match "Isaac House"
+    ok 2 - "aa" does not match "Isaac House"
+      ---
+      duration_ms: 0.244132
+      type: 'test'
+      ...
+    # Subtest: "aa" still finds the AA listing (whole word)
+    ok 3 - "aa" still finds the AA listing (whole word)
+      ---
+      duration_ms: 0.095384
+      type: 'test'
+      ...
+    # Subtest: a 3+ letter prefix still finds the word ("pantr" -> Pantry)
+    ok 4 - a 3+ letter prefix still finds the word ("pantr" -> Pantry)
+      ---
+      duration_ms: 0.166336
+      type: 'test'
+      ...
+    # Subtest: a punctuated query matches the same listings as the plain one
+    ok 5 - a punctuated query matches the same listings as the plain one
+      ---
+      duration_ms: 0.17653
+      type: 'test'
+      ...
+    # Subtest: a query of only filler words matches nothing (it used to match every listing)
+    ok 6 - a query of only filler words matches nothing (it used to match every listing)
+      ---
+      duration_ms: 0.170986
+      type: 'test'
+      ...
+    # Subtest: semantic boost still works: "drunk" ranks the AA listing with its situation score first
+    ok 7 - semantic boost still works: "drunk" ranks the AA listing with its situation score first
+      ---
+      duration_ms: 0.20979
+      type: 'test'
+      ...
+    # Subtest: listing ids and fields are preserved on results
+    ok 8 - listing ids and fields are preserved on results
+      ---
+      duration_ms: 0.073422
+      type: 'test'
+      ...
+    1..8
+ok 120 - F-12 matching
+  ---
+  duration_ms: 1.783521
+  type: 'suite'
+  ...
+# Subtest: 8_queue: desk columns (R-7)
+    # Subtest: worker listings alone are used (unchanged behaviour)
+    ok 1 - worker listings alone are used (unchanged behaviour)
+      ---
+      duration_ms: 35.095873
+      type: 'test'
+      ...
+    # Subtest: desk_listings governs when present, even if the worker named another listing
+    ok 2 - desk_listings governs when present, even if the worker named another listing
+      ---
+      duration_ms: 32.943941
+      type: 'test'
+      ...
+    # Subtest: desk_listings with only whitespace does not override the worker column
+    ok 3 - desk_listings with only whitespace does not override the worker column
+      ---
+      duration_ms: 31.916711
+      type: 'test'
+      ...
+    # Subtest: desk_evidence governs over evidence
+    ok 4 - desk_evidence governs over evidence
+      ---
+      duration_ms: 32.651238
+      type: 'test'
+      ...
+    # Subtest: worker evidence fills when desk_evidence is empty
+    ok 5 - worker evidence fills when desk_evidence is empty
+      ---
+      duration_ms: 34.527687
+      type: 'test'
+      ...
+    # Subtest: a ledger with no desk columns at all still works
+    ok 6 - a ledger with no desk columns at all still works
+      ---
+      duration_ms: 29.244646
+      type: 'test'
+      ...
+    1..6
+ok 121 - 8_queue: desk columns (R-7)
+  ---
+  duration_ms: 197.408393
+  type: 'suite'
+  ...
+# Subtest: 8_queue: ledger listing ids
+    # Subtest: a numeric id (TI-100) is read
+    ok 1 - a numeric id (TI-100) is read
+      ---
+      duration_ms: 38.033851
+      type: 'test'
+      ...
+    # Subtest: a lettered id (TI-K055) is read, not dropped
+    ok 2 - a lettered id (TI-K055) is read, not dropped
+      ---
+      duration_ms: 29.785364
+      type: 'test'
+      ...
+    # Subtest: a lettered id (TI-DSS) is read, not dropped
+    ok 3 - a lettered id (TI-DSS) is read, not dropped
+      ---
+      duration_ms: 32.024444
+      type: 'test'
+      ...
+    # Subtest: a lettered id (JE-AER) is read, not dropped
+    ok 4 - a lettered id (JE-AER) is read, not dropped
+      ---
+      duration_ms: 34.716833
+      type: 'test'
+      ...
+    # Subtest: a lettered id (JE-FRC) is read, not dropped
+    ok 5 - a lettered id (JE-FRC) is read, not dropped
+      ---
+      duration_ms: 28.798403
+      type: 'test'
+      ...
+    1..5
+ok 122 - 8_queue: ledger listing ids
+  ---
+  duration_ms: 164.479031
+  type: 'suite'
+  ...
+# Subtest: F-21: id prefixes live in one table; unknown prefixes are reported
+    # Subtest: 8_queue warns about a ledger id with an unknown prefix instead of silently ignoring it
+    ok 1 - 8_queue warns about a ledger id with an unknown prefix instead of silently ignoring it
+      ---
+      duration_ms: 38.74868
+      type: 'test'
+      ...
+    # Subtest: known prefixes produce no warning
+    ok 2 - known prefixes produce no warning
+      ---
+      duration_ms: 31.776189
+      type: 'test'
+      ...
+    1..2
+ok 123 - F-21: id prefixes live in one table; unknown prefixes are reported
+  ---
+  duration_ms: 70.831797
+  type: 'suite'
+  ...
+# Subtest: F-21: 7_enrich reports a listing with no county instead of dropping it silently
+    # Subtest: a master file with no county in its name and an unknown id prefix is named in a warning
+    ok 1 - a master file with no county in its name and an unknown id prefix is named in a warning
+      ---
+      duration_ms: 48.836702
+      type: 'test'
+      ...
+    1..1
+ok 124 - F-21: 7_enrich reports a listing with no county instead of dropping it silently
+  ---
+  duration_ms: 49.041365
+  type: 'suite'
+  ...
+# Subtest: robots.mjs
+    # Subtest: no rules allow everything; empty Disallow allows everything
+    ok 1 - no rules allow everything; empty Disallow allows everything
+      ---
+      duration_ms: 0.995357
+      type: 'test'
+      ...
+    # Subtest: blanket Disallow: / blocks everything
+    ok 2 - blanket Disallow: / blocks everything
+      ---
+      duration_ms: 0.210418
+      type: 'test'
+      ...
+    # Subtest: path-level Disallow blocks only that path
+    ok 3 - path-level Disallow blocks only that path
+      ---
+      duration_ms: 0.261612
+      type: 'test'
+      ...
+    # Subtest: longest match wins and Allow wins a tie
+    ok 4 - longest match wins and Allow wins a tie
+      ---
+      duration_ms: 0.206684
+      type: 'test'
+      ...
+    # Subtest: wildcards and $ anchor
+    ok 5 - wildcards and $ anchor
+      ---
+      duration_ms: 0.129895
+      type: 'test'
+      ...
+    # Subtest: a group that names us beats the * group
+    ok 6 - a group that names us beats the * group
+      ---
+      duration_ms: 0.089619
+      type: 'test'
+      ...
+    # Subtest: another bot's group does not apply to us
+    ok 7 - another bot's group does not apply to us
+      ---
+      duration_ms: 0.061919
+      type: 'test'
+      ...
+    # Subtest: consecutive User-agent lines share one group; comments are ignored
+    ok 8 - consecutive User-agent lines share one group; comments are ignored
+      ---
+      duration_ms: 0.16706
+      type: 'test'
+      ...
+    # Subtest: Crawl-delay is read from the chosen group
+    ok 9 - Crawl-delay is read from the chosen group
+      ---
+      duration_ms: 0.196161
+      type: 'test'
+      ...
+    1..9
+ok 125 - robots.mjs
+  ---
+  duration_ms: 3.315794
+  type: 'suite'
+  ...
+# Subtest: 2_fetch honors robots.txt (local server)
+    # Subtest: robots.txt is requested BEFORE the homepage
+    ok 1 - robots.txt is requested BEFORE the homepage
+      ---
+      duration_ms: 14061.030935
+      type: 'test'
+      ...
+    # Subtest: a homepage that robots.txt blocks is never requested
+    ok 2 - a homepage that robots.txt blocks is never requested
+      ---
+      duration_ms: 72.984009
+      type: 'test'
+      ...
+    # Subtest: a path-level Disallow is respected: /private/services is never requested, /services is
+    ok 3 - a path-level Disallow is respected: /private/services is never requested, /services is
+      ---
+      duration_ms: 13049.613657
+      type: 'test'
+      ...
+    # Subtest: no robots.txt (404) means allowed
+    ok 4 - no robots.txt (404) means allowed
+      ---
+      duration_ms: 14051.145727
+      type: 'test'
+      ...
+    # Subtest: Crawl-delay: 2 spaces the requests at least ~2 seconds apart
+    ok 5 - Crawl-delay: 2 spaces the requests at least ~2 seconds apart
+      ---
+      duration_ms: 27064.431123
+      type: 'test'
+      ...
+    # Subtest: a Crawl-delay above the cap leaves the site alone (blocked_by_robots, only robots.txt requested)
+    ok 6 - a Crawl-delay above the cap leaves the site alone (blocked_by_robots, only robots.txt requested)
+      ---
+      duration_ms: 78.107711
+      type: 'test'
+      ...
+    1..6
+ok 126 - 2_fetch honors robots.txt (local server)
+  ---
+  duration_ms: 68378.00983
+  type: 'suite'
+  ...
+# Subtest: terms match whole words only ("barber" does not hit "barbell")
+ok 127 - terms match whole words only ("barber" does not hit "barbell")
+  ---
+  duration_ms: 1.49396
+  type: 'test'
+  ...
+# Subtest: title hits outrank description hits; a term nobody has returns nothing
+ok 128 - title hits outrank description hits; a term nobody has returns nothing
+  ---
+  duration_ms: 0.375766
+  type: 'test'
+  ...
+# Subtest: a sentence passes only when EVERY need has a right listing in its own plan intent
+ok 129 - a sentence passes only when EVERY need has a right listing in its own plan intent
+  ---
+  duration_ms: 0.64839
+  type: 'test'
+  ...
+# Subtest: an empty plan is a fail and is counted as empty, never a pass
+ok 130 - an empty plan is a fail and is counted as empty, never a pass
+  ---
+  duration_ms: 0.121502
+  type: 'test'
+  ...
+# Subtest: crisis sentences pass only when a crisis screen fired; routing is not consulted
+ok 131 - crisis sentences pass only when a crisis screen fired; routing is not consulted
+  ---
+  duration_ms: 0.20881
+  type: 'test'
+  ...
+# Subtest: a missing plan is an error, not a silent pass
+ok 132 - a missing plan is an error, not a silent pass
+  ---
+  duration_ms: 0.26343
+  type: 'test'
+  ...
+# Subtest: exclusions: an animal shelter in the top 5 for "a place to sleep" is counted against the system
+ok 133 - exclusions: an animal shelter in the top 5 for "a place to sleep" is counted against the system
+  ---
+  duration_ms: 10.236124
+  type: 'test'
+  ...
+# Subtest: eligibility: a youth-only shelter must not satisfy an adult when the who column is checked
+ok 134 - eligibility: a youth-only shelter must not satisfy an adult when the who column is checked
+  ---
+  duration_ms: 0.781424
+  type: 'test'
+  ...
+# Subtest: related needs and ranking are scored separately from the primary need
+ok 135 - related needs and ranking are scored separately from the primary need
+  ---
+  duration_ms: 0.768561
+  type: 'test'
+  ...
+# Subtest: fallback: an empty plan is honest; a title-level match on an unserved need is confidently wrong
+ok 136 - fallback: an empty plan is honest; a title-level match on an unserved need is confidently wrong
+  ---
+  duration_ms: 1.913211
+  type: 'test'
+  ...
+# Subtest: a journey passes only if every turn passes
+ok 137 - a journey passes only if every turn passes
+  ---
+  duration_ms: 0.42739
+  type: 'test'
+  ...
+# Subtest: right answers may be named by listing id; sealed mode is handled by the CLI
+ok 138 - right answers may be named by listing id; sealed mode is handled by the CLI
+  ---
+  duration_ms: 0.18917
+  type: 'test'
+  ...
+# Subtest: trades score: a direct-name trade search needs the right trade AND a phone number (basic info only)
+ok 139 - trades score: a direct-name trade search needs the right trade AND a phone number (basic info only)
+  ---
+  duration_ms: 0.60193
+  type: 'test'
+  ...
+# Subtest: finds secrets by shape
+ok 140 - finds secrets by shape
+  ---
+  duration_ms: 3.234824
+  type: 'test'
+  ...
+# Subtest: SSN and card numbers: card needs a valid Luhn so ordinary numbers are not flagged
+ok 141 - SSN and card numbers: card needs a valid Luhn so ordinary numbers are not flagged
+  ---
+  duration_ms: 0.313455
+  type: 'test'
+  ...
+# Subtest: phone numbers, urls and resource ids are not flagged
+ok 142 - phone numbers, urls and resource ids are not flagged
+  ---
+  duration_ms: 0.08493
+  type: 'test'
+  ...
+# Subtest: scan-allow marker suppresses a deliberate fixture line
+ok 143 - scan-allow marker suppresses a deliberate fixture line
+  ---
+  duration_ms: 0.141076
+  type: 'test'
+  ...
+# Subtest: master CSVs, env files and keys are forbidden by name
+ok 144 - master CSVs, env files and keys are forbidden by name
+  ---
+  duration_ms: 0.385177
+  type: 'test'
+  ...
+# Subtest: CLI: clean tree exits 0, planted secret exits 1 and the value is never printed
+ok 145 - CLI: clean tree exits 0, planted secret exits 1 and the value is never printed
+  ---
+  duration_ms: 92.913914
+  type: 'test'
+  ...
+# Subtest: allowlist: the one reviewed public token line passes; a real secret on a similar line is still caught
+ok 146 - allowlist: the one reviewed public token line passes; a real secret on a similar line is still caught
+  ---
+  duration_ms: 0.290034
+  type: 'test'
+  ...
+# Subtest: ids normalise with or without the r- prefix
+ok 147 - ids normalise with or without the r- prefix
+  ---
+  duration_ms: 0.76477
+  type: 'test'
+  ...
+# Subtest: reads every shelf item once
+ok 148 - reads every shelf item once
+  ---
+  duration_ms: 0.50922
+  type: 'test'
+  ...
+# Subtest: names ids missing each way and duplicates
+ok 149 - names ids missing each way and duplicates
+  ---
+  duration_ms: 2.813247
+  type: 'test'
+  ...
+# Subtest: csv parser keeps quoted commas
+ok 150 - csv parser keeps quoted commas
+  ---
+  duration_ms: 0.14142
+  type: 'test'
+  ...
+# Subtest: 2_fetch: social-only orgs are needs_person, never no_site
+    # Subtest: website blank + social_url set -> needs_person, page recorded
+    ok 1 - website blank + social_url set -> needs_person, page recorded
+      ---
+      duration_ms: 48.045599
+      type: 'test'
+      ...
+    # Subtest: website blank + no social_url -> still no_site
+    ok 2 - website blank + no social_url -> still no_site
+      ---
+      duration_ms: 37.957471
+      type: 'test'
+      ...
+    # Subtest: an org carrying both reads the own website, not the social page (no_site is never produced)
+    ok 3 - an org carrying both reads the own website, not the social page (no_site is never produced)
+      ---
+      duration_ms: 4047.254094
+      type: 'test'
+      ...
+    1..3
+ok 151 - 2_fetch: social-only orgs are needs_person, never no_site
+  ---
+  duration_ms: 4134.241504
+  type: 'suite'
+  ...
+# Subtest: hostClass
+    # Subtest: https://www.facebook.com/x -> social
+    ok 1 - https://www.facebook.com/x -> social
+      ---
+      duration_ms: 1.484307
+      type: 'test'
+      ...
+    # Subtest: https://m.facebook.com/x -> social
+    ok 2 - https://m.facebook.com/x -> social
+      ---
+      duration_ms: 0.413167
+      type: 'test'
+      ...
+    # Subtest: https://instagram.com/x -> social
+    ok 3 - https://instagram.com/x -> social
+      ---
+      duration_ms: 0.140288
+      type: 'test'
+      ...
+    # Subtest: https://www.yellowpages.com/acme -> directory
+    ok 4 - https://www.yellowpages.com/acme -> directory
+      ---
+      duration_ms: 1.003724
+      type: 'test'
+      ...
+    # Subtest: https://www.yelp.com/biz/a -> directory
+    ok 5 - https://www.yelp.com/biz/a -> directory
+      ---
+      duration_ms: 0.632409
+      type: 'test'
+      ...
+    # Subtest: https://www.bbb.org/x -> directory
+    ok 6 - https://www.bbb.org/x -> directory
+      ---
+      duration_ms: 0.166867
+      type: 'test'
+      ...
+    # Subtest: https://www.chamberofcommerce.com/x -> directory
+    ok 7 - https://www.chamberofcommerce.com/x -> directory
+      ---
+      duration_ms: 0.132927
+      type: 'test'
+      ...
+    # Subtest: https://linktr.ee/acme -> org_generic
+    ok 8 - https://linktr.ee/acme -> org_generic
+      ---
+      duration_ms: 0.506654
+      type: 'test'
+      ...
+    # Subtest: https://sites.google.com/view/acme -> org_generic
+    ok 9 - https://sites.google.com/view/acme -> org_generic
+      ---
+      duration_ms: 0.585021
+      type: 'test'
+      ...
+    # Subtest: https://acme.wixsite.com/home -> org_generic
+    ok 10 - https://acme.wixsite.com/home -> org_generic
+      ---
+      duration_ms: 0.411907
+      type: 'test'
+      ...
+    # Subtest: https://bit.ly/abc -> other_generic
+    ok 11 - https://bit.ly/abc -> other_generic
+      ---
+      duration_ms: 0.316733
+      type: 'test'
+      ...
+    # Subtest: https://www.google.com/maps/x -> other_generic
+    ok 12 - https://www.google.com/maps/x -> other_generic
+      ---
+      duration_ms: 0.153208
+      type: 'test'
+      ...
+    # Subtest: https://acme.invalid/ -> own
+    ok 13 - https://acme.invalid/ -> own
+      ---
+      duration_ms: 0.093035
+      type: 'test'
+      ...
+    # Subtest: (blank) -> (none)
+    ok 14 - (blank) -> (none)
+      ---
+      duration_ms: 1.368305
+      type: 'test'
+      ...
+    1..14
+ok 152 - hostClass
+  ---
+  duration_ms: 9.470506
+  type: 'suite'
+  ...
+# Subtest: 2_fetch: no request is made for a directory or an unknown generic host
+    # Subtest: a yellowpages entry is no_site (phone-fallback only), never read as the org's source
+    ok 1 - a yellowpages entry is no_site (phone-fallback only), never read as the org's source
+      ---
+      duration_ms: 46.062831
+      type: 'test'
+      ...
+    # Subtest: a directory entry plus the org's own social page goes to a person
+    ok 2 - a directory entry plus the org's own social page goes to a person
+      ---
+      duration_ms: 42.945623
+      type: 'test'
+      ...
+    # Subtest: an unknown generic host (bit.ly) goes to a person, not a robot
+    ok 3 - an unknown generic host (bit.ly) goes to a person, not a robot
+      ---
+      duration_ms: 42.724105
+      type: 'test'
+      ...
+    # Subtest: a Facebook page still goes to a person
+    ok 4 - a Facebook page still goes to a person
+      ---
+      duration_ms: 42.560625
+      type: 'test'
+      ...
+    1..4
+ok 153 - 2_fetch: no request is made for a directory or an unknown generic host
+  ---
+  duration_ms: 174.634077
+  type: 'suite'
+  ...
+# Subtest: 1_group keeps the website as the master wrote it for generic hosts
+    # Subtest: yellowpages and linktr.ee websites are copied, not blanked, and the org count does not change
+    ok 1 - yellowpages and linktr.ee websites are copied, not blanked, and the org count does not change
+      ---
+      duration_ms: 38.122531
+      type: 'test'
+      ...
+    1..1
+ok 154 - 1_group keeps the website as the master wrote it for generic hosts
+  ---
+  duration_ms: 38.245265
+  type: 'suite'
+  ...
+# Subtest: F-07: stripHtml entities
+    # Subtest: 9am &ndash; 5pm -> 9am – 5pm
+    ok 1 - 9am &ndash; 5pm -> 9am – 5pm
+      ---
+      duration_ms: 1.637784
+      type: 'test'
+      ...
+    # Subtest: 9am &mdash; 5pm -> 9am — 5pm
+    ok 2 - 9am &mdash; 5pm -> 9am — 5pm
+      ---
+      duration_ms: 0.297198
+      type: 'test'
+      ...
+    # Subtest: Wait&hellip; -> Wait…
+    ok 3 - Wait&hellip; -> Wait…
+      ---
+      duration_ms: 0.098205
+      type: 'test'
+      ...
+    # Subtest: don&\#x27;t -> don't
+    ok 4 - don&\#x27;t -> don't
+      ---
+      duration_ms: 0.213313
+      type: 'test'
+      ...
+    # Subtest: don&\#39;t -> don't
+    ok 5 - don&\#39;t -> don't
+      ---
+      duration_ms: 0.096662
+      type: 'test'
+      ...
+    # Subtest: don&apos;t -> don't
+    ok 6 - don&apos;t -> don't
+      ---
+      duration_ms: 0.077929
+      type: 'test'
+      ...
+    # Subtest: A &amp; B -> A & B
+    ok 7 - A &amp; B -> A & B
+      ---
+      duration_ms: 0.078584
+      type: 'test'
+      ...
+    # Subtest: &quot;hi&quot; -> "hi"
+    ok 8 - &quot;hi&quot; -> "hi"
+      ---
+      duration_ms: 0.172743
+      type: 'test'
+      ...
+    # Subtest: a&nbsp;b -> a b
+    ok 9 - a&nbsp;b -> a b
+      ---
+      duration_ms: 0.186729
+      type: 'test'
+      ...
+    # Subtest: &\#8211; -> –
+    ok 10 - &\#8211; -> –
+      ---
+      duration_ms: 0.293386
+      type: 'test'
+      ...
+    # Subtest: &\#x2013; -> –
+    ok 11 - &\#x2013; -> –
+      ---
+      duration_ms: 0.092223
+      type: 'test'
+      ...
+    # Subtest: &amp;lt; -> &lt;
+    ok 12 - &amp;lt; -> &lt;
+      ---
+      duration_ms: 0.062247
+      type: 'test'
+      ...
+    # Subtest: &unknownthing; -> &unknownthing;
+    ok 13 - &unknownthing; -> &unknownthing;
+      ---
+      duration_ms: 0.048277
+      type: 'test'
+      ...
+    # Subtest: &\#0; -> &\#0;
+    ok 14 - &\#0; -> &\#0;
+      ---
+      duration_ms: 0.050099
+      type: 'test'
+      ...
+    # Subtest: &\#99999999; -> &\#99999999;
+    ok 15 - &\#99999999; -> &\#99999999;
+      ---
+      duration_ms: 0.041721
+      type: 'test'
+      ...
+    # Subtest: tags and scripts are still removed
+    ok 16 - tags and scripts are still removed
+      ---
+      duration_ms: 0.08357
+      type: 'test'
+      ...
+    1..16
+ok 155 - F-07: stripHtml entities
+  ---
+  duration_ms: 6.036312
+  type: 'suite'
+  ...
+# Subtest: F-07: end to end through the trust gate
+    # Subtest: a quote with an en dash and an apostrophe verifies against a page that used entities
+    ok 1 - a quote with an en dash and an apostrophe verifies against a page that used entities
+      ---
+      duration_ms: 56.103226
+      type: 'test'
+      ...
+    1..1
+ok 156 - F-07: end to end through the trust gate
+  ---
+  duration_ms: 56.242783
+  type: 'suite'
+  ...
+# Subtest: a tenant cannot read, list or export another tenant's data
+ok 157 - a tenant cannot read, list or export another tenant's data
+  ---
+  duration_ms: 1.5451
+  type: 'test'
+  ...
+# Subtest: path tricks cannot escape the tenant prefix
+ok 158 - path tricks cannot escape the tenant prefix
+  ---
+  duration_ms: 0.435747
+  type: 'test'
+  ...
+# Subtest: no verified tenant, or a malformed one, opens nothing
+ok 159 - no verified tenant, or a malformed one, opens nothing
+  ---
+  duration_ms: 0.202468
+  type: 'test'
+  ...
+# Subtest: roles: viewer and read-only agent cannot write; only owner deletes or exports; unknown role refused
+ok 160 - roles: viewer and read-only agent cannot write; only owner deletes or exports; unknown role refused
+  ---
+  duration_ms: 1.18066
+  type: 'test'
+  ...
+# Subtest: every access is audited with tenant, actor, role and action; values are never logged
+ok 161 - every access is audited with tenant, actor, role and action; values are never logged
+  ---
+  duration_ms: 0.350378
+  type: 'test'
+  ...
+# Subtest: F-20: 40 sampled from 300 same-length ids is not just the first 40 rows
+ok 162 - F-20: 40 sampled from 300 same-length ids is not just the first 40 rows
+  ---
+  duration_ms: 49.48563
+  type: 'test'
+  ...
+# Subtest: F-20: the sample is reproducible
+ok 163 - F-20: the sample is reproducible
+  ---
+  duration_ms: 81.489854
+  type: 'test'
+  ...
+# Subtest: registry has 42 tools, numbered 1..42, 11 Broome-only
+ok 164 - registry has 42 tools, numbered 1..42, 11 Broome-only
+  ---
+  duration_ms: 1.718474
+  type: 'test'
+  ...
+# Subtest: compare matches by page path, then by name
+ok 165 - compare matches by page path, then by name
+  ---
+  duration_ms: 2.110883
+  type: 'test'
+  ...
+# Subtest: the plain trade word reaches the word listings use
+ok 166 - the plain trade word reaches the word listings use
+  ---
+  duration_ms: 7.738936
+  type: 'test'
+  ...
+# Subtest: GUARD: electric bill and shutoff wording is a utility need and never expands to electricians
+ok 167 - GUARD: electric bill and shutoff wording is a utility need and never expands to electricians
+  ---
+  duration_ms: 2.791589
+  type: 'test'
+  ...
+# Subtest: an electrician request still works when an unrelated utility word appears elsewhere
+ok 168 - an electrician request still works when an unrelated utility word appears elsewhere
+  ---
+  duration_ms: 0.290219
+  type: 'test'
+  ...
+# Subtest: mixed sentences expand each trade once, in table order, without duplicates
+ok 169 - mixed sentences expand each trade once, in table order, without duplicates
+  ---
+  duration_ms: 1.00032
+  type: 'test'
+  ...
+# Subtest: no match, empty or odd input is harmless
+ok 170 - no match, empty or odd input is harmless
+  ---
+  duration_ms: 0.981793
+  type: 'test'
+  ...
+# Subtest: whole words only: "plumbering" or "carpentry school application" do not fire the wrong row
+ok 171 - whole words only: "plumbering" or "carpentry school application" do not fire the wrong row
+  ---
+  duration_ms: 0.503793
+  type: 'test'
+  ...
+# Subtest: table hygiene: every row has words to say and words to search, all lowercase, no crisis or emergency words
+ok 172 - table hygiene: every row has words to say and words to search, all lowercase, no crisis or emergency words
+  ---
+  duration_ms: 0.611023
+  type: 'test'
+  ...
+# Subtest: fallback stems: agent nouns outside the table become their -ing form, kept apart from table terms
+ok 173 - fallback stems: agent nouns outside the table become their -ing form, kept apart from table terms
+  ---
+  duration_ms: 1.279707
+  type: 'test'
+  ...
+# Subtest: held-out phrasings: covered ones expand; known gaps are named, not hidden
+ok 174 - held-out phrasings: covered ones expand; known gaps are named, not hidden
+  ---
+  duration_ms: 3.968652
+  type: 'test'
+  ...
+# Subtest: 4_verify: services
+    # Subtest: confirms a service whose quote is on the cited page (case, spacing and smart quotes ignored)
+    ok 1 - confirms a service whose quote is on the cited page (case, spacing and smart quotes ignored)
+      ---
+      duration_ms: 57.179223
+      type: 'test'
+      ...
+    # Subtest: a bad quote drops that ONE item; the good one still files
+    ok 2 - a bad quote drops that ONE item; the good one still files
+      ---
+      duration_ms: 48.619094
+      type: 'test'
+      ...
+    # Subtest: quote too short and quote too long are rejected
+    ok 3 - quote too short and quote too long are rejected
+      ---
+      duration_ms: 58.104446
+      type: 'test'
+      ...
+    # Subtest: a quote citing a page that was never fetched is rejected
+    ok 4 - a quote citing a page that was never fetched is rejected
+      ---
+      duration_ms: 51.817476
+      type: 'test'
+      ...
+    # Subtest: a tag outside the taxonomy is rejected
+    ok 5 - a tag outside the taxonomy is rejected
+      ---
+      duration_ms: 51.234442
+      type: 'test'
+      ...
+    # Subtest: a trailing slash on the cited url still matches the fetched page
+    ok 6 - a trailing slash on the cited url still matches the fetched page
+      ---
+      duration_ms: 50.068272
+      type: 'test'
+      ...
+    1..6
+ok 175 - 4_verify: services
+  ---
+  duration_ms: 318.446629
+  type: 'suite'
+  ...
+# Subtest: 4_verify: situations
+    # Subtest: an asked situation with a good quote and listing ids becomes a MATCHED row
+    ok 1 - an asked situation with a good quote and listing ids becomes a MATCHED row
+      ---
+      duration_ms: 47.227103
+      type: 'test'
+      ...
+    # Subtest: a situation the org was not asked about is rejected
+    ok 2 - a situation the org was not asked about is rejected
+      ---
+      duration_ms: 48.749377
+      type: 'test'
+      ...
+    # Subtest: no_evidence is never recorded as a match
+    ok 3 - no_evidence is never recorded as a match
+      ---
+      duration_ms: 53.07276
+      type: 'test'
+      ...
+    # Subtest: v2.2.5p patch: a yes for an org with listing ids [] is rejected as "blank listing IDs", never a blank MATCHED row
+    ok 4 - v2.2.5p patch: a yes for an org with listing ids [] is rejected as "blank listing IDs", never a blank MATCHED row
+      ---
+      duration_ms: 59.341512
+      type: 'test'
+      ...
+    # Subtest: v2.2.5p patch: a yes for an org with listing ids [""] is rejected as "blank listing IDs", never a blank MATCHED row
+    ok 5 - v2.2.5p patch: a yes for an org with listing ids [""] is rejected as "blank listing IDs", never a blank MATCHED row
+      ---
+      duration_ms: 60.825391
+      type: 'test'
+      ...
+    # Subtest: v2.2.5p patch: a yes for an org with listing ids ["  "] is rejected as "blank listing IDs", never a blank MATCHED row
+    ok 6 - v2.2.5p patch: a yes for an org with listing ids ["  "] is rejected as "blank listing IDs", never a blank MATCHED row
+      ---
+      duration_ms: 44.59627
+      type: 'test'
+      ...
+    1..6
+ok 176 - 4_verify: situations
+  ---
+  duration_ms: 314.31385
+  type: 'suite'
+  ...
+# Subtest: 4_verify: holds name exactly one of the four reasons
+    # Subtest: needs_person (social page only) is held as Source not read
+    ok 1 - needs_person (social page only) is held as Source not read
+      ---
+      duration_ms: 55.204701
+      type: 'test'
+      ...
+    # Subtest: no_site is held as Source not read
+    ok 2 - no_site is held as Source not read
+      ---
+      duration_ms: 52.101571
+      type: 'test'
+      ...
+    # Subtest: pages fetched but no response yet is held as Source not read
+    ok 3 - pages fetched but no response yet is held as Source not read
+      ---
+      duration_ms: 49.93323
+      type: 'test'
+      ...
+    # Subtest: read, nothing confirmable is Unsupported description, and says it is NOT proof they lack services
+    ok 4 - read, nothing confirmable is Unsupported description, and says it is NOT proof they lack services
+      ---
+      duration_ms: 50.047067
+      type: 'test'
+      ...
+    # Subtest: an invalid-JSON reply is rejected and held, and the run carries on to the next org
+    ok 5 - an invalid-JSON reply is rejected and held, and the run carries on to the next org
+      ---
+      duration_ms: 50.464342
+      type: 'test'
+      ...
+    # Subtest: a reply wrapped in a code fence or chatter still parses
+    ok 6 - a reply wrapped in a code fence or chatter still parses
+      ---
+      duration_ms: 108.713582
+      type: 'test'
+      ...
+    1..6
+ok 177 - 4_verify: holds name exactly one of the four reasons
+  ---
+  duration_ms: 366.843098
+  type: 'suite'
+  ...
+# Subtest: 4_verify: details
+    # Subtest: phone: the value must be one of the quote's own numbers
+    ok 1 - phone: the value must be one of the quote's own numbers
+      ---
+      duration_ms: 121.904618
+      type: 'test'
+      ...
+    # Subtest: "unknown", "n/a", "none" and "call" values are skipped, not stored
+    ok 2 - "unknown", "n/a", "none" and "call" values are skipped, not stored
+      ---
+      duration_ms: 204.927844
+      type: 'test'
+      ...
+    # Subtest: a PO box is not a street address
+    ok 3 - a PO box is not a street address
+      ---
+      duration_ms: 56.303715
+      type: 'test'
+      ...
+    # Subtest: fax guard: a fax number quoted as "Fax: <number>" is not the phone
+    ok 4 - fax guard: a fax number quoted as "Fax: <number>" is not the phone
+      ---
+      duration_ms: 55.716755
+      type: 'test'
+      ...
+    # Subtest: F-02: a fax number is rejected even when the value is formatted differently from the quote
+    ok 5 - F-02: a fax number is rejected even when the value is formatted differently from the quote
+      ---
+      duration_ms: 52.963013
+      type: 'test'
+      ...
+    1..5
+ok 178 - 4_verify: details
+  ---
+  duration_ms: 492.20742
+  type: 'suite'
+  ...
+# Subtest: 4_verify: own-source conflicts
+    # Subtest: flags a conflict only when BOTH values are on the org's own pages
+    ok 1 - flags a conflict only when BOTH values are on the org's own pages
+      ---
+      duration_ms: 61.341394
+      type: 'test'
+      ...
+    # Subtest: no flag when one of the values is not actually on its page
+    ok 2 - no flag when one of the values is not actually on its page
+      ---
+      duration_ms: 58.554631
+      type: 'test'
+      ...
+    1..2
+ok 179 - 4_verify: own-source conflicts
+  ---
+  duration_ms: 120.074891
+  type: 'suite'
+  ...
+# Subtest: 4_verify: robustness
+    # Subtest: F-03: a reply that parses to null must not abort the whole run
+    ok 1 - F-03: a reply that parses to null must not abort the whole run
+      ---
+      duration_ms: 47.521017
+      type: 'test'
+      ...
+    # Subtest: F-03: a reply whose fields are the wrong type must not abort the whole run
+    ok 2 - F-03: a reply whose fields are the wrong type must not abort the whole run
+      ---
+      duration_ms: 51.849244
+      type: 'test'
+      ...
+    # Subtest: every output file is written on a normal run
+    ok 3 - every output file is written on a normal run
+      ---
+      duration_ms: 54.360324
+      type: 'test'
+      ...
+    1..3
+ok 180 - 4_verify: robustness
+  ---
+  duration_ms: 154.04522
+  type: 'suite'
+  ...
+# Subtest: R-4: version label v2.2.5p
+    # Subtest: 2_fetch user agent is exactly the ruled string
+    ok 1 - 2_fetch user agent is exactly the ruled string
+      ---
+      duration_ms: 2.082095
+      type: 'test'
+      ...
+    # Subtest: 9_ledger stamps basis "pipeline v2.2.5p"
+    ok 2 - 9_ledger stamps basis "pipeline v2.2.5p"
+      ---
+      duration_ms: 37.136523
+      type: 'test'
+      ...
+    # Subtest: no superseded version (v2.2.6) is cited in any script
+    ok 3 - no superseded version (v2.2.6) is cited in any script
+      ---
+      duration_ms: 2.780174
+      type: 'test'
+      ...
+    1..3
+ok 181 - R-4: version label v2.2.5p
+  ---
+  duration_ms: 42.819878
+  type: 'suite'
+  ...
+# Subtest: a finding fans out to every listing id of the owning org, with the ids unchanged
+ok 182 - a finding fans out to every listing id of the owning org, with the ids unchanged
+  ---
+  duration_ms: 2.175957
+  type: 'test'
+  ...
+# Subtest: closure wording goes to a person and proposes NO hold
+ok 183 - closure wording goes to a person and proposes NO hold
+  ---
+  duration_ms: 0.407206
+  type: 'test'
+  ...
+# Subtest: site_down: first failure waits; 2+ runs proposes only "Source not read"
+ok 184 - site_down: first failure waits; 2+ runs proposes only "Source not read"
+  ---
+  duration_ms: 0.252796
+  type: 'test'
+  ...
+# Subtest: only one of the four hold reasons can ever be proposed
+ok 185 - only one of the four hold reasons can ever be proposed
+  ---
+  duration_ms: 0.237195
+  type: 'test'
+  ...
+# Subtest: a domain move never proposes a source-link change; it is a person review
+ok 186 - a domain move never proposes a source-link change; it is a person review
+  ---
+  duration_ms: 0.267801
+  type: 'test'
+  ...
+# Subtest: repeats of the same site+kind collapse to the worst severity (one flag, one place)
+ok 187 - repeats of the same site+kind collapse to the worst severity (one flag, one place)
+  ---
+  duration_ms: 0.210004
+  type: 'test'
+  ...
+# Subtest: an org's own Facebook page matches (social-only orgs are watched too)
+ok 188 - an org's own Facebook page matches (social-only orgs are watched too)
+  ---
+  duration_ms: 0.141891
+  type: 'test'
+  ...
+# Subtest: two orgs on one site both get the row, marked shared
+ok 189 - two orgs on one site both get the row, marked shared
+  ---
+  duration_ms: 0.130035
+  type: 'test'
+  ...
+# Subtest: a site no org owns lands in unmatched, not in the review rows
+ok 190 - a site no org owns lands in unmatched, not in the review rows
+  ---
+  duration_ms: 0.315273
+  type: 'test'
+  ...
+# Subtest: D1-style column names are accepted
+ok 191 - D1-style column names are accepted
+  ---
+  duration_ms: 0.309893
+  type: 'test'
+  ...
+# Subtest: --min-severity drops lower findings
+ok 192 - --min-severity drops lower findings
+  ---
+  duration_ms: 0.179796
+  type: 'test'
+  ...
+# Subtest: a row with no listing id is refused by the fence, never written
+ok 193 - a row with no listing id is refused by the fence, never written
+  ---
+  duration_ms: 0.443115
+  type: 'test'
+  ...
+# Subtest: CLI: writes under out/, never overwrites an input, and is quiet when there is nothing
+ok 194 - CLI: writes under out/, never overwrites an input, and is quiet when there is nothing
+  ---
+  duration_ms: 159.093793
+  type: 'test'
+  ...
+1..194
+# tests 418
+# suites 58
+# pass 401
+# fail 0
+# cancelled 0
+# skipped 1
+# todo 16
+# duration_ms 94680.912926

@@ -1,0 +1,242 @@
+[
+ {
+  "n": 1,
+  "head": "claude/2026-12-06-repo-foundation",
+  "base": "main",
+  "title": "Foundation: pipeline v2.2.5p-Dec6, CLAUDE.md, docs (no behaviour change)"
+ },
+ {
+  "n": 2,
+  "head": "claude/2026-12-06-verify-gate-tests",
+  "base": "claude/2026-12-06-repo-foundation",
+  "title": "P0 tests: 4_verify trust gate and 3_extract retry (F-02/F-03/F-04 as TODO)"
+ },
+ {
+  "n": 3,
+  "head": "claude/2026-12-06-group-rules-tests",
+  "base": "claude/2026-12-06-verify-gate-tests",
+  "title": "P0 tests: 1_group merge rules (F-01 as TODO)"
+ },
+ {
+  "n": 4,
+  "head": "claude/2026-12-06-preflight",
+  "base": "claude/2026-12-06-group-rules-tests",
+  "title": "Preflight: masters manifest + 36,316 -> 33,838 check (item 3)"
+ },
+ {
+  "n": 5,
+  "head": "claude/2026-12-06-fence-guard",
+  "base": "claude/2026-12-06-preflight",
+  "title": "Fence guard: no protected fields, no overwrites, derived website = master copy ("
+ },
+ {
+  "n": 6,
+  "head": "claude/2026-12-06-verify-fixes",
+  "base": "claude/2026-12-06-fence-guard",
+  "title": "Fix F-03, F-02, F-04 (4_verify shape checks, fax guard, retry of bad replies)"
+ },
+ {
+  "n": 7,
+  "head": "claude/2026-12-06-social-url",
+  "base": "claude/2026-12-06-verify-fixes",
+  "title": "F-01 / R-1: social_url so social-only orgs are needs_person"
+ },
+ {
+  "n": 8,
+  "head": "claude/2026-12-06-lettered-ids",
+  "base": "claude/2026-12-06-social-url",
+  "title": "F-23: 8_queue reads lettered master ids"
+ },
+ {
+  "n": 9,
+  "head": "claude/2026-12-06-ny-dates",
+  "base": "claude/2026-12-06-lettered-ids",
+  "title": "R-2: verified_on in America/New_York"
+ },
+ {
+  "n": 10,
+  "head": "claude/2026-12-06-version-label",
+  "base": "claude/2026-12-06-ny-dates",
+  "title": "R-4: label v2.2.5p (user agent, ledger basis, stale cite)"
+ },
+ {
+  "n": 11,
+  "head": "claude/2026-12-06-enrich-candidates",
+  "base": "claude/2026-12-06-version-label",
+  "title": "R-3: restore outside-candidates trigger (propose, desk grades)"
+ },
+ {
+  "n": 12,
+  "head": "claude/2026-12-06-desk-columns",
+  "base": "claude/2026-12-06-enrich-candidates",
+  "title": "R-7: 8_queue reads desk_listings and desk_evidence"
+ },
+ {
+  "n": 13,
+  "head": "claude/2026-12-06-bundle-fence",
+  "base": "claude/2026-12-06-desk-columns",
+  "title": "Bundle fence tests: pattern-based protected inventory (item 2c)"
+ },
+ {
+  "n": 14,
+  "head": "claude/2026-12-07-fence-enforce",
+  "base": "claude/2026-12-06-bundle-fence",
+  "title": "Enforce 1_group fence; classify sources by control (Dec 7 rulings)"
+ },
+ {
+  "n": 15,
+  "head": "claude/2026-12-07-fresh-checkout",
+  "base": "claude/2026-12-07-fence-enforce",
+  "title": "F-08: no crash on a fresh checkout; atomic JSON writes"
+ },
+ {
+  "n": 16,
+  "head": "claude/2026-12-07-entities",
+  "base": "claude/2026-12-07-fresh-checkout",
+  "title": "F-07: stripHtml decodes real-page entities"
+ },
+ {
+  "n": 17,
+  "head": "claude/2026-12-07-edge-crashes",
+  "base": "claude/2026-12-07-entities",
+  "title": "F-19: edge-case crashes (empty CSV, zero rows, missing terms, flag-eaten files)"
+ },
+ {
+  "n": 18,
+  "head": "claude/2026-12-07-query-bridge",
+  "base": "claude/2026-12-07-edge-crashes",
+  "title": "F-12: query_bridge word matching (ships live: desk grades)"
+ },
+ {
+  "n": 19,
+  "head": "claude/2026-12-07-ledger-states",
+  "base": "claude/2026-12-07-query-bridge",
+  "title": "F-18: 9_ledger reconcile knows every state; --out fixed"
+ },
+ {
+  "n": 20,
+  "head": "claude/2026-12-07-intake-fixes",
+  "base": "claude/2026-12-07-ledger-states",
+  "title": "Fix 0_intake (broken by fence import) + F-09, F-10, F-22"
+ },
+ {
+  "n": 21,
+  "head": "claude/2026-12-07-id-prefixes",
+  "base": "claude/2026-12-07-intake-fixes",
+  "title": "F-21: one id-prefix table; unknown prefixes reported (finds GF- ids, Q-19)"
+ },
+ {
+  "n": 22,
+  "head": "claude/2026-12-07-tier-sample",
+  "base": "claude/2026-12-07-id-prefixes",
+  "title": "F-20: 1b_tier sample is spread and reproducible"
+ },
+ {
+  "n": 23,
+  "head": "claude/2026-12-07-run-summary",
+  "base": "claude/2026-12-07-tier-sample",
+  "title": "F-16: 2_fetch run summary and pdftotext warning"
+ },
+ {
+  "n": 24,
+  "head": "claude/2026-12-07-politeness",
+  "base": "claude/2026-12-07-run-summary",
+  "title": "F-11: robots.txt first, path rules, Crawl-delay (localhost-tested, desk grades)"
+ },
+ {
+  "n": 25,
+  "head": "claude/2026-12-07-feature-check",
+  "base": "claude/2026-12-07-politeness",
+  "title": "Pre-deploy feature check tool and website merge runbook"
+ },
+ {
+  "n": 27,
+  "head": "claude/2026-12-07-checker-marker",
+  "base": "claude/2026-12-07-feature-check",
+  "title": "Feature check: accept the renamed situations door marker"
+ },
+ {
+  "n": 28,
+  "head": "claude/2026-12-08-checker-three-faults",
+  "base": "claude/2026-12-07-checker-marker",
+  "title": "Feature check: three false results (EV capitals, ./ links, variable-key writers)"
+ },
+ {
+  "n": 29,
+  "head": "claude/2026-12-09-site-data-checks",
+  "base": "claude/2026-12-08-checker-three-faults",
+  "title": "Site-data checks: Patch v1.1 check, misspelling harness, tools registry, card ma"
+ },
+ {
+  "n": 30,
+  "head": "claude/2026-12-09-masters-count",
+  "base": "claude/2026-12-08-checker-three-faults",
+  "title": "Masters record 37,668; manifest and preflight rebuilt (two labelled org figures)"
+ },
+ {
+  "n": 31,
+  "head": "claude/2026-12-09-predeploy-check",
+  "base": "claude/2026-12-09-site-data-checks",
+  "title": "Pre-deploy check"
+ },
+ {
+  "n": 32,
+  "head": "claude/2026-12-09-watcher-review",
+  "base": "claude/2026-12-09-predeploy-check",
+  "title": "Watcher findings-to-review tool (fixtures only; no live D1 yet)"
+ },
+ {
+  "n": 33,
+  "head": "claude/2026-12-09-search-eval",
+  "base": "claude/2026-12-09-predeploy-check",
+  "title": "Search evaluator v1: listing-level, held-out, multi-intent; combined-search draft"
+ },
+ {
+  "n": 36,
+  "head": "claude/2026-12-09-search-eval-journeys",
+  "base": "claude/2026-12-09-search-eval",
+  "title": "Search evaluator v2: journeys, eligibility, related, exclusions, fallback"
+ },
+ {
+  "n": 34,
+  "head": "claude/2026-12-09-recovery-docs",
+  "base": "claude/2026-12-09-predeploy-check",
+  "title": "Owner's manual v2, merge sequence, stack checker, dependency file for Deeds"
+ },
+ {
+  "n": 35,
+  "head": "claude/2026-12-09-crisis-gate",
+  "base": "claude/2026-12-09-predeploy-check",
+  "title": "Crisis gate findings and tests (misses on deployed gate; fix proposal NOT applied)"
+ },
+ {
+  "n": 37,
+  "head": "claude/2026-12-09-crisis-safety-patch",
+  "base": "main",
+  "title": "Crisis safety patch (independent track, based on main)"
+ },
+ {
+  "n": 26,
+  "head": "claude/2026-12-07-readme-corrections",
+  "base": "main",
+  "title": "README: remove claims about files that are not in the repo"
+ },
+ {
+  "n": 38,
+  "head": "claude/2026-12-09-trade-vocabulary",
+  "base": "main",
+  "title": "Trade vocabulary: plain trade words to listing words (independent of crisis patch)"
+ },
+ {
+  "n": 39,
+  "head": "claude/2026-12-09-security-package",
+  "base": "main",
+  "title": "Security package: secret/PII/master-CSV scanner and controls inventory"
+ },
+ {
+  "n": 40,
+  "head": "claude/2026-12-09-ci-job",
+  "base": "claude/2026-12-09-security-package",
+  "title": "CI job: tests plus security scanner (zero dependencies)"
+ }
+]
