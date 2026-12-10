@@ -1,3 +1,5 @@
+> **Dec 9 evening: read `docs/OTIS_WORK_ORDER.md` first.** It lists the three resident-facing changes (#37, #38, #18), exact files, commands and acceptance tests. This page is the setup.
+
 # Otis: start here (one page; read this, skip the rest of Vinny's session)
 Dec 9 2026. We are moving from development to **website integration**. Nothing below deploys. Dan decides production; Deeds merges.
 
