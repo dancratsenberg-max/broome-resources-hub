@@ -248,9 +248,42 @@ export function dueNow(ms) {
   const [h, m] = time.split(':').map(Number);
   return { edition: m < 15 ? EDITIONS.find(e => e.hour === h) || null : null, h, m };
 }
+// ---- Catch-up (Vinny, Dec 9; proposed, tested in test/catchup.mjs) ----
+// The exact-window rule above builds an edition only if a timer tick lands in the first 15 minutes of 6, 12 or 17.
+// Cloudflare cron triggers have no retry, so one missed tick used to mean a missing edition until the next one.
+// Dan, Dec 9: functionality matters more than exact times. So: when the stored edition is OLDER than the latest scheduled
+// edition, build that one now (late), at most one attempt per county per 30 minutes, and keep the last good edition if
+// every source fails (runEdition already does that). Nothing here changes what an edition contains.
+export function latestDue(ms) {
+  const { date, time } = nyParts(ms);
+  const h = Number(time.split(':')[0]);
+  const e = [...EDITIONS].reverse().find(x => x.hour <= h);
+  if (e) return { edition: e, key: date + ' ' + String(e.hour).padStart(2, '0') + ':00' };
+  const last = EDITIONS[EDITIONS.length - 1];
+  return { edition: last, key: nyParts(ms - 24 * 3600e3).date + ' ' + String(last.hour).padStart(2, '0') + ':00' };
+}
+export const CATCHUP_RETRY_MS = 30 * 60e3;
+export async function catchUp(env, ms = Date.now()) {
+  const { edition, key } = latestDue(ms);
+  const done = [];
+  for (const c of Object.keys(PULSE_NAMES)) {
+    const row = await env.DB.prepare(`SELECT value FROM pulse_state WHERE key = ?`).bind('edition:' + c).first();
+    let have = ''; try { have = row ? (JSON.parse(row.value).made_at_local || '') : ''; } catch { have = ''; }
+    if (have >= key) continue; // today's edition (or a later one) is already up
+    const t = await env.DB.prepare(`SELECT at FROM pulse_state WHERE key = ?`).bind('attempt:' + c).first();
+    if (t && ms - Date.parse(t.at) < CATCHUP_RETRY_MS) continue; // tried a moment ago
+    await env.DB.prepare(`INSERT INTO pulse_state (key, value, at) VALUES (?,?,?) ON CONFLICT(key) DO UPDATE SET value = excluded.value, at = excluded.at`)
+      .bind('attempt:' + c, key, new Date(ms).toISOString()).run();
+    const r = await runEdition(env, edition, c, ms);
+    done.push({ county: c, late: true, edition: edition.id, ...r.made[0] });
+  }
+  return done.length ? { catch_up: done } : null;
+}
 export async function pulseTick(env, ms = Date.now()) {
   const { edition } = dueNow(ms);
   if (edition) return runEdition(env, edition, null, ms);
+  const late = await catchUp(env, ms);
+  if (late) return late;
   const w = [];
   for (const c of Object.keys(PULSE_NAMES)) w.push(await pullWeather(env, c));
   return { weather: w };
