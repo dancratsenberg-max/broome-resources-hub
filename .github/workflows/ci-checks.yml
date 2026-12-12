@@ -1,0 +1,54 @@
+name: CI checks
+
+# Free checks only: no deploy, no paid services, read-only token.
+# Native secret scanning is not available free for this private
+# personal repository, so the secret-scan job below scans tracked
+# files for common credential patterns instead.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Python and data checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python sources
+        run: python -m compileall -q watcher
+      - name: Validate sites.csv parses
+        run: |
+          python - <<'PY'
+          import csv, pathlib
+          rows = list(csv.reader(pathlib.Path("watcher/sites.csv").open(newline="", encoding="utf-8")))
+          assert rows, "watcher/sites.csv is empty"
+          print(f"sites.csv: {len(rows)} rows")
+          PY
+
+  secret-scan:
+    name: Secret scan (tracked files)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan tracked files for credential patterns
+        run: |
+          pattern='ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----|xox[baprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{30,}'
+          if git grep -l -E "$pattern" -- . ':(exclude).github/workflows/ci-checks.yml'; then
+            echo "::error::Possible credential found in the file(s) listed above. Rotate it and remove it from the repository."
+            exit 1
+          fi
+          echo "No common credential patterns found in tracked files."
