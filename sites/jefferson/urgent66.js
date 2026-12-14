@@ -1,0 +1,88 @@
+(function () {
+  'use strict';
+
+  const home = '/#crisis-help';
+  // kind(): what to show help for. classify(): only the kinds where search hides ordinary results.
+  function kind(value) {
+    const t = String(value || '').toLowerCase().replace(/[’]/g, "'")
+      .normalize('NFD').replace(/[̀-ͯ]/g, '')
+      .replace(/[^a-z0-9']/g, ' ').replace(/\s+/g, ' ').trim();
+    const e = t.replace(/\boverdose (?:prevention|training|awareness|kits?)\b/g, ' ');
+    if (/\b(chest pain|can't breathe|cannot breathe|can not breathe|difficulty breathing|not breathing|unconscious|choking|severe bleeding|severe injury|overdos(?:e|ed|ing)|active shooter|(?:my )?(?:house|home|apartment) (?:is )?on fire|fire in my (?:house|home|apartment)|being attacked|someone is attacking me|immediate danger|no puedo respirar|no respira|dolor de pecho|sobredosis)\b/.test(e) || /^(?:(?:call|text|dial) )?911$/.test(t)) return 'emergency';
+    if (/\b(suicid(?:e|al)|kill myself|end my life|self harm|hurt myself|want to die|crisis help|mental health crisis|don'?t want to (?:be alive|live)|do not want to (?:be alive|live)|need help right now|end it all|(?:don'?t|do not) want to be here anymore|no reason to live|better off dead|take all (?:of )?my pills|cutting myself|killing myself|hurting myself|suicidio|suicidarme|suicidarse|quiero morir(?:me)?|me quiero morir|me quiero matar|quiero matarme|no quiero vivir|quitarme la vida|hacerme dano|wish i (?:was|were) (?:dead|never born)|better off without me|no point (?:in|to) (?:living|life)|(?:ready|going|about) to end it(?! with| my| the| a)|end(?:ing)? it tonight|(?:don'?t|do not) want to wake up|nobody would miss me|want to disappear forever|(?:can'?t|cannot|can not) go on$|(?:painless|easy|quick|best) ways? to (?:die|kill myself)|ways to die|how many pills (?:would|does it|to take)|(?:took|taken|swallowed) (?:too many|a bunch of|all (?:of )?my) pills|wants? to (?:kill|hurt) (?:himself|herself|themselves)(?! (?:less|more|at |in |on ))|going to (?:kill|hurt) (?:himself|herself|themselves)|quiero acabar con mi vida|me voy a matar)\b/.test(t) || /^(?:(?:call|text|dial|text home to) )?(?:988|741741)$/.test(t)) return 'crisis';
+    if (/\b(domestic violence|domestic abuse|unsafe relationship|being abused|abusive (?:partner|husband|wife|boyfriend|girlfriend|relationship)|stalking|being stalked|sexual assault|raped|rape crisis|(?:hits|beats|chokes|hitting|beating|choking) me|violencia domestica|violencia en (?:el hogar|la casa)|abuso sexual|agresion sexual|me violaron|me (?:pega|golpea|esta pegando|esta golpeando)|(?:he|she|they|my (?:husband|wife|partner|boyfriend|girlfriend|ex|dad|mom|father|mother|stepdad|stepmom|parents?|uncle|brother|sister)|[a-z]+'s (?:boyfriend|girlfriend)) (?:\w+ )?(?:hit|punched|slapped|kicked|pushed|shoved|choked|strangled|grabbed|burned|hurts?) me|(?:threw|throws|throwing) things at me|(?:threatened|threatens|going|gonna|said (?:he|she|they)(?:'ll| will)) (?:to )?kill me|(?:will|'ll) kill me|knife to my throat|(?:afraid|scared|terrified) of my (?:husband|wife|partner|boyfriend|girlfriend|ex|dad|mom|father|mother|stepdad|stepfather)|(?:afraid|scared|terrified) to go home$|(?:won'?t|will not|doesn'?t|does not) let me leave|locks? me (?:in|up)|abuser(?! of)|sexually (?:assaulted|abused)|(?:i was|i'?ve been|been) (?:assaulted|molested)(?! by a| by the)|forc(?:e|es|ed|ing) me to have sex|(?:ex|he|she|someone|boyfriend|husband) (?:is |keeps |kept )?following me(?! on)|hurts? my (?:kids|children|baby)|(?:me|nos) (?:amenaza|amenazo) de muerte|tengo miedo de mi (?:esposo|pareja|novio|marido)|(?:controls?|controlling) (?:all )?(?:of )?my (?:money|life|phone|every move)|(?:keeps?|kept) showing up (?:at|outside) (?:my )?(?:work|home|house|school)|(?:i )?(?:couldn'?t|could not) say no(?: to (?:him|her|them))?$|(?:he|she|they|someone|boyfriend|girlfriend|stepdad|stepfather|uncle) (?:\w+ )?touch(?:es|ed|ing) me)\b/.test(t)) return 'safety';
+    if (!/\b(animal|pet|dog|cat) shelters?\b/.test(t) && /\b(no place to sleep|nowhere to sleep|nowhere to go tonight|homeless|freezing outside|warming (?:center|shelter|place|station)s?|code blue|(?:need|find) (?:a )?(?:shelter|place to sleep)|shelters? (?:tonight|near me)|emergency (?:shelter|housing)|sleeping (?:outside|in (?:my )?car)|no tengo donde dormir|sin hogar|necesito (?:un )?refugio|refugio (?:para )?esta noche|albergue)\b/.test(t)) return 'shelter';
+    return '';
+  }
+  function classify(value) {
+    const k = kind(value);
+    return k === 'emergency' || k === 'crisis' ? k : '';
+  }
+  if (typeof module !== 'undefined') module.exports = { classify, kind };
+  if (typeof document === 'undefined') return;
+  window.BRHUrgent = { classify, kind };
+
+  const fields = 'input[type="search"], input[name="q"], #p11-query, #sit-search-input';
+  const messages = {
+    emergency: 'For immediate danger or a medical emergency, use the emergency call option.',
+    crisis: 'If you or someone else needs crisis support, open the call and text options.',
+    safety: 'If you are in immediate danger and it is safe to call, use the emergency call option.',
+    shelter: 'If exposure is life-threatening, use the emergency call option.'
+  };
+  const panels = new WeakMap();
+
+  function numbers() {
+    const row = document.createElement('p');
+    [['tel:911', 'Call 911'], ['tel:988', 'Call or text 988'], ['sms:741741?&body=HOME', 'Text HOME to 741741'], ['tel:211', 'Call 211']].forEach((pair, i) => {
+      const a = document.createElement('a');
+      a.href = pair[0];
+      a.textContent = pair[1];
+      if (i) row.append(' · ');
+      row.append(a);
+    });
+    return row;
+  }
+
+  function update(field) {
+    const found = kind(field.value);
+    let panel = panels.get(field);
+    if (!found && !panel) return;
+    if (!panel) {
+      panel = document.createElement('section');
+      panel.className = 'brh-urgent-search';
+      panel.setAttribute('aria-label', 'Urgent help options');
+      panel.setAttribute('aria-live', 'polite');
+      panel.style.cssText = 'padding:14px;margin:12px 0;border:2px solid currentColor;border-radius:10px';
+      const form = field.form;
+      const anchor = form?.matches('form[action*="search"]') ? form : field;
+      anchor.insertAdjacentElement('afterend', panel);
+      panels.set(field, panel);
+    }
+    if (panel.dataset.kind === found) return;
+    panel.dataset.kind = found;
+    panel.hidden = !found;
+    panel.replaceChildren();
+    if (!found) return;
+    const heading = document.createElement('h2');
+    heading.textContent = 'Urgent help options';
+    const description = document.createElement('p');
+    description.textContent = messages[found];
+    const link = document.createElement('a');
+    link.href = home;
+    link.textContent = 'Open immediate help and crisis contacts';
+    panel.append(heading, description, numbers(), link);
+    if (found === 'safety' || found === 'shelter') {
+      const related = document.createElement('a');
+      related.href = found === 'safety' ? '/cat/safety-and-crisis-help.html' : '/sub/emergency-shelter--shelters-tonight.html';
+      related.textContent = found === 'safety' ? 'Find local safety support' : 'Find local shelter support';
+      const row = document.createElement('p');
+      row.append(related);
+      panel.append(row);
+    }
+  }
+  window.BRHUrgent.update = update;
+  document.addEventListener('input', event => {
+    if (event.target.matches?.(fields)) update(event.target);
+  }, true);
+  document.querySelectorAll(fields).forEach(update);
+})();

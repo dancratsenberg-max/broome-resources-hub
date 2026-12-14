@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" data-root="..">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hub Alerts · Jefferson Resources Hub</title>
+<meta name="description" content="Hub Alerts: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<style>
+main{max-width:720px;margin:0 auto;padding:20px 14px 60px}
+h1{font-size:28px;margin:6px 0 4px}
+.brhg-glass{padding:18px 20px;border-radius:22px;margin:14px 0}
+label.f{display:block;margin:10px 0 4px;font-weight:700}
+.brhg-input{width:100%;box-sizing:border-box}
+.small{font-size:14px;opacity:.9}
+.check{display:flex;gap:10px;align-items:flex-start;margin:14px 0}
+.check input{width:22px;height:22px;flex:none;accent-color:#e7c46a}
+.key{font:700 20px/1.3 ui-monospace,monospace;letter-spacing:.04em;background:rgba(0,0,0,.25);padding:10px 14px;border-radius:14px;word-break:break-all}
+.msg{margin-top:12px;font-weight:600}
+.hide{display:none}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/hub-glass.css">
+<link rel="stylesheet" href="../assets/shell.css">
+
+<style>#strip{display:none!important}</style>
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body class="brhg-backdrop">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-acct-line" role="navigation" aria-label="Account and support">
+  <a class="sh-signin" id="sh-signin" href="../account/index.html"><span aria-hidden="true">👤</span> <span id="sh-signin-t">Sign in</span></a>
+  <a class="sh-support" href="/support.html"><span aria-hidden="true">❤</span> Support the Hub</a>
+ </div>
+ <div class="sh-bar">
+  <a class="sh-brand" href="../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Jefferson Resources Hub</b><small>Local help, all in one place · Jefferson County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="../my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">A Hub account is optional and only needed for Community Groups: <a href="../account/index.html">Sign in</a> (top left of every page). My List stays on this device either way.</p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="../tools/community-tools.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+
+<main>
+<h1 class="brhg-on-backdrop">Post on the Hub board</h1>
+<p class="brhg-on-backdrop">The Hub invited your agency to post its own notices: a surprise food truck, a pantry closing early, a heads-up for next week. Set up takes one minute.</p>
+
+<section class="brhg-glass" id="form">
+  <p id="who" class="small"></p>
+  <label class="f" for="org">Agency name (shown on each post)</label>
+  <input class="brhg-input" id="org" autocomplete="organization">
+  <label class="f" for="contact">Your name or desk (only the Hub sees it)</label>
+  <input class="brhg-input" id="contact" autocomplete="name">
+  <label class="f" for="phone">Cell phone your staff will text posts from (optional)</label>
+  <input class="brhg-input" id="phone" type="tel" autocomplete="tel" placeholder="607-555-0100">
+  <label class="f" for="email">Email your staff will send posts from (optional)</label>
+  <input class="brhg-input" id="email" type="email" autocomplete="email">
+  <label class="check"><input type="checkbox" id="alerts"> <span>Also send Hub Alerts for helpers and agencies to this phone or email. You confirm with YES or a link first, and STOP ends them any time.</span></label>
+  <button class="brhg-pill brhg-pill--gold" id="go">Set us up</button>
+  <div class="msg" id="msg" role="status"></div>
+</section>
+
+<section class="brhg-glass hide" id="done">
+  <h2>You're set up</h2>
+  <p>Your posting key. It is shown once, so save it or keep this page's link in your bookmarks.</p>
+  <p class="key" id="key"></p>
+  <ul id="how"></ul>
+  <p>Every post waits for a quick OK from the Hub before it shows on the board. Posts that name a day ("HEADS UP Thursday 10am-2pm") also go on the events calendar.</p>
+  <p><a class="brhg-pill brhg-pill--gold" id="postlink" href="/alerts/post.html">Open the posting page</a></p>
+</section>
+<p class="brhg-on-backdrop small">Lost this page or the key? Email the Hub desk at the county address on any Hub page.</p>
+</main>
+<script>
+(() => {
+  const API = window.ALERTS_API || 'https://alerts.resourcehubs.org';
+  const $ = s => document.querySelector(s);
+  const code = new URLSearchParams(location.search).get('code') || '';
+  fetch(API + '/api/alerts/agency?code=' + encodeURIComponent(code)).then(r => r.json().then(j => ({ ok: r.ok, j }))).then(({ ok, j }) => {
+    if (!ok) { $('#form').innerHTML = '<p>' + (j.error || 'This link is not working.') + '</p>'; return; }
+    $('#who').textContent = 'Link for: ' + (j.note || 'your agency') + ' · ' + j.counties.join(', ') + ' County';
+    if (j.note) $('#org').value = j.note.replace(/\s*\(.*\)\s*$/, '');
+  }).catch(() => { $('#msg').textContent = 'Could not reach the Hub. Try again in a minute.'; });
+  $('#go').onclick = async () => {
+    $('#msg').textContent = '';
+    try {
+      const r = await fetch(API + '/api/alerts/agency', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ code, org: $('#org').value, contact: $('#contact').value, phone: $('#phone').value, email: $('#email').value, get_alerts: $('#alerts').checked }) });
+      const j = await r.json(); if (!r.ok) throw new Error(j.error);
+      try { localStorage.setItem('brh_post_key_v1', JSON.stringify({ key: j.key, org: j.org })); } catch {}
+      $('#key').textContent = j.key;
+      $('#how').innerHTML = j.how.map(h => '<li>' + h.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])) + '</li>').join('');
+      $('#form').classList.add('hide'); $('#done').classList.remove('hide');
+    } catch (e) { $('#msg').textContent = e.message || 'Something went wrong.'; }
+  };
+})();
+</script>
+<!-- BRH SHELL BOTTOM -->
+<footer class="sh-foot" id="sh-foot">
+ <div class="sh-foot-in">
+  <p class="sh-contact">Can't find something? Email <a href="mailto:jefferson@resourcehubs.org">jefferson@resourcehubs.org</a>. A real person reads it.</p>
+  <p>Jefferson Resources Hub, Jefferson County, NY. Check with providers for current hours and availability.</p>
+  <nav aria-label="Hub links"><a href="/privacy.html">Privacy</a><a href="/tools/contact.html">Contact &amp; corrections</a><a href="/tools/share.html">Share the Hub</a><a href="/offline-readiness.html">Check offline availability</a><a href="/support.html">Support the Hub</a><a href="../tools/community-tools.html">All tools</a><a href="../terms.html">Copyright &amp; terms</a><a href="../index.html#crisis-help">Immediate help</a></nav>
+  
+ </div>
+</footer>
+<button type="button" class="brhg-pill sh-top" id="sh-top" aria-label="Back to top">↑ Top</button>
+<button type="button" class="brhg-pill brhg-pill--crimson sh-qx-float" data-quick-exit aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+<script src="/mylist-store.js"></script>
+<script src="/urgent66.js" defer></script>
+<script src="/page-translate.js" defer></script>
+<script src="/assets/reader-helper.js" defer></script>
+<script src="/assets/local-qr.js" defer></script>
+<script src="/assets/voice-dictate.js" defer></script>
+<script src="/assets/my-list-drawer.js" defer></script>
+<script src="../assets/shell.js" defer></script>
+<!-- /BRH SHELL BOTTOM -->
+
+</body>
+</html><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>

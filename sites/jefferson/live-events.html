@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-root=".">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live community events · Jefferson Resources Hub</title>
+<meta name="description" content="Live community events: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/hub-glass.css">
+<link rel="stylesheet" href="assets/shell.css">
+<link rel="stylesheet" href="assets/page.css">
+<style>
+.ev-card{padding:18px 20px;margin:0 0 14px}
+.ev-card h3{margin:2px 0 6px;font-size:21px;line-height:1.25}
+.ev-when{font-weight:700}
+.ev-meta{margin:2px 0}
+.ev-src{font-size:14px;opacity:.85}
+</style>
+<link rel="canonical" href="https://jefferson.resourcehubs.org/live-events.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body class="brhg-backdrop" data-page="live-events">
+<main class="wrap pg" id="main">
+ <p class="crumb"><a href="index.html">Home</a> › <a href="events-calendar.html">Community Events</a> › Live events</p>
+ <h1 class="brhg-h">Happening soon, posted by local places</h1>
+ <p class="lead brhg-on-backdrop">Events shared by local libraries and community groups, updated as they post them. Always check with the place before you go — times and plans change.</p>
+ <div id="ev-list"><p class="brhg-on-backdrop">Loading the newest events…</p></div>
+ <p><a class="brhg-pill" href="events-calendar.html">See the Community Events calendar</a>
+ <a class="brhg-pill" href="https://brh-events.broomehub.workers.dev/events.ics?county=jefferson">Add these events to your calendar (ICS)</a></p>
+</main>
+<script>
+(function(){
+ var box=document.getElementById('ev-list');
+ function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]})}
+ function fmtD(d){try{var p=d.split('-');var dt=new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12));return dt.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'})}catch(e){return d}}
+ function fmtT(t){if(!t)return '';var a=t.split(':');var h=+a[0],m=a[1]||'00';var ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;return h+':'+m+' '+ap}
+ function empty(){box.innerHTML='<p class="brhg-on-backdrop">No live events are posted right now. The <a href="events-calendar.html">Community Events calendar</a> has more going on.</p>'}
+ fetch('https://brh-events.broomehub.workers.dev/api/events?county=jefferson',{cache:'no-cache'})
+  .then(function(r){return r.json()})
+  .then(function(j){var evs=(j&&j.events)||[];if(!evs.length){empty();return}
+   box.innerHTML=evs.map(function(e){var when=fmtD(e.d);var time=e.s?fmtT(e.s)+(e.en?' – '+fmtT(e.en):''):'';
+    return '<section class="ev-card brhg-glass"><p class="ev-when">'+esc(when)+(time?' · '+esc(time):'')+'</p><h3>'+esc(e.t)+'</h3>'
+    +(e.loc?'<p class="ev-meta">'+esc(e.loc)+(e.town?', '+esc(e.town):'')+'</p>':'')
+    +(e.desc?'<p>'+esc(e.desc)+'</p>':'')
+    +(e.url?'<p><a class="brhg-pill brhg-pill--gold" href="'+esc(e.url)+'" target="_blank" rel="noopener">See the event page ›</a></p>':'')
+    +(e.src?'<p class="ev-src">Source: '+esc(e.src)+'</p>':'')+'</section>'}).join('')})
+  .catch(function(){empty()});
+})();
+</script>
+<script defer src="/assets/translate-cover.js"></script>
+</body>
+</html>

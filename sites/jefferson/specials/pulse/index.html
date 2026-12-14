@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../.." data-county="jefferson">
+<head><script src="/assets/hub-send-r26.js" id="r26-send"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse · Jefferson Resources Hub</title>
+<meta name="description" content="Pulse: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<style>:root{--brhg-crackle-gold:url("/images/brh-crackle-gold.webp");--brhg-crackle-gold-size:660px 660px}</style>
+<style>
+/* The Pulse: Broome Pulse / Tioga Pulse / Jefferson Pulse. Working page (Dec 10), wrap-ready:
+   build_site.py wrap() adds the shell (Quick Exit, crisis link, My List, language, search).
+   Reads the brh-events Worker: /api/pulse, /api/classifieds, /comic.svg. Scott's locked colours. */
+.pl{--navy:#102746;--blue:#0038bb;--royal:#012aaa;--azure:#007eca;--cream:#fff3dc;--gold:#f1d6a2;--muted:#d6deef;--glass:rgba(1,42,170,.42);
+ max-width:1180px;margin:0 auto;padding:14px 16px 40px;border-radius:28px;background:linear-gradient(180deg,rgba(16,39,70,.94),rgba(11,28,53,.97));color:var(--cream);font-family:"Schibsted Grotesk",system-ui,sans-serif}
+.pl *{box-sizing:border-box;min-width:0}
+.pl a{color:var(--gold)}
+.pl .crumb{font-size:14px;color:var(--muted);margin:0 0 4px}
+.pl .mast{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.pl h1{font-size:clamp(30px,6vw,44px);line-height:1.05;margin:4px 0;font-weight:800}
+.pl .badge{display:inline-flex;align-items:center;gap:6px;font-size:14px;background:rgba(0,126,202,.35);border:1px solid rgba(255,255,255,.25);border-radius:9999px;padding:4px 12px}
+.pl .dot{width:8px;height:8px;border-radius:50%;background:#7fe0ff}
+.pl .sub{font-size:15px;color:var(--muted);margin:2px 0}
+.pl .stale{background:rgba(241,214,162,.16);border:1px solid var(--gold);border-radius:16px;padding:8px 12px;margin:8px 0;font-size:15px}
+.pl .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px 0;position:sticky;top:0;z-index:2;background:linear-gradient(180deg,rgba(16,39,70,.96),rgba(16,39,70,.85))}
+.pl .pill{flex:none;font:inherit;font-size:15px;color:var(--cream);background:var(--glass);border:1px solid rgba(255,255,255,.22);border-radius:9999px;padding:9px 16px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.pl .pill[aria-pressed=true]{background:var(--gold);color:var(--navy);border-color:var(--gold);font-weight:700}
+.pl .pill:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pl .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(max-width:600px){.pl{border-radius:0;padding:12px 12px 32px}}
+@media(min-width:900px){.pl .grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.pl .wide{grid-column:1/-1}}
+.pl section{border-radius:22px;background:rgba(1,42,170,.30);border:1px solid rgba(255,255,255,.18);padding:12px 16px 14px}
+.pl section[hidden]{display:none}
+.pl h2{font-size:21px;margin:4px 0 8px}
+.pl h2 small{display:block;font-size:14px;font-weight:400;color:var(--muted)}
+.pl .it{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.13)}
+.pl .it:last-child{border:0}
+.pl .it a.t{font-size:17px;font-weight:700;color:var(--cream);text-decoration:none;line-height:1.3}
+.pl .it a.t:hover,.pl .it a.t:focus{text-decoration:underline}
+.pl .meta{font-size:13px;color:var(--gold);margin-top:2px}
+.pl .tag{font-size:12px;border:1px solid rgba(241,214,162,.6);border-radius:9999px;padding:0 8px;margin-left:6px;color:var(--cream)}
+.pl .empty{color:var(--muted);font-size:15px;margin:4px 0}
+.pl .wx{border-radius:16px;padding:10px 12px;background:rgba(241,214,162,.14);border:1px solid var(--gold);margin-bottom:8px}
+.pl .wx b{display:block}
+.pl .ev{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.13)}
+.pl .ev:last-child{border:0}
+.pl .ev time{font-weight:800;color:var(--gold);font-size:14px;line-height:1.2}
+.pl .comic img{width:100%;height:auto;display:block;border-radius:12px;background:#102746}
+.pl .cltypes{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-bottom:6px}
+.pl .cltypes .pill{font-size:14px;min-height:38px;padding:6px 12px}
+.pl .cl .ty{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.pl .cl p{margin:2px 0 0;color:var(--muted);font-size:15px}
+.pl details.place{margin-top:10px}
+.pl details.place summary{list-style:none;cursor:pointer;justify-content:center;width:100%}
+.pl details.place summary::-webkit-details-marker{display:none}
+.pl .frm{display:grid;gap:9px;margin-top:10px}
+.pl .frm label{display:grid;gap:3px;font-size:14px;color:var(--muted)}
+.pl .frm input,.pl .frm select,.pl .frm textarea{font:inherit;font-size:16px;border-radius:14px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.28);color:var(--cream);padding:9px 11px}
+.pl .frm .chk{display:flex;gap:8px;align-items:flex-start}
+.pl .gold{background:var(--gold)!important;color:var(--navy)!important;font-weight:700}
+.pl .foot{font-size:14px;color:var(--muted);margin-top:16px}
+.pl .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/hub-glass.css">
+<link rel="stylesheet" href="../../assets/hub-pop.css">
+<link rel="stylesheet" href="../../assets/shell.css">
+<style>#strip{display:none!important}</style>
+<link rel="canonical" href="https://jefferson.resourcehubs.org/specials/pulse/">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body class="brhg-backdrop">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="../../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Jefferson Resources Hub</b><small>Local help, all in one place · Jefferson County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="/tools/my-list.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <a class="brhg-pill sh-support" href="/support.html">❤ Support the Hub</a>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="/tools/community-tools.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+
+<main class="pl" id="main" data-pulse>
+ <p class="crumb"><a href="/events-calendar.html">Community &amp; Live Events</a> › <span id="pl-name">Pulse</span></p>
+ <div class="mast"><h1 id="pl-title">Pulse</h1><span class="badge" id="pl-badge" hidden><span class="dot" aria-hidden="true"></span><span id="pl-ed"></span></span></div>
+ <p class="sub" id="pl-upd" aria-live="polite">Loading today's news…</p>
+ <div class="stale" id="pl-stale" role="status" hidden></div>
+
+ <nav class="chips" aria-label="Pulse sections" id="pl-chips">
+  <button class="pill" data-c="all" aria-pressed="true">Everything</button>
+  <button class="pill" data-c="news">Top stories</button>
+  <button class="pill" data-c="weather">Weather &amp; roads</button>
+  <button class="pill" data-c="county">County news</button>
+  <button class="pill" data-c="sports">Sports</button>
+  <button class="pill" data-c="schools">Schools &amp; college</button>
+  <button class="pill" data-c="events">Coming up</button>
+  <button class="pill" data-c="class">Classifieds</button>
+  <button class="pill" data-c="fun">Comic &amp; spotlight</button>
+ </nav>
+
+ <div class="grid">
+  <section data-s="weather" aria-labelledby="h-wx"><h2 id="h-wx">Weather &amp; roads <small>Weather alerts are checked every 15 minutes</small></h2>
+   <div id="pl-wx"></div><div id="pl-roads"></div></section>
+  <section data-s="news" class="" aria-labelledby="h-top"><h2 id="h-top">Top local stories <small>Headlines from local newsrooms. Tap one to read it on their site.</small></h2><div id="pl-top"></div></section>
+  <section data-s="county" aria-labelledby="h-co"><h2 id="h-co">From the county</h2><div id="pl-county"></div></section>
+  <section data-s="sports" aria-labelledby="h-sp"><h2 id="h-sp">Sports <small>High school, college and local teams</small></h2><div id="pl-sports"></div></section>
+  <section data-s="schools" aria-labelledby="h-sc"><h2 id="h-sc">Schools &amp; college</h2><div id="pl-schools"></div></section>
+  <section data-s="events" aria-labelledby="h-ev"><h2 id="h-ev">Coming up this week <small><a href="/events-calendar.html">Open the full calendar ›</a></small></h2><div id="pl-events"></div></section>
+  <section data-s="fun" aria-labelledby="h-spot"><h2 id="h-spot">Sunday spotlight <small>Something local, a different kind each week</small></h2><div id="pl-spot"></div></section>
+  <section data-s="fun" class="comic" id="pl-comic-sec" aria-labelledby="h-comic"><h2 id="h-comic">Down the Block <small>A new strip every morning</small></h2><img id="pl-comic" alt="Today's Down the Block comic strip" loading="lazy" width="1200" height="470"></section>
+  <section data-s="class" class="wide" aria-labelledby="h-cl"><h2 id="h-cl">Classifieds <small>Like the back pages of a paper. Free to place.</small></h2>
+   <div class="cltypes" id="pl-cltypes" role="group" aria-label="Kind of ad"></div>
+   <div id="pl-cls"></div>
+   <details class="place"><summary class="pill gold">Place a free classified</summary>
+    <form class="frm" id="pl-clf">
+     <label>What kind<select id="c-type"></select></label>
+     <label>Headline<input id="c-title" required maxlength="120"></label>
+     <label>Town<input id="c-town" maxlength="60"></label>
+     <label>Details (pay for a job; when and where for a sale or volunteering)<textarea id="c-body" rows="3" maxlength="800"></textarea></label>
+     <label>How people reach you (a work phone, group email or link, never a home address)<input id="c-contact" required maxlength="200"></label>
+     <label class="chk"><input type="checkbox" id="c-ok" required> No private details about anyone are in this ad</label>
+     <button class="pill gold" type="submit">Send it</button>
+     <p class="sub" id="c-sent" role="status" aria-live="polite"></p>
+    </form>
+   </details>
+   <p class="sub">It goes to the Hub's county inbox by email. A person gives it a quick look, usually the same day. Jobs come down after 21 days, volunteer asks after 30, everything else after 14. No rentals, sales of goods or personal ads.</p>
+  </section>
+ </div>
+ <p class="foot">The Pulse updates at about 6 AM, noon and 5 PM. Headlines come from local newsrooms and link to their stories; we never copy their articles. National news only shows when something big happens. Radio, TV and live streams are on <a href="/events-calendar.html">Community &amp; Live Events</a>.</p>
+</main>
+
+<!-- BRH SHELL BOTTOM -->
+<footer class="sh-foot" id="sh-foot">
+ <div class="sh-foot-in">
+  <p class="sh-contact">Can't find something? Email <a href="mailto:broome@resourcehubs.org">broome@resourcehubs.org</a>. A real person reads it.</p>
+  <p>Jefferson Resources Hub, Jefferson County, NY. Check with providers for current hours and availability.</p>
+  <nav aria-label="Hub links"><a href="/privacy.html">Privacy</a><a href="/tools/contact.html">Contact &amp; corrections</a><a href="/tools/share.html">Share the Hub</a><a href="/offline-readiness.html">Check offline availability</a><a href="/support.html">Support the Hub</a><a href="/tools/community-tools.html">All tools</a><a href="../../terms.html">Copyright &amp; terms</a><a href="../../index.html#crisis-help">Immediate help</a></nav>
+  
+ </div>
+</footer>
+<button type="button" class="brhg-pill sh-top" id="sh-top" aria-label="Back to top">↑ Top</button>
+<button type="button" class="brhg-pill brhg-pill--crimson sh-qx-float" data-quick-exit aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+<script src="/mylist-store.js"></script>
+<script src="/urgent66.js" defer></script>
+<script src="/page-translate.js" defer></script>
+<script src="/assets/reader-helper.js" defer></script>
+<script src="/assets/local-qr.js" defer></script>
+<script src="/assets/voice-dictate.js" defer></script>
+<script src="/assets/my-list-drawer.js" defer></script>
+<script src="../../assets/shell.js" defer></script>
+<!-- /BRH SHELL BOTTOM -->
+
+<script src="/ask-in-search.js" defer></script>
+<script>
+/* Pulse page. Uses window.BRHPulseClient (Vinny, PR #41) when the page includes it; otherwise the
+   same behaviour built in: show the live edition, else the last good one saved on this device with its
+   date, else a plain empty state. Writes only brh_pulse_last_<county>. Never touches brh_mylist. */
+(function () {
+  'use strict';
+  var root = document.querySelector('[data-pulse]'); if (!root) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var NAMES = { broome: 'Broome', tioga: 'Tioga', jefferson: 'Jefferson' };
+  var qs = new URLSearchParams(location.search);
+  var county = (qs.get('county') || document.documentElement.getAttribute('data-county') || (function () {
+    var h = location.hostname; return /tioga/.test(h) ? 'tioga' : /jefferson/.test(h) ? 'jefferson' : 'broome';
+  })()).toLowerCase();
+  if (!NAMES[county]) county = 'broome';
+  var API = String(window.BRH_PULSE_API || '').replace(/\/$/, '');
+  var INBOX = county + '@resourcehubs.org';
+  var name = NAMES[county] + ' Pulse';
+  $('pl-title').textContent = name; $('pl-name').textContent = name;
+  document.title = document.title.replace(/^Pulse/, name);
+
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var safeUrl = function (u) { return /^https?:\/\//i.test(String(u || '')) || /^\//.test(String(u || '')) ? String(u) : '#'; };
+  var fmtTime = function (iso) { var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('en-US', { timeZone: 'America/New_York', weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }); };
+  var hr = function (h) { return h === 12 ? 'noon' : h > 12 ? (h - 12) + ' PM' : h + ' AM'; };
+  var empty = function (t) { return '<p class="empty">' + esc(t) + '</p>'; };
+  var item = function (r) {
+    var also = r.also && r.also.length ? ' · also on ' + esc(r.also.join(', ')) : '';
+    var lvl = r.level === 'hs' ? '<span class="tag">High school</span>' : r.level === 'college' ? '<span class="tag">College</span>' : '';
+    return '<div class="it"><a class="t" href="' + esc(safeUrl(r.url)) + '" target="_blank" rel="noopener">' + esc(r.title) + '</a>' + lvl +
+      '<div class="meta">' + esc(r.source || '') + also + '</div></div>';
+  };
+  var list = function (rows, none) { return rows && rows.length ? rows.map(item).join('') : empty(none); };
+
+  // ---------- loading: Vinny's client if present, else the same rules here ----------
+  var KEY = 'brh_pulse_last_' + county;
+  function saved() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
+  function save(ed) { try { var s = saved(); if (!s || !s.made_at || ed.made_at >= s.made_at) localStorage.setItem(KEY, JSON.stringify(ed)); } catch (e) { /* private mode */ } }
+  function good(ed) { return ed && typeof ed === 'object' && Array.isArray(ed.top) && ed.made_at; }
+  function load() {
+    if (window.BRHPulseClient && typeof window.BRHPulseClient.load === 'function') {
+      return Promise.resolve(window.BRHPulseClient.load({ county: county, url: API + '/api/pulse?county=' + county, fetch: window.fetch.bind(window), storage: window.localStorage }))
+        .then(function (r) { return { ed: r.edition || r.data || r, live: !r.stale && r.source !== 'saved', label: r.label || '' }; });
+    }
+    var ctl = 'AbortController' in window ? new AbortController() : null;
+    var timer = setTimeout(function () { ctl && ctl.abort(); }, 8000);
+    return fetch(API + '/api/pulse?county=' + county, { cache: 'no-store', signal: ctl && ctl.signal })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (ed) {
+        clearTimeout(timer);
+        if (!good(ed)) throw new Error('no edition yet');
+        var s = saved(); if (s && s.made_at > ed.made_at) return { ed: s, live: false };
+        save(ed); return { ed: ed, live: true };
+      })
+      .catch(function () { clearTimeout(timer); var s = saved(); return s ? { ed: s, live: false } : { ed: null, live: false }; });
+  }
+
+  function render(res) {
+    var ed = res.ed;
+    if (!ed) {
+      $('pl-upd').textContent = 'The first edition is not out yet. Check back after 6 AM, noon or 5 PM.';
+      ['pl-top', 'pl-county', 'pl-sports', 'pl-schools', 'pl-events', 'pl-spot'].forEach(function (id) { $(id).innerHTML = empty('Nothing here yet.'); });
+      $('pl-wx').innerHTML = empty('Weather alerts will show here once the first edition is out. For alerts now, see weather.gov.'); $('pl-roads').innerHTML = '<p class="sub">Live road conditions and closures: <a href="https://511ny.org/" target="_blank" rel="noopener">511NY</a>.</p>'; return;
+    }
+    $('pl-badge').hidden = false; $('pl-ed').textContent = ed.edition_name || 'Latest edition';
+    $('pl-upd').textContent = 'Updated ' + fmtTime(ed.made_at) + (typeof ed.next === 'number' ? ' · next update about ' + hr(ed.next) : '');
+    if (!res.live) { $('pl-stale').hidden = false; $('pl-stale').textContent = res.label || ('The newest update did not come through. Showing the ' + (ed.edition_name || 'last edition').toLowerCase() + ' from ' + fmtTime(ed.made_at) + '.'); }
+    $('pl-top').innerHTML = list(ed.top, 'No new local headlines in this edition.');
+    $('pl-county').innerHTML = list(ed.county_news, 'No new county announcements.');
+    $('pl-sports').innerHTML = list(ed.sports, 'No new sports stories in this edition.');
+    $('pl-schools').innerHTML = list(ed.schools, 'No school or college news in this edition.');
+    var ev = ed.coming_up || [];
+    $('pl-events').innerHTML = ev.length ? ev.map(function (e) {
+      var d = new Date(e.date + 'T12:00:00Z');
+      var day = isNaN(d) ? esc(e.date) : d.toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' });
+      return '<div class="ev"><time datetime="' + esc(e.date) + '">' + day + (e.start ? '<br>' + esc(e.start) : '') + '</time><div><a href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener">' + esc(e.title) + '</a>' + (e.town ? '<div class="meta">' + esc(e.town) + '</div>' : '') + '</div></div>';
+    }).join('') : empty('Nothing on the calendar this week yet.');
+    var sp = ed.spotlight;
+    $('pl-spot').innerHTML = sp ? '<div class="it"><div class="meta">' + esc(sp.label || '') + '</div><a class="t" href="' + esc(safeUrl(sp.url)) + '" target="_blank" rel="noopener">' + esc(sp.title) + '</a>' + (sp.blurb ? '<p class="empty">' + esc(sp.blurb) + '</p>' : '') + (sp.source ? '<div class="meta">' + esc(sp.source) + '</div>' : '') + '</div>' : empty('This week\'s spotlight is on its way.');
+    renderWeather(ed);
+  }
+  function renderWeather(ed) {
+    var wx = ed.weather || [];
+    $('pl-wx').innerHTML = wx.length ? wx.map(function (a) { return '<div class="wx"><b>' + esc(a.event) + '</b>' + esc(a.headline || '') + ' <a href="' + esc(safeUrl(a.url)) + '" target="_blank" rel="noopener">Details</a></div>'; }).join('') : empty('No weather alerts for ' + NAMES[county] + ' County right now.');
+    var rd = ed.roads || {}, rows = (rd.notes || []).map(function (n) { return '<div class="it"><b>' + esc(n.text) + '</b>' + (n.url ? ' <a href="' + esc(safeUrl(n.url)) + '" target="_blank" rel="noopener">More</a>' : '') + '<div class="meta">Posted by the Hub</div></div>'; }).concat((rd.stories || []).map(item));
+    $('pl-roads').innerHTML = '<h3 style="font-size:17px;margin:10px 0 4px">Roads</h3>' + (rows.length ? rows.join('') : empty('No road news in this edition.')) +
+      '<p class="sub">Live road conditions and closures: <a href="' + esc(rd.official || 'https://511ny.org/') + '" target="_blank" rel="noopener">511NY</a>.</p>';
+  }
+
+  // ---------- comic ----------
+  var img = $('pl-comic');
+  img.onerror = function () { $('pl-comic-sec').hidden = true; $('pl-comic-sec').dataset.off = '1'; };
+  img.src = API + '/comic.svg';
+
+  // ---------- classifieds ----------
+  var TYPES = [['', 'All'], ['job', 'Help wanted'], ['vol', 'Volunteers needed'], ['hand', 'Neighbor needs a hand'], ['free', 'Free stuff'], ['pet', 'Lost & found pets'], ['sale', 'Yard & rummage sales'], ['thanks', 'Thank-yous']];
+  $('pl-cltypes').innerHTML = TYPES.map(function (t, i) { return '<button class="pill" type="button" data-t="' + t[0] + '" aria-pressed="' + (i === 0) + '">' + esc(t[1]) + '</button>'; }).join('');
+  $('c-type').innerHTML = TYPES.slice(1).map(function (t) { return '<option value="' + t[0] + '">' + esc(t[1]) + '</option>'; }).join('');
+  var ADS = [], filter = '';
+  function drawAds() {
+    var rows = ADS.filter(function (a) { return !filter || a.type === filter; });
+    $('pl-cls').innerHTML = rows.length ? rows.map(function (a) {
+      return '<div class="it cl"><span class="ty">' + esc(a.kind) + (a.town ? ' · ' + esc(a.town) : '') + '</span><div class="t" style="font-size:17px;font-weight:700">' + esc(a.title) + '</div>' + (a.body ? '<p>' + esc(a.body) + '</p>' : '') + '<p>Reach them: ' + esc(a.contact) + '</p></div>';
+    }).join('') : empty(ADS.length ? 'None of this kind right now.' : 'No classifieds right now. Place one free below.');
+  }
+  $('pl-cltypes').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return; filter = b.dataset.t;
+    [].forEach.call(this.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); }); drawAds();
+  });
+  fetch(API + '/api/classifieds?county=' + county).then(function (r) { return r.ok ? r.json() : { ads: [] }; })
+    .then(function (d) { ADS = d.ads || []; drawAds(); }).catch(function () { drawAds(); });
+  $('pl-clf').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (id) { return $(id).value.trim(); };
+    var t = v('c-type'), label = (TYPES.filter(function (x) { return x[0] === t; })[0] || [t, t])[1];
+    if (t === 'job' && !/\$\s?\d/.test(v('c-title') + ' ' + v('c-body'))) { $('c-sent').textContent = 'Job ads need the pay, like $17 an hour. New York law asks for it.'; return; }
+    var body = ['Kind: ' + label, 'Headline: ' + v('c-title'), 'Town: ' + v('c-town'), 'Details: ' + v('c-body'), 'Public contact: ' + v('c-contact'), '', '(Sent from the ' + name + ' classifieds. A person at the Hub reads this and checks it before anything goes public.)'].join('\n');
+    HubSend.go('mailto:' + INBOX + '?subject=' + encodeURIComponent('Classified: ' + t + ': ' + v('c-title')) + '&body=' + encodeURIComponent(body));
+    $('c-sent').textContent = 'Your email app should open with this filled in, addressed to ' + INBOX + '. Press send there.';
+  });
+
+  // ---------- section chips ----------
+  $('pl-chips').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return; var c = b.dataset.c;
+    [].forEach.call(this.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    [].forEach.call(root.querySelectorAll('section[data-s]'), function (s) { s.hidden = (c !== 'all' && s.dataset.s !== c) || s.dataset.off === '1'; });
+  });
+
+  load().then(render);
+})();
+</script>
+
+<script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
+</body>
+</html>

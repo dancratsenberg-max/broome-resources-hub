@@ -1,0 +1,913 @@
+{
+"about": "Read my letter: plain-words guide. General guidance, not legal advice. Places come from Find My Situation.",
+"who": [
+[
+"dss",
+"Social services, Medicaid, SNAP or a benefits office"
+],
+[
+"landlord",
+"My landlord or the housing authority"
+],
+[
+"court",
+"A court"
+],
+[
+"utility",
+"The gas, electric or water company"
+],
+[
+"medical",
+"A hospital, doctor or medical bill"
+],
+[
+"debt",
+"A debt collector or a company I owe"
+],
+[
+"ssa",
+"Social Security"
+],
+[
+"labor",
+"Unemployment or the Labor Department"
+],
+[
+"tax",
+"The IRS or New York tax office"
+],
+[
+"support",
+"Child support"
+],
+[
+"school",
+"A school"
+],
+[
+"other",
+"Someone else / not sure"
+]
+],
+"wants": [
+[
+"renew",
+"Renew or recertify"
+],
+[
+"papers",
+"Send papers or proof"
+],
+[
+"appt",
+"Come to an appointment or interview"
+],
+[
+"pay",
+"Pay money"
+],
+[
+"stop",
+"It says no, or cuts or stops my help"
+],
+[
+"leave",
+"Move out"
+],
+[
+"court",
+"Go to court or answer papers"
+],
+[
+"info",
+"Just letting me know / not sure"
+]
+],
+"kinds": [
+{
+"id": "benefits-cut",
+"name": "A notice that your benefits are being denied, cut or stopped",
+"who": "dss",
+"wants": [
+"stop"
+],
+"urgent": true,
+"must": [
+"(social services|\\bDSS\\b|medicaid|\\bSNAP\\b|food stamp|temporary assistance|public assistance|state of health|essential plan|\\bHEAP\\b|OTDA|LDSS|child care assistance)",
+"(notice of intent|notice of decision|discontinu|reduc|den(y|ied|ial)|will (be )?(stop|close|end)|clos(e|ing) your|sanction|ineligible|not eligible)"
+],
+"plain": "This is a decision about your benefits. It says your help was turned down, will go down, or will stop on a certain date (the effective date). You have the right to disagree.",
+"steps": [
+{
+"p": "must",
+"t": "Find the effective date and the date at the top of the notice. Write them down."
+},
+{
+"p": "must",
+"t": "To keep your help the same while you wait, ask for the hearing BEFORE the effective date printed on the notice."
+},
+{
+"p": "must",
+"t": "Ask for a fair hearing if you think the decision is wrong: call 1-800-342-3334 or go to otda.ny.gov/hearings. Most notices give you 60 days (90 days for SNAP)."
+},
+{
+"p": "need",
+"t": "Keep the notice and the envelope. The postmark date can matter."
+},
+{
+"p": "should",
+"t": "Get free help with the hearing from legal aid or a benefits helper."
+}
+],
+"sits": [
+"Benefits applications and appeals",
+"Find legal aid or low-cost legal advice",
+"Health coverage and medical bills",
+"SNAP, WIC and food benefit applications",
+"Cover an urgent expense before benefits come through"
+],
+"topics": [
+"money-bills-and-benefits",
+"legal-help-and-rights",
+"peer-advocates-care-managers-and-navigators"
+],
+"q": "fair hearing"
+},
+{
+"id": "benefits-renew",
+"name": "A renewal (recertification) for Medicaid, SNAP or other benefits",
+"who": "dss",
+"wants": [
+"renew"
+],
+"must": [
+"(social services|\\bDSS\\b|medicaid|\\bSNAP\\b|food stamp|temporary assistance|public assistance|state of health|essential plan|\\bHEAP\\b|OTDA|LDSS|child care assistance)",
+"(renew|recertif|redetermin|annual review|eligibility review|time to renew|keep your coverage)"
+],
+"plain": "Your benefits need to be renewed to keep going. If the renewal is not done by the due date, your help can stop even if you still qualify.",
+"steps": [
+{
+"p": "must",
+"t": "Find the due date on the letter and put it on your calendar."
+},
+{
+"p": "must",
+"t": "Fill out and send the renewal, or renew online or by phone if the letter says you can."
+},
+{
+"p": "need",
+"t": "Send copies of any proof it asks for (pay stubs, rent, ID). Keep the originals."
+},
+{
+"p": "need",
+"t": "Write down the date you sent it and who you talked to."
+},
+{
+"p": "should",
+"t": "If you get stuck, a navigator or benefits helper can do it with you for free."
+}
+],
+"sits": [
+"Health coverage and medical bills",
+"SNAP, WIC and food benefit applications",
+"Benefits applications and appeals",
+"Get help with paperwork or bills while keeping control of my decisions"
+],
+"topics": [
+"money-bills-and-benefits",
+"medication-and-coverage",
+"peer-advocates-care-managers-and-navigators"
+],
+"q": "Medicaid renewal"
+},
+{
+"id": "benefits-papers",
+"name": "A request for papers or proof from a benefits office",
+"who": "dss",
+"wants": [
+"papers"
+],
+"must": [
+"(social services|\\bDSS\\b|medicaid|\\bSNAP\\b|food stamp|temporary assistance|public assistance|state of health|essential plan|\\bHEAP\\b|OTDA|LDSS|child care assistance)",
+"(documentation|verification|verify|please (provide|submit|send)|proof of|we need|missing information|request for (information|contact))"
+],
+"plain": "The office needs more papers before it can finish your case. If they do not get them by the date on the letter, your case can be denied or closed.",
+"steps": [
+{
+"p": "must",
+"t": "Find the due date and the list of papers they want."
+},
+{
+"p": "must",
+"t": "Gather copies of each paper on the list. Keep the originals."
+},
+{
+"p": "must",
+"t": "Send or drop them off before the due date. Ask for a receipt, or take a photo of what you sent."
+},
+{
+"p": "need",
+"t": "If you cannot get a paper in time, call the worker before the date and tell them why."
+},
+{
+"p": "should",
+"t": "Write your case number on every page you send."
+}
+],
+"sits": [
+"Benefits applications and appeals",
+"Replace IDs and vital records",
+"Get help with paperwork or bills while keeping control of my decisions"
+],
+"topics": [
+"money-bills-and-benefits",
+"government-and-public-services"
+],
+"q": "documents"
+},
+{
+"id": "benefits-interview",
+"name": "An appointment or interview with a benefits office",
+"who": "dss",
+"wants": [
+"appt"
+],
+"must": [
+"(social services|\\bDSS\\b|medicaid|\\bSNAP\\b|food stamp|temporary assistance|public assistance|state of health|essential plan|\\bHEAP\\b|OTDA|LDSS|child care assistance)",
+"(interview|appointment|scheduled|report to|telephone interview|phone interview)"
+],
+"plain": "You have an interview for your benefits. Missing it can delay or stop your case.",
+"steps": [
+{
+"p": "must",
+"t": "Put the date and time on your calendar now."
+},
+{
+"p": "must",
+"t": "If it is a phone interview, keep your phone charged and answer calls from unknown numbers that day."
+},
+{
+"p": "need",
+"t": "Bring or have ready the papers the letter lists."
+},
+{
+"p": "need",
+"t": "If you cannot make it, call before the time to reschedule."
+}
+],
+"sits": [
+"Benefits applications and appeals",
+"SNAP, WIC and food benefit applications",
+"Get help communicating at an appointment or public office"
+],
+"topics": [
+"money-bills-and-benefits"
+],
+"q": "benefits interview"
+},
+{
+"id": "benefits-overpay",
+"name": "A letter saying you were overpaid and owe money back",
+"who": "dss",
+"wants": [
+"pay"
+],
+"must": [
+"(social services|\\bDSS\\b|medicaid|\\bSNAP\\b|food stamp|temporary assistance|public assistance|state of health|essential plan|\\bHEAP\\b|OTDA|LDSS|child care assistance)",
+"(overpay|over-?issuance|recoup|recover(y|ing)? (of )?(an? )?(amount|benefit)|you owe|claim against)"
+],
+"plain": "The office says you got more help than you should have and wants it back. You can ask how they figured it, set up small payments, or disagree.",
+"steps": [
+{
+"p": "must",
+"t": "Do not ignore it. Find the amount, the reason and any deadline."
+},
+{
+"p": "must",
+"t": "Ask for a fair hearing if you think the decision is wrong: call 1-800-342-3334 or go to otda.ny.gov/hearings. Most notices give you 60 days (90 days for SNAP)."
+},
+{
+"p": "need",
+"t": "Ask in writing how the amount was figured."
+},
+{
+"p": "should",
+"t": "Ask legal aid before you agree to pay."
+}
+],
+"sits": [
+"Benefits applications and appeals",
+"Find legal aid or low-cost legal advice",
+"Budgeting, debt and financial counseling"
+],
+"topics": [
+"money-bills-and-benefits",
+"legal-help-and-rights"
+],
+"q": "overpayment"
+},
+{
+"id": "eviction-notice",
+"name": "A 14-day Notice of Eviction from a marshal or sheriff",
+"who": "court",
+"wants": [
+"leave"
+],
+"urgent": true,
+"must": [
+"(notice of eviction|warrant of eviction|marshal|sheriff|constable)"
+],
+"plain": "This is the most serious housing paper. A court has already ruled and an officer can carry out the eviction after 14 days. Act today.",
+"steps": [
+{
+"p": "must",
+"t": "Call free legal help today. You may still be able to ask the court to stop or delay it."
+},
+{
+"p": "must",
+"t": "Call the number on the notice and ask when the eviction is scheduled."
+},
+{
+"p": "must",
+"t": "Go to the court clerk and ask about an Order to Show Cause to stop the eviction."
+},
+{
+"p": "need",
+"t": "If you owe rent, ask about emergency rent help right away."
+},
+{
+"p": "need",
+"t": "Start a backup plan for where you and your things can go."
+}
+],
+"sits": [
+"Prevent eviction or get help with a landlord",
+"Find legal aid or low-cost legal advice",
+"Rent, deposits and moving costs",
+"Get mail or store belongings without stable housing",
+"Keep, foster or rehome a pet during a crisis"
+],
+"topics": [
+"legal-help-and-rights",
+"housing",
+"emergency-shelter"
+],
+"q": "eviction"
+},
+{
+"id": "housing-court",
+"name": "Court papers from your landlord (Notice of Petition and Petition)",
+"who": "court",
+"wants": [
+"court"
+],
+"urgent": true,
+"must": [
+"(notice of petition|petition|holdover|non-?payment proceeding|summary proceeding|landlord.tenant)",
+"(court|petitioner|respondent|landlord)"
+],
+"plain": "Your landlord has started a court case. The papers give a court date. You do not have to move out yet, but you MUST go to court. If you miss it, you can lose automatically.",
+"steps": [
+{
+"p": "must",
+"t": "Find the court date, time and place. Put it on your calendar."
+},
+{
+"p": "must",
+"t": "Go to court on that date, even if you have paid or plan to move."
+},
+{
+"p": "must",
+"t": "Call free legal help now. Jefferson tenants can get free help in court."
+},
+{
+"p": "need",
+"t": "Gather your lease, rent receipts, texts, photos of repairs needed, and this paper."
+},
+{
+"p": "need",
+"t": "If you owe rent, ask about emergency rent help now. Paying all rent owed can end a nonpayment case."
+}
+],
+"sits": [
+"Prevent eviction or get help with a landlord",
+"Find legal aid or low-cost legal advice",
+"Rent, deposits and moving costs",
+"Get court help if I can't read the papers or attend in person"
+],
+"topics": [
+"legal-help-and-rights",
+"housing"
+],
+"q": "eviction court"
+},
+{
+"id": "rent-demand",
+"name": "A 14-day rent demand from your landlord",
+"who": "landlord",
+"wants": [
+"pay"
+],
+"must": [
+"(rent demand|demand for (the )?rent|14.day|fourteen|past due rent|rent (is )?(owed|due|overdue)|arrears)"
+],
+"plain": "Your landlord says you owe rent and gives you 14 days to pay. This is not an eviction. The landlord can start a court case if it is not paid, and only a court can order you out.",
+"steps": [
+{
+"p": "must",
+"t": "Check the months and amounts. Do they match what you owe?"
+},
+{
+"p": "must",
+"t": "Ask about emergency rent help right away. Programs take time."
+},
+{
+"p": "need",
+"t": "Pay what you can and always get a receipt."
+},
+{
+"p": "need",
+"t": "If court papers come next, go to court. Call free legal help."
+},
+{
+"p": "should",
+"t": "Keep every letter, text and receipt in one folder."
+}
+],
+"sits": [
+"Rent, deposits and moving costs",
+"Prevent eviction or get help with a landlord",
+"Cover an urgent expense before benefits come through",
+"Budgeting, debt and financial counseling"
+],
+"topics": [
+"housing",
+"money-bills-and-benefits",
+"legal-help-and-rights"
+],
+"q": "rent help"
+},
+{
+"id": "notice-to-quit",
+"name": "A notice to quit or end your lease (notice to move out)",
+"who": "landlord",
+"wants": [
+"leave"
+],
+"must": [
+"(notice to (quit|vacate)|terminat\\w* (of )?(your )?(tenancy|lease)|vacate|surrender (the )?(premises|possession)|move out|not (be )?renew|non-?renewal|(30|60|90).day notice)"
+],
+"plain": "Your landlord wants you to leave by a certain date. A notice alone cannot put you out. If you stay, the landlord has to take you to court, and only a court can order an eviction.",
+"steps": [
+{
+"p": "must",
+"t": "Do not move out just because of this paper. Find the date it names."
+},
+{
+"p": "must",
+"t": "Call free legal help. You may have rights, like more notice time or Good Cause protections."
+},
+{
+"p": "need",
+"t": "Keep paying rent if you can, and get receipts."
+},
+{
+"p": "need",
+"t": "If court papers come, go to court on the date they give."
+},
+{
+"p": "should",
+"t": "Start looking at housing options in case you decide to move."
+}
+],
+"sits": [
+"Prevent eviction or get help with a landlord",
+"Find legal aid or low-cost legal advice",
+"Find affordable or accessible housing",
+"Find housing after a denial or with a poor rental history",
+"Rent, deposits and moving costs"
+],
+"topics": [
+"legal-help-and-rights",
+"housing",
+"housing-vouchers-and-application-help"
+],
+"q": "landlord notice"
+},
+{
+"id": "housing-authority",
+"name": "A housing authority or Section 8 voucher letter",
+"who": "landlord",
+"wants": [
+"renew",
+"papers",
+"appt"
+],
+"must": [
+"(housing authority|housing choice voucher|section 8|\\bHCV\\b|public housing|\\bBHA\\b|\\bPHA\\b)"
+],
+"plain": "This is about your voucher or public housing. It may ask you to recertify, send papers or come to an inspection or appointment. Missing it can put your voucher at risk.",
+"steps": [
+{
+"p": "must",
+"t": "Find the due date or appointment and put it on your calendar."
+},
+{
+"p": "must",
+"t": "Send what they ask for, and keep copies."
+},
+{
+"p": "need",
+"t": "If it is an inspection, list repairs the unit needs and tell your landlord."
+},
+{
+"p": "need",
+"t": "If it says your voucher will end, ask for an informal hearing right away and call legal help."
+}
+],
+"sits": [
+"Find affordable or accessible housing",
+"Prevent eviction or get help with a landlord",
+"Find legal aid or low-cost legal advice"
+],
+"topics": [
+"housing-vouchers-and-application-help",
+"housing"
+],
+"q": "Section 8"
+},
+{
+"id": "utility-shutoff",
+"name": "A shutoff (termination) notice from a utility",
+"who": "utility",
+"wants": [
+"pay",
+"stop"
+],
+"urgent": true,
+"must": [
+"(shut.?off|disconnect|termination notice|final notice|terminat\\w* (of )?service|service will be (shut|turned|terminated))",
+"(electric|gas|water|NYSEG|utility|energy|service)"
+],
+"plain": "The company says it will shut off your service unless you pay or make a plan. In New York you have rights before a shutoff, including payment plans and extra protection for medical emergencies.",
+"steps": [
+{
+"p": "must",
+"t": "Call the company now and ask for a payment plan you can afford."
+},
+{
+"p": "must",
+"t": "Ask about emergency HEAP (heating help) through social services."
+},
+{
+"p": "need",
+"t": "If someone in the home is seriously ill, ask a doctor for a medical certificate to delay the shutoff."
+},
+{
+"p": "need",
+"t": "Tell the company if you have someone over 62, under 18, or with a disability living with you."
+}
+],
+"sits": [
+"Heat, electricity, water and shutoffs",
+"Cover an urgent expense before benefits come through",
+"Charge my phone or power medical equipment during an outage"
+],
+"topics": [
+"money-bills-and-benefits",
+"public-facilities-and-utilities",
+"holiday-and-seasonal-help"
+],
+"q": "HEAP"
+},
+{
+"id": "court-summons",
+"name": "A summons or complaint (someone is suing you)",
+"who": "court",
+"wants": [
+"court"
+],
+"urgent": true,
+"must": [
+"(summons|you are (hereby )?summoned|complaint|plaintiff|defendant|index (no|number))"
+],
+"plain": "Someone has started a lawsuit against you, often about a debt. You have a short time to answer (often 20 or 30 days). If you do not answer, they can win automatically and take money from your pay or bank.",
+"steps": [
+{
+"p": "must",
+"t": "Find the date you were served and the answer deadline. Write them down."
+},
+{
+"p": "must",
+"t": "Answer before the deadline. The court clerk has free answer forms."
+},
+{
+"p": "must",
+"t": "Call free legal help."
+},
+{
+"p": "need",
+"t": "Check if the debt is really yours and if it is very old."
+}
+],
+"sits": [
+"Consumer disputes and debt collection rights",
+"Find legal aid or low-cost legal advice",
+"Get court help if I can't read the papers or attend in person"
+],
+"topics": [
+"legal-help-and-rights",
+"money-bills-and-benefits"
+],
+"q": "court papers"
+},
+{
+"id": "debt-collector",
+"name": "A letter from a debt collector",
+"who": "debt",
+"wants": [
+"pay"
+],
+"must": [
+"(debt collector|collection agency|attempt to collect (a|this) debt|collections?|validation notice|itemization)"
+],
+"plain": "A company says you owe a debt. You have the right to ask them to prove it. Most collection letters give you about 30 days to dispute it.",
+"steps": [
+{
+"p": "must",
+"t": "Do not pay or agree on the phone until you know the debt is yours."
+},
+{
+"p": "need",
+"t": "Within 30 days, send a letter asking them to prove the debt (validation)."
+},
+{
+"p": "need",
+"t": "Keep copies of everything. Never give bank access over the phone."
+},
+{
+"p": "should",
+"t": "Get free help with debt and budgeting."
+}
+],
+"sits": [
+"Consumer disputes and debt collection rights",
+"Budgeting, debt and financial counseling",
+"Find legal aid or low-cost legal advice"
+],
+"topics": [
+"money-bills-and-benefits",
+"banking-and-personal-finance",
+"legal-help-and-rights"
+],
+"q": "debt"
+},
+{
+"id": "medical-bill",
+"name": "A medical or hospital bill",
+"who": "medical",
+"wants": [
+"pay"
+],
+"must": [
+"(patient|hospital|medical|clinic|physician|ambulance|health)",
+"(amount due|balance|statement|bill|pay(ment)? due|please pay|account)"
+],
+"plain": "This is a bill for health care. Hospitals in New York must offer financial help to people with low income. You can also ask for an itemized bill and a payment plan.",
+"steps": [
+{
+"p": "must",
+"t": "Call the billing number and ask about financial assistance (charity care)."
+},
+{
+"p": "need",
+"t": "Ask for an itemized bill and check that your insurance was billed."
+},
+{
+"p": "need",
+"t": "Ask for a payment plan you can afford."
+},
+{
+"p": "should",
+"t": "If you have no coverage, check if you qualify for Medicaid or the Essential Plan."
+}
+],
+"sits": [
+"Health coverage and medical bills",
+"Get or pay for prescriptions",
+"Budgeting, debt and financial counseling"
+],
+"topics": [
+"medication-and-coverage",
+"healthcare",
+"money-bills-and-benefits"
+],
+"q": "medical bills"
+},
+{
+"id": "ssa",
+"name": "A letter from Social Security",
+"who": "ssa",
+"wants": [
+"info",
+"stop",
+"pay",
+"papers"
+],
+"must": [
+"(social security|\\bSSA\\b|\\bSSI\\b|supplemental security income|disability (insurance )?benefits)"
+],
+"plain": "Social Security is telling you about your benefits. It might be a decision, a review, an overpayment, or a change. If you disagree, you usually have 60 days to appeal.",
+"steps": [
+{
+"p": "must",
+"t": "Find what it says will change, and the date."
+},
+{
+"p": "must",
+"t": "If you disagree, appeal within the time on the letter (usually 60 days). Asking within 10 days can keep payments the same."
+},
+{
+"p": "need",
+"t": "Call Social Security at 1-800-772-1213 or visit the local office with the letter."
+},
+{
+"p": "should",
+"t": "Get free help from a benefits or disability advocate."
+}
+],
+"sits": [
+"Disability benefits, services and independent living",
+"Senior benefits and service navigation",
+"Benefits applications and appeals",
+"Find legal aid or low-cost legal advice"
+],
+"topics": [
+"money-bills-and-benefits",
+"disability-and-accessibility",
+"seniors"
+],
+"q": "Social Security"
+},
+{
+"id": "unemployment",
+"name": "An unemployment or Labor Department letter",
+"who": "labor",
+"wants": [
+"info",
+"stop",
+"pay",
+"appt"
+],
+"must": [
+"(department of labor|unemployment insurance|\\bUI\\b benefits|claimant|NYSDOL)"
+],
+"plain": "This is about your unemployment claim. It may be a decision, a request, or a hearing date. Read the deadline closely, because unemployment deadlines are short.",
+"steps": [
+{
+"p": "must",
+"t": "Find any deadline or hearing date and put it on your calendar."
+},
+{
+"p": "must",
+"t": "If you disagree with a decision, ask for a hearing within 30 days."
+},
+{
+"p": "need",
+"t": "Keep certifying weekly while you wait, if you are still out of work."
+},
+{
+"p": "should",
+"t": "Get free help from legal aid or a job center."
+}
+],
+"sits": [
+"Employment rights, wages and workplace complaints",
+"Find legal aid or low-cost legal advice",
+"Job search, work clothes and training costs"
+],
+"topics": [
+"employment-and-careers",
+"legal-help-and-rights"
+],
+"q": "unemployment"
+},
+{
+"id": "tax",
+"name": "A letter from the IRS or the NY tax office",
+"who": "tax",
+"wants": [
+"pay",
+"papers",
+"info"
+],
+"must": [
+"(internal revenue service|\\bIRS\\b|department of taxation|tax(ation)? and finance|notice (CP|LTR)\\s?\\d+|tax return)"
+],
+"plain": "The tax office is asking about a tax return or money owed. These letters come by mail, never by text or email. Check the notice number at the top right.",
+"steps": [
+{
+"p": "must",
+"t": "Find the response date and the notice number."
+},
+{
+"p": "must",
+"t": "Do not ignore it, even if you cannot pay. Payment plans exist."
+},
+{
+"p": "need",
+"t": "Get free help from a free tax site (VITA) or a Taxpayer Advocate."
+},
+{
+"p": "should",
+"t": "Beware of scams: the IRS does not call to demand gift cards."
+}
+],
+"sits": [
+"Free tax preparation and tax credits",
+"Budgeting, debt and financial counseling"
+],
+"topics": [
+"money-bills-and-benefits"
+],
+"q": "tax help"
+},
+{
+"id": "child-support",
+"name": "A child support letter",
+"who": "support",
+"wants": [
+"pay",
+"court",
+"info"
+],
+"must": [
+"(child support|support collection unit|\\bSCU\\b|support order|support magistrate)"
+],
+"plain": "This is about a child support order or payment. If it is a court date, you need to go. If your income changed, you can ask the court to change the order.",
+"steps": [
+{
+"p": "must",
+"t": "Find any court date or due date."
+},
+{
+"p": "need",
+"t": "If your income dropped, file to change (modify) the order. It only changes from the date you file."
+},
+{
+"p": "need",
+"t": "Call the Child Support Helpline: 1-888-208-4485."
+}
+],
+"sits": [
+"Child support and noncustodial parent help",
+"Custody, visitation and family court",
+"Find legal aid or low-cost legal advice"
+],
+"topics": [
+"legal-help-and-rights",
+"child-care-children-and-youth"
+],
+"q": "child support"
+},
+{
+"id": "school",
+"name": "A letter from a school",
+"who": "school",
+"wants": [
+"appt",
+"info",
+"papers"
+],
+"must": [
+"(school district|principal|attendance|absences|truan|\\bIEP\\b|\\bCSE\\b|committee on special education|suspension|superintendent)"
+],
+"plain": "This is about your child at school. It may be about attendance, a meeting, special education, or discipline. You have the right to take part and ask questions.",
+"steps": [
+{
+"p": "must",
+"t": "Find any meeting date and reply if it asks you to."
+},
+{
+"p": "need",
+"t": "You can bring someone with you to school meetings."
+},
+{
+"p": "need",
+"t": "For a suspension or special education issue, ask for the decision in writing."
+}
+],
+"sits": [
+"Disability accommodations and special education disputes",
+"Help staying in school",
+"Tutoring, early learning and literacy"
+],
+"topics": [
+"child-care-children-and-youth",
+"education-and-learning"
+],
+"q": "school"
+}
+]
+}

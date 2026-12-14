@@ -1,0 +1,40 @@
+/* Read my letter. Phone first. Pills only; crimson stays for Quick Exit / the first-step lane (the urgent box is gold). */
+.lt .lt-card{padding:18px 20px;border-radius:24px;margin:0 0 16px}
+.lt h2{margin:0 0 10px;font-size:22px}
+.lt-hide{display:none!important}
+.lt-big{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.lt-btn{min-height:60px;font-size:18px;justify-content:center;display:flex;align-items:center;gap:8px;cursor:pointer;text-align:center}
+.lt-btn:focus-within,.lt-btn:focus-visible{outline:3px solid var(--brhg-gold);outline-offset:3px}
+.lt-small{font-size:14.5px;opacity:.92;margin:10px 0 0}
+.lt-link{background:none;border:0;color:var(--brhg-gold);font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+#typeBox{margin-top:14px;display:grid;gap:8px}#typeBox textarea{width:100%;box-sizing:border-box;font:inherit;min-height:120px}
+.lt-q{font-weight:700;font-size:18px;margin:14px 0 8px}
+.lt-choices{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.lt-choices button{min-height:54px;font-size:16.5px;text-align:left;justify-content:flex-start}
+.lt-choices button[aria-pressed="true"]{background:var(--brhg-gold);color:var(--brhg-gold-ink,#102746)}
+.lt-photo img{max-width:100%;max-height:220px;border-radius:14px;display:block;margin:0 auto 10px}
+.lt-bar{height:12px;border-radius:9999px;background:rgba(255,255,255,.15);overflow:hidden}.lt-bar i{display:block;height:100%;width:3%;background:var(--brhg-gold);transition:width .3s}
+.lt-kind{font-size:clamp(22px,3.2vw,30px);line-height:1.15;margin:4px 0 8px}
+.lt-sure{display:inline-block;font-size:13.5px;border:1px solid rgba(241,214,162,.6);border-radius:9999px;padding:2px 10px;margin-bottom:6px}
+.lt-urgent{border:2px solid var(--brhg-gold);border-radius:18px;padding:10px 14px;margin:10px 0;font-weight:700}
+.lt-plain{font-size:18px;max-width:64ch}
+.lt-dates,.lt-phones{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.lt-dates li{padding:8px 12px;border-radius:14px;background:rgba(255,255,255,.07)}
+.lt-dates li.soon{outline:2px solid var(--brhg-gold)}
+.lt-dates small{display:block;opacity:.85}
+.lt-phones{display:flex;flex-wrap:wrap;gap:8px}
+.lt-steps{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.lt-steps li{display:flex;gap:10px;align-items:flex-start;padding:8px 12px;border-radius:14px;background:rgba(255,255,255,.07)}
+.lt-tag{flex:none;font-size:12px;font-weight:800;text-transform:uppercase;border-radius:9999px;padding:2px 8px;border:1px solid currentColor;margin-top:2px}
+.lt-tag.must{color:var(--brhg-gold)}
+.lt-sit{padding:10px 14px;border-radius:18px;background:rgba(255,255,255,.06);margin:0 0 10px}
+.lt-sit h3{margin:0 0 6px;font-size:17px}
+.lt-place{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between;padding:6px 0;border-top:1px solid rgba(255,255,255,.12)}
+.lt-place b{display:block}.lt-place small{display:block;opacity:.85}
+.lt-row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.lt-row .brhg-pill{min-height:46px}
+.lt-alt{margin-top:10px;font-size:15px}
+.lt-words textarea{width:100%;box-sizing:border-box;font:14px/1.45 ui-monospace,monospace;min-height:160px}
+.lt-priv h2{font-size:18px}
+@media (max-width:560px){.lt .lt-card{padding:14px 14px}.lt-btn{font-size:17px;min-height:58px}.lt-plain{font-size:17px}}
+.lt-kind:focus{outline:none}

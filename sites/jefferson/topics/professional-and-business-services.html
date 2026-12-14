@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" data-root=".." data-county="jefferson" data-cat="professional-and-business-services" data-livepage="cat/professional-and-business-services.html" data-demo="0">
+<!-- Jefferson Resources Hub category template. Per category: copy this file, set data-src to that category's data file, set data-demo="0" for the live site. See README.md. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Professional &amp; Business Services · Jefferson Resources Hub</title>
+<meta name="description" content="Professional &amp; Business Services: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/hub-glass.css">
+<link rel="stylesheet" href="../assets/hub-pop.css">
+<link rel="stylesheet" href="../assets/shell.css">
+
+<link rel="stylesheet" href="../assets/brh-schedule.css">
+<style>:root{--brhg-crackle-gold:url("/images/brh-crackle-gold.webp");--brhg-crackle-gold-size:660px 660px}</style>
+<style>
+/* Category template layout. Colours, glass, pills and tiles come from hub-glass.css (Scott's locked spec).
+   VOICE everyday civic tool, calm and readable
+   IDEA a frosted-ice-blue hub page: river photo at the top, glass controls, picture tiles
+   PICTURE the working three-column page on real Employment & Careers listings
+   COLOUR our royal blue only, in depths; cream ink; gold accent; smoked crimson for urgent help only
+   TYPE Schibsted Grotesk
+   LAYOUT laptop: river header, three columns (topics 290 / feed / tools 270); 1080px tools drop under; phone stacks */
+:root{color-scheme:dark;--ink:var(--brhg-cream);--mute:var(--brhg-ice-2);--line:rgba(185,220,248,.24);--pan:rgba(1,30,120,.42);--pan2:rgba(1,30,120,.62);--hi:rgba(241,214,162,.42);--acc:var(--brhg-gold)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--brhg-gold)}
+:focus-visible{outline:3px solid var(--brhg-gold);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(2vw,16px)}
+/* header over the river */
+.top{position:relative;color:#fff;padding:16px 0 22px;overflow:hidden}
+.river{position:absolute;inset:0;z-index:0}
+.river svg{position:absolute;inset:0;width:100%;height:100%}
+.river::before{content:"";position:absolute;inset:0;z-index:1;background:url("/images/scenic-river.webp") center 38%/cover}
+.river::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(rgba(1,42,170,.22),rgba(1,42,170,.55) 60%,rgba(1,42,170,.92))}
+.rin{position:relative;z-index:1}
+.brand{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:start}
+.brand a{color:#fff;text-decoration:none}
+.brand b{font-size:clamp(22px,3vw,30px);font-weight:800;display:block;line-height:1.1;text-shadow:0 1px 4px rgba(0,0,0,.45)}
+.tag{font-size:14px;opacity:.95}
+.tr-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;padding:18px 0 6px}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance;color:var(--brhg-cream);text-shadow:0 2px 10px rgba(1,20,80,.6)}
+.stats{display:flex;gap:22px;flex-wrap:wrap}
+.stats div{font-size:13px;color:var(--brhg-gold)}
+.stats b{display:block;font-size:26px;color:#fff;line-height:1.1}
+.sbox{position:relative;margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+.sbox .brhg-pill{min-height:52px}
+.sug{position:absolute;left:0;right:0;top:60px;z-index:20;max-height:420px;overflow:auto;display:none;padding:6px}
+.sug.on{display:block}
+.sug h6{margin:0;padding:10px 14px 4px;font-size:13px;color:var(--brhg-gold);font-weight:500}
+.sug button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:9999px;padding:8px 14px;font-size:15px;color:var(--ink)}
+.sug button:hover{background:rgba(127,190,240,.18)}
+.sug small{color:var(--mute)}
+mark{background:var(--hi);color:inherit;border-radius:3px}
+.hrow,.fl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.wx{font-size:14px;margin-left:auto;color:var(--brhg-cream)}
+.hpanel{padding:12px 16px;margin-top:10px;font-size:15px}
+.hpanel[hidden]{display:none}
+.hpanel label{display:inline-flex;gap:6px;align-items:center;margin:4px 14px 4px 0;min-height:32px}
+.hpanel input[type=checkbox]{width:18px;height:18px;accent-color:var(--brhg-gold)}
+.hpanel p{margin:6px 0 0}
+.tp{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tp h4{margin:0 0 6px;font-size:13px;color:var(--brhg-gold);font-weight:600}
+.tp .brhg-pill{display:flex;justify-content:flex-start;margin-bottom:6px;min-height:40px;font-size:14px}
+.hnote{font-size:13px;color:var(--mute);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips .brhg-pill{min-height:36px;padding:4px 14px;font-size:14px}
+.samp{font-size:13px;color:var(--mute);margin:14px 0 12px}
+/* columns */
+.grid{display:grid;grid-template-columns:290px minmax(0,1fr) 270px;gap:20px;align-items:start;padding-bottom:30px}
+.rail{padding:12px}
+.rail h2,.mid h2{font-size:15px;margin:2px 4px 10px;font-weight:700;color:var(--brhg-cream)}
+.left{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto}
+/* topics: oval pills with a round picture */
+.shelf{margin-bottom:8px}
+.topic{width:100%;justify-content:flex-start;text-align:left;padding:6px 14px 6px 6px;min-height:54px}
+.topic .lbl{flex:1;font-size:15px;line-height:1.2}
+.topic .lbl small{display:block;font-weight:400;font-size:12.5px;color:var(--brhg-gold);margin-top:1px}
+.topic[aria-expanded=true] .lbl small{color:var(--brhg-gold-ink)}
+.topic i{flex:none;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 4px 4px 0;transition:transform .15s}
+.shelf.open .topic i{transform:rotate(-135deg);margin:4px 4px 0 0}
+.shelf.sel .topic{outline:2px solid var(--brhg-gold);outline-offset:2px}
+.pic{position:absolute;inset:0;overflow:hidden;background:var(--brhg-royal-deep)}
+.pic svg,.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic img{opacity:0;transition:opacity .3s}
+.pic img.ok{opacity:1}
+.sbody{display:none;padding:8px 2px 4px}
+.shelf.open .sbody{display:block}
+.sbody input{min-height:42px;font-size:16px}
+.vl{position:relative;overflow:auto;margin-top:8px;border-radius:18px;background:rgba(1,24,100,.35)}
+.vl button{position:absolute;left:4px;right:4px;height:34px;margin-top:2px;border:1px solid transparent;border-radius:9999px;background:none;text-align:left;padding:0 12px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.vl button:hover{background:rgba(127,190,240,.16);border-color:var(--line)}
+.sfoot{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute);margin-top:8px;align-items:center;flex-wrap:wrap}
+.sfoot .brhg-pill{min-height:36px;font-size:13.5px;padding:4px 14px}
+.lnk{background:none;border:0;color:var(--brhg-gold);font-weight:700;padding:4px 0;font-size:14px}
+.empty{font-size:14px;color:var(--mute);padding:6px 2px}
+/* middle */
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tabs .brhg-pill{flex:1}
+.opt{font-size:13px;color:var(--mute);margin:-2px 4px 12px}
+.bar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px;font-size:14px;color:var(--mute)}
+.card{margin-bottom:10px;border-radius:20px}
+.card>button{display:block;width:100%;text-align:left;background:none;border:0;padding:14px 18px;color:var(--ink);border-radius:20px}
+.card .nm{font-weight:700;font-size:16.5px}
+.card .meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mute);margin-top:2px}
+.card .meta .sh{color:var(--brhg-gold)}
+.card .sn{font-size:14.5px;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--brhg-cream-soft)}
+.card.open .sn{display:none}
+.det{display:none;padding:0 18px 16px;font-size:15px}
+.card.open .det{display:block}
+.det p{margin:6px 0}
+.det b{color:var(--brhg-gold);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.open-now{color:var(--brhg-gold);font-weight:700}
+.more{width:100%;margin-top:6px}
+.sits{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.sit{flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;padding:16px 28px;min-height:96px}
+.sit b{font-size:16.5px}
+.sit span{font-size:13.5px;font-weight:400;color:var(--brhg-ice-2)}
+/* open hours (kept as Dan approved it) */
+.wk{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr);gap:6px 10px;font-size:14px;align-items:center;padding:14px;border-radius:20px}
+.wk .tr{position:relative;height:22px;background:rgba(1,24,100,.5);border-radius:9999px}
+.wk .tr s{position:absolute;top:3px;bottom:3px;background:linear-gradient(var(--brhg-ice-3),var(--brhg-ice-4));border-radius:9999px}
+.wk .tr s.now{background:linear-gradient(#fbe7bf,var(--brhg-gold))}
+.wk .tr u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--brhg-cream)}
+.wk .nmw{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)!important}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);grid-column:2}
+.days{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.days .brhg-pill{min-height:40px;padding:4px 14px;font-size:14px}
+.guide{margin:6px 0 10px;padding:8px 16px;border-radius:20px;font-size:15px}.guide summary{cursor:pointer;font-weight:700}.guide ol{margin:6px 0 4px;padding-left:20px}.guide a{color:var(--brhg-gold)}
+/* tools */
+.tools{display:grid;gap:10px}
+.tool{width:100%;height:100px;padding:0;text-align:left}
+.tool .pic{z-index:0}
+.tool .brhg-label b{display:block;font-size:16px}
+.tool .brhg-label span{color:var(--brhg-gold);font-size:12.5px;font-weight:400}
+.rnote{font-size:13px;color:var(--mute);margin:10px 4px 2px}
+/* overlay */
+.scrim{position:fixed;inset:0;background:rgba(1,12,48,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.scrim.on{display:flex}
+.dlg{width:min(760px,100%);max-height:min(88vh,900px);display:flex;flex-direction:column;background:var(--brhg-sheen),var(--brhg-glass-deep)}
+.dlg header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.dlg header h3{margin:0;font-size:20px}
+.dlg .bd{padding:16px 18px;overflow:auto}
+.frm{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:12px}
+.frm label{font-size:13px;color:var(--mute);display:grid;gap:4px}
+.frm input,.frm select{min-height:44px;border:var(--brhg-border);border-radius:9999px;padding:0 16px;background:rgba(1,24,100,.6);color:var(--ink);font-size:16px}
+.frm select option,.bd select option{color:#102746;background:#fff}
+.frm textarea{min-height:84px;border:var(--brhg-border);border-radius:18px;padding:10px 16px;background:rgba(1,24,100,.6);color:var(--ink)}
+.bd td select{border:var(--brhg-border);border-radius:9999px;background:rgba(1,24,100,.6);min-height:36px;padding:0 10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+pre.out{white-space:pre-wrap;background:rgba(1,24,100,.55);border:var(--brhg-border);border-radius:18px;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.qcard{border-radius:24px;padding:28px 26px;font-size:22px;line-height:1.3;min-height:150px;display:flex;align-items:center}
+/* builder notes */
+.notes{padding:clamp(24px,4vw,48px) 0}
+.notes .in{padding:22px}
+.notes h2{font-size:26px;line-height:1.1;margin:0 0 6px}
+.ncols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;margin-top:16px}
+.notes h3{font-size:18px;margin:0 0 8px;color:var(--brhg-gold)}
+.notes li{margin-bottom:6px}
+.bad{color:#ffb3bd;font-weight:700}
+/* access options */
+html.a-big body{font-size:18.5px}
+html.a-small body{font-size:14.5px}
+html.a-plain body{filter:grayscale(1) contrast(1.15)}
+html.a-night body.brhg-backdrop{background-color:#011a66;filter:brightness(.82)}
+html.a-calm *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+@media(max-width:1080px){.grid{grid-template-columns:270px minmax(0,1fr)}.right{grid-column:1/-1}.tools{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.left{position:static;max-height:420px}.ncols{grid-template-columns:minmax(0,1fr)}.sbox{grid-template-columns:minmax(0,1fr) auto}.sbox select{grid-column:1/-1}.sbox .brhg-pill{min-height:46px}.wx{margin-left:0;width:100%}.tabs .brhg-pill{flex:1 1 30%;padding:6px 10px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.job .jtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.job .pay{font-weight:700;color:var(--brhg-gold);white-space:nowrap}
+.job .ver{color:var(--brhg-gold)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tags span{border:1px solid rgba(241,214,162,.55);border-radius:9999px;padding:2px 10px;font-size:13px;color:var(--brhg-gold)}
+.fine{font-size:13px;color:var(--mute)}
+.fh{margin:16px 0 8px;font-size:15px;color:var(--brhg-gold)}
+.tagpick{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.tagpick .brhg-pill{min-height:36px;padding:4px 12px;font-size:13.5px;font-weight:500}
+.agree{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:10px 0}
+.agree input{width:20px;height:20px;flex:none;accent-color:var(--brhg-gold)}
+.err{color:#ffc2ca;font-weight:600;min-height:1em}
+.steps{padding-left:20px}.steps li{margin-bottom:6px}
+.frm input[type=time]{color-scheme:dark}
+.hb select{background:transparent;border:0;color:inherit;font-weight:650;min-height:40px;padding:0 4px}
+.hb select option{color:#102746;background:#fff}
+/* new tree: the shell bar carries brand, Access, language, tools and Quick Exit for every page */
+.top .brand,.top .hrow,#accP,#toolsP{display:none!important}
+.loading{padding:30px 6px;font-size:16px}
+</style>
+<link rel="canonical" href="https://jefferson.resourcehubs.org/topics/professional-and-business-services.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><style id="r24-ux">.fl-combo{display:inline-block;max-width:100%}.fl-combo>summary{list-style:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:8px}.fl-combo>summary::-webkit-details-marker{display:none}.fl-combo>summary::after{content:"\25BE";font-size:.9em}.fl-combo[open]>summary::after{content:"\25B4"}.fl-combo .fl-sum{font-weight:400;opacity:.9}.fl-combo .fl-in{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}body.r24-one-bar form.sh-search{display:none!important}</style><style id="left-rail-tighten-dec13">.rail.left .shelf{margin-bottom:4px}.rail.left .topic{min-height:44px;padding:4px 10px 4px 4px}.rail.left .brhg-thumb{width:36px;height:36px;flex:none}.rail.left .topic .lbl{font-size:14px}</style></head>
+<body class="brhg-backdrop" data-page="topic">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Jefferson Resources Hub</b><small>Local help, all in one place · Jefferson County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="/tools/my-list.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <a class="brhg-pill sh-support" href="/support.html">❤ Support the Hub</a>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="/tools/community-tools.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+
+<header class="top">
+ <div class="river" aria-hidden="true"><svg viewBox="0 0 1600 420" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa6c9"/><stop offset="1" stop-color="#d9c7a3"/></linearGradient><linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb9cf"/><stop offset="1" stop-color="#3f6584"/></linearGradient></defs><rect width="1600" height="420" fill="url(#sky)"/><path d="M0 200 C200 150 360 175 520 160 S880 120 1040 150 1380 130 1600 165 V260 H0Z" fill="#6f8aa0" opacity=".7"/><path d="M0 230 C180 200 330 225 520 205 S900 185 1100 215 1420 190 1600 210 V300 H0Z" fill="#3f5f4d"/><path d="M0 290 C300 270 520 300 800 285 S1300 265 1600 290 V420 H0Z" fill="url(#wat)"/><path d="M120 330 h220 M520 350 h300 M980 320 h260 M1300 360 h200" stroke="#e8eef3" stroke-width="3" opacity=".5" stroke-linecap="round"/><path d="M0 250 C140 240 260 262 380 300 L0 420Z" fill="#2c4636"/><path d="M1600 245 C1460 250 1330 275 1240 310 L1600 420Z" fill="#2c4636"/></svg></div>
+ <div class="wrap rin">
+  <div class="brand"><div><a href="/index.html"><b>Jefferson Resources Hub</b></a><span class="tag">Local help, all in one place · Jefferson County, NY</span></div><div class="tr-top"><a class="sup brhg-pill" href="/support.html">Support the Hub</a><button class="qx brhg-pill brhg-pill--crimson" id="qx" type="button">Quick Exit</button></div></div>
+  <p class="crumb brhg-on-backdrop"><a href="../index.html">Home</a> › <span>Professional &amp; Business Services</span></p><div class="head"><h1>Professional &amp; Business Services</h1><div class="stats" id="stats"></div></div><details class="guide brhg-glass" id="guide"><summary>Before you go: three steps</summary><ol><li><b>Call first.</b> Ask if you qualify, what it costs, and what to bring. <em>Prep this call</em> on any listing writes it out for you.</li><li><b>Bring what you have.</b> A photo ID, proof of address and any letters about your situation. No ID? Ask anyway: many places help without one.</li><li><b>If it doesn't work out,</b> try the next listing, <a href="../situations/index.html#build-your-own">build your own plan</a>, or <a href="/guide/peer-advocacy-workspace.html">find a person to help</a>.</li></ol></details>
+  <form class="sbox" id="sform" role="search" autocomplete="off">
+   <input id="q" class="brhg-input" type="search" placeholder="Search Professional &amp; Business Services" aria-label="Search this category">
+   <button type="button" class="hb brhg-pill" id="mic" aria-label="Speak your search"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Speak</span></button>
+   <select id="scope" class="brhg-pill" aria-label="Search scope"><option value="cat">This category</option><option value="hub">Whole hub</option></select>
+   <div class="sug brhg-glass" id="sug" role="listbox"></div>
+  </form>
+  <div class="hrow">
+   <button type="button" class="hb brhg-pill" id="accBtn" aria-expanded="false" aria-controls="accP"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M5 8.5l7 1.5 7-1.5M12 10v5l-3 6M12 15l3 6"/></svg><span>Access</span></button>
+   <label class="hb brhg-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="lang" aria-label="Choose your language"><option value="en">English</option><option>Español</option><option>Français</option><option>Deutsch</option><option>Italiano</option><option>Português</option><option>Polski</option><option>Українська</option><option>Русский</option><option>العربية</option><option>Kreyòl Ayisyen</option><option>中文 (简体)</option><option>한국어</option><option>日本語</option></select></label>
+   <button type="button" class="hb brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsP"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Hub tools</span></button>
+   <span class="wx" id="wx">Weather</span>
+  </div>
+  <div class="hpanel brhg-glass" id="accP" hidden>
+   <label><input type="checkbox" data-a="big"> Bigger text</label><label><input type="checkbox" data-a="small"> Smaller text</label><label><input type="checkbox" data-a="plain"> Plainer colors (black &amp; white)</label><label><input type="checkbox" data-a="night"> Night view</label><label><input type="checkbox" data-a="calm"> Calm motion</label>
+   <p>¿Español? Llame al 211, ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a></p>
+  </div>
+  <div class="hpanel tp brhg-glass" id="toolsP" hidden>
+   <div><h4>My workspace</h4><a class="brhg-pill" href="/tools/my-list.html">My List</a><a class="brhg-pill" href="/apps/tools/personal-calendar.html">My Calendar</a><a class="brhg-pill" href="/apps/my-list/my-day-my-path.html">My Day</a><a class="brhg-pill" href="/apps/my-list/letter-helper.html">Help Me Write</a></div>
+   <div><h4>Get there</h4><a class="brhg-pill" href="/bus-planner.html">Find a Bus</a><a class="brhg-pill" href="/guide/schedule-finder.html">Find Open Now</a><a class="brhg-pill" href="/guide/schedule-finder.html">Schedule Finder</a><a class="brhg-pill" href="/weather.html">Weather</a></div>
+   <div><h4>Find help</h4><a class="brhg-pill" href="/door/101-situations.html">101 Situations</a><a class="brhg-pill" href="/tools/guides-index.html">Step-by-Step Guides</a><a class="brhg-pill" href="/guide/community-navigator.html">Navigator</a><a class="brhg-pill" href="/tools/ayuda.html" lang="es">Ayuda en español</a></div>
+   <div><h4>Community</h4><a class="brhg-pill" href="/events-calendar.html">Upcoming Events</a><a class="brhg-pill" href="/tools/volunteer.html">Volunteering</a><a class="brhg-pill" href="/residents/groups.html">Groups</a><a class="brhg-pill" href="/tools/contact.html">Contact &amp; Corrections</a></div>
+  </div>
+  <div class="fl"><details class="fl-combo"><summary class="brhg-pill">Refine <span class="fl-sum"></span></summary><div class="fl-in">
+   <select id="town" class="brhg-pill" aria-label="Your town"><option value="">Any town</option></select>
+   <select id="day" class="brhg-pill" aria-label="Day"><option value="">Any day</option></select><select id="tod" class="brhg-pill" aria-label="Time of day"><option value="">Any time of day</option></select>
+   
+   <label class="brhg-pill"><input type="checkbox" id="phone"> Has a phone</label>
+   <select id="sort" class="brhg-pill" aria-label="Sort"><option value="rel">Best match</option><option value="az">Name A–Z</option><option value="shelf">By topic</option></select>
+   <input type="checkbox" id="local" hidden></div></details>
+   <div class="chips" id="chips"></div>
+  </div>
+ </div>
+</header>
+<p class="hnote wrap" id="hnote" hidden></p>
+
+<div class="wrap">
+ <div class="grid">
+  <aside class="rail left brhg-glass" aria-label="Browse by topic">
+   <h2>Browse by topic</h2>
+   <div id="shelves"></div>
+  </aside>
+
+  <main class="mid" id="main">
+   <div class="tabs" role="tablist" aria-label="Middle panel options">
+    <button role="tab" class="brhg-pill" id="t-list" aria-selected="true">All listings</button>
+    <button role="tab" class="brhg-pill" id="t-start" aria-selected="false">Start here</button>
+    <button role="tab" class="brhg-pill" id="t-hours" aria-selected="false">Open hours</button>
+   </div>
+   <p class="opt brhg-on-backdrop" id="optnote"></p>
+   <div id="view"></div>
+  </main>
+
+  <aside class="rail right brhg-glass" aria-label="Tools for this section">
+   <h2 id="toolsH">Tools for job seekers</h2>
+   <div class="tools" id="tools"></div>
+   <p class="rnote">Each tool opens over the page, so you keep your place in the list.</p>
+  </aside>
+ </div>
+</div>
+
+
+
+<div class="scrim" id="scrim"><div class="dlg brhg-glass" role="dialog" aria-modal="true" aria-labelledby="dlgt"><header><h3 id="dlgt"></h3><button id="dlgx" class="brhg-pill brhg-pill--icon" aria-label="Close">×</button></header><div class="bd" id="dlgb"></div></div></div>
+
+<script src="../assets/brh-schedule.js"></script>
+<script src="../assets/hub-data.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+let SYN={},SITS=[],TOOLS=[],IMG='/images/';
+let DATA,ALL=[],SHELVES=[],st={q:'',town:'',day:'',tod:'',local:false,phone:false,sort:'rel',shelf:'',view:'list',shown:20,openId:''},inShelf={},openShelves=new Set();
+
+const DEMO=document.documentElement.dataset.demo==='1';
+if(!DEMO)document.querySelectorAll('.notes,.samp').forEach(e=>e.remove());
+$('#view').innerHTML='<p class="loading brhg-on-backdrop">Loading this section…</p>';
+BRHData.loadCategory(document.documentElement.dataset.cat).then(d=>{d.shelves=d.shelves.filter(x=>x.slug!=='unsorted'||x.items.length);DATA=d;init()}).catch(()=>{$('#view').innerHTML='<p class="empty">Listings could not load here. They load from the Hub\'s own pages once this build is on the Hub. <a href="/'+(document.documentElement.dataset.livepage||'')+'">Open this section on the current Hub</a>.</p>'});
+
+function init(){
+ const C=DATA.category;document.title=C.title+' · Jefferson Resources Hub';$('.head h1').textContent=C.title;$('#q').placeholder=C.search_hint||('Search '+C.title);$('#q').setAttribute('aria-label','Search '+C.title);SYN=C.synonyms||{};TOOLS=C.tools||[];IMG=C.img_base||'/images/';SITS=(C.situations||[]).map(x=>({...x,shelf:(DATA.shelves.find(s=>s.slug===x.topic)||{}).no||''}));if(C.tools_heading)$('#toolsH').textContent=C.tools_heading;
+ SHELVES=DATA.shelves.map(s=>({...s,label:s.label||s.name,items:s.items.map(it=>({...it,sh:s.no,shn:s.label||s.name}))}));
+ if(C.jobs){const J=C.jobs;const js={no:J.no||'',slug:'jobs-open-now',name:J.label,label:J.label,glyph:J.glyph||'briefcase',jobs:1,items:[]};SHELVES.unshift(js);const put=list=>{js.items=(list||[]).map(j=>({...j,job:1,sh:js.no,shn:js.label}));ALL=SHELVES.flatMap(s=>s.items)};put(DEMO?J.sample:[]);SITS.forEach(x=>{if(x.topic===js.slug)x.shelf=js.no});if(!DEMO&&J.api)fetch(J.api).then(r=>r.json()).then(x=>{put(x.items||x);renderAll()}).catch(()=>{})}
+ ALL=SHELVES.flatMap(s=>s.items);ALL.forEach(normSch);
+ // test shelf: 1,200 made-up rows
+ const T=["Watertown", "Adams", "Clayton", "Cape Vincent", "Alexandria Bay", "Carthage"],K=['Warehouse','Retail','Kitchen','Office','Health aide','Driver','Cleaning','Seasonal','Tech support','Childcare'];
+ const fake=[];let s=7;if(DEMO)for(let i=1;i<=1200;i++){s=s*16807%2147483647;fake.push({id:'fake'+i,n:`Test employer ${String(i).padStart(4,'0')} · ${K[s%10]}`,t:T[s%6],d:'Made-up row for scale testing.',sh:'19.99',shn:'Big list test (sample)',fake:1})}
+ if(DEMO)SHELVES.push({no:'19.99',slug:'scale-test',name:'Big list test (sample)',label:'Big list test (sample)',glyph:'box',items:fake});
+ const towns=[...new Set(ALL.map(i=>i.t))].sort((a,b)=>a.startsWith('State')?1:b.startsWith('State')?-1:a.localeCompare(b));
+ $('#town').innerHTML+=towns.map(t=>`<option>${esc(t)}</option>`).join('');
+ $('#day').innerHTML=BRHSchedule.selectOptions('Any day');$('#tod').innerHTML=BRHSchedule.periodOptions();
+ const saved=store.get('brh-tpl',{});if(saved.view)st.view=saved.view;
+ bind();renderAll();if(DEMO)renderNotes();renderTools();
+}
+
+function terms(q){return q.toLowerCase().split(/\s+/).filter(Boolean).map(t=>SYN[t]?[t,...SYN[t]]:[t])}
+function hay(it){return it._h||(it._h=[it.n,it.s,it.d,it.a,it.t,it.shn,it.employer,it.type,(it.tags||[]).join(' ')].join(' ').toLowerCase())}
+function score(it,T){let sc=0;for(const alts of T){let best=0;for(const a of alts){if(it.n.toLowerCase().includes(a))best=Math.max(best,5);else if((it.s||'').toLowerCase().includes(a))best=Math.max(best,2);else if(hay(it).includes(a))best=Math.max(best,1)}if(!best)return 0;sc+=best}return sc}
+// Day/time logic lives in brh-schedule.js (shared by every category). These wrap it.
+function normSch(it){if(it._raw)return;it._raw=it.sch||[];const k=BRHSchedule.clean(it._raw);it.hcheck=k.check;const hm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');it.sch=k.slots.map(s=>({day:s.day,start:s.start,end:hm(Math.min(s.b,1439)),noEnd:s.noEnd}))}
+function openOn(it,day,mins){return(it.sch||[]).some(b=>b.day==day&&(mins==null||(tm(b.start)<=mins&&mins<tm(b.end))))}
+let _W={k:null,f:null};function when(){const k=st.day+'|'+st.tod;if(_W.k!==k)_W={k,f:BRHSchedule.fromSelect(st.day,st.tod)};return _W.f}
+function tm(s){const[h,m]=s.split(':').map(Number);return h*60+m}
+function nowParts(){const c=BRHSchedule.clock();return[c.day,c.min]}
+function passes(it,ignoreShelf){
+ if(st.town&&it.t!==st.town)return false;
+ if(st.local&&it.t.startsWith('State'))return false;
+ if(st.phone&&!it.p)return false;
+ if((st.day||st.tod)&&!BRHSchedule.matches(it._raw||it.sch,when()))return false;
+ if(!ignoreShelf&&st.shelf&&it.sh!==st.shelf)return false;
+ return true}
+function results(){
+ const T=terms(st.q);let pool=st.shelf==='19.99'?SHELVES.at(-1).items:ALL;
+ let r=pool.filter(it=>passes(it)).map(it=>({it,sc:T.length?score(it,T):1})).filter(x=>x.sc>0);
+ if(st.sort==='az'||(st.sort==='rel'&&!T.length))r.sort((a,b)=>a.it.n.localeCompare(b.it.n));
+ else if(st.sort==='shelf')r.sort((a,b)=>a.it.sh.localeCompare(b.it.sh)||a.it.n.localeCompare(b.it.n));
+ else r.sort((a,b)=>b.sc-a.sc||a.it.n.localeCompare(b.it.n));
+ return r.map(x=>x.it)}
+function hl(s){const T=terms(st.q).flat().filter(t=>t.length>1);let o=esc(s);if(!T.length)return o;const re=new RegExp('('+T.map(t=>esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');return o.replace(re,'<mark>$1</mark>')}
+
+function renderAll(){renderStats();renderShelves();renderChips();renderView();store.set('brh-tpl',{view:st.view})}
+function renderStats(){const r=results();$('#stats').innerHTML=`<div><b>${r.length}</b>${st.q||st.town||st.day||st.tod||st.local||st.phone||st.shelf?'match now':'listings'}</div><div><b>${SHELVES.filter(s=>s.items.length&&s.no!=='19.99'&&s.slug!=='unsorted').length}</b>topics</div><div><b>${ALL.filter(i=>i.sch&&i.sch.length).length}</b>with known hours</div>`}
+
+function renderShelves(){
+ const T=terms(st.q);
+ $('#shelves').innerHTML=SHELVES.map(s=>{
+  const m=s.items.filter(it=>passes(it,true)&&(!T.length||score(it,T)>0)).length;
+  const filtered=st.q||st.town||st.day||st.tod||st.local||st.phone;
+  const ct=s.items.length===0?'empty':filtered?`${m} of ${s.items.length.toLocaleString()}`:s.items.length.toLocaleString();
+  return `<div class="shelf${openShelves.has(s.no)?' open':''}${st.shelf===s.no?' sel':''}" data-no="${s.no}"><button class="topic brhg-pill" aria-expanded="${openShelves.has(s.no)}"><span class="brhg-thumb">${picHTML(s.img||`tiles-sub/${DATA.category.slug}--${s.slug}.jpg`,s.glyph,s.no)}</span><span class="lbl">${esc(s.label)}<small>${s.failed?'Opens on the Hub':ct==='empty'?'We don\'t have them yet':(filtered?m+' match':'')}</small></span><i></i></button><div class="sbody">${s.items.length?`<input class="brhg-input" type="search" placeholder="Search these ${s.items.length.toLocaleString()}" value="${esc(inShelf[s.no]||'')}" aria-label="Search ${esc(s.label)}"><div class="vl" style="height:${Math.min(s.items.length,9)*38}px"></div><div class="sfoot"><span class="vc"></span><button class="brhg-pill show">Show all in the middle</button></div>`:s.failed?`<p class="empty">This preview can't load this topic. <a href="/${esc(s.page||'')}">Open it on the Hub</a>.</p>`:'<p class="empty">We don\'t have these yet. Know one? <a href="/tools/contact.html">Tell us</a>.</p>'}</div></div>`}).join('');
+ document.querySelectorAll('.shelf.open').forEach(fillList);wirePics($('#shelves'))}
+function shelfItems(no){const s=SHELVES.find(x=>x.no===no),f=(inShelf[no]||'').toLowerCase(),T=terms(st.q);return s.items.filter(it=>passes(it,true)&&(!T.length||score(it,T)>0)&&(!f||it.n.toLowerCase().includes(f))).sort((a,b)=>a.n.localeCompare(b.n))}
+function fillList(el){
+ const no=el.dataset.no,vl=el.querySelector('.vl');if(!vl)return;
+ const items=shelfItems(no),H=38;vl.style.height=Math.max(Math.min(items.length,9),1)*H+'px';
+ el.querySelector('.vc').textContent=`${items.length.toLocaleString()} shown`;
+ const draw=()=>{const a=Math.floor(vl.scrollTop/H),b=Math.min(items.length,a+Math.ceil(vl.clientHeight/H)+4);let h=`<div style="height:${items.length*H}px"></div>`;for(let i=a;i<b;i++)h+=`<button style="top:${i*H}px" data-id="${esc(items[i].id)}" title="${esc(items[i].n)}">${esc(items[i].n)}</button>`;if(!items.length)h='<p class="empty">No matches in this topic.</p>';vl.innerHTML=h};
+ vl.onscroll=draw;draw()}
+
+function renderChips(){const c=[];if(st.q)c.push(['q',`“${st.q}”`]);if(st.shelf)c.push(['shelf',(SHELVES.find(x=>x.no===st.shelf)||{}).label||'']);if(st.town)c.push(['town',st.town]);if(st.day||st.tod)c.push(['day',BRHSchedule.describe(when())]);if(st.local)c.push(['local','Jefferson only']);if(st.phone)c.push(['phone','Has phone']);
+ $('#chips').innerHTML=c.map(([k,l])=>`<button class="brhg-pill" data-k="${k}">${esc(l)} ×</button>`).join('')+(c.length>1?'<button class="brhg-pill" data-k="all">Clear all</button>':'')}
+
+function jobCard(it,preview){const open=preview||st.openId===it.id;const days=(it.sch||[]).length?DAYS.filter((d,i)=>it.sch.some(b=>b.day==i)).join(', ')+' · '+it.sch[0].start+'–'+it.sch[0].end:'';
+ return `<div class="card job brhg-panel${open?' open':''}" data-id="${esc(it.id)}"><button aria-expanded="${open}"><div class="jtop"><span class="nm">${hl(it.n)}</span><span class="pay">${esc(it.pay)}</span></div><div class="meta"><span class="sh">${esc(it.employer)}</span><span>${esc(it.t)}</span><span>${esc(it.type)}</span>${it.verified?'<span class="ver">Checked by the Hub</span>':'<span>Waiting on employer check</span>'}</div><div class="sn">${hl(it.d||'')}</div></button><div class="det"><p>${hl(it.d||'')}</p>${(it.tags||[]).length?`<div class="tags">${it.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:''}<p><b>Pay:</b> ${esc(it.pay)}${it.paid?`, paid ${esc(it.paid.toLowerCase())}`:''}</p>${days?`<p><b>Shifts:</b> ${esc(days)}</p>`:''}${it.openings?`<p><b>Openings:</b> ${esc(it.openings)}</p>`:''}<p><b>How to apply:</b> ${esc(it.apply)}</p>${it.bus?`<p><b>Bus:</b> ${esc(it.bus)}</p>`:''}${it.a?`<p><b>Where:</b> ${esc(it.a)}</p>`:''}${it.p?`<p><b>Call:</b> ${esc(it.p)}</p>`:''}<p class="fine">Posted ${esc(it.posted||'today')} · comes down ${esc(it.expires||'in 21 days')}. Never pay a fee to apply for a job.</p>${preview?'':`<div class="acts">${it.w?`<a class="brhg-pill brhg-pill--gold" href="${esc(it.w)}" target="_blank" rel="noopener">Apply online</a>`:''}<button class="brhg-pill" data-tool="tracker" data-for="${esc(it.id)}">Add to my tracker</button><button class="brhg-pill" data-tool="call" data-for="${esc(it.id)}">Prep this call</button><button class="brhg-pill" data-report="${esc(it.id)}">Report this post</button></div>`}</div></div>`}
+function card(it){if(it.job)return jobCard(it);const open=st.openId===it.id;const S=BRHSchedule.status(it._raw||it.sch);const on=S.state==='open'||S.state==='soon';
+ return `<div class="card brhg-panel${open?' open':''}" data-id="${esc(it.id)}"><button aria-expanded="${open}"><div class="nm">${hl(it.n)}</div><div class="meta"><span class="sh">${esc(it.shn)}</span><span>${esc(it.t)}</span>${it.p?`<span>${esc(it.p)}</span>`:''}${it.sch.length||it.hcheck?`<span class="${on?'open-now':'brhs-st '+S.state}">${esc(S.text)}</span>`:''}</div><div class="sn">${hl(it.d||'')}</div></button><div class="det">${it.d?`<p>${hl(it.d)}</p>`:''}${it.s?`<p><b>Who it serves:</b> ${hl(it.s)}</p>`:''}${it.bus?`<p><b>Bus:</b> ${esc(it.bus)}</p>`:''}${it.a?`<p><b>Where:</b> ${esc(it.a)}</p>`:''}${BRHSchedule.lines(it._raw||it.sch).length?`<p><b>Hours:</b> ${BRHSchedule.lines(it._raw).map(esc).join('<br>')}</p>`:''}${it.h?`<p><b>Hours note:</b> ${esc(it.h)}</p>`:''}${it.p?`<p><b>Call:</b> <a href="tel:${esc(it.p.split(/[;,]/)[0].replace(/[^\d+]/g,''))}">${esc(it.p)}</a></p>`:''}${it.e?`<p><b>Email:</b> ${esc(it.e)}</p>`:''}<div class="acts">${it.w?`<a class="brhg-pill" href="${esc(it.w)}" target="_blank" rel="noopener">Website</a>`:''}<button class="brhg-pill brhg-pill--gold" data-tool="call" data-for="${esc(it.id)}">Prep this call</button><button class="brhg-pill" data-tool="before" data-for="${esc(it.id)}">Before you go</button>${document.documentElement.dataset.cat==='employment-and-careers'?`<button class="brhg-pill" data-tool="tracker" data-for="${esc(it.id)}">Add to job tracker</button>`:''}</div></div></div>`}
+
+const NOTES={list:'Option A: the middle shows every listing that matches the search, filters and the topic you pick. Best for people who already know what they want.',start:'Option B: the middle opens with plain-language situations. Each one jumps to the right topics and tools. Best for first-time visitors.',hours:'Option C: the middle shows who is open and when, drawn as a week of hours. Only listings with recorded hours appear.'};
+function renderView(){
+ document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.id==='t-'+st.view));
+ $('#optnote').textContent='';
+ if(st.view==='list'){const r=results(),sh=st.shelf&&SHELVES.find(s=>s.no===st.shelf);
+  $('#view').innerHTML=`<div class="bar brhg-on-backdrop"><span>Showing ${Math.min(st.shown,r.length).toLocaleString()} of ${r.length.toLocaleString()}${sh?` in ${esc(sh.label)}`:' in this section'}</span>${st.shelf?'<button class="brhg-pill" style="min-height:36px;font-size:13.5px" data-k="shelf">See all topics</button>':''}</div>${r.length?r.slice(0,st.shown).map(card).join(''):'<p class="empty">Nothing matches. Try fewer words, or clear a filter above.</p>'}${r.length>st.shown?`<button class="more brhg-pill" id="more">Show ${Math.min(20,r.length-st.shown)} more (${(r.length-st.shown).toLocaleString()} left)</button>`:''}`}
+ else if(st.view==='start')$('#view').innerHTML=`<div class="sits">${SITS.map((s,i)=>`<button class="sit brhg-pill" data-sit="${i}"><b>${esc(s.t)}</b><span>${esc(s.d)}</span></button>`).join('')}</div>`;
+ else renderHours()}
+
+function renderHours(){
+ const[d0,m0]=nowParts();if(st.hday==null)st.hday=d0;const day=st.hday;
+ const r=ALL.filter(it=>passes(it,false)&&(it.sch||[]).some(b=>b.day==day)).sort((a,b)=>tm(a.sch.find(x=>x.day==day).start)-tm(b.sch.find(x=>x.day==day).start));
+ const S=6*60,E=21*60,p=v=>Math.max(0,Math.min(100,(v-S)/(E-S)*100));
+ $('#view').innerHTML=`<div class="days">${DAYS.map((d,i)=>`<button class="brhg-pill" data-hd="${i}" aria-pressed="${i===day}">${d}${i===d0?' (today)':''}</button>`).join('')}</div>${r.length?`<div class="wk brhg-panel">${r.map(it=>{const bs=it.sch.filter(b=>b.day==day);return`<button class="lnk nmw" data-id="${esc(it.id)}" title="${esc(it.n)}" style="color:var(--ink);font-weight:500;text-align:left">${esc(it.n)}</button><div class="tr">${bs.map(b=>`<s class="${day===d0&&tm(b.start)<=m0&&m0<tm(b.end)?'now':''}" style="left:${p(tm(b.start))}%;width:${p(tm(b.end))-p(tm(b.start))}%" title="${b.start}–${b.end}"></s>`).join('')}${day===d0&&m0>S&&m0<E?`<u style="left:${p(m0)}%"></u>`:''}</div>`}).join('')}<div class="axis"><span>6 AM</span><span>9</span><span>Noon</span><span>3 PM</span><span>6</span><span>9 PM</span></div></div><p class="samp" style="margin-top:12px">Green means open right now. The red line is the current time. ${ALL.length-ALL.filter(i=>i.sch&&i.sch.length).length} listings have no recorded hours, so they are not shown here.</p>`:'<p class="empty">No listings with recorded hours on this day.</p>'}`}
+
+// tools
+const GL={briefcase:'M3 8h18v12H3zM8 8V5h8v3M3 13h18M11 12h2v2h-2z',search:'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.5 15.5 21 21',building:'M4 21V5l8-2v18M12 8h8v13M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2M2 21h20',clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 7v5l3 2',landmark:'M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 21h18',compass:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.5 8.5l-2 5-5 2 2-5z',doc:'M6 3h9l4 4v14H6zM9 11h7M9 15h7M9 19h4',wrench:'M14.5 6.5a4 4 0 0 0 5 5L12 19a2 2 0 0 1-3-3l7.5-7.5a4 4 0 0 0-2-2z',hammer:'M4 20l9-9M11 5l4-2 6 6-2 4-3-3-2 2-3-3z',gear:'M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zM12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1',sprout:'M12 21v-9M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 14c0-4 3-7 7-7 0 4-3 7-7 7z',paper:'M7 3h10v18H7zM10 8h4M10 12h4M12 16v.5',hand:'M7 12V6a1.5 1.5 0 0 1 3 0v5M10 11V4.5a1.5 1.5 0 0 1 3 0V11M13 11V5.5a1.5 1.5 0 0 1 3 0V12M16 12V8.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-3l-2.5-4.5a1.5 1.5 0 0 1 2.5-1.5L7 13',chair:'M7 3v10h10V3M5 13h14M7 13l-1 8M17 13l1 8',umbrella:'M3 12a9 9 0 0 1 18 0zM12 12v7a2 2 0 0 1-4 0',box:'M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10',list:'M5 4h14v17H5zM8 9h8M8 13h8M8 17h5',chat:'M3 5h13v9H8l-4 3v-3H3zM18 9h3v9h-1v3l-3-3h-6v-2',phone:'M6 3l4 4-2.5 2.5a12 12 0 0 0 7 7L17 14l4 4-3 3C10 21 3 14 3 6z',bus:'M5 4h14a1 1 0 0 1 1 1v12H4V5a1 1 0 0 1 1-1zM4 11h16M7 20.5a1.5 1.5 0 1 0 0-.1M17 20.5a1.5 1.5 0 1 0 0-.1'};
+const HUES=[[214,62],[206,70],[220,58],[210,48],[202,66],[218,72],[208,55],[224,60],[212,40],[204,58],[216,50],[222,66],[206,46],[210,64],[200,52],[218,44]];
+function hashN(k){let h=7;for(const c of String(k))h=(h*31+c.charCodeAt(0))>>>0;return h}
+function paint(key,glyph){const n=hashN(key),[h,sat]=HUES[n%HUES.length],x=40+(n%5)*12;const g=GL[glyph]||GL.box;
+ return `<svg viewBox="0 0 300 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="k${n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="hsl(${h} ${sat}% 70%)"/><stop offset="1" stop-color="hsl(${(h+30)%360} ${sat}% 52%)"/></linearGradient></defs><rect width="300" height="120" fill="url(#k${n})"/><circle cx="${x}" cy="30" r="16" fill="hsl(45 90% 88%)" opacity=".75"/><path d="M0 70 C60 55 110 66 160 58 S250 48 300 60 V120 H0Z" fill="hsl(${h} ${sat-8}% 36%)" opacity=".75"/><path d="M0 92 C80 82 150 98 300 86 V120 H0Z" fill="hsl(${h} ${sat-6}% 24%)"/><path d="M60 104 h60 M170 98 h50" stroke="hsl(${h} 40% 85%)" stroke-width="2" opacity=".5" stroke-linecap="round"/><g transform="translate(238 14) scale(2.3)" fill="none" stroke="hsl(40 100% 94%)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".6"><path d="${g}"/></g></svg>`}
+function picHTML(img,glyph,key){return `<span class="pic">${paint(key,glyph)}<img src="${esc(IMG+img)}" alt="" loading="lazy"></span><span class="brhg-shade"></span>`}
+function wirePics(root){root.querySelectorAll('.pic img:not([data-w])').forEach(im=>{im.dataset.w=1;const ok=()=>{if(im.naturalWidth)im.classList.add('ok')};if(im.complete)ok();else im.addEventListener('load',ok)})}
+function renderTools(){$('#tools').innerHTML=TOOLS.map(t=>`<button class="tool brhg-tile" data-tool="${esc(t.id)}">${picHTML(t.img||'',t.glyph,'tool-'+t.id)}<span class="brhg-label"><b>${esc(t.t)}</b><span>${esc(t.d)}</span></span></button>`).join('');wirePics($('#tools'))}
+let lastFocus=null;
+function openDlg(t,html){lastFocus=document.activeElement;$('#dlgt').textContent=t;$('#dlgb').innerHTML=html;$('#scrim').classList.add('on');$('#dlgx').focus()}
+function closeDlg(){$('#scrim').classList.remove('on');lastFocus&&lastFocus.focus()}
+const byId=id=>ALL.find(i=>i.id===id);
+function tool(k,forId){const it=forId&&byId(forId);const cfg=TOOLS.find(t=>t.id===k)||{};
+ if(k==='before'){const sel=it||(st.openId&&byId(st.openId));const q=new URLSearchParams({embed:'1',lane:DATA.category.name+' '+DATA.category.slug,sub:sel?sel.shn:((SHELVES.find(x=>x.no===st.shelf)||{}).label||'')});if(sel){q.set('place',sel.n);if(sel.p)q.set('phone',sel.p);if(sel.a)q.set('addr',sel.a);const hrs=(BRHSchedule.lines(sel._raw||sel.sch)||[]).join('; ')||sel.h||'';if(hrs)q.set('hours',hrs)}const u='/apps/tools/before-you-go.html?'+q.toString();openDlg('Before you go'+(sel?' — '+sel.n:''),`<iframe src="${esc(u)}" title="Before you go" style="width:100%;height:72vh;border:0;border-radius:8px"></iframe><p class="samp"><a href="${esc(u.replace('embed=1',''))}">Open Before you go full screen</a></p>`);return}
+ if(k==='postjob'){postJob();return}
+ if(!['tracker','resume','interview','call','papers','bus'].includes(k)){if(cfg.link)openDlg(cfg.t,`<iframe src="${esc(cfg.link)}" title="${esc(cfg.t)}" style="width:100%;height:70vh;border:0;border-radius:8px"></iframe><p class="samp"><a href="${esc(cfg.link)}">Open ${esc(cfg.t)} full screen</a></p>`);return}
+ if(k==='tracker'){let rows=store.get('brh-apps',[]);if(it&&!rows.some(r=>r.w===it.n))rows.unshift({w:it.n,r:'',d:new Date().toLocaleDateString(undefined,{month:'short',day:'numeric'}),s:'To apply'});store.set('brh-apps',rows);
+  const draw=()=>{$('#trk').innerHTML=rows.map((r,i)=>`<tr><td>${esc(r.w)}</td><td>${esc(r.r)}</td><td>${esc(r.d)}</td><td><select data-i="${i}" aria-label="Status">${['To apply','Applied','Interview set','Offer','Not this time'].map(s=>`<option${s===r.s?' selected':''}>${s}</option>`).join('')}</select></td><td><button class="lnk" data-del="${i}">Remove</button></td></tr>`).join('')};
+  openDlg('Job application tracker',`<form class="frm" id="tf"><label>Where<input id="tw" required></label><label>Job or role<input id="tr"></label><label>Date<input id="td" placeholder="Dec 6"></label><label>&nbsp;<button class="brhg-pill brhg-pill--gold">Add</button></label></form><div class="scroll"><table><thead><tr><th>Where</th><th>Role</th><th>Date</th><th>Status</th><th></th></tr></thead><tbody id="trk"></tbody></table></div><p class="samp"><strong>Keep track of jobs you applied to</strong> — where, what role, date, and where it stands. Saved on this device only, no account. Rows are only yours; no example rows.</p>`);draw();
+  $('#tf').onsubmit=e=>{e.preventDefault();rows.unshift({w:$('#tw').value,r:$('#tr').value,d:$('#td').value,s:'To apply'});store.set('brh-apps',rows);e.target.reset();draw()};
+  $('#trk').onchange=e=>{rows[e.target.dataset.i].s=e.target.value;store.set('brh-apps',rows)};
+  $('#trk').onclick=e=>{const i=e.target.dataset.del;if(i!=null){rows.splice(i,1);store.set('brh-apps',rows);draw()}}}
+ else if(k==='resume'){openDlg('Resume starter',`<div class="frm"><label>Full name<input id="rn" value="Jordan Ellis"></label><label>Phone<input id="rp" value="607-555-0142"></label><label>Town<input id="rt" value="Watertown, NY"></label><label>Goal<input id="rg" value="Warehouse or retail, full time"></label></div><div class="frm"><label>Last job (title, place, years)<textarea id="rj">Stock associate, Dollar store, 2023–2025
+Loaded trucks, kept shelves full, trained 3 new hires</textarea></label><label>Skills (comma separated)<textarea id="rs">Forklift certified, inventory, customer service, Spanish</textarea></label></div><pre class="out" id="ro"></pre><button class="brhg-pill brhg-pill--gold" id="rc">Copy resume text</button> <span class="samp" id="rcm"></span>`);
+  const up=()=>{$('#ro').textContent=`${$('#rn').value.toUpperCase()}\n${$('#rt').value} · ${$('#rp').value}\n\nGOAL\n${$('#rg').value}\n\nEXPERIENCE\n${$('#rj').value}\n\nSKILLS\n${$('#rs').value.split(',').map(s=>'• '+s.trim()).filter(s=>s.length>2).join('\n')}`};
+  $('#dlgb').oninput=up;up();$('#rc').onclick=()=>navigator.clipboard.writeText($('#ro').textContent).then(()=>$('#rcm').textContent='Copied.',()=>$('#rcm').textContent='Copy not allowed here; select the text instead.')}
+ else if(k==='interview'){const Q=['Tell me about yourself.','Why do you want to work here?','Tell me about a time you solved a problem at work.','What is your biggest strength?','Tell me about a time you had a conflict with a co-worker.','Why did you leave your last job?','Can you explain this gap in your work history?','What hours and days can you work?','Do you have reliable transportation?','Where do you see yourself in a year?','Do you have any questions for us?'];let i=0;
+  openDlg('Interview practice',`<div class="qcard brhg-glass" id="qq"></div><div class="det" style="display:block;padding:12px 0"><p class="samp">Say your answer out loud. Aim for about one minute: what happened, what you did, how it turned out.</p><div class="acts"><button class="brhg-pill" id="qp">Previous</button><button class="brhg-pill brhg-pill--gold" id="qn">Next question</button><button class="brhg-pill" id="qs">Shuffle</button></div></div>`);
+  const sh=()=>$('#qq').textContent=`${i+1} of ${Q.length}: ${Q[i]}`;sh();$('#qn').onclick=()=>{i=(i+1)%Q.length;sh()};$('#qp').onclick=()=>{i=(i+Q.length-1)%Q.length;sh()};$('#qs').onclick=()=>{i=Math.floor(Math.random()*Q.length);sh()}}
+ else if(k==='call'){const scoped=st.shelf?ALL.filter(x=>x.sh===st.shelf):ALL;const opts=scoped.filter(x=>x.p).sort((a,b)=>a.n.localeCompare(b.n));const cur=(it&&it.p)?it:opts[0];const jobs=document.documentElement.dataset.cat==='employment-and-careers';
+  openDlg('Call prep',`<div class="frm"><label>Who are you calling? <small>(${st.shelf?'this topic only':'this section only'} — type to search)</small><input id="cw" list="cwl" value="${esc(cur?cur.n:'')}" autocomplete="off"><datalist id="cwl">${opts.map(o=>`<option value="${esc(o.n)}">`).join('')}</datalist></label><label>What do you need?<select id="cn">${(jobs?['A job or work placement','Help with my resume','Job training','Help because of a disability','Help because of a record']:['Help with this','To ask if I qualify','Hours or an appointment','What to bring','A problem with a letter or bill']).map(x=>`<option>${x}</option>`).join('')}</select></label></div><pre class="out" id="co"></pre><button class="brhg-pill brhg-pill--gold" id="cc">Copy</button> <span class="samp" id="ccm"></span>`);
+  const up=()=>{const o=opts.find(x=>x.n===$('#cw').value)||cur;if(!o){$('#co').textContent='Pick a place from the list as you type.';return}$('#co').textContent=`CALL: ${o.n}\nNUMBER: ${o.p}${o.h?`\nHOURS: ${o.h}`:''}\n\nSAY: "Hi, my name is ____. I'm calling about ${$('#cn').value.toLowerCase()}. Is this the right place to ask?"\n\nASK:\n• Do I qualify? What do I need to bring?\n• Is there a cost?\n• Can I come in, or do I need an appointment?\n• Who should I ask for next time?\n\nWRITE DOWN: name of person ____  date ____  next step ____`};
+  $('#dlgb').onchange=up;up();$('#cc').onclick=()=>navigator.clipboard.writeText($('#co').textContent).then(()=>$('#ccm').textContent='Copied.',()=>$('#ccm').textContent='Copy not allowed here.')}
+ else if(k==='papers'){openDlg('Working papers check',`<div class="frm"><label>Age<select id="pa">${[13,14,15,16,17,18].map(a=>`<option${a===15?' selected':''}>${a}</option>`).join('')}</select></label><label>In school?<select id="ps"><option>Yes</option><option>No</option></select></label></div><div id="pr" style="font-size:17px"></div><p class="samp">New York working papers come from your school (or the school district office in summer). Hour limits are set by state law; confirm with the school or NYS Department of Labor.</p>`);
+  const up=()=>{const a=+$('#pa').value,sc=$('#ps').value==='Yes';$('#pr').innerHTML=a<14?'<p><b>Under 14:</b> only a few kinds of work are allowed (for example newspaper carrier or some farm work). Ask the school about permits.</p>':a<16?'<p><b>You need form AT-23</b> (blue working papers) for ages 14 and 15. Bring proof of age and a parent signature to your school.</p><p>While school is in session, hours are short (about 3 a day on school days). Summer allows more.</p>':a<18?`<p><b>You need form AT-24</b> (green working papers) for ages 16 and 17.</p><p>${sc?'Students have daily and weekly hour limits on school nights.':'Out-of-school minors can get a full-time certificate (AT-25) in some cases; ask the district.'}</p>`:'<p><b>No working papers needed</b> at 18 or older.</p>'};
+  $('#dlgb').onchange=up;up()}
+ else if(k==='bus'){openDlg('Plan a trip there',`<p>On the live site this overlay would load the hub's own Bus Planner and Before You Go tools inside this window, so nobody leaves the page.</p><div class="acts" style="display:flex;gap:8px;flex-wrap:wrap"><a class="brhg-pill brhg-pill--gold" href="/bus-planner.html" target="_blank" rel="noopener">Open Bus Planner</a><a class="brhg-pill" href="/apps/tools/before-you-go.html" target="_blank" rel="noopener">Before You Go checklist</a></div>`)}}
+
+const JT=['Full-time','Part-time','Temporary','Day labor / same-day pay','Seasonal','Youth job or internship'];
+const JTAGS=['No experience needed','No diploma needed','Training provided','Fair chance employer','Ages 16–17 welcome','On a bus line','Wheelchair accessible','Same-day pay','Spanish speakers wanted'];
+const SCAM=/(wire|gift ?card|crypto|bitcoin|western union|cash app|money order|training fee|starter kit|pay (a|the) fee)/i;
+function postJob(){let draft=store.get('brh-jobdraft',{});
+ const f=(id,l,a='')=>`<label>${l}<input id="${id}" value="${esc(draft[id]||'')}" ${a}></label>`;
+ openDlg('Looking to hire? Post a job',`<p class="fine" style="margin-top:0">Free for employers in Jefferson County. A Hub reviewer checks every post before residents see it, usually within two business days. No account needed. Posts come down after 21 days unless you renew them.</p>
+ <form id="pj" novalidate><h4 class="fh">Your business</h4><div class="frm">${f('j_emp','Business name *','required')}${f('j_bph','Business phone (we call to check) *','required inputmode="tel"')}${f('j_web','Website (optional)')}${f('j_who','Contact first name *','required')}</div>
+ <h4 class="fh">The job</h4><div class="frm">${f('j_title','Job title *','required')}<label>Kind of job *<select id="j_type">${JT.map(t=>`<option${draft.j_type===t?' selected':''}>${t}</option>`).join('')}</select></label>${f('j_town','Town where the work is *','required')}${f('j_open','Openings','inputmode="numeric"')}${f('j_bus','Nearest bus route (optional)')}</div>
+ <div class="frm"><label style="grid-column:1/-1">What the work is *<textarea id="j_desc" required>${esc(draft.j_desc||'')}</textarea></label></div>
+ <div class="tagpick">${JTAGS.map(t=>`<label class="brhg-pill"><input type="checkbox" value="${esc(t)}"${(draft.tags||[]).includes(t)?' checked':''}> ${esc(t)}</label>`).join('')}</div>
+ <h4 class="fh">Pay and shifts</h4><div class="frm">${f('j_pay1','Pay from ($) *','required inputmode="decimal"')}${f('j_pay2','Pay up to ($)','inputmode="decimal"')}<label>Per *<select id="j_per"><option>hour</option><option>day</option><option>year</option></select></label><label>Paid<select id="j_paid"><option>Weekly</option><option>Every two weeks</option><option>Same day</option></select></label></div>
+ <div class="days" id="j_days">${DAYS.map((d,i)=>`<button type="button" class="brhg-pill" aria-pressed="${(draft.days||[1,2,3,4,5]).includes(i)}" data-d="${i}">${d}</button>`).join('')}</div>
+ <div class="frm">${f('j_s','Shift starts','type="time" value="08:00"')}${f('j_e','Shift ends','type="time" value="16:30"')}</div>
+ <h4 class="fh">How to apply</h4><div class="frm"><label>Residents should *<select id="j_how"><option>Apply online</option><option>Call</option><option>Walk in</option><option>Email</option></select></label>${f('j_howv','Link, phone, email or walk-in address and times *','required')}${f('j_pph','Phone to show the public (optional)')}</div>
+ <label class="agree"><input type="checkbox" id="j_ok"> This is a real, open job. The pay is correct. Job seekers are never asked to pay anything.</label>
+ <p class="err" id="j_err" role="alert"></p><div class="acts"><button class="brhg-pill brhg-pill--gold">Preview my post</button></div></form>${mine()}`);
+ if(draft.j_per)$('#j_per').value=draft.j_per;if(draft.j_how)$('#j_how').value=draft.j_how;
+ $('#j_days').onclick=e=>{const b=e.target.closest('button');if(b)b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')};
+ $('#pj').oninput=()=>store.set('brh-jobdraft',read());
+ $('#pj').onsubmit=e=>{e.preventDefault();const v=read(),err=[];store.set('brh-jobdraft',v);
+  for(const[k,l]of[['j_emp','business name'],['j_bph','business phone'],['j_who','contact name'],['j_title','job title'],['j_town','town'],['j_desc','what the work is'],['j_pay1','pay'],['j_howv','how to apply']])if(!v[k])err.push(l);
+  if(v.j_pay1&&!(+v.j_pay1>0))err.push('pay as a number');if(v.j_pay2&&+v.j_pay2<+v.j_pay1)err.push('a top pay that is not below the starting pay');
+  if(!$('#j_ok').checked)err.push('the check box at the bottom');
+  if(err.length){$('#j_err').textContent='Please add: '+err.join(', ')+'.';return}
+  const flag=SCAM.test(v.j_desc+' '+v.j_howv);
+  const job={id:'mine-'+Date.now(),n:v.j_title,employer:v.j_emp,t:v.j_town,type:v.j_type,pay:`$${(+v.j_pay1).toFixed(2)}${v.j_pay2?'–$'+(+v.j_pay2).toFixed(2):''} ${v.j_per==='hour'?'an hour':v.j_per==='day'?'a day':'a year'}`,paid:v.j_paid,openings:v.j_open,bus:v.j_bus,d:v.j_desc,tags:v.tags,apply:`${v.j_how}: ${v.j_howv}`,p:v.j_pph,sch:v.days.map(d=>({day:d,start:v.j_s||'08:00',end:v.j_e||'16:30'})),posted:'when approved',expires:'21 days after that',verified:false};
+  $('#dlgb').innerHTML=`<p>This is how residents will see your post once it is approved:</p>${jobCard(job,true)}${flag?'<p class="err">Your post mentions a payment method that scammers often use. A reviewer will look at it closely before it shows.</p>':''}<div class="acts"><button class="brhg-pill" id="j_back">Edit</button><button class="brhg-pill brhg-pill--gold" id="j_send">Send for review</button></div>`;
+  $('#j_back').onclick=postJob;
+  $('#j_send').onclick=()=>{const m=store.get('brh-jobposts',[]);m.unshift({t:job.n,e:job.employer,at:new Date().toLocaleDateString(undefined,{month:'short',day:'numeric'})});store.set('brh-jobposts',m);store.set('brh-jobdraft',{});
+   $('#dlgb').innerHTML=`<h4 class="fh" style="margin-top:0">Saved on this device</h4><p class="fine">When job posting opens, this is how it works:</p><ol class="steps"><li>A Hub reviewer calls ${esc(v.j_bph)} to check the business and the opening.</li><li>Once approved, your post shows under Jobs open now on Employment &amp; Careers, and in search.</li><li>It comes down by itself after 21 days. No account needed: you get a private manage link to renew it, mark it filled, or change it. Keep it like a receipt.</li></ol><p class="fine"><b>Your manage link</b> (sample): /jobs/manage#1234.k7Qx…</p><p class="fine">Job posting is not open yet, so nothing was sent. Your post is kept on this device only.</p>${mine()}`}};
+ function read(){const g=id=>($('#'+id)||{}).value?.trim()||'';const v={};['j_emp','j_bph','j_web','j_who','j_title','j_type','j_town','j_open','j_bus','j_desc','j_pay1','j_pay2','j_per','j_paid','j_s','j_e','j_how','j_howv','j_pph'].forEach(k=>v[k]=g(k));v.tags=[...document.querySelectorAll('.tagpick input:checked')].map(x=>x.value);v.days=[...document.querySelectorAll('#j_days [aria-pressed=true]')].map(x=>+x.dataset.d);return v}
+ function mine(){const m=store.get('brh-jobposts',[]);return m.length?`<h4 class="fh">Your posts waiting for review</h4><ul class="steps">${m.slice(0,5).map(x=>`<li>${esc(x.t)} · ${esc(x.e)} · sent ${esc(x.at)}</li>`).join('')}</ul>`:''}
+}
+function renderNotes(){
+ $('#ctab tbody').innerHTML=DATA.shelves.filter(s=>s.slug!=='unsorted').map(s=>`<tr><td>${s.no}</td><td>${esc(s.name)}</td><td class="n">${s.items.length}</td><td class="n${s.badge!=null&&s.badge!==s.items.length?' bad':''}">${s.badge??'none'}</td></tr>`).join('');
+ const shown=DATA.shelves.reduce((a,s)=>a+(s.slug==='unsorted'?0:s.items.length),0),un=DATA.shelves.at(-1).items.length,empty=DATA.shelves.filter(s=>!s.items.length).map(s=>s.name),noTown=ALL.filter(i=>i.t.startsWith('State')).length;
+ $('#finds').innerHTML=[`The live category page shows <b>6 of 6</b>, <b>30 of 228</b> and <b>Page 1 of 8</b> at the same time, from two different filter scripts. Your inventory counts <b>319</b>. The subfolder pages actually hold <b>${shown}</b>.`,`Only 30 listings are built into the category page's HTML, so its search and town filter can only see those 30, never the whole section.`,`${empty.length} subfolders are empty on the live site: ${empty.map(esc).join(', ')}.`,`${un} listings show on the category page but sit in no subfolder.`,`${noTown} listings have no Jefferson County town on record (statewide programs, or a missing town field).`].map(x=>`<li>${x}</li>`).join('')}
+
+function bind(){
+ const note=m=>{const n=$('#hnote');n.textContent=m;n.hidden=!m};
+ const tog=(btn,pan)=>{const o=$(btn).getAttribute('aria-expanded')!=='true';['#accBtn','#toolsBtn'].forEach(b=>$(b).setAttribute('aria-expanded','false'));$('#accP').hidden=$('#toolsP').hidden=true;$(btn).setAttribute('aria-expanded',o);$(pan).hidden=!o};
+ $('#accBtn').onclick=()=>tog('#accBtn','#accP');$('#toolsBtn').onclick=()=>tog('#toolsBtn','#toolsP');
+ const acc=store.get('brh-acc',{});
+ document.querySelectorAll('#accP input').forEach(c=>{c.checked=!!acc[c.dataset.a];document.documentElement.classList.toggle('a-'+c.dataset.a,c.checked);c.onchange=()=>{if(c.checked&&(c.dataset.a==='big'||c.dataset.a==='small')){const o=c.dataset.a==='big'?'small':'big';const oc=document.querySelector(`#accP [data-a=${o}]`);oc.checked=false;acc[o]=false;document.documentElement.classList.remove('a-'+o)}acc[c.dataset.a]=c.checked;store.set('brh-acc',acc);document.documentElement.classList.toggle('a-'+c.dataset.a,c.checked);}});
+ 
+ $('#lang').onchange=e=>note(e.target.value==='en'?'':`On the live site this switches the whole page to ${e.target.value} using the hub's existing translator. The preview stays in English.`);
+ $('#mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){note('Voice search needs Chrome, Edge or Safari. You can type instead.');return}try{const r=new SR();r.lang='en-US';$('#mic').classList.add('rec');r.onresult=e=>{const t=e.results[0][0].transcript;$('#q').value=t;st.q=t;st.view='list';st.shown=20;renderAll()};r.onerror=()=>note('Voice search works on the live site. This preview is not allowed to use the microphone.');r.onend=()=>$('#mic').classList.remove('rec');r.start()}catch(err){$('#mic').classList.remove('rec');note('Voice search isn’t available in this browser. You can type instead.')}};
+ $('#qx').onclick=()=>{document.body.innerHTML='<p style="font:20px system-ui;padding:40px">Weather for Jefferson County</p>';try{location.replace('https://weather.com')}catch(e){}};
+ document.addEventListener('click',e=>{if(!e.target.closest('#accP,#toolsP,#accBtn,#toolsBtn')){['#accBtn','#toolsBtn'].forEach(b=>$(b).setAttribute('aria-expanded','false'));$('#accP').hidden=$('#toolsP').hidden=true}});
+ let t;$('#q').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{st.q=e.target.value.trim();st.shown=20;renderAll();sug()},120)};
+ $('#sform').onsubmit=e=>{e.preventDefault();$('#sug').classList.remove('on');if($('#scope').value==='hub'){const u='/search.html?q='+encodeURIComponent(st.q);location.href=window.BRH_SHELL&&BRH_SHELL.href?BRH_SHELL.href(u):u;return}st.view='list';renderAll()};
+ $('#q').onblur=()=>setTimeout(()=>$('#sug').classList.remove('on'),150);$('#q').onfocus=sug;
+ $('#sug').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.shelf){st.shelf=b.dataset.shelf;st.q='';$('#q').value='';openShelves.add(b.dataset.shelf)}else{st.openId=b.dataset.id;st.q='';$('#q').value=''}st.view='list';renderAll()};
+ [['town','town'],['day','day'],['tod','tod'],['sort','sort']].forEach(([id,k])=>$('#'+id).onchange=e=>{st[k]=e.target.value;st.shown=20;renderAll()});
+ ['local','phone'].forEach(k=>$('#'+k).onchange=e=>{st[k]=e.target.checked;renderAll()});
+ $('#chips').onclick=e=>{const k=e.target.dataset.k;if(!k)return;clear(k)};
+ document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;st.view=b.id.slice(2);renderAll()};
+ $('#shelves').addEventListener('click',e=>{const sh=e.target.closest('.shelf');if(!sh)return;const no=sh.dataset.no;
+  if(e.target.closest('.sbody .vl button')){const id=e.target.closest('button').dataset.id;st.shelf=no;st.openId=id;st.view='list';const r=results();const i=r.findIndex(x=>x.id===id);st.shown=Math.max(20,i+1);renderAll();const c=document.querySelector(`.card[data-id="${CSS.escape(id)}"]`);c&&c.scrollIntoView({block:'nearest'});return}
+  if(e.target.classList.contains('show')){st.shelf=no;st.view='list';st.shown=20;renderAll();return}
+  if(e.target.closest('.shelf>button')){openShelves.has(no)?openShelves.delete(no):openShelves.add(no);sh.classList.toggle('open');sh.querySelector('button').setAttribute('aria-expanded',sh.classList.contains('open'));fillList(sh)}});
+ $('#shelves').addEventListener('input',e=>{const sh=e.target.closest('.shelf');inShelf[sh.dataset.no]=e.target.value;fillList(sh)});
+ $('#view').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.id==='more'){st.shown+=20;renderView();return}
+  if(b.dataset.k){clear(b.dataset.k);return}
+  if(b.dataset.tool){tool(b.dataset.tool,b.dataset.for);return}
+  if(b.dataset.report){openDlg('Report this post','<p>Reporting is not open yet, so nothing was sent.</p>');return}
+  if(b.dataset.sit!=null&&SITS[b.dataset.sit].link){location.href=SITS[b.dataset.sit].link;return}
+  if(b.dataset.sit!=null&&SITS[b.dataset.sit].tool){tool(SITS[b.dataset.sit].tool);return}
+  if(b.dataset.sit!=null){const s=SITS[b.dataset.sit];st.shelf=s.shelf;st.q=s.q;$('#q').value=s.q;st.view='list';st.shown=20;if(s.shelf)openShelves.add(s.shelf);renderAll();return}
+  if(b.dataset.hd!=null){st.hday=+b.dataset.hd;renderHours();return}
+  if(b.dataset.id&&!b.closest('.card')){st.openId=b.dataset.id;st.view='list';st.shelf='';const r=results();st.shown=Math.max(20,r.findIndex(x=>x.id===b.dataset.id)+1);renderAll();return}
+  const c=b.closest('.card');if(c&&b.parentElement===c){st.openId=st.openId===c.dataset.id?'':c.dataset.id;c.classList.toggle('open');b.setAttribute('aria-expanded',c.classList.contains('open'))}});
+ $('#tools').onclick=e=>{const b=e.target.closest('[data-tool]');b&&tool(b.dataset.tool)};
+ $('#dlgx').onclick=closeDlg;$('#scrim').onclick=e=>{if(e.target.id==='scrim')closeDlg()};
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#scrim').classList.contains('on'))closeDlg()})}
+function clear(k){if(k==='all'){st={...st,q:'',town:'',day:'',tod:'',local:false,phone:false,shelf:''};$('#q').value='';['town','day','tod'].forEach(i=>$('#'+i).value='');$('#local').checked=$('#phone').checked=false}else{st[k]=k==='local'||k==='phone'?false:'';if(k==='q')$('#q').value='';if($('#'+k)){if(k==='local'||k==='phone')$('#'+k).checked=false;else if(k!=='q')$('#'+k).value=''}}st.shown=20;renderAll()}
+function sug(){const q=st.q;const box=$('#sug');if(q.length<2){box.classList.remove('on');return}
+ const T=terms(q);const shs=SHELVES.filter(s=>s.no!=='19.99'&&T.every(a=>a.some(x=>s.label.toLowerCase().includes(x)))).slice(0,3);
+ const its=ALL.map(it=>({it,sc:score(it,T)})).filter(x=>x.sc).sort((a,b)=>b.sc-a.sc).slice(0,6);
+ box.innerHTML=(shs.length?'<h6>Topics</h6>'+shs.map(s=>`<button data-shelf="${s.no}">${hl(s.label)} <small>${s.items.length}</small></button>`).join(''):'')+(its.length?'<h6>Listings</h6>'+its.map(({it})=>`<button data-id="${esc(it.id)}">${hl(it.n)} <small>${esc(it.t)}</small></button>`).join(''):'<h6>No quick matches. Press Enter to search everything.</h6>');
+ box.classList.add('on')}
+}
+</script>
+<!-- BRH SHELL BOTTOM -->
+<footer class="sh-foot" id="sh-foot">
+ <div class="sh-foot-in">
+  <p class="sh-contact">Can't find something? Email <a href="mailto:jefferson@resourcehubs.org">jefferson@resourcehubs.org</a>. A real person reads it.</p>
+  <p>Jefferson Resources Hub, Jefferson County, NY. Check with providers for current hours and availability.</p>
+  <nav aria-label="Hub links"><a href="/privacy.html">Privacy</a><a href="/tools/contact.html">Contact &amp; corrections</a><a href="/tools/share.html">Share the Hub</a><a href="/offline-readiness.html">Check offline availability</a><a href="/support.html">Support the Hub</a><a href="/tools/community-tools.html">All tools</a><a href="../terms.html">Copyright &amp; terms</a><a href="../index.html#crisis-help">Immediate help</a></nav>
+  
+   </div>
+</footer>
+<button type="button" class="brhg-pill sh-top" id="sh-top" aria-label="Back to top">↑ Top</button>
+<button type="button" class="brhg-pill brhg-pill--crimson sh-qx-float" data-quick-exit aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+<script src="/mylist-store.js"></script>
+<script src="/urgent66.js" defer></script>
+<script src="/page-translate.js" defer></script>
+<script src="/assets/reader-helper.js" defer></script>
+<script src="/assets/local-qr.js" defer></script>
+<script src="/assets/voice-dictate.js" defer></script>
+<script src="/assets/my-list-drawer.js" defer></script>
+<script src="../assets/shell.js" defer></script>
+<!-- /BRH SHELL BOTTOM -->
+
+<script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
+<script id="r24-ux-js">(function(){function q(i){return document.getElementById(i)}function sum(){var s=document.querySelector(".fl-combo .fl-sum");if(!s)return;var p=[];["town","day","tod"].forEach(function(i){var e=q(i);if(e&&e.value)p.push(e.options[e.selectedIndex].text)});var ph=q("phone");if(ph&&ph.checked)p.push("Has a phone");var so=q("sort");if(so&&so.value&&so.value!=="rel")p.push(so.options[so.selectedIndex].text);s.textContent=p.length?"\u00b7 "+p.join(" \u00b7 "):"\u00b7 Any town, day and time \u00b7 Best match"}function go(){var c=document.querySelector(".fl-combo");if(c){c.addEventListener("change",sum);var ch=q("chips");if(ch&&window.MutationObserver)new MutationObserver(sum).observe(ch,{childList:true});sum();setTimeout(sum,600)}if(document.querySelector("form#sform,form.sline")&&document.querySelector("form.sh-search"))document.body.classList.add("r24-one-bar")}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script></body>
+</html>

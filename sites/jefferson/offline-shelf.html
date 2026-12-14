@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline shelf \u00b7 Jefferson Resources Hub · Jefferson Resources Hub</title>
+<meta name="description" content="Offline shelf \u00b7 Jefferson Resources Hub: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<style>
+body{font:16px system-ui,sans-serif;margin:0;color:#173653;background:#f7f3ea}
+.banner{background:#7a1f1f;color:#fff;padding:10px 14px;font-weight:600;text-align:center}
+main{max-width:44em;margin:0 auto;padding:18px}
+.card{background:#fff;border:1px solid #d8d2c2;border-radius:10px;padding:12px 14px;margin:10px 0}
+.card b{font-size:16.5px}
+.card p{margin:4px 0}
+a{color:#173653}
+</style><style id="brh-mobile-repair-20261130">
+/* Progressive mobile repair; content and navigation unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.toolsbar{max-width:100%;box-sizing:border-box}
+.toolsbar .tbsum{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;cursor:pointer}
+.toolsbar .tbsum select{max-width:100%;min-height:40px}
+.toolsbar .wxrow{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.toolsbar .unirow{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){
+  main,.wrap,.container,section{max-width:100%;min-width:0}
+  header{min-width:0}
+  header .brand{padding-right:0!important;overflow-wrap:anywhere}
+  header .tag{padding-right:0!important}
+  .toolsbar{margin-inline:0!important;padding:10px!important;border-radius:14px!important}
+  .toolsbar .tbsum{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .toolsbar .tbsum select{grid-column:1;min-width:0;width:100%}
+  .toolsbar .tbsum .wxnow{grid-column:2;white-space:nowrap}
+  .toolsbar .tbsum .tbright{grid-column:1/-1;justify-self:start}
+  .toolsbar .wxrow{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .wxrow>*{scroll-snap-align:start;flex-shrink:0}
+  .toolsbar .unirow{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:12px;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid>.tool{flex:0 0 min(65vw,190px)!important;min-width:0;scroll-snap-align:start}
+  .tile,.card,.panel{min-width:0;overflow-wrap:anywhere}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+}
+</style><style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css">
+<link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://jefferson.resourcehubs.org/offline-shelf.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head><body><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button>
+<div class="banner">You are offline \u2014 this is the saved copy of the directory on this device. Hours and availability may have changed, so call to check.</div>
+<main><p><a href="/index.html">\u2190 Hub home page</a></p><nav aria-label="Offline tools"><p>Try these saved tools. Availability depends on what this device has cached.</p><ul><li><a href="/offline-readiness.html">Check offline availability</a></li><li><a href="/tools/my-list.html">My List</a></li><li><a href="/search.html">Search saved directory</a></li><li><a href="/door/101-situations.html">101 Situations</a></li><li><a href="/guide/peer-advocacy-workspace.html">Peer advocate workspace</a></li></ul></nav><div id="reader"><p>Loading the saved listings\u2026</p></div>
+<p><a href="/#crisis-help">Immediate help and crisis contacts</a></p></main>
+<script>
+(function () {
+  var county = 'jefferson';
+  var path = location.pathname.replace(/^\//, '').replace(/\/$/, '');
+  if (path.slice(-5) !== '.html') path += '.html';
+  function esc(x) {
+    return String(x == null ? '' : x).replace(/[&<>"']/g, function (c) {
+      return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c];
+    });
+  }
+  var el = document.getElementById('reader');
+  function fail(msg) {
+    el.innerHTML = '<p>' + esc(msg) + '</p>';
+  }
+  Promise.all([
+    fetch('/data/' + county + '/shelf-map.json').then(function (r) { if (!r.ok) throw new Error('Saved data unavailable'); return r.json(); }),
+    fetch('/data/' + county + '/listings.json').then(function (r) { if (!r.ok) throw new Error('Saved data unavailable'); return r.json(); })
+  ]).then(function (res) {
+    var map = res[0], data = res[1];
+    if (!map || typeof map !== 'object' || !Array.isArray(data)) { fail('The saved directory could not be read on this device.'); return; }
+    var shelf = Object.prototype.hasOwnProperty.call(map, path) ? map[path] : null;
+    if (!shelf) { fail('This page has not been saved on this device yet.'); return; }
+    var recs = (Array.isArray(data) ? data : []).filter(function (r) {
+      return r && r.lane === shelf.lane && (!shelf.sub || r.sub === shelf.sub) && /[A-Za-z]/.test(r.title || '');
+    });
+    recs.sort(function (a, b) { return String(a.title || '').localeCompare(String(b.title || '')); });
+    var h = '<h1>' + esc(shelf.lane) + (shelf.sub ? ' \u2014 ' + esc(shelf.sub) : '') + '</h1>';
+    h += '<p>' + recs.length + ' saved listings</p>';
+    recs.forEach(function (r) {
+      h += '<div class="card"><b>' + esc(r.title) + '</b>';
+      if (r.what) h += '<p>' + esc(r.what) + '</p>';
+      if (r.address) h += '<p>' + esc(r.address) + '</p>';
+      if (r.phone) h += '<p><a href="tel:' + esc(String(r.phone).replace(/[^\d+]/g, '')) + '">' + esc(r.phone) + '</a></p>';
+      if (r.hours) h += '<p>' + esc(r.hours) + '</p>';
+      if (typeof r.website === 'string' && /^https?:\/\//i.test(r.website)) h += '<p><a href="' + esc(r.website) + '">Website</a></p>';
+      h += '</div>';
+    });
+    el.innerHTML = h;
+  }).catch(function () { fail('The saved directory could not be read on this device.'); });
+})();
+</script>
+<link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body></html>

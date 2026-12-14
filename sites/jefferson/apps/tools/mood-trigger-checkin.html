@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mood &amp; Trigger Check-In — Private Daily Notepad · Jefferson Resources Hub</title>
+<meta name="description" content="Mood &amp; Trigger Check-In — Private Daily Notepad: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<style>
+  :root {
+    --bg-top: #102746;
+    --bg-bottom: #091a30;
+    --glass-bg: rgba(16, 39, 70, 0.74);
+    --glass-border: rgba(241, 214, 162, 0.28);
+    --glass-highlight: rgba(241, 214, 162, 0.10);
+    --text-cream: #fff3dc;
+    --text-muted: rgba(255, 243, 220, 0.80);
+    --accent-gold: #f1d6a2;
+    --accent-gold-hover: #f7e4be;
+    --input-bg: rgba(9, 26, 48, 0.78);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(165deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+    background-attachment: fixed;
+    color: var(--text-cream);
+    min-height: 100vh;
+    line-height: 1.55;
+    padding: 1.25rem;
+    font-size: 18px;
+  }
+
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+  }
+
+  header {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .eyebrow {
+    color: var(--accent-gold);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-cream);
+    margin-bottom: 0.45rem;
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+  }
+
+  .privacy-banner {
+    margin-top: 0.9rem;
+    padding: 0.75rem 0.95rem;
+    background: rgba(241, 214, 162, 0.09);
+    border: 1px solid var(--glass-border);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--accent-gold);
+  }
+
+  .panel {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    color: var(--accent-gold);
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--glass-border);
+  }
+
+  .mood-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 1.25rem;
+  }
+
+  @media (min-width: 680px) {
+    .mood-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  .mood-btn {
+    background: var(--input-bg);
+    border: 1.5px solid var(--glass-border);
+    color: var(--text-cream);
+    border-radius: 10px;
+    padding: 0.85rem 0.75rem;
+    min-height: 54px;
+    font-size: 0.98rem;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .mood-btn:hover {
+    border-color: var(--accent-gold);
+    background: var(--glass-highlight);
+  }
+
+  .mood-btn[aria-pressed="true"] {
+    background: var(--accent-gold);
+    color: #091a30;
+    border-color: var(--accent-gold);
+    font-weight: 700;
+  }
+
+  .field-group {
+    margin-bottom: 1.15rem;
+  }
+
+  .field-group:last-child {
+    margin-bottom: 0;
+  }
+
+  label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.98rem;
+    margin-bottom: 0.35rem;
+    color: var(--text-cream);
+  }
+
+  .hint {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin-bottom: 0.4rem;
+  }
+
+  input[type="text"],
+  textarea {
+    width: 100%;
+    background: var(--input-bg);
+    border: 1.5px solid var(--glass-border);
+    border-radius: 10px;
+    color: var(--text-cream);
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.8rem 0.9rem;
+    min-height: 50px;
+    transition: border-color 0.15s ease;
+  }
+
+  textarea {
+    min-height: 98px;
+    resize: vertical;
+    line-height: 1.55;
+  }
+
+  input:focus,
+  textarea:focus,
+  button:focus {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: 2px;
+  }
+
+  input:focus,
+  textarea:focus {
+    border-color: var(--accent-gold);
+  }
+
+  .button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+
+  button.action-btn {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    min-height: 50px;
+    padding: 0.75rem 1.25rem;
+    border-radius: 10px;
+    border: 1.5px solid var(--accent-gold);
+    transition: transform 0.08s ease, background-color 0.15s ease;
+  }
+
+  button.action-btn:active {
+    transform: translateY(1px);
+  }
+
+  .btn-primary {
+    background: var(--accent-gold);
+    color: #091a30;
+    flex: 1 1 auto;
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-gold-hover);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--accent-gold);
+  }
+
+  .btn-secondary:hover {
+    background: var(--glass-highlight);
+  }
+
+  .status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.85rem;
+    font-size: 0.92rem;
+    color: var(--accent-gold);
+    min-height: 1.5rem;
+  }
+
+  .history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--glass-border);
+  }
+
+  .history-header h2 {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .history-count {
+    font-size: 0.92rem;
+    color: var(--accent-gold);
+    font-weight: 600;
+  }
+
+  .history-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+  }
+
+  .history-card {
+    background: var(--input-bg);
+    border: 1.5px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 1.1rem 1.2rem;
+  }
+
+  .history-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.65rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--glass-border);
+  }
+
+  .history-mood {
+    font-weight: 700;
+    color: var(--accent-gold);
+    font-size: 1.05rem;
+  }
+
+  .history-time {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+  }
+
+  .history-row {
+    margin-bottom: 0.45rem;
+    font-size: 0.96rem;
+    white-space: pre-wrap;
+  }
+
+  .history-row:last-child {
+    margin-bottom: 0;
+  }
+
+  .history-label {
+    font-weight: 700;
+    color: var(--accent-gold);
+  }
+
+  .history-remove-btn {
+    background: transparent;
+    border: 1px solid var(--glass-border);
+    color: var(--accent-gold);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.35rem 0.7rem;
+    min-height: 36px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .history-remove-btn:hover {
+    border-color: var(--accent-gold);
+    background: var(--glass-highlight);
+  }
+
+  .empty-state {
+    color: var(--text-muted);
+    font-style: italic;
+    font-size: 0.96rem;
+    padding: 0.5rem 0;
+  }
+
+  /* Print Styles */
+  @media print {
+    body {
+      background: #ffffff !important;
+      color: #000000 !important;
+      padding: 0 !important;
+      font-size: 11.5pt !important;
+    }
+
+    .no-print,
+    .privacy-banner,
+    .status-bar,
+    .history-remove-btn {
+      display: none !important;
+    }
+
+    header,
+    .panel {
+      background: #ffffff !important;
+      border: 1px solid #333333 !important;
+      border-radius: 6px !important;
+      padding: 0.85rem !important;
+      margin-bottom: 0.85rem !important;
+      box-shadow: none !important;
+    }
+
+    .eyebrow,
+    h1,
+    h2,
+    .subtitle,
+    .history-count,
+    .history-mood,
+    .history-time,
+    .history-label,
+    .history-row,
+    .empty-state,
+    label,
+    .hint {
+      color: #000000 !important;
+    }
+
+    .mood-btn {
+      background: #ffffff !important;
+      color: #000000 !important;
+      border: 1px solid #777777 !important;
+      min-height: auto !important;
+      padding: 0.4rem !important;
+    }
+
+    .mood-btn[aria-pressed="true"] {
+      border: 2px solid #000000 !important;
+      font-weight: 700 !important;
+    }
+
+    textarea,
+    input[type="text"],
+    .history-card {
+      background: #ffffff !important;
+      color: #000000 !important;
+      border: 1px solid #555555 !important;
+      break-inside: avoid;
+    }
+  }
+</style>
+<link rel="stylesheet" href="../../staple-skin.css"><style id="brh-mobile-repair-20261130">
+/* Progressive mobile repair; content and navigation unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.toolsbar{max-width:100%;box-sizing:border-box}
+.toolsbar .tbsum{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;cursor:pointer}
+.toolsbar .tbsum select{max-width:100%;min-height:40px}
+.toolsbar .wxrow{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.toolsbar .unirow{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){
+  main,.wrap,.container,section{max-width:100%;min-width:0}
+  header{min-width:0}
+  header .brand{padding-right:0!important;overflow-wrap:anywhere}
+  header .tag{padding-right:0!important}
+  .toolsbar{margin-inline:0!important;padding:10px!important;border-radius:14px!important}
+  .toolsbar .tbsum{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .toolsbar .tbsum select{grid-column:1;min-width:0;width:100%}
+  .toolsbar .tbsum .wxnow{grid-column:2;white-space:nowrap}
+  .toolsbar .tbsum .tbright{grid-column:1/-1;justify-self:start}
+  .toolsbar .wxrow{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .wxrow>*{scroll-snap-align:start;flex-shrink:0}
+  .toolsbar .unirow{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:12px;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid>.tool{flex:0 0 min(65vw,190px)!important;min-width:0;scroll-snap-align:start}
+  .tile,.card,.panel{min-width:0;overflow-wrap:anywhere}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+}
+</style><style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css">
+<link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://jefferson.resourcehubs.org/apps/tools/mood-trigger-checkin.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body>
+
+<div class="container">
+  <header>
+    <p style="margin:0 0 6px"><a href="../../index.html">← Home</a></p>
+    <div class="eyebrow">Broome Resources Hub &mdash; Daily Self-Check</div>
+    <h1>Mood &amp; Trigger Check-In</h1>
+<img class="brh-page-pic" src="../../images/pages/apps--tools--mood-trigger-checkin.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px"> 
+    <p class="subtitle">A quiet place to name how you are doing, spot what set things off, note what helped, and choose one small next step.</p>
+    <div class="privacy-banner">Private Notepad: Your notes save automatically and stay only in this browser on this device. Nothing is sent anywhere.</div>
+  </header>
+
+  <main>
+    <section class="panel" aria-label="Current Daily Check-In">
+      <h2>1. Today&rsquo;s Check-In</h2>
+
+      <div class="field-group">
+        <label id="moodGroupLabel">Pick a Mood That Fits Right Now</label>
+        <div class="mood-grid" role="group" aria-labelledby="moodGroupLabel" id="moodGrid">
+          <button type="button" class="mood-btn" data-mood="Steady / Calm" aria-pressed="false">Steady / Calm</button>
+          <button type="button" class="mood-btn" data-mood="Hopeful / Motivated" aria-pressed="false">Hopeful / Motivated</button>
+          <button type="button" class="mood-btn" data-mood="Tired / Low Energy" aria-pressed="false">Tired / Low Energy</button>
+          <button type="button" class="mood-btn" data-mood="Stressed / On Edge" aria-pressed="false">Stressed / On Edge</button>
+          <button type="button" class="mood-btn" data-mood="Overwhelmed" aria-pressed="false">Overwhelmed</button>
+          <button type="button" class="mood-btn" data-mood="Sad / Heavy" aria-pressed="false">Sad / Heavy</button>
+          <button type="button" class="mood-btn" data-mood="Frustrated / Angry" aria-pressed="false">Frustrated / Angry</button>
+          <button type="button" class="mood-btn" data-mood="Numb / Unsure" aria-pressed="false">Numb / Unsure</button>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label for="triggersInput">What Happened / Possible Triggers</label>
+        <span class="hint">Note any events, lack of sleep, bills, conversations, or environments that affected you.</span>
+        <textarea id="triggersInput" placeholder="[WHAT HAPPENED OR POSSIBLE TRIGGERS]"></textarea>
+      </div>
+
+      <div class="field-group">
+        <label for="helpedInput">What Helped (Even a Little)</label>
+        <span class="hint">Write down anything that eased the pressure &mdash; rest, water, fresh air, stepping away, or talking to someone.</span>
+        <textarea id="helpedInput" placeholder="[WHAT HELPED]"></textarea>
+      </div>
+
+      <div class="field-group">
+        <label for="nextStepInput">One Small Next Step</label>
+        <span class="hint">Pick one realistic, manageable action for the next few hours.</span>
+        <input type="text" id="nextStepInput" placeholder="[ONE SMALL NEXT STEP]">
+      </div>
+
+      <div class="button-row no-print">
+        <button type="button" class="action-btn btn-primary" id="saveEntryBtn">Log Check-In to Recent List</button>
+        <button type="button" class="action-btn btn-secondary" id="printBtn">Print Summary</button>
+        <button type="button" class="action-btn btn-secondary" id="clearDraftBtn">Clear Current Fields</button>
+      </div>
+
+      <div class="status-bar no-print" role="status" aria-live="polite">
+        <span id="autoSaveStatus">Draft saves automatically in this browser.</span>
+        <span id="actionStatus"></span>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Recent Check-Ins">
+      <div class="history-header">
+        <h2>2. Recent Check-Ins</h2>
+        <span class="history-count" id="historyCount">0 entries saved</span>
+      </div>
+
+      <ul class="history-list" id="historyList"></ul>
+
+      <div class="button-row no-print" style="margin-top: 1.25rem;">
+        <button type="button" class="action-btn btn-secondary" id="clearAllBtn">Clear All Saved History</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+(function() {
+  const DRAFT_KEY = "brh_mood_checkin_draft_v1";
+  const HISTORY_KEY = "brh_mood_checkin_history_v1";
+  const MAX_HISTORY = 30;
+
+  const moodButtons = Array.from(document.querySelectorAll(".mood-btn"));
+  const triggersInput = document.getElementById("triggersInput");
+  const helpedInput = document.getElementById("helpedInput");
+  const nextStepInput = document.getElementById("nextStepInput");
+
+  const saveEntryBtn = document.getElementById("saveEntryBtn");
+  const printBtn = document.getElementById("printBtn");
+  const clearDraftBtn = document.getElementById("clearDraftBtn");
+  const clearAllBtn = document.getElementById("clearAllBtn");
+
+  const autoSaveStatus = document.getElementById("autoSaveStatus");
+  const actionStatus = document.getElementById("actionStatus");
+  const historyList = document.getElementById("historyList");
+  const historyCount = document.getElementById("historyCount");
+
+  let selectedMood = "";
+  let historyEntries = [];
+
+  function setMoodSelection(moodValue) {
+    selectedMood = moodValue || "";
+    moodButtons.forEach(function(btn) {
+      const isMatch = btn.getAttribute("data-mood") === selectedMood;
+      btn.setAttribute("aria-pressed", isMatch ? "true" : "false");
+    });
+  }
+
+  function saveDraft() {
+    const draft = {
+      mood: selectedMood,
+      triggers: triggersInput.value,
+      helped: helpedInput.value,
+      nextStep: nextStepInput.value
+    };
+    try {
+      localStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+      const now = new Date();
+      const timeStr = now.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+      autoSaveStatus.textContent = "Draft saved in this browser at " + timeStr;
+    } catch (e) {
+      autoSaveStatus.textContent = "Browser storage unavailable — use Print Summary to keep a copy.";
+    }
+  }
+
+  function loadDraft() {
+    try {
+      const raw = localStorage.getItem(DRAFT_KEY);
+      if (!raw) return;
+      const draft = JSON.parse(raw);
+      if (draft && typeof draft === "object") {
+        setMoodSelection(typeof draft.mood === "string" ? draft.mood : "");
+        triggersInput.value = typeof draft.triggers === "string" ? draft.triggers : "";
+        helpedInput.value = typeof draft.helped === "string" ? draft.helped : "";
+        nextStepInput.value = typeof draft.nextStep === "string" ? draft.nextStep : "";
+      }
+    } catch (e) {
+      // Ignore malformed draft data
+    }
+  }
+
+  function saveHistory() {
+    try {
+      localStorage.setItem(HISTORY_KEY, JSON.stringify(historyEntries));
+    } catch (e) {
+      // Ignore storage quota issues
+    }
+  }
+
+  function loadHistory() {
+    try {
+      const raw = localStorage.getItem(HISTORY_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) {
+        historyEntries = parsed.filter(function(item) {
+          return item && typeof item === "object";
+        });
+      }
+    } catch (e) {
+      historyEntries = [];
+    }
+  }
+
+  function renderHistory() {
+    historyCount.textContent = historyEntries.length + (historyEntries.length === 1 ? " entry saved" : " entries saved");
+    historyList.innerHTML = "";
+
+    if (historyEntries.length === 0) {
+      const li = document.createElement("li");
+      li.className = "empty-state";
+      li.textContent = "[NO RECENT CHECK-INS LOGGED YET]";
+      historyList.appendChild(li);
+      return;
+    }
+
+    historyEntries.forEach(function(entry, idx) {
+      const li = document.createElement("li");
+      li.className = "history-card";
+
+      const topRow = document.createElement("div");
+      topRow.className = "history-top";
+
+      const leftMeta = document.createElement("div");
+      const moodSpan = document.createElement("div");
+      moodSpan.className = "history-mood";
+      moodSpan.textContent = entry.mood || "[MOOD NOT SELECTED]";
+
+      const timeSpan = document.createElement("div");
+      timeSpan.className = "history-time";
+      timeSpan.textContent = entry.timestamp || "[DATE / TIME]";
+
+      leftMeta.appendChild(moodSpan);
+      leftMeta.appendChild(timeSpan);
+
+      const removeBtn = document.createElement("button");
+      removeBtn.type = "button";
+      removeBtn.className = "history-remove-btn";
+      removeBtn.textContent = "Remove";
+      removeBtn.setAttribute("aria-label", "Remove check-in from " + (entry.timestamp || "history"));
+      removeBtn.addEventListener("click", function() {
+        historyEntries.splice(idx, 1);
+        saveHistory();
+        renderHistory();
+        actionStatus.textContent = "Entry removed.";
+      });
+
+      topRow.appendChild(leftMeta);
+      topRow.appendChild(removeBtn);
+      li.appendChild(topRow);
+
+      const rows = [
+        { label: "What Happened / Triggers: ", val: entry.triggers || "[NONE NOTED]" },
+        { label: "What Helped: ", val: entry.helped || "[NONE NOTED]" },
+        { label: "One Small Next Step: ", val: entry.nextStep || "[NONE NOTED]" }
+      ];
+
+      rows.forEach(function(r) {
+        const div = document.createElement("div");
+        div.className = "history-row";
+        const strong = document.createElement("span");
+        strong.className = "history-label";
+        strong.textContent = r.label;
+        const textNode = document.createTextNode(r.val);
+        div.appendChild(strong);
+        div.appendChild(textNode);
+        li.appendChild(div);
+      });
+
+      historyList.appendChild(li);
+    });
+  }
+
+  moodButtons.forEach(function(btn) {
+    btn.addEventListener("click", function() {
+      const moodVal = btn.getAttribute("data-mood");
+      if (selectedMood === moodVal) {
+        setMoodSelection("");
+      } else {
+        setMoodSelection(moodVal);
+      }
+      actionStatus.textContent = "";
+      saveDraft();
+    });
+  });
+
+  [triggersInput, helpedInput, nextStepInput].forEach(function(el) {
+    el.addEventListener("input", function() {
+      actionStatus.textContent = "";
+      saveDraft();
+    });
+  });
+
+  saveEntryBtn.addEventListener("click", function() {
+    const triggersVal = triggersInput.value.trim();
+    const helpedVal = helpedInput.value.trim();
+    const nextStepVal = nextStepInput.value.trim();
+
+    if (!selectedMood && !triggersVal && !helpedVal && !nextStepVal) {
+      actionStatus.textContent = "Pick a mood or write a note before logging.";
+      return;
+    }
+
+    const now = new Date();
+    const formattedDate = now.toLocaleDateString([], {
+      weekday: "short",
+      year: "numeric",
+      month: "short",
+      day: "numeric"
+    });
+    const formattedTime = now.toLocaleTimeString([], {
+      hour: "2-digit",
+      minute: "2-digit"
+    });
+
+    historyEntries.unshift({
+      timestamp: formattedDate + " at " + formattedTime,
+      mood: selectedMood,
+      triggers: triggersVal,
+      helped: helpedVal,
+      nextStep: nextStepVal
+    });
+
+    if (historyEntries.length > MAX_HISTORY) {
+      historyEntries = historyEntries.slice(0, MAX_HISTORY);
+    }
+
+    saveHistory();
+    renderHistory();
+    actionStatus.textContent = "Check-in logged to Recent Check-Ins.";
+  });
+
+  printBtn.addEventListener("click", function() {
+    window.print();
+  });
+
+  clearDraftBtn.addEventListener("click", function() {
+    setMoodSelection("");
+    triggersInput.value = "";
+    helpedInput.value = "";
+    nextStepInput.value = "";
+    try {
+      localStorage.removeItem(DRAFT_KEY);
+    } catch (e) {
+      // Ignore storage remove errors
+    }
+    autoSaveStatus.textContent = "Current fields cleared.";
+    actionStatus.textContent = "";
+  });
+
+  clearAllBtn.addEventListener("click", function() {
+    setMoodSelection("");
+    triggersInput.value = "";
+    helpedInput.value = "";
+    nextStepInput.value = "";
+    historyEntries = [];
+    try {
+      localStorage.removeItem(DRAFT_KEY);
+      localStorage.removeItem(HISTORY_KEY);
+    } catch (e) {
+      // Ignore storage remove errors
+    }
+    renderHistory();
+    autoSaveStatus.textContent = "All saved notes and history cleared from this browser.";
+    actionStatus.textContent = "";
+  });
+
+  loadDraft();
+  loadHistory();
+  renderHistory();
+})();
+</script>
+<button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button><script>document.getElementById('brh-quick-exit').addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body>
+</html>

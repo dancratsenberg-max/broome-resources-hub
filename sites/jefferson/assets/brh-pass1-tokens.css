@@ -1,0 +1,77 @@
+/* Pass 1 Token Extension — extends existing staple-skin.css :root seeds */
+:root {
+  --brh-bg-ice: #e8f1fb;
+  --brh-bg-ice-deep: #d7e7f8;
+  --brh-cobalt-glass: rgba(18, 54, 118, 0.78);
+  --brh-cobalt-glass-strong: rgba(12, 38, 88, 0.9);
+  --brh-cobalt-border: rgba(147, 197, 253, 0.42);
+  --brh-glass-surface: rgba(255, 255, 255, 0.72);
+  --brh-glass-blur: blur(12px);
+  --brh-focus-ring: #fde047;
+  --brh-quick-exit-clearance: 5.5rem;
+}
+
+header.compact.brh13-river {
+  background: var(--brh-cobalt-glass-strong);
+  backdrop-filter: var(--brh-glass-blur);
+  -webkit-backdrop-filter: var(--brh-glass-blur);
+  border-bottom: 1px solid var(--brh-cobalt-border);
+}
+
+.brh5-panel,
+.brh5-workspace {
+  background: var(--brh-glass-surface);
+  backdrop-filter: var(--brh-glass-blur);
+  -webkit-backdrop-filter: var(--brh-glass-blur);
+  border: 1px solid var(--brh-line, rgba(15, 23, 42, 0.14));
+}
+
+#brh-quick-exit {
+  scroll-margin-bottom: var(--brh-quick-exit-clearance);
+}
+
+body.brh-has-quick-exit main#brh64-main {
+  padding-bottom: var(--brh-quick-exit-clearance);
+}
+
+.brh-helper-line {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--brh-muted, #334155);
+}
+
+.brh-slice-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.brh-slice-bar select,
+.brh-slice-bar input {
+  min-height: 44px;
+  padding: 0.45rem 0.65rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--brh-cobalt-border);
+  background: var(--brh-cobalt-glass);
+  color: #ffffff;
+}
+
+.brh-slice-bar select option {
+  color: #0f172a;
+  background: #ffffff;
+}
+
+.brh-attribute-slot[data-empty-slot="true"] {
+  display: none;
+}
+
+.brh-urgent-listing-pin {
+  border-left: 4px solid var(--brh-gold, #eab308);
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 0.9rem;
+  background: rgba(255, 255, 255, 0.88);
+}

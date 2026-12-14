@@ -1,0 +1,49 @@
+// functions/api/hub-send.js  (Sarge, Dec 12; r26 Dec 13: email optional except Start a group / group news) - in-app "Send to the Hub" for Hub forms. Replaces mailto.
+// POST: saves the form to the shared D1 "submissions" queue as status 'pending' for a person at the Hub to review.
+//       Nothing is emailed and nothing goes public. The sender's email is stored only in the private payload.
+// GET : reviewers list pending items (Authorization: Bearer ADMIN_TOKEN; the Broome project has ADMIN_TOKEN).
+const KINDS = { group_request: 1, group_news: 1, volunteer_request: 1, neighbor_ask: 1 };
+const COUNTIES = { broome: 1, tioga: 1, jefferson: 1 };
+const EMAIL = /^[^\s@<>"']{1,64}@[^\s@<>"']{1,190}\.[A-Za-z]{2,24}$/;
+const MAX_BODY = 9000, MAX_FIELD = 4000, MAX_FIELDS = 20, PER_HOUR = 5;
+const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+async function sha(s) { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+function sameSite(req) {
+  const o = req.headers.get('origin'); if (!o) return false;
+  try { const h = new URL(o).hostname, me = new URL(req.url).hostname; return h === me || h === 'resourcehubs.org' || h.endsWith('.resourcehubs.org'); } catch { return false; }
+}
+export async function onRequestPost({ request, env }) {
+  if (!sameSite(request)) return json({ ok: false, error: 'Not allowed.' }, 403);
+  if (!(request.headers.get('content-type') || '').includes('application/json')) return json({ ok: false, error: 'Send as JSON.' }, 415);
+  const raw = await request.text(); if (raw.length > MAX_BODY) return json({ ok: false, error: 'That is too long.' }, 413);
+  let d; try { d = JSON.parse(raw); } catch { return json({ ok: false, error: 'Bad form data.' }, 400); }
+  if (d.hp) return json({ ok: true });
+  const kind = String(d.kind || ''), county = String(d.county || '').toLowerCase();
+  if (!KINDS[kind] || !COUNTIES[county]) return json({ ok: false, error: 'Unknown form.' }, 400);
+  const email = String(d.email || '').trim();
+  const needEmail = kind === 'group_request' && d.form === 'Send to the Hub' || kind === 'group_news';   // Start a group / group news (Dan, Dec 12)
+  if ((needEmail || email) && !EMAIL.test(email)) return json({ ok: false, field: 'email', error: 'Please enter a working email address.' }, 400);
+  const f = d.fields && typeof d.fields === 'object' && !Array.isArray(d.fields) ? d.fields : {}; const keys = Object.keys(f);
+  if (!keys.length || keys.length > MAX_FIELDS) return json({ ok: false, error: 'Missing form fields.' }, 400);
+  const clean = {};
+  for (const k of keys) { const v = String(f[k] ?? '').trim(); if (k.length > 120 || v.length > MAX_FIELD) return json({ ok: false, error: 'A field is too long.' }, 400); clean[k] = v; }
+  for (const k of (Array.isArray(d.required) ? d.required : [])) if (!clean[k] || clean[k] === 'no') return json({ ok: false, error: 'Please fill in: ' + String(k).slice(0, 120) }, 400);
+  const ip = request.headers.get('cf-connecting-ip') || 'unknown';
+  const now = new Date(), win = Math.floor(now.getTime() / 3600000);
+  const key = 'hub-send:' + (await sha(ip + ':' + now.toISOString().slice(0, 10))).slice(0, 32);
+  await env.DB.prepare('INSERT INTO rate_limits (key, window_start, hits) VALUES (?1, ?2, 1) ON CONFLICT(key, window_start) DO UPDATE SET hits = hits + 1').bind(key, win).run();
+  const rl = await env.DB.prepare('SELECT hits FROM rate_limits WHERE key = ?1 AND window_start = ?2').bind(key, win).first();
+  if (rl && rl.hits > PER_HOUR) return json({ ok: false, error: 'Too many sends from here. Please try again in an hour.' }, 429);
+  const payload = JSON.stringify({ v: 1, county, form: String(d.form || '').slice(0, 80), page: String(d.page || '').slice(0, 200), email, fields: clean });
+  const exp = new Date(now.getTime() + 90 * 864e5).toISOString();
+  const r = await env.DB.prepare("INSERT INTO submissions (kind, status, payload, created_at, expires_at) VALUES (?1, 'pending', ?2, ?3, ?4)").bind(kind, payload, now.toISOString(), exp).run();
+  const id = r.meta && r.meta.last_row_id;
+  await env.DB.prepare('INSERT INTO audit_log (at, user_id, action, detail) VALUES (?1, NULL, ?2, ?3)').bind(now.toISOString(), 'hub_send', kind + ' ' + county + ' #' + id).run();
+  return json({ ok: true, id });
+}
+export async function onRequestGet({ request, env }) {
+  const t = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+  if (!env.ADMIN_TOKEN || !t || (await sha(t)) !== (await sha(env.ADMIN_TOKEN))) return json({ ok: false, error: 'Reviewers only.' }, 403);
+  const rows = await env.DB.prepare("SELECT id, kind, status, payload, created_at FROM submissions WHERE status = 'pending' ORDER BY id DESC LIMIT 200").all();
+  return json({ ok: true, items: (rows.results || []).map(x => ({ ...x, payload: JSON.parse(x.payload) })) });
+}

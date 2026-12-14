@@ -1,0 +1,124 @@
+/* =========================================================
+   BATCH 2 — ROYAL BASE (sitewide)
+   Item 1 base + Item 3 smoked crimson glass + Item 4 header treatment,
+   rule text taken verbatim from brh-visual-batch1.css.
+   Linked as the last stylesheet in <head> on every page.
+   ========================================================= */
+
+/* =========================================================
+   BATCH 1 — ITEM 1: ROYAL BLUE + BRONZE-GOLD CRACKLE BASE
+   ========================================================= */
+:root {
+  --brh-royal-panel: #0038bb;
+  --brh-royal-deep: #012aaa;
+  --brh-royal-shadow: #0034bc;
+  --brh-azure-hi: #007eca;
+  --brh-azure-mid: #0174c7;
+  --brh-crackle-a: #9c846c;
+  --brh-crackle-b: #a88d70;
+  --brh-cream: #fff3dc;
+}
+
+html:root > body:not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) {
+  position: relative;
+  margin: 0;
+  color: var(--brh-cream);
+  background-color: var(--brh-royal-deep) !important;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(0, 126, 202, 0.36) 0%, transparent 48%),
+    radial-gradient(circle at 82% 24%, rgba(1, 116, 199, 0.28) 0%, transparent 52%),
+    linear-gradient(165deg, var(--brh-royal-panel) 0%, var(--brh-royal-deep) 52%, var(--brh-royal-shadow) 100%) !important;
+  background-attachment: fixed;
+}
+
+/* Bronze-gold crackle-glass web worked into the background layer */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.22;
+  mix-blend-mode: screen;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cfilter id='brh-gold-crackle'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.026' numOctaves='4' seed='21' result='turb'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.63  0 0 0 0 0.53  0 0 0 0 0.43  0 0 0 3.4 -1.38' in='turb' result='crk'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23brh-gold-crackle)'/%3E%3C/svg%3E");
+  background-size: 320px 320px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:root > body:not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) {
+    background-attachment: scroll;
+  }
+}
+
+/* =========================================================
+   BATCH 1 — ITEM 3: IMMEDIATE HELP (SMOKED CRIMSON GLASS — Batch 3;
+   values kept in sync with brh-visual-batch1.css)
+   ========================================================= */
+.crisisstrip,
+#brh-quick-exit {
+  background:
+    linear-gradient(115deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.05) 34%, rgba(255, 255, 255, 0) 48%),
+    linear-gradient(150deg, rgba(168, 24, 52, 0.56) 0%, rgba(122, 14, 36, 0.62) 55%, rgba(94, 10, 28, 0.66) 100%) !important;
+  backdrop-filter: blur(7px) saturate(140%);
+  -webkit-backdrop-filter: blur(7px) saturate(140%);
+  border-color: rgba(255, 178, 188, 0.45) !important;
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px rgba(60, 4, 16, 0.45);
+  box-shadow:
+    0 10px 26px rgba(60, 4, 16, 0.35),
+    inset 0 1px 0 rgba(255, 220, 224, 0.45),
+    inset 0 -12px 24px rgba(60, 4, 16, 0.18);
+}
+
+.crisisstrip a {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crisisstrip,
+  #brh-quick-exit {
+    transition: none !important;
+  }
+}
+
+/* =========================================================
+   BATCH 1 — ITEM 4: RIVER HERO DISPLAY TREATMENT ONLY
+   ========================================================= */
+header.brh13-river,
+header {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--brh-royal-deep) !important;
+  background-position: center 38% !important;
+  background-size: cover !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+header.brh13-river::before,
+header.brh13-river::after {
+  pointer-events: none;
+}
+
+header.brh13-river > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* vinny-lettering-on-royal */
+@media screen {
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode){color:#fff3dc!important}
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) :is(main,.wrap)>:is(h1,h2,h3),
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) :is(.brh5-heading,.crumbs,.brh8-trail,.section-heading-light,.subhead,.needh,.sitsec>h2,.sitcat>h3),
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) footer,
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) :is(.searchbar,.top-search-bar) label,
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) .toolsbar:not([open]) .tbsum,
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) .tbsum-row,
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) .tbsum-row .wxnow{color:#fff3dc!important}
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) :is(main,.wrap)>p:not(.crisisstrip):not(#crisis-help),
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) :is(main,.wrap)>:is(.muted,.hint,.note):not(.crisisstrip):not(#crisis-help){color:#e9e1cf!important}
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) :is(.crumbs,.brh8-trail,footer) a,
+html:root>body:not(.brh91-home):not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) :is(main,.wrap)>p:not(.crisisstrip):not(#crisis-help)>a{color:#f1d6a2!important}
+}

@@ -1,0 +1,68 @@
+/* Broome Resources Hub — STAPLE skin (r112). Navy-glass site-wide.
+   Skin only: content, links and function are untouched. */
+:root{color-scheme:dark;--brh-ink:#fff3dc;--brh-muted:#c5d4e7;--brh-gold:#f1d6a2;--brh-line:rgba(255,255,255,.28);--brh-glass:linear-gradient(145deg,rgba(255,255,255,.20),rgba(255,255,255,.05) 45%,rgba(13,34,64,.72))}
+html{background:#09162c}
+body{background:radial-gradient(ellipse at 80% 0%,rgba(113,153,188,.45),transparent 48%),radial-gradient(ellipse at 15% 75%,rgba(57,118,165,.38),transparent 48%),linear-gradient(155deg,#102c50,#09162c 65%,#1b4168)!important;background-attachment:fixed!important;color:var(--brh-ink)!important}
+h1,h2,h3,h4,h5,h6{color:var(--brh-ink)!important}
+a{color:var(--brh-gold)}
+small,.muted,.hint,.note{color:var(--brh-muted)}
+.panel,.card,.tile,.box,.bh-card,.bh-panel,.guidecard,.result,.res-card,.org-card,.listing,.slot,.tc,.deadline,.town-card,.feature-card,details.card,.results-controls,.resultsbar,#resultsbar,.topbar,.tool,.ev-card,.town-pulse-box,.writein,.breath,.privacy-banner,.pe-slider-card,.town-office-bridge,.brh-promo-box,.brh-bus-promo,.brh-promo-item,.brh-promo-card,.nws-unavailable-note,table{
+  background:var(--brh-glass)!important;border:1px solid var(--brh-line)!important;color:var(--brh-ink)!important;backdrop-filter:blur(12px) saturate(135%);-webkit-backdrop-filter:blur(12px) saturate(135%);box-shadow:0 14px 30px rgba(0,0,0,.26),inset 0 1px 0 rgba(255,255,255,.45)}
+.panel h2,.card h2,.guidecard h2,.bh-panel h2{color:var(--brh-gold)}
+details.card summary .ph,.card .ph{color:var(--brh-gold)!important}
+details.card .body a,.card a{color:var(--brh-gold)}
+.tile .cnt,.tile small{color:var(--brh-muted)!important}
+.subhead{color:var(--brh-ink)!important}.subhead .n{color:var(--brh-gold)!important}
+.tag{color:var(--brh-gold)!important}
+button,.btn,input[type=submit],input[type=button]{background:#f1d6a2;color:#10243e;border:1px solid rgba(241,214,162,.55);border-radius:100px;font-weight:650;cursor:pointer}
+button:hover,.btn:hover{filter:brightness(1.1)}
+button.secondary,.btn.secondary,.ghost{background:rgba(16,39,70,.65)!important;color:var(--brh-ink)!important;border-color:var(--brh-line)!important}
+input:not([type=checkbox]):not([type=radio]),select,textarea{background:rgba(9,26,48,.88)!important;color:var(--brh-ink)!important;border:1px solid rgba(155,188,233,.38)!important;border-radius:12px}
+input[type=checkbox],input[type=radio]{accent-color:#f1d6a2}
+select option{background:#102746;color:#fff3dc}
+::placeholder{color:#9db8d2}
+table{border-color:var(--brh-line)}th{background:rgba(16,39,70,.8);color:var(--brh-gold)}td,th{border-color:var(--brh-line)}
+header,footer{background:transparent}
+nav a,.action,.pill{border-color:var(--brh-line)}
+.pill{background:rgba(16,39,70,.65);color:var(--brh-ink)}
+#wx-forecast{background:rgba(9,26,48,.88)!important;color:var(--brh-ink)!important}
+.crisis{background:linear-gradient(145deg,rgba(90,20,30,.82),rgba(50,10,20,.88))!important;border:1px solid rgba(241,214,162,.5)!important;color:#fff3dc!important;border-radius:14px;padding:12px 16px}
+.crisis a{color:#f1d6a2!important}
+:focus-visible{outline:3px solid #f1d6a2;outline-offset:2px}
+@media print{body,.panel,.card,.tile,details.card{background:#fff!important;color:#000!important;box-shadow:none!important}button{display:none!important}}
+
+/* r176 Amendment 3 (Nov 27): text-color standard enforcement.
+   Cream #fff3dc / gold #f1d6a2 on deep navy is THE standard for all writing.
+   White <main> wrappers (leaders-groups, scan) go transparent so the navy
+   body carries the text; the old homepage language bar goes deep navy. */
+main{background:transparent!important}
+
+/* Inline-styled light callout boxes (town-info announcement, events-calendar
+   and groups callouts) — author !important beats inline normal styles, so
+   these join the standard here instead of page by page. */
+[style*="background:#eaf3ff"],[style*="background:#fdf6e0"],[style*="background:#fdf6e3"]{background:var(--brh-glass)!important;color:var(--brh-ink)!important;border-color:var(--brh-line)!important}
+
+/* Inline-styled white sections (town-info "Today in Broome County" panel). */
+[style*="background:#fff"],[style*="background: #fff"],[style*="background:#ffffff"],[style*="background:#f8fafc"],[style*="background:white"]{background:var(--brh-glass)!important;color:var(--brh-ink)!important;border-color:var(--brh-line)!important}
+
+/* Crisis strip — standard colors everywhere (Amendment 6). Kills the legacy
+   red-strong rules (.crisis strong{color:#7a1f1f}) that rendered red-on-navy. */
+.crisis{background:rgba(9,26,48,.92)!important;color:var(--brh-ink)!important;border-color:rgba(155,188,233,.4)!important}
+.crisis strong{color:var(--brh-gold)!important}
+.crisis a{color:var(--brh-gold)!important}
+
+/* r176 Amendment 12 (Nov 27): iOS-style glass edges — NO hard gold/yellow
+   border outlining tiles and cards. Technique from Dan's graded glass tiers
+   (hub-glass-tile-tiers-nov26.css): frosted translucent panels, a thin
+   translucent white edge, an inset top sheen, and a soft shadow — re-paletted
+   to the navy/cream/gold staple. Text colors are untouched (Amendment 3).
+   Tier 2 lite path: small screens step the blur down; reduced-transparency /
+   reduced-motion drops the blur to solid navy entirely. */
+.brh-photo-tile,.bh-feature,.hub-support-bubble,#support.hub-support-bubble,.ml-sec-head,.ml-strip,.mhd-app,#brh-header-pilot .bh-panel,#brh-header-pilot .bh-community,#brh-header-pilot .bh-hero,.bh-sea,.brh-pop-box,.brh-news-modal-box,.trust-section{border:1px solid rgba(255,255,255,.28)!important;box-shadow:0 10px 22px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.42)!important}
+.brh-photo-tile,.bh-feature{background:var(--brh-glass)!important}
+@media (max-width:640px){
+.panel,.card,.tile,.box,.tool,.ev-card,.brh-photo-tile{backdrop-filter:blur(8px) saturate(130%)!important;-webkit-backdrop-filter:blur(8px) saturate(130%)!important}
+}
+@media (prefers-reduced-transparency: reduce),(prefers-reduced-motion: reduce){
+.panel,.card,.tile,.box,.tool,.ev-card,.brh-photo-tile,.bh-feature{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:linear-gradient(145deg,#173a63,#091a30)!important}
+}
