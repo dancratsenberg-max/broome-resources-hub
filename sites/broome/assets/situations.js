@@ -1,3 +1,4 @@
+/*r67*/var brhTel67=(s)=>{const m=String(s||'').match(/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/);if(m)return '+1'+m[1]+m[2]+m[3];const d=String(s||'').replace(/\D/g,'');return /^[2-9]11$/.test(d)?d:''};
 /* situations.js: Find My Situation page. Data: data/situations-all.json (desk ledger v11, Broome)
    + data/situations-broome.json (the 138 hand-checked live situations with their places).
    Saving goes only through window.BRHMyList. Crisis words in the search box go to the homepage block. */
@@ -22,7 +23,7 @@ var TILE_LINKS={
 var D,C,view={f:-1,door:'',tile:'',q:''},shown=60,ready=[];
 function crisisLink(u){return u==='#CRISIS'?R+'/index.html#crisis-help':u.replace('{R}',R)}
 function save(id,btn){if(window.BRHMyList){if(BRHMyList.add(id))btn.textContent='★ Saved'}else if(window.BRH_SHELL)BRH_SHELL.note('Saving works on the Hub itself. This preview cannot save.')}
-function opt(o){var tel=o.p?'<a class="brhg-pill" href="tel:'+esc(o.p.replace(/[^\d+]/g,''))+'">Call '+esc(o.p)+'</a>':'';
+function opt(o){var tel=o.p?'<a class="brhg-pill" href="tel:'+esc(brhTel67(o.p))+'">Call '+esc(o.p)+'</a>':'';
  return (o.first?'<div class="opt first"><span class="fs">A place to start</span><b>':'<div class="opt"><b>')+esc(o.n)+'</b>'+(o.d?'<p>'+esc(o.d)+'</p>':'')+(o.a?'<p>'+esc(o.a)+'</p>':'')+(o.h?'<p>'+esc(o.h)+'</p>':'')+
  '<div class="row">'+tel+(o.w?'<a class="brhg-pill" href="'+esc(o.w)+'" target="_blank" rel="noopener">Website</a>':'')+(o.id?'<button type="button" class="brhg-pill" data-save="'+esc(o.id)+'">'+(window.BRHMyList&&BRHMyList.isSaved(o.id)?'★ Saved':'☆ Save to My List')+'</button>':'')+'</div></div>'}
 function wall(){return '<div class="wall"><b>If this doesn\'t work:</b> <a href="'+R+'/ask/index.html">ask in your own words</a>, <a href="'+R+'/specials/peer-advocates/index.html">find a person who can help</a>, or <a href="'+R+'/situations/plan.html">see your plan</a>.</div>'}

@@ -1,3 +1,4 @@
+/*r67*/var brhTel67=(s)=>{const m=String(s||'').match(/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/);if(m)return '+1'+m[1]+m[2]+m[3];const d=String(s||'').replace(/\D/g,'');return /^[2-9]11$/.test(d)?d:''};
 /* places.js: situation -> places (Dan approved the matching, Dec 7). Ids from data/sit-places-<county>.json
    (strong matches only); names and phones from the Hub's own /data/<county>/listings.json, loaded once, on first need.
    window.BRHPlaces.forSits([sid...]) -> [{id, hits, best, sits}] ranked (more picks answered first);
@@ -15,7 +16,7 @@ function pub(v,plain){return v&&INTERNAL.test(String(v))?plain:v}
 function card(id,r,tags){if(r){r=Object.assign({},r);r.address=pub(r.address,'Call to confirm the address');r.town=pub(r.town,'');r.title=pub(r.title,null)||(r.name&&!INTERNAL.test(r.name)?r.name:null)}var n=r?(r.title||r.name||id):'A place on the Hub',a=r?[r.address,r.town].filter(Boolean).join(', '):'',p=r&&r.phone||'',w=r&&(r.website||r.url)||'';
  var saved=window.BRHMyList&&BRHMyList.isSaved(id);
  return '<div class="place"><b>'+esc(n)+'</b>'+(tags&&tags.length?'<div class="tags">'+tags.map(function(t){return '<i>'+esc(t)+'</i>'}).join('')+'</div>':'')+(a?'<p>'+esc(a)+'</p>':'')+(r?'':'<p>Details show on the Hub itself.</p>')+
-  '<div class="row">'+(p?'<a class="brhg-pill" href="tel:'+esc(String(p).replace(/[^\d+]/g,''))+'">Call '+esc(p)+'</a>':'')+(w&&/^https?:/.test(w)?'<a class="brhg-pill" href="'+esc(w)+'" target="_blank" rel="noopener">Website</a>':'')+
+  '<div class="row">'+(p?'<a class="brhg-pill" href="tel:'+esc(brhTel67(p))+'">Call '+esc(p)+'</a>':'')+(w&&/^https?:/.test(w)?'<a class="brhg-pill" href="'+esc(w)+'" target="_blank" rel="noopener">Website</a>':'')+
   '<button type="button" class="brhg-pill" data-save="'+esc(id)+'">'+(saved?'★ Saved':'☆ Save')+'</button></div></div>'}
 var NOTE='Matched by the kind of place it is. Call first to check it fits. <a style="color:var(--brhg-gold)" href="'+R+'/situations/tell-us.html">Doesn\'t fit? Tell us</a>.';
 window.BRHPlaces={forSits:forSits,details:details,card:card,note:NOTE,has:function(sid){return map().then(function(P){return !!P[sid]})}};
