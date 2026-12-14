@@ -1,0 +1,115 @@
+name: Deploy Hubs
+
+# Ships a county Hub to Cloudflare Pages when its tree under sites/<county>/
+# changes on main. A Pages deploy replaces the WHOLE site, so every
+# production deploy runs tools/deploy_guard.py first and refuses partial
+# trees or trees without functions/ (nobody wipes anybody).
+#
+# Manual run (Actions tab): pick county and target.
+#   target=proof      -> uploads tools/deploy-proof to a PREVIEW branch
+#                        ("deploy-proof"). Live site untouched.
+#   target=production -> deploys sites/<county> to the live site (guarded).
+#
+# Rollback: Cloudflare dashboard > project > Deployments > previous > Rollback,
+# or POST .../deployments/<id>/rollback. Every run prints its deployment id.
+
+on:
+  push:
+    branches: [main]
+    paths: ["sites/**"]
+  workflow_dispatch:
+    inputs:
+      county:
+        description: "tioga, broome or jefferson"
+        required: true
+        default: tioga
+      target:
+        description: "proof (preview only) or production"
+        required: true
+        default: proof
+
+permissions:
+  contents: read
+  deployments: write
+
+concurrency:
+  group: deploy-hubs
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      counties: ${{ steps.p.outputs.counties }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+      - id: p
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            c='["${{ inputs.county }}"]'
+          else
+            c=$(git diff --name-only HEAD^ HEAD -- sites/ | cut -d/ -f2 | grep -E '^(tioga|broome|jefferson)$' | sort -u | jq -R . | jq -sc .)
+          fi
+          echo "counties=$c" >> "$GITHUB_OUTPUT"
+          echo "Counties to ship: $c"
+
+  deploy:
+    needs: plan
+    if: needs.plan.outputs.counties != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      max-parallel: 1
+      matrix:
+        county: ${{ fromJson(needs.plan.outputs.counties) }}
+    env:
+      TARGET: ${{ github.event_name == 'workflow_dispatch' && inputs.target || 'production' }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check county name
+        run: echo "${{ matrix.county }}" | grep -qE '^(tioga|broome|jefferson)$'
+      - name: Pick folder and branch
+        id: pick
+        run: |
+          if [ "$TARGET" = "proof" ]; then
+            echo "dir=tools/deploy-proof" >> "$GITHUB_OUTPUT"
+            echo "branch=deploy-proof" >> "$GITHUB_OUTPUT"
+          elif [ "$TARGET" = "production" ]; then
+            echo "dir=sites/${{ matrix.county }}" >> "$GITHUB_OUTPUT"
+            echo "branch=main" >> "$GITHUB_OUTPUT"
+          else
+            echo "::error::target must be proof or production"; exit 1
+          fi
+      - name: Wipe guard (production only)
+        if: env.TARGET == 'production'
+        run: python3 tools/deploy_guard.py "${{ steps.pick.outputs.dir }}"
+      - name: Deploy
+        id: deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: ${{ steps.pick.outputs.dir }}
+          command: pages deploy . --project-name=${{ matrix.county }}-resources-hub --branch=${{ steps.pick.outputs.branch }} --commit-hash=${{ github.sha }} --commit-dirty=true
+      - name: Record
+        run: |
+          {
+            echo "### ${{ matrix.county }} — $TARGET"
+            echo "- deployment id: ${{ steps.deploy.outputs.pages-deployment-id }}"
+            echo "- url: ${{ steps.deploy.outputs.deployment-url }}"
+            echo "- alias: ${{ steps.deploy.outputs.pages-deployment-alias-url }}"
+            echo "- commit: ${{ github.sha }}"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Check function answers (proof)
+        if: env.TARGET == 'proof'
+        run: |
+          url="${{ steps.deploy.outputs.deployment-url }}"
+          for i in 1 2 3 4 5 6; do
+            body=$(curl -fsS "$url/api/deploy-proof" || true)
+            echo "$body"
+            echo "$body" | grep -q '"ok":true' && exit 0
+            sleep 10
+          done
+          echo "::error::function did not answer"; exit 1

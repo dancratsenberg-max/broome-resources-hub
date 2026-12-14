@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Deploy route proof</title><meta name="robots" content="noindex"></head>
+<body><h1>Deploy route proof</h1><p>Preview-only page from the GitHub Actions deploy route. Not part of any live Hub.</p>
+<p>Function check: <span id="f">checking...</span></p>
+<script>fetch('/api/deploy-proof').then(r=>r.json()).then(j=>{document.getElementById('f').textContent=j.ok?'functions OK ('+j.commit+')':'failed'}).catch(()=>{document.getElementById('f').textContent='failed'})</script>
+</body></html>
