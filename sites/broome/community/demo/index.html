@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group spaces mockup · Broome Resources Hub</title>
+<meta name="description" content="Group spaces mockup: free local listings and next steps in Broome County, NY, from the Broome Resources Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub-glass.css">
+<style>
+/* VOICE: friendly walkthrough for Dan. IDEA: a stage with a cast list: pick who you are, the real pages play below.
+   PICTURE: the live pages themselves, in a frame. COLOUR and TYPE: Hub blue glass, gold for the chosen person, Schibsted Grotesk.
+   LAYOUT: cast bar on top (sticky on wide screens), then the page. */
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;color:#fff;min-height:100vh}
+.cast{padding:14px max(3vw,12px) 10px;border-bottom:1px solid rgba(255,255,255,.2)}
+.cast h1{font-size:clamp(22px,3vw,30px);line-height:1.1;margin:0 0 4px}
+.cast p{margin:0 0 10px;opacity:.9;max-width:70ch}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.who b{display:block}.who small{display:block;font-weight:500;opacity:.85;font-size:12px}
+.who{text-align:left;line-height:1.2;padding:8px 16px}
+.lbl{font-size:13px;opacity:.85;margin:8px 0 4px}
+#stage{display:block;width:100%;height:calc(100vh - 210px);min-height:640px;border:0;background:transparent}
+#note{font-size:14px;margin-top:8px;min-height:1.4em;color:#f1d6a2}
+#boot{padding:40px max(3vw,12px);font-size:18px}
+.brhg-pill:disabled{opacity:.45}
+@media(min-width:900px){.cast{position:sticky;top:0;z-index:5;backdrop-filter:blur(10px)}}
+</style><link rel="canonical" href="https://resourcehubs.org/community/demo/">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head><body class="brhg-backdrop">
+<p><a href="../../index.html">← Home</a></p>
+<section class="cast">
+ <h1>Group spaces: click-through mockup</h1>
+<img class="brh-page-pic" src="../../images/pages/community--demo--index.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px">
+ <p>Pick who you are, then use the pages below. These are the real pages running the real code, with made-up people and groups. Nothing here is live, and it all resets when you reload.</p>
+ <div class="lbl">You are</div>
+ <div class="row" id="people"></div>
+ <div class="lbl">Shortcuts</div>
+ <div class="row" id="jumps"></div>
+ <div id="note" role="status"></div>
+</section>
+<div id="boot">Starting the mockup…</div>
+<iframe id="stage" title="Hub page" hidden></iframe>
+<script src="sql-wasm.js"></script>
+<script src="sql-wasm-binary.js"></script>
+<script type="module">
+import worker from './worker.js';
+import SCHEMA from './schema.js';
+const $=s=>document.querySelector(s), stage=$('#stage');
+const PEOPLE=[
+ {u:'dan_hub',name:'Dan',role:'Hub admin',start:'hub-setup.html'},
+ {u:'pat_pantry',name:'Pat',role:'Food pantry leader, no group yet',start:'account.html'},
+ {u:'gina_garden',name:'Gina',role:'Runs the Eastside Garden Club',start:'space.html?g=eastside-garden-club'},
+ {u:'sam_member',name:'Sam',role:'Garden Club member',start:'space.html?g=eastside-garden-club'},
+ {u:'lee_southside',name:'Lee',role:'Runs the Southside Neighbors Assn.',start:'space.html?g=southside-neighbors-association'},
+ {u:'',name:'A visitor',role:'Not signed in',start:'groups.html'}];
+let me=PEOPLE[0]; const jars={}; let lastHandover='', lastInvite='';
+const b64=buf=>btoa(String.fromCharCode(...new Uint8Array(buf)));
+const sha=async s=>b64(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)));
+function note(t){$('#note').textContent=t}
+
+// D1 stand-in on sql.js
+const SQL=await initSqlJs({wasmBinary:Uint8Array.from(atob(window.SQL_WASM_B64),c=>c.charCodeAt(0))});
+const db=new SQL.Database(); db.exec(SCHEMA);
+const fix=a=>a.map(v=>v===undefined?null:v===true?1:v===false?0:v);
+const DB={prepare(sql){let args=[];const st={bind(...a){args=fix(a);return st},
+ async run(){db.run(sql,args);return{meta:{last_row_id:db.exec('SELECT last_insert_rowid()')[0].values[0][0],changes:db.getRowsModified()}}},
+ async first(){const s=db.prepare(sql);s.bind(args);const r=s.step()?s.getAsObject():null;s.free();return r},
+ async all(){const s=db.prepare(sql);s.bind(args);const rows=[];while(s.step())rows.push(s.getAsObject());s.free();return{results:rows}}};return st}};
+const env={DB,SESSION_DAYS:'30',POST_DAYS:'30'};
+
+// Made-up people, groups and messages
+const ago=m=>new Date(Date.now()-m*6e4).toISOString(), T=ago(0);
+for(const p of PEOPLE.filter(p=>p.u)){
+ db.run("INSERT INTO users (username,pw_hash,pw_salt,rc_hash,rc_salt,role,created_at) VALUES (?,?,?,?,?,?,?)",[p.u,'x','x','x','x',p.u==='dan_hub'?'admin':'member',T]);
+ const tok='mock-'+p.u+'-'+Math.random().toString(36).slice(2);
+ db.run("INSERT INTO sessions (token_hash,user_id,created_at,expires_at) VALUES (?,(SELECT id FROM users WHERE username=?),?,?)",[await sha(tok),p.u,T,new Date(Date.now()+864e6).toISOString()]);
+ jars[p.u]='brh_session='+tok;
+}
+const G=(slug,name,purpose,area,vis,contact,extra={})=>db.run("INSERT INTO groups (slug,name,purpose,who_for,area,visibility,contact,created_at,about,meets,links,cover,hub_held) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",[slug,name,purpose,extra.who||null,area,vis,contact,T,extra.about||null,extra.meets||null,JSON.stringify(extra.links||[]),extra.cover||'river',extra.held?1:0]);
+G('eastside-garden-club','Eastside Garden Club','Neighbors who grow food and flowers together, swap seeds, and keep the Eastside planters going.','Binghamton','public','Ask at the Eastside library desk',{who:'Anyone who likes to garden',about:'We started with four planters on Robinson Street and now look after twenty.',meets:'Saturdays 9 AM, spring to fall, Eastside library garden',cover:'garden',links:[{label:'Seed swap sign-up',url:'https://forms.example.org/seeds'}]});
+G('southside-neighbors-association','Southside Neighbors Association','Southside residents working on safer streets, cleanups and block parties.','Binghamton','listed','Email southside@example.org',{meets:'Last Thursday, 6:30 PM, Southside community center',cover:'downtown'});
+G('southern-tier-seniors-coalition','Southern Tier Seniors Coalition','Senior centers, Meals on Wheels and caregiver groups sharing news and planning together.','Whole county','listed','Call the Hub desk (example)',{held:1,cover:'hills'});
+const M=(slug,u,role)=>db.run("INSERT INTO memberships (group_id,user_id,role,state,created_at) VALUES ((SELECT id FROM groups WHERE slug=?),(SELECT id FROM users WHERE username=?),?,'active',?)",[slug,u,role,T]);
+M('eastside-garden-club','gina_garden','organizer');M('eastside-garden-club','sam_member','member');M('southside-neighbors-association','lee_southside','organizer');M('southern-tier-seniors-coalition','dan_hub','organizer');
+const P=(slug,u,body,min,o={})=>db.run("INSERT INTO posts (group_id,room_id,user_id,body,pinned,created_at) VALUES ((SELECT id FROM groups WHERE slug=?),?,(SELECT id FROM users WHERE username=?),?,?,?)",[slug,o.room||null,u,body,o.pin?1:0,ago(min)]);
+P('eastside-garden-club','gina_garden','Reminder: tools are in the shed behind the library. The code is on the paper I handed out.',4000,{pin:1});
+P('eastside-garden-club','sam_member','I have extra tomato seedlings if anyone wants them.',300);
+P('eastside-garden-club','gina_garden','Yes please! Bring them Saturday.',240);
+db.run("INSERT INTO rooms (name,started_by,created_at) VALUES ('Eastside & Southside planters',(SELECT id FROM groups WHERE slug='southside-neighbors-association'),?)",[T]);
+for(const s of ['southside-neighbors-association','eastside-garden-club'])db.run("INSERT INTO room_groups (room_id,group_id,state,created_at) VALUES (1,(SELECT id FROM groups WHERE slug=?),'active',?)",[s,T]);
+P('southside-neighbors-association','lee_southside','Could the Garden Club help us plant the three new boxes on Vestal Ave?',900,{room:1});
+P('eastside-garden-club','gina_garden','Happy to. How about the first Saturday in May?',600,{room:1});
+
+// The pages call this instead of the network
+window.MOCK={
+ async fetch(url,init={}){
+  const u=new URL(url,location.href);
+  const h=new Headers(init.headers||{});if(jars[me.u])h.set('cookie',jars[me.u]);
+  const body=init.body;
+  const req={url:location.origin+u.pathname+u.search,method:init.method||'GET',headers:h,json:async()=>JSON.parse(body||'null')};
+  const res=await worker.fetch(req,env);
+  const sc=res.headers.get('x-set-cookie');if(sc&&me.u!==undefined){const m=sc.match(/brh_session=([^;]*)/);if(m){if(!me.u){const d=await res.clone().json().catch(()=>({}));if(d.user){me={u:d.user.username,name:d.user.username,role:'New account',start:'account.html'};PEOPLE.splice(PEOPLE.length-1,0,me);paintPeople()}}jars[me.u]=m[1]?'brh_session='+m[1]:''}}
+  if(res.ok&&/\/handover$/.test(u.pathname)){const d=await res.clone().json();lastHandover='handover.html?t='+encodeURIComponent(d.token);paintJumps();note('Handover link made. Now pick Pat and use "Open the handover link".')}
+  if(res.ok&&/\/invites$/.test(u.pathname)){const d=await res.clone().json();lastInvite=u.pathname.split('/')[3];lastInvite='group.html?g='+lastInvite+'&invite='+encodeURIComponent(d.token);paintJumps();note('Invite link made. Pick someone else and use "Open the invite link".')}
+  return res;
+ },
+ quickExit(){note('Quick Exit would leave the Hub right away. It\'s turned off inside this mockup.')}
+};
+function open(p){stage.src=p}
+function paintPeople(){$('#people').innerHTML=PEOPLE.map((p,i)=>`<button class="brhg-pill who" aria-pressed="${p===me}" data-i="${i}"><b>${p.name}</b><small>${p.role}</small></button>`).join('');
+ document.querySelectorAll('.who').forEach(b=>b.onclick=()=>{me=PEOPLE[b.dataset.i];paintPeople();note('You are now '+me.name+'.');open(me.start)})}
+function paintJumps(){const J=[['Set up a group (Dan)','hub-setup.html'],['Garden Club space','space.html?g=eastside-garden-club'],['Partner rooms','space.html?g=eastside-garden-club&tab=rooms'],['All groups','groups.html'],['Review queue (Dan)','review.html'],['My account','account.html']];
+ $('#jumps').innerHTML=J.map(([l,h])=>`<button class="brhg-pill" data-h="${h}">${l}</button>`).join('')+`<button class="brhg-pill brhg-pill--gold" id="jh" ${lastHandover?'':'disabled'}>Open the handover link</button><button class="brhg-pill brhg-pill--gold" id="ji" ${lastInvite?'':'disabled'}>Open the invite link</button>`;
+ document.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>open(b.dataset.h));$('#jh').onclick=()=>open(lastHandover);$('#ji').onclick=()=>open(lastInvite)}
+paintPeople();paintJumps();$('#boot').remove();stage.hidden=false;open(me.start);
+note('Try this: as Dan, open the Seniors Coalition and hand it over. Or set up a new group, then switch to Pat to take it over.');
+</script>
+<script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body></html>

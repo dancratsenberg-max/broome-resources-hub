@@ -1,0 +1,613 @@
+/* =========================================================
+   BATCH 1 — ITEM 1: ROYAL BLUE + BRONZE-GOLD CRACKLE BASE
+   ========================================================= */
+:root {
+  --brh-royal-panel: #0038bb;
+  --brh-royal-deep: #012aaa;
+  --brh-royal-shadow: #0034bc;
+  --brh-azure-hi: #007eca;
+  --brh-azure-mid: #0174c7;
+  --brh-crackle-a: #9c846c;
+  --brh-crackle-b: #a88d70;
+  --brh-cream: #fff3dc;
+}
+
+html:root > body:not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) {
+  position: relative;
+  margin: 0;
+  color: var(--brh-cream);
+  background-color: var(--brh-royal-deep) !important;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(0, 126, 202, 0.36) 0%, transparent 48%),
+    radial-gradient(circle at 82% 24%, rgba(1, 116, 199, 0.28) 0%, transparent 52%),
+    linear-gradient(165deg, var(--brh-royal-panel) 0%, var(--brh-royal-deep) 52%, var(--brh-royal-shadow) 100%) !important;
+  background-attachment: fixed;
+}
+
+/* Bronze-gold crackle-glass web worked into the background layer */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.22;
+  mix-blend-mode: screen;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cfilter id='brh-gold-crackle'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.026' numOctaves='4' seed='21' result='turb'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.63  0 0 0 0 0.53  0 0 0 0 0.43  0 0 0 3.4 -1.38' in='turb' result='crk'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23brh-gold-crackle)'/%3E%3C/svg%3E");
+  background-size: 320px 320px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:root > body:not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) {
+    background-attachment: scroll;
+  }
+}
+
+/* =========================================================
+   THE UNIVERSAL COMPONENT — one look for every homepage drop
+   box and tappable. (Batch 3 consolidation: this section
+   REPLACES the Batch 1 Item 2 stack and the Batch 2 weather-
+   panel rules in place — no new override layer.)
+   Dan's ruling (Dec 5): Johnny's r159 "My Hub dashboard" card
+   is THE standard — deep-glass surface, gold-accent trigger,
+   generous readable type, clean expansion. No patchwork.
+   THE STANDARD, for reuse on later pages:
+     Tokens (on .brh91-home):
+       --brh-drop-gold       gold accent (#f1d6a2, Johnny's gold)
+       --brh-drop-gold-ink   ink on gold (#102746)
+       --brh-drop-surface    deep-glass panel gradient
+       --brh-drop-border     1px solid rgba(255,255,255,.25)
+       --brh-drop-radius     20px (the mhd card radius)
+       --brh-drop-shadow     0 12px 35px rgba(8,23,43,.35)
+     Classes:
+       .brh-dropbox          a <details> that is a drop box
+       .brh-dropbox-trigger  gold pill trigger (compact drop boxes)
+       .brh-dropbox-arrow    gold arrow chip (hero trigger)
+       .brh-dropbox-h        gold uppercase micro-heading in a panel
+       .brh-tap              glass chip tappable (pills, rail, links)
+   Reference implementation: the weather box (.brh-wxbox).
+   ========================================================= */
+.brh91-home {
+  --brh-drop-gold: #f1d6a2;
+  --brh-drop-gold-ink: #102746;
+  --brh-drop-surface: linear-gradient(160deg, rgba(0, 56, 187, 0.94) 0%, rgba(1, 42, 170, 0.97) 100%);
+  --brh-drop-border: 1px solid rgba(255, 255, 255, 0.25);
+  --brh-drop-radius: 20px;
+  --brh-drop-shadow: 0 12px 35px rgba(8, 23, 43, 0.35);
+}
+
+/* Top bar holds its line: when a drop box in the right group
+   opens tall, the left group (town picker, Stretch Your Dollar)
+   stays at the top instead of centering against the tall bar. */
+.brh91-home .compact-utility-bar { align-items: flex-start; }
+
+/* --- the gold trigger (Johnny's mhd-gold button) --- */
+.brh91-home summary.brh-dropbox-trigger {
+  background: var(--brh-drop-gold) !important;
+  color: var(--brh-drop-gold-ink) !important;
+  border: 1px solid var(--brh-drop-gold) !important;
+  border-radius: 999px;
+  font-weight: 650;
+  padding: 9px 16px;
+  min-height: 44px;
+  box-shadow: 0 4px 14px rgba(8, 23, 43, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.brh91-home .toolsbar > summary.brh-dropbox-trigger { padding: 9px 16px !important; }
+
+/* --- the gold arrow chip (hero triggers) --- */
+.brh91-home .brh-dropbox-arrow {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--brh-drop-gold);
+  color: var(--brh-drop-gold-ink);
+  border: 1px solid var(--brh-drop-gold);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1;
+  transition: transform 0.16s ease;
+}
+
+/* --- panel micro-heading (Johnny's mhd-h) --- */
+.brh91-home .brh-dropbox-h {
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--brh-drop-gold);
+  font-weight: 700;
+  margin: 18px 0 10px;
+}
+
+/* ============ WEATHER BOX — the reference implementation ============
+   One box (Dan): symbol + big temp + condition + range + town +
+   gold arrow in the closed face; hourly + 7-day + full-page link
+   inside. No tools, no app tiles — Johnny's "Everyday essentials"
+   section is OUT, per Dan. */
+.brh91-home .brh-wxbox {
+  position: relative;
+  display: block;
+  flex: 1 1 250px;
+  min-width: min(100%, 250px);
+}
+.brh91-home .brh-wxbox-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  list-style: none;
+  padding: 8px 14px;
+  border-radius: 16px;
+  border: var(--brh-drop-border);
+  background: var(--brh-drop-surface);
+  backdrop-filter: blur(12px) saturate(135%);
+  -webkit-backdrop-filter: blur(12px) saturate(135%);
+  color: #fff3dc;
+  box-shadow: 0 4px 14px rgba(8, 23, 43, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+.brh91-home .brh-wxbox-summary::-webkit-details-marker { display: none; }
+.brh91-home .brh-wxbox-symbol { font-size: 30px; line-height: 1; }
+.brh91-home .brh-wxbox-main { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+.brh91-home .brh-wxbox-temprow { display: flex; align-items: baseline; gap: 10px; }
+.brh91-home .brh-wxbox-temp { font-size: 30px; font-weight: 300; letter-spacing: -1px; line-height: 1; }
+.brh91-home .brh-wxbox-cond { font-size: 16px; white-space: nowrap; }
+.brh91-home .brh-wxbox-range { font-size: 13.5px; color: #e8dfc9; margin-top: 2px; }
+.brh91-home .brh-wxbox-town { margin-left: auto; font-weight: 650; font-size: 14.5px; color: var(--brh-drop-gold); white-space: nowrap; }
+.brh91-home .brh-wxbox[open] .brh-dropbox-arrow { transform: rotate(180deg); }
+.brh91-home .brh-wxbox-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 90;
+  width: min(94vw, 540px);
+  padding: 16px 18px;
+  border-radius: var(--brh-drop-radius);
+  border: var(--brh-drop-border);
+  background: var(--brh-drop-surface);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: var(--brh-drop-shadow);
+  color: #fff3dc;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.brh91-home .brh-wxbox-panel > .brh-dropbox-h:first-child { margin-top: 2px; }
+.brh91-home .brh-wxbox-panel .wxrow {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 0 0 6px;
+  font-size: 14.5px;
+  color: #fff3dc;
+}
+.brh91-home .brh-wxhour { min-width: 56px; flex: none; text-align: center; display: grid; gap: 7px; font-size: 13px; }
+.brh91-home .brh-wxhour-sym { font-size: 20px; line-height: 1; }
+.brh91-home .brh-wxday {
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+  font-size: 14.5px;
+}
+.brh91-home .brh-wxday:last-of-type { border-bottom: 0; }
+.brh91-home .brh-wxbox-note { font-size: 12px; color: #d9e2ef; margin: 14px 0 0; }
+.brh91-home .brh-wxbox-note a { color: var(--brh-drop-gold); font-weight: 700; }
+
+/* ============ TOOLS & MINI-APPS — the standard applied ============ */
+.brh91-home .toolsbar {
+  background: var(--brh-drop-surface);
+  border: var(--brh-drop-border);
+  border-radius: var(--brh-drop-radius);
+  box-shadow: var(--brh-drop-shadow);
+}
+.brh91-home .toolsbar[open] {
+  position: relative;
+  overflow: hidden !important;
+  max-width: 1100px;
+  margin-inline: auto !important;
+  padding: 16px 18px !important;
+  border-radius: var(--brh-drop-radius) !important;
+  border: var(--brh-drop-border) !important;
+  background: var(--brh-drop-surface) !important;
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: var(--brh-drop-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  color: #fff3dc !important;
+  font-size: 16px;
+}
+.brh91-home .toolsbar[open]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.15;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cfilter id='tcrk'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.03' numOctaves='4' seed='21'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.63  0 0 0 0 0.53  0 0 0 0 0.43  0 0 0 3.1 -1.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23tcrk)'/%3E%3C/svg%3E");
+  background-size: 240px 240px;
+}
+.brh91-home .toolsbar[open] > :not(summary) { position: relative; z-index: 1; }
+.brh91-home .toolsbar[open] .unirow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+  margin-top: 8px;
+  padding: 8px 12px !important;
+  border-radius: 12px;
+  background: rgba(1, 42, 170, 0.58) !important;
+  border: 1px solid rgba(1, 116, 199, 0.45);
+}
+.brh91-home .toolsbar[open] .unirow a { color: #fff3dc !important; font-weight: 700; }
+.brh91-home .toolsbar[open] .grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)) !important;
+  gap: 12px !important;
+  padding: 12px 2px 4px !important;
+  max-height: min(58vh, 520px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.brh91-home .toolsbar .tool {
+  position: relative;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 100px;
+  border-radius: 17px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #fff3dc !important;
+  border: 1px solid rgba(0, 126, 202, 0.58);
+  background: linear-gradient(155deg, #0038bb, #012aaa);
+  box-shadow: 0 6px 16px rgba(1, 42, 170, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.brh91-home .toolsbar .tpic { position: absolute; inset: 0; display: block; }
+.brh91-home .toolsbar .tpic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.brh91-home .toolsbar .tshade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(1, 42, 170, 0.90) 0%, rgba(0, 52, 188, 0.42) 55%, rgba(0, 126, 202, 0.12) 100%);
+}
+.brh91-home .toolsbar .tlabel {
+  position: relative;
+  z-index: 1;
+  padding: 8px 8px 9px;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.78);
+}
+.brh91-home .toolsbar .tool:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 243, 220, 0.78);
+  box-shadow: 0 10px 22px rgba(1, 42, 170, 0.42);
+}
+@media (max-width: 700px) {
+  .brh91-home .toolsbar[open] .grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    overflow-x: visible !important;
+    gap: 8px !important;
+  }
+  .brh91-home .toolsbar .tool { flex: none !important; min-height: 86px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brh91-home .toolsbar[open],
+  .brh91-home .toolsbar .tool { transition: none !important; animation: none !important; }
+  .brh91-home .toolsbar .tool:hover { transform: none !important; }
+  .brh91-home .brh-dropbox-arrow { transition: none !important; }
+}
+
+/* ============ WORKSPACE DRAWERS — the standard applied ============ */
+.brh91-home .brh78-nav details.brh-dropbox {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none;
+  border-radius: var(--brh-drop-radius);
+}
+.brh91-home .brh78-nav details.brh-dropbox[open] {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border) !important;
+  box-shadow: var(--brh-drop-shadow);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  padding: 10px 12px 12px;
+}
+.brh91-home .brh78-nav details.brh-dropbox[open] > .brh78-links {
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.brh91-home .brh78-nav details.brh-dropbox .brh78-links a {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+/* ============ MY LIST RAIL — the standard applied ============ */
+.brh91-home .home-workspace-rail button,
+.brh91-home .home-workspace-rail a {
+  background: var(--brh-drop-surface);
+  color: #fff3dc;
+  border: var(--brh-drop-border);
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(8, 23, 43, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(12px) saturate(135%);
+  -webkit-backdrop-filter: blur(12px) saturate(135%);
+}
+.brh91-home .home-workspace-rail button:hover,
+.brh91-home .home-workspace-rail a:hover { border-color: var(--brh-drop-gold); }
+
+/* =========================================================
+   BATCH 1 — ITEM 3: IMMEDIATE HELP
+   (Batch 3: values replaced in place — SMOKED CRIMSON GLASS,
+   Dan's pick from Scott's banner comparison, Dec 5: deep
+   crimson tint at high transparency so the royal blue shows
+   through, light backdrop blur, glossy diagonal sheen across
+   the top, white text. Reference:
+   ~/workspace/design-dec05/smoked-crimson-glass-dan-pick.jpg.
+   Contrast numbers in the desk report.)
+   ========================================================= */
+.crisisstrip,
+#brh-quick-exit {
+  background:
+    linear-gradient(115deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.05) 34%, rgba(255, 255, 255, 0) 48%),
+    linear-gradient(150deg, rgba(168, 24, 52, 0.56) 0%, rgba(122, 14, 36, 0.62) 55%, rgba(94, 10, 28, 0.66) 100%) !important;
+  backdrop-filter: blur(7px) saturate(140%);
+  -webkit-backdrop-filter: blur(7px) saturate(140%);
+  border-color: rgba(255, 178, 188, 0.45) !important;
+  color: #ffffff !important;
+  text-shadow: 0 1px 3px rgba(60, 4, 16, 0.45);
+  box-shadow: 0 10px 26px rgba(60, 4, 16, 0.35), inset 0 1px 0 rgba(255, 220, 224, 0.45), inset 0 -12px 24px rgba(60, 4, 16, 0.18);
+}
+.crisisstrip a { color: #ffffff !important; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) {
+  .crisisstrip,
+  #brh-quick-exit { transition: none !important; }
+}
+
+/* =========================================================
+   BATCH 1 — ITEM 4: RIVER HERO DISPLAY TREATMENT ONLY
+   ========================================================= */
+header.brh13-river,
+header {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--brh-royal-deep) !important;
+  background-position: center 38% !important;
+  background-size: cover !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+header.brh13-river::before,
+header.brh13-river::after {
+  pointer-events: none;
+}
+
+header.brh13-river > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================================================
+   BATCH 1 — ITEM 5: START HERE + TILE 3D/SHARPNESS + CONTROLS
+   ========================================================= */
+.tiles {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr)) !important;
+  gap: 12px !important;
+  align-items: stretch;
+}
+
+.tile {
+  position: relative;
+  flex: none !important;
+  width: 100%;
+  height: 124px !important;
+  border-radius: 16px !important;
+  overflow: hidden;
+  border: 1.5px solid rgba(0, 126, 202, 0.62);
+  background: linear-gradient(155deg, var(--brh-royal-panel), var(--brh-royal-deep));
+  box-shadow:
+    0 10px 22px rgba(1, 42, 170, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.tile img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: none !important;
+  image-rendering: auto;
+}
+
+.tile .shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(1, 42, 170, 0.88) 0%,
+    rgba(0, 52, 188, 0.34) 55%,
+    rgba(0, 126, 202, 0.08) 100%
+  ) !important;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(255, 243, 220, 0.82);
+  box-shadow:
+    0 14px 28px rgba(1, 42, 170, 0.44),
+    inset 0 1px 0 rgba(255, 255, 255, 0.36);
+}
+
+/* Tappables — the universal glass chip (Batch 3 consolidation;
+   replaces the Batch 1/2 azure pill stack in place). Same
+   surface family as the drop boxes: deep glass, hairline
+   light border, cream text; gold is the hover accent. */
+.brh91-home .frosted-pill,
+.brh91-home .town-select-pill,
+.brh91-home #bh-lang,
+.brh91-home #townSel,
+.brh91-home .brh-tap {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border) !important;
+  color: #fff3dc !important;
+  border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(8, 23, 43, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(12px) saturate(135%);
+  -webkit-backdrop-filter: blur(12px) saturate(135%);
+}
+.brh91-home .brh-tap {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+.brh91-home .frosted-pill:hover,
+.brh91-home .brh-tap:hover { border-color: var(--brh-drop-gold) !important; }
+
+details.groupbar[open] > :not(summary) {
+  background: linear-gradient(160deg, rgba(0, 56, 187, 0.90), rgba(1, 42, 170, 0.95));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(0, 126, 202, 0.45);
+}
+
+@media (max-width: 700px) {
+  .tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .tile {
+    height: 108px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile,
+  .frosted-pill,
+  .town-select-pill,
+  .weather-pill,
+  .tools-menu-pill,
+  #bh-lang,
+  #townSel {
+    transition: none !important;
+    animation: none !important;
+  }
+  .tile:hover {
+    transform: none !important;
+  }
+}
+
+/* =========================================================
+   DESK ALIAS — Item 5 mirrored onto .home-cat-card
+   The homepage cards are .home-cat-card, not .tile; Scott's
+   .tile rules above stand as written. This block mirrors the
+   same treatment (azure border, deepened shadow, hover lift,
+   img filter:none) onto the real card class, in the terms of
+   the Phase 396 layout in homepage-grid-fix.css: full artwork
+   on top (object-fit:contain — nothing cropped), caption
+   block below it. Uniform card height is achieved the
+   Phase 396 way: a uniform artwork box (aspect-ratio 16/10,
+   contain) plus per-row stretch, so cards in a row match
+   height without cropping any picture.
+   ========================================================= */
+.brh91-home .home-cat-card {
+  align-self: stretch;
+  border: 1.5px solid rgba(0, 126, 202, 0.62);
+  border-radius: 16px;
+  background: linear-gradient(155deg, var(--brh-royal-panel), var(--brh-royal-deep));
+  box-shadow:
+    0 10px 22px rgba(1, 42, 170, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.brh91-home .home-cat-card img {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  filter: none !important;
+}
+
+.brh91-home .home-cat-card:hover,
+.brh91-home .home-cat-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(255, 243, 220, 0.82);
+  box-shadow:
+    0 14px 28px rgba(1, 42, 170, 0.44),
+    inset 0 1px 0 rgba(255, 255, 255, 0.36);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brh91-home .home-cat-card {
+    transition: none !important;
+    animation: none !important;
+  }
+  .brh91-home .home-cat-card:hover {
+    transform: none !important;
+  }
+}
+
+
+/* =========================================================
+   BATCH 4 — DAN'S PHOTO CRACKLE IN THE HOMEPAGE BACKGROUND
+   The bronze-gold crackle from Dan's own restaurant photo
+   (design-dec05/crackle-glass-photo.jpg), the web extracted
+   into images/brh-crackle-gold.webp (gold on transparency,
+   wrap-seamless 660px tile), laid as the TOP layer of the
+   homepage body background, over the royal gradient.
+   HOMEPAGE ONLY, double-fenced: this sheet is linked only by
+   the homepage, and the selector adds body.brh91-home to the
+   Batch 1 body selector, (0,6,3) over the base rule's
+   (0,5,2) — needed because brh-royal-base.css carries the
+   same body rule and loads later; non-homepage pages are
+   untouched and keep the base layer exactly as-is.
+   WHY A BACKGROUND LAYER, NOT body::before: the Batch 1
+   crackle rode on body::before (z-index:-1), which paints
+   UNDER the body's own background — pixel probes show it
+   never reached the screen at all (Batch 4 baseline vs the
+   ::before restyle: every sampled value identical). That is
+   why the crackle was missing from the background. As a
+   background-image layer it paints with the background,
+   below all content. SYNC TRAP (same family as Item 3):
+   the three gradient layers below are copied verbatim from
+   the Batch 1 body rule — if that rule's gradients ever
+   change, this stack must change with it.
+   BLEND: normal. Screen over the saturated royal washes the
+   gold to pale blue-white (probe-measured). PRESENCE is
+   baked into the tile's alpha (extracted alpha^1.35 x 0.30:
+   mean .027, strand cores capped at .38) — full-strength
+   strands read as gold marble, not glass texture; at this
+   scale the web is a texture in the glass and the measured
+   contrast of the bare-background headings holds at their
+   Batch 3 state (see Batch 4 assembly report).
+   ========================================================= */
+html:root > body.brh91-home:not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) {
+  background-image:
+    url("/images/brh-crackle-gold.webp"),
+    radial-gradient(circle at 18% 12%, rgba(0, 126, 202, 0.36) 0%, transparent 48%),
+    radial-gradient(circle at 82% 24%, rgba(1, 116, 199, 0.28) 0%, transparent 52%),
+    linear-gradient(165deg, var(--brh-royal-panel) 0%, var(--brh-royal-deep) 52%, var(--brh-royal-shadow) 100%) !important;
+  background-size: 660px 660px, auto, auto, auto;
+}

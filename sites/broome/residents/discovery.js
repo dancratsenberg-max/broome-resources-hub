@@ -1,0 +1,1 @@
+document.getElementById('surprise').addEventListener('click',()=>{const links=[...document.querySelectorAll('#choices a')];const chosen=links[Math.floor(Math.random()*links.length)];const target=document.getElementById('suggestion');const a=document.createElement('a');a.href=chosen.href;a.textContent=chosen.querySelector('h2').textContent;target.replaceChildren('Try: ',a);});

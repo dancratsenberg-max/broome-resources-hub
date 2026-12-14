@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review queue · Broome Resources Hub</title>
+<meta name="description" content="Review queue: free local listings and next steps in Broome County, NY, from the Broome Resources Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub-glass.css">
+<link rel="stylesheet" href="community.css">
+<link rel="stylesheet" href="space.css"><link rel="canonical" href="https://resourcehubs.org/community/demo/review.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head><body class="brhg-backdrop">
+<header class="top"><div class="bar"><a href="../../index.html">← Home</a> <a href="groups.html" style="text-decoration:none"><b>Broome Resources Hub</b></a><div class="row"><span id="acct"></span><button class="brhg-pill brhg-pill--crimson" id="qx">Quick Exit</button></div></div>
+<h1>Review queue</h1>
+<img class="brh-page-pic" src="../../images/pages/community--demo--review.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px"><p>Nothing goes public until it is approved here.</p></header>
+<main class="wrap">
+<div class="tabs" role="group"><button class="brhg-pill" data-s="pending" aria-pressed="true">Waiting</button><button class="brhg-pill" data-s="approved" aria-pressed="false">Approved</button><button class="brhg-pill" data-s="rejected" aria-pressed="false">Turned down</button></div>
+<div id="msg"></div><div id="q"></div><h2>Reports</h2><div id="reps"></div>
+</main>
+<script>window.fetch=(u,i)=>parent.MOCK.fetch(u,i)</script><script src="community.js"></script>
+<script>
+{
+const KIND={group_request:'New group',volunteer_request:'Volunteers needed',neighbor_ask:'Neighbor asks for a hand',group_news:'Group news'};
+const LABEL={kind:'Type',sector:'Kind of business',website:'Website',name:'Group',purpose:'For',who_for:'Who',area:'Area',organizer:'Organizer',visibility:'Visibility',contact:'Contact',org:'Organization',title:'Need',count:'People',town:'Town',when:'When',how_often:'How often',details:'Details',first_name:'Name',headline:'Update'};
+let s='pending';
+async function load(){let r;try{r=await api('GET','/review/queue?status='+s)}catch(e){$('#q').innerHTML=`<p>${esc(e.message)}. <a href="account.html?next=review.html">Sign in</a></p>`;return}
+ $('#q').innerHTML=r.items.map(i=>`<div class="card brhg-panel"><h3>${esc(KIND[i.kind])}</h3><p class="meta">#${i.id} · sent ${when(i.created_at)} by ${esc(i.username||'someone without an account')} · comes down ${when(i.expires_at)}</p>${Object.entries(i.payload).filter(([k,v])=>LABEL[k]&&v!=='').map(([k,v])=>`<p><b>${LABEL[k]}:</b> ${esc(v)}</p>`).join('')}${s==='pending'?`<div class="row"><input placeholder="Note (optional)" id="n${i.id}"><button class="brhg-pill brhg-pill--gold" data-id="${i.id}" data-a="approve">Approve</button><button class="brhg-pill" data-id="${i.id}" data-a="reject">Turn down</button></div>`:`<p class="muted">${esc(i.review_note||'')}</p>`}</div>`).join('')||'<p class="muted">Nothing here.</p>';
+ $('#reps').innerHTML=r.reports.map(p=>`<div class="card brhg-panel"><p><b>${p.post_id?'A message in '+esc(p.group_name||'a group space'):p.submission_id?'Post #'+p.submission_id:'Group: '+esc(p.group_name||'')}</b>: ${esc(p.reason)}${p.post_id?`<br><span class="sp-quote">${esc(p.post_body||'')}</span>`:''} <span class="muted">${when(p.created_at)}</span></p><div class="row"><button class="brhg-pill" data-r="${p.id}" data-t="0">Keep it up</button><button class="brhg-pill" data-r="${p.id}" data-t="1">Take it down</button></div></div>`).join('')||'<p class="muted">No open reports.</p>';
+ document.querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{try{await api('POST','/review/'+b.dataset.id,{action:b.dataset.a,note:$('#n'+b.dataset.id).value});load()}catch(e){say($('#msg'),e.message)}});
+ document.querySelectorAll('[data-r]').forEach(b=>b.onclick=async()=>{await api('POST','/review/reports/'+b.dataset.r+'/resolve',{take_down:b.dataset.t==='1'});load()})}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{s=b.dataset.s;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));load()});
+whoami().then(load);
+}
+</script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body></html>

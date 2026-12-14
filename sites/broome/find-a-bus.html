@@ -1,0 +1,504 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Find a Bus · Broome Resources Hub</title>
+<meta name="description" content="Find a Bus: free local listings and next steps in Broome County, NY, from the Broome Resources Hub."><style>body{font:17px/1.6 system-ui,sans-serif;color:#17314b;background:#f4f8fc;margin:0}header,main,footer{max-width:950px;margin:auto;padding:1.5rem}header{background:#153f67;color:white;max-width:none}header>div{max-width:950px;margin:auto}a{color:#12528c}header a{color:#fff}</style><link rel="stylesheet" href="staple-skin.css"><style id="brh-mobile-repair-20261130">
+/* Progressive mobile repair; content and navigation unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.toolsbar{max-width:100%;box-sizing:border-box}
+.toolsbar .tbsum{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;cursor:pointer}
+.toolsbar .tbsum select{max-width:100%;min-height:40px}
+.toolsbar .wxrow{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.toolsbar .unirow{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){
+  main,.wrap,.container,section{max-width:100%;min-width:0}
+  header{min-width:0}
+  header .brand{padding-right:0!important;overflow-wrap:anywhere}
+  header .tag{padding-right:0!important}
+  .toolsbar{margin-inline:0!important;padding:10px!important;border-radius:14px!important}
+  .toolsbar .tbsum{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .toolsbar .tbsum select{grid-column:1;min-width:0;width:100%}
+  .toolsbar .tbsum .wxnow{grid-column:2;white-space:nowrap}
+  .toolsbar .tbsum .tbright{grid-column:1/-1;justify-self:start}
+  .toolsbar .wxrow{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .wxrow>*{scroll-snap-align:start;flex-shrink:0}
+  .toolsbar .unirow{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:12px;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid>.tool{flex:0 0 min(65vw,190px)!important;min-width:0;scroll-snap-align:start}
+  .tile,.card,.panel{min-width:0;overflow-wrap:anywhere}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+}
+</style><style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css">
+<link rel="stylesheet" href="/assets/chrome305.css"><link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://resourcehubs.org/find-a-bus.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head><body id="top"><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button><header><div><p style="margin:0 0 .4rem"><a href="index.html">&larr; Back to the Hub</a></p><h1 style="margin:.2rem 0">🚌 Find a Bus — BC Transit</h1>
+<img class="brh-page-pic" src="images/pages/find-a-bus.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px"><p style="margin:.2rem 0">Routes and hubs on one map, with the fare basics — built to keep you on this site.</p></div></header><main>
+ <!-- Leaflet Map CSS & JS (100% Free, No API Key Required) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+ #brh-bus-container,
+ #brh-bus-container * {
+ box-sizing: border-box;
+ }
+ #brh-bus-container {
+ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+ max-width: 1100px;
+ margin: 0 auto;
+ padding: 20px;
+ color: #1f2937;
+ }
+ .brh-bus-header {
+ text-align: center;
+ margin-bottom: 18px;
+ }
+ .brh-bus-header h2 {
+ margin: 0 0 8px 0;
+ font-size: 28px;
+ color: #111827;
+ }
+ .brh-bus-header p {
+ margin: 0;
+ color: #4b5563;
+ font-size: 16px;
+ }
+ /* Search & Filter Bar */
+ .brh-bus-controls {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 10px;
+ justify-content: center;
+ margin-bottom: 16px;
+ }
+ #brh-bus-search {
+ padding: 10px 14px;
+ border: 1px solid #cbd5e1;
+ border-radius: 6px;
+ font-size: 15px;
+ min-width: 260px;
+ flex: 1;
+ max-width: 380px;
+ }
+ .brh-bus-btn {
+ padding: 9px 14px;
+ border: 1px solid #d1d5db;
+ background: #ffffff;
+ color: #1f2937;
+ border-radius: 6px;
+ cursor: pointer;
+ font-size: 14px;
+ font-weight: 600;
+ transition: all 0.15s ease;
+ }
+ .brh-bus-btn:hover {
+ background: #f3f4f6;
+ }
+ .brh-bus-btn.active {
+ background: #1d4ed8;
+ color: #ffffff;
+ border-color: #1d4ed8;
+ }
+ .brh-bus-btn-gps {
+ background: #059669;
+ color: #ffffff;
+ border-color: #059669;
+ }
+ .brh-bus-btn-gps:hover {
+ background: #047857;
+ }
+ /* Interactive Map */
+ #brh-bus-map {
+ width: 100%;
+ height: 420px;
+ border-radius: 10px;
+ border: 1px solid #d1d5db;
+ margin-bottom: 22px;
+ z-index: 1;
+ }
+ /* Quick Fare & Pass Reference Bar */
+ .brh-fare-bar {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+ gap: 12px;
+ background: #eff6ff;
+ border: 1px solid #bfdbfe;
+ border-radius: 8px;
+ padding: 14px 18px;
+ margin-bottom: 24px;
+ font-size: 14px;
+ }
+ .brh-fare-bar strong {
+ color: #1e3a8a;
+ }
+ /* Monetization / Commuter Essentials Shelf */
+ .brh-bus-promo {
+ background: #f8fafc;
+ border: 1px solid #cbd5e1;
+ border-left: 5px solid #059669;
+ border-radius: 8px;
+ padding: 16px 20px;
+ margin-bottom: 26px;
+ }
+ .brh-bus-promo h3 {
+ margin: 0 0 6px 0;
+ font-size: 18px;
+ color: #0f172a;
+ }
+ .brh-promo-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+ gap: 12px;
+ margin-top: 12px;
+ }
+ .brh-promo-card {
+ background: #ffffff;
+ border: 1px solid #e2e8f0;
+ padding: 12px;
+ border-radius: 6px;
+ }
+ .brh-promo-card a {
+ color: #059669;
+ font-weight: 600;
+ text-decoration: none;
+ display: inline-block;
+ margin-top: 6px;
+ }
+ /* Route & Hub Cards Grid */
+ .brh-route-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+ gap: 16px;
+ }
+ .brh-route-card {
+ background: #ffffff;
+ border: 1px solid #e5e7eb;
+ border-radius: 8px;
+ padding: 16px;
+ box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+ transition: border-color 0.2s, box-shadow 0.2s;
+ }
+ .brh-route-card.highlight {
+ border-color: #1d4ed8;
+ box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.2);
+ }
+ .brh-route-pill {
+ display: inline-block;
+ background: #1d4ed8;
+ color: #ffffff;
+ font-weight: 800;
+ font-size: 13px;
+ padding: 3px 10px;
+ border-radius: 999px;
+ margin-right: 6px;
+ margin-bottom: 8px;
+ }
+ .brh-tag-pill {
+ display: inline-block;
+ background: #f1f5f9;
+ color: #334155;
+ font-weight: 600;
+ font-size: 12px;
+ padding: 3px 8px;
+ border-radius: 4px;
+ margin-bottom: 8px;
+ }
+ .brh-route-card h4 {
+ margin: 0 0 6px 0;
+ font-size: 17px;
+ color: #111827;
+ }
+ .brh-route-card p {
+ margin: 4px 0;
+ font-size: 14px;
+ color: #4b5563;
+ line-height: 1.4;
+ }
+ .brh-stop-dist {
+ font-weight: 700;
+ color: #059669;
+ font-size: 13px;
+ margin-top: 8px;
+ }
+</style>
+<div id="brh-bus-container">
+ <div class="brh-bus-header">
+ <h2>🚌 Broome County Bus Finder (BC Transit)</h2>
+ <p>Search by destination, hospital, shopping plaza, or street—or find the closest major stop to you.</p>
+ </div>
+ <!-- Search & Filters -->
+ <div class="brh-bus-controls">
+ <input type="text" id="brh-bus-search" onkeyup="searchBusRoutes()" placeholder="Search destination (e.g., Oakdale, BU, Wilson, Walmart, Endicott)...">
+ <button class="brh-bus-btn active" onclick="filterBusCategory('all', this)">All Routes</button>
+ <button class="brh-bus-btn" onclick="filterBusCategory('Core', this)">Weekday Core</button>
+ <button class="brh-bus-btn" onclick="filterBusCategory('Campus', this)">BU & Student</button>
+ <button class="brh-bus-btn" onclick="filterBusCategory('Shopper', this)">Shopper / Weekend</button>
+ <button class="brh-bus-btn brh-bus-btn-gps" onclick="findNearestStop()">📍 Nearest Major Stop</button>
+ </div>
+ <!-- Interactive Broome County Transit Map -->
+ <div id="brh-bus-map"></div>
+ <!-- BC Transit Quick Fare Guide (Keeps users on your page instead of searching elsewhere) -->
+ <div class="brh-fare-bar">
+ <div><strong>Standard Cash Fare:</strong> $2.00 (Exact change; transfers free for 1-way trip)</div>
+ <div><strong>Reduced / Senior / Medicare:</strong> $1.00 (With valid ID/card; Under age 5 free)</div>
+ <div><strong>Unlimited Passes:</strong> 1-Day ($5) • 7-Day ($25) • 31-Day ($70 / $44 Student & Reduced)</div>
+ <div><strong>Where to Buy Passes:</strong> BC Junction (81 Chenango St), Weis Markets, & Wegmans</div>
+ </div>
+ <!-- YOUR MONETIZATION / COMMUTER SHELF (Edit links below) -->
+ <div class="brh-bus-promo">
+ <h3>🎒 Broome Resources Hub: Commuter & Local Essentials</h3>
+ <p style="margin:0; font-size:14px; color:#475569;">Helpful gear and local stops right along Broome County bus lines:</p>
+ <div class="brh-promo-grid">
+ <div class="brh-promo-card">
+ <strong>All-Weather Commuter Gear</strong><br>
+ <span style="font-size:13px; color:#64748b;">Compact umbrellas, insulated thermoses & winter hand warmers.</span><br>
+ <a href="#your-commuter-gear-link">Shop Essentials →</a>
+ </div>
+ <div class="brh-promo-card">
+ <strong>Shopping Along Route 17 & 47</strong><br>
+ <span style="font-size:13px; color:#64748b;">Local deals at Oakdale Commons, Parkway Plaza & Town Square Mall.</span><br>
+ <a href="#your-local-deals-link">View Local Deals →</a>
+ </div>
+ <div class="brh-promo-card">
+ <strong>Local Food Near BC Junction</strong><br>
+ <span style="font-size:13px; color:#64748b;">Coffee & quick lunches steps from Downtown Binghamton's hub.</span><br>
+ <a href="#your-downtown-food-link">Explore Downtown →</a>
+ </div>
+ </div>
+ </div>
+ <!-- Route & Stop Cards -->
+ <div id="brh-route-list" class="brh-route-grid"></div>
+</div>
+<script>
+ // 1. Major BC Transit Hubs & Routes (Pre-loaded with coordinates for on-site mapping)
+ const busRoutes = [
+ {
+ id: "hub-bcj",
+ routeNum: "HUB",
+ category: "Core",
+ name: "BC Junction (Main Downtown Transfer Hub)",
+ hubStop: "81 Chenango St, Binghamton, NY 13901",
+ lat: 42.1018,
+ lng: -75.9102,
+ destinations: "Central transfer station for nearly all BC Transit routes, Greyhound/intercity buses, and pass sales.",
+ scheduleNote: "Customer Service: (607) 778-1692"
+ },
+ {
+ id: "rt-5",
+ routeNum: "Route 5",
+ category: "Core",
+ name: "Vestal Ave / Binghamton General Hospital",
+ hubStop: "Binghamton General Hospital (Mitchell Ave)",
+ lat: 42.0882,
+ lng: -75.9158,
+ destinations: "BC Junction, Southside Binghamton, Binghamton General Hospital (UHS), University Plaza, Vestal Pkwy.",
+ scheduleNote: "Runs Monday–Saturday"
+ },
+ {
+ id: "rt-7",
+ routeNum: "Route 7",
+ category: "Core",
+ name: "Clinton Street / First Ward",
+ hubStop: "Clinton St & Jarvis St, Binghamton",
+ lat: 42.1075,
+ lng: -75.9285,
+ destinations: "BC Junction, Downtown Binghamton, Clinton St Antique Row, First Ward, Johnson City border.",
+ scheduleNote: "Runs Monday–Saturday"
+ },
+ {
+ id: "rt-8",
+ routeNum: "Route 8",
+ category: "Core",
+ name: "Front Street / SUNY Broome / Chenango Bridge",
+ hubStop: "SUNY Broome Community College (907 Upper Front St)",
+ lat: 42.1355,
+ lng: -75.9015,
+ destinations: "BC Junction, Northside, Upper Front St, SUNY Broome, Otsiningo Park, Chenango Bridge.",
+ scheduleNote: "Runs Monday–Saturday"
+ },
+ {
+ id: "rt-15",
+ routeNum: "Route 15",
+ category: "Campus",
+ name: "Leroy Street / West Side / Lourdes Hospital",
+ hubStop: "Guthrie Lourdes Hospital (169 Riverside Dr)",
+ lat: 42.0942,
+ lng: -75.9445,
+ destinations: "BC Junction, University Downtown Center (UDC), Binghamton West Side, Leroy St, Lourdes Hospital, Floral Ave.",
+ scheduleNote: "Runs Monday–Saturday"
+ },
+ {
+ id: "rt-16",
+ routeNum: "Route 16",
+ category: "Campus",
+ name: "BU Express (Binghamton University)",
+ hubStop: "Binghamton University (4400 Vestal Pkwy E)",
+ lat: 42.0885,
+ lng: -75.9685,
+ destinations: "Direct express service connecting Binghamton University campus, Floral Ave, and West Side Binghamton.",
+ scheduleNote: "Academic & Weekday Service"
+ },
+ {
+ id: "rt-17",
+ routeNum: "Route 17",
+ category: "Core",
+ name: "Johnson City / Parkway Plaza / Town Square Mall",
+ hubStop: "Town Square Mall / Walmart (Vestal Pkwy E)",
+ lat: 42.0965,
+ lng: -75.9955,
+ destinations: "BC Junction, UHS Wilson Medical Center, Johnson City, Parkway Plaza (Target/Price Rite), Town Square Mall, Endicott.",
+ scheduleNote: "High-frequency retail & hospital corridor"
+ },
+ {
+ id: "rt-35",
+ routeNum: "Route 35",
+ category: "Core",
+ name: "Binghamton – Johnson City – Endicott (Main St)",
+ hubStop: "Oakdale Commons (601 Harry L Dr, Johnson City)",
+ lat: 42.1245,
+ lng: -75.9685,
+ destinations: "BC Junction, Main St Binghamton, UHS Wilson Hospital, Oakdale Commons, Endwell, Downtown Endicott, Glendale Tech Park.",
+ scheduleNote: "Major East–West artery (Mon–Sat)"
+ },
+ {
+ id: "rt-40",
+ routeNum: "Route 40",
+ category: "Core",
+ name: "Chenango Street / Port Dickinson",
+ hubStop: "Chenango St & Bevier St, Binghamton",
+ lat: 42.1165,
+ lng: -75.9045,
+ destinations: "BC Junction, Northside Chenango St corridor, Port Dickinson.",
+ scheduleNote: "Runs Monday–Saturday"
+ },
+ {
+ id: "rt-47",
+ routeNum: "Route 47",
+ category: "Campus",
+ name: "Vestal Parkway / Binghamton University / Four Corners",
+ hubStop: "Vestal Four Corners (Front St & Main St, Vestal)",
+ lat: 42.0855,
+ lng: -76.0525,
+ destinations: "BC Junction, Vestal Pkwy East, Binghamton University, University Plaza, Vestal Four Corners.",
+ scheduleNote: "Runs Monday–Saturday"
+ },
+ {
+ id: "rt-48",
+ routeNum: "Route 48",
+ category: "Shopper",
+ name: "Weekend Shoppers Express (Oakdale & Wegmans)",
+ hubStop: "Wegmans (650 Harry L Dr, Johnson City)",
+ lat: 42.1228,
+ lng: -75.9745,
+ destinations: "BC Junction, Oakdale Commons, Wegmans, Harry L Drive retail plazas.",
+ scheduleNote: "Saturday & Sunday Service"
+ },
+ {
+ id: "rt-57",
+ routeNum: "Route 57",
+ category: "Shopper",
+ name: "Weekday Shoppers Special",
+ hubStop: "Parkway Plaza (Vestal Pkwy E)",
+ lat: 42.0945,
+ lng: -75.9855,
+ destinations: "Lourdes Hospital, Binghamton West Side, Parkway Plaza, Town Square Mall (Walmart / Barnes & Noble).",
+ scheduleNote: "Monday–Friday Shopper Loop"
+ }
+ ];
+ // 2. Initialize Map Centered on Broome County
+ const busMap = L.map('brh-bus-map').setView([42.103, -75.955], 12);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+ attribution: '&copy; OpenStreetMap contributors'
+ }).addTo(busMap);
+ let busMarkers = L.layerGroup().addTo(busMap);
+ let activeBusCategory = 'all';
+ // 3. Render Map Pins & Route Cards
+ function renderBusRoutes(list) {
+ busMarkers.clearLayers();
+ const container = document.getElementById('brh-route-list');
+ container.innerHTML = '';
+ list.forEach(item => {
+ // Pin on Map
+ const marker = L.marker([item.lat, item.lng]).addTo(busMarkers);
+ marker.bindPopup(`
+ <strong>${item.routeNum}: ${item.name}</strong><br>
+ <em>Key Stop: ${item.hubStop}</em><br>
+ <a href="#bus-${item.id}" onclick="highlightBusCard('${item.id}')">View Route Details ↓</a>
+ `);
+ // Route Card
+ const distBadge = item.distance !== undefined
+ ? `<div class="brh-stop-dist">📍 Key stop is ${item.distance.toFixed(1)} miles from you</div>`
+ : '';
+ const card = document.createElement('div');
+ card.className = 'brh-route-card';
+ card.id = `bus-${item.id}`;
+ card.innerHTML = `
+ <div>
+ <span class="brh-route-pill">${item.routeNum}</span>
+ <span class="brh-tag-pill">${item.category}</span>
+ </div>
+ <h4>${item.name}</h4>
+ <p><strong>Key Stop:</strong> ${item.hubStop}</p>
+ <p><strong>Serves:</strong> ${item.destinations}</p>
+ <p><strong>Service:</strong> ${item.scheduleNote}</p>
+ ${distBadge}
+ `;
+ container.appendChild(card);
+ });
+ }
+ // 4. Filter by Category
+ function filterBusCategory(cat, btn) {
+ activeBusCategory = cat;
+ document.querySelectorAll('.brh-bus-controls .brh-bus-btn').forEach(b => b.classList.remove('active'));
+ if (btn) btn.classList.add('active');
+ searchBusRoutes();
+ }
+ // 5. Search by Keyword / Destination
+ function searchBusRoutes() {
+ const query = document.getElementById('brh-bus-search').value.toLowerCase().trim();
+ const filtered = busRoutes.filter(r => {
+ const matchesCat = (activeBusCategory === 'all' || r.category === activeBusCategory);
+ const matchesText = !query ||
+ r.routeNum.toLowerCase().includes(query) ||
+ r.name.toLowerCase().includes(query) ||
+ r.hubStop.toLowerCase().includes(query) ||
+ r.destinations.toLowerCase().includes(query);
+ return matchesCat && matchesText;
+ });
+ renderBusRoutes(filtered);
+ }
+ // 6. Scroll & Highlight Card When Pin Clicked
+ function highlightBusCard(id) {
+ document.querySelectorAll('.brh-route-card').forEach(c => c.classList.remove('highlight'));
+ const el = document.getElementById(`bus-${id}`);
+ if (el) {
+ el.classList.add('highlight');
+ el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+ }
+ }
+ // 7. Sort Closest Major Bus Stop via Browser GPS
+ function findNearestStop() {
+ if (!navigator.geolocation) {
+ alert("Location is not supported by your browser.");
+ return;
+ }
+ navigator.geolocation.getCurrentPosition(pos => {
+ const uLat = pos.coords.latitude;
+ const uLng = pos.coords.longitude;
+ busRoutes.forEach(r => {
+ const R = 3958.8;
+ const dLat = (r.lat - uLat) * Math.PI / 180;
+ const dLng = (r.lng - uLng) * Math.PI / 180;
+ const a = Math.sin(dLat/2) * Math.sin(dLat/2) +
+ Math.cos(uLat * Math.PI / 180) * Math.cos(r.lat * Math.PI / 180) *
+ Math.sin(dLng/2) * Math.sin(dLng/2);
+ r.distance = R * (2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a)));
+ });
+ busRoutes.sort((a, b) => a.distance - b.distance);
+ busMap.setView([uLat, uLng], 13);
+ searchBusRoutes();
+ }, () => {
+ alert("Could not get your location. Please check browser location permissions.");
+ });
+ }
+ // Initial Load
+ renderBusRoutes(busRoutes);
+</script>
+</main><footer><p><a href="index.html">&larr; Back to the Hub</a></p><nav class="brh305-page-links" aria-label="Page shortcuts"><a href="/index.html">Back to Home</a><a href="#top">Back to top</a><a href="/tools/contact.html">Contact &amp; Corrections</a></nav></footer><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body></html>

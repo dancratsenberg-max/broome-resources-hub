@@ -1,0 +1,150 @@
+/* =========================================================
+   VISUAL BATCH 5 — Dan's homepage fixes, Dec 5, 2026
+   (from Dan's photos of the live homepage, Dec 5 evening)
+   Linked in <head> after brh-royal-base.css on the homepage.
+   The unified control color is the English pill's blue:
+   --brh-drop-surface = linear-gradient(160deg,
+     rgba(0, 56, 187, 0.94), rgba(1, 42, 170, 0.97))
+   (deep blue glass, defined in brh-visual-batch1.css).
+   The Immediate Help crisis strip is NOT touched here.
+   ========================================================= */
+
+/* --- 1. Hero title block centered --- */
+body.brh91-home header.brh13-river {
+  justify-content: center !important;
+}
+body.brh91-home header.brh13-river > div {
+  text-align: center;
+}
+
+/* --- 18. Hero title takes the "Find help" heading treatment:
+       dark navy #102746 + the light 1px bottom edge
+       (matches .brh91-home main>h1 in frosted-surface-theme.css) --- */
+body.brh91-home header.brh13-river .brand {
+  color: #102746 !important;
+  text-shadow: 0 1px 0 #ffffffcc !important;
+}
+
+/* --- 2+3. Sign in + Support the Hub: moved into the search row
+       (HTML move), restyled to the English pill's blue, oval --- */
+body.brh91-home .searchbar .home-account {
+  position: relative !important;
+  inset: auto !important;
+  z-index: auto;
+  color: #fff3dc;
+}
+body.brh91-home .searchbar .home-account summary,
+body.brh91-home .searchbar .supportlink {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border) !important;
+  color: #fff3dc !important;
+  border-radius: 999px !important;
+  min-height: 44px;
+  padding: 8px 16px !important;
+  font-weight: 650;
+  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  box-shadow: 0 4px 14px rgba(8, 23, 43, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+body.brh91-home .searchbar .supportlink {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+}
+body.brh91-home .searchbar .home-account-panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 95;
+  margin-top: 0;
+}
+
+/* --- 4. Weather box face: full oval like the other controls
+       (the drop-down panel keeps its panel radius) --- */
+body.brh91-home .brh-wxbox-summary {
+  border-radius: 999px !important;
+  padding: 8px 18px !important;
+}
+
+/* --- 5. One blue family across the header control rows:
+       Search / Speak / Access buttons and the Tools pill join
+       the English pill, town picker and Stretch Your Dollar
+       (already on --brh-drop-surface via Batch 1) --- */
+body.brh91-home .searchbar button[type="submit"],
+body.brh91-home .searchbar button:not([type="submit"]) {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border) !important;
+  color: #fff3dc !important;
+  border-radius: 999px !important;
+}
+body.brh91-home summary.tools-menu-pill {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border) !important;
+  color: #fff3dc !important;
+  border-radius: 999px !important;
+}
+
+/* --- 7. Ayuda en español + County Info & Today, moved into the
+       left rail under the My List items: unified blue ovals --- */
+body.brh91-home .home-workspace-rail a.brh-tap {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border) !important;
+  color: #fff3dc !important;
+  border-radius: 999px !important;
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+}
+body.brh91-home .home-workspace-rail .brh305-today-links {
+  display: block;
+}
+
+/* --- 9+11. The thin gold rule under every homepage section
+       heading is removed (it was main>h2's border-bottom) --- */
+body.brh91-home main > h2 {
+  border-bottom: 0 !important;
+}
+
+/* --- 12. Category tiles more see-through: the card body takes
+       a translucent version of its royal gradient so the page
+       background shows through. Titles stay cream on deep blue;
+       contrast verified in the Batch 5 render check. --- */
+body.brh91-home .home-cat-card {
+  background: linear-gradient(155deg, rgba(0, 56, 187, 0.62), rgba(1, 42, 170, 0.72)) !important;
+}
+
+/* --- 13+16. Footer: bigger print, one long oval bar in the
+       batch's blue-glass treatment, contents kept inside --- */
+body.brh91-home > footer {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border);
+  border-radius: 999px;
+  box-shadow: 0 12px 35px rgba(8, 23, 43, 0.35);
+  max-width: 1100px;
+  margin: 26px auto 20px !important;
+  padding: 18px 42px !important;
+  font-size: 17px !important;
+  line-height: 1.55;
+  text-align: center;
+  box-sizing: border-box;
+}
+body.brh91-home > footer .brh305-page-links {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+@media (max-width: 700px) {
+  body.brh91-home > footer {
+    border-radius: 28px;
+    padding: 16px 20px !important;
+    margin-left: 10px !important;
+    margin-right: 10px !important;
+  }
+}

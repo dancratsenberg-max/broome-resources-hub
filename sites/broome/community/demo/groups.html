@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community Groups · Broome Resources Hub</title>
+<meta name="description" content="Community Groups: free local listings and next steps in Broome County, NY, from the Broome Resources Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub-glass.css">
+<link rel="stylesheet" href="community.css"><link rel="canonical" href="https://resourcehubs.org/community/demo/groups.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head><body class="brhg-backdrop g-res" data-kind="resident">
+<header class="top"><div class="bar"><a href="../../index.html">← Home</a> <a href="groups.html" style="text-decoration:none"><b>Broome Resources Hub</b></a><div class="row"><span id="acct"></span><button class="brhg-pill brhg-pill--crimson" id="qx">Quick Exit</button></div></div>
+<h1>Community Groups</h1>
+<img class="brh-page-pic" src="../../images/pages/community--demo--groups.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px"><p>Find your people, run your group, or start a new one.</p></header>
+<main class="wrap">
+<a class="brhg-pill swap" id="swap"></a>
+<div class="row" style="margin:14px 0"><input class="brhg-input" id="q" type="search" aria-label="Search groups" style="flex:1"><select class="brhg-pill" id="area" aria-label="Area"><option value="">Any area</option><option>Binghamton</option><option>Johnson City</option><option>Endicott</option><option>Vestal</option><option>Conklin</option><option>Kirkwood</option><option>Whitney Point</option><option>Deposit</option><option>Windsor</option><option>Whole county</option><option>Online only</option></select><select class="brhg-pill" id="sector" aria-label="Kind of business" hidden><option value="">Any kind of business</option></select></div>
+<div id="list" class="glist"></div>
+<div class="card brhg-panel"><h2 id="startH"></h2><p class="muted" id="startP"></p><div id="startBox"></div><div id="smsg"></div></div>
+</main>
+<script>window.fetch=(u,i)=>parent.MOCK.fetch(u,i)</script><script src="community.js"></script>
+<script>
+{
+const KIND=document.body.dataset.kind||'resident',BIZ=KIND==='business';
+const T=BIZ?{q:'Search: contractors, restaurants, hiring…',swap:'Looking for neighborhood groups? Community Groups (separate sign-in)',swapTo:'groups.html',startH:'Start a business or professional group',startP:'Bring together owners, managers or people in the same line of work. If the Hub approves it, it gets a page here and you run it.',who:'Owners, managers, people in the trade…',empty:'No business groups match yet.'}
+ :{q:'Search: garden, walking, parents, seniors…',swap:'Running a business? Business & Professional Groups (separate sign-in)',swapTo:'#',startH:'Start a new group',startP:'Tell the Hub what the county needs. If it\'s approved, your group gets a page here and you become its organizer.',who:'Neighbors, parents, seniors…',empty:'No groups match yet.'};
+$('#q').placeholder=T.q;$('#swap').textContent=T.swap;$('#swap').href=T.swapTo;$('#startH').textContent=T.startH;$('#startP').textContent=T.startP;
+const initials=n=>n.split(/\s+/).filter(w=>/^[A-Za-z]/.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join('');
+let SECT=[];
+async function load(){const p=new URLSearchParams({kind:KIND});if($('#q').value)p.set('q',$('#q').value);if($('#area').value)p.set('area',$('#area').value);if(BIZ&&$('#sector').value)p.set('sector',$('#sector').value);
+ const r=await api('GET','/groups?'+p);
+ if(BIZ&&!SECT.length){SECT=r.sectors;$('#sector').hidden=false;$('#sector').innerHTML+=SECT.map(x=>`<option>${esc(x)}</option>`).join('')}
+ $('#list').innerHTML=r.groups.map(g=>`<div class="card brhg-panel gcard"><span class="av" aria-hidden="true">${esc(initials(g.name))}</span><div><h3><a href="group.html?g=${encodeURIComponent(g.slug)}">${esc(g.name)}</a></h3><div class="meta">${BIZ&&g.sector?`<span class="chip">${esc(g.sector)}</span> `:''}${esc(g.area)} · ${g.members} ${g.members===1?'member':'members'} · ${g.visibility==='public'?'Anyone can ask to join':'Members are invited'}</div><p>${esc(g.purpose)}</p></div></div>`).join('')||`<p class="muted">${T.empty}</p>`}
+$('#q').oninput=load;$('#area').onchange=load;$('#sector').onchange=load;
+function start(){if(!ME){$('#startBox').innerHTML=`<a class="brhg-pill" href="account.html?next=${encodeURIComponent(location.pathname)}">Sign in to start a group</a>`;return}
+ $('#startBox').innerHTML=`<form id="sf"><label>Group name<input name="name" required minlength="3" maxlength="80"></label><label>What is it for?<textarea name="purpose" required minlength="10"></textarea></label>${BIZ?`<label>Kind of business<select name="sector">${SECT.map(x=>`<option>${esc(x)}</option>`).join('')}</select></label><label>Website (optional)<input name="website" placeholder="yourbusiness.com"></label>`:''}<label>Who is it for?<input name="who_for" placeholder="${T.who}"></label><label>Area<select name="area">${[...$('#area').options].slice(1).map(o=>`<option>${o.text}</option>`).join('')}</select></label><label>Organizer (the name people will see)<input name="organizer" required></label><label>Who can find it<select name="visibility"><option value="public">Anyone can find it and ask to join</option><option value="listed">Listed, but members are invited</option><option value="unlisted">Invite only (not listed)</option></select></label><label>Public way to ask to join (email, phone or link, never a home address)<input name="contact" required></label><label style="display:flex;gap:8px;align-items:center;color:inherit"><input type="checkbox" name="adult" required> I am 18 or older and will run this group</label><button class="brhg-pill brhg-pill--gold">Send to the Hub</button></form>`;
+ $('#sf').onsubmit=async e=>{e.preventDefault();const d=formData(e.target);d.adult=!!d.adult;d.kind=KIND;try{const r=await api('POST','/submissions',{kind:'group_request',payload:d});$('#startBox').innerHTML='';say($('#smsg'),r.message,1)}catch(err){say($('#smsg'),err.message)}}}
+whoami().then(async()=>{await load();start()});
+}
+</script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body></html>

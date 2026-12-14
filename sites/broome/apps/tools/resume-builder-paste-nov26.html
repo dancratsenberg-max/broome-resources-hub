@@ -1,0 +1,110 @@
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/brh-royal-base.css"><div id="resume-builder-app" style="font-family: sans-serif; max-width: 900px; margin: 0 auto;">
+  <style>
+    @media print {
+      body * { visibility: hidden; }
+      #rb-preview, #rb-preview * { visibility: visible; }
+      #rb-preview {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+    }
+  </style>
+
+  <p><a href="../../index.html">← Home</a></p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+    <div style="background: #f8fafc; padding: 18px; border: 1px solid #cbd5e1; border-radius: 10px;">
+      <h3 style="margin-top: 0; color: #0f172a;">Free Resume Builder</h3>
+      <p style="font-size: 13px; color: #475569; margin-bottom: 14px;">Fill in your details for a live preview, then save as PDF.</p>
+
+      <label style="display: block; font-size: 12px; font-weight: bold; margin-bottom: 4px;">Full Name</label>
+      <input id="rb-name" type="text" placeholder="Jordan Taylor" style="width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 6px;">
+
+      <label style="display: block; font-size: 12px; font-weight: bold; margin-bottom: 4px;">Target Job Title</label>
+      <input id="rb-title" type="text" placeholder="Operations Coordinator" style="width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 6px;">
+
+      <label style="display: block; font-size: 12px; font-weight: bold; margin-bottom: 4px;">Contact Info (Email &bull; Phone &bull; City, State)</label>
+      <input id="rb-contact" type="text" placeholder="jordan@example.com • (607) 555-0199 • Johnson City, NY" style="width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 6px;">
+
+      <label style="display: block; font-size: 12px; font-weight: bold; margin-bottom: 4px;">Professional Summary</label>
+      <textarea id="rb-summary" rows="3" placeholder="2-3 sentences highlighting your experience and top strengths..." style="width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 6px; resize: vertical;" data-help-write="Resume summary" data-voice-input></textarea>
+
+      <label style="display: block; font-size: 12px; font-weight: bold; margin-bottom: 4px;">Work Experience (One role/bullet per line)</label>
+      <textarea id="rb-exp" rows="5" placeholder="Shift Supervisor | Valley Logistics (2022–Present)&#10;- Managed daily dispatch schedules for 18 drivers&#10;- Cut order turnaround time by 15%" style="width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 6px; resize: vertical;" data-help-write="Resume work experience" data-voice-input></textarea>
+
+      <label style="display: block; font-size: 12px; font-weight: bold; margin-bottom: 4px;">Education</label>
+      <textarea id="rb-edu" rows="2" placeholder="A.A.S. Business Administration | SUNY Broome" style="width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 10px; border: 1px solid #cbd5e1; border-radius: 6px; resize: vertical;" data-help-write="Resume education" data-voice-input></textarea>
+
+      <label style="display: block; font-size: 12px; font-weight: bold; margin-bottom: 4px;">Skills (Comma-separated)</label>
+      <input id="rb-skills" type="text" placeholder="Inventory Management, Excel, Scheduling, Customer Service" style="width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 14px; border: 1px solid #cbd5e1; border-radius: 6px;">
+
+      <div style="display: flex; gap: 8px;">
+        <button id="rb-print-btn" type="button" style="flex: 1; padding: 10px 14px; cursor: pointer; background: #1d4ed8; color: #fff; border: none; border-radius: 6px; font-weight: bold;">Download / Print PDF</button>
+        <button id="rb-sample-btn" type="button" style="padding: 10px 12px; cursor: pointer; background: #fff; color: #334155; border: 1px solid #cbd5e1; border-radius: 6px;">Fill Sample</button>
+      </div>
+    </div>
+
+    <div id="rb-preview" data-printable style="background: #fff; padding: 28px; border: 1px solid #cbd5e1; border-radius: 10px; color: #111827; line-height: 1.45;">
+      <h2 id="prev-name" style="margin: 0 0 2px 0; font-size: 24px; color: #0f172a;">Your Name</h2>
+      <div id="prev-title" style="font-size: 15px; font-weight: bold; color: #1d4ed8; margin-bottom: 4px;">Target Job Title</div>
+      <div id="prev-contact" style="font-size: 12px; color: #4b5563; padding-bottom: 10px; border-bottom: 2px solid #0f172a; margin-bottom: 14px;">email@example.com &bull; (555) 123-4567 &bull; City, State</div>
+
+      <h4 style="margin: 0 0 4px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: #0f172a;">Summary</h4>
+      <p id="prev-summary" style="margin: 0 0 14px 0; font-size: 13px; color: #374151;">Your professional summary will appear here as you type.</p>
+
+      <h4 style="margin: 0 0 4px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: #0f172a;">Experience</h4>
+      <div id="prev-exp" style="margin: 0 0 14px 0; font-size: 13px; color: #374151; white-space: pre-line;">Your work history and bullet points will appear here.</div>
+
+      <h4 style="margin: 0 0 4px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: #0f172a;">Education</h4>
+      <div id="prev-edu" style="margin: 0 0 14px 0; font-size: 13px; color: #374151; white-space: pre-line;">Your degrees or certifications will appear here.</div>
+
+      <h4 style="margin: 0 0 4px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: #0f172a;">Skills</h4>
+      <div id="prev-skills" style="margin: 0; font-size: 13px; color: #374151;">Your core skills will appear here.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const fields = [
+    { input: 'rb-name', output: 'prev-name', fallback: 'Your Name' },
+    { input: 'rb-title', output: 'prev-title', fallback: 'Target Job Title' },
+    { input: 'rb-contact', output: 'prev-contact', fallback: 'email@example.com \u2022 (555) 123-4567 \u2022 City, State' },
+    { input: 'rb-summary', output: 'prev-summary', fallback: 'Your professional summary will appear here as you type.' },
+    { input: 'rb-exp', output: 'prev-exp', fallback: 'Your work history and bullet points will appear here.' },
+    { input: 'rb-edu', output: 'prev-edu', fallback: 'Your degrees or certifications will appear here.' },
+    { input: 'rb-skills', output: 'prev-skills', fallback: 'Your core skills will appear here.' }
+  ];
+
+  function syncPreview() {
+    fields.forEach(function (pair) {
+      const val = document.getElementById(pair.input).value.trim();
+      document.getElementById(pair.output).textContent = val || pair.fallback;
+    });
+  }
+
+  fields.forEach(function (pair) {
+    document.getElementById(pair.input).addEventListener('input', syncPreview);
+  });
+
+  document.getElementById('rb-sample-btn').addEventListener('click', function () {
+    document.getElementById('rb-name').value = 'Jordan Taylor';
+    document.getElementById('rb-title').value = 'Operations Coordinator';
+    document.getElementById('rb-contact').value = 'jordan@example.com \u2022 (607) 555-0199 \u2022 Johnson City, NY';
+    document.getElementById('rb-summary').value = 'Detail-oriented operations coordinator with 5+ years of experience streamlining inventory workflows, scheduling teams, and improving fulfillment accuracy.';
+    document.getElementById('rb-exp').value = 'Shift Supervisor | Southern Tier Logistics (2022\u2013Present)\n\u2022 Coordinated daily dispatch schedules for 18 drivers across regional routes\n\u2022 Reduced order processing delays by 15% through revised staging checklists\n\nInventory Specialist | Broome Supply Co. (2019\u20132022)\n\u2022 Audited weekly stock counts across 4,500+ SKUs with 99.4% accuracy';
+    document.getElementById('rb-edu').value = 'A.A.S. in Business Administration | SUNY Broome Community College';
+    document.getElementById('rb-skills').value = 'Logistics Scheduling, Inventory Audits, Microsoft Excel, ERP Systems, Team Leadership';
+    syncPreview();
+  });
+
+  document.getElementById('rb-print-btn').addEventListener('click', function () {
+    window.print();
+  });
+</script>
+<!-- Desk grade (Nov 26, 2026): fully self-contained — no API, no external calls, nothing leaves the browser; print CSS isolates the resume preview for a clean PDF. The "Fill Sample" person (Jordan Taylor) is clearly a demo filler behind a labeled button, not shipped data — acceptable as-is. DAN'S LANE (Nov 26): the looking-for-work section — this is its anchor tool, with the grammar checker beside it (write the resume, check the writing). Banked for the Find Work build. -->
+<button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button><script>document.getElementById('brh-quick-exit').addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css"><script src="/assets/signin-bar.js" defer></script>

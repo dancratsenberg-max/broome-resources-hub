@@ -1,0 +1,27 @@
+/* Phase 93 category contrast */
+.refine-results input,.refine-results select,.filter-panel input,.filter-panel select,#find-folder-input,#p14 input,#p14 select,.brh5-left input[type=search]{background-color:#091a30!important;color:#fff3dc!important;border:1.5px solid #f1d6a2!important;border-radius:8px;padding:9px 12px;font-size:15px}.refine-results input::placeholder,.filter-panel input::placeholder,#find-folder-input::placeholder,#p14 input::placeholder,.brh5-left input::placeholder{color:#cbd5e1!important;opacity:.9}.refine-results button[type=reset],.clear-filters-btn,#p14 button{background:#16335b!important;color:#fff3dc!important;border:1.5px solid #f1d6a2!important;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer}
+/* Keep the full artwork above the label on the reviewed category tiles. */
+.tile.tile-full-art {
+  display:flex;
+  flex-direction:column;
+  align-self:start;
+  height:auto;
+}
+.tile.tile-full-art img {
+  position:static;
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+}
+.tile.tile-full-art .lbl {
+  position:static;
+  display:flex;
+  align-items:center;
+  min-height:44px;
+  padding:6px 12px;
+  box-sizing:border-box;
+  background:var(--navy,#102746);
+  color:var(--cream,#fff3dc);
+  text-shadow:none;
+}

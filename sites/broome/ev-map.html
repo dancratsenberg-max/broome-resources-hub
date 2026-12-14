@@ -1,0 +1,336 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EV Charging Map · Broome Resources Hub</title>
+<meta name="description" content="EV Charging Map: free local listings and next steps in Broome County, NY, from the Broome Resources Hub."><style>body{font:17px/1.6 system-ui,sans-serif;color:#17314b;background:#f4f8fc;margin:0}header,main,footer{max-width:950px;margin:auto;padding:1.5rem}header{background:#153f67;color:white;max-width:none}header>div{max-width:950px;margin:auto}a{color:#12528c}header a{color:#fff}</style><link rel="stylesheet" href="staple-skin.css"><style id="brh-mobile-repair-20261130">
+/* Progressive mobile repair; content and navigation unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.toolsbar{max-width:100%;box-sizing:border-box}
+.toolsbar .tbsum{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;cursor:pointer}
+.toolsbar .tbsum select{max-width:100%;min-height:40px}
+.toolsbar .wxrow{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.toolsbar .unirow{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){
+  main,.wrap,.container,section{max-width:100%;min-width:0}
+  header{min-width:0}
+  header .brand{padding-right:0!important;overflow-wrap:anywhere}
+  header .tag{padding-right:0!important}
+  .toolsbar{margin-inline:0!important;padding:10px!important;border-radius:14px!important}
+  .toolsbar .tbsum{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .toolsbar .tbsum select{grid-column:1;min-width:0;width:100%}
+  .toolsbar .tbsum .wxnow{grid-column:2;white-space:nowrap}
+  .toolsbar .tbsum .tbright{grid-column:1/-1;justify-self:start}
+  .toolsbar .wxrow{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .wxrow>*{scroll-snap-align:start;flex-shrink:0}
+  .toolsbar .unirow{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:12px;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid>.tool{flex:0 0 min(65vw,190px)!important;min-width:0;scroll-snap-align:start}
+  .tile,.card,.panel{min-width:0;overflow-wrap:anywhere}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+}
+</style><style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css">
+<link rel="stylesheet" href="/assets/chrome305.css"><link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://resourcehubs.org/ev-map.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head><body id="top"><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button><header><div><p style="margin:0 0 .4rem"><a href="index.html">&larr; Back to the Hub</a></p><h1 style="margin:.2rem 0">⚡ EV Charging Map — Broome County</h1>
+<img class="brh-page-pic" src="images/pages/ev-map.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px"><p style="margin:.2rem 0">Every charging station on one map. Tap a pin to jump to its card — no app, no sign-up, no leaving this site.</p></div></header><main>
+ <!-- Leaflet Map CSS & JS (100% Free, No API Key Required) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+ #brh-ev-container {
+ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+ max-width: 1100px;
+ margin: 0 auto;
+ padding: 20px;
+ color: #1f2937;
+ }
+ .brh-header {
+ text-align: center;
+ margin-bottom: 20px;
+ }
+ .brh-header h2 {
+ margin: 0 0 8px 0;
+ font-size: 28px;
+ color: #111827;
+ }
+ .brh-header p {
+ margin: 0;
+ color: #4b5563;
+ font-size: 16px;
+ }
+ /* Filter & GPS Controls */
+ .brh-controls {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 10px;
+ justify-content: center;
+ margin-bottom: 16px;
+ }
+ .brh-btn {
+ padding: 9px 16px;
+ border: 1px solid #d1d5db;
+ background: #ffffff;
+ color: #1f2937;
+ border-radius: 6px;
+ cursor: pointer;
+ font-size: 14px;
+ font-weight: 600;
+ transition: all 0.15s ease;
+ }
+ .brh-btn:hover {
+ background: #f3f4f6;
+ }
+ .brh-btn.active {
+ background: #1d4ed8;
+ color: #ffffff;
+ border-color: #1d4ed8;
+ }
+ .brh-btn-gps {
+ background: #059669;
+ color: #ffffff;
+ border-color: #059669;
+ }
+ .brh-btn-gps:hover {
+ background: #047857;
+ }
+ /* Map Box */
+ #brh-map {
+ width: 100%;
+ height: 440px;
+ border-radius: 10px;
+ border: 1px solid #d1d5db;
+ margin-bottom: 24px;
+ z-index: 1;
+ }
+ /* Monetization / Featured Products Shelf */
+ .brh-promo-box {
+ background: #f8fafc;
+ border: 1px solid #cbd5e1;
+ border-left: 5px solid #1d4ed8;
+ border-radius: 8px;
+ padding: 18px 20px;
+ margin-bottom: 28px;
+ }
+ .brh-promo-box h3 {
+ margin: 0 0 8px 0;
+ font-size: 18px;
+ color: #0f172a;
+ }
+ .brh-promo-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+ gap: 12px;
+ margin-top: 12px;
+ }
+ .brh-promo-item {
+ background: #ffffff;
+ border: 1px solid #e2e8f0;
+ padding: 12px;
+ border-radius: 6px;
+ }
+ .brh-promo-item a {
+ color: #1d4ed8;
+ font-weight: 600;
+ text-decoration: none;
+ display: inline-block;
+ margin-top: 6px;
+ }
+ /* Station Cards Grid */
+ .brh-station-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+ gap: 16px;
+ }
+ .brh-card {
+ background: #ffffff;
+ border: 1px solid #e5e7eb;
+ border-radius: 8px;
+ padding: 16px;
+ box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+ transition: border-color 0.2s, box-shadow 0.2s;
+ }
+ .brh-card.highlight {
+ border-color: #1d4ed8;
+ box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.2);
+ }
+ .brh-badge {
+ display: inline-block;
+ padding: 3px 8px;
+ font-size: 12px;
+ font-weight: 700;
+ border-radius: 4px;
+ margin-right: 6px;
+ margin-bottom: 8px;
+ }
+ .badge-fast { background: #fef3c7; color: #92400e; }
+ .badge-l2 { background: #dbeafe; color: #1e40af; }
+ .badge-free { background: #d1fae5; color: #065f46; }
+ .brh-card h4 {
+ margin: 0 0 6px 0;
+ font-size: 17px;
+ color: #111827;
+ }
+ .brh-card p {
+ margin: 4px 0;
+ font-size: 14px;
+ color: #4b5563;
+ }
+ .brh-distance {
+ font-weight: 700;
+ color: #059669;
+ font-size: 13px;
+ margin-top: 8px;
+ }
+</style>
+<div id="brh-ev-container">
+ <div class="brh-header">
+ <h2>Broome County EV Charging Map & Directory</h2>
+ <p>Click any pin on the map to view station details below, or filter by charger speed.</p>
+ </div>
+ <!-- Filter Buttons -->
+ <div class="brh-controls">
+ <button class="brh-btn active" onclick="filterStations('all', this)">All Stations</button>
+ <button class="brh-btn" onclick="filterStations('DC Fast', this)">⚡ DC Fast Chargers</button>
+ <button class="brh-btn" onclick="filterStations('Level 2', this)">🔌 Level 2</button>
+ <button class="brh-btn" onclick="filterStations('Free', this)">🆓 Free Charging</button>
+ <button class="brh-btn brh-btn-gps" onclick="sortByClosest()">📍 Sort Closest to Me</button>
+ </div>
+ <!-- Interactive Map -->
+ <div id="brh-map"></div>
+ <!-- YOUR MONETIZATION / PRODUCT SHELF (Edit links & text below) -->
+ <div class="brh-promo-box">
+ <h3>🔋 Broome Resources Hub: Recommended EV Gear & Local Stops</h3>
+ <p style="margin:0; font-size:14px; color:#475569;">Stay prepared for Southern Tier driving with essentials available right here:</p>
+ <div class="brh-promo-grid">
+ <div class="brh-promo-item">
+ <strong>NACS to CCS1 Fast Adapter</strong><br>
+ <span style="font-size:13px; color:#64748b;">Charge non-Tesla EVs at compatible Superchargers.</span><br>
+ <a href="#your-product-link-1">View Product →</a>
+ </div>
+ <div class="brh-promo-item">
+ <strong>Portable Level 1/2 Travel Charger</strong><br>
+ <span style="font-size:13px; color:#64748b;">Keep a backup charger in your trunk for winter trips.</span><br>
+ <a href="#your-product-link-2">View Product →</a>
+ </div>
+ <div class="brh-promo-item">
+ <strong>Local Coffee & Food While You Charge</strong><br>
+ <span style="font-size:13px; color:#64748b;">Explore Broome County spots near Vestal Pkwy & Downtown.</span><br>
+ <a href="#your-local-guide-link">Explore Local Guide →</a>
+ </div>
+ </div>
+ </div>
+ <!-- Station Directory Cards -->
+ <div id="brh-station-list" class="brh-station-grid"></div>
+</div>
+<script>
+ // 1. Broome County EV Charger Database (Add or edit stations anytime)
+ const stations = [
+ { id: 1, name: "Love's Travel Stop (Electrify America)", town: "Binghamton", address: "2 Industrial Park Dr, Binghamton, NY 13904", lat: 42.1032, lng: -75.8755, speed: "DC Fast", plugs: "CCS, CHAdeMO", network: "Electrify America", free: false, notes: "24/7 highway access right off I-81 / I-86." },
+ { id: 2, name: "Mirabito / EVolve NY (Electrify America)", town: "Binghamton", address: "33 S Washington St, Binghamton, NY 13903", lat: 42.0948, lng: -75.9138, speed: "DC Fast", plugs: "CCS, CHAdeMO", network: "EVolve NY", free: false, notes: "Downtown Binghamton convenience store & restrooms." },
+ { id: 3, name: "The Spot Restaurant (Tesla Supercharger)", town: "Binghamton", address: "1062 Front St, Binghamton, NY 13905", lat: 42.1388, lng: -75.8992, speed: "DC Fast", plugs: "Tesla / NACS", network: "Tesla", free: false, notes: "24/7 diner food and restrooms on site." },
+ { id: 4, name: "Recreation Park (City of Binghamton)", town: "Binghamton", address: "88 Beethoven St, Binghamton, NY 13905", lat: 42.0955, lng: -75.9372, speed: "Level 2", plugs: "J1772", network: "Municipal", free: true, notes: "Free public charging on the West Side." },
+ { id: 5, name: "Collier Street Parking Garage", town: "Binghamton", address: "69 Collier St, Binghamton, NY 13901", lat: 42.0985, lng: -75.9115, speed: "Level 2", plugs: "J1772", network: "ChargePoint", free: false, notes: "Covered downtown parking near restaurants & arena." },
+ { id: 6, name: "Water Street Parking Garage", town: "Binghamton", address: "222 Water St, Binghamton, NY 13901", lat: 42.1005, lng: -75.9146, speed: "Level 2", plugs: "J1772", network: "Public", free: false, notes: "Downtown riverfront access." },
+ { id: 7, name: "SUNY Broome Community College", town: "Binghamton", address: "907 Upper Front St, Binghamton, NY 13905", lat: 42.1355, lng: -75.9015, speed: "Level 2", plugs: "J1772", network: "ChargePoint", free: false, notes: "Campus visitor and student parking." },
+ { id: 8, name: "3801 Vestal Parkway East Plaza", town: "Vestal", address: "3801 Vestal Pkwy E, Vestal, NY 13850", lat: 42.0938, lng: -75.9845, speed: "DC Fast", plugs: "CCS, J1772", network: "EvGateway", free: false, notes: "Close to shopping, dining, and Binghamton University." },
+ { id: 9, name: "Binghamton University Campus", town: "Vestal", address: "4400 Vestal Pkwy E, Vestal, NY 13850", lat: 42.0885, lng: -75.9685, speed: "Level 2", plugs: "J1772", network: "ChargePoint", free: false, notes: "Multiple campus lots available." },
+ { id: 10, name: "Burr Truck", town: "Vestal", address: "2901 Vestal Rd, Vestal, NY 13850", lat: 42.0968, lng: -76.0085, speed: "DC Fast", plugs: "CCS", network: "EV Connect", free: false, notes: "Located along Vestal Rd commercial corridor." },
+ { id: 11, name: "Southern Tier Welcome Center (I-81 N)", town: "Kirkwood", address: "2 I-81, Kirkwood, NY 13795", lat: 42.0225, lng: -75.7955, speed: "DC Fast", plugs: "CCS, CHAdeMO, J1772", network: "EVolve NY", free: false, notes: "Restrooms, Taste NY market, and rest area." },
+ { id: 12, name: "Five Mile Point Plaza", town: "Kirkwood", address: "869 US-11, Kirkwood, NY 13795", lat: 42.0785, lng: -75.8395, speed: "DC Fast", plugs: "CCS, J1772", network: "ChargePoint", free: false, notes: "Easy access off Route 17 / I-86 Exit 75." },
+ { id: 13, name: "Windsor Town Hall", town: "Windsor", address: "124 Main St, Windsor, NY 13865", lat: 42.0756, lng: -75.6418, speed: "Level 2", plugs: "J1772", network: "Municipal", free: true, notes: "Free municipal charger in Village of Windsor." },
+ { id: 14, name: "UHS Wilson Medical Center", town: "Johnson City", address: "33-57 Harrison St, Johnson City, NY 13790", lat: 42.1145, lng: -75.9575, speed: "Level 2", plugs: "J1772", network: "ChargePoint", free: false, notes: "Hospital visitor parking deck." },
+ { id: 15, name: "Oakdale Commons Area", town: "Johnson City", address: "601 Harry L Dr, Johnson City, NY 13790", lat: 42.1245, lng: -75.9685, speed: "Level 2", plugs: "J1772", network: "Public", free: false, notes: "Shopping and dining nearby." },
+ { id: 16, name: "Gault Auto (Toyota / BMW)", town: "Endicott", address: "2507 North St, Endicott, NY 13760", lat: 42.1042, lng: -76.0485, speed: "Level 2", plugs: "J1772", network: "ChargePoint", free: false, notes: "Dealership customer and public access." },
+ { id: 17, name: "Mirabito Convenience Store", town: "Castle Creek", address: "1165 Castle Creek Rd, Castle Creek, NY 13744", lat: 42.2235, lng: -75.9155, speed: "DC Fast", plugs: "CCS, CHAdeMO", network: "EVolve NY", free: false, notes: "Convenient stop right off I-81 Exit 7." },
+ { id: 18, name: "Route 11 / Whitney Point Hub", town: "Whitney Point", address: "2952 US-11, Whitney Point, NY 13862", lat: 42.3315, lng: -75.9682, speed: "DC Fast", plugs: "Tesla / NACS, CCS", network: "Tesla / Public", free: false, notes: "Northern Broome stop right off I-81 Exit 8." }
+ ];
+ // 2. Initialize Map Centered on Broome County
+ const map = L.map('brh-map').setView([42.115, -75.915], 11);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+ attribution: '&copy; OpenStreetMap contributors'
+ }).addTo(map);
+ let markersLayer = L.layerGroup().addTo(map);
+ let currentFilter = 'all';
+ // 3. Render Pins & Cards
+ function renderStations(data) {
+ markersLayer.clearLayers();
+ const listEl = document.getElementById('brh-station-list');
+ listEl.innerHTML = '';
+ data.forEach(st => {
+ // Add Map Marker
+ const marker = L.marker([st.lat, st.lng]).addTo(markersLayer);
+ marker.bindPopup(`
+ <strong>${st.name}</strong><br>
+ ${st.address}<br>
+ <em>${st.speed} (${st.plugs})</em><br>
+ <a href="#station-${st.id}" onclick="highlightCard(${st.id})">View Details Below ↓</a>
+ `);
+ // Build Card HTML
+ const speedBadge = st.speed === 'DC Fast' 
+ ? `<span class="brh-badge badge-fast">⚡ DC Fast</span>` 
+ : `<span class="brh-badge badge-l2">🔌 Level 2</span>`;
+ const freeBadge = st.free ? `<span class="brh-badge badge-free">🆓 Free</span>` : '';
+ const distText = st.distance !== undefined ? `<div class="brh-distance">📍 ${st.distance.toFixed(1)} miles away</div>` : '';
+ const card = document.createElement('div');
+ card.className = 'brh-card';
+ card.id = `station-${st.id}`;
+ card.innerHTML = `
+ <div>${speedBadge}${freeBadge}</div>
+ <h4>${st.name}</h4>
+ <p><strong>Address:</strong> ${st.address}</p>
+ <p><strong>Plugs:</strong> ${st.plugs} | <strong>Network:</strong> ${st.network}</p>
+ <p>${st.notes}</p>
+ ${distText}
+ `;
+ listEl.appendChild(card);
+ });
+ }
+ // 4. Filter Function
+ function filterStations(type, btn) {
+ currentFilter = type;
+ document.querySelectorAll('.brh-controls .brh-btn').forEach(b => b.classList.remove('active'));
+ if (btn) btn.classList.add('active');
+ let filtered = stations;
+ if (type === 'DC Fast' || type === 'Level 2') {
+ filtered = stations.filter(s => s.speed === type);
+ } else if (type === 'Free') {
+ filtered = stations.filter(s => s.free === true);
+ }
+ renderStations(filtered);
+ }
+ // 5. Highlight Card when Pin Clicked
+ function highlightCard(id) {
+ document.querySelectorAll('.brh-card').forEach(c => c.classList.remove('highlight'));
+ const target = document.getElementById(`station-${id}`);
+ if (target) {
+ target.classList.add('highlight');
+ target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+ }
+ }
+ // 6. Sort Closest to User GPS (100% On-Site Math)
+ function sortByClosest() {
+ if (!navigator.geolocation) {
+ alert("Location is not supported by your browser.");
+ return;
+ }
+ navigator.geolocation.getCurrentPosition(pos => {
+ const userLat = pos.coords.latitude;
+ const userLng = pos.coords.longitude;
+ stations.forEach(st => {
+ const R = 3958.8; // Earth radius in miles
+ const dLat = (st.lat - userLat) * Math.PI / 180;
+ const dLng = (st.lng - userLng) * Math.PI / 180;
+ const a = Math.sin(dLat/2) * Math.sin(dLat/2) +
+ Math.cos(userLat * Math.PI / 180) * Math.cos(st.lat * Math.PI / 180) *
+ Math.sin(dLng/2) * Math.sin(dLng/2);
+ st.distance = R * (2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a)));
+ });
+ stations.sort((a, b) => a.distance - b.distance);
+ map.setView([userLat, userLng], 12);
+ filterStations(currentFilter, document.querySelector('.brh-btn.active'));
+ }, () => {
+ alert("Unable to retrieve your location. Please check browser permissions.");
+ });
+ }
+ // Initial Load
+ renderStations(stations);
+</script>
+</main><footer><p><a href="index.html">&larr; Back to the Hub</a></p><nav class="brh305-page-links" aria-label="Page shortcuts"><a href="/index.html">Back to Home</a><a href="#top">Back to top</a><a href="/tools/contact.html">Contact &amp; Corrections</a></nav></footer><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body></html>

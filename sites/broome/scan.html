@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scan a QR Code · Broome Resources Hub</title>
+<meta name="description" content="Scan a QR Code: free local listings and next steps in Broome County, NY, from the Broome Resources Hub.">
+<style>
+:root{color-scheme:light dark;--ink:#17212b;--muted:#526171;--line:#d8e0e8;--paper:#fff;--accent:#145da0}
+*{box-sizing:border-box}
+body{margin:0;padding:24px;font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:#f2f6fa;color:var(--ink)}
+main{max-width:720px;margin:5vh auto;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px);box-shadow:0 12px 36px #102b4418}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.15;margin:0 0 10px}
+p{color:var(--muted)}
+video{width:100%;border-radius:14px;background:#0b2a42;display:none}
+.result{display:none;padding:14px;border:1px solid var(--line);border-radius:10px;background:#f7fafc;overflow-wrap:anywhere}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button,a.btn{font:inherit;padding:10px 18px;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer;text-decoration:none}
+button.secondary,a.btn.secondary{background:transparent;color:var(--accent)}
+.note{min-height:1.4em}
+.back{display:inline-block;margin-top:22px;color:var(--accent)}
+label.file{display:inline-block}
+input[type=file]{max-width:100%;min-height:44px} #open[hidden]{display:none}
+</style>
+<link rel="stylesheet" href="staple-skin.css"><style id="brh-mobile-repair-20261130">
+/* Progressive mobile repair; content and navigation unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.toolsbar{max-width:100%;box-sizing:border-box}
+.toolsbar .tbsum{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;cursor:pointer}
+.toolsbar .tbsum select{max-width:100%;min-height:40px}
+.toolsbar .wxrow{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.toolsbar .unirow{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){
+  main,.wrap,.container,section{max-width:100%;min-width:0}
+  header{min-width:0}
+  header .brand{padding-right:0!important;overflow-wrap:anywhere}
+  header .tag{padding-right:0!important}
+  .toolsbar{margin-inline:0!important;padding:10px!important;border-radius:14px!important}
+  .toolsbar .tbsum{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .toolsbar .tbsum select{grid-column:1;min-width:0;width:100%}
+  .toolsbar .tbsum .wxnow{grid-column:2;white-space:nowrap}
+  .toolsbar .tbsum .tbright{grid-column:1/-1;justify-self:start}
+  .toolsbar .wxrow{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .wxrow>*{scroll-snap-align:start;flex-shrink:0}
+  .toolsbar .unirow{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:12px;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid>.tool{flex:0 0 min(65vw,190px)!important;min-width:0;scroll-snap-align:start}
+  .tile,.card,.panel{min-width:0;overflow-wrap:anywhere}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+}
+</style><style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css">
+<link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://resourcehubs.org/scan.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://weather.com/')">✕ Quick Exit</button>
+<main>
+<h1>Scan a QR code</h1><p>The camera and photo stay on this device.</p>
+<p>Point your camera at a QR code — on a Hub flyer, a poster, or a card — and this page reads it and shows you where it goes before you open it. Nothing is sent anywhere; the scanning happens on your device.</p>
+<video id="cam" playsinline muted></video>
+<canvas id="cv" hidden></canvas>
+<div class="result" id="result">
+<p style="margin:0 0 6px;color:var(--ink)"><strong>That code points to:</strong></p>
+<p id="found" style="margin:0 0 12px;color:var(--ink)"></p>
+<a class="btn" id="open" hidden rel="noopener noreferrer">Open link</a>
+</div>
+<div class="actions">
+<button id="start" type="button">Start the camera</button>
+<button id="stop" class="secondary" type="button" style="display:none">Stop the camera</button>
+<label for="photo">Use a photo of a code</label><input type="file" id="photo" accept="image/*">
+</div>
+<p class="note" id="status" role="status" aria-live="polite"></p>
+<a class="back" href="/">← Back to Broome Resources Hub</a>
+</main>
+<script src="jsqr.js"></script>
+<script src="/assets/scan307.js" defer></script>
+<link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body>
+</html>

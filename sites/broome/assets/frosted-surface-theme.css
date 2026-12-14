@@ -1,0 +1,161 @@
+/* Phase 91: homepage surface; isolated from directory and crisis styles. */
+body.brh91-home{background:radial-gradient(circle at 15% 10%,rgba(255,255,255,.85),transparent 45%),radial-gradient(circle at 85% 20%,rgba(186,222,248,.7),transparent 50%),linear-gradient(180deg,#d8eaf8 0%,#ebf4fc 48%,#cfe3f4 100%) fixed!important;color:#102746!important;min-height:100vh}
+.brh91-home main>h1,.brh91-home main>h2,.brh91-home main>h3,.brh91-home .section-heading-light{color:#102746!important;text-shadow:0 1px 0 #ffffffcc}.brh91-home main>p>a{color:#102746!important}
+body.brh91-home > footer,body.brh91-home > footer a{color:var(--cream,#fff3dc)}
+body.brh91-home > footer a{text-decoration:underline;text-underline-offset:.18em}
+.brh91-home .searchbar input,.brh91-home .frosted-pill,.brh91-home .town-select-pill,.brh91-home .weather-pill,.brh91-home .tools-menu-pill,.brh91-home .searchbar button:not([type=submit]),.brh91-home #bh-lang{background:rgba(255,255,255,.72)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#102746!important;border:1.5px solid #10274647!important;border-radius:999px!important;font-weight:600;min-height:44px;padding:8px 12px;box-sizing:border-box}.brh91-home .searchbar input::placeholder{color:#445c73}.brh91-home .searchbar button[type=submit]{background:#102746!important;color:#fff3dc!important;border:1.5px solid #102746!important;border-radius:999px!important;font-weight:700}.brh91-home .searchbar{gap:8px!important}.brh91-home .searchbar label{color:#102746!important}.brh91-home .searchbar #hq{flex:1 1 280px!important;min-width:0!important}.brh91-home .searchbar button{flex:0 0 auto}
+.brh91-home .workspace-drawer-bar,.brh91-home .hub-section-card,.brh91-home .category-folder-card,.brh91-home .rail-panel,.brh91-home .toolsbar[open]{background:linear-gradient(155deg,rgba(16,39,70,.92),rgba(9,26,48,.96))!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff3dc!important;border:1.5px solid #f1d6a2!important;border-radius:14px}.brh91-home .workspace-drawer-bar summary,.brh91-home .workspace-drawer-bar a,.brh91-home .hub-section-card h2,.brh91-home .hub-section-card h3{color:#fff3dc!important}.brh91-home .workspace-drawer-bar summary{min-height:44px;display:flex;align-items:center;cursor:pointer}.brh91-home .workspace-drawer-bar summary::before{content:'▸';margin-right:8px}.brh91-home .workspace-drawer-bar[open] summary::before{content:'▾'}
+.brh91-home .compact-utility-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;max-width:1320px;margin:10px auto;padding:0 12px}.brh91-home .compact-utility-group{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0}.brh91-home .compact-utility-group a{text-decoration:none;display:inline-flex;align-items:center}.brh91-home .compact-utility-group select{max-width:100%}.brh91-home .compact-utility-group label{font-size:13px;font-weight:700}.brh91-home .toolsbar{margin:0!important;padding:0!important;max-width:100%!important}.brh91-home .toolsbar summary{padding:8px 12px!important;cursor:pointer;list-style:none}.brh91-home .toolsbar[open]{flex-basis:100%;padding:8px!important}.brh91-home .toolsbar[open] summary{width:max-content}.brh91-home .weather-pill{display:inline-flex;align-items:center;gap:6px}.brh91-home .weather-pill select{background:transparent;color:#102746;border:0;max-width:145px;min-height:32px;font:inherit}.brh91-home .tri-drawer-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:1320px;margin:10px auto;padding:0 12px}.brh91-home .tri-drawer-grid details{min-width:0;margin:0!important}.brh91-home .tri-drawer-grid .brh78-links{display:flex;flex-wrap:wrap;gap:8px}.brh91-home .tri-drawer-grid .brh78-links a{min-height:40px;display:inline-flex;align-items:center}.brh91-home .compact-utility-bar :focus-visible,.brh91-home .searchbar :focus-visible,.brh91-home .home-cat-card:focus-visible{outline:3px solid #235e91!important;outline-offset:3px}.brh91-home .workspace-drawer-bar :focus-visible{outline:3px solid #f1d6a2!important;outline-offset:3px}
+@media(max-width:680px){.brh91-home .searchbar #hq{flex:1 1 100%!important}.brh91-home .compact-utility-bar{padding:0 10px}.brh91-home .tri-drawer-grid{grid-template-columns:1fr;gap:6px;padding:0 10px}.brh91-home .compact-utility-group{width:100%}.brh91-home .compact-utility-group select{max-width:100%}.brh91-home .searchbar #bh-lang{max-width:140px}.brh91-home .searchbar button{padding-inline:10px!important}}
+
+/* Phase 91 site-wide extension. Screen only; retain Phase 90 clean-print rules.
+   No crisis-strip, Quick Exit, hero or storage selectors. */
+@media screen {
+html:has(body:not(.brh91-home)){background:#d8eaf8;color-scheme:light}
+body:not(.brh91-home){background:radial-gradient(circle at 15% 10%,rgba(255,255,255,.85),transparent 45%),radial-gradient(circle at 85% 20%,rgba(186,222,248,.7),transparent 50%),linear-gradient(180deg,#d8eaf8 0%,#ebf4fc 48%,#cfe3f4 100%) fixed!important;color:#102746!important;min-height:100vh}
+body:not(.brh91-home) :is(main,.wrap) > :is(h1,h2,h3),body:not(.brh91-home) :is(.brh5-heading,.crumbs,.brh8-trail,.section-heading-light,.subhead,.needh,.sitsec>h2,.sitcat>h3),body:not(.brh91-home) footer{color:#102746!important;text-shadow:none}
+body:not(.brh91-home) :is(.crumbs,.brh8-trail,footer) a{color:#173f67!important}
+body:not(.brh91-home) :is(main,.wrap)>p,body:not(.brh91-home) :is(main,.wrap)>:is(.muted,.hint,.note){color:#29455f!important}
+body:not(.brh91-home) :is(main,.wrap)>p>a{color:#173f67!important}
+body:not(.brh91-home) :is(.brh5-panel,.brh5-content,.brh-pane,.brh78-nav details,.brh5-folder,.brh5-tool,.workspace-drawer-bar,.hub-section-card,.category-folder-card,.rail-panel,.panel,.card,.guidecard,.bh-card,.bh-panel,.res-card,.org-card,.listing,.lrow,.result,.feature-card,.town-card,.ev-card,[data-resource-card],details.groupbar,.toolsbar[open],#p14){background:linear-gradient(155deg,rgba(16,39,70,.92),rgba(9,26,48,.96))!important;color:#fff3dc!important;border:1.5px solid #f1d6a2!important;border-radius:14px;box-shadow:0 4px 12px #10274620}
+body:not(.brh91-home) :is(.brh5-panel,.brh5-content,.brh-pane,.brh78-nav details,.brh5-folder,.brh5-tool,.workspace-drawer-bar,.hub-section-card,.category-folder-card,.rail-panel,.panel,.card,.guidecard,.bh-card,.bh-panel,.res-card,.org-card,.listing,.lrow,.result,.feature-card,.town-card,.ev-card,[data-resource-card],details.groupbar,.toolsbar[open],#p14) :is(h1,h2,h3,h4,h5,h6,.needh,summary,.muted,.hint,.note,small,.subhead){color:#fff3dc!important}
+body:not(.brh91-home) :is(.brh5-panel,.brh5-content,.brh-pane,.brh78-nav details,.panel,.card,.guidecard,.bh-card,.bh-panel,.res-card,.org-card,.listing,.lrow,.result,.feature-card,.town-card,.ev-card,[data-resource-card],details.groupbar,.toolsbar[open]) a:not(.btn):not(.pill):not(.action):not(.tile):not(.card-tool-btn){color:#f1d6a2!important}
+body:not(.brh91-home) :is(.brh5-panel,.brh5-content,.brh-pane,.panel,.card,.lrow,.result,[data-resource-card]) :is(input:not([type=checkbox]):not([type=radio]),textarea,select){color:#102746!important;background:#f4f9ff!important;border-color:#819bb4!important}
+body:not(.brh91-home) :is(.searchbar,.top-search-bar){display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px!important;min-width:0!important;background:transparent!important;border:0!important;box-shadow:none!important;color:#102746!important}
+body:not(.brh91-home) :is(.searchbar,.top-search-bar) :is(input:not([type=checkbox]):not([type=radio]),select,button:not([type=submit])),body:not(.brh91-home) :is(.frosted-pill,.town-select-pill,.weather-pill,.tools-menu-pill,.toolsbar .tbsum select,.toolsbar .tbsum a,.toolsbar .tbsum button){background:rgba(255,255,255,.72)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#102746!important;border:1.5px solid rgba(16,39,70,.28)!important;border-radius:999px!important;font-weight:600;min-height:44px;box-sizing:border-box}
+body:not(.brh91-home) :is(.searchbar,.top-search-bar) label{color:#102746!important}
+body:not(.brh91-home) :is(.searchbar,.top-search-bar) input::placeholder{color:#445c73!important}
+body:not(.brh91-home) :is(.searchbar,.top-search-bar) :is(button[type=submit],input[type=submit]){background:#102746!important;color:#fff3dc!important;border:1.5px solid #102746!important;border-radius:999px!important;font-weight:700;min-height:44px}
+body:not(.brh91-home) :is(.searchbar,.top-search-bar) :is(input[type=search],#hq,#q){flex:1 1 280px!important;min-width:0!important;min-height:44px!important}
+body:not(.brh91-home) :is(.searchbar,.top-search-bar) button{flex:0 0 auto;min-height:44px}
+body:not(.brh91-home) :is(.searchbar,.top-search-bar) :focus-visible{outline:3px solid #235e91!important;outline-offset:3px}
+body:not(.brh91-home) .toolsbar .tbsum{flex-wrap:wrap!important;overflow:visible!important}
+body:not(.brh91-home) .toolsbar:not([open]) .tbsum{color:#102746!important}
+@media(max-width:680px){body:not(.brh91-home) :is(.searchbar,.top-search-bar) :is(input[type=search],#hq,#q){flex:1 1 100%!important;width:100%!important}body:not(.brh91-home) :is(.searchbar,.top-search-bar) select{max-width:100%}body:not(.brh91-home) :is(.searchbar,.top-search-bar) button{padding-inline:10px!important}}
+}
+
+/* brh-gatefix-dec04: cobalt glass search button + header, footer link contrast, brand link, tbsum row */
+.brh91-home.searchbar button[type=submit],.brh91-home .top-search-bar button[type=submit],body:not(.brh91-home):is(.searchbar,.top-search-bar):is(button[type=submit],input[type=submit]){background:rgba(18,54,118,.85)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:rgba(147,197,253,.6)!important;box-shadow:inset 0 1px 0 rgba(191,219,254,.5)}
+header.brh13-river{background-color:rgba(12,38,88,.92)}
+body:not(.brh91-home):has(header.brh13-river) footer{color:#fff3dc!important}
+body:not(.brh91-home):has(header.brh13-river) footer a,body:not(.brh91-home):has(header.brh13-river) .brh305-today-links a{color:#f1d6a2!important}
+a.brand{color:inherit!important;text-decoration:none!important}
+.tbsum-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 18px 0}
+.tbsum-row .wxnow{font-weight:bold}
+.tbsum-row select{font-size:15px;padding:5px 8px;border:2px solid #102746;border-radius:10px;background:#f1d6a2;color:#102746;font-weight:bold;min-height:44px}
+body:not(.brh91-home) .tbsum-row select{background:rgba(255,255,255,.92)!important;color:#102746!important;border:1.5px solid rgba(255,255,255,.8)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px!important;box-shadow:0 10px 30px rgba(16,39,70,.18)}
+@media(max-width:700px){.tbsum-row{margin:8px 10px 0}}
+
+/* Visual Pass 1 (VF-03): Consolidated Pass 2 overlay & dashboard frosted glass surfaces (existing theme palette only) */
+.brh2-overlay-backdrop{background:rgba(9,22,44,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.brh2-overlay-sheet{background:linear-gradient(155deg,rgba(16,39,70,.92),rgba(9,26,48,.96));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1.5px solid #f1d6a2;box-shadow:0 10px 30px rgba(16,39,70,.28);color:#fff3dc}
+.brh2-overlay-header{border-bottom:1px solid rgba(241,214,162,.36)}
+.brh2-overlay-title{color:#fff3dc}
+.brh2-btn{border:1.5px solid rgba(147,197,253,.6);background:rgba(18,54,118,.85);color:#fff3dc}
+.brh2-btn:hover,.brh2-btn:focus-visible{background:#102746;outline:3px solid #f1d6a2;outline-offset:2px}
+.brh2-btn-primary{background:#102746;border-color:#f1d6a2;color:#fff3dc}
+.brh2-btn-danger{background:#7a1f1f;border-color:#ffd98a;color:#fff3dc}
+.brh2-surface{background:rgba(255,249,236,.92);color:#102746;border:1.5px solid rgba(16,39,70,.28)}
+.brh2-input,.brh2-select,.brh2-textarea{border:1.5px solid #819bb4;background:#f4f9ff;color:#102746}
+.brh2-file-input{color:#102746;background:#f4f9ff;border:1.5px solid #819bb4}
+.brh2-file-input::file-selector-button{border:1.5px solid #102746;background:#102746;color:#fff3dc}
+.brh2-card{background:linear-gradient(155deg,rgba(16,39,70,.92),rgba(9,26,48,.96));border:1.5px solid #f1d6a2;box-shadow:0 4px 12px #10274620;color:#fff3dc}
+.brh2-card-head h2{color:#fff3dc}
+.brh2-cal-dow{color:#102746}
+.brh2-cal-day{border:1.5px solid rgba(16,39,70,.28);background:#f4f9ff;color:#102746}
+.brh2-cal-day-badge{background:#f1d6a2;color:#102746}
+.brh2-cal-day[data-selected="true"]{background:#102746;color:#fff3dc;border-color:#f1d6a2}
+.brh2-cal-day[data-selected="true"] .brh2-cal-day-badge{background:#f1d6a2;color:#102746}
+.brh2-day-popover{background:#ebf4fc;color:#102746;border:1.5px solid #235e91;box-shadow:0 10px 30px rgba(16,39,70,.18)}
+.brh2-breath-ring{border:3px solid #235e91;background:radial-gradient(circle,rgba(186,222,248,.7),rgba(216,234,248,.85));color:#102746}
+.brh2-status-pill{background:#d8eaf8;color:#102746;border:1px solid rgba(16,39,70,.28)}
+/* === BRH Ice-Silver Crackle — PRODUCTION MAPPED (Deeds, Dec 6, 2026) ===
+   Source spec: Scott (Gemini), Dec 6, 2026. Appended to assets/frosted-surface-theme.css.
+   Placeholder map: Scott's .glass-panel/.frosted-card/.glass-box -> the real surface
+   selectors below (this theme's own Phase 91 lists). Crimson/crisis exclusions ->
+   #brh-quick-exit, .crisisstrip, #crisis-help, #phase86-home-crisis-mobile, and
+   .brh-nocrackle (marker class added to the crimson first-step tile in index.html —
+   that tile is a .home-cat-card; no .help-right-now class exists in this build).
+   HELD OUT of v1 on purpose: .listing/.lrow/.result/[data-resource-card] (listing
+   rows — volume + readability on long pages) and .brh5-content (reading column).
+   Pure CSS gradients. Zero JS, zero external assets. Screen only. */
+
+@media screen {
+  :is(.home-cat-card, .workspace-drawer-bar, .hub-section-card, .category-folder-card,
+      .rail-panel, .toolsbar[open], details.groupbar, .brh78-nav details,
+      .brh5-panel, .brh-pane, .brh5-folder, .brh5-tool,
+      .panel, .card, .guidecard, .bh-card, .bh-panel, .res-card, .org-card,
+      .feature-card, .town-card, .ev-card, #p14):not(
+      #brh-quick-exit, .crisisstrip, #crisis-help, #phase86-home-crisis-mobile, .brh-nocrackle
+  ) {
+    position: relative;
+    isolation: isolate;
+  }
+
+  :is(.home-cat-card, .workspace-drawer-bar, .hub-section-card, .category-folder-card,
+      .rail-panel, .toolsbar[open], details.groupbar, .brh78-nav details,
+      .brh5-panel, .brh-pane, .brh5-folder, .brh5-tool,
+      .panel, .card, .guidecard, .bh-card, .bh-panel, .res-card, .org-card,
+      .feature-card, .town-card, .ev-card, #p14):not(
+      #brh-quick-exit, .crisisstrip, #crisis-help, #phase86-home-crisis-mobile, .brh-nocrackle
+  )::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 0;
+    background-image:
+      linear-gradient(127deg, transparent 48.6%, rgba(235, 245, 255, 0.22) 49.4%, rgba(190, 214, 238, 0.14) 50.2%, transparent 51%),
+      linear-gradient(43deg, transparent 48.8%, rgba(242, 249, 255, 0.18) 49.5%, rgba(175, 204, 232, 0.11) 50.3%, transparent 51.1%),
+      linear-gradient(164deg, transparent 49.0%, rgba(255, 255, 255, 0.16) 49.6%, rgba(182, 210, 236, 0.10) 50.3%, transparent 51.0%),
+      linear-gradient(82deg, transparent 49.1%, rgba(226, 240, 254, 0.14) 49.7%, transparent 50.5%),
+      radial-gradient(120% 90% at 18% 12%, rgba(245, 250, 255, 0.16), transparent 62%);
+    background-size:
+      136px 136px,
+      184px 184px,
+      228px 228px,
+      162px 162px,
+      100% 100%;
+    background-position:
+      0 0,
+      37px 59px,
+      83px 21px,
+      19px 94px,
+      0 0;
+    box-shadow: inset 0 1px 0 rgba(245, 250, 255, 0.34);
+    opacity: 0.78;
+  }
+
+  :is(.home-cat-card, .workspace-drawer-bar, .hub-section-card, .category-folder-card,
+      .rail-panel, .toolsbar[open], details.groupbar, .brh78-nav details,
+      .brh5-panel, .brh-pane, .brh5-folder, .brh5-tool,
+      .panel, .card, .guidecard, .bh-card, .bh-panel, .res-card, .org-card,
+      .feature-card, .town-card, .ev-card, #p14):not(
+      #brh-quick-exit, .crisisstrip, #crisis-help, #phase86-home-crisis-mobile, .brh-nocrackle
+  ) > * {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+@media (prefers-contrast: more), (prefers-reduced-transparency: reduce) {
+  :is(.home-cat-card, .workspace-drawer-bar, .hub-section-card, .category-folder-card,
+      .rail-panel, .toolsbar[open], details.groupbar, .brh78-nav details,
+      .brh5-panel, .brh-pane, .brh5-folder, .brh5-tool,
+      .panel, .card, .guidecard, .bh-card, .bh-panel, .res-card, .org-card,
+      .feature-card, .town-card, .ev-card, #p14):not(
+      #brh-quick-exit, .crisisstrip, #crisis-help, #phase86-home-crisis-mobile, .brh-nocrackle
+  )::before {
+    opacity: 0.25;
+  }
+}
+
+/* First-step tile — smoked crimson, opaque (Job 21 catch, Dec 6, 2026):
+   .brh-nocrackle fenced the tile's own crackle overlay, but the translucent
+   Batch 5 tile gradient let the body crackle layer show through. An opaque
+   crimson background supplies the ruled crisis color and blocks the
+   see-through in one move. Crimson family: #7a1f1f (Quick Exit / crisis strip). */
+.brh91-home .home-cat-card.brh-nocrackle {
+  background: linear-gradient(160deg, #8a2626 0%, #7a1f1f 55%, #5f1818 100%) !important;
+}

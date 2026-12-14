@@ -1,0 +1,5 @@
+@media screen {
+/* Phase 95: original Phase 91 ice-blue background; leave panels, controls and print intact. */
+html:root { background-color:#d8eaf8; }
+html:root > body:not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) { background:radial-gradient(circle at 15% 10%,rgba(255,255,255,.85),transparent 45%),radial-gradient(circle at 85% 20%,rgba(186,222,248,.7),transparent 50%),linear-gradient(180deg,#d8eaf8 0%,#ebf4fc 48%,#cfe3f4 100%) fixed!important; min-height:100vh; }
+}

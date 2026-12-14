@@ -1,0 +1,20 @@
+/* page.css — simple content pages of the new tree (County Today, Partners, People doors, Tools). */
+body{font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;color:var(--brhg-cream)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(2.4vw,16px)}
+.crumb{font-size:14px;margin:14px 0 0}.crumb a,.pg a.lk{color:var(--brhg-gold)}
+.pg h1{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:10px 0 6px;letter-spacing:-.02em}
+.pg .lead{max-width:62ch;margin:0 0 18px}
+.pg h2{font-size:22px;margin:26px 0 8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.tiles a{display:block;padding:16px 18px;border-radius:22px;text-decoration:none;color:inherit;min-height:96px}
+.tiles a b{display:block;font-size:17px;margin-bottom:2px}.tiles a span{font-size:14.5px;opacity:.9}
+.slot{border:1px dashed rgba(241,214,162,.6);border-radius:22px;padding:14px 18px;margin:18px 0;font-size:15px}
+.events{display:grid;gap:8px}.events .ev{padding:10px 14px;border-radius:18px}
+.events .ev b{display:block}
+.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.cols ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.cols li a{display:block;padding:8px 14px;border-radius:9999px;text-decoration:none;color:inherit}
+.cols li small{display:block;opacity:.8;font-size:13px}
+
+/* Real-Life Situations: one category, three steps (Dan Dec 7) */
+.rls-steps{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}.rls-steps a{text-decoration:none;min-height:42px;font-size:15px}.rls-steps a b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:9999px;background:rgba(255,255,255,.18);margin-right:6px;font-size:13px}.rls-steps a[aria-current="step"]{background:var(--brhg-gold,#f1d6a2)!important;color:#102746!important;border-color:var(--brhg-gold,#f1d6a2)!important}.rls-steps a[aria-current="step"] b{background:rgba(16,39,70,.15)}

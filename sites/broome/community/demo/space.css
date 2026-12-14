@@ -1,0 +1,33 @@
+/* Group space only. The look comes from hub-glass.css; this adds the space's own pieces. */
+.sp-top{position:relative;background-size:cover;background-position:center}
+.sp-top::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(1,42,170,.10),rgba(1,42,170,.55))}
+.sp-top>*{position:relative;z-index:1}
+.sp-kicker{margin:10px 0 0;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.sp-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.brhg-pill.sm{padding:5px 12px;font-size:.85rem;min-height:0}
+.sp-post{display:grid;grid-template-columns:40px 1fr;gap:10px;padding:10px 0;border-top:1px solid rgba(255,255,255,.14)}
+.sp-post:first-of-type{border-top:0}
+.sp-post p{margin:4px 0}
+.sp-post.pinned{background:rgba(241,214,162,.10);border-radius:14px;padding:10px}
+.sp-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.sp-quote{border-left:3px solid #f1d6a2;padding-left:8px;opacity:.85;font-size:.9rem}
+.sp-room{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;text-align:left;color:inherit;font:inherit;padding:12px 18px;margin:6px 0;border-radius:9999px;cursor:pointer}
+.sp-invite{outline:2px solid #f1d6a2}
+.sp-pick label,.sp-covers label{display:flex;gap:8px;align-items:center;color:inherit}
+fieldset{border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px;margin:8px 0}
+.sp-covers{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.sp-cv{height:56px;border-radius:9999px;justify-content:center;font-weight:700;text-shadow:0 1px 3px #000;cursor:pointer;position:relative}
+.sp-cv input{position:absolute;opacity:0}
+.sp-cv:has(input:checked){outline:3px solid #f1d6a2}
+.sp-cover{height:120px;border-radius:16px;display:flex;align-items:flex-end;padding:12px;font-size:1.3rem;font-weight:800;text-shadow:0 1px 4px #000;margin-bottom:10px}
+.sp-h{margin:18px 0 6px}
+.sp-person{align-items:center}
+/* Cover pictures: placeholders in our blues and gold only, until real photos are picked (see README). */
+[data-cover=river]{background-image:linear-gradient(160deg,#007eca,#012aaa 70%)}
+[data-cover=garden]{background-image:radial-gradient(circle at 20% 20%,#f1d6a2 0 18%,transparent 40%),linear-gradient(160deg,#007eca,#012aaa)}
+[data-cover=downtown]{background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.10) 0 14px,transparent 14px 30px),linear-gradient(180deg,#0038bb,#012aaa)}
+[data-cover=hills]{background-image:radial-gradient(ellipse at 30% 120%,#0038bb 0 45%,transparent 46%),radial-gradient(ellipse at 80% 130%,#012aaa 0 50%,transparent 51%),linear-gradient(180deg,#007eca,#0038bb)}
+[data-cover=carousel]{background-image:repeating-conic-gradient(from 0deg at 50% 110%,rgba(241,214,162,.35) 0 10deg,transparent 10deg 20deg),linear-gradient(160deg,#0038bb,#012aaa)}
+[data-cover=market]{background-image:repeating-linear-gradient(90deg,rgba(241,214,162,.30) 0 20px,transparent 20px 40px),linear-gradient(160deg,#007eca,#012aaa)}
+[data-cover=library]{background-image:repeating-linear-gradient(90deg,rgba(241,214,162,.25) 0 6px,transparent 6px 16px),linear-gradient(180deg,#012aaa,#0038bb)}
+[data-cover=workshop]{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.10) 0 10px,transparent 10px 20px),linear-gradient(160deg,#0038bb,#012aaa)}

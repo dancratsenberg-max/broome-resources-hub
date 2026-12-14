@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set up a group for someone · Broome Resources Hub</title>
+<meta name="description" content="Set up a group for someone: free local listings and next steps in Broome County, NY, from the Broome Resources Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub-glass.css">
+<link rel="stylesheet" href="community.css">
+<link rel="stylesheet" href="space.css"><link rel="canonical" href="https://resourcehubs.org/community/demo/hub-setup.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head><body class="brhg-backdrop">
+<header class="top"><div class="bar"><a href="../../index.html">← Home</a> <a href="groups.html" style="text-decoration:none"><b>Broome Resources Hub</b></a><div class="row"><span id="acct"></span><button class="brhg-pill brhg-pill--crimson" id="qx">Quick Exit</button></div></div>
+<h1>Set up a group for someone</h1>
+<img class="brh-page-pic" src="../../images/pages/community--demo--hub-setup.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px"><p>For Hub admins. Make a coalition's or association's space, get it ready, then hand it to their leaders.</p></header>
+<main class="wrap"><div id="msg"></div><div id="main"></div></main>
+<script>window.fetch=(u,i)=>parent.MOCK.fetch(u,i)</script><script src="community.js"></script>
+<script>
+{
+const BIZ=location.pathname.includes('/business/');
+const AREAS=['Binghamton','Johnson City','Endicott','Vestal','Conklin','Kirkwood','Whitney Point','Deposit','Windsor','Whole county','Online only'];
+const SECT=['Retail & shops','Food & restaurants','Trades & contractors','Health & care','Professional services','Nonprofit & agency leaders','Farms & food producers','Arts & creative','Tech','Hiring & workforce','Other'];
+async function load(){let r;try{r=await api('GET','/admin/groups')}catch(e){$('#main').innerHTML=`<div class="card brhg-panel"><p>${esc(e.message)}.</p>${e.status===401?`<a class="brhg-pill brhg-pill--gold" href="account.html?next=${encodeURIComponent(location.pathname)}">Sign in</a>`:''}</div>`;return}
+ $('#main').innerHTML=`<div class="card brhg-panel"><h2>1. Make the group</h2><p class="muted">It goes up right away with your account as its organizer. You can set up its page and invite people before you hand it over.</p>
+ <form id="cf"><label>Group name<input name="name" required minlength="3" maxlength="80" placeholder="Broome County Food Coalition"></label><label>What is it for?<textarea name="purpose" required minlength="10"></textarea></label>
+ ${BIZ?`<label>Kind of business<select name="sector">${SECT.map(x=>`<option>${esc(x)}</option>`).join('')}</select></label><label>Website (optional)<input name="website"></label>`:''}
+ <label>Who is it for?<input name="who_for" placeholder="Food pantries, churches, school programs…"></label><label>Area<select name="area">${AREAS.map(a=>`<option>${a}</option>`).join('')}</select></label>
+ <label>Who can find it<select name="visibility"><option value="listed">Listed, but members are invited</option><option value="public">Anyone can find it and ask to join</option><option value="unlisted">Invite only (not listed)</option></select></label>
+ <label>Public way to ask to join<input name="contact" required placeholder="Email, phone or link, never a home address"></label><button class="brhg-pill brhg-pill--gold">Make the group</button></form></div>
+ <div class="card brhg-panel"><h2>2. Groups the Hub is holding</h2><p class="muted">Open one to set up its page, then use its "Hand over" tab.</p>${r.groups.filter(g=>g.hub_held).map(g=>`<div class="row"><a class="brhg-pill" href="space.html?g=${encodeURIComponent(g.slug)}">${esc(g.name)}</a><span class="muted">${esc(g.area)} · ${g.members} ${g.members===1?'member':'members'}</span><a class="brhg-pill sm" href="space.html?g=${encodeURIComponent(g.slug)}&tab=hand">Hand over</a></div>`).join('')||'<p class="muted">None right now.</p>'}</div>
+ <div class="card brhg-panel"><h2>Handed over and running</h2>${r.groups.filter(g=>!g.hub_held).map(g=>`<p><a href="group.html?g=${encodeURIComponent(g.slug)}"><b>${esc(g.name)}</b></a> <span class="muted">run by ${esc(g.organizers||'nobody yet')}${g.status!=='active'?' · '+esc(g.status):''}</span></p>`).join('')||'<p class="muted">None yet.</p>'}</div>`;
+ $('#cf').onsubmit=async e=>{e.preventDefault();try{const r=await api('POST','/admin/groups',formData(e.target));location.href='space.html?g='+encodeURIComponent(r.group.slug)+'&tab=page'}catch(err){say($('#msg'),err.message)}};
+}
+whoami().then(load);
+}
+</script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body></html>

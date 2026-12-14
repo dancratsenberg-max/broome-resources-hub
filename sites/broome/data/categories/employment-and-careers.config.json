@@ -1,0 +1,598 @@
+{
+ "category": {
+  "no": "19",
+  "name": "Employment & Careers",
+  "slug": "employment-and-careers",
+  "title": "Employment & Careers",
+  "img_base": "/images/",
+  "tile": "tiles/employment-and-careers.jpg",
+  "topic_word": "topics",
+  "tools_heading": "Tools for job seekers",
+  "tools": [
+   {
+    "id": "postjob",
+    "t": "Looking to hire? Post a job",
+    "d": "Free for local employers. No account needed. Checked before it shows.",
+    "img": "tools/employment--post-a-job.jpg",
+    "glyph": "briefcase"
+   },
+   {
+    "id": "tracker",
+    "t": "Job application tracker",
+    "d": "Keep track of where you applied",
+    "img": "tools/employment--tracker.jpg",
+    "glyph": "list"
+   },
+   {
+    "id": "resume",
+    "t": "Resume starter",
+    "d": "Fill in, copy a clean resume",
+    "img": "tools/employment--resume.jpg",
+    "glyph": "doc"
+   },
+   {
+    "id": "interview",
+    "t": "Interview practice",
+    "d": "Common questions, one at a time",
+    "img": "tools/employment--interview.jpg",
+    "glyph": "chat"
+   },
+   {
+    "id": "call",
+    "t": "Call prep",
+    "d": "What to say when you call",
+    "img": "tools/employment--call.jpg",
+    "glyph": "phone"
+   },
+   {
+    "id": "papers",
+    "t": "Working papers check",
+    "d": "For ages 14 to 17",
+    "img": "tools/employment--papers.jpg",
+    "glyph": "paper"
+   },
+   {
+    "id": "bus",
+    "t": "Plan a trip there",
+    "d": "Bus routes to any listing",
+    "img": "tools/employment--bus.jpg",
+    "glyph": "bus",
+    "link": "/bus-planner.html"
+   }
+  ],
+  "situations": [
+   {
+    "t": "I need work today",
+    "d": "Day labor and same-day pay jobs posted by local employers.",
+    "topic": "jobs-open-now",
+    "q": "same-day"
+   },
+   {
+    "t": "I need work this week",
+    "d": "Day labor and staffing agencies that place people fast.",
+    "topic": "staffing-agencies",
+    "q": ""
+   },
+   {
+    "t": "I just lost my job",
+    "d": "Unemployment help, the career center, and retraining money.",
+    "topic": "",
+    "q": "unemployment"
+   },
+   {
+    "t": "I have a record",
+    "d": "Re-entry programs, bonding for employers, and your hiring rights.",
+    "topic": "",
+    "q": "record"
+   },
+   {
+    "t": "I am 16 to 24",
+    "d": "Youth jobs, paid internships, and working papers.",
+    "topic": "",
+    "q": "youth"
+   },
+   {
+    "t": "I have a disability",
+    "d": "ACCES-VR, supported employment, and workplace accommodations.",
+    "topic": "",
+    "q": "disability"
+   },
+   {
+    "t": "I want training or a trade",
+    "d": "Apprenticeships, trade schools, and union training.",
+    "topic": "vocational-training",
+    "q": ""
+   },
+   {
+    "t": "I am a veteran",
+    "d": "Priority job services and license credit for military experience.",
+    "topic": "",
+    "q": "veteran"
+   },
+   {
+    "t": "I want to see local employers",
+    "d": "Companies based in Broome County.",
+    "topic": "employers",
+    "q": ""
+   },
+   {
+    "t": "I am looking to hire",
+    "d": "Post an opening for free. The Hub checks it, then residents see it.",
+    "topic": "",
+    "q": "",
+    "tool": "postjob"
+   }
+  ],
+  "synonyms": {
+   "resume": [
+    "resume",
+    "résumé",
+    "cv",
+    "interview"
+   ],
+   "record": [
+    "record",
+    "reentry",
+    "re-entry",
+    "incarcerated",
+    "justice",
+    "conviction",
+    "parole"
+   ],
+   "teen": [
+    "youth",
+    "16",
+    "24",
+    "young",
+    "teen"
+   ],
+   "youth": [
+    "youth",
+    "16",
+    "24",
+    "young"
+   ],
+   "disability": [
+    "disabilit",
+    "accommodation",
+    "acces-vr",
+    "blind",
+    "vocational rehab"
+   ],
+   "unemployment": [
+    "unemployment",
+    "ui ",
+    "laid off",
+    "dislocated"
+   ],
+   "veteran": [
+    "veteran",
+    "military"
+   ],
+   "training": [
+    "training",
+    "apprentice",
+    "credential",
+    "certificate"
+   ],
+   "temp": [
+    "staffing",
+    "temporary",
+    "day labor",
+    "temp "
+   ],
+   "same-day": [
+    "same-day",
+    "same day",
+    "day labor"
+   ],
+   "hiring": [
+    "hiring",
+    "opening",
+    "job"
+   ]
+  },
+  "search_hint": "Search Employment & Careers: try resume, day labor, record, 16, disability…",
+  "section_no": "19",
+  "jobs": {
+   "api": "/api/public/job_post",
+   "label": "Jobs open now",
+   "glyph": "briefcase",
+   "no": "19.00",
+   "sample": [
+    {
+     "id": "job-s1",
+     "n": "Warehouse associate, first shift",
+     "employer": "Sample: Riverside Distribution",
+     "t": "Johnson City",
+     "type": "Full-time",
+     "pay": "$18.50–$20.00 an hour",
+     "paid": "Weekly",
+     "openings": 4,
+     "d": "Pick, pack and load orders for regional stores. Steel-toe boots provided after 30 days.",
+     "tags": [
+      "No experience needed",
+      "Training provided",
+      "On a bus line",
+      "Fair chance employer"
+     ],
+     "apply": "Walk in Mon–Fri 9 AM–3 PM, or apply online",
+     "p": "(607) 555-0141",
+     "w": "",
+     "a": "Sample Industrial Park, Johnson City, NY",
+     "sch": [
+      {
+       "day": 1,
+       "start": "06:00",
+       "end": "14:30"
+      },
+      {
+       "day": 2,
+       "start": "06:00",
+       "end": "14:30"
+      },
+      {
+       "day": 3,
+       "start": "06:00",
+       "end": "14:30"
+      },
+      {
+       "day": 4,
+       "start": "06:00",
+       "end": "14:30"
+      },
+      {
+       "day": 5,
+       "start": "06:00",
+       "end": "14:30"
+      }
+     ],
+     "posted": "Dec 4",
+     "expires": "Dec 25",
+     "verified": true
+    },
+    {
+     "id": "job-s2",
+     "n": "Day labor crew, snow and site cleanup",
+     "employer": "Sample: Southern Tier Day Labor",
+     "t": "Binghamton",
+     "type": "Day labor / same-day pay",
+     "pay": "$17.00 an hour",
+     "paid": "Same day",
+     "openings": 12,
+     "d": "Show up by 6 AM for same-day work. Shovels and gloves provided. Paid at the end of each shift.",
+     "tags": [
+      "No experience needed",
+      "Same-day pay",
+      "On a bus line",
+      "Fair chance employer"
+     ],
+     "apply": "Come to the office by 6 AM with a photo ID",
+     "p": "(607) 555-0177",
+     "w": "",
+     "a": "Sample office, Chenango St., Binghamton, NY",
+     "sch": [
+      {
+       "day": 1,
+       "start": "06:00",
+       "end": "16:00"
+      },
+      {
+       "day": 2,
+       "start": "06:00",
+       "end": "16:00"
+      },
+      {
+       "day": 3,
+       "start": "06:00",
+       "end": "16:00"
+      },
+      {
+       "day": 4,
+       "start": "06:00",
+       "end": "16:00"
+      },
+      {
+       "day": 5,
+       "start": "06:00",
+       "end": "16:00"
+      },
+      {
+       "day": 6,
+       "start": "06:00",
+       "end": "16:00"
+      }
+     ],
+     "posted": "Dec 6",
+     "expires": "Dec 27",
+     "verified": true
+    },
+    {
+     "id": "job-s3",
+     "n": "Cashier and stock, part time",
+     "employer": "Sample: Vestal Corner Market",
+     "t": "Vestal",
+     "type": "Part-time",
+     "pay": "$16.00–$17.00 an hour",
+     "paid": "Every two weeks",
+     "openings": 2,
+     "d": "Evening and weekend shifts. Good first job.",
+     "tags": [
+      "Ages 16–17 welcome",
+      "No experience needed",
+      "Training provided"
+     ],
+     "apply": "Call and ask for the manager",
+     "p": "(607) 555-0123",
+     "w": "",
+     "a": "",
+     "sch": [
+      {
+       "day": 5,
+       "start": "16:00",
+       "end": "21:00"
+      },
+      {
+       "day": 6,
+       "start": "16:00",
+       "end": "21:00"
+      },
+      {
+       "day": 0,
+       "start": "16:00",
+       "end": "21:00"
+      }
+     ],
+     "posted": "Dec 3",
+     "expires": "Dec 24",
+     "verified": true
+    },
+    {
+     "id": "job-s4",
+     "n": "Home health aide (will train)",
+     "employer": "Sample: Broome Home Care",
+     "t": "Binghamton",
+     "type": "Full-time",
+     "pay": "$19.00–$21.50 an hour",
+     "paid": "Weekly",
+     "openings": 6,
+     "d": "Help older adults at home with daily tasks. Free HHA certification class, paid while you train.",
+     "tags": [
+      "Training provided",
+      "No diploma needed",
+      "Spanish speakers wanted"
+     ],
+     "apply": "Apply online or call to book an open interview",
+     "p": "(607) 555-0190",
+     "w": "https://example.org/apply",
+     "a": "",
+     "sch": [
+      {
+       "day": 1,
+       "start": "08:00",
+       "end": "16:00"
+      },
+      {
+       "day": 2,
+       "start": "08:00",
+       "end": "16:00"
+      },
+      {
+       "day": 3,
+       "start": "08:00",
+       "end": "16:00"
+      },
+      {
+       "day": 4,
+       "start": "08:00",
+       "end": "16:00"
+      },
+      {
+       "day": 5,
+       "start": "08:00",
+       "end": "16:00"
+      }
+     ],
+     "posted": "Dec 2",
+     "expires": "Dec 23",
+     "verified": true
+    },
+    {
+     "id": "job-s5",
+     "n": "Seasonal delivery helper",
+     "employer": "Sample: Endicott Parcel Partners",
+     "t": "Endicott",
+     "type": "Seasonal",
+     "pay": "$18.00 an hour",
+     "paid": "Weekly",
+     "openings": 8,
+     "d": "Ride along with drivers and carry packages through the holidays. Ends January 10.",
+     "tags": [
+      "No experience needed",
+      "Ages 18+"
+     ],
+     "apply": "Walk in for an on-the-spot interview",
+     "p": "(607) 555-0166",
+     "w": "",
+     "a": "Sample depot, North St., Endicott, NY",
+     "sch": [
+      {
+       "day": 1,
+       "start": "09:00",
+       "end": "17:30"
+      },
+      {
+       "day": 2,
+       "start": "09:00",
+       "end": "17:30"
+      },
+      {
+       "day": 3,
+       "start": "09:00",
+       "end": "17:30"
+      },
+      {
+       "day": 4,
+       "start": "09:00",
+       "end": "17:30"
+      },
+      {
+       "day": 5,
+       "start": "09:00",
+       "end": "17:30"
+      },
+      {
+       "day": 6,
+       "start": "09:00",
+       "end": "17:30"
+      }
+     ],
+     "posted": "Dec 1",
+     "expires": "Dec 22",
+     "verified": false
+    },
+    {
+     "id": "job-s6",
+     "n": "Line cook",
+     "employer": "Sample: Front Street Diner",
+     "t": "Binghamton",
+     "type": "Full-time",
+     "pay": "$17.50–$19.00 an hour plus shift meal",
+     "paid": "Weekly",
+     "openings": 1,
+     "d": "Breakfast and lunch line. Early mornings, no late nights.",
+     "tags": [
+      "Fair chance employer",
+      "On a bus line"
+     ],
+     "apply": "Call or stop in after 2 PM",
+     "p": "(607) 555-0112",
+     "w": "",
+     "a": "",
+     "sch": [
+      {
+       "day": 2,
+       "start": "05:30",
+       "end": "13:30"
+      },
+      {
+       "day": 3,
+       "start": "05:30",
+       "end": "13:30"
+      },
+      {
+       "day": 4,
+       "start": "05:30",
+       "end": "13:30"
+      },
+      {
+       "day": 5,
+       "start": "05:30",
+       "end": "13:30"
+      },
+      {
+       "day": 6,
+       "start": "05:30",
+       "end": "13:30"
+      }
+     ],
+     "posted": "Dec 5",
+     "expires": "Dec 26",
+     "verified": true
+    }
+   ],
+   "note": "Openings are posted by local employers and checked by the Hub before they show. Posts come down after 21 days. Never pay a fee to apply."
+  }
+ },
+ "topics": [
+  {
+   "no": "19.01",
+   "slug": "job-boards-and-centers",
+   "label": "Job boards & career centers",
+   "glyph": "search"
+  },
+  {
+   "no": "19.02",
+   "slug": "employers",
+   "label": "Local employers",
+   "glyph": "building"
+  },
+  {
+   "no": "19.03",
+   "slug": "staffing-agencies",
+   "label": "Temp & staffing agencies",
+   "glyph": "clock"
+  },
+  {
+   "no": "19.04",
+   "slug": "civil-service",
+   "label": "Government jobs",
+   "glyph": "landmark"
+  },
+  {
+   "no": "19.05",
+   "slug": "career-counseling",
+   "label": "Career counseling",
+   "glyph": "compass"
+  },
+  {
+   "no": "19.06",
+   "slug": "resume-and-interview-help",
+   "label": "Resume & interview help",
+   "glyph": "doc"
+  },
+  {
+   "no": "19.07",
+   "slug": "apprenticeships",
+   "label": "Apprenticeships",
+   "glyph": "wrench"
+  },
+  {
+   "no": "19.08",
+   "slug": "union-training",
+   "label": "Union training",
+   "glyph": "hammer"
+  },
+  {
+   "no": "19.09",
+   "slug": "vocational-training",
+   "label": "Job training & trade schools",
+   "glyph": "gear"
+  },
+  {
+   "no": "19.10",
+   "slug": "youth-employment",
+   "label": "Jobs for teens & young adults",
+   "glyph": "sprout"
+  },
+  {
+   "no": "19.11",
+   "slug": "working-papers",
+   "label": "Working papers",
+   "glyph": "paper"
+  },
+  {
+   "no": "19.12",
+   "slug": "supported-employment",
+   "label": "Supported employment",
+   "glyph": "hand"
+  },
+  {
+   "no": "19.13",
+   "slug": "workplace-accommodations",
+   "label": "Workplace accommodations",
+   "glyph": "chair"
+  },
+  {
+   "no": "19.14",
+   "slug": "unemployment-assistance",
+   "label": "Unemployment help",
+   "glyph": "umbrella"
+  }
+ ],
+ "unsorted": {
+  "no": "19.--",
+  "label": "More job help",
+  "glyph": "box"
+ }
+}

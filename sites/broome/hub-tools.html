@@ -1,0 +1,372 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hub Tools · Broome Resources Hub</title>
+<meta name="description" content="Hub Tools: free local listings and next steps in Broome County, NY, from the Broome Resources Hub."><style>
+body{font:17px/1.6 system-ui,sans-serif;color:#17314b;background:#f4f8fc;margin:0}header,main,footer{max-width:950px;margin:auto;padding:1.5rem}header{background:#153f67;color:white;max-width:none}header>div{max-width:950px;margin:auto}a{color:#12528c}header a{color:#fff}
+.tool{background:#fff;border:1px solid #c5d5e5;border-radius:12px;padding:16px 18px;margin:0 0 18px}.tool h2{margin:.1rem 0 .5rem;font-size:21px}
+input,select{font:inherit;padding:7px 9px;border:1.5px solid #9db8d2;border-radius:8px;margin:2px 4px 2px 0;max-width:100%}
+button{font:inherit;background:#12528c;color:#fff;border:0;border-radius:8px;padding:8px 16px;cursor:pointer}
+.out{font-weight:700;margin-top:8px}.tc{border-top:1px solid #e2ebf4;padding:8px 0}
+@media print{body *{visibility:hidden}#medcard,#medcard *{visibility:visible}#medcard{position:absolute;top:0;left:0;width:100%}}
+</style><link rel="stylesheet" href="staple-skin.css"><style id="brh-mobile-repair-20261130">
+/* Progressive mobile repair; content and navigation unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.toolsbar{max-width:100%;box-sizing:border-box}
+.toolsbar .tbsum{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;cursor:pointer}
+.toolsbar .tbsum select{max-width:100%;min-height:40px}
+.toolsbar .wxrow{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.toolsbar .unirow{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){
+  main,.wrap,.container,section{max-width:100%;min-width:0}
+  header{min-width:0}
+  header .brand{padding-right:0!important;overflow-wrap:anywhere}
+  header .tag{padding-right:0!important}
+  .toolsbar{margin-inline:0!important;padding:10px!important;border-radius:14px!important}
+  .toolsbar .tbsum{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .toolsbar .tbsum select{grid-column:1;min-width:0;width:100%}
+  .toolsbar .tbsum .wxnow{grid-column:2;white-space:nowrap}
+  .toolsbar .tbsum .tbright{grid-column:1/-1;justify-self:start}
+  .toolsbar .wxrow{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .wxrow>*{scroll-snap-align:start;flex-shrink:0}
+  .toolsbar .unirow{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:12px;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid>.tool{flex:0 0 min(65vw,190px)!important;min-width:0;scroll-snap-align:start}
+  .tile,.card,.panel{min-width:0;overflow-wrap:anywhere}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+}
+</style><style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="assets/help-write.css"><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css">
+<link rel="stylesheet" href="/assets/chrome305.css"><link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://resourcehubs.org/hub-tools.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head><body id="top"><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button><header><div><p style="margin:0 0 .4rem"><a href="index.html">&larr; Back to the Hub</a></p><h1 style="margin:.2rem 0">Hub Tools</h1><p style="margin:.2rem 0">Small tools that run right here on this page. Nothing you type is sent anywhere or saved.</p></div></header><main><section class="tool"><h2>★ My List</h2><p>Your saved places live in one place — your list.</p><p><a href="index.html?page=mylist"><strong>Open My List →</strong></a></p></section>
+
+<section class="tool"><h2>🌟 Clean-Time Counter</h2>
+<p>Put in your clean date (or any start date) and see how far you've come.</p>
+<label>Clean date: <input type="date" id="ct-date"></label> <button onclick="ctCalc()">Count it</button>
+<p class="out" id="ct-out"></p></section>
+
+<section class="tool"><h2>🚌 Pass or Pay? — Bus Fare Calculator</h2>
+<p>BC Transit fares: $2.00 a ride · 1-day pass $5 · 7-day pass $25 · 31-day pass $70 (students &amp; reduced fare $44).</p>
+<label>One-way rides you take in a week: <input type="number" id="bp-rides" min="0" max="60" value="10"></label> <button onclick="bpCalc()">Compare</button>
+<p class="out" id="bp-out"></p></section>
+
+<section class="tool"><h2>🔑 Move-In Money Calculator</h2>
+<p>What a new place really takes up front.</p>
+<label>Monthly rent $ <input type="number" id="mi-rent" min="0" value="850"></label>
+<label>Security deposit (months of rent) <input type="number" id="mi-dep" min="0" step="0.5" value="1"></label>
+<label>Application &amp; other fees $ <input type="number" id="mi-fees" min="0" value="50"></label>
+<button onclick="miCalc()">Add it up</button>
+<p class="out" id="mi-out"></p></section>
+
+<section class="tool"><h2>💊 My Medicine List — printable card</h2>
+<p>Fill in your medicines, then print the card for your wallet or fridge. It prints by itself — the rest of the page stays off the paper.</p>
+<div id="medcard">
+<table id="medtab" style="width:100%;border-collapse:collapse"><tr><th align="left">Medicine</th><th align="left">Dose</th><th align="left">When</th><th align="left">What for</th></tr></table>
+</div>
+<p><button onclick="medAdd()">+ Add a medicine</button> <button onclick="window.print()">Print the card</button></p></section>
+
+<section class="tool"><h2>📄 Build-a-Resume</h2>
+<p>Fill it in, print it. Nothing is sent anywhere — it only exists on this page until you print it.</p>
+<div id="resumecard">
+<label>Your name <input id="rs-name"></label>
+<label>Phone or email <input id="rs-contact"></label>
+<label>The kind of work you want <input id="rs-want"></label>
+<label>Your experience (one job or thing per line) <textarea id="rs-exp" rows="4" data-help-write="Resume work experience" data-voice-input></textarea></label>
+<label>Skills (cooking, driving, computers, fixing things…) <textarea id="rs-skills" rows="2" data-help-write="Resume skills" data-voice-input></textarea></label>
+</div>
+<p><button onclick="rsPrint()">Print my resume</button></p></section>
+<section class="tool"><h2>🌳 Free Day Out Finder</h2>
+<p>Free parks and outdoor places already listed on the Hub — pick one and go.</p>
+<div class="tc"><strong>Golden Park Program — NYS Parks — New York State</strong><br><span>New York residents 62 and older: free vehicle entry to state parks, boat launches, and arboretums on non-holid</span><br><small>State parks statewide</small></div>
+<div class="tc"><strong>Summer Fun — City of Binghamton Parks &amp; Recreation (seasonal)</strong><br><span>The City of Binghamton&#x27;s free summer day camp program, run by the Parks &amp; Recreation Department in city parks </span><br><small>Phelps Park, 600 State Street, Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Safety Town — City of Binghamton Parks &amp; Recreation</strong><br><span>Free summer safety-education program for children entering Kindergarten or 1st Grade, held at the Safety Town </span><br><small>Phelps Park, 600 State Street, Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Free Fishing Days + Fishing Rod Lending — New York State DEC (state)</strong><br><span>What it provides: Six days a year when New York waives the freshwater fishing license requirement for everyone</span><br><small></small></div>
+<div class="tc"><strong>Animal Adventure Park (Harpursville) — Jungle Bells season</strong><br><span>At Animal Adventure Park, Harpursville — two addresses kept distinct, as the source keeps them: Jungle Bells H</span><br><small>85 Martin Hill Rd</small></div>
+<div class="tc"><strong>Chenango Valley State Park — snowshoe loans</strong><br><span>Year-round recreation at Chenango Valley State Park, plus reserve-ahead snowshoe loans for winter visits (rese</span><br><small>153 State Park Road, Chenango Forks, NY 13746</small></div>
+<div class="tc"><strong>Village of Endicott — Tree Lighting + Holiday Parade</strong><br><span>Tree Lighting: Wed Dec 2, 2026, 6:00–7:00 PM, Endicott Municipal Building, 1009 E Main St — cookies and hot co</span><br><small></small></div>
+<div class="tc"><strong>Animal Adventure Park — Jungle Bells: Holiday Lights, Harpursville</strong><br><span>What/When: Holiday lights season Nov 7–Dec 27, 2026, Thu–Sun 4:00–8:00 PM (last entry 7:00 PM), 85 Martin Hill</span><br><small></small></div>
+<div class="tc"><strong>Deck the Park — Broome County Parks — Sat Dec 19, 2026</strong><br><span>Deck the Park — the county parks&#x27; December seasonal event at Grippen (Community) Park, Saturday, December 19, </span><br><small>Grippen County Park, Endicott, NY</small></div>
+<div class="tc"><strong>Memorial Park Baptist Church — Food Pantry (Vestal)</strong><br><span>A church food pantry at Memorial Park Baptist Church in Vestal, with its own pantry page on the church&#x27;s websi</span><br><small>1013 Front St, Vestal, NY</small></div>
+<div class="tc"><strong>Starbucks — Vestal Parkway (Vestal) + Broome County locations</strong><br><span>What: Coffee, espresso drinks, tea, and pastries. Filed under Dan&#x27;s Nov 10, 2026 chains ruling — everything ph</span><br><small></small></div>
+<div class="tc"><strong>Cones — Port Crane (ice cream)</strong><br><span>What: Seasonal ice cream stand: soft serve, hard ice cream, flurries, shakes, and 24 Flavor Burst combinations</span><br><small></small></div>
+<div class="tc"><strong>Vestal Hills Memorial Park (Vestal)</strong><br><span>What: A memorial park cemetery in Vestal with an office, service-request and grave-location services through i</span><br><small></small></div>
+<div class="tc"><strong>Vestal Park Cemetery (Vestal Park &amp; Cemetery Association, Vestal)</strong><br><span>What: A cemetery association in Vestal selling burial lots, cremation lots, and columbarium niches. Grounds ar</span><br><small></small></div>
+<div class="tc"><strong>Binghamton–Johnson City Monument Co. (Johnson City) — monuments &amp; headstones</strong><br><span>What: A monument company in Johnson City (at 103 Burbank Ave, beside Floral Park Cemetery&#x27;s block) making head</span><br><small></small></div>
+<div class="tc"><strong>Nirchi&#x27;s Pizza — Vestal Parkway East (Vestal)</strong><br><span>What: Pizzeria — sheet pizza, breakfast pizza, slices, wings and subs; takeout and delivery. Address: 3916 Ves</span><br><small></small></div>
+<div class="tc"><strong>American Window Cleaning and SparkleWash (Port Crane)</strong><br><span>What: Window cleaning and pressure washing (SparkleWash) for homes and businesses; locally owned for 35+ years</span><br><small></small></div>
+<div class="tc"><strong>Town of Binghamton — Town Clerk</strong><br><span>What: Town Clerk&#x27;s office for the TOWN of Binghamton — municipal office and records-routing contact. Distinct </span><br><small></small></div>
+<div class="tc"><strong>Town of Fenton — Town Clerk</strong><br><span>What: Town Clerk&#x27;s office for the Town of Fenton — municipal services and marriage-license appointments. Clerk</span><br><small></small></div>
+<div class="tc"><strong>CK&#x27;Sters Inside Scoop</strong><br><span>What: Ice cream shop (Inside Scoop) at the CK&#x27;Sters family fun park; seasonal. Address: 1915 Vestal Pkwy W, Ve</span><br><small>1915 Vestal Pkwy W, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Sparky&#x27;s Pub &amp; Grill at The Oakland Hotel</strong><br><span>What: Pub and grill inside the historic Oakland Hotel — thin-crust hot pies, burgers, wings
+Address: 2680 Main</span><br><small></small></div>
+<div class="tc"><strong>99 Clinton Street Antiques — Binghamton</strong><br><span>What: Antiques, quality furniture and vintage boutique
+Address: 99 Clinton St, Binghamton, NY
+Phone: (607) 201</span><br><small>99 Clinton St, Binghamton, NY</small></div>
+<div class="tc"><strong>Tuscarora Scout Reservation</strong><br><span>What: Scout camp / reservation of the same council — summer camp and weekend use (second door of the Greater F</span><br><small>205 Summit Lake Rd, Windsor, NY 13865</small></div>
+<div class="tc"><strong>Vestal Park Rehabilitation and Nursing Center</strong><br><span>What: Rehabilitation, memory care, long-term care, respite, medical adult day health
+Address: 105 West Sheedy </span><br><small>105 West Sheedy Road, Vestal, NY 13850 (own site) / 1501 Route 26 South, Vestal, NY 13850 (CMS-derived listings) — both printed, sources conflict</small></div>
+<div class="tc"><strong>The Pavilion at Vestal</strong><br><span>What: Assisted living on the Vestal Park campus — 24-hour assistance, medication management, respite stays fro</span><br><small>105 West Sheedy Road, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Broome County Dog Park (Otsiningo North)</strong><br><span>What: Public off-leash dog park, two fenced areas (large/small dogs)
+Address: Otsiningo North, Howell Dr off F</span><br><small></small></div>
+<div class="tc"><strong>Conklin Dog Park (&quot;Raceway&quot;)</strong><br><span>What: Town off-leash dog park (verified as a Town of Conklin facility in town board minutes)
+Address: 956 Conk</span><br><small>956 Conklin Rd, Conklin, NY AND 942 Conklin Rd, Conklin, NY — both in print; the town source gives no number</small></div>
+<div class="tc"><strong>Otsiningo Park</strong><br><span>What: Broome County park — trails, shelters, ballfields
+Address: 1 Otsiningo Park, Binghamton, NY
+Phone: (607)</span><br><small></small></div>
+<div class="tc"><strong>Otsiningo North</strong><br><span>What: Broome County park — soccer fields, paved trails; site of the Broome County Dog Park
+Address: Howell Dr,</span><br><small></small></div>
+<div class="tc"><strong>Grippen Park (Grippen Community Park)</strong><br><span>What: Broome County park — indoor pickleball (5 courts), boat ramp, building
+Address: Grippen Avenue, Endicott</span><br><small></small></div>
+<div class="tc"><strong>Greenwood Park</strong><br><span>What: Broome County park — campground, beach, cross-country skiing
+Address: 153 Greenwood Rd, Lisle, NY 13797
+</span><br><small></small></div>
+<div class="tc"><strong>Dorchester Park</strong><br><span>What: Broome County park on Whitney Point Lake — boating, fishing, swimming, DEC launch
+Address: 5469 NY Route</span><br><small></small></div>
+<div class="tc"><strong>Nathaniel Cole Park</strong><br><span>What: Broome County park — 53-acre lake, beach, boat rentals, 2.0-mile lake walkway area
+Address: 1674 Colesvi</span><br><small></small></div>
+<div class="tc"><strong>Aqua-Terra Wilderness Area</strong><br><span>What: 466-acre county wilderness area — 6-acre fishing pond, hiking
+Address: Maxian Road, Binghamton, NY 13903</span><br><small></small></div>
+<div class="tc"><strong>Hawkins Pond Nature Area</strong><br><span>What: Broome County nature area, Windsor area
+Phone: (607) 778-2193 (Parks main office)
+Cost: Free</span><br><small></small></div>
+<div class="tc"><strong>Chenango Valley State Park</strong><br><span>What: State park — camping (184 sites), swimming, trails, golf; only its snowshoe-loan event door was held Add</span><br><small></small></div>
+<div class="tc"><strong>Chenango Valley State Park Golf Course</strong><br><span>What: 18-hole state park golf course
+Address: 153 State Park Road, Chenango Forks, NY 13746
+Phone: Pro shop (6</span><br><small></small></div>
+<div class="tc"><strong>Oquaga Creek State Park</strong><br><span>What: State park (Broome portion in the Town of Sanford) — camping (90 sites), 7 rustic cabins, beach, disc go</span><br><small></small></div>
+<div class="tc"><strong>Ross Park Zoo</strong><br><span>What: Zoo, founded 1875 Address: 60 Morgan Road, Binghamton, NY 13903
+Phone: (607) 724-5461
+Hours: Daily 10 AM</span><br><small></small></div>
+<div class="tc"><strong>Sky Zone — Vestal-Binghamton</strong><br><span>What: Trampoline park
+Address: 161 N Jensen Rd, Vestal, NY 13850
+Phone: (607) 238-7058
+Hours: Mon–Thu 11 AM–8 </span><br><small>161 N Jensen Rd, Vestal, NY 13850</small></div>
+<div class="tc"><strong>City of Binghamton Parks &amp; Pools (system door)</strong><br><span>What: ~36 city parks plus five pools and a spray pad; pools free per the city
+Phone: Parks &amp; Recreation (607) </span><br><small></small></div>
+<div class="tc"><strong>Jellystone Park — Binghamton</strong><br><span>What: RV/cabin/tent camp-resort — fishing, manual boating (same property the wells call &quot;Binghamton Bear Campg</span><br><small>600 Boswell Hill Road, Endicott, NY 13760</small></div>
+<div class="tc"><strong>NYS DEC Boat Launch Sites — Broome County (consolidated)</strong><br><span>What: 17 official DEC launches — Chenango River ×3 (Route 12A Chenango, Wilfley Park Dickinson, Port Crane Fen</span><br><small></small></div>
+<div class="tc"><strong>Recreation Park — Binghamton</strong><br><span>What: City park — carousel, reflective pond, pools/bathhouse, tennis, playground, ballfields, bandshell
+Addres</span><br><small></small></div>
+<div class="tc"><strong>Ross Park — Binghamton (the park, distinct from the zoo door)</strong><br><span>What: Community park — zoo grounds, picnic pavilions, 1918 carousel, Discovery Center, basketball, playground
+</span><br><small>60 Morgan Road, Binghamton, NY 13903</small></div>
+<div class="tc"><strong>CFJ Park — Johnson City</strong><br><span>What: Village park — carousel (rides free), spray park
+Address: 98 CFJ Blvd, Johnson City, NY
+Phone: (607) 797</span><br><small>98 CFJ Blvd, Johnson City, NY</small></div>
+<div class="tc"><strong>Floral Avenue Park — Johnson City</strong><br><span>What: Village park, Southside JC
+Address: 200 Floral Avenue, Johnson City, NY (directory conflict: 243/244 Flo</span><br><small>200 Floral Avenue, Johnson City, NY (directory conflict: 243/244 Floral Ave — village page governs)</small></div>
+<div class="tc"><strong>Northside Park — Johnson City</strong><br><span>What: Village park
+Address: 320 Harry L. Drive, Johnson City, NY
+Website: johnsoncityny.gov/parks-recreation</span><br><small>320 Harry L. Drive, Johnson City, NY</small></div>
+<div class="tc"><strong>Boland Park — Johnson City</strong><br><span>What: Village park
+Address: 475 Boland Drive, Johnson City, NY
+Website: johnsoncityny.gov/parks-recreation</span><br><small>475 Boland Drive, Johnson City, NY</small></div>
+<div class="tc"><strong>Baker Street Park — Johnson City</strong><br><span>What: Village park
+Address: 96–104 Baker St, Johnson City, NY
+Website: johnsoncityny.gov/parks-recreation</span><br><small>96–104 Baker St, Johnson City, NY</small></div>
+<div class="tc"><strong>Town of Union Parks &amp; Recreation (system door)</strong><br><span>What: Town parks &amp; recreation department — 10 park sites, Recreation Center at Highland Park
+Address: 3111 E. </span><br><small>3111 E. Main Street, Endwell, NY 13760</small></div>
+<div class="tc"><strong>Highland Park — Endwell</strong><br><span>What: Town park — pool, carousel, playground, tennis, ball fields
+Address: 801 Hooper Road, Endwell, NY 13760
+</span><br><small>801 Hooper Road, Endwell, NY 13760</small></div>
+<div class="tc"><strong>Schnurbusch Park — Conklin</strong><br><span>What: Town of Conklin&#x27;s largest park — pavilions
+Address: 1171 Conklin Road, Conklin, NY
+Phone: (607) 775-3454</span><br><small>1171 Conklin Road, Conklin, NY</small></div>
+<div class="tc"><strong>Conklin Forks Park</strong><br><span>What: Town park with pavilions
+Phone: (607) 775-3454
+Cost: Pavilions $50 resident / $150 non-resident
+Website:</span><br><small></small></div>
+<div class="tc"><strong>Veterans River Park — Kirkwood</strong><br><span>What: Town river park off Main Street, Village of Kirkwood (directory: 311 Main St)
+Phone: (607) 775-1966 (pav</span><br><small></small></div>
+<div class="tc"><strong>Valley Park — Kirkwood</strong><br><span>What: Town park on Francis Street between Route 17 and Crescent Drive, Kirkwood
+Hours: &quot;Always Open&quot; per town </span><br><small></small></div>
+<div class="tc"><strong>Grange Hall Road Park — Kirkwood</strong><br><span>What: Town park on Grange Hall Road off Route 11, Kirkwood
+Hours: 7 AM–9 PM
+Website: townofkirkwood.gov/parks</span><br><small></small></div>
+<div class="tc"><strong>Two Rivers Greenway</strong><br><span>What: Paved walking/biking trail system along the Susquehanna and Chenango river corridors, Binghamton metro
+H</span><br><small></small></div>
+<div class="tc"><strong>Route 434 Greenway</strong><br><span>What: NYSDOT bike/ped trail linking downtown Binghamton/South Side to Binghamton University in Vestal; part of</span><br><small></small></div>
+<div class="tc"><strong>IBM Glen</strong><br><span>What: Waterman Center preserve — 205 acres, gorge and waterfall trails, dogs leashed (in-county door of the Ti</span><br><small>1395 Robinson Hill Rd, Endicott, NY</small></div>
+<div class="tc"><strong>Pettus Hill Preserve</strong><br><span>What: Waterman Center preserve — 105.9 acres, Windsor; Abbey Rd access
+Hours: Open year-round, dawn to dusk
+We</span><br><small></small></div>
+<div class="tc"><strong>Hawkins Pond State Forest</strong><br><span>What: DEC state forest, Windsor — parking trailhead for a ~6-mile ski/hiking trail; access via Route 79 S, Eds</span><br><small></small></div>
+<div class="tc"><strong>Whitney Point Reservoir (DEC)</strong><br><span>What: DEC fishing/boating water on the Otselic River — 25 hp / 10 mph limits; white crappie, walleye
+Website: </span><br><small></small></div>
+<div class="tc"><strong>Upper Lisle DEC Launch (Town of Triangle)</strong><br><span>What: Gravel boat ramp, north end of Whitney Point Reservoir at the Upper Lisle bridge, County Route 152, Town</span><br><small></small></div>
+<div class="tc"><strong>Finch Hollow Site 1 (DEC)</strong><br><span>What: DEC fishing site at Finch Hollow Park, Johnson City — ~1,000 rainbow trout stocked annually; NO boating,</span><br><small></small></div>
+<div class="tc"><strong>Nanticoke Creek Fishing Access Site</strong><br><span>What: DEC public fishing access off NY Route 26 at the end of Shadowbrook Drive, south of the Village of Maine</span><br><small></small></div>
+<div class="tc"><strong>Windsor Car Top Launch</strong><br><span>What: DEC hand launch, Main Street, Windsor, on the Susquehanna River; parking 6 cars
+Website: dec.ny.gov/thin</span><br><small></small></div>
+<div class="tc"><strong>Deposit DEC Launches + Deposit River Park</strong><br><span>What: Airport Road hand launch (10 cars, Delaware River West Branch) + Hale Eddy hand launch (5 cars, no trail</span><br><small></small></div>
+<div class="tc"><strong>DEC Susquehanna River Fishing Brochure (Region 7)</strong><br><span>What: DEC Region 7 brochure of Broome access points incl. Grippen Park, Harold Moore Park, Route 201 Bridge, W</span><br><small></small></div>
+<div class="tc"><strong>Belden Hill Campground</strong><br><span>What: Campground — full hookups 50-amp, stocked ponds, off I-88 Exit 5
+Address: 1843 State Route 7, Harpursvil</span><br><small>1843 State Route 7, Harpursville, NY 13787</small></div>
+<div class="tc"><strong>Lakeside Campground — Windsor</strong><br><span>What: Seasonal campground — full hook-up RV sites, fishing on a private lake (no NYS license required)
+Address</span><br><small>336 Hargrave Road, Windsor, NY 13865</small></div>
+<div class="tc"><strong>Pine Crest Campground</strong><br><span>What: Campground, ~20 acres, half-mile of Susquehanna frontage, boat dock
+Address: 280 State Route 79 (Pine Cr</span><br><small>280 State Route 79 (Pine Crest Road), Windsor, NY 13865</small></div>
+<div class="tc"><strong>Forest Lake Campground</strong><br><span>What: Campground — 110 acres around a 22-acre lake, Windsor
+Address: 574 Ostrander Rd, Windsor, NY 13865
+Phone</span><br><small>574 Ostrander Rd, Windsor, NY 13865</small></div>
+<div class="tc"><strong>Kellystone Park Campgrounds</strong><br><span>What: Campground since 1971, 170+ acres, 7th night free
+Address: 51 Hawkins Rd, Nineveh, NY 13813
+Phone: (607)</span><br><small>51 Hawkins Rd, Nineveh, NY 13813</small></div>
+<div class="tc"><strong>Spiedie Fest &amp; Balloon Rally</strong><br><span>What: Annual festival — 42nd annual, Aug 7–9, 2026
+Address: Otsiningo Park, 1 Otsiningo Park, Binghamton, NY 1</span><br><small>Otsiningo Park, 1 Otsiningo Park, Binghamton, NY 13905</small></div>
+<div class="tc"><strong>Celebrations On Park — Binghamton</strong><br><span>What: Weddings/corporate events — up to 225 seated / 315 social (the Knot says up to 400 — both printed)
+Addre</span><br><small>136 Park Ave, Binghamton, NY 13903</small></div>
+<div class="tc"><strong>Town of Binghamton Community Center</strong><br><span>What: Weddings/parties/seminars — seats 80, full kitchen, one-day rentals 8 AM–10 PM Address: 279 Park Avenue,</span><br><small></small></div>
+<div class="tc"><strong>Maine Emergency Squad, Inc.</strong><br><span>What: Volunteer ambulance — Maine + Nanticoke; second station 9 Park St, Newark Valley (Tioga Co.)
+Address: HQ</span><br><small>HQ 2658 Main St / 2658 State Route 26, Maine, NY 13802</small></div>
+<div class="tc"><strong>Village of Endicott — Clerk / Registrar</strong><br><span>What: Village clerk / registrar of vital statistics (Registrar: Alicia Thoennes, per directory)
+Address: 1009 </span><br><small>1009 East Main St, Endicott, NY 13760</small></div>
+<div class="tc"><strong>Floral Park Cemetery — Johnson City</strong><br><span>What: Cemetery (Floral Park Cemetery, Inc.)
+Address: 104 Burbank Ave, Johnson City, NY 13790
+Phone: (607) 797-</span><br><small>104 Burbank Ave, Johnson City, NY 13790</small></div>
+<div class="tc"><strong>Fairmont Park Apartments</strong><br><span>What: Apartments for individuals and families. On SEPP Group&#x27;s own application roster. Address: 12a Oak St, Jo</span><br><small>12a Oak St, Johnson City, NY</small></div>
+<div class="tc"><strong>City of Binghamton downtown parking — Hawley Street Garage</strong><br><span>What: City-run downtown parking garage (304 spots) at Hawley and Washington Streets; home of the LAZ Parking m</span><br><small></small></div>
+<div class="tc"><strong>City of Binghamton downtown parking — Water Street Garage</strong><br><span>What: City-run downtown parking garage next to Boscov&#x27;s (new five-story garage, fully opened March 2025); mont</span><br><small></small></div>
+<div class="tc"><strong>Love&#x27;s Travel Stop #403 — EV Fast Charging</strong><br><span>What: DC fast charging (Electrify America network) at the Love&#x27;s travel stop
+Address: 2 Industrial Park Dr, Ki</span><br><small>2 Industrial Park Dr, Kirkwood, NY 13904 (store phone (607) 651-9153)</small></div>
+<div class="tc"><strong>Panera Bread — Vestal Parkway</strong><br><span>What: Bakery-cafe. Address: 3700 Vestal Parkway East, Vestal, NY 13850
+Phone: (607) 797-2163
+Hours: Daily 7 AM</span><br><small></small></div>
+<div class="tc"><strong>Love&#x27;s Travel Stop #403 — 2 Industrial Park Dr, Kirkwood</strong><br><span>What: Love&#x27;s Travel Stop — truck stop, gas and diesel, convenience store, at I-81 Exit 3. Address: 2 Industria</span><br><small>2 Industrial Park Dr, Kirkwood, NY (mailing address printed as Binghamton, NY 13904 in most listings)</small></div>
+<div class="tc"><strong>CVS Pharmacy — Vestal Parkway West, Vestal</strong><br><span>What: CVS retail pharmacy. Address: 138 Vestal Pkwy W, Vestal, NY 13850
+Phone: (607) 748-7421
+Website: https://cvs.com</span><br><small>138 Vestal Pkwy W, Vestal, NY 13850</small></div>
+<div class="tc"><strong>M&amp;T Bank — Vestal (148 Vestal Parkway East)</strong><br><span>What: M&amp;T Bank full-service branch. Address: 148 Vestal Pkwy E, Vestal, NY 13850
+Phone: (607) 757-2622
+Hours: </span><br><small>148 Vestal Pkwy E, Vestal, NY 13850</small></div>
+<div class="tc"><strong>M&amp;T Bank — Vestal Parkway, Vestal</strong><br><span>What: M&amp;T Bank full-service branch. Address: 4481 Vestal Pkwy E, Vestal, NY 13850
+Phone: (607) 772-2321
+Hours:</span><br><small>4481 Vestal Pkwy E, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Blue Beacon Truck Wash of Kirkwood</strong><br><span>What: Truck, tractor-trailer and RV wash — undercarriage, rinse, engine and polish services; cars can use truc</span><br><small>73 Industrial Park Dr, Binghamton, NY 13904 (Kirkwood, off I-81 Exits 8B/9)</small></div>
+<div class="tc"><strong>Kirkwood Historical Society and Museum</strong><br><span>What: Town of Kirkwood historical society and schoolhouse museum — books, photographs, manuscripts, school yea</span><br><small></small></div>
+<div class="tc"><strong>Roundtop Picnic Area</strong><br><span>What: Broome County picnic park high above Endicott — picnic shelters (two shelters, 80-person capacity per co</span><br><small></small></div>
+<div class="tc"><strong>Ely Park Golf Course</strong><br><span>What: City-owned 18-hole public golf course (par 71, opened 1933) on Mount Prospect — full practice facility /</span><br><small>67 Ridge Street, Binghamton, NY 13905</small></div>
+<div class="tc"><strong>Vestal Memorial Pool &amp; Splash Pad</strong><br><span>What: Town of Vestal outdoor pool (80 ft × 40 ft, max depth 5 ft) and splash pad with spray features and a tip</span><br><small>111 Clayton Ave, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Deposit Community Pool</strong><br><span>What: Village of Deposit community pool — one large pool, 3 ft to 10 ft deep; children under 10 must be accomp</span><br><small>171 Second St, Deposit, NY 13754</small></div>
+<div class="tc"><strong>Endicott Pools — Northside (Z Pool) at George W. Johnson Park &amp; West Endicott Park Pool</strong><br><span>What: Two outdoor public pools serving Endicott: the Northside Pool (also listed as The Z Pool) at George W. J</span><br><small>Bermond Ave, Endicott, NY (Northside/Z Pool); Maple Street, Endicott, NY (West Endicott Park)</small></div>
+<div class="tc"><strong>Johnson City Pools — Floral Avenue Park (Southside Park) &amp; Northside Park</strong><br><span>What: Village of Johnson City wading pools: the Floral Avenue Park (Southside Park) pool — the village&#x27;s oldes</span><br><small>Floral Avenue Park: 200 Floral Avenue, Johnson City, NY (Village parks page) AND 244 Floral Ave, Johnson City, NY 13790 (directory listing) — both printed</small></div>
+<div class="tc"><strong>George W. Johnson Park (Endicott)</strong><br><span>What: Village park (also called North Side Park, established 1922) — home of the Northside (Z) Pool and a caro</span><br><small>Bermond Ave area, Endicott, NY</small></div>
+<div class="tc"><strong>Cheri A. Lindsey Memorial Park (Binghamton)</strong><br><span>What: City of Binghamton park on the Chenango River — the developed endpoint of the Chenango East Bank Trail /</span><br><small></small></div>
+<div class="tc"><strong>Confluence Park (Binghamton)</strong><br><span>What: City of Binghamton riverfront park at the confluence of the Chenango and Susquehanna Rivers, by the Sout</span><br><small></small></div>
+<div class="tc"><strong>Martin Luther King Jr. Park &amp; Promenade (Binghamton)</strong><br><span>What: City of Binghamton downtown park/promenade (the MLK Promenade) — a listed City wedding-ceremony location</span><br><small></small></div>
+<div class="tc"><strong>Ely Park (Binghamton)</strong><br><span>What: City of Binghamton park on Mount Prospect — the park that holds Ely Park Golf Course, at the same Ridge </span><br><small></small></div>
+<div class="tc"><strong>Sandy Beach Park (Binghamton)</strong><br><span>What: City of Binghamton South Side park — a former court site turned public park with an educational nature t</span><br><small></small></div>
+<div class="tc"><strong>Klumpp Park (Windsor)</strong><br><span>What: Village park in the center of Windsor, next to Occanum Creek, named for longtime coach/principal/mayor M</span><br><small>88 Park St, Windsor, NY 13865 (Broome County&#x27;s own publications) AND 19 Park St, Windsor, NY 13865 (a trails directory) — both printed; the county version is th</small></div>
+<div class="tc"><strong>The Fuse Dance Center</strong><br><span>What: Dance instruction, ages 3–adult, recreational and competitive
+Address: 126 Park Ave, Binghamton, NY 1390</span><br><small>126 Park Ave, Binghamton, NY 13903</small></div>
+<div class="tc"><strong>Artfarm Giftshop (Art Farm Studio &amp; Gift Shop)</strong><br><span>What: Stained glass studio and artisan gift shop run by Michael Schnurbusch; handcrafted stained glass made on</span><br><small>200 Prentice Rd, Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Peacemaker&#x27;s Stage</strong><br><span>What: Outdoor amphitheater stage on the downtown Binghamton riverwalk, just north of the Court Street bridge; </span><br><small>7 Court St, Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Parker Music Studio</strong><br><span>What: Violin and piano instruction by Jesse and Kurtis Parker; Jesse Parker is also owner of A Note of Eleganc</span><br><small>2309 North Street, Endicott, NY 13760 (own site) — the lead&#x27;s address, 21 Mitchell Ave, Binghamton, also circulates; both versions printed</small></div>
+<div class="tc"><strong>Magic in the Making</strong><br><span>What: Wedding officiant and ceremony design by Patrick Canfield; day-of coordination by Christiane Canfield, B</span><br><small>153 Park Avenue, Binghamton, NY 13903</small></div>
+<div class="tc"><strong>Binghamton Porchfest</strong><br><span>What: Free community music festival — 150+ performances on porches, yards and driveways across Binghamton&#x27;s We</span><br><small>Abel Bennett Historic Tract / Recreation Park area, Binghamton, NY (festival footprint between Riverside Dr, Beethoven St, Chestnut St and Recreation Park); Mai</small></div>
+<div class="tc"><strong>Knights of Columbus Council No. 206 — Binghamton</strong><br><span>What: Catholic fraternal council — a meeting/event-space lead. A membership organization, not an unrestricted </span><br><small></small></div>
+<div class="tc"><strong>AA — Noon Daily Discussion Group — Monday — Binghamton</strong><br><span>AA — Noon Daily Discussion Group — Monday (Binghamton)
+What: Alcoholics Anonymous (AA) meeting — Noon Daily Di</span><br><small></small></div>
+<div class="tc"><strong>AA — Noon Daily Discussion Group — Tuesday — Binghamton</strong><br><span>AA — Noon Daily Discussion Group — Tuesday (Binghamton)
+What: Alcoholics Anonymous (AA) meeting — Noon Daily D</span><br><small></small></div>
+<div class="tc"><strong>AA — Noon Daily Discussion Group — Wednesday — Binghamton</strong><br><span>AA — Noon Daily Discussion Group — Wednesday (Binghamton)
+What: Alcoholics Anonymous (AA) meeting — Noon Daily</span><br><small></small></div>
+<div class="tc"><strong>AA — Noon Daily Discussion Group — Thursday — Binghamton</strong><br><span>AA — Noon Daily Discussion Group — Thursday (Binghamton)
+What: Alcoholics Anonymous (AA) meeting — Noon Daily </span><br><small></small></div>
+<div class="tc"><strong>AA — Noon Daily Discussion Group — Friday — Binghamton</strong><br><span>AA — Noon Daily Discussion Group — Friday (Binghamton)
+What: Alcoholics Anonymous (AA) meeting — Noon Daily Di</span><br><small></small></div>
+<div class="tc"><strong>AA — Noon Daily Discussion Group — Saturday — Binghamton</strong><br><span>AA — Noon Daily Discussion Group — Saturday (Binghamton)
+What: Alcoholics Anonymous (AA) meeting — Noon Daily </span><br><small></small></div>
+<div class="tc"><strong>AA — Noon Daily Discussion Group — Sunday — Binghamton</strong><br><span>AA — Noon Daily Discussion Group — Sunday (Binghamton)
+What: Alcoholics Anonymous (AA) meeting — Noon Daily Di</span><br><small></small></div>
+<div class="tc"><strong>Ross Dress for Less — Vestal (3124 Vestal Parkway East)</strong><br><span>Discount clothing and home store.</span><br><small>3124 Vestal Parkway East, Vestal, NY 13850 (store 2663 — as stated on Ross&#x27;s own jobs site for the Vestal store; the rossstores.com store locator was not separately extracted in this pass).</small></div>
+<div class="tc"><strong>Endicott Police Department</strong><br><span>What: Fully accredited village police agency. Address: 1101 Park Street, Endicott, NY
+Phone: (607) 785-3341 —</span><br><small></small></div>
+<div class="tc"><strong>Nip&#x27;s Park Ave Saloon (Nips Tavern Inc.)</strong><br><span>What: Neighborhood bar &amp; grill / pub — wings, burgers, karaoke, live music, pool league. Note: hours are poste</span><br><small>135 Park Ave, Binghamton, NY 13903</small></div>
+<div class="tc"><strong>Park Manor Physical Therapy (Darrell Hunink Physical Therapy, P.C.)</strong><br><span>What: One-on-one physical therapy — general and sports injuries; owner Darrell Hunink, PT. Address: 800 Hooper</span><br><small></small></div>
+<div class="tc"><strong>Laz Parking - Southern Tier</strong><br><span>What: Chamber of Commerce member — directory categories: Property Management. Address: P. O. Box 1569, BINGHAM</span><br><small></small></div>
+<div class="tc"><strong>Spark JC/Oakdale Commons</strong><br><span>What: Chamber of Commerce member — directory categories: Retailers. Address: 320 N. Jensen Rd., Vestal, NY 138</span><br><small></small></div>
+<div class="tc"><strong>Ridge Riders Snowmobile Club (Whitney Point)</strong><br><span>What: Snowmobile club that maintains and grooms trails across Broome, Chenango, Cortland, and Tioga counties; </span><br><small></small></div>
+<div class="tc"><strong>B.C. Sno-Riders (B.C. Sno Riders Inc.)</strong><br><span>What: Family-oriented snowmobile club maintaining 50 miles of trails in Broome and Chenango counties connectin</span><br><small></small></div>
+<div class="tc"><strong>Scanlon And Vetrano</strong><br><span>What: Law office (DOS notary-frame record). Address: 1201 E Main At Park St, Endicott, NY 13760</span><br><small></small></div>
+<div class="tc"><strong>Park Avenue Baptist Church &amp; Academy</strong><br><span>What: Religious organization (501(c)(3)). Address: 1135 Vestal Ave, Binghamton, NY 13903
+Phone: 607-723-8096</span><br><small></small></div>
+<div class="tc"><strong>Mountain Trail Bowhunters Inc</strong><br><span>What: Social and recreation club (501(c)(7)). Address: PO Box 37, Chenango Bridge, NY 13745</span><br><small></small></div>
+<div class="tc"><strong>Friends Of Chenango Valley State Park</strong><br><span>What: Charitable organization (501(c)(3)). Address: 266 Palmer Hill Rd, Port Crane, NY 13833</span><br><small></small></div>
+<div class="tc"><strong>Endicott Auxiliary Police</strong><br><span>What: Charitable organization (501(c)(3)) — crime, Legal Related N. E. C.. Address: 1101 Park St, Endicott, NY</span><br><small></small></div>
+<div class="tc"><strong>Southern Tier Lyme Support</strong><br><span>What: Charitable organization (501(c)(3)) — specifically Named Diseases. Address: Po Box 111, Bible School Par</span><br><small></small></div>
+<div class="tc"><strong>Punch Out Parkinsons</strong><br><span>What: Charitable organization (501(c)(3)) — specifically Named Diseases. Address: 709 Conklin Rd, Binghamton, </span><br><small></small></div>
+<div class="tc"><strong>Parkway Pools &amp; Spas</strong><br><span>Pool and spa service.</span><br><small>1708 Vestal Pkwy E, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Mr. Tire — Vestal Parkway</strong><br><span>Tire sales and auto service.</span><br><small>1800 Vestal Pkwy E, Vestal, NY</small></div>
+<div class="tc"><strong>Career Spark — Hiring Our Heroes (U.S. Chamber of Commerce Foundation)</strong><br><span>Career Spark — Hiring Our Heroes (U. S. Chamber of Commerce Foundation)
+ résumé builder for military spo</span><br><small></small></div>
+<div class="tc"><strong>Adaptive Sports and Recreation Therapy</strong><br><span>Web: https://veterans.ny.gov/location/broome-county-veterans-service-agency
+</span><br><small></small></div>
+<div class="tc"><strong>Highland Park Farmers Market</strong><br><span></span><br><small>41 Court St Binghamton</small></div>
+<div class="tc"><strong>Spark Broome</strong><br><span></span><br><small>635 Harry L Dr</small></div>
+<div class="tc"><strong>Park Seungbae (Vestal)</strong><br><span>Engineering services.</span><br><small></small></div>
+<div class="tc"><strong>Itaska River Access (Tioughnioga River — NYSDEC Hand Launch)</strong><br><span>NYSDEC hand-launch boat access on the Tioughnioga River at Itaska, Town of Barker — carry-in launch for canoes</span><br><small>Route 79, Itaska, Town of Barker, NY</small></div>
+<div class="tc"><strong>Center City Park (formerly Columbus Park)</strong><br><span>City of Binghamton park in downtown Binghamton, renamed from Columbus Park by City Council vote on Feb. 25, 20</span><br><small>50 Carroll St, Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Fairview Park</strong><br><span>City of Binghamton park with a free public pool on the East Side. The city&#x27;s Parks &amp; Recreation listing gives </span><br><small>54 Fairview Ave, Binghamton, NY 13904</small></div>
+<div class="tc"><strong>First Ward Park</strong><br><span>City of Binghamton park in the First Ward with a ball field, basketball court and playground, at 84 Charles St</span><br><small>84 Charles St, Binghamton, NY 13905</small></div>
+<div class="tc"><strong>Forget-Me-Not Memorial Garden</strong><br><span>Broome County memorial garden in Binghamton dedicated to all children who have been victims of crime, with a w</span><br><small>6-1/2 Sturges St, Binghamton, NY</small></div>
+<div class="tc"><strong>MacArthur Park</strong><br><span>City of Binghamton park on the South Side with a free public pool, baseball fields and tennis courts. The city</span><br><small>1081 Vestal Ave, Binghamton, NY 13903</small></div>
+<div class="tc"><strong>Parlor City Commons</strong><br><span>Small downtown Binghamton pocket park / public courtyard off Washington Street between Hawley and Court Street</span><br><small>Washington St (between Hawley and Court Streets), Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Webster Street Park / South Side Pool</strong><br><span>City of Binghamton park on the South Side, home to the South Side Pool at Webster Street Park plus pickleball </span><br><small>95 Jackson St, Binghamton, NY 13903</small></div>
+<div class="tc"><strong>Castle Creek Park</strong><br><span>Town of Chenango park in Castle Creek, off NYS Route 11 near the old highway department garage, formerly the C</span><br><small>1060 Castle Creek Rd, Castle Creek, NY 13744</small></div>
+<div class="tc"><strong>Chenango Bridge Park &amp; Super Cooper Playground</strong><br><span>Town of Chenango park at 726 River Road in Chenango Bridge with baseball and soccer fields and the ADA-accessi</span><br><small>726 River Rd, Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Chenango River / Route 12A access</strong><br><span>Public hand launch and fishing access on the Chenango River at the Route 12A DOT Park and Ride in Chenango Bri</span><br><small>Route 12A (DOT Park and Ride), Chenango Bridge, Binghamton, NY</small></div>
+<div class="tc"><strong>Hider Park</strong><br><span>Town of Chenango community park at 44 S. Morningside Heights, Binghamton, with a renovated playground, athleti</span><br><small>44 S Morningside Heights, Binghamton, NY</small></div>
+<div class="tc"><strong>Wolfe Park</strong><br><span>Town of Chenango park on Dorman Road: 182 acres of hiking and nature trails, a waterfall and natural scenic be</span><br><small>264 Dorman Rd, Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Nineveh Bridge river access</strong><br><span>DEC hard-surface boat launch on the Susquehanna River at the Nineveh Bridge (northeast corner of the bridge), </span><br><small>Nineveh Bridge, Nineveh, NY</small></div>
+<div class="tc"><strong>Sullivan Park river access</strong><br><span>Municipal hand launch on the Susquehanna River at Sullivan Park in Conklin, with parking for 8 cars. Listed on</span><br><small>Sullivan Park, Conklin, NY</small></div>
+<div class="tc"><strong>Greenlight Networks Grand Slam Park</strong><br><span>Broome County&#x27;s four-field, state-of-the-art softball facility at 100 Cutler Pond Road in Binghamton, per the </span><br><small>100 Cutler Pond Rd, Binghamton, NY 13905</small></div>
+<div class="tc"><strong>Jeanne and John D. Wilfley Community Park river access</strong><br><span>Hand launch on the Chenango River at the Jeanne and John D. Wilfley Community Park in Port Dickinson (Village </span><br><small>Chenango St, Port Dickinson, NY 13901</small></div>
+<div class="tc"><strong>Port Crane river access</strong><br><span>DEC hand launch on the Chenango River at the Port Crane DOT Park and Ride in the Town of Fenton, at the inters</span><br><small>Route 369 &amp; Ballyhack Rd (DOT Park and Ride), Port Crane, NY</small></div>
+<div class="tc"><strong>Riverside Lane boat launch</strong><br><span>Municipal hard-surface boat launch on the Susquehanna River off Riverside Lane in Kirkwood, with bank fishing </span><br><small>Riverside Ln, Kirkwood, NY</small></div>
+<div class="tc"><strong>Nanticoke Lake Multiple Use Area access</strong><br><span>DEC-managed 338-acre multiple use area in the Town of Lisle around 46-acre Nanticoke Lake: fishing (stocked ra</span><br><small>Squedunk Rd, Lisle, NY</small></div>
+<div class="tc"><strong>Ford Hill Country Club</strong><br><span>Public 36-hole golf country club (four 9-hole courses) overlooking Whitney Point and Dorchester Lake, with the</span><br><small>4734 State Route 26, Whitney Point, NY 13862</small></div>
+<div class="tc"><strong>17C Sports Facility</strong><br><span>Town of Union sports complex on LaTourette Lane off Route 17C in Endicott, with multiple ball fields, batting </span><br><small>LaTourette Ln, Endicott, NY 13760</small></div>
+<div class="tc"><strong>Mersereau Park</strong><br><span>Village of Endicott / Town of Union park on Mersereau Avenue with a playground and cricket ground, listed in t</span><br><small>512 Mersereau Ave, Endicott, NY 13760</small></div>
+<div class="tc"><strong>Taft Heights Park</strong><br><span>Town of Union park on Ford Road in Endicott/Endwell, listed in the Town of Union&#x27;s own comprehensive plan park</span><br><small>Ford Rd, Endicott, NY 13760</small></div>
+<div class="tc"><strong>Boland Drive river access</strong><br><span>DEC hand launch on the Susquehanna River at Boland Drive under the Route 201 bridge in Johnson City, with park</span><br><small>Boland Dr (under Route 201 bridge), Johnson City, NY</small></div>
+<div class="tc"><strong>Virginia Avenue Park</strong><br><span>Johnson City park listed in the Town of Union&#x27;s own comprehensive plan park inventory; place records place Vir</span><br><small>21 St John Ave, Johnson City, NY 13790</small></div>
+<div class="tc"><strong>African Road Park</strong><br><span>Town of Vestal park on African Road with a picnic shelter, grill, playground, stream and parking, listed in th</span><br><small>200 African Rd, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Arnold Park</strong><br><span>Town of Vestal&#x27;s largest park, on Andrews Road: four rentable covered picnic shelters with power and grills, p</span><br><small>166 Andrews Rd, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Barlow Park</strong><br><span>Town of Vestal park at 701 Main Street with a picnic shelter/pavilion, tables, grill, playground equipment and</span><br><small>701 Main St, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Harold Moore Park</strong><br><span>Town of Vestal park on Vestal Road with a hard-surface boat launch on the Susquehanna River (parking for 10 ca</span><br><small>2801 Vestal Rd, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Jones Park</strong><br><span>Town of Vestal park at 97 State Line Road: a 310-acre undeveloped park with about 4 miles of trails following </span><br><small>97 State Line Rd, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Stair Park</strong><br><span>Town of Vestal park at 938 Murray Hill Road with a picnic shelter, playground and a short waterfall on Fuller </span><br><small>938 Murray Hill Rd, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Stratford Park</strong><br><span>Town of Vestal park on Stratford Drive — picnic shelter, tables, playground, running water; no parking.</span><br><small>Stratford Drive, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Twin Orchards Park</strong><br><span>Town of Vestal park — 2.7-acre park with playground, baseball field, pavilion/shelter, drinking water, parking</span><br><small>Myrtle Street, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Vestal Center Park</strong><br><span>Town of Vestal park on Coleman Street — picnic shelter, playground, tennis courts, ball field, basketball cour</span><br><small>Coleman Street, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Vestal Memorial Park / Four Corners</strong><br><span>Town of Vestal park at Four Corners — band gazebo, park benches, electricity; site of free summer band concert</span><br><small>Front Street at Route 434 (Vestal Parkway), Four Corners, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Vestal Rail Trail</strong><br><span>Town of Vestal paved rail trail — East trail 2.1 miles between North Main Street and African Road; West trail </span><br><small>204 Stage Road, Vestal, NY 13850</small></div>
+<div class="tc"><strong>Ouaquaga Bridge river access</strong><br><span>NYS DEC hard-surface boat launch on the Susquehanna River at Ouaquaga Bridge — parking for 6 cars and trailers</span><br><small>Ouaquaga Bridge, Doolittle Road, Ouaquaga, NY 13826</small></div>
+<div class="tc"><strong>Windsor river access</strong><br><span>NYS DEC hand launch / car-top launch and fishing access on the Susquehanna River at Windsor — parking for 6 ca</span><br><small>Main Street, Windsor, NY 13865</small></div>
+<div class="tc"><strong>Glendale Park</strong><br><span>Town of Union public park in Endicott — ball fields, a walking path around the park, and a picnic-table pavili</span><br><small>400 Glendale Drive, Endicott, NY 13760</small></div>
+<div class="tc"><strong>West Endicott Park</strong><br><span>Town of Union public park in West Endicott — home of the historic West Endicott Park Carousel (one of the six </span><br><small>525 Maple Street, Endicott, NY 13760</small></div>
+<div class="tc"><strong>Maine Town Park</strong><br><span>Town of Maine public park behind Maine Memorial School — over 15 acres of open space and over 30 acres of fore</span><br><small>2693 State Route 26, Maine, NY 13802 (park is behind Maine Memorial School, whose address this is, per the Town&#x27;s park page)</small></div>
+<div class="tc"><strong>Park Terrace Food Pantry, Apalachin — Thanksgiving baskets &amp; holiday pantry hours (CALL AHEAD)</strong><br><span>Park Terrace Food Pantry in Apalachin gave out Thanksgiving baskets on Saturday, November 21, 2026 (submitted </span><br><small>30 Glann Road, Apalachin, NY 13732</small></div>
+<div class="tc"><strong>South Mountain Park</strong><br><span>An undeveloped 34-acre natural area in Binghamton. Maintained trails are not established.</span><br><small>South Mountain Terrace, Binghamton, NY</small></div>
+<div class="tc"><strong>Broad Acres Park</strong><br><span>A Town of Chenango park in Binghamton with a basketball court, swings, and a picnic table.</span><br><small>35 Jacobs Hwy, Binghamton, NY 13901</small></div>
+<div class="tc"><strong>Chugnut Riverwalk</strong><br><span>A roughly 0.7-mile paved riverfront path in Endicott, with an east access on Riverview Dr and a west access on</span><br><small>Riverview Dr / River Terrace Rd, Endicott, NY</small></div>
+<div class="tc"><strong>TGI Fridays, 2445 Vestal Parkway East, Vestal — NOT HELD</strong><br><span>## 9. TGI Fridays, 2445 Vestal Parkway East, Vestal — NOT HELD - **RESULT: CLOSED — do not file, no discount c</span><br><small></small></div>
+<div class="tc"><strong>Lemongrass Restaurant — 1550 Vestal Parkway East, Vestal</strong><br><span>## 6. Lemongrass Restaurant — 1550 Vestal Parkway East, Vestal - **RESULT: UNRESOLVED, leaning closed** — cont</span><br><small></small></div>
+<div class="tc"><strong>Greater Binghamton Airport parking — HELD P-2320</strong><br><span>## 9. Greater Binghamton Airport parking — HELD P-2320 - **RESULT: NOT FOUND** - Own source read in full: the </span><br><small></small></div>
+<div class="tc"><strong>EVERGREEN PARK GARDEN OWNERS, INC. · 201 Evergreen St, Apt 1-AB, Vestal 13850</strong><br><span>## 50. EVERGREEN PARK GARDEN OWNERS, INC. · 201 Evergreen St, Apt 1-AB, Vestal 13850 - Own source: none found.</span><br><small></small></div>
+<div class="tc"><strong>GARBARINO ASSOCIATES, INC. · 3 Park Ave, Binghamton, NY 13903</strong><br><span>## 4. GARBARINO ASSOCIATES, INC. · 3 Park Ave, Binghamton, NY 13903 - Own source: http://www.garbarinoassociat</span><br><small></small></div>
+<div class="tc"><strong>CELEBRATIONS ON PARK, LLC — DOS 6345838 — Binghamton, NY</strong><br><span>### 24. CELEBRATIONS ON PARK, LLC — DOS 6345838 — Binghamton, NY **HELD — P-2872** - Record entry: P-2872 — Ce</span><br><small></small></div>
+<div class="tc"><strong>Dimmock Hill Golf Course</strong><br><span>What: 18-hole golf course and pro shop in the Town of Chenango (the course&#x27;s own site publishes its phone; add</span><br><small>638 Dimmock Hill Rd, Binghamton, NY 13905</small></div>
+<div class="tc"><strong>Argonne Park</strong><br><span>What: Town of Union park in Endwell (listed in the town&#x27;s own park list; the Octoberfast 5K starts here). Who:</span><br><small>Corner of Argonne Avenue and Shady Drive, Endwell, NY</small></div>
+<div class="tc"><strong>Boswell Hill Park</strong><br><span>What: Town of Union park in Endicott (listed in the town&#x27;s own park list). Who: Anyone. Cost: Free.</span><br><small>Antoinette Drive, Endicott, NY 13760</small></div>
+<div class="tc"><strong>Oakwood Manor Stable, LLC</strong><br><span>What: Horse stable offering lessons, training, boarding, and equestrian teams (its own site). Who: Riders and </span><br><small>673 East Hill Road, Binghamton, NY</small></div></section>
+
+<section class="tool"><h2>⏰ Deadline Tracker</h2><p>Keep every deadline in one place — court dates, recertifications, appointments — with reminders before they hit.</p><p><a class="tbtn" style="display:inline-block;background:#12528c;color:#fff;border-radius:8px;padding:8px 16px;text-decoration:none" href="apps/my-list/deadlines-tracker.html">Open the Deadline Tracker</a></p></section>
+<section class="tool"><h2>🧰 More tools on the Hub</h2><p>These run on their own pages:</p><p style="line-height:2.1"><a href="apps/my-list/notes.html">📝 Notes</a> · <a href="apps/my-list/letter-helper.html">✉️ Letter Helper</a> · <a href="apps/my-list/help-right-now.html">🆘 Urgent needs: where to turn</a> · <a href="apps/my-list/help-finder.html">🧭 Broome Help Finder</a></p></section>
+</main><footer><p><a href="index.html">&larr; Back to the Hub</a></p><nav class="brh305-page-links" aria-label="Page shortcuts"><a href="/index.html">Back to Home</a><a href="#top">Back to top</a><a href="/tools/contact.html">Contact &amp; Corrections</a></nav></footer>
+<script>
+function ctCalc(){var v=document.getElementById('ct-date').value,out=document.getElementById('ct-out');if(!v){out.textContent='Pick your clean date first.';return}var d=new Date(v+'T12:00:00'),now=new Date();if(d>now){out.textContent='That date is still ahead — one day at a time.';return}var days=Math.floor((now-d)/864e5);var yrs=Math.floor(days/365.25);var mos=Math.floor((days-yrs*365.25)/30.44);out.textContent=days.toLocaleString()+' days clean'+(yrs?' — that\'s '+yrs+' year'+(yrs>1?'s':'')+(mos?' and '+mos+' month'+(mos>1?'s':''):''):'')+'. Keep coming back.'}
+function bpCalc(){var r=+document.getElementById('bp-rides').value||0;var pay=r*2*4.33;var best=Math.min(pay,25*4.33,70);var name=best===pay?'paying per ride':(best===70?'the 31-day pass ($70)':'7-day passes ($25 each)');document.getElementById('bp-out').textContent='About $'+pay.toFixed(2)+' a month paying per ride. Cheapest for you: '+name+'.'}
+function miCalc(){var rent=+document.getElementById('mi-rent').value||0,dep=+document.getElementById('mi-dep').value||0,fees=+document.getElementById('mi-fees').value||0;var total=rent+rent*dep+fees;document.getElementById('mi-out').textContent='You need about $'+total.toLocaleString()+' up front (first month $'+rent.toLocaleString()+' + deposit $'+(rent*dep).toLocaleString()+' + fees $'+fees.toLocaleString()+'). Saving $50 a week gets there in '+Math.ceil(total/50)+' weeks.'}
+function rsPrint(){var w=window.open('','_blank');var exp=document.getElementById('rs-exp').value.split('\n').filter(Boolean).map(function(x){return '<li>'+x.replace(/</g,'&lt;')+'</li>'}).join('');w.document.write('<html><body style="font:16px/1.6 system-ui,sans-serif;max-width:700px;margin:2rem auto"><h1>'+document.getElementById('rs-name').value.replace(/</g,'&lt;')+'</h1><p>'+document.getElementById('rs-contact').value.replace(/</g,'&lt;')+'</p><h2>Looking for</h2><p>'+document.getElementById('rs-want').value.replace(/</g,'&lt;')+'</p><h2>Experience</h2><ul>'+exp+'</ul><h2>Skills</h2><p>'+document.getElementById('rs-skills').value.replace(/</g,'&lt;')+'</p><script src="assets/help-write.js" defer></script><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script></body></html>');w.document.close();w.print()}
+function medAdd(){var t=document.getElementById('medtab');var tr=document.createElement('tr');tr.innerHTML='<td><input placeholder="Medicine name"></td><td><input placeholder="10 mg"></td><td><input placeholder="Morning"></td><td><input placeholder="Blood pressure"></td>';t.appendChild(tr)}
+medAdd();medAdd();medAdd();
+</script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body></html>

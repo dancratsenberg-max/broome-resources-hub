@@ -1,0 +1,26 @@
+.brh305-page-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 16px;
+  margin-block-start: 8px;
+}
+.brh305-page-links a, .brh305-today-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+.brh305-today-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 0 0 12px;
+}
+.brh305-page-links a:focus-visible, .brh305-today-links a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
