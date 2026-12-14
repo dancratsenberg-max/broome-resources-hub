@@ -69,35 +69,39 @@ def card(r):
                        tel_s=f' · <a href="tel:{t}" onclick="event.stopPropagation()">{e(r["phone"])}</a>' if t else '', body=body)
 
 PLACED_RE = re.compile(r'<details class="lrow" id="r-[^"]+"[^>]*data-placed="1".*?</details>', re.S)
+BOX_RE = re.compile(r'<div data-placed-cards>.*?</div><!--/placed-->', re.S)
 
 def place_cards(c, M):
+    """Cross-placed cards live in one marked box inside the shelf's main list (section.brh5-content).
+    Rebuilds replace the box, so running twice never moves or duplicates cards."""
     root = f'sites/{c}'; want = {}
     for r in M:
         for s in r.get('shelves', [])[1:]:
             want.setdefault(s, []).append(r)
-    stats = {'pages': 0, 'cards': 0, 'empty_filled': 0, 'missing_page': 0}
+    stats = {'pages': 0, 'cards': 0, 'empty_filled': 0, 'missing_page': 0, 'no_list_section': 0}
     sub = f'{root}/sub'
     for f in sorted(os.listdir(sub)):
         if not f.endswith('.html'): continue
         p = f'{sub}/{f}'; s = open(p, encoding='utf-8').read()
-        s2 = PLACED_RE.sub('', s)
+        s2 = BOX_RE.sub('', PLACED_RE.sub('', s))
         rows = want.pop(f[:-5], [])
-        if rows:
-            existing = set(re.findall(r'id="r-([^"]+)"', s2))
-            add = ''.join(card(r) for r in rows if r['id'] not in existing)
-            if add:
-                i = s2.find('<div class="empty"')
-                if i >= 0:
-                    d, j = 0, i
-                    for m in re.finditer(r'<div\b|</div>', s2[i:]):
-                        d += 1 if m.group() == '<div' else -1
-                        if d == 0: j = i + m.end(); break
-                    s2 = s2[:i] + add + s2[j:]; stats['empty_filled'] += 1
-                else:
-                    k = s2.rfind('</details>')
-                    if k < 0: continue
-                    k += len('</details>'); s2 = s2[:k] + add + s2[k:]
-                stats['cards'] += add.count('data-placed="1"')
+        existing = set(re.findall(r'id="r-([^"]+)"', s2))
+        add = ''.join(card(r) for r in rows if r['id'] not in existing)
+        if add:
+            box = '<div data-placed-cards>' + add + '</div><!--/placed-->'
+            i = s2.find('<div class="empty"')
+            if i >= 0:
+                d, j = 0, i
+                for m in re.finditer(r'<div\b|</div>', s2[i:]):
+                    d += 1 if m.group() == '<div' else -1
+                    if d == 0: j = i + m.end(); break
+                s2 = s2[:i] + box + s2[j:]; stats['empty_filled'] += 1
+            else:
+                a = s2.find('<section class="brh5-content"')
+                b = s2.find('</section>', a) if a >= 0 else -1
+                if b < 0: stats['no_list_section'] += 1; continue
+                s2 = s2[:b] + box + s2[b:]
+            stats['cards'] += add.count('data-placed="1"')
         if s2 != s:
             open(p, 'w', encoding='utf-8').write(s2); stats['pages'] += 1
     stats['missing_page'] = len(want)
