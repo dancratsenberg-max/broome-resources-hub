@@ -58,7 +58,9 @@ jobs:
       - name: Credential scan on the tree
         run: |
           pattern='ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----|xox[baprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{30,}|sk-ant-[A-Za-z0-9_-]{20,}|sk-[A-Za-z0-9]{40,}'
-          if grep -rIlE "$pattern" "${{ steps.root.outputs.root }}"; then
+          # Packed wasm engines (e.g. sql-wasm-binary.js) are one long base64 string that can
+          # contain "AKIA..." by chance. Only files with "wasm" in the name are skipped (Dan approved Dec 14).
+          if grep -rIlE --exclude="*wasm*" "$pattern" "${{ steps.root.outputs.root }}"; then
             echo "::error::Possible credential in the files above. Not committed."; exit 1
           fi
       - name: Wipe guard
