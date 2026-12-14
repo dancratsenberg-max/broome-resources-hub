@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Place · Broome Resources Hub</title><meta name="description" content="A place in Broome County, NY, from the Broome Resources Hub.">
+<title>Place · Tioga Resources Hub</title><meta name="description" content="A place in Tioga County, NY, from the Tioga Resources Hub.">
 <link rel="stylesheet" href="/assets/brh-royal-base.css">
 <style>
 .wk{max-width:1100px;margin:1rem auto;padding:0 1rem;color:#14233a;font:17px/1.6 system-ui,sans-serif}
@@ -26,7 +26,7 @@ body:has(#brh-quick-exit){padding-bottom:76px}
 <button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button><script>document.getElementById('brh-quick-exit').addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script>
 <script>
 (function(){
-var COUNTY='Broome';
+var COUNTY='Tioga';
 function esc(s){return String(s==null?'':s).trim().replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function slug(s){return String(s||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,'')}
 function tel(p){var m=String(p||'').match(/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/);return m?'+1'+m[1]+m[2]+m[3]:''}
@@ -35,7 +35,7 @@ function shard(id){var d=String(id).replace(/\D/g,'');return d?String(Math.floor
 var q=new URLSearchParams(location.search).get('id');
 var id=q||decodeURIComponent(location.pathname.replace(/\/+$/,'').split('/').pop()).replace(/\.html$/,'');
 var out=document.getElementById('wk-out');
-if(!id||id==='view'||id==='place'){out.innerHTML='<p>No place chosen. <a href="/place/">Browse place pages</a>.</p>';return}
+if(!id||id==='view'||id==='place'||id==='place-view'){out.innerHTML='<p>No place chosen. <a href="/place/">Browse place pages</a>.</p>';return}
 fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).then(function(D){
  var r=D[id];
  if(!r){out.innerHTML='<h1>Not found</h1><p>This place isn\'t in the Hub any more, or the link is wrong. <a href="/search.html">Search the Hub</a>.</p>';return}

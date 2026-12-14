@@ -35,7 +35,7 @@ function shard(id){var d=String(id).replace(/\D/g,'');return d?String(Math.floor
 var q=new URLSearchParams(location.search).get('id');
 var id=q||decodeURIComponent(location.pathname.replace(/\/+$/,'').split('/').pop()).replace(/\.html$/,'');
 var out=document.getElementById('wk-out');
-if(!id||id==='view'||id==='place'){out.innerHTML='<p>No place chosen. <a href="/place/">Browse place pages</a>.</p>';return}
+if(!id||id==='view'||id==='place'||id==='place-view'){out.innerHTML='<p>No place chosen. <a href="/place/">Browse place pages</a>.</p>';return}
 fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).then(function(D){
  var r=D[id];
  if(!r){out.innerHTML='<h1>Not found</h1><p>This place isn\'t in the Hub any more, or the link is wrong. <a href="/search.html">Search the Hub</a>.</p>';return}

@@ -14,7 +14,7 @@ Commands
       Rebuild the site parts that come from the master. Idempotent.
 
 Place pages: Cloudflare's free plan allows 20,000 files per site, so a page per listing
-(23,000+ in Broome alone) won't fit. Instead one renderer page (/place/view.html) draws any
+(23,000+ in Broome alone) won't fit. Instead one renderer page (/place-view.html) draws any
 listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> to it.
 """
 import csv, html, json, os, re, sys
@@ -141,11 +141,13 @@ def place_data(c, M):
     for k, v in shards.items():
         json.dump(v, open(f'{d}/{k}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     tpl = open('tools/place_view.html', encoding='utf-8').read().replace('__COUNTY__', NAMES[c])
-    open(f'{root}/view.html', 'w', encoding='utf-8').write(tpl)
+    open(f'sites/{c}/place-view.html', 'w', encoding='utf-8').write(tpl)
+    if os.path.exists(f'{root}/view.html'): os.remove(f'{root}/view.html')
     idx = open('tools/place_index.html', encoding='utf-8').read().replace('__COUNTY__', NAMES[c]).replace('__COUNT__', f'{len(M):,}')
     open(f'{root}/index.html', 'w', encoding='utf-8').write(idx)
     rp = f'sites/{c}/_redirects'; s = open(rp, encoding='utf-8').read() if os.path.exists(rp) else ''
-    rule = '/place/:id /place/view.html 200'
+    rule = '/place/:id /place-view 200'
+    s = s.replace('/place/:id /place/view.html 200\n', '')
     if rule not in s:
         s = s.rstrip('\n') + '\n' + rule + '\n'
         open(rp, 'w', encoding='utf-8').write(s)
