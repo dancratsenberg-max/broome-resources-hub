@@ -19,7 +19,7 @@ listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> 
 """
 import csv, html, json, os, re, sys
 
-FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by']
+FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note']
 NAMES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 
 def slug(s): return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', str(s).lower().replace('&', 'and'))).strip('-')
@@ -134,7 +134,7 @@ def place_data(c, M):
         by_sub.setdefault(home_shelf(r), []).append(r)
     shards = {}
     keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
-            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves']
+            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url']
     for r in M:
         x = {k: r.get(k) for k in keep if r.get(k)}
         near = [y for y in by_town.get(r.get('town') or '', []) if y['id'] != r['id']][:8] if r.get('town') else []

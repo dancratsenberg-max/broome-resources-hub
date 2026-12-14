@@ -39,7 +39,7 @@ if(!id||id==='view'||id==='place'||id==='place-view'){out.innerHTML='<p>No place
 fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).then(function(D){
  var r=D[id];
  if(!r){out.innerHTML='<h1>Not found</h1><p>This place isn\'t in the Hub any more, or the link is wrong. <a href="/search.html">Search the Hub</a>.</p>';return}
- var name=r.name||r.id, what=(r.what||r.description||'').trim(), who=(r.who||'').trim(), t=tel(r.phone), web=url(r.website), src=url(r.source);
+ var name=r.name||r.id, what=(r.overview||r.what||r.description||'').trim(), who=(r.who||'').trim(), t=tel(r.phone), web=url(r.website), src=url(r.source);
  document.title=name+' · '+COUNTY+' Resources Hub';
  var md=document.querySelector('meta[name=description]'); if(md) md.content=(what||name).slice(0,155);
  var lead;
@@ -62,8 +62,10 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  var refs='';
  if(src) refs+='<li><a href="'+esc(src)+'" rel="nofollow noopener">'+esc(src)+'</a> — where this listing\'s facts came from.</li>';
  if(web&&web!==src) refs+='<li><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web)+'</a> — the organization\'s own website.</li>';
+ if(r.checked_url) refs+='<li><a href="'+esc(r.checked_url)+'" rel="nofollow noopener">'+esc(r.checked_url)+'</a> — the organization\'s own site, read '+esc(r.date_checked||'')+' for this page.</li>';
  refs+='<li>Hub listing record '+esc(r.id)+' ('+COUNTY+' County). '+(r.date_checked?'Last checked '+esc(r.date_checked)+'.':'Date last checked is not recorded on this record yet.')+'</li>';
- var secs=[['overview','Overview',what?'<p>'+esc(what)+'</p>':'<p class="thin">No description yet.</p>'],['who','Who qualifies',who?'<p>'+esc(who)+'</p>':'<p>Not listed. Ask when you call.</p>'],['get-in','How to get in',how||'<p>Call first to check hours and what to bring.</p>'],['refs','References','<ol class="refs">'+refs+'</ol>']];
+ var svc=(r.services&&r.services.length)?'<ul>'+r.services.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'';
+ var secs=[['overview','Overview',what?'<p>'+esc(what)+'</p>':'<p class="thin">No description yet.</p>']].concat(svc?[['services','Services',svc]]:[]).concat([['who','Who qualifies',who?'<p>'+esc(who)+'</p>':'<p>Not listed. Ask when you call.</p>'],['get-in','How to get in',how||'<p>Call first to check hours and what to bring.</p>'],['refs','References','<ol class="refs">'+refs+'</ol>']]);
  var rail='<nav class="wk-rail" aria-label="Contents"><b>Contents</b><a href="#top">(Top)</a>'+secs.map(function(s){return '<a href="#'+s[0]+'">'+s[1]+'</a>'}).join('')+'</nav>';
  var body=secs.map(function(s){return '<details id="'+s[0]+'" open><summary>'+s[1]+'</summary>'+s[2]+'</details>'}).join('');
  function nl(a){return a.map(function(x){return '<li><a href="/place/'+esc(x[0])+'">'+esc(x[1]||x[0])+'</a></li>'}).join('')}
