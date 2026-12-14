@@ -1,0 +1,2 @@
+/* r55: child-safety panel entries, from this county's own listings (make_r55.py) */
+window.HUB_CHILD=[{"label": "Report abuse or neglect (New York State)", "name": "NYS Child Abuse/Neglect Hotline", "phone": "*1-800-342-3720", "tel": "+18003423720", "id": "TI-2871"}, {"label": "Tioga County Child Protective Services", "name": "Child Protective Services", "phone": "(607) 687-8300", "tel": "+16076878300", "id": "TI-2902"}, {"label": "Tioga County Child Advocacy Center", "name": "Tioga County Child Advocacy Center (CAC)", "phone": "", "tel": "", "id": "TI-2273"}];
