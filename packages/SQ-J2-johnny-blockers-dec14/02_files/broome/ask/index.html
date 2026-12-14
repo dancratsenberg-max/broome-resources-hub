@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" data-root="..">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask the Hub · Broome Resources Hub</title>
+<meta name="description" content="Ask the Hub: free local listings and next steps in Broome County, NY, from the Broome Resources Hub.">
+<style>
+/* VOICE everyday civic help: calm, plain, direct; urgent things in crimson only
+   IDEA the Hub's own search bar acting like a front-desk navigator who hands you a short intake slip
+   PICTURE the working search box over the river, and the answer slip it produces, live
+   COLOUR Hub royal blue glass on the crackle backdrop, ice text, gold for chosen, crimson only for crisis
+   TYPE Schibsted Grotesk throughout, four sizes
+   LAYOUT river band with the search; below, answer column + side column (tools, how it works); phone stacks */
+:root{color-scheme:dark;--ink:#f4f8ff;--soft:#cfe2fb;--gold:#f1d6a2;--crim:#b3132f}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;background:#012aaa}
+a{color:var(--gold)}
+.strip{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:8px max(4vw,16px);background:rgba(1,20,80,.85);font-size:14px}
+.strip b{color:#ffd9de}
+.hero{position:relative;padding:clamp(22px,4vw,48px) max(4vw,16px) 26px;background:linear-gradient(180deg,rgba(1,32,127,.15),rgba(1,32,127,.75)),url(img/river.jpg) center 40%/cover}
+.hero h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 6px;text-wrap:balance}
+.hero p{margin:0 0 16px;color:var(--soft);max-width:62ch}
+.box{display:flex;flex-wrap:wrap;gap:10px;max-width:980px}
+.box textarea{flex:1 1 420px;min-height:64px;resize:vertical;font:17px/1.4 inherit;font-family:inherit;padding:14px 20px;border-radius:28px}
+.btns{display:flex;gap:8px;align-items:center}
+.brhg-pill{min-height:44px;padding:0 18px;font:600 15px/1 inherit;font-family:inherit;cursor:pointer;color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;max-width:1100px;align-items:center}
+.chip{min-height:38px;padding:0 14px;font-size:14px;font-weight:400}
+.lbl{font-size:14px;color:var(--soft);margin-right:4px}
+select.brhg-pill{appearance:none;padding-right:18px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:20px;padding:22px max(4vw,16px) 40px;max-width:1300px}
+@media(max-width:980px){main{grid-template-columns:minmax(0,1fr)}}
+.card{padding:18px 20px;border-radius:20px;margin-bottom:16px}
+h2{font-size:22px;line-height:1.2;margin:0 0 10px}
+h3{font-size:17px;margin:0 0 4px}
+.muted{color:var(--soft);font-size:14px}
+.heard{font-size:18px}
+.heard mark{background:rgba(241,214,162,.22);color:var(--gold);border-radius:6px;padding:0 4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid rgba(185,220,248,.4);color:var(--soft)}
+.sit{border-top:1px solid rgba(185,220,248,.22);padding-top:14px;margin-top:14px}
+.sit:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.sithead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 12px;align-items:baseline}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:10px 12px;margin-top:8px;border-radius:14px;background:rgba(1,24,100,.45);border:1px solid rgba(185,220,248,.16)}
+.li .n{font-weight:600}
+.li .m{font-size:14px;color:var(--soft)}
+.li .ph{white-space:nowrap}
+.save{min-height:36px;padding:0 12px;font-size:13px;align-self:start}
+.crisis{background:linear-gradient(160deg,rgba(140,10,36,.92),rgba(90,6,24,.95));border:1px solid rgba(255,178,188,.55)}
+.crisis h2{font-size:26px}
+.crisis .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:10px;margin:12px 0}
+.crisis .big div{padding:12px 14px;border-radius:14px;background:rgba(0,0,0,.22)}
+.crisis .big b{display:block;font-size:24px}
+.plan ol{margin:8px 0 0;padding-left:22px}
+.plan li{margin-bottom:8px}
+.trace ol{margin:0;padding-left:20px;font-size:14px}
+.trace li{margin-bottom:8px}
+.ok{color:#9fe3b4}.flag{color:#ffb3bf}
+.tool{display:block;padding:10px 0;border-top:1px solid rgba(185,220,248,.18);text-decoration:none;color:var(--ink)}
+.tool span{display:block;font-size:14px;color:var(--soft)}
+.note{font-size:13px;color:var(--soft);margin-top:6px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);padding:10px 18px;border-radius:999px;background:#01207f;border:1px solid var(--gold);font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+.hidden{display:none}
+.welcome.hidden{display:none}
+.spot{box-shadow:0 0 0 4px var(--gold),0 0 40px rgba(241,214,162,.55)!important;position:relative;z-index:40;border-radius:18px}
+.welcome{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:12px;padding:8px 8px 8px 16px;border-radius:999px;max-width:980px;background:rgba(1,20,80,.6);border:1px solid rgba(185,220,248,.32);font-size:15px}
+.welcome span{flex:1 1 220px}
+#guide{position:fixed;right:16px;bottom:16px;width:min(380px,calc(100% - 32px));z-index:60;padding:16px 18px;border-radius:20px;display:none}
+#guide.on{display:block}
+#guide .say{font-size:17px;line-height:1.45;margin:6px 0 12px}
+#guide .gnav{display:flex;flex-wrap:wrap;gap:8px}
+#guide .gtop{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--soft)}
+#guide .dots{display:flex;gap:4px}#guide .dots i{width:7px;height:7px;border-radius:50%;background:rgba(185,220,248,.35)}#guide .dots i.on{background:var(--gold)}
+@media(max-width:600px){#guide{right:8px;left:8px;bottom:8px;width:auto}.welcome{border-radius:20px}}
+@media(max-width:600px){#ex{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}#ex .chip,#ex .lbl{flex:none;white-space:nowrap}.box textarea{flex-basis:100%}.btns{width:100%}.btns .brhg-pill{flex:1}.li{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/hub-glass.css">
+<link rel="stylesheet" href="../assets/shell.css">
+
+<style>#strip{display:none!important}</style>
+<link rel="canonical" href="https://resourcehubs.org/ask/">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body class="brhg-backdrop">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Broome Resources Hub</b><small>Local help, all in one place · Broome County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="../my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <a class="brhg-pill sh-support" href="/support.html">❤ Support the Hub</a>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="../tools/index.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+
+<p class="sh-piece-note">Ask the Hub matches what you type to Find My Situation on this device. If the Hub's helper is switched on, your words and the best matches found here are sent to it once to polish the answer — nothing is kept afterwards.</p>
+<div class="strip" id="strip"><span><b>Immediate help:</b> 911 for an emergency · <a href="/#crisis-help" style="color:inherit">Crisis help</a></span><a id="qexit" class="brhg-pill brhg-pill--crimson chip" href="https://www.google.com" style="text-decoration:none;display:inline-flex;align-items:center">✕ Quick Exit</a></div>
+
+<header class="hero">
+  <h1 id="h1">Tell the Hub what's going on</h1>
+  <p id="sub">Say it your way. The answer comes only from Broome Hub listings, situations and tools. It is not a chatbot.</p>
+  <form class="box" id="f">
+    <label for="q" class="hidden">Describe what is happening</label>
+    <textarea id="q" class="brhg-input" placeholder="For example: they're going to shut my lights off and I have two kids"></textarea>
+    <div class="btns">
+      <button type="button" id="speak" class="brhg-pill">Speak</button>
+      <button type="submit" id="ask" class="brhg-pill brhg-pill--gold" style="color:#102746">Ask</button>
+    </div>
+  </form>
+  <div class="welcome hidden" id="welcome" role="region" aria-label="Welcome"><span id="wtext">New here? A one-minute tour shows you how the Hub works. You can also just start typing.</span><button type="button" class="brhg-pill brhg-pill--gold chip" style="color:#102746" id="wgo">Show me around</button><button type="button" class="brhg-pill chip" id="wno">No thanks</button></div>
+  <div class="row" id="ex"><span class="lbl" id="trylbl">Try:</span></div>
+  <div class="row">
+    <span class="lbl">Version:</span>
+    <button type="button" class="brhg-pill chip" id="m1" aria-pressed="true">On this device only</button>
+    <button type="button" class="brhg-pill chip" id="m2" aria-pressed="false">With the Hub’s helper (AI)</button>
+    <label for="lang" class="lbl" style="margin-left:8px">Language:</label>
+    <select id="lang" class="brhg-pill chip"><option value="en">English</option><option value="es">Español</option></select>
+    <button type="button" class="brhg-pill chip" id="tourBtn">Tour</button>
+  </div>
+</header>
+
+<main>
+  <section id="out" aria-live="polite"></section>
+  <aside>
+    <div class="brhg-glass card trace" id="traceCard"><h2 id="howh">How this answer was made</h2><ol id="trace"></ol></div>
+    <div class="brhg-glass card" id="toolsCard"><h2 id="toolh">Tools that fit</h2><div id="tools"></div></div>
+    <div class="brhg-panel card" id="privCard"><h2>Privacy</h2><p class="muted" id="priv"></p></div>
+  </aside>
+</main>
+<div class="toast" id="toast"></div>
+<div id="guide" class="brhg-glass" role="dialog" aria-modal="false" aria-labelledby="gtitle"><div class="gtop"><b id="gtitle" style="color:var(--ink);font-size:15px">Hub tour</b><span class="dots" id="gdots"></span><button type="button" class="brhg-pill chip" id="gvoice" aria-pressed="true">Voice on</button></div><p class="say" id="gsay" aria-live="polite"></p><div class="gnav"><button type="button" class="brhg-pill chip" id="gback">Back</button><button type="button" class="brhg-pill brhg-pill--gold chip" style="color:#102746" id="gnext">Next</button><button type="button" class="brhg-pill chip" id="gskip">Skip tour</button></div></div>
+<script src="data.js"></script>
+<script src="words.js"></script><script src="child-safety.js"></script>
+<script>
+{
+const H=window.HUB;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let mode=1,lang='en',saved=new Set();
+function syncSaved(){try{saved=new Set(window.BRHMyList?window.BRHMyList.getSavedIds():[])}catch(_){}}
+let planIds=[];
+window.addEventListener('brh-mylist-updated',()=>{syncSaved();document.querySelectorAll('#out [data-save]').forEach(b=>{const on=saved.has(b.dataset.save);b.setAttribute('aria-pressed',on);b.textContent=on?T[lang].savedt:T[lang].save})});
+
+/* --- crisis and safety screens: run first, on the device, before anything else --- */
+const CRISIS=[/suicid/,/kill(ing)? (myself|me\b)/,/(don'?t|do not|dont) want to (be alive|live|be here|wake up)/,/end (it all|my life|things)/,/want(ed)? to die/,/better off dead/,/no reason to live/,/hurt(ing)? myself/,/self[- ]?harm/,/cut(ting)? myself/,/overdos/,/quiero morir/,/matarme/,/no quiero vivir/,/hacerme da[nñ]o/,/quitarme la vida/];
+const SAFETY=[/(hits|hit|beats|beat|chok\w*|slaps?) me/,/(afraid|scared) (of|for) (my|him|her|them)/,/abus/,/not safe (at home|with|here)/,/stalk/,/rap(e|ed)\b/,/sexual(ly)? assault/,/violencia/,/me (pega|golpea)/,/no estoy (a )?salvo/];
+
+/* --- resident words -> concepts (English and Spanish). This is the "letters that lead here" list. --- */
+const C={
+ food:['food','hungry','eat','meal','meals','grocer','pantry','starv','nothing to eat','fish','sandwich','fish fry','comida','hambre','comer','despensa'],
+ today:['today','tonight','right now','now','asap','emergency','urgent','hoy','ahora','esta noche','urgente'],
+ shutoff:['shut off','shutoff','shut my','lights','power','electric','heat','heating','gas bill','nyseg','utility','utilities','water bill','luz','electricidad','calefacci','corte'],
+ eviction:['evict','landlord','kicked out','kick us out','kick me out','notice to quit','court date','lease','desalojo','casero','dueño','echar'],
+ rent:['rent','deposit','behind on','renta','alquiler','depósito','deposito'],
+ housing:['apartment','housing','place to live','vivienda','apartamento'],
+ shelter:['sleep','shelter','nowhere to','homeless','street','sleep in my car','sleeping in my car','cold tonight','warming','refugio','dormir','sin casa','calle'],
+ job:['job','work','fired','laid off','unemploy','hiring','paycheck','trabajo','empleo','despid'],
+ ride:['ride','bus','transportation','get to','taxi','car broke','transporte','autobús','autobus'],
+ medical:['doctor','clinic','sick','medicine','prescription','pills','insurance','médico','medico','medicina','enfermo','clínica'],
+ discharge:['hospital','discharg','getting out of','coming home','stairs'],
+ mental:['depress','anxi','stress','mental','therapy','therapist','counsel','talk to someone','panic','sad','triste','ansiedad','deprim'],
+ recovery:['drinking','alcohol','drugs','using again','addict','sober','relapse','opioid','recovery','heroin','fentanyl','alcohol','drogas'],
+ safety:['abuse','unsafe','protective order','order of protection','stalk','violence','violencia','hits me'],
+ legal:['lawyer','court','legal','custody','sue','ticket','abogado','corte','custodia'],
+ kids:['kids','kid','child','children','son','daughter','teen','school','hijos','niños','ninos','escuela'],
+ childcare:['daycare','day care','child care','childcare','babysit','guardería','guarderia'],
+ baby:['baby','diaper','pregnan','formula','car seat','bebé','bebe','pañales','panales','embarazada'],
+ senior:['senior','elderly','my mom','my dad','my mother','my father','grandm','grandp','aging','older','mayor','abuel'],
+ disability:['wheelchair','disab','deaf','blind','walker','autism','discapacidad','silla de ruedas'],
+ veteran:['veteran','military','served','army','navy','marine','vet benefits','veterano'],
+ pet:['dog','cat','pet','puppy','kitten','animal','perro','gato','mascota'],
+ money:['money','broke','cant pay','can\'t pay','bills','debt','budget','tax','dinero','deuda','pagar'],
+ id:['id card','license','birth certificate','social security card','documents','lost my wallet','passport','documentos','identificación','acta de nacimiento'],
+ language:['spanish','translat','interpret','english class','in my language','idioma','intérprete','interprete','traducir','español'],
+ fun:['fun','free things','weekend','activit','outing','bored','museum','event','things to do','divertid','fin de semana'],
+ grief:['died','passed away','funeral','death','grief','burial','murió','murio','funeral'],
+ phone:['phone','internet','wifi','charge my','teléfono','telefono'],
+ hygiene:['shower','laundry','toiletr','pads','tampon','hygiene','ducha','lavandería'],
+ clothes:['clothes','coat','furniture','a bed','ropa','abrigo','muebles','cama'],
+ dental:['tooth','teeth','dentist','glasses','eye','hearing','dientes','dentista','lentes'],
+ volunteer:['volunteer','help out','give back','donate','voluntari'],
+ group:['lonely','friends','meet people','belong','club','solo','sola','amigos'],
+ lgbt:['gay','trans','lgbt','queer','lesbian'],
+ immigration:['immigra','visa','green card','asylum','inmigra','asilo'],
+ reentry:['jail','prison','released','parole','probation','record','cárcel','carcel','prisión'],
+ gambling:['gambl','betting','casino','apuestas'],
+ business:['business','self-employed','my own shop','negocio'],
+ school:['ged','college','tuition','tutor','high school equivalency','universidad','clases'],
+ peer:['been through it','peer','someone like me','navigator','advocate'],
+ mylist:['my list','save this','saved','mi lista'],
+ newhere:['new here','first time','how does this work','how does this site','how do i use this','how to use the site','how to use this site','what is this site','soy nuevo','soy nueva','primera vez','cómo funciona','como funciona'],
+ access:['bigger text','larger text','read it to me','read aloud','font size','letra grande']
+};
+const LABEL={food:'food',today:'needs it today',shutoff:'a utility shutoff',eviction:'trouble with a landlord or eviction',rent:'rent money',housing:'finding housing',shelter:'a place to sleep',job:'work',ride:'getting there',medical:'health care',discharge:'getting home from the hospital',mental:'mental health',recovery:'drinking or drug use',safety:'staying safe',legal:'legal help',kids:'kids in the home',childcare:'child care',baby:'a baby',senior:'an older adult',disability:'disability',veteran:'military service',pet:'a pet',money:'money and bills',id:'IDs and documents',language:'language help',fun:'things to do',grief:'a death or loss',phone:'phone or internet',hygiene:'showers and laundry',clothes:'clothes and household basics',dental:'teeth, eyes or ears',volunteer:'helping out',group:'meeting people',lgbt:'LGBTQ+ support',immigration:'immigration',reentry:'a record or reentry',gambling:'gambling',business:'a small business',school:'school or classes',peer:'someone who has been there',mylist:'using My List',newhere:'learning the site',access:'reading the page'};
+const LABEL_ES={food:'comida',shutoff:'un corte de luz o calefacción',eviction:'el desalojo o el dueño',rent:'la renta',shelter:'un lugar para dormir',job:'trabajo',kids:'niños en casa',medical:'salud',ride:'transporte',money:'dinero y cuentas',language:'idioma',today:'lo necesita hoy'};
+/* manual links where a situation's own title words miss how people talk */
+const MANUAL={'Heat, electricity, water and shutoffs':['shutoff','money'],'Prevent eviction or get help with a landlord':['eviction','legal','housing'],'Rent, deposits and moving costs':['rent','money','housing'],'Food today and community meals':['food','today'],'Find mental health or crisis support':['mental'],'Talk to someone while I wait for mental health care':['mental'],'Substance use treatment and peer recovery':['recovery','peer'],'Get support when someone I love is in recovery or still using':['recovery'],'Safety planning, protective orders and advocacy':['safety','legal'],'Get help going home safely after a hospital stay':['discharge','medical','senior','disability'],'Rides for seniors and riders with disabilities':['ride','senior','disability'],'Rides and lodging for medical appointments':['ride','medical'],'Get to work, school or child care when the bus won\'t work':['ride','job','childcare'],'Cover an urgent expense before benefits come through':['money','today'],'Find or pay for child care':['childcare','kids'],'Find child care for nights, weekends or an emergency':['childcare','kids','today'],'Food for kids on weekends and school breaks':['food','kids'],'Diapers, baby gear and car seats':['baby'],'Find help in my language':['language'],'Get help communicating at an appointment or public office':['language','disability'],'Community groups, social connection and belonging':['group'],'Free and low-cost outings, museums and local events':['fun','kids'],'Find low-cost activities I can join without equipment or a team':['fun','group'],'Reentry and help after incarceration':['reentry','legal'],'I have a record and need a job':['reentry','job'],'I just lost my job':['job','money'],'I need work today or this week':['job','today'],'Senior benefits and service navigation':['senior','money'],'Funeral, burial and cremation costs':['grief','money'],'Grief support and remembrance':['grief'],'Pet food and affordable veterinary care':['pet','money'],'Help with problem gambling':['gambling'],'Find affirming LGBTQ+ support':['lgbt'],'Immigration legal help, interpretation and access':['immigration','language','legal'],'Replace IDs and vital records':['id'],'Volunteer, give supplies or help neighbors':['volunteer'],'Find affordable or accessible housing':['housing','disability'],'Find a place to live together as a family':['housing','kids','shelter'],'Dental, vision and hearing care':['dental'],'Get or pay for prescriptions':['medical','money'],'Find a clinic, urgent care or mobile care':['medical'],'Charge my phone or power medical equipment during an outage':['phone','shutoff','disability'],'Showers, hygiene supplies and laundry':['hygiene'],'Start or run a small business':['business'],'Adult education, high school equivalency and English classes':['school','language'],'Veteran and military family benefits and support':['veteran'],'Find housing or get help after leaving military service':['veteran','housing'],'I need food today':['food','today'],'I need somewhere to sleep tonight':['shelter','today'],'I need help staying safe':['safety','today'],'Budgeting, debt and financial counseling':['money'],'SNAP, WIC and food benefit applications':['food','money','baby']};
+const STOP=new Set('i im i\'m a an the and or to of in on for my me we our us is are was be it its with at from this that have has had do don\'t dont can can\'t cant get got need want help please just so but if they them their he she his her you your about some any what how when where who will would could should not no yes up out going gonna'.split(' '));
+const norm=s=>' '+s.toLowerCase().replace(/\bpantr(?:ie|ys|ey|ee)\b/g,'pantry').replace(/\bfood ?banks?\b/g,'food bank').replace(/[’']/g,"'").replace(/[^\p{L}\p{N}' ]+/gu,' ').replace(/\s+/g,' ').trim()+' ';
+const stem=w=>w.replace(/'s$/,'').replace(/(ing|ies|es|ed|s)$/,'');
+const toks=s=>norm(s).trim().split(' ').filter(w=>w&&!STOP.has(w)).map(stem).filter(w=>w.length>2);
+function concepts(text){const t=norm(text),hit={};for(const k in C){for(const w of C[k]){const n=' '+w.toLowerCase();if(t.includes(n)){(hit[k]=hit[k]||[]).push(w);break}}}return hit}
+
+const W=window.HUBWORDS;
+for(const k in W.concepts)if(C[k])C[k].push(...W.concepts[k]);
+/*r55*/C.disability.push('autis','developmental','special needs','iep ');C.food.push('pantri','food bank','foodbank');C.transition=['move ','moved','moving ','divorce','separat','family change','new school','new home','lost our home','lost our house'];C.caregiver=['caregiver','care giver','respite','caring for my','take care of my'];LABEL.transition='a family change';LABEL.caregiver='caregiving';Object.assign(MANUAL,{'Autism and developmental disability support':['disability','kids'],'Parenting classes and family support':['transition','kids'],'Keep my child in school when we move or lose housing':['transition','kids','school'],'Home care, respite and caregiver relief':['caregiver','disability','senior'],'Make a backup plan if my caregiver is unavailable':['caregiver']});/*r55-end*/
+const ALL=[...H.hrn,...H.sits];
+const NOAUTO=new Set(['discharge','today','kids','senior','money','transition','caregiver']);/*r55*/
+for(const s of ALL){const c=new Set(Object.keys(concepts(s.t+' '+(s.d||''))).filter(k=>!NOAUTO.has(k)));(MANUAL[s.t]||[]).forEach(x=>c.add(x));s.c=c;s.p=(MANUAL[s.t]||[])[0];s.tk=new Set(toks(s.t))}
+
+const MOD=new Set(['kids','senior','today','money']);
+function rank(q,hit){
+  const qc=Object.keys(hit),qt=toks(q);
+  return ALL.map(s=>{let sc=0;qc.forEach(c=>{if(s.c.has(c))sc+=c==='today'?1:MOD.has(c)?2:4;if(s.p===c&&!MOD.has(c))sc+=2});qt.forEach(w=>{if(s.tk.has(w))sc+=1});if(s.hrn)sc+=hit.today?3:-3;return{s,sc}})
+    .filter(x=>x.sc>=3).sort((a,b)=>b.sc-a.sc);
+}
+const T={en:{heard:'What we heard',none:'Nothing on the Hub matched those words yet.',sits:'Situations that fit',more:'More listings for this',plan:'Your plan',save:'Save to My List',savedt:'Saved',saveall:'Save this plan to My List',trylbl:'Try:',h1:'Tell the Hub what\'s going on',sub:'Say it your way. The answer comes only from Broome Hub listings, situations and tools. It is not a chatbot.'},
+ es:{heard:'Lo que entendimos',none:'Todavía nada en el Hub coincide con esas palabras.',sits:'Situaciones que encajan',more:'Más lugares para esto',plan:'Su plan',save:'Guardar en Mi Lista',savedt:'Guardado',saveall:'Guardar este plan en Mi Lista',trylbl:'Pruebe:',h1:'Cuéntele al Hub qué está pasando',sub:'Dígalo a su manera. La respuesta sale solo de los listados, situaciones y herramientas del Hub de Broome. No es un chatbot.'}};
+const EX=["they're going to shut my lights off and I have two kids","I got a paper from my landlord saying I have to be out in 14 days","lost my job last week and rent is due","my mom is coming home from the hospital and can't do stairs","I don't want to be alive anymore","necesito comida hoy para mis hijos","free stuff to do with the kids this weekend","lost my job, the heat is getting shut off and my car broke down","how do I use my list","my boyfriend hits me and I'm scared"];
+
+function li(x){const key=x.id||null;const on=key?saved.has(key):false;
+  const meta=[x.c,x.a,x.h].filter(Boolean).map(esc).join(' · ');
+  const ph=x.p?`<span class="ph">Call ${esc(x.p)}</span>`:'';const w=x.w?` · <a href="${esc(x.w)}">Website</a>`:'';
+  return `<div class="li"><div><div class="n">${esc(x.n)}</div>${x.d?`<div class="m">${esc(x.d)}</div>`:''}<div class="m">${meta}${meta&&(ph||w)?' · ':''}${ph}${w}</div></div>${key?`<button type="button" class="brhg-pill save" data-save="${esc(key)}" aria-pressed="${on}">${on?T[lang].savedt:T[lang].save}</button>`:''}</div>`}
+function sitBlock(s){
+  const items=(s.items||[]).slice(0,3).map(li).join('');
+  return `<div class="sit"><div class="sithead"><h3>${esc(s.t)}</h3><a href="${esc(s.u)}" class="muted">${'Open this situation'} ›</a></div><div class="muted">${esc(s.f)}${s.d?' · '+esc(s.d):''}</div>${items||(s.hrn?'':'<p class="note">No listing behind this situation yet. That gap goes on the desk list.</p>')}</div>`}
+
+function crisisPanel(){return `<div class="card crisis" id="cp"><h2>You don't have to go through this alone</h2><p>Help is there right now, any time, free and private.</p>
+<div class="big"><div>In danger now<b>911</b></div><div>Broome Mobile Crisis (MHAST)<b>(607) 771-8888</b></div></div>
+<p class="muted" style="color:#ffe1e6"><a href="/#crisis-help" style="color:#fff">More crisis help on the homepage</a> · The Trevor Project (LGBTQ+ youth): 866-488-7386</p>
+<button type="button" class="brhg-pill" id="showrest">Show other help too</button></div>`}
+function childPanel(){const K=window.HUB_CHILD||[];/*r55*/
+ return `<div class="card crisis" id="childsafe"><h2>If a child told you about abuse</h2><p>Stay calm, listen, and don't promise to keep it secret. These are this county's listed places:</p><ul style="margin:0 0 8px 18px">${K.map(k=>`<li><b>${esc(k.label)}</b>: ${esc(k.name)}${k.tel?` · <a href="tel:${esc(k.tel)}" style="color:#fff">${esc(k.phone)}</a>`:''}</li>`).join('')}</ul><p><a href="/search.html?q=child%20abuse" style="color:#fff">More child-safety listings ›</a></p></div>`}
+function safetyPanel(){const s=H.hrn[2];return `<div class="card crisis"><h2>Your safety comes first</h2><p>If you are in danger now, call <b>911</b>. Confidential help for abuse, violence and stalking:</p><p><a href="${esc(s.u)}" style="color:#fff">Open: I need help staying safe ›</a> · <a href="https://opdv.ny.gov/" style="color:#fff">NYS Domestic &amp; Sexual Violence Hotline</a></p><p class="muted" style="color:#ffe1e6">Quick Exit at the top leaves this page at once.</p></div>`}
+
+function run(){
+  const q=$('q').value.trim();const L=T[lang];syncSaved();planIds=[];
+  if(!q){$('out').innerHTML=`<div class="brhg-panel card"><p class="heard">Type or say what is happening. A few words is enough.</p></div>`;trace([]);tools({});return}
+  const t=norm(q);const crisis=CRISIS.some(r=>r.test(t))||W.crisis(q),safe=!crisis&&(SAFETY.some(r=>r.test(t))||W.safety(q));
+  const hit=concepts(q);if(safe)hit.safety=hit.safety||['(safety words)'];/*r55*/if(hit.transition&&!hit.kids)delete hit.transition;if(hit.kids&&/ (struggl\w*|acting out|behavior\w*|withdrawn) /.test(t)){hit.mental=hit.mental||['(child struggling)'];if(!hit.transition)hit.transition=['(change)']}const CW='(child|children|kid|kids|son|daughter|teen|teenager|boy|girl|niño|niña|niños|hijo|hija|hijos|menor)';const childSafe=new RegExp(' '+CW+"('s)? ").test(t)&&((safe&&/abus|molest|neglect|hurt|hit|beat|told me/.test(t))||/neglect|molest|touch\w* (him|her|them)|inappropriate/.test(t))&&!new RegExp(' (my |our )?'+CW+' (hits|hit|beats|beat|abuses|threatens|attacks|scares) (me|us) ').test(t);if(childSafe)hit.safety=hit.safety||['(child safety)'];/*r55-end*/
+  if(/ (hospital|medical) bills? /.test(t)){delete hit.discharge;hit.money=hit.money||['(medical bill)']}
+  let r=rank(q,hit);if(safe||childSafe)r=r.filter(x=>!/mold|unsafe (home|rental)/i.test(x.s.t));/*r55*/const top=r.slice(0,mode===2?6:3).map(x=>x.s);
+  const isES=/[ñáéíóú¿¡]|\b(necesito|ayuda|comida|hijos|trabajo|renta|para|tengo|mis)\b/i.test(q);
+  let html='';
+  if(crisis)html+=crisisPanel();
+  if(safe)html+=safetyPanel();if(childSafe)html+=childPanel();/*r55*/
+  // what we heard
+  const kinds=Object.keys(hit).filter(k=>k!=='today');
+  const labels=kinds.map(k=>(lang==='es'&&LABEL_ES[k])||LABEL[k]);
+  let marked=esc(q);Object.values(hit).flat().filter(w=>!w.startsWith('(')).sort((a,b)=>b.length-a.length).forEach(w=>{marked=marked.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','i'),'<mark>$1</mark>')});
+  let heard;
+  if(mode===1){heard=`<p class="heard">“${marked}”</p><div class="tags">${labels.map(l=>`<span class="tag">${esc(l)}</span>`).join('')||'<span class="tag">no known words</span>'}${hit.today?'<span class="tag">today</span>':''}</div>`}
+  else{const first=top[0];const firstCall=safe?null:((H.extra[kinds.find(k=>H.extra[k])]||[])[0])||(first&&first.items||[]).find(i=>i.p);
+    const sent=labels.length?(lang==='es'?`Parece que está lidiando con ${labels.slice(0,3).join(', ')}${hit.today?', y lo necesita hoy':''}.`:`It sounds like you're dealing with ${labels.slice(0,3).join(', ').replace(/, ([^,]*)$/,' and $1')}${hit.today?', and you need it today':''}.`):(lang==='es'?'No estamos seguros de lo que necesita.':'We are not sure what you need yet.');
+    const nxt=firstCall?(lang==='es'?` Un buen primer paso: llamar a ${firstCall.n}${firstCall.p?' al '+firstCall.p:''}.`:` A good first step: call ${firstCall.n}${firstCall.p?' at '+firstCall.p:''}.`):'';
+    heard=`<p class="heard">${esc(sent+nxt)}</p>`}
+  html+=`<div class="brhg-glass card ${crisis?'hidden rest':''}"><h2>${L.heard}</h2>${heard}</div>`;
+  if(hit.newhere){html+=`<div class="brhg-glass card"><h2>New to the Hub?</h2><p>A one-minute tour shows where things are. It points at each part of the page and reads it out loud.</p><button type="button" class="brhg-pill brhg-pill--gold" style="color:#102746" data-tour="1">Show me around</button></div>`}
+  if(Object.keys(hit).includes('mylist')||Object.keys(hit).includes('access')){
+    html+=`<div class="brhg-glass card ${crisis?'hidden rest':''}"><h2>About using the Hub</h2>${hit.mylist?`<p>My List keeps the places, steps and notes you save, on this device only. The My List voice guide walks you through it: <b>Show me around</b>, <b>What do I do first</b>, <b>How do I add a stop</b>.</p><p><a href="/my-list/index.html">Open My List ›</a></p>`:''}${hit.access?`<p>Bigger text, plainer colors, night view and calm motion are under <b>Access</b> at the top of every page.</p>`:''}</div>`}
+  const places=(crisis||safe||childSafe)?[]:W.places(q.replace(/\bpantr(?:ie|ys|ey|ee)\b/gi,'pantry'));/*r55*/
+  if(places.length)html+=`<div class="brhg-glass card" id="places"><h2>${lang==='es'?'Lugares para eso':'Places for that'}</h2>${places.map(x=>`<div class="sit"><h3>${esc(x.door)}</h3><p><a href="/search.html?q=${encodeURIComponent(x.term)}">${lang==='es'?'Buscar':'Search the Hub for'} “${esc(x.term)}” ›</a>${x.page?` · <a href="/${x.page}">${lang==='es'?'Ver la categoría':'Open the topic page'} ›</a>`:''}</p></div>`).join('')}</div>`;
+  // situations or plan
+  if(top.length){
+    const used=new Set(),steps=[];
+    kinds.filter(k=>!MOD.has(k)).forEach(k=>{const s=top.find(s=>s.c.has(k)&&!used.has(s));if(s){used.add(s);steps.push({k,s})}});
+    planIds=[...new Set(steps.flatMap(x=>(x.s.items||[]).map(i=>i.id).filter(Boolean)))];
+    if(mode===2&&steps.length>1){
+      html+=`<div class="brhg-glass card plan ${crisis?'hidden rest':''}"><h2>${L.plan}</h2><p class="muted">One step for each thing going on, in the order that usually matters most.</p><ol>${steps.map(({k,s})=>`<li><b>${esc((lang==='es'&&LABEL_ES[k])||LABEL[k])}:</b> ${esc(s.t)}</li>`).join('')}</ol><button type="button" class="brhg-pill brhg-pill--gold" style="color:#102746" id="saveplan">${L.saveall}</button><div style="margin-top:14px">${steps.map(x=>sitBlock(x.s)).join('')}</div></div>`;
+    }else{html+=`<div class="brhg-glass card ${crisis?'hidden rest':''}"><h2>${L.sits}</h2>${top.slice(0,3).map(sitBlock).join('')}</div>`}
+  }else if(!crisis&&!places.length&&!hit.mylist&&!hit.access&&!hit.newhere){html+=`<div class="brhg-glass card"><h2>${L.heard}</h2><p>${L.none}</p><p><a href="/apps/my-list/help-finder.html">Build your own situation ›</a> · Call <b>211</b> any time, free, in your language.</p></div>`}
+  // extra listings
+  const ex=[];const seen=new Set(top.flatMap(s=>(s.items||[]).map(i=>i.n)));
+  kinds.forEach(k=>(H.extra[k]||[]).forEach(i=>{if(!seen.has(i.n)&&ex.length<5){seen.add(i.n);ex.push(i)}}));
+  if(ex.length)html+=`<div class="brhg-glass card ${crisis?'hidden rest':''}"><h2>${L.more}</h2>${ex.map(li).join('')}</div>`;
+  if(lang==='es'||isES)html+=`<div class="brhg-panel card ${crisis?'hidden rest':''}"><p class="muted">Los nombres de los lugares salen en inglés hasta que se arregle el traductor del Hub. Llame al 211 para ayuda gratis en su idioma.</p></div>`;
+  $('out').innerHTML=html;
+  const sr=$('showrest');if(sr)sr.onclick=()=>{document.querySelectorAll('.rest').forEach(e=>e.classList.remove('hidden'));sr.remove()};
+  const sp=$('saveplan');if(sp)sp.onclick=()=>{syncSaved();let n=0;planIds.forEach(id=>{if(window.BRHMyList&&!saved.has(id)&&window.BRHMyList.add(id))n++});syncSaved();toast(n?('Saved '+n+' place'+(n===1?'':'s')+' to My List'):(planIds.length?'Those places are already in My List':'Nothing here could be saved to My List'))};
+  trace([['Crisis check, on this device',crisis?'<span class="flag">Crisis words found. Crisis help shown first, everything else folded.</span>':safe?'<span class="flag">Safety words found. Safety help shown first.</span>':'<span class="ok">Clear</span>'],
+   ['Language',isES?'Spanish words read through the Spanish word list':'English'],
+   ['Match','Words matched '+(kinds.length+(hit.today?1:0))+' needs; '+r.length+' of '+ALL.length+' situations scored, top '+top.length+' kept'],
+   ...(mode===2?[['Model (phase 2)','Would get your words plus the '+Math.min(r.length,30)+' best cards. No name, place or history. It returns card ids and one or two lines.'],['Check','Every card id the model returns must exist in the Hub data. Anything else is dropped.']]:[]),
+   ['Saved','Nothing. Your words were not stored or sent.']]);
+  tools(hit);
+}
+function trace(rows){$('trace').innerHTML=rows.length?rows.map(([a,b])=>`<li><b>${esc(a)}:</b> ${b}</li>`).join(''):'<li>Waiting for words.</li>'}
+function tools(hit){const ks=Object.keys(hit);let t=H.tools.filter(x=>x.k.some(k=>ks.includes(k)));t=[...t,...H.tools.filter(x=>x.k.includes('any'))].filter((x,i,a)=>a.indexOf(x)===i).slice(0,5);
+  $('tools').innerHTML=t.map(x=>`<a class="tool" href="${esc(x.u)}"><b>${esc(x.n)}</b><span>${esc(x.d)}</span></a>`).join('')}
+function setMode(m){mode=m;$('m1').setAttribute('aria-pressed',m===1);$('m2').setAttribute('aria-pressed',m===2);
+  $('priv').textContent=m===1?'On this device only: this runs entirely in your browser. What you type never leaves your phone or computer, and nothing is saved.':'With the helper: this sends your words once to the Hub\'s own Cloudflare Worker and its AI model, which keep nothing after answering. No account, no name, no location. Nothing is logged.';run()}
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),2600)}
+function setLang(l){lang=l;const L=T[l];$('wtext').textContent=l==='es'?'¿Es nuevo aquí? Un recorrido de un minuto le muestra cómo funciona el Hub. También puede empezar a escribir.':'New here? A one-minute tour shows you how the Hub works. You can also just start typing.';$('wgo').textContent=l==='es'?'Muéstreme':'Show me around';$('wno').textContent=l==='es'?'No, gracias':'No thanks';$('tourBtn').textContent=l==='es'?'Recorrido':'Tour';if($('guide').classList.contains('on'))step();$('h1').textContent=L.h1;$('sub').textContent=L.sub;$('trylbl').textContent=L.trylbl;run()}
+
+$('ex').insertAdjacentHTML('beforeend',EX.map((e,i)=>`<button type="button" class="brhg-pill chip" data-ex="${i}">${esc(e)}</button>`).join(''));
+$('ex').addEventListener('click',e=>{const b=e.target.closest('[data-ex]');if(b){$('q').value=EX[+b.dataset.ex];run()}});
+$('f').addEventListener('submit',e=>{e.preventDefault();run()});
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();run()}});
+$('m1').onclick=()=>setMode(1);$('m2').onclick=()=>setMode(2);
+$('lang').onchange=e=>setLang(e.target.value);
+$('out').addEventListener('click',e=>{const b=e.target.closest('[data-save]');if(!b)return;const k=b.dataset.save;if(!window.BRHMyList||!window.BRHMyList.toggle(k))return;syncSaved();const on=saved.has(k);b.setAttribute('aria-pressed',on);b.textContent=on?T[lang].savedt:T[lang].save});
+$('speak').onclick=()=>{const R=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!R){toast('Voice typing isn’t available in this browser. You can type instead.');return}
+  try{const r=new R();r.lang=lang==='es'?'es-US':'en-US';r.onresult=ev=>{$('q').value=ev.results[0][0].transcript;run()};r.onerror=()=>toast('Voice typing isn’t available in this browser. You can type instead.');r.start();toast('Listening…')}catch(_){toast('Voice typing isn’t available in this browser. You can type instead.')}};
+/* --- first-visit tour: optional, never blocks the search box --- */
+const TOUR={en:[
+ ['#q',"Start here. Type what's going on, in your own words. A few words is enough. Then press Ask."],
+ ['#speak',"Rather talk? Tap Speak and say it. Your phone turns it into words."],
+ ['#ex',"Not sure what to say? Tap one of these examples to see how it works."],
+ ['#strip',"If you or someone else is in danger, 911 and a link to crisis help are always at the very top."],
+ ['#qexit',"Quick Exit leaves the Hub at once, if you need to hide what you are looking at."],
+ ['#lang',"Pick your language here."],
+ ['#out',"Here is an answer. You get the situations that fit, with real places to call, and only from the Hub."],
+ ['#out [data-save]',"Tap Save to keep a place in My List. It stays on this phone only."],
+ ['#toolsCard',"Tools that fit your answer, like bus routes, call prep or help writing a letter."],
+ ['#privCard',"Nothing you type is saved or shared."],
+ [null,"That's the search. On the full Hub this tour goes on to the categories, Find My Situation, Tools and Mini-Apps, My List and the Access settings. Replay it any time from the Tour button."]],
+ es:[
+ ['#q',"Empiece aquí. Escriba lo que está pasando, con sus palabras. Unas pocas palabras bastan. Luego toque Preguntar."],
+ ['#speak',"¿Prefiere hablar? Toque Hablar y dígalo."],
+ ['#ex',"¿No sabe qué decir? Toque uno de estos ejemplos."],
+ ['#strip',"Si alguien está en peligro, el 911 y un enlace a la ayuda en crisis siempre están arriba."],
+ ['#qexit',"Salida rápida cierra el Hub enseguida."],
+ ['#lang',"Elija su idioma aquí."],
+ ['#out',"Aquí está una respuesta: situaciones que encajan, con lugares reales para llamar."],
+ ['#out [data-save]',"Toque Guardar para poner un lugar en Mi Lista. Se queda solo en este teléfono."],
+ ['#toolsCard',"Herramientas que sirven para su respuesta, como rutas de autobús o ayuda con cartas."],
+ ['#privCard',"Nada de lo que escribe se guarda ni se comparte."],
+ [null,"Eso es la búsqueda. En el Hub completo, el recorrido sigue con las categorías, Situaciones de la vida real, Herramientas, Mi Lista y Accesibilidad. Repítalo cuando quiera con el botón Recorrido."]]};
+const G={i:0,voice:true};
+const unspot=()=>document.querySelectorAll('.spot').forEach(e=>e.classList.remove('spot'));
+function say(t){$('gsay').textContent=t;if(!G.voice||!('speechSynthesis' in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=lang==='es'?'es-US':'en-US';u.rate=.95;speechSynthesis.speak(u)}catch(_){}}
+function step(){const st=TOUR[lang][G.i],n=TOUR[lang].length;unspot();
+  if(G.i>=6&&!$('out').querySelector('[data-save]')){$('q').value=EX[2];run()}
+  const el=st[0]&&document.querySelector(st[0]);if(el){el.classList.add('spot');el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})}
+  say(st[1]);$('gdots').innerHTML=TOUR[lang].map((_,k)=>`<i class="${k===G.i?'on':''}"></i>`).join('');
+  $('gback').disabled=G.i===0;$('gnext').textContent=G.i===n-1?(lang==='es'?'Listo':'Done'):(lang==='es'?'Siguiente':'Next');
+  $('gskip').textContent=lang==='es'?'Saltar':'Skip tour';$('gtitle').textContent=lang==='es'?'Recorrido del Hub':'Hub tour'}
+function seen(){try{localStorage.setItem('brh_tour_seen_v1','1')}catch(_){}$('welcome').classList.add('hidden')}
+function startTour(){seen();G.i=0;$('guide').classList.add('on');step();$('gnext').focus()}
+function endTour(){$('guide').classList.remove('on');unspot();try{speechSynthesis.cancel()}catch(_){}$('q').focus()}
+$('gnext').onclick=()=>{if(G.i<TOUR[lang].length-1){G.i++;step()}else endTour()};
+$('gback').onclick=()=>{if(G.i>0){G.i--;step()}};
+$('gskip').onclick=endTour;
+$('gvoice').onclick=()=>{G.voice=!G.voice;$('gvoice').setAttribute('aria-pressed',G.voice);$('gvoice').textContent=G.voice?'Voice on':'Voice off';if(!G.voice)try{speechSynthesis.cancel()}catch(_){}};
+$('tourBtn').onclick=startTour;$('wgo').onclick=startTour;$('wno').onclick=()=>{seen();$('q').focus()};
+$('out').addEventListener('click',e=>{if(e.target.closest('[data-tour]'))startTour()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('guide').classList.contains('on'))endTour()});
+$('q').addEventListener('input',()=>{if(!$('welcome').classList.contains('hidden'))seen()},{once:true});
+let first=true;try{first=!localStorage.getItem('brh_tour_seen_v1')}catch(_){}
+if(first)$('welcome').classList.remove('hidden');
+$('q').value=EX[0];setMode(1);
+}
+</script>
+<link rel="stylesheet" href="../assets/extras.css">
+<section class="nx brhg-panel" id="letter-callout" style="max-width:1100px;margin:16px auto;padding:16px 20px;border-radius:24px">
+ <h2 style="margin:0 0 6px;font-size:20px">Got a letter or paper about this?</h2>
+ <p style="margin:0 0 10px">Take a picture. Your phone reads it and explains what it is, what it wants, the dates that matter, and who can help. Nothing is uploaded.</p>
+ <div class="row" style="display:flex;gap:8px;flex-wrap:wrap"><a class="brhg-pill brhg-pill--gold" href="../tools/read-my-letter/index.html">Read my letter</a><a class="brhg-pill" href="../tools/read-my-letter/index.html?ask=1">No picture? Answer 2 questions</a></div>
+</section>
+<script src="../assets/ask-ai.js" defer></script>
+<style>.sithead .pickb{min-height:36px;font-size:14px;padding:4px 12px;margin-left:auto}.sithead{flex-wrap:wrap;gap:8px}</style>
+<script src="../assets/picks.js"></script>
+<script src="../assets/ask-picks.js" defer></script>
+
+<script src="../assets/sentence-reader.js" defer></script>
+<script src="../assets/ask-save.js" defer></script>
+<!-- BRH SHELL BOTTOM -->
+<footer class="sh-foot" id="sh-foot">
+ <div class="sh-foot-in">
+  <p class="sh-contact">Can't find something? Email <a href="mailto:broome@resourcehubs.org">broome@resourcehubs.org</a>. A real person reads it.</p>
+  <p>Broome Resources Hub, Broome County, NY. Check with providers for current hours and availability.</p>
+  <nav aria-label="Hub links"><a href="/privacy.html">Privacy</a><a href="/tools/contact.html">Contact &amp; corrections</a><a href="/share-hub.html">Share the Hub</a><a href="/offline-readiness.html">Check offline availability</a><a href="/support.html">Support the Hub</a><a href="../tools/index.html">All tools</a><a href="../terms.html">Copyright &amp; terms</a><a href="../index.html#crisis-help">Immediate help</a></nav>
+  
+   </div>
+</footer>
+<button type="button" class="brhg-pill sh-top" id="sh-top" aria-label="Back to top">↑ Top</button>
+<button type="button" class="brhg-pill brhg-pill--crimson sh-qx-float" data-quick-exit aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+<script src="/mylist-store.js"></script>
+<script src="/urgent66.js" defer></script>
+<script src="/page-translate.js" defer></script>
+<script src="/assets/reader-helper.js" defer></script>
+<script src="/assets/local-qr.js" defer></script>
+<script src="/assets/voice-dictate.js" defer></script>
+<script src="/assets/my-list-drawer.js" defer></script>
+<script src="../assets/shell.js" defer></script>
+<!-- /BRH SHELL BOTTOM -->
+
+<script>try{var aq=new URLSearchParams(location.search).get('q');if(aq){var qEl=document.getElementById('q');var fEl=document.getElementById('f');if(qEl&&fEl){qEl.value=aq;fEl.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true}))}}}catch(_){}</script>
+<script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
+
+</body>
+</html>

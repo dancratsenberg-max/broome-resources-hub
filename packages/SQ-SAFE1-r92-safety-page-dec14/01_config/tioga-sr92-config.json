@@ -1,0 +1,114 @@
+{
+ "local": [
+  "607"
+ ],
+ "hide": [
+  {
+   "id": "r-TI-4528",
+   "why": "Social Security survivor benefits filed on the Domestic violence shelf"
+  }
+ ],
+ "fix": {
+  "r-TI-1875": {
+   "p": "607-687-8550"
+  },
+  "r-TI-K045": {
+   "p": "607-785-7207"
+  },
+  "r-TI-4359": {
+   "p": "607-785-7207"
+  },
+  "r-TI-2902": {
+   "p": "(607) 687-8300"
+  },
+  "r-TI-3752": {
+   "p": "607-687-4000 (Mon–Fri 9 am–5 pm) ; 607-687-1010 (after hours, weekends, holidays)",
+   "note": "After hours, ask for the on-call mental health crisis social worker. Weekdays 9–5 you can also walk in at the Owego clinic, 1062 State Route 38."
+  },
+  "r-TI-3780": {
+   "p": "607-687-4000 (Mon–Fri 9 am–5 pm) ; 607-687-1010 (after hours, weekends, holidays)",
+   "note": "After hours, ask for the on-call mental health crisis social worker. Weekdays 9–5 you can also walk in at the Owego clinic, 1062 State Route 38."
+  }
+ },
+ "add": [
+  {
+   "shelf": "poison-control",
+   "pin": true,
+   "item": {
+    "id": "r-TI-4021",
+    "n": "Upstate New York Poison Center",
+    "p": "1-800-222-1222 (Poison Help, 24/7, free) ; 315-464-7078 (office)",
+    "d": "Free, confidential help for a poisoning or a question about a poison, 24 hours a day, 7 days a week. The Upstate New York Poison Center answers calls for this area.",
+    "w": "https://www.upstate.edu/poison/",
+    "s": "Upstate New York Poison Center"
+   }
+  }
+ ],
+ "merge": [
+  {
+   "keep": "r-TI-2941",
+   "also": [
+    "r-TI-4359"
+   ]
+  },
+  {
+   "keep": "r-TI-2874",
+   "also": [
+    "r-TI-2989"
+   ]
+  },
+  {
+   "keep": "r-TI-4021",
+   "also": [
+    "r-TI-1999"
+   ]
+  }
+ ],
+ "routes": {
+  "emergency-transportation": "<p>In an emergency, call 911 with the button at the top of this page.</p><p>For a scheduled ride to a doctor or clinic (not for emergencies), see <a href=\"/sub/transportation-and-getting-around--medical-rides.html\">Medical rides</a>.</p><p>For other help getting somewhere, use the 211 button at the top of this page.</p>"
+ },
+ "sms": {},
+ "order": [
+  "crisis-lines",
+  "mobile-crisis",
+  "domestic-violence-services",
+  "sexual-assault-support",
+  "victim-advocacy",
+  "poison-control",
+  "emergency-medical-services",
+  "disaster-relief",
+  "emergency-transportation"
+ ],
+ "urgentTool": {
+  "id": "urgent92",
+  "t": "Urgent needs: where to turn",
+  "d": "A bed tonight, heat, food, money, safety or medical: places to call. Call first to check who is open.",
+  "glyph": "doc",
+  "link": "/situations/index.html#urgent-needs",
+  "img": "tiles/help-right-now.jpg"
+ },
+ "beforeTool": {
+  "id": "before",
+  "t": "Before you go",
+  "d": "What to bring, what to ask",
+  "glyph": "list",
+  "link": "/apps/tools/before-you-go.html",
+  "img": "tiles/101-situations.jpg"
+ },
+ "src": {
+  "cvac": "https://www.cvac.us/contact (checked Dec 14, 2026)",
+  "rise": "https://www.rise-ny.org (checked Dec 14, 2026)",
+  "jc": "https://www.justicecenter.ny.gov/report-abuse-or-neglect + https://www3.erie.gov/ecopd/node/4136 (checked Dec 14, 2026)",
+  "tmh": "https://gis.tiogacountyny.gov/departments/mental-hygiene/mh-contacts/ + OMH Tioga resource guide + 211 Lifeline (checked Dec 14, 2026)",
+  "poison": "https://www.upstate.edu/poison/ (Upstate NY Poison Center own site, checked Dec 14, 2026) + master P-973 / TI-1999",
+  "varcc": "https://www.binghamton.edu/centers/varcc/get-help (checked Dec 14, 2026)"
+ },
+ "xplace": [
+  {
+   "shelf": "sexual-assault-support",
+   "ids": [
+    "r-TI-1162"
+   ]
+  }
+ ]
+}

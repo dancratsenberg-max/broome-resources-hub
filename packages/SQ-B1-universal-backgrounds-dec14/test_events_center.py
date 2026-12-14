@@ -1,0 +1,4 @@
+import sys,os
+P=sys.argv[1];a=open(os.path.join(P,'02_files/broome/specials/county-today/index.html'),encoding='utf-8').read();b=open(os.path.join(P,'03_check/live-dec14/broome/specials/county-today/index.html'),encoding='utf-8').read()
+ok=a.replace('.ray-art{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin:.6rem auto 1rem}','.ray-art{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin:.6rem 0 1rem}')==b and '.ray-art{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin:.6rem auto 1rem}' in a and a.count('ray-art')==b.count('ray-art')
+print('{"checks": 1, "FAIL": %d}'%(0 if ok else 1));sys.exit(0 if ok else 1)

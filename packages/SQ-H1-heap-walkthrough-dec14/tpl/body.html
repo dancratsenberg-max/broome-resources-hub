@@ -1,0 +1,100 @@
+<div class="wrap hw" id="hw">
+<h1>Help paying for heat (HEAP): step by step — {COUNTY} County</h1>
+<p class="hw-lede">A walk-through of applying for the Home Energy Assistance Program. One question at a time. Nothing you click here is sent anywhere.</p>
+<p class="hw-prog" id="hw-prog" aria-live="polite"></p>
+
+<section class="hw-step" data-step="start" aria-labelledby="hw-h0">
+<h2 id="hw-h0">What HEAP is</h2>
+<p>HEAP is a once-a-season payment toward your heat. The money goes to your heating fuel or utility company, not to you.</p>
+<ul>
+<li>This season opened November 2, 2026. Money is first come, first served, so apply early.</li>
+<li>It is scheduled to run through April 16, 2027, or until the money runs out.</li>
+<li>The amount depends on how you heat, your income and who lives with you. This year it goes up to $1,086.</li>
+</ul>
+<p class="hw-nav"><button type="button" class="btn hw-go" data-next="auto">Start (about 2 minutes)</button></p>
+</section>
+
+<section class="hw-step" data-step="auto" aria-labelledby="hw-h1">
+<h2 id="hw-h1">Do you get SNAP (food stamps) or Temporary Assistance?</h2>
+<p class="hw-why"><b>Why we ask:</b> some households on these programs get HEAP without applying.</p>
+<p class="hw-nav"><button type="button" class="btn" data-show="auto-yes">Yes</button> <button type="button" class="btn" data-next="age">No</button> <button type="button" class="btn" data-show="auto-yes">Not sure</button></p>
+<div class="hw-answer" id="auto-yes" hidden>
+<p>{AUTO}</p>
+<p><a class="btn hw-call" href="tel:{DSSTEL}">Call {DSSPHONE}</a></p>
+<p class="hw-nav"><button type="button" class="btn" data-next="age">Keep going</button></p>
+</div>
+</section>
+
+<section class="hw-step" data-step="age" aria-labelledby="hw-h2">
+<h2 id="hw-h2">Is anyone in your home 60 or older?</h2>
+<p class="hw-why"><b>Why we ask:</b> people 60 and older can get help with the form from the office for the aging.</p>
+<p class="hw-nav"><button type="button" class="btn" data-show="age-yes">Yes</button> <button type="button" class="btn" data-next="emerg">No</button></p>
+<div class="hw-answer" id="age-yes" hidden>
+<p>{OFALINE}</p>
+{OFACALL}
+<p class="hw-nav"><button type="button" class="btn" data-next="emerg">Keep going</button></p>
+</div>
+</section>
+
+<section class="hw-step" data-step="emerg" aria-labelledby="hw-h3">
+<h2 id="hw-h3">Is your heat out, almost out, or about to be shut off?</h2>
+<p class="hw-why"><b>Why we ask:</b> there is separate emergency help.</p>
+<p class="hw-nav"><button type="button" class="btn" data-show="emerg-yes">Yes</button> <button type="button" class="btn" data-next="income">No</button></p>
+<div class="hw-answer" id="emerg-yes" hidden>
+<p>Emergency HEAP opens January 4, 2027. If your heat is out or you have a shutoff notice before then, call {DSS} now, say you have a heating emergency, and ask what help they can give.</p>
+<p><a class="btn hw-call" href="tel:{DSSTEL}">Call {DSSPHONE}</a> <small>{DSSHOURS}</small></p>
+<p>If someone's health is at risk from the cold right now, the <a href="/topics/safety-and-crisis-help.html">Safety &amp; Crisis Help</a> page has the emergency numbers.</p>
+<p class="hw-nav"><button type="button" class="btn" data-next="income">Keep going</button></p>
+</div>
+</section>
+
+<section class="hw-step" data-step="income" aria-labelledby="hw-h4">
+<h2 id="hw-h4">Check the income limit</h2>
+<p>HEAP goes by your household's total income before taxes. For example, a family of four can make up to $6,852 a month ($82,230 a year). The limit is lower for smaller households and higher for bigger ones.</p>
+<p>Close to the limit, or not sure? Apply anyway. The county checks it, not you.</p>
+<p class="hw-why"><b>Heat included in your rent?</b> You can still apply. The amount is smaller.</p>
+<p class="hw-nav"><button type="button" class="btn" data-next="bring">Next: what to have ready</button></p>
+</section>
+
+<section class="hw-step" data-step="bring" aria-labelledby="hw-h5">
+<h2 id="hw-h5">Have these ready if you can</h2>
+<ul class="hw-bring">
+<li>Photo ID</li>
+<li>Social Security numbers for the people in your home</li>
+<li>Proof of income for everyone in the home (pay stubs, benefit letters)</li>
+<li>Your heating bill or your fuel company's name and account number, so they can pay the company</li>
+<li>Proof of where you live (lease or a bill with your address)</li>
+</ul>
+<p>Missing something? Don't wait. Ask what else they will take.</p>
+<p class="hw-why"><b>Can't get out?</b> The county has to give homebound people a way to apply, and someone you trust can apply for you.</p>
+<p class="hw-nav"><button type="button" class="btn" data-next="how">Next: pick how to apply</button></p>
+</section>
+
+<section class="hw-step" data-step="how" aria-labelledby="hw-h6">
+<h2 id="hw-h6">Pick how to apply</h2>
+<div class="hw-ways">
+<div class="hw-way"><h3>Online</h3><p><a href="https://mybenefits.ny.gov" target="_blank" rel="noopener">myBenefits.ny.gov</a> (opens outside the Hub). You can save an application and come back to it. No fixed address? It asks for the ZIP code where you mostly stay.</p></div>
+<div class="hw-way"><h3>By mail</h3><p>Print the HEAP application (form LDSS-3421) from <a href="https://otda.ny.gov/programs/apply/#heap" target="_blank" rel="noopener">the state's application page</a>, fill it out and mail it to: {MAIL}</p></div>
+<div class="hw-way"><h3>In person</h3><p>{DSS}, {ADDR}.</p></div>
+<div class="hw-way"><h3>By phone</h3><p>{APPLYPHONE}</p><p><a class="btn hw-call" href="tel:{DSSTEL}">Call {DSSPHONE}</a></p></div>
+</div>
+<p class="hw-nav"><button type="button" class="btn" data-next="next">Next: what happens after</button></p>
+</section>
+
+<section class="hw-step" data-step="next" aria-labelledby="hw-h7">
+<h2 id="hw-h7">What happens after you apply</h2>
+<p>The county reviews it and sends you a letter. If you are approved, the payment goes straight to your heating or utility company.</p>
+<p>Got a letter you don't understand? <a href="/tools/read-my-letter/">Read My Letter</a> walks you through it.</p>
+{HELPER}
+<div class="hw-door">
+<h3>Your place to start</h3>
+<p><b>{DSS}</b><br>{ADDR}</p>
+<p><a class="btn hw-call" href="tel:{DSSTEL}">Call {DSSPHONE}</a> <small>{DSSHOURS}</small></p>
+<p><button type="button" class="btn hw-save" data-save="{SAVE}">☆ Save to My List</button>{SAVEOFA}<span class="hw-saved" role="status" aria-live="polite"></span></p>
+</div>
+<p class="hw-nav"><button type="button" class="btn" data-next="start">Start over</button></p>
+</section>
+
+<p class="hw-src"><b>Checked December 14, 2026.</b> Sources: {SRC}. Dates and amounts change; the county has the final word.</p>
+<p class="backlink"><a class="btn" href="../sub/money-bills-and-benefits--utility-and-heating-help.html">← Utility &amp; heating help listings</a></p>
+</div>

@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en" data-root="..">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My List · Jefferson Resources Hub</title>
+<meta name="description" content="My List: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<script src="/mylist-store.js"></script>
+<style>
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:9999px;border:1px solid var(--edge);background:var(--glass2);cursor:pointer;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+.btn svg.i{width:18px;height:18px}.btn.sm{min-height:38px;font-size:14px;padding:0 12px}
+.btn.primary{background:linear-gradient(135deg,#0038bb,#0174c7);border-color:transparent;box-shadow:0 0 16px var(--glow)}
+.btn.detour{border-style:dashed;border-color:var(--gold)}.btn.hot{background:var(--crimson);border-color:#c45a6c}
+.btn[aria-pressed=true]{background:var(--royal);color:#04102b}
+.lab{font-size:13px;font-weight:700;color:var(--soft);margin:0 0 6px}.soft{color:var(--soft)}
+.sample{font-size:13px;color:var(--soft);font-style:italic;margin:10px 0 0}
+.chip{display:inline-flex;align-items:center;font-size:13px;font-weight:700;padding:3px 10px;border-radius:9999px;white-space:nowrap}
+.t-must{background:var(--gold);color:var(--goldink)}.t-need{background:#0038bb;color:#fff}.t-should{background:#0174c7;color:#fff}.t-want{border:1.5px dashed var(--gold)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.big{font-size:clamp(20px,2.2vw,26px);margin:0 0 6px}
+.ringwrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.ring{width:120px;height:120px;flex:none}
+.bars{flex:1 1 150px;display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:58px minmax(0,1fr) 30px;gap:8px;align-items:center;font-size:14px}
+.bar i{display:block;height:10px;border-radius:9999px;background:var(--edge);overflow:hidden}.bar i b{display:block;height:100%;border-radius:9999px}
+.tier{padding:10px 0;border-top:1px solid var(--edge)}.tier:first-child{border-top:0;padding-top:0}
+.tier h4{display:flex;gap:8px;align-items:center;font-size:16px;margin-bottom:2px}
+.step{display:grid;grid-template-columns:38px minmax(0,1fr);gap:2px 6px;padding:8px 0}
+.step input{width:24px;height:24px;margin:3px 7px;accent-color:#4fb3f6}
+.step.done .txt{text-decoration:line-through;color:var(--soft)}.txt{font-weight:700}
+.door{display:flex;flex-wrap:wrap;gap:3px 10px;font-size:14.5px;color:var(--soft)}.door b{color:var(--ink)}
+.role{font-size:12px;font-weight:700;padding:1px 8px;border-radius:6px;border:1px solid var(--edge)}
+.gap{color:var(--warn);font-weight:700}
+.acts{grid-column:2;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.dc{grid-column:1/-1;margin-top:8px;padding:12px 14px;border-radius:14px;border:1.5px dashed var(--gold);background:rgba(0,0,0,.2)}
+.dc h4{font-size:16px;margin-bottom:6px}.dc ol{margin:0;padding-left:20px}.dc li{margin:4px 0}
+.walls{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.walls button{min-height:38px;border-radius:9999px;border:1px solid var(--edge);background:var(--glass2);padding:0 12px;cursor:pointer;font-size:14px}
+.walls button[aria-pressed=true]{background:var(--royal);color:#04102b}
+.it{display:grid;grid-template-columns:78px minmax(0,1fr);gap:0 14px}
+.time{font-family:"Schibsted Grotesk";font-weight:800;font-size:19px;text-align:right;padding-top:10px;white-space:nowrap}
+.stop{border-left:3px solid var(--azure);padding:10px 0 10px 18px;position:relative}
+.stop::before{content:"";position:absolute;left:-9px;top:15px;width:15px;height:15px;border-radius:50%;background:#04102b;border:3px solid var(--azure);box-shadow:0 0 12px var(--glow)}
+.stop h4{font-size:16.5px}.stop p{margin:2px 0;color:var(--soft);font-size:14.5px}
+.leg{grid-column:2;border-left:3px dotted var(--edge);padding:3px 0 3px 18px;color:var(--soft);font-size:13.5px}
+.ok{color:var(--ok)!important;font-weight:700}.warn{color:var(--warn)!important;font-weight:700}
+ul.clean{list-style:none;margin:0;padding:0}ul.clean li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--edge)}ul.clean li:last-child{border:0}
+.chain div{padding:7px 0 7px 22px;border-left:3px solid var(--azure);position:relative}
+.chain div::before{content:"";position:absolute;left:-8px;top:12px;width:13px;height:13px;border-radius:50%;background:#04102b;border:3px solid var(--azure)}
+.chain small{display:block;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pc{border-radius:14px;overflow:hidden;background:var(--glass2);border:1px solid var(--edge);display:flex;flex-direction:column}
+.art{height:64px;display:grid;place-items:center}.art svg.i{width:32px;height:32px}
+.pc .bd{padding:10px 12px;display:flex;flex-direction:column;gap:4px;flex:1}.pc h4{font-size:15px}.pc p{margin:0;font-size:13.5px;color:var(--soft)}
+.note{width:100%;min-height:150px;border:0;border-radius:12px;padding:12px;background:#f6e7b8;color:#2a2410;font:17px/1.5 "Atkinson Hyperlegible";resize:vertical;box-shadow:inset 0 -6px 12px rgba(0,0,0,.08)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:14px}
+.cal span{padding:6px 0;border-radius:9px}.cal .h{color:var(--soft);font-size:12px}
+.cal .has{background:var(--glass2);border:1px solid var(--edge)}.cal .today{background:linear-gradient(135deg,#0038bb,#0174c7);box-shadow:0 0 12px var(--glow);font-weight:700}
+select.sel{min-height:44px;border-radius:9999px;border:1px solid var(--edge);background:var(--glass2);padding:0 14px;font-size:16px;max-width:100%}
+pre{background:rgba(0,0,0,.3);border:1px solid var(--edge);border-radius:12px;padding:12px;font-size:12.5px;line-height:1.45;overflow:auto;max-height:300px;margin:8px 0 0}
+.kn{font-family:ui-monospace,Menlo,monospace;font-weight:700}.tag{font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px;border:1px solid var(--edge)}.tag.new{background:#0038bb;border-color:transparent}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* VOICE: your own computer for your life; calm on a hard day, fun on a free one.
+   IDEA: My List opens out of the Hub into its own full-screen computer: wallpaper, taskbar, Start menu, windows you drag and size, widgets, a guide that talks.
+   PICTURE: the desktop itself. Nothing scrolls like a web page; things open in windows.
+   COLOUR and TYPE: dark Hub-blue glass on a glowing wallpaper the person picks; optional Dec 1 accents (coral, periwinkle, mint, warm yellow); gold = Must; crimson only Quick Exit / the urgent first-step lane.
+   LAYOUT: left taskbar | top ribbon over the desktop; under 760px it becomes a phone home screen with a dock. */
+:root{color-scheme:dark;--ink:#eaf2ff;--soft:#b3c6e6;--glass:rgba(8,20,54,.66);--glass2:rgba(22,50,120,.62);--edge:rgba(127,190,240,.26);
+--royal:#5b9bff;--azure:#4fb3f6;--glow:rgba(63,169,245,.45);--gold:#f1d6a2;--goldink:#102746;--crimson:#8d1730;--ok:#86e0a8;--warn:#f1d6a2;
+--a1:linear-gradient(135deg,#0038bb,#007eca);--a2:linear-gradient(135deg,#012aaa,#3f95dc);--a3:linear-gradient(135deg,#01207f,#0174c7);--a4:linear-gradient(135deg,#0a2a6e,#7fbef0);
+--wall:radial-gradient(60% 55% at 50% 118%,transparent 64%,rgba(120,200,255,.95) 66.5%,rgba(40,120,255,.55) 69%,transparent 76%),radial-gradient(70% 60% at 50% 120%,#0b3fa8,transparent 70%),radial-gradient(900px 600px at 10% 0%,#0d3a8c,transparent 60%),linear-gradient(170deg,#030b22,#06184a 60%,#020a24)}
+body[data-wall=sunset]{--wall:radial-gradient(60% 55% at 50% 118%,transparent 64%,rgba(255,150,170,.95) 66.5%,rgba(200,40,110,.6) 69%,transparent 76%),radial-gradient(70% 60% at 50% 120%,#7a1450,transparent 70%),radial-gradient(900px 600px at 90% 0%,#4b1a8a,transparent 60%),linear-gradient(165deg,#160626,#3a0d3e 60%,#12051f)}
+body[data-wall=day]{--wall:radial-gradient(60% 55% at 50% 118%,transparent 64%,rgba(255,255,255,.9) 66.5%,rgba(160,215,255,.6) 69%,transparent 76%),radial-gradient(900px 600px at 20% 0%,#7fbef0,transparent 60%),linear-gradient(165deg,#2f7fd0,#0158b5 55%,#00308f)}
+body[data-wall=river]{--wall:radial-gradient(1100px 700px at 15% 0%,#0d3a8c,transparent 60%),radial-gradient(900px 700px at 100% 100%,#012aaa,transparent 55%),repeating-linear-gradient(176deg,transparent 0 22px,rgba(127,190,240,.05) 22px 24px),linear-gradient(160deg,#04102b,#071d52 55%,#031033)}
+body[data-accent=dec1]{--a1:linear-gradient(135deg,#ff7a6b,#e4505f);--a2:linear-gradient(135deg,#8f9bff,#5f6fe8);--a3:linear-gradient(135deg,#5fe0b8,#21a98a);--a4:linear-gradient(135deg,#ffd76a,#f0a93c)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;background:#020a24;overflow:hidden}
+body.bigtext{font-size:19px}
+h1,h2,h3,h4{font-family:"Schibsted Grotesk",system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+a{color:#8fd0ff}button,select,input,textarea{font:inherit;color:inherit}
+svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.sample{font-size:13px;color:var(--soft);font-style:italic;margin:10px 0 0}
+/* ---------- the computer ---------- */
+#os{position:fixed;inset:0;display:grid;grid-template-columns:68px minmax(0,1fr);grid-template-rows:56px minmax(0,1fr);background:var(--wall);transition:background .4s}
+/* left taskbar */
+#taskbar{grid-row:1/3;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 0;background:rgba(2,8,26,.72);backdrop-filter:blur(24px);border-right:1px solid var(--edge);z-index:9000}
+.tb-b{position:relative;width:50px;height:50px;border-radius:14px;border:1px solid transparent;background:none;display:grid;place-items:center;cursor:pointer;color:var(--ink);text-decoration:none}
+.tb-b:hover,.tb-b[aria-expanded=true]{background:var(--glass2);border-color:var(--edge)}
+.tb-b.run::after{content:"";position:absolute;left:-7px;top:16px;width:4px;height:18px;border-radius:4px;background:var(--soft)}
+.tb-b.front::after{background:var(--azure);box-shadow:0 0 8px var(--azure);height:24px;top:13px}
+.tb-b .tile{width:34px;height:34px;border-radius:10px;display:grid;place-items:center}
+.tb-b .tile svg.i{width:19px;height:19px;color:#fff}
+#startBtn .tile{background:var(--a1);box-shadow:0 0 18px var(--glow);width:38px;height:38px}
+.tb-sep{width:34px;height:1px;background:var(--edge);margin:4px 0}
+.tb-sp{flex:1}
+.tb-b.exit{background:var(--crimson);border-color:#c45a6c}
+.clock{font-family:"Schibsted Grotesk";font-weight:800;font-size:13px;text-align:center;line-height:1.2;color:var(--soft);padding:4px 0}
+.clock b{display:block;color:var(--ink);font-size:15px}
+/* tooltip labels on taskbar */
+.tb-b[data-tip]:hover::before,.tb-b[data-tip]:focus-visible::before{content:attr(data-tip);position:absolute;left:58px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#0b1f44;border:1px solid var(--edge);padding:6px 10px;border-radius:9px;font-size:14px;font-weight:700;pointer-events:none;z-index:2}
+/* top ribbon */
+#topbar{display:flex;align-items:center;gap:8px;padding:0 12px;background:rgba(2,8,26,.55);backdrop-filter:blur(24px);border-bottom:1px solid var(--edge);z-index:8999}
+#topbar .who{font-family:"Schibsted Grotesk";font-weight:800;font-size:17px;white-space:nowrap;margin-right:4px}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 12px;border-radius:9999px;background:var(--glass2);border:1px solid var(--edge);font-size:14px;white-space:nowrap}
+.pill b{font-size:15px}.pill svg.i{width:17px;height:17px}
+.find{flex:1 1 200px;max-width:420px;margin:0 auto;display:flex}
+.find input{flex:1;min-height:40px;border-radius:9999px;border:1px solid var(--edge);background:rgba(0,0,0,.3);padding:0 16px;font-size:15px}
+.qa{display:flex;gap:4px;align-items:center}
+.qa button,.qa a.ic{width:42px;height:42px;border-radius:12px;border:1px solid transparent;background:none;display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.qa button:hover,.qa button[aria-pressed=true]{background:var(--glass2);border-color:var(--edge)}
+.qa svg.i{width:20px;height:20px}
+.btn.hot{background:var(--crimson);border-color:#c45a6c}
+/* desktop surface */
+#desk{position:relative;overflow:hidden;isolation:isolate}
+.dicons{position:absolute;left:14px;top:14px;bottom:14px;display:grid;grid-auto-flow:column;grid-template-rows:repeat(auto-fill,90px);gap:4px 6px;align-content:start;z-index:1}
+.dico{width:92px;height:88px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px;padding:8px 2px 0;border-radius:14px;border:1px solid transparent;background:none;cursor:pointer;color:var(--ink);text-decoration:none;font-size:13px;line-height:1.15;text-align:center;font-weight:700;text-shadow:0 1px 3px #000}
+.dico:hover,.dico:focus-visible{background:rgba(127,190,240,.14);border-color:var(--edge)}
+.dico .tile{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;box-shadow:0 6px 16px -6px #000,inset 0 1px 0 rgba(255,255,255,.25)}
+.dico .tile svg.i{width:24px;height:24px;color:#fff}
+.dico.hot .tile{background:var(--crimson)!important}
+/* widgets: small glass cards that sit on the wallpaper */
+.wd{position:absolute;width:var(--ww,300px);background:var(--glass);backdrop-filter:blur(20px) saturate(1.2);border:1px solid var(--edge);border-radius:18px;box-shadow:0 18px 40px -20px #000,inset 0 1px 0 rgba(255,255,255,.08);z-index:2}
+.wd .wh{display:flex;align-items:center;gap:6px;padding:6px 6px 6px 12px;cursor:grab;touch-action:none;user-select:none}
+.wd .wh h3{font-size:13.5px;flex:1;color:var(--soft);display:flex;align-items:center;gap:7px;letter-spacing:.02em}
+.wd .wh h3 svg.i{width:16px;height:16px;color:var(--azure)}
+.wd .wb{padding:2px 14px 14px}
+.mini{width:30px;height:30px;border-radius:9px;border:1px solid transparent;background:none;display:grid;place-items:center;cursor:pointer;color:var(--soft);padding:0}
+.mini:hover{background:var(--glass2);border-color:var(--edge);color:var(--ink)}.mini svg.i{width:15px;height:15px}
+.wd .big{font-size:20px}
+.dragging{cursor:grabbing!important;opacity:.92}
+/* windows */
+.win{position:absolute;display:flex;flex-direction:column;background:rgba(6,16,46,.86);backdrop-filter:blur(26px) saturate(1.2);border:1px solid var(--edge);border-radius:16px;box-shadow:0 30px 70px -24px #000,0 0 0 1px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.08);overflow:hidden;resize:both;min-width:300px;min-height:200px}
+.win.front{border-color:rgba(127,190,240,.5);box-shadow:0 34px 80px -24px #000,0 0 40px -12px var(--glow),inset 0 1px 0 rgba(255,255,255,.1)}
+.win.max{left:0!important;top:0!important;width:100%!important;height:100%!important;border-radius:0;resize:none}
+.tb{display:flex;align-items:center;gap:8px;height:46px;padding:0 6px 0 10px;background:linear-gradient(180deg,rgba(40,80,170,.35),rgba(10,26,66,.2));border-bottom:1px solid var(--edge);cursor:grab;touch-action:none;user-select:none;flex:none}
+.tb .tile{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:none}.tb .tile svg.i{width:16px;height:16px;color:#fff}
+.tb h2{font-size:15px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb .ctl{display:flex;gap:2px}
+.tb .ctl button{width:40px;height:34px;border-radius:9px;border:0;background:none;display:grid;place-items:center;cursor:pointer;color:var(--soft)}
+.tb .ctl button:hover{background:var(--glass2);color:var(--ink)}.tb .ctl button.cl:hover{background:#8d1730}
+.tb .ctl svg.i{width:16px;height:16px}
+.wbody{flex:1;overflow:auto;padding:14px 18px 18px;overscroll-behavior:contain}
+/* ribbon inside a window (Word-like) */
+.ribbon{display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:6px 10px;border-bottom:1px solid var(--edge);background:rgba(0,0,0,.18);flex:none}
+.ribbon .grp{display:flex;gap:2px;padding-right:8px;margin-right:4px;border-right:1px solid var(--edge)}
+.ribbon button{min-width:38px;height:36px;border-radius:9px;border:1px solid transparent;background:none;cursor:pointer;padding:0 8px;font-weight:700}
+.ribbon button:hover{background:var(--glass2);border-color:var(--edge)}
+.docs{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;height:100%}
+.doclist button{display:block;width:100%;text-align:left;padding:8px 10px;border-radius:10px;border:1px solid transparent;background:none;cursor:pointer;margin-bottom:4px}
+.doclist button[aria-current=true]{background:var(--glass2);border-color:var(--edge)}
+.page{background:#fbf8f1;color:#1d2433;border-radius:6px;padding:28px 34px;min-height:100%;box-shadow:0 10px 30px -12px #000;font:17px/1.55 "Atkinson Hyperlegible"}
+.page:focus{outline:2px solid var(--azure)}
+.page h1{font-size:24px;margin:0 0 10px;color:#0b2a6b}.page table{border-collapse:collapse;width:100%}.page td{border:1px solid #c9cfdb;padding:6px 8px}
+/* start menu */
+#start{position:absolute;left:78px;top:64px;width:min(640px,calc(100vw - 96px));max-height:calc(100vh - 80px);overflow:auto;background:rgba(5,14,40,.92);backdrop-filter:blur(30px);border:1px solid var(--edge);border-radius:20px;padding:18px;z-index:9100;box-shadow:0 30px 80px -20px #000;display:none}
+#start.on{display:block;animation:pop .18s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.98)}}
+#start h3{font-size:14px;color:var(--soft);margin:14px 0 8px;letter-spacing:.04em}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:4px}
+.sgrid .dico{width:auto;text-shadow:none}
+.slist{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
+.slist a{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:12px;text-decoration:none;color:var(--ink);border:1px solid var(--edge);background:rgba(22,50,120,.35)}
+.slist a small{display:block;color:var(--soft);font-size:12.5px}
+.sfoot{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-top:16px;padding-top:12px;border-top:1px solid var(--edge)}
+/* context menu */
+#ctx{position:absolute;z-index:9200;width:260px;background:rgba(5,14,40,.95);backdrop-filter:blur(26px);border:1px solid var(--edge);border-radius:14px;padding:6px;display:none;box-shadow:0 20px 50px -16px #000}
+#ctx.on{display:block}
+#ctx button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;padding:9px 12px;border-radius:9px;border:0;background:none;cursor:pointer}
+#ctx button:hover,#ctx button:focus-visible{background:var(--glass2)}
+#ctx svg.i{width:18px;height:18px}
+/* guide (docks on the right, above everything) */
+.guide{position:absolute;right:14px;bottom:14px;width:min(380px,calc(100% - 28px));z-index:9300;background:rgba(6,18,50,.95);backdrop-filter:blur(22px);border:1px solid var(--azure);border-radius:22px;padding:14px 16px;box-shadow:0 0 40px -6px var(--glow);display:none}
+.guide.on{display:block;animation:pop .2s ease-out}
+.gtop{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.orb{width:38px;height:38px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,#bfe6ff,#0174c7 55%,#0038bb);box-shadow:0 0 18px var(--glow)}
+.tb-b .orb{width:30px;height:30px}
+.speaking .orb{animation:pulse 1.2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 34px 6px var(--glow)}}
+.say{font-size:17px;margin:0 0 10px;min-height:52px}
+.topics{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.ask{display:flex;gap:6px}.ask input{flex:1;min-height:44px;border-radius:9999px;border:1px solid var(--edge);background:rgba(0,0,0,.3);padding:0 14px;font-size:16px}
+.spot{box-shadow:0 0 0 4px var(--gold),0 0 50px rgba(241,214,162,.55)!important}
+/* notifications */
+#notes{position:absolute;right:14px;bottom:14px;display:flex;flex-direction:column-reverse;gap:8px;z-index:9250;width:min(340px,calc(100% - 28px));pointer-events:none}
+.ntf{pointer-events:auto;display:flex;gap:10px;align-items:flex-start;background:rgba(6,18,50,.94);backdrop-filter:blur(20px);border:1px solid var(--edge);border-radius:14px;padding:10px 12px;box-shadow:0 16px 40px -16px #000;animation:slide .25s ease-out;font-size:14.5px}
+.ntf b{display:block;font-size:14px}.ntf .tile{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none;background:var(--a1)}.ntf .tile svg.i{width:16px;height:16px;color:#fff}
+#desk.g-on #notes{bottom:auto;top:12px}
+@keyframes slide{from{opacity:0;transform:translateX(30px)}}
+/* boot */
+#boot{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:var(--wall),#020a24;transition:opacity .45s,visibility .45s}
+#boot.gone{opacity:0;visibility:hidden}
+#boot .bx{text-align:center}
+#boot .logo{width:84px;height:84px;margin:0 auto 18px;border-radius:24px;display:grid;place-items:center;background:var(--a1);box-shadow:0 0 50px var(--glow)}
+#boot .logo svg.i{width:44px;height:44px;color:#fff}
+#boot h1{font-size:30px}#boot p{color:var(--soft);margin:6px 0 18px}
+#boot .bar{width:220px;height:6px;margin:0 auto;border-radius:9px;background:var(--edge);overflow:hidden}
+#boot .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4fb3f6,#fff);animation:load 1s ease-out forwards}
+@keyframes load{to{width:100%}}
+/* widget innards */
+.clockbig{font-family:"Schibsted Grotesk";font-weight:800;font-size:44px;line-height:1}
+.hourly{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:10px;text-align:center;font-size:13px;color:var(--soft)}
+.hourly b{display:block;color:var(--ink);font-size:15px}
+.chan{display:grid;gap:6px}
+.chan a{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:12px;border:1px solid var(--edge);background:rgba(22,50,120,.35);text-decoration:none;color:var(--ink);font-size:14.5px}
+.chan a small{display:block;color:var(--soft);font-size:12.5px}
+.chan .tile{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none}.chan .tile svg.i{width:16px;height:16px;color:#fff}
+.timer{font-family:"Schibsted Grotesk";font-weight:800;font-size:40px;text-align:center}
+.breath{width:70px;height:70px;margin:6px auto;border-radius:50%;background:radial-gradient(circle,#8fd0ff,#0174c7);box-shadow:0 0 30px var(--glow)}
+.breath.go{animation:breathe 8s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.45);opacity:.75}}
+.cal2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.cal2 h4{margin-bottom:8px}
+.cal .has{position:relative}.cal .dot::after{content:"";position:absolute;left:50%;bottom:2px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--gold)}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.qs button{min-height:54px;border-radius:12px;border:1px solid var(--edge);background:var(--glass2);cursor:pointer;font-weight:700;font-size:13.5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.qs button[aria-pressed=true]{background:var(--royal);color:#04102b}
+.qs svg.i{width:18px;height:18px}
+.walldots{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 14px}
+.walldots button{width:64px;height:44px;border-radius:12px;border:2px solid var(--edge);cursor:pointer}
+.walldots button[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.preset{display:block;width:100%;text-align:left;padding:12px 14px;margin:0 0 8px;border-radius:14px;border:1px solid var(--edge);background:var(--glass2);cursor:pointer}
+.preset b{display:block}.preset span{color:var(--soft);font-size:14px}
+.preset[aria-current=true]{border-color:var(--gold)}
+.set2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.set2 h3{font-size:17px;margin-bottom:8px}
+details.hlp{border:1px solid var(--edge);border-radius:14px;padding:0 14px;margin-bottom:8px;background:rgba(22,50,120,.3)}
+details.hlp summary{cursor:pointer;font-weight:700;padding:12px 0;font-family:"Schibsted Grotesk"}
+details.hlp p{margin:0 0 12px;color:var(--soft)}
+.under{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.under section{border:1px solid var(--edge);border-radius:14px;padding:12px;background:rgba(22,50,120,.25)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* phone: the computer becomes a phone home screen with a dock */
+@media(max-width:760px){
+ body{overflow:auto}
+ #os{position:static;display:block;min-height:100%;padding-bottom:78px;background-attachment:fixed}
+ #taskbar{position:fixed;inset:auto 0 0 0;flex-direction:row;height:70px;padding:0 8px;justify-content:space-around;border-right:0;border-top:1px solid var(--edge)}
+ #taskbar .hide-m,.tb-sp,.tb-sep,.clock{display:none}
+ .tb-b.run::after{left:50%;top:auto;bottom:-6px;width:18px;height:4px;margin-left:-9px}
+ .tb-b[data-tip]:hover::before{display:none}
+ #topbar{position:sticky;top:0;flex-wrap:wrap;padding:8px 10px;gap:6px}
+ #topbar .who{display:none}.find{order:9;flex-basis:100%;max-width:none}.qa .hide-m{display:none}
+ #desk{overflow:visible;padding:14px 12px;isolation:auto}
+ .dicons{position:static;display:grid;grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-template-rows:none;margin-bottom:14px}
+ .dico{width:auto}
+ .wd{position:static!important;width:auto!important;margin-bottom:12px}
+ .wd .wh{cursor:default}
+ .win{position:fixed!important;left:0!important;top:0!important;width:100%!important;height:calc(100% - 70px)!important;border-radius:0;resize:none;z-index:9500!important}
+ .win .ctl .mx{display:none}
+ #start{position:fixed;left:8px;right:8px;top:auto;bottom:78px;width:auto;max-height:70vh}
+ .guide{position:fixed;bottom:80px}
+ #notes{position:fixed;top:auto;bottom:80px}
+ .docs{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<style>.sh-bar,.sh-small,.sh-foot,.sh-top,.sh-qx-float,.sh-preview-note,.sh-welcome,.sh-skip,.sh-es,.sh-lang{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/hub-glass.css">
+<link rel="stylesheet" href="../assets/shell.css">
+
+<style>#strip{display:none!important}</style>
+<link rel="canonical" href="https://jefferson.resourcehubs.org/my-list/">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body data-wall="arc" data-accent="hub">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Jefferson Resources Hub</b><small>Local help, all in one place · Jefferson County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="../my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <a class="brhg-pill sh-support" href="/support.html">❤ Support the Hub</a>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="../tools/community-tools.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+ <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+ <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/></symbol>
+ <symbol id="i-mark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+ <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5zM2 13l10 5 10-5M2 17.5l10 5 10-5"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="i-fold" viewBox="0 0 24 24"><path d="M11 17l-5-5 5-5M18 17l-5-5 5-5"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+ <symbol id="i-detour" viewBox="0 0 24 24"><path d="M4 20V10a4 4 0 0 1 4-4h9M14 3l3 3-3 3"/></symbol>
+ <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h6"/></symbol>
+ <symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M7 21v-4M17 21v-4"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+ <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+ <symbol id="i-note" viewBox="0 0 24 24"><path d="M4 4h16v11l-5 5H4zM15 20v-5h5"/></symbol>
+ <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 8 8"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></symbol>
+ <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></symbol>
+ <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+ <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+ <symbol id="i-size" viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></symbol>
+ <symbol id="i-voice" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></symbol>
+ <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+ <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 10v10h14V10"/></symbol>
+ <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 21h8M8 2l4 4 4-4"/></symbol>
+ <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></symbol>
+ <symbol id="i-min" viewBox="0 0 24 24"><path d="M5 17h14"/></symbol>
+ <symbol id="i-max" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></symbol>
+ <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5h.01"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+ <symbol id="i-tidy" viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="7" rx="2"/><rect x="13" y="13" width="8" height="7" rx="2"/></symbol>
+ <symbol id="i-desktop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+ <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></symbol>
+ <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol>
+ <symbol id="i-start" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/><path d="M9 8h6M9 11.5h4"/></symbol>
+</svg>
+
+<div id="boot" aria-hidden="true"><div class="bx"><div class="logo"><svg class="i"><use href="#i-start"/></svg></div><h1>My List</h1><p>Opening your desktop…</p><div class="bar"><i></i></div></div></div>
+
+<div id="os">
+ <nav id="taskbar" aria-label="Taskbar">
+  <button class="tb-b" id="startBtn" data-tip="Start" aria-expanded="false" aria-controls="start" aria-label="Start: every app and Hub tool"><span class="tile"><svg class="i"><use href="#i-start"/></svg></span></button>
+  <div class="tb-sep"></div>
+  <div id="pinned" style="display:contents"></div>
+  <div class="tb-sp"></div>
+  <button class="tb-b" id="bGuide" data-tip="Guide" aria-pressed="false" aria-label="Guide"><span class="orb" aria-hidden="true"></span></button>
+  <button class="tb-b hide-m" id="bShow" data-tip="Show desktop" aria-label="Show desktop"><svg class="i"><use href="#i-desktop"/></svg></button>
+  <div class="clock hide-m" id="tbClock"></div>
+  <a class="tb-b exit" href="https://www.google.com/" data-tip="Quick Exit" aria-label="Quick Exit"><svg class="i"><use href="#i-x"/></svg></a>
+ </nav>
+
+ <header id="topbar">
+  <span class="who">My List</span>
+  <a class="pill" href="https://forecast.weather.gov/MapClick.php?lat=43.9748&lon=-75.9108" target="_blank" rel="noopener"><svg class="i"><use href="#i-cloud"/></svg>Watertown forecast</a>
+  <span class="pill" id="pMust"></span>
+  <span class="pill hide-m" id="pNext"></span>
+  <form class="find" id="find" role="search"><label class="sr" for="q">Search the Hub</label><input id="q" type="search" placeholder="Search the Hub, or ask what to do"></form>
+  <div class="qa">
+   <button id="bNote" class="hide-m" title="New note" aria-label="New note"><svg class="i"><use href="#i-note"/></svg></button>
+   <button id="bStop" class="hide-m" title="Add a stop to my day" aria-label="Add a stop to my day"><svg class="i"><use href="#i-route"/></svg></button>
+   <button id="bTidy" class="hide-m" title="Tidy windows side by side" aria-label="Tidy windows side by side"><svg class="i"><use href="#i-tidy"/></svg></button>
+   <button id="bSettings" title="Layouts and settings" aria-label="Layouts and settings"><svg class="i"><use href="#i-gear"/></svg></button>
+   <button id="bHelp" class="hide-m" title="Help and getting started" aria-label="Help and getting started"><svg class="i"><use href="#i-help"/></svg></button>
+   <a class="btn hot sm" href="/situations/index.html#urgent-needs">Urgent needs: where to turn</a>
+  </div>
+ </header>
+
+ <main id="desk" aria-label="My desktop">
+  <div class="dicons" id="dicons"></div>
+  <div id="widgets"></div>
+  <div id="wins"></div>
+  <div id="notes" aria-live="polite"></div>
+
+  <div id="start" role="dialog" aria-label="Start">
+   <form class="ask" id="sfind" style="margin-bottom:4px"><label class="sr" for="sq">Search apps and the Hub</label><input id="sq" placeholder="Type an app, a tool, or what's going on"></form>
+   <h3>APPS ON YOUR DESKTOP</h3><div class="sgrid" id="sapps"></div>
+   <h3>HUB TOOLS (open on the Hub)</h3><div class="slist" id="stools"></div>
+   <div class="sfoot"><span class="soft" style="font-size:14px">Kept on this device. No account needed.</span><div class="row"><a class="btn sm" href="/"><svg class="i"><use href="#i-left"/></svg>Back to the Hub</a><a class="btn sm hot" href="https://www.google.com/">Quick Exit</a></div></div>
+  </div>
+
+  <div id="ctx" role="menu" aria-label="Desktop menu"></div>
+
+  <div class="guide" id="guide" role="dialog" aria-label="My List guide">
+   <div class="gtop"><span class="orb" aria-hidden="true"></span><div style="flex:1"><b>My List guide</b><div class="soft" style="font-size:13.5px">Talks you through this desktop. Only this site.</div></div><button class="btn sm" id="voiceBtn" aria-pressed="true">Voice on</button><button class="btn sm" id="gClose" aria-label="Close guide">✕</button></div>
+   <p class="say" id="say" aria-live="polite">Hi. This is your own desktop. I can walk you through it. Pick one below, or ask me how to do something here.</p>
+   <div class="row" id="gNav" style="display:none"><button class="btn sm" id="gPrev">Back</button><button class="btn sm primary" id="gNext">Next</button><span class="soft" id="gStep"></span></div>
+   <div class="topics" id="topics"></div>
+   <form class="ask" id="ask"><label class="sr" for="askq">Ask the guide</label><input id="askq" placeholder="How do I…"><button class="btn" type="submit">Ask</button></form>
+  </div>
+ </main>
+</div>
+<script>var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real number in the text*/s=String(s==null?'':s);var m=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/.exec(s);return m?'+1'+m[1]+m[2]+m[3]:s.replace(/[^\d+]/g,'')};
+
+{
+const HUB='/';
+const wk=[1,2,3,4,5];
+const L={};
+const TC={must:'#f1d6a2',need:'#0038bb',should:'#0174c7',want:'#7fbef0'};
+const SIT={id:'mylist',title:'My steps',tiers:[],walls:{},thought:[],chain:[],tools:[],next:[]};
+const ART=['linear-gradient(135deg,#0038bb,#007eca)','linear-gradient(135deg,#012aaa,#3f95dc)','linear-gradient(135deg,#01207f,#0174c7)','linear-gradient(135deg,#0a2a6e,#7fbef0)'];
+const _T=new Date(),DAY_DOW=_T.getDay(),DAY=_T.getFullYear()+'-'+String(_T.getMonth()+1).padStart(2,'0')+'-'+String(_T.getDate()).padStart(2,'0');
+
+/* ---------- state ---------- */
+const NOW=String(new Date().getHours()).padStart(2,'0')+':'+String(new Date().getMinutes()).padStart(2,'0');
+const S={done:{},open:null,wall:{},wallp:'arc',accent:'hub',big:false,voice:true,preset:'help',
+ note:'Bring: ID, last pay stub, list of past jobs.\nAsk Workforce NY about training money.',
+ saved:['r-P-13027','r-P-079','r-P-21363','r-P-1218','r-P-21201'],
+ stops:[{id:'r-P-13027',t:'09:00',e:'10:00'},{id:'r-P-079',t:'11:00',e:'11:45'},{id:'r-P-21363',t:'13:00',e:'14:00'},{id:'r-P-1218',t:'14:45',e:'15:15'}],
+ pins:[{kind:'tool',ref:'resume',label:'Resume starter',from:'Employment & Careers'},{kind:'topic',ref:'19.03',label:'Staffing agencies',from:'Employment & Careers'},{kind:'category',ref:'food-assistance',label:'Food Assistance',from:'You may not have thought of'}],
+ docs:[{id:'d1',title:'What to bring Tuesday',html:'<h1>What to bring Tuesday</h1><ul><li>Photo ID</li><li>Last pay stub</li><li>List of past jobs, with dates</li><li>Social Security number</li></ul><p>☐ Charge phone the night before</p>'},
+  {id:'d2',title:'What to say when I call',html:'<h1>Call script: Workforce NY</h1><p>Hi, my name is ______. I lost my job on ______. I want to ask about job search help and training money.</p><p>Questions to ask:</p><ul><li>Do I need an appointment?</li><li>What should I bring?</li></ul>'}],
+ doc:'d1',wd:{},win:{},zo:[]};
+let fresh=true;
+/* ---------- REAL DATA BRIDGE (new-site build, Dec 7 2026) ----------
+   Replaces the practice data with this device's real My List.
+   Places: read and written ONLY through window.BRHMyList (store law). Details from /data/jefferson/listings.json
+   and /data/events96-saved.json, the same files the current My List uses.
+   Steps = brh_workspace_tasks_v1 (priority must/need/should/want). Day stops = brh_calendar_v1 (planId 'mylist-day').
+   Documents + sticky note = brh_workspace_docs_v1. Pins = brh_mylist_pins_v1. Layout = brh_mylist_layout_v1. */
+const RK={tasks:'brh_workspace_tasks_v1',cal:'brh_calendar_v1',docs:'brh_workspace_docs_v1',pins:'brh_mylist_pins_v1',layout:'brh_mylist_layout_v1',plans:'brh_mylist_plans_v1'};
+const rd=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch{return d}};
+const wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const STORE=()=>window.BRHMyList||null;
+const realIds=()=>{try{return STORE()?BRHMyList.getSavedIds():(rd('brh_mylist',[])||[]).map(String)}catch{return []}};
+const escT=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const htmlOf=d=>d.html||('<h1>'+escT(d.title||'Note')+'</h1>'+String(d.text||'').split(/\n{2,}/).map(p=>'<p>'+escT(p).replace(/\n/g,'<br>')+'</p>').join(''));
+const textOf=h=>{const x=document.createElement('div');x.innerHTML=h;return (x.innerText||x.textContent||'').trim()};
+let LOADED_DOCS=new Set();
+function realLoad(){
+ for(const k in L)delete L[k];
+ S.saved=realIds();S.saved.forEach(id=>{L[id]={n:'Loading…',a:''}});
+ const T=(rd(RK.tasks,[])||[]).filter(t=>t&&t.id&&t.text);
+ const tiers=[['must','Must','Today or tomorrow'],['need','Need','This week'],['should','Should','Makes the next weeks easier'],['want','Want','When you have room']];
+ SIT.id='mylist';const plans=rd(RK.plans,{})||{},pl=Object.values(plans).sort((a,b)=>String(b.started||'').localeCompare(String(a.started||'')))[0];
+ const npl=Object.keys(plans).length;SIT.title=npl>1?'My steps for '+npl+' situations':(pl&&pl.title||'My steps');
+ SIT.tiers=tiers.map(([k,label,when])=>({k,label,when,steps:T.filter(t=>(t.priority||'need')===k).map(t=>({id:String(t.id),text:t.text,door:t.resourceId?String(t.resourceId):null,role:'Place for this step',gap:t.due?'Due '+t.due:''}))}));
+ SIT.walls={};SIT.chain=[];
+ SIT.thought=[['Money, bills & benefits','topics/money-bills-and-benefits.html'],['Food help','topics/food-assistance.html'],['Health coverage','topics/medication-and-coverage.html'],['Legal help & rights','topics/legal-help-and-rights.html'],['Someone to walk with you','specials/peer-advocates/index.html']];
+ SIT.tools=[['Read my letter','Photo of a letter, explained','i-doc','tools/read-my-letter/index.html'],['Find My Situation','Steps for what you are facing','i-list','situations/index.html'],['Ask the Hub','Say it your way','i-chat','ask/index.html'],['Help Me Write','Letters and forms in plain English','i-doc','apps/my-list/letter-helper.html']];
+ SIT.next=[['Find another situation','situations/index.html'],['See all tools','tools/community-tools.html']];
+ S.done={};T.forEach(t=>{if(t.done)S.done[String(t.id)]=true});
+ S.stops=(rd(RK.cal,[])||[]).filter(c=>c&&c.date===DAY&&c.resourceId&&c.time).map(c=>({id:String(c.resourceId),t:c.time,e:c.end||c.time}));
+ const D=(rd(RK.docs,[])||[]).filter(d=>d&&d.id);LOADED_DOCS=new Set(D.map(d=>String(d.id)));
+ const st=D.find(d=>d.id==='brh-sticky');S.note=st?String(st.text||''):'';
+ S.docs=D.filter(d=>d.id!=='brh-sticky').map(d=>({id:String(d.id),title:d.title||'Untitled page',html:htmlOf(d)}));
+ if(!S.docs.length)S.docs=[{id:'d'+Date.now(),title:'My first page',html:'<h1>My first page</h1><p>Write anything here: what to bring, what to say when you call, questions to ask.</p>'}];
+ S.doc=S.docs[0].id;
+ S.pins=(rd(RK.pins,[])||[]).filter(p=>p&&p.label);
+ const lay=rd(RK.layout,null);if(lay&&lay.win){['wallp','accent','big','voice','preset','win','wd','zo'].forEach(k=>{if(lay[k]!==undefined)S[k]=lay[k]});return true}
+ return false}
+function realSave(){
+ wr(RK.layout,{wallp:S.wallp,accent:S.accent,big:S.big,voice:S.voice,preset:S.preset,win:S.win,wd:S.wd,zo:S.zo});
+ const st=STORE();if(st){const now=realIds();S.saved.filter(id=>!now.includes(id)).forEach(id=>st.add(id));now.filter(id=>!S.saved.includes(id)).forEach(id=>st.remove(id))}
+ const T=rd(RK.tasks,[]);if(Array.isArray(T)){let ch=false;T.forEach(t=>{const d=!!S.done[String(t.id)];if(t&&t.id&&!!t.done!==d){t.done=d;ch=true}});if(ch)wr(RK.tasks,T)}
+ const C=(rd(RK.cal,[])||[]).filter(c=>!(c&&c.planId==='mylist-day'&&c.date===DAY));
+ S.stops.forEach(x=>{const r=L[x.id]||{};C.push({id:'day-'+DAY+'-'+x.id,resourceId:x.id,title:r.n||'Saved place',date:DAY,time:x.t,end:x.e,location:r.a||'',description:'Planned visit (My List, my day)',url:'',reminder:'',planId:'mylist-day'})});
+ wr(RK.cal,C);
+ const D=(rd(RK.docs,[])||[]).filter(d=>d&&!LOADED_DOCS.has(String(d.id))&&d.id!=='brh-sticky');
+ S.docs.forEach(d=>D.push({id:d.id,title:d.title,text:textOf(d.html),html:d.html}));
+ if(S.note)D.push({id:'brh-sticky',title:'Sticky note',text:S.note});
+ LOADED_DOCS=new Set(D.map(d=>String(d.id)));wr(RK.docs,D);
+ wr(RK.pins,S.pins)}
+function rebuildTiers(){const T=(rd(RK.tasks,[])||[]).filter(t=>t&&t.id&&t.text);
+ SIT.tiers=[['must','Must','Today or tomorrow'],['need','Need','This week'],['should','Should','Makes the next weeks easier'],['want','Want','When you have room']].map(([k,label,when])=>({k,label,when,steps:T.filter(t=>(t.priority||'need')===k).map(t=>({id:String(t.id),text:t.text,door:t.resourceId?String(t.resourceId):null,role:'Place for this step',gap:t.due?'Due '+t.due:''}))}))}
+function addTask(text,due,prio){const T=rd(RK.tasks,[])||[];const t={id:'t'+Date.now(),text:String(text).slice(0,300),done:false,priority:prio||'need',created:new Date().toISOString()};if(due)t.due=due;T.push(t);wr(RK.tasks,T);rebuildTiers()}
+function stepForm(def){return `<form class="row" data-g="addtask" style="margin:0 0 12px;gap:8px;align-items:flex-end;flex-wrap:wrap"><div style="flex:1 1 200px"><label for="newStep" style="font-weight:700;display:block">Add a step</label><input id="newStep" class="sel" style="width:100%" maxlength="300" placeholder="What do you need to do?" value="${esc(S.draft||'')}"></div><div><label for="newDue" style="display:block;font-size:13px">Due (optional)</label><input id="newDue" type="date" class="sel"></div><div><label for="newPrio" style="display:block;font-size:13px">Priority</label><select id="newPrio" class="sel"><option value="must"${def==='must'?' selected':''}>Must</option><option value="need"${(!def||def==='need')?' selected':''}>Need</option><option value="should"${def==='should'?' selected':''}>Should</option><option value="want"${def==='want'?' selected':''}>Want</option></select></div><button class="btn primary" type="submit" data-addtask="1">${ic('i-plus')}Add step</button></form>`+(S.draft?'<p class="soft" style="margin:-6px 0 12px">Review this suggested step before adding it. Priorities are your own choice, not eligibility rules.</p>':'')}
+const CTY='jefferson';
+const BK={brh_workspace_tasks_v1:['Steps and checklist','a'],brh_workspace_docs_v1:['Documents','a'],brh_mylist:['Saved places','a'],brh_mylist_order:['Saved-place order','a'],brh_mylist_notes:['Saved-place notes','o'],brh_calendar_v1:['Calendar and day plan','a'],brh_mylist_custom:['Personal contacts and custom places','a'],brh_workspace_sites_v1:['Saved websites','a'],brh_custom_hub_tiles:['Custom Hub tiles','*'],brh_phase11_plans_v1:['Guide plans','o'],brh_action_kits_v1:['Action kits','o'],brh_shared_tasks_v1:['Shared tasks','o'],brh_navigator_v1:['Community Navigator plan','o'],brh_planner_v1:['Personal planner','a'],brh_mylist_layout_v1:['My List layout','o'],brh_mylist_pins_v1:['Pinned tools','a'],brh_mylist_plans_v1:['Situation plans','o'],brh_situation_picks_v1:['Picked situations','*'],brh_housing_tracker_v1:['Housing applications','a']};
+const bkEmpty=v=>v==null||(Array.isArray(v)?!v.length:typeof v==='object'?!Object.keys(v).length:false);
+const bkOk=(k,v)=>{const t=BK[k][1];if(t==='a')return Array.isArray(v);if(t==='o')return v!==null&&typeof v==='object'&&!Array.isArray(v);return v!==null&&typeof v==='object'};
+const bkLocal=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
+function bkSave(){const rec={};for(const k in BK){const v=bkLocal(k);if(!bkEmpty(v))rec[k]=v}
+ if(!Object.keys(rec).length){S.bk={msg:'There is nothing saved on this device to copy yet. Nothing changed.'};return}
+ const body=JSON.stringify({format:'brh-workspace-backup-v1',county:CTY,created:new Date().toISOString(),records:rec},null,2);
+ if(body.length>5000000){S.bk={msg:'Your list is bigger than the 5 MB restore limit, so no copy was made. Nothing changed.'};return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'application/json'}));a.download='my-list-copy-'+CTY+'-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+ S.bk={msg:'Saved a copy to your downloads ('+Object.keys(rec).length+' sections). It can contain personal information. Keep it private.'}}
+function bkRead(file){return new Promise(res=>{if(!file){res(null);return}if(file.size>5000000){S.bk={msg:'That file is over 5 MB, so it was not opened. Nothing changed.'};res(null);return}
+ const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(String(r.result));
+  if(!d||d.format!=='brh-workspace-backup-v1'||!d.records||typeof d.records!=='object'||Array.isArray(d.records)){S.bk={msg:'That is not a My List copy. Nothing changed.'};res(null);return}
+  if(d.county&&d.county!==CTY){S.bk={msg:'That copy is from another county hub, so it was not opened. Nothing changed.'};res(null);return}
+  const rows=[];for(const k in d.records){if(!BK[k])continue;const v=d.records[k];if(bkEmpty(v))continue;if(!bkOk(k,v)){S.bk={msg:'The copy has a section that looks damaged ('+BK[k][0]+'). Nothing changed.'};res(null);return}
+   rows.push({k,name:BK[k][0],have:!bkEmpty(bkLocal(k))})}
+  S.bk={msg:rows.length?'Found '+rows.length+' sections. Only sections that are empty on this device come back; what you already have is never changed.':'The copy has nothing to bring back.',rows,data:d.records};res(1)}catch{S.bk={msg:'That file could not be read. Nothing changed.'};res(null)}};r.onerror=()=>{S.bk={msg:'That file could not be read. Nothing changed.'};res(null)};r.readAsText(file)})}
+function bkRestore(){const b=S.bk||{};if(!b.data){return}let n=0;
+ for(const r of b.rows||[]){if(r.have)continue;const v=b.data[r.k];
+  if(r.k==='brh_mylist'){if(window.BRHMyList&&Array.isArray(v)){v.forEach(id=>{try{BRHMyList.add(String(id))}catch{}});n++}continue}
+  wr(r.k,v);n++}
+ S.bk={msg:n?'Brought back '+n+' sections. Sections you already had were left alone.':'Everything in that copy is already on this device. Nothing changed.'};
+ try{realLoad()}catch(e){}realDetails().then(()=>renderAll())}
+function bkStuff(){const rec={};for(const k in BK){const v=bkLocal(k);if(!bkEmpty(v))rec[k]=v}
+ if(!Object.keys(rec).length){S.bk={msg:'There is nothing saved on this device to download yet. Nothing changed.'};return}
+ const day=new Date().toISOString().slice(0,10),json=JSON.stringify({format:'brh-workspace-backup-v1',county:CTY,created:new Date().toISOString(),records:rec},null,2);
+ if(json.length>5000000){S.bk={msg:'Your list is bigger than the 5 MB restore limit, so nothing was downloaded.'};return}
+ const E=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const notes=bkLocal('brh_mylist_notes')||{},tr=(bkLocal('brh_housing_tracker_v1')||[]).filter(r=>r&&typeof r==='object');
+ const places=(S.saved||[]).map(id=>({id,p:L[id]})).filter(x=>x.p&&x.p.n&&x.p.n!=='Loading…');
+ let h='<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My stuff</title><style>body{font:16px/1.5 Arial,sans-serif;max-width:800px;margin:1.5rem auto;padding:0 1rem;color:#111}h1{font-size:1.6rem}h2{font-size:1.2rem;border-bottom:1px solid #999;margin-top:1.6rem}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:.3rem .5rem;text-align:left;vertical-align:top}pre{white-space:pre-wrap;font:inherit}.s{color:#444}</style></head><body><h1>My stuff</h1><p class="s">Saved from the Resource Hub ('+E(CTY)+' county) on '+E(new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}))+'. This copy is only on your device. It can contain personal information, so keep it private.</p>';
+ h+='<h2>My plan</h2><pre>'+E(planText())+'</pre>';
+ if(places.length){h+='<h2>Saved places</h2><ul>'+places.map(x=>'<li><strong>'+E(x.p.n)+'</strong>'+(x.p.a?'<br>'+E(x.p.a):'')+(x.p.ph||x.p.p?'<br>'+E(x.p.ph||x.p.p):'')+(notes[x.id]?'<br><em>My note:</em> '+E(typeof notes[x.id]==='string'?notes[x.id]:(notes[x.id].text||notes[x.id].t||JSON.stringify(notes[x.id]))):'')+'</li>').join('')+'</ul>'}
+ const docs=(bkLocal('brh_workspace_docs_v1')||[]).filter(d=>d&&typeof d==='object');
+ if(docs.length)h+='<h2>Documents</h2><ul>'+docs.map(d=>'<li><strong>'+E(d.title||'Untitled')+'</strong>'+(d.text?'<pre>'+E(d.text)+'</pre>':'')+'</li>').join('')+'</ul>';
+ if(tr.length)h+='<h2>Housing applications</h2><table><tr><th>Where</th><th>Applied</th><th>Asked for</th><th>Next step</th><th>Follow up</th></tr>'+tr.map(r=>'<tr><td>'+E(r.where)+'</td><td>'+E(r.applied)+'</td><td>'+E(r.asked)+'</td><td>'+E(r.next)+'</td><td>'+E(r.follow)+'</td></tr>').join('')+'</table>';
+ h+='<p class="s" style="margin-top:2rem">To put this back on a device later, use "Bring my list back" on My List and choose the .json file.</p></body></html>';
+ const dl=(name,body,type)=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type}));a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+ dl('my-stuff-'+CTY+'-'+day+'.html',h,'text/html');setTimeout(()=>dl('my-stuff-'+CTY+'-'+day+'.json',json,'application/json'),400);
+ S.bk={msg:'Downloaded two files: a page you can read or print (.html) and a copy you can load back later (.json). Both stay on your device. Your browser may ask to allow two downloads.'}}
+function bkBox(){const b=S.bk||{};return `<div class="set2" style="grid-template-columns:1fr"><div><h3>Download my stuff</h3><p class="soft" style="margin-top:0">One button, two files: a page you can read and print, and a copy that "Bring my list back" can load later. Nothing is sent anywhere; it all happens on this device.</p><button class="btn primary" data-bk="stuff">${ic('i-doc')}Download my stuff</button>
+ <h3 style="margin-top:20px">Save a copy of my list</h3><p class="soft" style="margin-top:0">Downloads one file with your saved places, steps, calendar, documents, pins and layout. It stays on your device until you move it. It can contain personal information, so keep it private.</p><button class="btn primary" data-bk="save">${ic('i-doc')}Save a copy of my list</button>
+ <h3 style="margin-top:20px">Bring my list back</h3><p class="soft" style="margin-top:0">Pick a copy you saved before. You see what is inside first. Only sections that are empty here come back; nothing you already have is changed.</p><label class="btn" for="bkFile" style="cursor:pointer">Choose a copy</label><input id="bkFile" type="file" accept="application/json,.json" style="position:absolute;left:-9999px">
+ <div role="status" aria-live="polite" id="bkMsg" style="margin-top:12px">${b.msg?esc(b.msg):''}</div>
+ ${b.rows&&b.rows.length?`<ul class="clean" style="margin:8px 0">${b.rows.map(r=>`<li>${esc(r.name)}: ${r.have?'you already have this, kept':'will come back'}</li>`).join('')}</ul><button class="btn primary" data-bk="restore">Bring my list back</button>`:''}</div></div>`}
+const ctRead=()=>(rd('brh_mylist_custom',[])||[]).filter(x=>x&&typeof x==='object').map(c=>({n:String(c.n??c.name??'').trim(),p:String(c.p??c.phone??'').trim(),id:c.id!=null&&String(c.id).trim()?String(c.id):'c'+(String(c.n??c.name??'')+String(c.p??c.phone??'')).replace(/\W/g,'').slice(0,24)}));
+const ctWrite=a=>wr('brh_mylist_custom',a);
+function planText(){const T=rd(RK.tasks,[])||[],L2=['must','need','should','want'],N={must:'Must (today or tomorrow)',need:'Need (this week)',should:'Should (makes it easier)',want:'Want (when there is room)'};
+ let o='My plan, '+new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+'\n';
+ for(const k of L2){const a=T.filter(t=>t&&!t.done&&(t.priority||'need')===k);if(a.length){o+='\n'+N[k]+'\n'+a.map(t=>'- '+t.text+(t.due?' (by '+t.due+')':'')).join('\n')+'\n'}}
+ const dn=T.filter(t=>t&&t.done);if(dn.length)o+='\nDone\n'+dn.map(t=>'- '+t.text).join('\n')+'\n';
+ const pl=(S.saved||[]).filter(id=>L[id]&&L[id].n).map(id=>{const x=L[id],u=cardLink65(id);return x.n+(x.p?', '+x.p:'')+(u?'\n  '+u:'')});if(pl.length)o+='\nMy saved places\n'+pl.map(x=>'- '+x).join('\n')+'\n';
+ const ct=ctRead().filter(c=>c.n);if(ct.length)o+='\nMy contacts\n'+ct.map(c=>'- '+c.n+(c.p?', '+c.p:'')).join('\n')+'\n';
+ return o}
+function wsHits(q){q=String(q||'').trim().toLowerCase();if(q.length<2)return null;const h=[],m=x=>String(x||'').toLowerCase().includes(q);
+ (rd(RK.tasks,[])||[]).forEach(t=>{if(t&&m(t.text))h.push(['Step',t.text+(t.done?' (done)':''),'plan'])});
+ (rd(RK.docs,[])||[]).forEach(d=>{if(d&&(m(d.title)||m(d.text)))h.push(['Document',d.title||'Untitled','docs'])});
+ (S.saved||[]).forEach(id=>{const p=L[id];if(p&&(m(p.n)||m(p.a)||m(p.w)))h.push(['Saved place',p.n,'saved'])});
+ ctRead().forEach(c=>{if(m(c.n)||m(c.p))h.push(['Contact',c.n+(c.p?', '+c.p:''),'contacts'])});
+ return h}
+function wsFind(v){const el=$('wsRes');if(!el)return;const h=wsHits(v);el.innerHTML=h===null?'<p class="soft">Type at least two letters.</p>':h.length?'<ul class="clean">'+h.map(x=>`<li><b>${esc(x[0])}</b>: ${esc(x[1])} <button class="btn sm" data-app="${x[2]}">Open</button></li>`).join('')+'</ul>':'<p>Nothing found in your steps, documents, saved places or contacts.</p>'}
+let CL65=null;/*r65*/function cardLink65(id){try{if(!CL65||!CL65.p||!CL65.i)return '';const k=CL65.i[id];if(k==null||!CL65.p[k])return '';const h=CL65.p[k];return location.origin+'/'+h+(h.indexOf('#')<0&&/^[A-Za-z]{1,3}-[0-9A-Za-z]+$/.test(String(id))?'#r-'+id:'')}catch(e){return ''}}
+function realDetails(){
+ const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>Array.isArray(a)?a:[]).catch(()=>null);
+ const getO65=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null);return Promise.all([get('/data/jefferson/listings.json'),get('/data/events96-saved.json'),getO65('/data/jefferson/card-links.json')]).then(([a,b,cl])=>{CL65=(cl&&typeof cl==='object')?cl:null;
+  const M=new Map();[a,b].forEach(rows=>(rows||[]).forEach(r=>{if(r&&r.id!=null)M.set(String(r.id),r)}));
+  const ok=!!(a||b);
+  S.saved.forEach(id=>{const r=M.get(id);L[id]=r?{n:r.title||r.name||id,a:[r.address,r.town].filter(Boolean).join(', '),p:r.phone||'',h:r.hours||r.schedule||'',w:r.website||r.url||'',raw:r}
+   :{n:ok?'A saved place':'Saved place',a:ok?'Details for this one are not on the Hub right now. It stays saved.':'Details load on the Hub itself.',p:'',h:''}});
+  S.stops=S.stops.filter(x=>L[x.id]);return ok})}
+const REAL_ON=true;
+
+if(realLoad())fresh=false;
+const save=()=>{try{realSave()}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`;
+const href=u=>!u?'':u.startsWith('#door:')?'#':HUB+u;
+const allSteps=()=>SIT.tiers.flatMap(t=>t.steps.map(s=>({...s,tier:t.k,tl:t.label})));
+const fmt=t=>{let[h,m]=t.split(':').map(Number);const ap=h>=12?'PM':'AM';h=h%12||12;return h+(m?':'+String(m).padStart(2,'0'):'')+' '+ap};
+const sorted=()=>[...S.stops].sort((a,b)=>a.t.localeCompare(b.t));
+const mins=t=>{const[h,m]=t.split(':').map(Number);return h*60+m};
+function hours(id,t,e){const r=L[id];if(!r||!r.sch)return['','Check hours before you go'];const d=r.sch.find(x=>x[0]===DAY_DOW);
+ if(!d)return['warn','Closed Tuesdays. '+r.h];return(t>=d[1]&&e<=d[2])?['ok','Open then. '+r.h]:['warn','Outside hours. '+r.h]}
+const isMob=()=>matchMedia('(max-width:760px)').matches;
+const reduce=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+function notify(title,msg,icon){const n=document.createElement('div');n.className='ntf';n.innerHTML=`<span class="tile">${ic(icon||'i-flag')}</span><div><b>${esc(title)}</b>${esc(msg)}</div>`;$('notes').prepend(n);setTimeout(()=>n.remove(),4800)}
+const toast=m=>notify('My List',m,'i-mark');
+
+function stepHTML(s){const r=s.door&&L[s.door];const op=S.open===s.id;
+ return `<div class="step ${S.done[s.id]?'done':''}"><input type="checkbox" data-step="${s.id}" ${S.done[s.id]?'checked':''} aria-label="Done: ${esc(s.text)}"><div><div class="txt">${esc(s.text)}</div>
+ <div class="door">${r?`<span class="role">${esc(s.role)}</span><b>${esc(r.n)}</b>${r.h?`<span>${esc(r.h)}</span>`:''}${r.p?`<span>${esc(r.p)}</span>`:''}`:`<span class="gap">${esc(s.gap||'')}</span>`}${s.tool?`<span>Tool: <b>${esc(s.tool)}</b></span>`:''}</div></div>
+ <div class="acts">${r&&r.sch?`<button class="btn sm" data-day="${s.door}">Add to my day</button>`:''}${r?`<button class="btn sm" data-save="${s.door}">${S.saved.includes(s.door)?'Saved':'Save place'}</button>`:''}${s.walls?`<button class="btn sm detour" data-open="${s.id}" data-g="detour-${s.id}" aria-expanded="${op}">${ic('i-detour')}This didn't work</button>`:''}</div>${op?detour(s):''}</div>`}
+function detour(s){const pick=S.wall[s.id]||s.walls[0];const w=SIT.walls[pick];
+ return `<div class="dc" data-g="dc"><h4>Here's the way around it</h4><div class="walls" role="group" aria-label="What happened">${s.walls.map(k=>`<button data-wall="${k}" data-for="${s.id}" aria-pressed="${k===pick}">${esc(SIT.walls[k].label)}</button>`).join('')}</div>
+ <ol>${w.route.map(([t,u])=>{const id=u.startsWith('#door:')?u.slice(6):null;return `<li>${u?`<a href="${esc(href(u))}">${esc(t)}</a>`:esc(t)}${id&&L[id]?` <span class="soft">(${esc(L[id].n)})</span>`:''}</li>`}).join('')}</ol></div>`}
+const B={
+ next(){const st=allSteps(),nx=st.find(s=>!S.done[s.id]);if(!st.length)return '<p class="big">No steps yet.</p><p class="soft">Start one from <a href="'+HUB+'situations/index.html">Find My Situation</a> or <a href="'+HUB+'tools/read-my-letter/index.html">Read my letter</a>. Its steps land here.</p>';if(!nx)return '<p class="big">Every step is done.</p><p class="soft">Pick what comes next, or plan something fun.</p>';const r=nx.door&&L[nx.door];
+  return `<p class="big"><span class="chip t-${nx.tier}">${nx.tl}</span> ${esc(nx.text)}</p>${r?`<p class="soft" style="margin:0 0 10px">${esc(r.n)} · ${esc(r.a||'')} · ${esc(r.h||'')}</p>`:`<p class="gap" style="margin:0 0 10px">${esc(nx.gap||'')}</p>`}
+  <div class="row">${r&&r.p?`<a class="btn primary" href="tel:${brhTel(r.p)}">${ic('i-phone')}Call ${esc(r.p)}</a>`:''}${r&&r.sch?`<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.a+', NY')}">${ic('i-pin')}Directions</a>`:''}<a class="btn" href="${HUB}apps/my-list/letter-helper.html">${ic('i-doc')}Help me write</a><button class="btn" data-check="${nx.id}" data-g="markdone">Mark done</button></div>`},
+ progress(){const st=allSteps(),done=st.filter(s=>S.done[s.id]).length,C=2*Math.PI*48;
+  return `<div class="ringwrap"><svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${done} of ${st.length} steps done"><defs><linearGradient id="rg"><stop offset="0" stop-color="#8fd0ff"/><stop offset="1" stop-color="#0038bb"/></linearGradient></defs><circle cx="60" cy="60" r="48" fill="none" stroke="rgba(127,190,240,.2)" stroke-width="12"/><circle cx="60" cy="60" r="48" fill="none" stroke="url(#rg)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C*done/(st.length||1)} ${C}" transform="rotate(-90 60 60)"/><text x="60" y="58" text-anchor="middle" font-size="26" font-weight="800" fill="#eaf2ff">${done}/${st.length}</text><text x="60" y="78" text-anchor="middle" font-size="12" fill="#b3c6e6">steps done</text></svg>
+  <div class="bars">${SIT.tiers.map(t=>{const d=t.steps.filter(s=>S.done[s.id]).length;return `<div class="bar"><span>${t.label}</span><i><b style="width:${d/(t.steps.length||1)*100}%;background:${TC[t.k]}"></b></i><span>${d}/${t.steps.length}</span></div>`}).join('')}</div></div>`},
+ plan(){return stepForm()+`<p class="soft" style="margin:0 0 10px">Must is today. Need is this week. Should makes it easier. Want is for when you have room.</p>`+(allSteps().length?'':'<p>No steps yet. Steps you add from a situation or a letter show up here, sorted Must, Need, Should, Want.</p>')+SIT.tiers.filter(t=>t.steps.length).map(t=>`<div class="tier" data-g="tier-${t.k}"><h4><span class="chip t-${t.k}">${t.label}</span> ${esc(t.when)}</h4>${t.steps.map(stepHTML).join('')}</div>`).join('')},
+ day(){const ss=sorted();const opts=S.saved.filter(id=>L[id]&&!S.stops.some(s=>s.id===id));
+  return `<div class="it">`+(ss.length?'':'<div class="time"></div><div class="stop"><h4>Nothing planned yet</h4><p>Pick a saved place below to add a stop.</p></div>')+ss.map((x,i)=>{const r=L[x.id];const[c,m]=hours(x.id,x.t,x.e);
+  return `<div></div><div class="leg">Bus or ride · <a href="${HUB}bus-planner.html">plan this leg</a></div><div class="time">${fmt(x.t)}</div><div class="stop" ${c==='warn'?'data-g="closed"':''}><h4>${esc(r.n)}</h4><p>${esc(r.a||'')}</p><p class="${c}">${esc(m)}</p><div class="row"><button class="btn sm" data-up="${x.id}" ${i?'':'disabled'}>Earlier</button><button class="btn sm" data-down="${x.id}" ${i<ss.length-1?'':'disabled'}>Later</button>${c==='warn'&&r.sch?`<button class="btn sm detour" data-fri="${x.id}">Move to a day it's open</button>`:''}<button class="btn sm" data-rm="${x.id}">Remove</button></div></div>`}).join('')+
+  `<div></div><div class="leg">Evening is yours</div><div class="time">6 PM</div><div class="stop"><h4>Something for you <span class="chip t-want">Want</span></h4><p><a href="${HUB}cat/indoor-fun-and-entertainment.html">Indoor Fun</a> or <a href="${HUB}cat/parks-and-outdoor-places.html">Parks</a>, free tonight.</p></div></div>
+  <div class="row" style="margin-top:12px" data-g="addstop"><label class="sr" for="addStop">Saved place</label><select class="sel" id="addStop">${opts.length?opts.map(id=>`<option value="${id}">${esc(L[id].n)}</option>`).join(''):'<option value="">All saved places are on the day</option>'}</select><button class="btn primary" data-addstop="1">${ic('i-plus')}Add stop</button></div>`},
+ cal(){const _n=new Date(),Y=_n.getFullYear(),Mo=_n.getMonth(),TD=_n.getDate(),first=new Date(Y,Mo,1).getDay(),nd=new Date(Y,Mo+1,0).getDate(),pre=Y+'-'+String(Mo+1).padStart(2,'0')+'-',plan={};(rd(RK.cal,[])||[]).concat((rd(RK.tasks,[])||[]).filter(t=>t&&t.due&&!t.done).map(t=>({date:t.due,title:t.text}))).forEach(c=>{if(c&&String(c.date).startsWith(pre))plan[+String(c.date).slice(8,10)]=c.title||'Planned'});let h='<div class="cal">'+['S','M','T','W','T','F','S'].map(d=>`<span class="h">${d}</span>`).join('')+'<span></span>'.repeat(first);
+  for(let d=1;d<=nd;d++)h+=`<span class="${d===TD?'today':plan[d]?'has':''}" ${plan[d]?`title="${esc(plan[d])}"`:''}>${d}</span>`;
+  return h+'</div><p class="soft" style="margin:10px 0 0;font-size:14px">'+_n.toLocaleDateString('en-US',{month:'long'})+'. Dots are days with something planned or due.</p>'},
+ note(){return `<label class="sr" for="noteTxt">Sticky note</label><textarea class="note" id="noteTxt">${esc(S.note)}</textarea>`},
+ saved(){return `<div class="cards">${S.saved.map((id,k)=>{const r=L[id];return `<div class="pc"><div class="art" style="background:${ART[k%4]}">${ic('i-pin')}</div><div class="bd"><h4>${esc(r.n)}</h4><p>${esc(r.h||r.a||'')}</p><div class="row"><button class="btn sm" data-save="${id}">Remove</button></div></div></div>`}).join('')||'<p>No places saved yet.</p>'}</div>`},
+ thought(){return `<ul class="clean">${SIT.thought.map(([t,u])=>`<li><a href="${HUB+u}">${esc(t)}</a><button class="btn sm" data-pin="${esc(t)}" data-url="${u}">Pin</button></li>`).join('')}</ul>`},
+ works(){if(!SIT.chain.length)return '<p class="soft">When a situation shows which places work together, it appears here.</p>';return `<div class="chain">${SIT.chain.map(([a,b])=>`<div><b>${esc(a)}</b><small>${esc(b)}</small></div>`).join('')}</div>`},
+ tools(){return `<div class="cards">${SIT.tools.map(([t,d,i,u],k)=>`<div class="pc"><div class="art" style="background:${ART[k%4]}">${ic(i)}</div><div class="bd"><h4>${esc(t)}</h4><p>${esc(d)}</p><div class="row"><a class="btn sm" href="${HUB+u}">Open</a><button class="btn sm" data-pintool="${esc(t)}">Pin</button></div></div></div>`).join('')}</div>`},
+ nexts(){return `<ul class="clean">${SIT.next.map(([t,u])=>`<li><a href="${HUB+u}">${esc(t)}</a></li>`).join('')}</ul>`},
+ pins(){return `<div class="cards">${S.pins.map((p,i)=>`<div class="pc"><div class="art" style="background:${ART[(i+2)%4]}">${ic(p.kind==='tool'?'i-doc':p.kind==='topic'?'i-list':'i-layers')}</div><div class="bd"><h4>${esc(p.label)}</h4><p>${esc(p.kind)} · from ${esc(p.from)}</p><div class="row"><button class="btn sm" data-unpin="${i}">Unpin</button></div></div></div>`).join('')||'<p class="soft">Nothing pinned yet.</p>'}</div>`}};
+
+/* ---------- catalogues ---------- */
+const APPS={plan:[SIT.title==='My steps'?'My steps':'My steps: '+SIT.title,'i-list','a1','My situation'],day:['My day: '+new Date().toLocaleDateString('en-US',{weekday:'long'}),'i-route','a2','My day'],saved:['Saved places','i-mark','a3','Saved places'],
+ calendar:['Calendar','i-cal','a4','Calendar'],docs:['Documents','i-doc','a1','Documents'],suggest:['Ideas and who works together','i-bulb','a3','Ideas'],
+ tools:['Tools for this','i-grid','a2','Tools'],pins:['Pinned','i-pin','a4','Pinned'],media:['Local Media Center','i-tv','a2','Media'],
+ backup:['Save or bring back my list','i-doc','a4','Back up'],contacts:['Personal contacts','i-phone','a2','Contacts'],find:['Find in my list','i-search','a3','Find'],review:['Review and copy my plan','i-list','a1','Review'],stretch:['Stretch Your Dollar','i-bulb','a2','Stretch Your Dollar'],navplans:['Saved situation plans','i-route','a3','Saved plans'],
+ help:['Help and getting started','i-help','a3','Help'],settings:['Layouts and settings','i-gear','a4','Settings']};
+const WIDGETS={clock:['Today','i-sun'],next:['Next action','i-flag'],progress:['Progress','i-ring'],countdown:['Next stop','i-route'],note:['Sticky note','i-note'],
+ cal:['This month','i-cal'],media:['Local radio and games','i-tv'],timer:['Focus and calm timer','i-timer'],quick:['Quick settings','i-gear']};
+const ICONS=['plan','day','saved','calendar','docs','media','help'];
+const PINNED=['plan','day','saved','calendar','docs'];
+const HUBTOOLS=[['Letter Helper','Plain-English letters','i-doc','apps/my-list/letter-helper.html'],['Bus planner','Routes to any listing','i-bus','bus-planner.html'],
+ ['Paper to Plan','Turn a paper checklist into a plan','i-list','guide/paper-to-plan'],['Community Navigator','Pick needs, get steps','i-route','guide/community-navigator'],
+ ['Find My Situation','Start a new situation','i-layers','door/101-situations.html'],['Resume starter','Clean resume','i-doc','cat/employment-and-careers.html'],
+ ['Interview practice','One question at a time','i-chat','cat/employment-and-careers.html'],['Call prep','What to say','i-phone','cat/employment-and-careers.html']];
+const CHANNELS=[['Radio','North Country Public Radio','News and weather for the North Country','https://www.ncpr.org/'],['News','WWNY TV 7','Local news from Watertown','https://www.wwnytv.com/'],['News','NNY360 (Watertown Daily Times)','Local news and sports','https://www.nny360.com/'],['Games','Section III high school','Schedules and scores','https://www.section3.org/'],['Weather','National Weather Service','Buffalo forecast and radar, covers Jefferson County','https://www.weather.gov/buf/']];
+/* presets: windows as fractions of the desktop; widgets as [id, column x]. Stacked in order. */
+const PRESETS={
+ help:{n:'Get help',d:'Your situation plan open, with the next action and progress beside it.',win:{plan:[.085,.025,.46,.95]},wd:[['next',.56],['progress',.56],['clock',.775],['note',.775]]},
+ day:{n:'Plan my day',d:'Like a trip planner: the day, your places and the clock.',win:{day:[.085,.025,.42,.95],saved:[.515,.025,.255,.95]},wd:[['clock',.785],['countdown',.785],['cal',.785]]},
+ simple:{n:'Simple',d:'One big window and one widget. Good for a first visit.',win:{plan:[.085,.025,.6,.95]},wd:[['next',.7]]},
+ all:{n:'Everything',d:'Every widget out, so you can trim it down. Open apps from the taskbar.',win:{},wd:[['clock',.085],['next',.085],['progress',.3],['countdown',.3],['note',.515],['cal',.515],['media',.73],['timer',.73],['quick',.73]]}};
+const WALLS=[['arc','Glow','radial-gradient(60% 70% at 50% 120%,transparent 62%,#7cc8ff 66%,transparent 74%),linear-gradient(170deg,#030b22,#06184a)'],['sunset','Sunset','radial-gradient(60% 70% at 50% 120%,transparent 62%,#ff96aa 66%,transparent 74%),linear-gradient(165deg,#160626,#3a0d3e)'],['river','River night','linear-gradient(135deg,#04102b,#0d3a8c)'],['day','Daylight','linear-gradient(135deg,#7fbef0,#0038bb)']];
+
+/* ---------- widget bodies ---------- */
+const WB={
+ clock(){const n=new Date(),hh=n.getHours()%12||12,mm=String(n.getMinutes()).padStart(2,'0');return `<div class="clockbig">${hh}:${mm} <span style="font-size:20px">${n.getHours()<12?'AM':'PM'}</span></div><p style="margin:6px 0 0">${n.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}</p><p class="soft" style="margin:2px 0 0"><a href="https://forecast.weather.gov/MapClick.php?lat=43.9748&lon=-75.9108" target="_blank" rel="noopener">Watertown forecast (weather.gov)</a></p>`},
+ next:()=>B.next(),progress:()=>B.progress(),note:()=>B.note(),cal:()=>B.cal(),
+ countdown(){const n=sorted().find(x=>mins(x.t)>=mins(NOW));if(!n)return '<p>No more stops today.</p>';const r=L[n.id],d=mins(n.t)-mins(NOW);
+  return `<div class="clockbig">${d>=60?Math.floor(d/60)+' h '+(d%60)+' m':d+' min'}</div><p style="margin:6px 0 2px"><b>${esc(r.n)}</b> at ${fmt(n.t)}</p><p class="soft" style="margin:0">${esc(r.a||'')}</p><div class="row" style="margin-top:10px"><a class="btn sm" href="${HUB}bus-planner.html">${ic('i-bus')}Bus there</a><button class="btn sm" data-app="day">Open my day</button></div>`},
+ media(){return `<div class="chan">${CHANNELS.slice(0,3).map(([k,n,d,u],i)=>`<a href="${u}" rel="noopener"><span class="tile" style="background:var(--a${i%4+1})">${ic(k==='Radio'?'i-voice':'i-tv')}</span><span>${esc(n)}<small>${esc(d)}</small></span></a>`).join('')}</div><div class="row" style="margin-top:8px"><button class="btn sm" data-app="media">All channels</button></div>`},
+ timer(){return `<div class="breath" id="breath"></div><div class="timer" id="tmr">${tfmt(T.left)}</div><div class="row" style="justify-content:center"><button class="btn sm primary" id="tGo">${T.h?'Pause':'Start'}</button><button class="btn sm" id="tReset">Reset</button></div><p class="soft" style="text-align:center;margin:8px 0 0;font-size:14px">Breathe in as it grows, out as it shrinks.</p>`},
+ quick(){return `<div class="qs"><button data-q="voice" aria-pressed="${S.voice}">${ic('i-voice')}Voice guide</button><button data-q="big" aria-pressed="${S.big}">${ic('i-text')}Bigger text</button><button data-q="wall">${ic('i-sun')}Wallpaper</button><button data-q="accent" aria-pressed="${S.accent==='dec1'}">${ic('i-layers')}Bright colors</button></div>`}};
+const T={left:120,h:null};const tfmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+
+/* ---------- app bodies ---------- */
+function calMonth(y,m,label,marks){const first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate();let h=`<div><h4>${label}</h4><div class="cal">`+['S','M','T','W','T','F','S'].map(d=>`<span class="h">${d}</span>`).join('')+'<span></span>'.repeat(first);
+ for(let d=1;d<=days;d++){const k=marks[d];h+=`<span class="${k==='today'?'today':k?'has dot':''}" ${k&&k!=='today'?`title="${esc(k)}"`:''}>${d}</span>`}return h+'</div></div>'}
+const A={
+ plan:()=>B.plan(),day:()=>B.day(),saved:()=>B.saved(),tools:()=>B.tools(),pins:()=>B.pins(),
+stretch(){const L2=[['Food assistance','topics/food-assistance.html'],['Grocery stores','topics/groceries-and-food-stores.html'],['Bills and benefits','topics/money-bills-and-benefits.html'],['Discounts','topics/seniors-and-veterans-discounts.html'],['Transportation','topics/transportation-and-getting-around.html'],['Learning','topics/education-and-learning.html'],['Recreation','topics/sports-and-active-recreation.html'],['Food budget guide','guides/stretch-your-food-budget.html'],['Budget tools','guides/budget-tools.html'],['Stock-up guide','guides/when-to-buy-stock-up.html'],['Find My Situation','situations/index.html']];
+  return `<p class="soft" style="margin-top:0">Plan everyday expenses, find local help and make room for things you enjoy. Choose what fits your household.</p><div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:12px">${L2.map(([n,u])=>`<a class="btn sm" href="${HUB+u}">${esc(n)}</a>`).join('')}<a class="btn sm" href="${HUB}specials/stretch-your-dollar/index.html">More Stretch Your Dollar</a></div><p class="soft">Use your step list for shopping, meal planning, bills and errands. Add a date or priority only if useful.</p>`+stepForm('want')},
+ backup(){return bkBox()},
+ contacts(){const c=ctRead();return `<p class="soft" style="margin-top:0">People you want close by. Saved only on this device.</p>${c.length?'<ul class="clean">'+c.map(x=>`<li><b>${esc(x.n||'Contact')}</b> ${x.p?`<a href="tel:${esc(brhTel(x.p))}">${esc(x.p)}</a> `:''}<button class="btn sm" data-ctdel="${esc(x.id)}" aria-label="Remove ${esc(x.n)}">Remove</button></li>`).join('')+'</ul>':'<p>No contacts yet.</p>'}<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><input id="ctName" placeholder="Name" aria-label="Contact name" maxlength="80"><input id="ctPhone" placeholder="Phone" aria-label="Contact phone" maxlength="30"><button class="btn primary" data-ct="add">Add contact</button></div>`},
+ find(){return `<label for="wsQ" class="soft">Search your steps, documents, saved places and contacts</label><input id="wsQ" type="search" placeholder="Type a word" style="width:100%;margin:6px 0"><div id="wsRes" aria-live="polite"><p class="soft">Type at least two letters.</p></div>`},
+ review(){const T=rd(RK.tasks,[])||[],today=new Date().toISOString().slice(0,10),open=T.filter(t=>t&&!t.done),late=open.filter(t=>t.due&&t.due<today),cnt=k=>open.filter(t=>(t.priority||'need')===k).length;return `<p style="margin-top:0"><b>${open.length}</b> steps to do, <b>${T.length-open.length}</b> done${late.length?`, <b>${late.length}</b> past their date`:''}.</p><ul class="clean"><li>Must: ${cnt('must')}</li><li>Need: ${cnt('need')}</li><li>Should: ${cnt('should')}</li><li>Want: ${cnt('want')}</li></ul>${late.length?'<p><b>Past their date</b></p><ul class="clean">'+late.map(t=>`<li>${esc(t.text)} (by ${esc(t.due)})</li>`).join('')+'</ul>':''}<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn primary" data-pl="copy">Copy my plan</button><button class="btn" data-pl="dl">Download my plan</button><button class="btn" data-pl="print">Print my plan</button><button class="btn" data-pl="text">Text my plan to my phone</button></div><div role="status" aria-live="polite" id="plMsg" style="margin-top:10px"></div><details style="margin-top:10px"><summary>Preview</summary><pre style="white-space:pre-wrap">${esc(planText())}</pre></details>`},
+ navplans(){return `<p class="soft" style="margin-top:0">General planning checklist, not eligibility or emergency advice.</p><div id="navplan"></div><p><a class="btn sm" href="${HUB}situations/index.html">Find a situation</a></p>`},
+ calendar(){const _n=new Date(),mk=(y,m)=>{const pre=y+'-'+String(m+1).padStart(2,'0')+'-',o={};(rd(RK.cal,[])||[]).concat((rd(RK.tasks,[])||[]).filter(t=>t&&t.due&&!t.done).map(t=>({date:t.due,title:t.text}))).forEach(c=>{if(c&&String(c.date).startsWith(pre))o[+String(c.date).slice(8,10)]=c.title||'Planned'});if(y===_n.getFullYear()&&m===_n.getMonth())o[_n.getDate()]='today';return o},lab=(y,m)=>new Date(y,m,1).toLocaleDateString('en-US',{month:'long',year:'numeric'}),y2=_n.getMonth()===11?_n.getFullYear()+1:_n.getFullYear(),m2=(_n.getMonth()+1)%12;return `<div class="cal2">${calMonth(_n.getFullYear(),_n.getMonth(),lab(_n.getFullYear(),_n.getMonth()),mk(_n.getFullYear(),_n.getMonth()))}${calMonth(y2,m2,lab(y2,m2),mk(y2,m2))}</div>
+  <h4 style="margin:18px 0 6px">Coming up</h4><ul class="clean">${(()=>{const n=new Date().toISOString().slice(0,10),f=d=>new Date(d+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});const a=(rd(RK.cal,[])||[]).filter(c=>c&&c.date>=n).map(c=>[c.date,c.title||'Planned']).concat((rd(RK.tasks,[])||[]).filter(t=>t&&t.due&&!t.done&&t.due>=n).map(t=>[t.due,t.text])).sort((x,y)=>x[0].localeCompare(y[0])).slice(0,5);return a.length?a.map(([d,t])=>`<li><span><b>${f(d)}</b> · ${esc(t)}</span></li>`).join(''):'<li>Nothing coming up yet.</li>'})()}</ul>`},
+ docs(){const d=S.docs.find(x=>x.id===S.doc)||S.docs[0];return `<div class="ribbon" role="toolbar" aria-label="Document tools">
+  <div class="grp"><button data-cmd="bold" aria-label="Bold"><b>B</b></button><button data-cmd="italic" aria-label="Italic"><i>I</i></button><button data-cmd="underline" aria-label="Underline"><u>U</u></button><button data-cmd="h1" aria-label="Heading">H</button></div>
+  <div class="grp"><button data-cmd="insertUnorderedList" aria-label="Bullet list">• List</button><button data-cmd="check" aria-label="Checkbox line">☐ Check</button><button data-cmd="table" aria-label="Insert table">Table</button></div>
+  <div class="grp"><button data-cmd="read">Read aloud</button><button data-cmd="new">New page</button></div></div>
+  <div class="wbody"><div class="docs"><div class="doclist">${S.docs.map(x=>`<button data-doc="${x.id}" aria-current="${x.id===d.id}">${ic('i-doc')} ${esc(x.title)}</button>`).join('')}<p class="sample">Saved on this device as you type.</p></div><div class="page" id="page" contenteditable="true" spellcheck="true" aria-label="${esc(d.title)}">${d.html}</div></div></div>`},
+ suggest(){return `<div class="set2"><div><h3>${ic('i-bulb')} You may not have thought of</h3>${B.thought()}</div><div><h3>${ic('i-link')} Who works together</h3>${B.works()}<h3 style="margin-top:16px">${ic('i-right')} What often comes next</h3>${B.nexts()}</div></div>`},
+ media(){return `<p class="soft" style="margin-top:0">Local radio, games and weather. Each one opens the official page. Nothing plays by itself.</p><div class="chan">${CHANNELS.map(([k,n,d,u],i)=>`<a href="${u}" rel="noopener"><span class="tile" style="background:var(--a${i%4+1})">${ic(k==='Radio'?'i-voice':k==='Weather'?'i-cloud':'i-tv')}</span><span><b>${esc(n)}</b> · ${k}<small>${esc(d)}</small></span></a>`).join('')}</div><p class="sample">From Dan's Local Media Center notes (Dec 1). Live embeds only where the station allows it.</p>`},
+ help(){const H=[['Getting around your desktop','Down the left is your taskbar. Start opens every app and Hub tool. Icons on the wallpaper open apps in windows. Drag a window by its top bar, size it from the bottom-right corner, and use the buttons on the top bar to shrink, fill the screen, or close it.'],
+  ['Your situation plan','Steps are sorted into Must (today), Need (this week), Should (makes it easier) and Want (when you have room). Tick a step when it is done. Your progress widget fills up as you go.'],
+  ['When something doesn’t work','Every step that can go wrong has a This didn’t work button. Pick what happened and you get the next places to try, in order.'],
+  ['Planning your day','My day works like a trip planner. Add saved places as stops, move them earlier or later, and it checks each place’s hours. The bus planner is one tap away.'],
+  ['Saving places','Tap Save place on any listing in the Hub and it shows up in Saved places here. Saved places stay saved even if you take them off your day.'],
+  ['Documents and notes','Documents is a simple writer for call scripts, lists and letters. The sticky note is for quick reminders. Both save as you type.'],
+  ['Making it yours','Settings has ready-made layouts, wallpapers, brighter colors and bigger text. Turn widgets on or off. Right-click the wallpaper for more.'],
+  ['What is kept, and where','Everything stays on this device. There is no account. Quick Exit leaves right away. Clearing your browser clears My List, so use Save a copy of my list (in Settings) if you want a backup.']];
+  return `<div class="row" style="margin-bottom:12px"><button class="btn primary" data-tour="tour">${ic('i-voice')}Show me around</button><button class="btn" data-guide="1">Ask the guide</button></div>${H.map(([q,a],i)=>`<details class="hlp" ${i?'':'open'}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}`},
+ settings(){const on=new Set(Object.keys(S.wd).filter(k=>S.wd[k].on));return `<div class="set2"><div><h3>Start from a layout</h3>${Object.entries(PRESETS).map(([k,p])=>`<button class="preset" data-preset="${k}" aria-current="${S.preset===k}"><b>${esc(p.n)}${S.preset===k?' · current':''}</b><span>${esc(p.d)}</span></button>`).join('')}
+  <button class="btn sm" data-reset="1">Put everything back</button> <button class="btn sm" data-app="backup">Save or bring back my list</button> <button class="btn sm" data-app="contacts">Contacts</button> <button class="btn sm" data-app="find">Find</button> <button class="btn sm" data-app="review">Review and copy my plan</button></div>
+  <div><h3>Wallpaper</h3><div class="walldots">${WALLS.map(([k,n,g])=>`<button data-wallp="${k}" aria-label="${n}" title="${n}" aria-pressed="${S.wallp===k}" style="background:${g}"></button>`).join('')}</div>
+  <h3>Colors</h3><div class="row" style="margin-bottom:14px"><button class="btn sm" data-accent="hub" aria-pressed="${S.accent==='hub'}">Hub blue</button><button class="btn sm" data-accent="dec1" aria-pressed="${S.accent==='dec1'}">Bright (Dec 1 colors)</button></div>
+  <h3>Reading</h3><div class="row" style="margin-bottom:14px"><button class="btn sm" data-q="big" aria-pressed="${S.big}">Bigger text</button><button class="btn sm" data-q="voice" aria-pressed="${S.voice}">Voice guide</button></div></div>
+  <div><h3>Widgets on your desktop</h3><ul class="clean">${Object.entries(WIDGETS).map(([k,[t]])=>`<li><span>${esc(t)}</span><button class="btn sm" data-toggle="${k}" aria-pressed="${on.has(k)}">${on.has(k)?'On':'Off'}</button></li>`).join('')}</ul></div></div>`},
+ under(){const tasks=allSteps().map(s=>({id:'t-'+s.id,text:s.text,done:!!S.done[s.id],priority:s.tier,resourceId:s.door||undefined,planId:SIT.id,stepId:s.id}));
+  const cal=S.stops.map(x=>({id:'c-'+x.id,resourceId:x.id,title:L[x.id].n,date:DAY,time:x.t,end:x.e,location:L[x.id].a,description:'Planned visit; confirm availability before going.',reminder:'0',planId:SIT.id}));
+  const r2=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[k,Array.isArray(v)?v.map(n=>Math.round(n*1000)/1000):v]));
+  const lay={preset:S.preset,wallpaper:S.wallp,accent:S.accent,bigText:S.big,widgets:Object.fromEntries(Object.entries(S.wd).filter(([,v])=>v.on).map(([k,v])=>[k,[Math.round(v.x*1000)/1000,Math.round((v.y||0)*1000)/1000]])),windows:Object.fromEntries(Object.entries(S.win).map(([k,v])=>[k,{rect:[v.x,v.y,v.w,v.h].map(n=>Math.round(n*1000)/1000),open:v.open,min:!!v.min,max:!!v.max}])),order:S.zo};
+  const K=[['brh_mylist',0,'Saved places. Still a flat list of listing ids. Nothing else goes in here.',S.saved],
+  ['brh_workspace_tasks_v1',0,'Checklist. Same fields; steps add planId and stepId, which older code ignores.',tasks],
+  ['brh_calendar_v1',0,'Calendar and day plan. Same fields plus planId.',cal],
+  ['brh_workspace_docs_v1',0,'Documents and the sticky note. Same store as today.',S.docs.map(d=>({id:d.id,title:d.title}))],
+  ['brh_mylist_plans_v1',1,'One entry per situation or day plan you start.',{[SIT.id]:{situationId:'lost-my-job',county:'jefferson',mode:'help',title:SIT.title,started:'2026-12-06',walls:S.wall}}],
+  ['brh_mylist_pins_v1',1,'Tools, topics and categories you pinned, with where you found them.',S.pins],
+  ['brh_mylist_layout_v1',1,'Your computer: wallpaper, colors, text size, where each widget sits, and each window’s place and size (as fractions of the screen, so it fits any screen).',lay]];
+  return `<p class="soft" style="margin-top:0;max-width:72ch">Situations, categories and topics, tools, specials and search all hand My List the same few things: listing ids, steps with a tier, detours for when it fails, pins, and visits with a date. My List lays them out on the person's own computer. <span class="kn">brh_mylist</span> keeps its exact shape.</p><div class="under">${K.map(([k,nw,d,v])=>`<section><p style="margin:0 0 6px"><span class="kn">${k}</span><span class="tag ${nw?'new':''}">${nw?'New':'Already shipped'}</span></p><p class="soft" style="margin:0">${esc(d)}</p><pre>${esc(JSON.stringify(v,null,1))}</pre></section>`).join('')}</div>
+  <h3 style="margin:16px 0 6px">One situation record (what a situation hands over)</h3><pre>${esc(JSON.stringify({id:'lost-my-job',county:'jefferson',title:SIT.title,mode:'help',steps:allSteps().map(s=>({id:s.id,tier:s.tier,text:s.text,door:s.door||null,role:s.role||null,tool:s.tool||null,gap:!!s.gap,walls:s.walls||[]})),walls:Object.fromEntries(Object.entries(SIT.walls).map(([k,w])=>[k,{label:w.label,route:w.route.map(([t,u])=>({text:t,to:u||null}))}])),you_may_not_have_thought_of:SIT.thought.map(x=>x[1]),works_with:SIT.chain.map(x=>x[0]),next_situations:SIT.next.map(x=>x[0]),tools:SIT.tools.map(x=>x[0])},null,1))}</pre>`}};
+
+/* ---------- desktop geometry ---------- */
+const desk=$('desk');
+const dim=()=>({W:desk.clientWidth,H:desk.clientHeight});
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const shown=new Set(); // phone: windows opened this visit
+function front(){for(let i=S.zo.length-1;i>=0;i--){const w=S.win[S.zo[i]];if(w&&w.open&&!w.min)return S.zo[i]}return null}
+function toFront(id){S.zo=S.zo.filter(x=>x!==id);S.zo.push(id)}
+function cascade(){const n=Object.values(S.win).filter(w=>w.open).length;return [.12+.03*(n%6),.04+.04*(n%6),.5,.82]}
+function openApp(id){if(!APPS[id])return;const w=S.win[id];if(!w){const[x,y,ww,hh]=cascade();S.win[id]={x,y,w:ww,h:hh,open:true}}else{w.open=true;w.min=false}
+ toFront(id);shown.add(id);closeMenus();renderAll();const el=document.querySelector(`[data-win="${id}"] .tb`);el&&el.focus({preventScroll:true})}
+function applyPreset(k){const p=PRESETS[k];S.preset=k;S.win={};S.zo=[];
+ for(const[id,r]of Object.entries(p.win)){S.win[id]={x:r[0],y:r[1],w:r[2],h:r[3],open:true};S.zo.push(id)}
+ S.wd={};p.wd.forEach(([id,x])=>S.wd[id]={on:true,x,y:null});renderAll();stack(p.wd.map(x=>x[0]))}
+function stack(order){const{W,H}=dim();if(!W||!H||isMob())return;const col={};
+ for(const id of order){const w=S.wd[id];if(!w||w.y!=null)continue;const el=document.querySelector(`[data-wd="${id}"]`);if(!el)continue;
+  const k=w.x.toFixed(3);const top=col[k]??H*.025;w.y=top/H;col[k]=top+el.offsetHeight+12}renderAll()}
+
+/* ---------- rendering ---------- */
+const tile=(a,i)=>`<span class="tile" style="background:var(--${a})">${ic(i)}</span>`;
+function renderIcons(){$('dicons').innerHTML=ICONS.map(id=>`<button class="dico" data-app="${id}">${tile(APPS[id][2],APPS[id][1])}<span>${esc(APPS[id][3])}</span></button>`).join('')+
+ `<a class="dico" href="${HUB}">${tile('a4','i-home')}<span>Back to the Hub</span></a>`}
+function renderWidgets(){const{W,H}=dim(),m=isMob();
+ $('widgets').innerHTML=Object.entries(S.wd).filter(([,v])=>v.on).map(([id,v])=>{const ww=Math.round(clamp(W*.205,250,300));const st=m?'':`left:${clamp(v.x*W,0,Math.max(0,W-ww))}px;top:${clamp((v.y??0)*H,0,Math.max(0,H-60))}px;`;
+  return `<section class="wd" data-wd="${id}" style="${st}--ww:${ww}px" aria-label="${esc(WIDGETS[id][0])}"><div class="wh" data-grip="wd"><h3>${ic(WIDGETS[id][1])}${esc(WIDGETS[id][0])}</h3><button class="mini" data-hide="${id}" aria-label="Hide ${esc(WIDGETS[id][0])}">${ic('i-x')}</button></div><div class="wb">${WB[id]()}</div></section>`}).join('')}
+function renderWins(){const{W,H}=dim(),m=isMob(),f=front();const keep={};document.querySelectorAll('.win').forEach(w=>{const b=w.querySelector('.wbody');if(b)keep[w.dataset.win]=b.scrollTop});
+ $('wins').innerHTML=S.zo.filter(id=>S.win[id]&&S.win[id].open&&!S.win[id].min&&(!m||shown.has(id))).map((id,i)=>{const w=S.win[id];const[t,icn,a]=APPS[id];
+  const pw=clamp(w.w*W,300,W),ph=clamp(w.h*H,200,H);const st=`left:${clamp(w.x*W,0,Math.max(0,W-pw))}px;top:${clamp(w.y*H,0,Math.max(0,H-46))}px;width:${pw}px;height:${ph}px;z-index:${10+i}`;
+  const body=id==='docs'?A.docs():`<div class="wbody">${A[id]()}</div>`;
+  return `<section class="win ${w.max?'max':''} ${id===f?'front':''}" data-win="${id}" style="${st}" role="dialog" aria-label="${esc(t)}"><div class="tb" data-grip="win" tabindex="0" aria-label="${esc(t)}. Arrow keys move it, Shift and arrows size it.">${tile(a,icn)}<h2>${esc(t)}</h2><div class="ctl"><button data-min="${id}" aria-label="Minimize">${ic('i-min')}</button><button class="mx" data-max="${id}" aria-label="${w.max?'Restore':'Fill the screen'}">${ic('i-max')}</button><button class="cl" data-close="${id}" aria-label="Close">${ic('i-x')}</button></div></div>${body}</section>`}).join('');
+ document.querySelectorAll('.win').forEach(w=>{const b=w.querySelector('.wbody');if(b&&keep[w.dataset.win])b.scrollTop=keep[w.dataset.win]});mountNav()}
+function renderTaskbar(){const f=front();const ids=[...PINNED,...Object.keys(S.win).filter(k=>S.win[k].open&&!PINNED.includes(k))];
+ $('pinned').innerHTML=ids.map(id=>{const w=S.win[id];const run=w&&w.open;return `<button class="tb-b ${run?'run':''} ${id===f?'front':''} ${PINNED.includes(id)?'':'hide-m'}" data-task="${id}" data-tip="${esc(APPS[id][3])}" aria-label="${esc(APPS[id][3])}${run?' (open)':''}">${tile(APPS[id][2],APPS[id][1])}</button>`}).join('')}
+function renderTop(){const st=allSteps();$('pMust').innerHTML=`<b>${st.filter(s=>s.tier==='must'&&!S.done[s.id]).length}</b> Musts left`;const f=sorted()[0];$('pNext').innerHTML=`Next stop <b>${f?fmt(f.t):'none'}</b>`}
+function renderStart(q=''){q=q.toLowerCase();const ap=Object.entries(APPS).filter(([,a])=>!q||a.join(' ').toLowerCase().includes(q));const tl=HUBTOOLS.filter(t=>!q||t.join(' ').toLowerCase().includes(q));
+ $('sapps').innerHTML=ap.map(([id,a])=>`<button class="dico" data-app="${id}">${tile(a[2],a[1])}<span>${esc(a[3])}</span></button>`).join('')||'<p class="soft">No app by that name.</p>';
+ $('stools').innerHTML=tl.map(([n,d,i],k)=>`<a href="${HUB+HUBTOOLS.find(t=>t[0]===n)[3]}">${tile('a'+(k%4+1),i)}<span>${esc(n)}<small>${esc(d)}</small></span></a>`).join('')||`<p class="soft">Press Enter to search the Hub for “${esc(q)}”.</p>`}
+let NAVOFF=null;
+function mountNav(){const el=$('navplan');if(!el)return;import('/guide/navigator-plans.mjs').then(m=>{if(NAVOFF)try{NAVOFF()}catch(e){};NAVOFF=m.mountNavigatorPlans(el,HUB+'guide/community-navigator.html')}).catch(()=>{el.textContent='Your saved Community Navigator plan is on this device. Open Community Navigator to see it.'})}
+function renderAll(){document.body.dataset.wall=S.wallp;document.body.dataset.accent=S.accent;document.body.classList.toggle('bigtext',S.big);
+ renderIcons();renderWidgets();renderWins();renderTaskbar();renderTop();save()}
+
+/* ---------- dragging windows and widgets ---------- */
+let D=null;
+desk.addEventListener('pointerdown',e=>{const g=e.target.closest('[data-grip]');const win=e.target.closest('.win');
+ if(win&&win.dataset.win!==front()){toFront(win.dataset.win);document.querySelectorAll('.win').forEach(w=>{w.classList.toggle('front',w===win);w.style.zIndex=10+S.zo.filter(id=>S.win[id].open).indexOf(w.dataset.win)});renderTaskbar();save()}
+ if(!g||e.target.closest('button')||isMob())return;const el=g.parentElement;if(el.classList.contains('max'))return;
+ D={el,kind:g.dataset.grip,id:el.dataset.win||el.dataset.wd,sx:e.clientX,sy:e.clientY,ox:el.offsetLeft,oy:el.offsetTop};el.classList.add('dragging');g.setPointerCapture(e.pointerId)});
+desk.addEventListener('pointermove',e=>{if(!D)return;const{W,H}=dim();D.el.style.left=clamp(D.ox+e.clientX-D.sx,-D.el.offsetWidth+120,W-80)+'px';D.el.style.top=clamp(D.oy+e.clientY-D.sy,0,H-46)+'px'});
+function endDrag(){if(!D)return;const{W,H}=dim();const o=D.kind==='win'?S.win[D.id]:S.wd[D.id];o.x=D.el.offsetLeft/W;o.y=D.el.offsetTop/H;D.el.classList.remove('dragging');D=null;S.preset='custom';save()}
+desk.addEventListener('pointerup',endDrag);desk.addEventListener('pointercancel',endDrag);
+/* resize from the corner: read the new size back */
+document.addEventListener('pointerup',()=>{if(isMob())return;const{W,H}=dim();document.querySelectorAll('.win:not(.max)').forEach(el=>{const w=S.win[el.dataset.win];const nw=el.offsetWidth/W,nh=el.offsetHeight/H;if(Math.abs(nw-w.w)>.005||Math.abs(nh-w.h)>.005){w.w=nw;w.h=nh;S.preset='custom';save()}})});
+/* keyboard: arrows move a focused window, Shift+arrows size it */
+desk.addEventListener('keydown',e=>{const tb=e.target.closest('.tb');if(!tb||!/^Arrow/.test(e.key)||isMob())return;e.preventDefault();const id=tb.parentElement.dataset.win,w=S.win[id];const{W,H}=dim();const dx=(e.key==='ArrowRight')-(e.key==='ArrowLeft'),dy=(e.key==='ArrowDown')-(e.key==='ArrowUp');
+ if(e.shiftKey){w.w=clamp(w.w+dx*24/W,300/W,1);w.h=clamp(w.h+dy*24/H,200/H,1)}else{w.x=clamp(w.x+dx*24/W,0,1);w.y=clamp(w.y+dy*24/H,0,1)}renderAll();document.querySelector(`[data-win="${id}"] .tb`).focus()});
+addEventListener('resize',()=>{clearTimeout(window._rz);window._rz=setTimeout(renderAll,120)});
+
+/* ---------- menus ---------- */
+function closeMenus(){$('start').classList.remove('on');$('startBtn').setAttribute('aria-expanded','false');$('ctx').classList.remove('on')}
+const CTX=[['note','i-note','New note'],['stop','i-route','Add a stop to my day'],['tidy','i-tidy','Tidy windows side by side'],['show','i-desktop','Show desktop'],['wall','i-sun','Next wallpaper'],['settings','i-gear','Layouts and settings'],['tour','i-voice','Show me around']];
+desk.addEventListener('contextmenu',e=>{if(e.target.closest('.win,.wd,#start,.guide,input,textarea,[contenteditable]'))return;e.preventDefault();const r=desk.getBoundingClientRect();const c=$('ctx');
+ c.innerHTML=CTX.map(([k,i,t])=>`<button role="menuitem" data-act="${k}">${ic(i)}${t}</button>`).join('');c.classList.add('on');c.style.left=Math.max(0,Math.min(e.clientX-r.left,r.width-c.offsetWidth-8))+'px';c.style.top=Math.max(0,Math.min(e.clientY-r.top,r.height-c.offsetHeight-8))+'px';c.querySelector('button').focus()});
+function act(k){closeMenus();
+ if(k==='note'){if(!S.wd.note)S.wd.note={on:true,x:.56,y:.05};S.wd.note.on=true;renderAll();const t=$('noteTxt');t&&t.focus();return}
+ if(k==='stop'){openApp('day');setTimeout(()=>{const s=$('addStop');s&&(s.scrollIntoView({block:'center'}),s.focus())},30);return}
+ if(k==='tidy'){const ids=S.zo.filter(id=>S.win[id].open&&!S.win[id].min);if(!ids.length){toast('No open windows to tidy.');return}const x0=.085,wd=(1-x0-.01)/ids.length;ids.forEach((id,i)=>Object.assign(S.win[id],{x:x0+i*wd,y:.02,w:wd-.008,h:.96,max:false}));renderAll();toast('Windows lined up side by side.');return}
+ if(k==='show'){Object.values(S.win).forEach(w=>w.open&&(w.min=true));renderAll();return}
+ if(k==='wall'){const i=WALLS.findIndex(w=>w[0]===S.wallp);S.wallp=WALLS[(i+1)%WALLS.length][0];renderAll();toast('Wallpaper: '+WALLS[(i+1)%WALLS.length][1]+'.');return}
+ if(k==='settings'){openApp('settings');return}
+ if(k==='tour'){openGuide(true);startTour('tour')}}
+
+/* ---------- guide ---------- */
+const TOURS={
+ tour:{n:'Show me around',steps:[
+  ['#topbar','This bar across the top is your Today ribbon. It shows the weather, how many Musts are left, and your next stop. The red button opens urgent needs: where to turn, if something can’t wait.'],
+  ['#taskbar','Down the left is your taskbar, like on a computer. Start opens every app and Hub tool. Apps with a line beside them are open.'],
+  ['[data-win=plan]','This window holds your steps. They are sorted into Must, Need, Should and Want. Tick a box when a step is done.',()=>openApp('plan')],
+  ['[data-g^=detour]','If a step does not work, tap This didn’t work. I will show you the way around it.'],
+  ['[data-win=day]','This is your day, like a trip planner. I check each place’s hours for you.',()=>openApp('day')],
+  ['[data-win=day] .tb','Drag any window by its top bar. Pull the bottom-right corner to make it bigger. Widgets on the wallpaper move the same way.'],
+  ['#bSettings','Settings has ready-made layouts, wallpapers, brighter colors and bigger text. You can also right-click the wallpaper.'],
+  ['#bGuide','You can open me any time from here. Ask me how to do something on your desktop.']]},
+ first:{n:'What do I do first?',steps:[['[data-wd=next]',()=>{const nx=allSteps().find(s=>!S.done[s.id]);return nx?'Start here: '+nx.text+'. It is a '+nx.tl+', so today is best.'+(nx.gap?' The Hub does not have a listing for this one yet.':''):'Everything on your plan is done. Nice work.'},()=>{if(!S.wd.next||!S.wd.next.on){S.wd.next={on:true,x:.56,y:.03};renderAll()}}],['[data-win=plan] [data-g=tier-must]','These are your Musts. When they are done, the Needs come next.',()=>openApp('plan')]]},
+ stop:{n:'How do I add a stop?',steps:[['[data-win=day]','Your day opens in its own window.',()=>openApp('day')],['[data-g=addstop]','Pick a saved place in this box, then tap Add stop. I put it after your last stop and check that it is open.']]},
+ fail:{n:'Something didn’t work',steps:[['[data-g^=detour]','Tap This didn’t work on the step that went wrong.',()=>{S.open='ui';openApp('plan')}],['[data-g=dc]','Pick what happened. Each choice shows the next places to try, in order.']]},
+ arrange:{n:'How do I set it up my way?',steps:[['.win.front .tb','Drag a window by its top bar. Pull the bottom-right corner to size it. The buttons on the right shrink it, fill the screen, or close it.',()=>{if(!front())openApp('plan')}],['#bTidy','Too many windows? Tidy lines them up side by side.'],['[data-win=settings]','Here you can start from a ready-made layout, pick a wallpaper and colors, and turn widgets on or off.',()=>openApp('settings')]]},
+ closed:{n:'Is everything open today?',steps:[['[data-g=closed]',()=>{const b=sorted().filter(x=>hours(x.id,x.t,x.e)[0]==='warn');return b.length?b.map(x=>L[x.id].n).join(' and ')+(b.length>1?' are':' is')+' closed at that time. Tap Move to a day it’s open.':'Every stop is open when you plan to be there.'},()=>openApp('day')]]}};
+let G={t:null,i:0};
+function speak(t){$('say').textContent=t;if(!S.voice||!('speechSynthesis' in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.rate=.95;u.onstart=()=>$('guide').classList.add('speaking');u.onend=u.onerror=()=>$('guide').classList.remove('speaking');speechSynthesis.speak(u)}catch{}}
+function spot(sel){document.querySelectorAll('.spot').forEach(e=>e.classList.remove('spot'));const el=document.querySelector(sel);if(el){el.classList.add('spot');el.scrollIntoView({behavior:reduce()?'auto':'smooth',block:'nearest'})}return el}
+function play(){const st=TOURS[G.t].steps[G.i];if(st[2])st[2]();const txt=typeof st[1]==='function'?st[1]():st[1];
+ const el=spot(st[0]);speak(el?txt:txt+' (That piece is not on your desktop right now. Turn it on in Settings.)');
+ $('gNav').style.display='';$('gStep').textContent=(G.i+1)+' of '+TOURS[G.t].steps.length;$('gPrev').disabled=G.i===0;$('gNext').textContent=G.i===TOURS[G.t].steps.length-1?'Done':'Next'}
+function startTour(k){G={t:k,i:0};play()}
+$('topics').innerHTML=Object.entries(TOURS).map(([k,t])=>`<button class="btn sm" data-tour="${k}">${esc(t.n)}</button>`).join('');
+const MATCH=[[/first|start|begin|what now|today/,'first'],[/stop|add.*(day|place)|errand|trip/,'stop'],[/didn|not work|denied|fail|wrong|stuck/,'fail'],[/move|arrange|bigger|size|hide|layout|widget|desktop|window|wallpaper|color|my way/,'arrange'],[/open|hours|closed/,'closed'],[/around|tour|how.*work|help me use|show/,'tour']];
+$('ask').onsubmit=e=>{e.preventDefault();const q=$('askq').value.toLowerCase().trim();if(!q)return;const m=MATCH.find(([r])=>r.test(q));
+ if(m)startTour(m[1]);else{$('gNav').style.display='none';speak('I can help with your desktop and this site. Try: what do I do first, how do I add a stop, or something didn’t work. To find a service, use the search box at the top.')}$('askq').value=''};
+function openGuide(on){$('guide').classList.toggle('on',on);desk.classList.toggle('g-on',on);$('bGuide').setAttribute('aria-pressed',on);if(!on){try{speechSynthesis.cancel()}catch{}document.querySelectorAll('.spot').forEach(e=>e.classList.remove('spot'))}}
+
+/* ---------- actions ---------- */
+function addDay(id){if(!id)return;if(!S.stops.some(x=>x.id===id)){const last=sorted().slice(-1)[0];const[h,m]=(last?last.e:'08:00').split(':').map(Number);const p=n=>String(n).padStart(2,'0');S.stops.push({id,t:p(h+1)+':'+p(m),e:p(h+2)+':'+p(m)});if(!S.saved.includes(id))S.saved.push(id)}toast('Added to Tuesday.')}
+function quick(k){if(k==='voice'){S.voice=!S.voice;$('voiceBtn').setAttribute('aria-pressed',S.voice);$('voiceBtn').textContent=S.voice?'Voice on':'Voice off';if(!S.voice)try{speechSynthesis.cancel()}catch{}}
+ if(k==='big')S.big=!S.big;if(k==='accent')S.accent=S.accent==='dec1'?'hub':'dec1';if(k==='wall'){act('wall');return}renderAll()}
+function tick(){if(T.left<=0){clearInterval(T.h);T.h=null;notify('Timer','Time’s up. Nice work taking a breather.','i-timer');T.left=120}else T.left--;const t=$('tmr');if(t)t.textContent=tfmt(T.left);const g=$('tGo');if(g)g.textContent=T.h?'Pause':'Start';$('breath')?.classList.toggle('go',!!T.h)}
+document.addEventListener('input',e=>{if(e.target.id==='wsQ')wsFind(e.target.value)});
+document.addEventListener('change',e=>{if(e.target.id==='bkFile'){bkRead(e.target.files&&e.target.files[0]).then(()=>renderAll());return}
+const id=e.target.dataset.step;if(id){S.done[id]=e.target.checked;renderAll();if(e.target.checked)toast('Nice. Checked off.')}});
+document.addEventListener('input',e=>{if(e.target.id==='noteTxt'){S.note=e.target.value;save()}if(e.target.id==='page'){const d=S.docs.find(x=>x.id===S.doc);if(d){d.html=e.target.innerHTML;d.title=(e.target.querySelector('h1')?.textContent||d.title).slice(0,60);save()}}if(e.target.id==='sq')renderStart(e.target.value)});
+document.addEventListener('mousedown',e=>{if(e.target.closest('[data-cmd]'))e.preventDefault()});
+document.addEventListener('click',e=>{
+ if(!e.target.closest('#start,#startBtn,#ctx'))closeMenus();
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(b.id==='startBtn'){const on=!$('start').classList.contains('on');closeMenus();if(on){renderStart();$('start').classList.add('on');b.setAttribute('aria-expanded','true');$('sq').value='';$('sq').focus()}return}
+ if(d.act){act(d.act);return}
+ if(b.id==='bNote'){act('note');return}if(b.id==='bStop'){act('stop');return}if(b.id==='bTidy'){act('tidy');return}if(b.id==='bShow'){act('show');return}
+ if(b.id==='bSettings'){openApp('settings');return}if(b.id==='bHelp'){openApp('help');return}
+ if(b.id==='bGuide'||d.guide){const on=d.guide?true:!$('guide').classList.contains('on');openGuide(on);if(on&&!G.t)speak($('say').textContent);return}
+ if(b.id==='gClose'){openGuide(false);return}
+ if(b.id==='voiceBtn'){quick('voice');return}
+ if(b.id==='gNext'){if(G.i<TOURS[G.t].steps.length-1){G.i++;play()}else{$('gNav').style.display='none';document.querySelectorAll('.spot').forEach(x=>x.classList.remove('spot'));speak('That’s it. Ask me anything else about your desktop.')}return}
+ if(b.id==='gPrev'){if(G.i>0){G.i--;play()}return}
+ if(b.id==='tGo'){if(T.h){clearInterval(T.h);T.h=null}else T.h=setInterval(tick,1000);tick.call(null,T.left++);return}
+ if(b.id==='tReset'){clearInterval(T.h);T.h=null;T.left=120;tick.call(null,T.left++);return}
+ if(d.tour){openGuide(true);startTour(d.tour);return}
+ if(d.app){openApp(d.app);return}
+ if(d.task){const w=S.win[d.task];if(w&&w.open&&!w.min&&front()===d.task&&!isMob()){w.min=true;renderAll()}else openApp(d.task);return}
+ if(d.min){S.win[d.min].min=true;shown.delete(d.min);renderAll();return}
+ if(d.max){S.win[d.max].max=!S.win[d.max].max;renderAll();return}
+ if(d.close){S.win[d.close].open=false;S.win[d.close].max=false;shown.delete(d.close);renderAll();return}
+ if(d.q){quick(d.q);return}
+ if(d.preset){applyPreset(d.preset);S.win.settings={x:.3,y:.08,w:.5,h:.8,open:true,min:true};S.zo.push('settings');renderAll();toast(PRESETS[d.preset].n+' layout. Move anything you like.');return}
+ if(d.reset){applyPreset('help');S.wallp='arc';S.accent='hub';S.big=false;renderAll();toast('Back to the starting layout.');return}
+ if(d.wallp){S.wallp=d.wallp;renderAll();return}
+ if(d.accent){S.accent=d.accent;renderAll();return}
+ if(d.toggle){const w=S.wd[d.toggle];if(w&&w.on)w.on=false;else{S.wd[d.toggle]={on:true,x:.56,y:.04};}S.preset='custom';renderAll();return}
+ if(d.hide){S.wd[d.hide].on=false;S.preset='custom';renderAll();toast('Widget hidden. Turn it back on in Settings.');return}
+ if(d.doc){S.doc=d.doc;renderAll();return}
+ if(d.cmd){const p=$('page');if(!p)return;p.focus();
+  if(d.cmd==='h1')document.execCommand('formatBlock',false,'h1');else if(d.cmd==='check')document.execCommand('insertText',false,'☐ ');
+  else if(d.cmd==='table')document.execCommand('insertHTML',false,'<table><tr><td>What</td><td>When</td></tr><tr><td>&nbsp;</td><td>&nbsp;</td></tr></table><p></p>');
+  else if(d.cmd==='read'){const was=S.voice;S.voice=true;speak(p.innerText.slice(0,600));S.voice=was;$('say').textContent='Reading your page aloud.'}
+  else if(d.cmd==='new'){const id='d'+Date.now();S.docs.push({id,title:'Untitled page',html:'<h1>Untitled page</h1><p></p>'});S.doc=id;renderAll();$('page')?.focus();return}
+  else document.execCommand(d.cmd);p.dispatchEvent(new Event('input',{bubbles:true}));return}
+ if(d.check){S.done[d.check]=true;renderAll();toast('Nice. Checked off.');return}
+ if(d.open){S.open=S.open===d.open?null:d.open;renderAll();return}
+ if(d.wall){S.wall[d.for]=d.wall;renderAll();return}
+ if(d.save){const i=S.saved.indexOf(d.save);if(i<0){S.saved.push(d.save);toast('Saved to My List.')}else{S.saved.splice(i,1);S.stops=S.stops.filter(x=>x.id!==d.save);toast('Removed from My List.')}renderAll();return}
+ if(d.day){addDay(d.day);renderAll();return}
+ if(d.ct==='add'){const n=($('ctName').value||'').trim(),p=($('ctPhone').value||'').trim();if(!n&&!p){toast('Type a name or phone first.');return}const a=ctRead();a.push({n,p,id:'c'+Date.now().toString(36)});ctWrite(a);renderAll();toast('Contact saved.');return}
+ if(d.ctdel){ctWrite(ctRead().filter(x=>x.id!==d.ctdel));renderAll();return}
+ if(d.pl){const t=planText(),m=$('plMsg');if(d.pl==='copy'){(navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{if(m)m.textContent='Copied. Paste it anywhere.'}).catch(()=>{if(m)m.textContent='Copy was blocked. Use Download instead.'})}else if(d.pl==='text'){const body=t.length>1200?t.slice(0,1200)+'\n(more in My List)':t;location.href='sms:?&body='+encodeURIComponent(body);if(m)m.textContent='Your messages app should open with your plan in it. Nothing is sent unless you press Send there.'}else if(d.pl==='dl'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain'}));a.download='my-plan.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);if(m)m.textContent='Saved my-plan.txt to your downloads.'}else{const w=window.open('','_blank');if(w){w.document.write('<pre style="font:16px sans-serif;white-space:pre-wrap"></pre>');w.document.querySelector('pre').textContent=t;w.document.close();w.print()}else if(m)m.textContent='Printing was blocked. Use Download instead.'}return}
+ if(d.bk==='save'){bkSave();renderAll();return}
+ if(d.bk==='stuff'){bkStuff();renderAll();return}
+ if(d.bk==='restore'){bkRestore();renderAll();return}
+ if(d.addstop){addDay($('addStop').value);renderAll();return}
+ if(d.addtask){const v=($('newStep').value||'').trim();if(!v){toast('Type the step first.');return}addTask(v,$('newDue').value,$('newPrio').value);S.draft='';renderAll();toast('Step added to My situation.');return}
+ if(d.up||d.down){const ss=sorted();const i=ss.findIndex(x=>x.id===(d.up||d.down));const j=d.up?i-1:i+1;if(ss[j]){const a=ss[i],c=ss[j];[a.t,c.t]=[c.t,a.t];[a.e,c.e]=[c.e,a.e]}renderAll();return}
+ if(d.rm){S.stops=S.stops.filter(x=>x.id!==d.rm);toast('Stop removed. The place stays saved.');renderAll();return}
+ if(d.fri){S.stops=S.stops.filter(x=>x.id!==d.fri);toast('Moved to Friday, the day it’s open.');renderAll();return}
+ if(d.pin){if(!S.pins.some(p=>p.label===d.pin))S.pins.push({kind:'category',ref:d.url.replace('cat/','').replace('.html',''),label:d.pin,from:'You may not have thought of'});toast('Pinned to My List.');renderAll();return}
+ if(d.pintool){if(!S.pins.some(p=>p.label===d.pintool))S.pins.push({kind:'tool',ref:d.pintool.toLowerCase().replace(/\W+/g,'-'),label:d.pintool,from:'Tools for this'});toast('Pinned to My List.');renderAll();return}
+ if(d.unpin){S.pins.splice(+d.unpin,1);renderAll();return}
+});
+document.addEventListener('submit',e=>{if(e.target.matches&&e.target.matches('[data-g=addtask]')){e.preventDefault();const b=e.target.querySelector('[data-addtask]');if(b)b.click()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('start').classList.contains('on')||$('ctx').classList.contains('on')){closeMenus();$('startBtn').focus()}else if($('guide').classList.contains('on'))openGuide(false)}});
+$('find').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim();if(q)location.href=HUB+'search?q='+encodeURIComponent(q)};
+$('sfind').onsubmit=e=>{e.preventDefault();const q=$('sq').value.trim();const a=Object.entries(APPS).find(([,x])=>x.join(' ').toLowerCase().includes(q.toLowerCase()));if(q&&a)openApp(a[0]);else if(q)location.href=HUB+'search?q='+encodeURIComponent(q)};
+$('voiceBtn').setAttribute('aria-pressed',S.voice);$('voiceBtn').textContent=S.voice?'Voice on':'Voice off';
+
+/* ---------- boot ---------- */
+if(fresh)applyPreset('help');else renderAll();
+realDetails().then(()=>renderAll());
+window.addEventListener('brh-mylist-updated',()=>{S.saved=realIds();realDetails().then(()=>renderAll())});
+S.zo.forEach(id=>S.win[id]&&S.win[id].open&&shown.add(id));if(isMob())shown.clear();
+(function(){const h=new URLSearchParams(location.hash.slice(1));
+ if(h.has('shelf54')){const t=h.get('shelf54').trim().slice(0,200);if(t){S.draft='Explore '+t+' resources';openApp('plan')}}
+ else if(location.hash==='#plans27')openApp('navplans');
+ else if(location.hash==='#stretch77')openApp('stretch')})();
+
+setTimeout(()=>{$('boot').classList.add('gone');setTimeout(()=>{const n=new Date().toISOString().slice(0,10),t=(rd(RK.tasks,[])||[]).filter(x=>x&&x.due&&!x.done&&x.due>=n).sort((a,b)=>a.due.localeCompare(b.due))[0];if(t)notify('Coming up',t.text+' · due '+new Date(t.due+'T12:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}),'i-cal')},700)},reduce()?50:1100);
+$('boot').onclick=()=>$('boot').classList.add('gone');
+
+}
+
+</script>
+<script>(function(){var e=document.getElementById("tbClock");function t(){var n=new Date();e.innerHTML="<b>"+(n.getHours()%12||12)+":"+String(n.getMinutes()).padStart(2,"0")+"</b>"+(n.getHours()<12?"AM":"PM")+"<br>"+n.toLocaleDateString("en-US",{weekday:"short"})+" "+(n.getMonth()+1)+"/"+n.getDate()}if(e){t();setInterval(t,30000)}})();</script>
+<!-- BRH SHELL BOTTOM -->
+<footer class="sh-foot" id="sh-foot">
+ <div class="sh-foot-in">
+  <p class="sh-contact">Can't find something? Email <a href="mailto:jefferson@resourcehubs.org">jefferson@resourcehubs.org</a>. A real person reads it.</p>
+  <p>Jefferson Resources Hub, Jefferson County, NY. Check with providers for current hours and availability.</p>
+  <nav aria-label="Hub links"><a href="/privacy.html">Privacy</a><a href="/tools/contact.html">Contact &amp; corrections</a><a href="/tools/share.html">Share the Hub</a><a href="/offline-readiness.html">Check offline availability</a><a href="/support.html">Support the Hub</a><a href="../tools/community-tools.html">All tools</a><a href="../terms.html">Copyright &amp; terms</a><a href="../index.html#crisis-help">Immediate help</a></nav>
+  
+    </div>
+</footer>
+<button type="button" class="brhg-pill sh-top" id="sh-top" aria-label="Back to top">↑ Top</button>
+<button type="button" class="brhg-pill brhg-pill--crimson sh-qx-float" data-quick-exit aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+<script src="/mylist-store.js"></script>
+<script src="/urgent66.js" defer></script>
+<script src="/page-translate.js" defer></script>
+<script src="/assets/reader-helper.js" defer></script>
+<script src="/assets/local-qr.js" defer></script>
+<script src="/assets/voice-dictate.js" defer></script>
+<script src="/assets/my-list-drawer.js" defer></script>
+<script src="../assets/shell.js" defer></script>
+<!-- /BRH SHELL BOTTOM -->
+
+<script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
+
+</body>
+</html>

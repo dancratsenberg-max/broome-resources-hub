@@ -1,0 +1,66 @@
+/*r92 Dan Dec 14 2026: Safety & Crisis Help build order (call strip, smaller header, search cleanup, contrast, call links on cards). This page only.*/
+.sr92-strip{background:#7a0f1d;color:#fff;padding:10px max(2.4vw,12px) 12px;border-bottom:3px solid #f1d6a2;position:relative;z-index:5}
+.sr92-strip h2{margin:0 0 8px;font-size:17px;line-height:1.25;font-weight:800;color:#fff}
+.sr92-calls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.sr92-calls li{display:flex;gap:6px;margin:0}
+.sr92-calls a{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:54px;padding:6px 12px;border-radius:14px;background:#fff;color:#5c0a15;text-decoration:none;font-weight:800;font-size:18px;line-height:1.15;border:2px solid #fff}
+.sr92-calls a small{display:block;font-weight:600;font-size:13px;line-height:1.2;color:#3b1218;margin-top:2px}
+.sr92-calls a:focus-visible,.sr92-more a:focus-visible,.sr92-tel:focus-visible{outline:3px solid #f1d6a2;outline-offset:2px}
+.sr92-more{margin:8px 0 0;font-size:15px;line-height:1.4;color:#fff}
+.sr92-more a{color:#fff;font-weight:800;text-decoration:underline}
+@media(max-width:760px){.sr92-calls{grid-template-columns:repeat(2,minmax(0,1fr))}.sr92-calls a{font-size:17px;min-height:52px}}
+/* header: listings above the fold */
+body[data-page=topic] .top{padding:6px 0 8px}
+body[data-page=topic] .top .river{display:none}
+#guide,#mic,#scope{display:none!important}
+body[data-page=topic] .head{padding:6px 0 4px;align-items:center}
+body[data-page=topic] .head h1{color:#111;text-shadow:none;background:rgba(255,250,240,.95);padding:4px 14px 6px;border-radius:14px;display:inline-block;font-size:clamp(26px,3.4vw,40px)}
+body[data-page=topic] .stats{background:rgba(1,24,96,.86);padding:6px 14px;border-radius:14px;gap:16px}
+body[data-page=topic] .stats div{color:#f6dca8}
+body[data-page=topic] .stats b{font-size:22px}
+body[data-page=topic] .crumb a{display:inline-block;background:rgba(1,24,96,.86);color:#fff3dc;padding:4px 12px;border-radius:9999px;text-decoration:none}
+/* shell: emblem and lettering bigger, black on light; one Ask (it sits beside Search below); My List and My stuff match */
+.sh-brand img{width:52px;height:52px}
+.sh-brand>span{background:rgba(255,250,240,.95);padding:4px 10px;border-radius:12px}
+.sh-brand b,.sh-brand small{color:#111!important;text-shadow:none!important}
+.sh-brand b{font-size:1.15em}
+.sh-btns a[href$="ask/index.html"]{display:none!important}
+.sh-btns a.brhg-pill,.sh-btns button.brhg-pill{font-family:inherit;font-size:15px;font-weight:700;line-height:1;box-sizing:border-box;text-decoration:none}
+.sh-es{display:inline-block;background:rgba(1,24,96,.86);color:#fff3dc;padding:4px 12px;border-radius:10px}
+.sh-es a{color:#f6dca8}
+/* sign in: left corner, quieter than Support */
+#brh-acctbar a[href="/account/"]{background:rgba(16,39,70,.82)!important;color:#fff3dc!important;font-weight:600!important;font-size:14px!important;padding:6px 14px!important;min-height:36px!important;border:1px solid rgba(255,255,255,.30)!important}
+/* search: Search inside the box, Ask beside it, same gold; one plain line */
+#sform{grid-template-columns:minmax(0,1fr) auto auto}
+#sform .sr92-go,#sform .sr92-ask{min-height:52px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800}
+#q{background:#fffaf0;color:#111}
+#q::placeholder{color:#4a5563;opacity:1}
+.sr92-how{margin:6px 0 0;font-size:14px;line-height:1.4;color:#fff3dc;background:rgba(1,24,96,.86);padding:4px 12px;border-radius:10px;display:inline-block}
+@media(max-width:420px){#sform{grid-template-columns:minmax(0,1fr) auto}#sform .sr92-ask{grid-column:1/-1}}
+/* readable cards and rails */
+.card.brhg-panel{background-color:rgba(1,24,96,.88)}
+.card>button{color:#fff3dc}
+.card .sn{color:#fff3dc}
+.card .meta{color:#dce6f2}
+.card .meta .sh{color:#f6dca8}
+.card .det{color:#fff3dc}
+.opt{background:rgba(1,24,96,.86);color:#fff3dc;padding:4px 10px;border-radius:10px;display:inline-block}
+.rail.brhg-glass{background-color:rgba(1,24,96,.84)}
+.rail .empty,.rail .rnote{color:#fff3dc}
+@media(min-width:761px){.rail{position:sticky;top:8px;max-height:calc(100vh - 16px);overflow:auto;overscroll-behavior:contain}}
+/* call line on every card face */
+.sr92-face{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding:0 18px 12px}
+.sr92-tel{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border-radius:9999px;background:#f1d6a2;color:#102746;font-weight:800;font-size:15.5px;text-decoration:none}
+.sr92-tel small{font-weight:600;font-size:12.5px;color:#102746}
+.sr92-none,.sr92-note{flex-basis:100%;font-size:14px;line-height:1.4;color:#fff3dc}
+.sr92-none a{color:#f6dca8;font-weight:700}
+.sr92-also{font-size:14px;color:#fff3dc}
+/* topics with no listings yet: where to turn, never a dead end */
+.sr92-route{font-size:14.5px;line-height:1.45;color:#fff3dc;padding:6px 4px}
+.sr92-route p{margin:0 0 6px}
+.sr92-route a:not(.sr92-tel):not(.brhg-pill){color:#f6dca8;font-weight:700}
+.sr92-tell{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:700}
+.sr92-tellrow{margin:10px 4px 2px}
+html.a-plain .sr92-face *,html.a-night .sr92-face *,html.a-plain .sr92-route,html.a-night .sr92-route,html.a-plain .sr92-how,html.a-night .sr92-how{background:inherit;color:inherit}
+html.a-plain .card.brhg-panel,html.a-night .card.brhg-panel,html.a-plain .rail.brhg-glass,html.a-night .rail.brhg-glass,html.a-plain .stats,html.a-night .stats,html.a-plain .crumb a,html.a-night .crumb a,html.a-plain .sh-es,html.a-night .sh-es,html.a-plain .opt,html.a-night .opt{background:inherit;color:inherit}
+@media(forced-colors:active){.sr92-strip,.sr92-calls a,.sr92-tel{forced-color-adjust:auto;border:2px solid CanvasText}}

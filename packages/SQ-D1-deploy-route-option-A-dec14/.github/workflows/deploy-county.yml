@@ -1,0 +1,59 @@
+# deploy-county.yml - Sarge's own deploy route (Option A, Dan approved in principle Dec 14).
+# Direct Upload with CI: wrangler pages deploy keeps Pages Functions (functions/ is compiled and uploaded). Never a dashboard zip.
+# Needs (Engineering / Dan approval step, not done by Sarge): repo secrets CLOUDFLARE_API_TOKEN (Account > Cloudflare Pages > Edit only)
+# and CLOUDFLARE_ACCOUNT_ID; the desk's current county tree committed at site/<county>/ (with functions/).
+name: deploy-county
+on:
+  workflow_dispatch:
+    inputs:
+      county: { description: "tioga | broome | jefferson", required: true, default: "tioga" }
+      message: { description: "release name, e.g. SQ-J1 shelter numbers", required: true }
+      confirm: { description: "type DEPLOY <county> to go", required: true }
+concurrency:
+  group: deploy-${{ github.event.inputs.county }}
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Guard
+        run: |
+          set -e
+          C="${{ github.event.inputs.county }}"
+          case "$C" in tioga|broome|jefferson) ;; *) echo "bad county"; exit 1;; esac
+          [ "${{ github.event.inputs.confirm }}" = "DEPLOY $C" ] || { echo "confirm text must be: DEPLOY $C"; exit 1; }
+          [ -d "site/$C/functions/api" ] || { echo "site/$C/functions/api missing - refusing (would kill Functions)"; exit 1; }
+          [ -f "site/$C/index.html" ] || { echo "no index.html"; exit 1; }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Syntax-check functions and shared scripts
+        run: |
+          set -e; C="${{ github.event.inputs.county }}"
+          find "site/$C/functions" -name '*.js' -print0 | xargs -0 -n1 node --check
+          for f in urgent66.js mylist-store.js page-translate.js; do [ -f "site/$C/$f" ] || { echo "missing protected file $f"; exit 1; }; done
+      - name: Parity check (if all three trees are present)
+        run: |
+          if [ -d site/broome ] && [ -d site/tioga ] && [ -d site/jefferson ] && [ -f tools/parity_check.py ]; then python3 -I tools/parity_check.py trees site/broome site/tioga site/jefferson || echo "PARITY ISSUES - see log (not blocking a single-county proof)"; fi
+  deploy:
+    needs: check
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wrangler Pages deploy (keeps Functions)
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy site/${{ github.event.inputs.county }} --project-name=${{ github.event.inputs.county }}-resources-hub --branch=main --commit-message="${{ github.event.inputs.message }}"
+  verify:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acceptance - uses_functions, live /api/, homepage title and count
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: bash tools/verify_deploy.sh "${{ github.event.inputs.county }}"

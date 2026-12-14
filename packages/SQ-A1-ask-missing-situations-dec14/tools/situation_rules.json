@@ -1,0 +1,190 @@
+{
+ "Heat, electricity, water and shutoffs": {
+  "groups": [
+   [
+    "Money, Bills & Benefits",
+    "Utility & heating help"
+   ],
+   [
+    "Public Facilities & Utilities",
+    null
+   ]
+  ],
+  "must_mention": "heap|energy assist|utility|heating|heat"
+ },
+ "Prevent eviction or get help with a landlord": {
+  "groups": [
+   [
+    "Legal Help & Rights",
+    null
+   ],
+   [
+    "Housing",
+    null
+   ]
+  ],
+  "must_mention": "evict|tenant|landlord|housing court"
+ },
+ "Rent, deposits and moving costs": {
+  "groups": [
+   [
+    "Money, Bills & Benefits",
+    null
+   ],
+   [
+    "Housing",
+    null
+   ]
+  ],
+  "must_mention": "\\brent\\b|rental assist|security deposit|temporary assistance|emergency assistance"
+ },
+ "I just lost my job": {
+  "groups": [
+   [
+    "Employment & Careers",
+    null
+   ]
+  ],
+  "must_mention": "job|career|workforce|employment|unemploy"
+ },
+ "I need work today or this week": {
+  "groups": [
+   [
+    "Employment & Careers",
+    "Staffing agencies"
+   ]
+  ],
+  "must_mention": "staffing|day labor|temporary|temp agency|people ?ready|labor ready"
+ },
+ "I have a record and need a job": {
+  "groups": [
+   [
+    "Employment & Careers",
+    null
+   ],
+   [
+    "Legal Help & Rights",
+    null
+   ]
+  ],
+  "must_mention": "re-?entry|criminal record|parole|probation|incarcerat|justice.involved|second chance|ex-offender|conviction"
+ },
+ "Rides and lodging for medical appointments": {
+  "groups": [
+   [
+    "Transportation & Getting Around",
+    "Medical rides"
+   ],
+   [
+    "Transportation & Getting Around",
+    null
+   ]
+  ],
+  "must_mention": "medical|medicaid|appointment|doctor"
+ },
+ "Find a place to live together as a family": {
+  "groups": [
+   [
+    "Housing",
+    null
+   ],
+   [
+    "Emergency Shelter",
+    null
+   ]
+  ],
+  "must_mention": "famil"
+ },
+ "Find affordable or accessible housing": {
+  "groups": [
+   [
+    "Housing",
+    "Affordable housing"
+   ],
+   [
+    "Housing",
+    null
+   ]
+  ],
+  "must_mention": "affordable|housing authority|accessible|senior apartment|low.income"
+ },
+ "Find housing after a denial or with a poor rental history": {
+  "groups": [
+   [
+    "Housing",
+    "Housing navigation"
+   ],
+   [
+    "Housing",
+    null
+   ]
+  ],
+  "must_mention": "navigat|counsel|tenant|housing help|housing assist"
+ },
+ "Free tax preparation and tax credits": {
+  "groups": [
+   [
+    "Money, Bills & Benefits",
+    "Free tax preparation"
+   ],
+   [
+    "Money, Bills & Benefits",
+    null
+   ]
+  ],
+  "must_mention": "tax|vita"
+ },
+ "School supplies and school clothing": {
+  "groups": [
+   [
+    "Everyday Essentials",
+    null
+   ],
+   [
+    "Child Care, Children & Youth",
+    null
+   ],
+   [
+    "Education & Learning",
+    null
+   ]
+  ],
+  "must_mention": "school suppl|backpack|uniform|school cloth"
+ },
+ "Food for diabetes and other medical diets": {
+  "groups": [
+   [
+    "Food Assistance",
+    null
+   ]
+  ],
+  "must_mention": "diabet|medical diet|medically tailored|produce prescription"
+ },
+ "Get menstrual or incontinence supplies": {
+  "groups": [
+   [
+    "Everyday Essentials",
+    null
+   ]
+  ],
+  "must_mention": "period|menstrual|incontinen|feminine|hygiene"
+ },
+ "Bicycles, repairs and low-cost transportation": {
+  "groups": [
+   [
+    "Transportation & Getting Around",
+    null
+   ]
+  ],
+  "must_mention": "bike|bicycl"
+ },
+ "Substance use treatment and peer recovery": {
+  "groups": [
+   [
+    "Addiction & Recovery",
+    null
+   ]
+  ],
+  "must_mention": "treatment|recovery|addiction|oasas|substance"
+ }
+}

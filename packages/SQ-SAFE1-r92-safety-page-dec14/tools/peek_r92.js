@@ -1,0 +1,5 @@
+const fs=require('fs'),vm=require('vm');const P=process.argv[2];
+for(const c of ['broome','tioga','jefferson']){const html=fs.readFileSync(P+'/02_files/'+c+'/topics/safety-and-crisis-help.html','utf8');const js=html.match(/<script id="safety-r92-js">([\s\S]*?)<\/script>/)[1];const w={};w.window=w;vm.createContext(w);vm.runInContext(js,w);
+const SH=JSON.parse(fs.readFileSync(P+'/03_check/'+c+'-safety-shelves-dec14.json','utf8'));w.SR92.prep(SH);const A=w.SR92.uniq(SH.flatMap(s=>s.items)).sort(w.SR92.rank);
+console.log('== '+c+' rail: '+SH.map(s=>s.label+'('+s.items.length+')').join(' | '));A.slice(0,8).forEach((it,i)=>console.log(' '+(i+1)+'. '+it.n.slice(0,60)+' — '+w.SR92.faceCall(it).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').slice(0,90)));
+if(c==='broome'){const cv=A.find(x=>x.id==='r-P-919');console.log(' P-919 face: '+w.SR92.faceCall(cv).replace(/<[^>]+>/g,' ').replace(/\s+/g,' '));const rc=A.find(x=>x.id==='r-P-366');console.log(' Red Cross det: '+w.SR92.det(rc).replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').slice(0,300))}}

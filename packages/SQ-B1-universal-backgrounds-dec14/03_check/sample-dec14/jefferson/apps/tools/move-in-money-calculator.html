@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142f4e">
+<title>Move-In Money Calculator · Jefferson Resources Hub</title>
+<meta name="description" content="Move-In Money Calculator: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<link rel="stylesheet" href="/assets/frosted-surface-theme.css">
+<link rel="stylesheet" href="/assets/signature-background95.css">
+<style>
+* { box-sizing:border-box; }
+body { margin:0; padding-bottom:5rem; color:#172c42; font:1rem/1.55 system-ui,sans-serif; }
+main { width:min(100% - 2rem,52rem); margin:2rem auto; }
+h1,h2 { line-height:1.2; }
+main a { color:#183f66; }
+.panel { background:rgba(255,255,255,.87); border:1px solid #8299ad; border-radius:1rem; padding:clamp(1rem,4vw,1.75rem); }
+fieldset { min-width:0; margin:0 0 1.25rem; padding:0; border:0; }
+legend { font-size:1.15rem; font-weight:700; padding:0; margin-bottom:.5rem; }
+.fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:.8rem 1rem; }
+label { display:grid; gap:.25rem; align-content:start; }
+label span { font-size:.9rem; }
+input { width:100%; min-height:44px; border:1px solid #5b7187; border-radius:.5rem; padding:.5rem; color:inherit; background:white; font:inherit; }
+.check { width:1em; min-height:0; }
+section.panel > label { display:flex; align-items:center; margin:.6rem 0; }
+input[aria-invalid=true] { border:2px solid #8b2536; }
+button { min-height:44px; margin:.25rem .65rem .25rem 0; padding:.45rem .85rem; border:1px solid #345873; border-radius:.5rem; background:#edf5fb; color:#172c42; font:inherit; font-weight:700; }
+button[type=submit] { color:white; background:#225378; }
+:focus-visible { outline:3px solid #193c60; outline-offset:3px; }
+#error { color:#792033; font-weight:700; }
+dl { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:.6rem 1rem; }
+dd { margin:0; font-weight:700; }
+#brh-quick-exit { position:fixed; bottom:1rem; right:1rem; z-index:20; display:inline-flex; align-items:center; min-height:44px; padding:.45rem .85rem; border:2px solid white; border-radius:999px; background:#7a1f1f; color:white; font-weight:700; text-decoration:none; }
+nav { display:flex; gap:1rem; flex-wrap:wrap; margin:.9rem 0; }
+</style>
+<script src="/assets/move-in308.js" defer></script>
+<link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://jefferson.resourcehubs.org/apps/tools/move-in-money-calculator.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body>
+<a id="brh-quick-exit" href="https://weather.com/" rel="noreferrer" aria-label="Quick exit — leave this site immediately">Quick Exit</a>
+<main>
+<nav aria-label="Housing links"><a href="/index.html">Home</a><a href="/cat/housing.html">Housing</a><a href="/sub/housing--deposits-and-move-in-costs.html">Deposits &amp; move-in costs</a></nav>
+<h1>Move-In Money Calculator</h1>
+<img class="brh-page-pic" src="../../images/pages/apps--tools--move-in-money-calculator.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px">
+<p>Estimate what you’ll need upfront and each month. Enter amounts you’ve been quoted or amounts you’re budgeting for. Your entries stay on this page unless you choose to save an estimate or reminder to My List on this device.</p>
+<form class="panel" id="move-in-form" novalidate autocomplete="off">
+<fieldset>
+<legend>Upfront costs</legend>
+<div class="fields">
+<label>Rent due when you move in <span id="first-rent-hint">Leave blank to use the monthly rent below.</span><input id="first-rent" type="text" inputmode="decimal" aria-describedby="first-rent-hint"></label>
+<label>Security deposit <input id="deposit" type="text" inputmode="decimal"></label>
+<label>Last month’s rent, if quoted <input id="last-rent" type="text" inputmode="decimal"></label>
+<label>Application fee, if quoted <input id="application" type="text" inputmode="decimal"></label>
+<label>Pet fee or deposit, if quoted <input id="pet" type="text" inputmode="decimal"></label>
+<label>Moving and setup costs <input id="setup" type="text" inputmode="decimal"></label>
+<label>Other one-time costs <input id="other-upfront" type="text" inputmode="decimal"></label>
+<label>Other cost label <input id="other-label" type="text" maxlength="60"></label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Monthly costs</legend>
+<div class="fields">
+<label>Monthly rent <input id="rent" type="text" inputmode="decimal"></label>
+<label>Utilities and other monthly housing costs <input id="monthly-other" type="text" inputmode="decimal"></label>
+</div>
+</fieldset>
+<fieldset>
+<legend>Money available</legend>
+<label>Cash available for move-in <span>Optional</span><input id="cash" type="text" inputmode="decimal"></label>
+</fieldset>
+<p id="error" role="alert" hidden></p>
+<button type="submit" id="calculate" disabled>Calculate</button><button type="reset">Clear</button>
+<noscript><p>Turn on JavaScript to calculate your totals.</p></noscript>
+</form>
+<section class="panel" id="results" hidden aria-labelledby="totals-heading">
+<h2 id="totals-heading" tabindex="-1">Estimated totals</h2>
+<dl>
+<dt>Due upfront</dt><dd id="upfront-total"></dd>
+<dt>Each month</dt><dd id="monthly-total"></dd>
+<dt id="difference-label" hidden></dt><dd id="difference" hidden></dd>
+</dl>
+<h3>Upfront breakdown</h3><dl id="upfront-items"></dl>
+<button type="button" id="save-estimate">Save estimate to My List</button>
+</section>
+<section class="panel" aria-labelledby="before-pay">
+<h2 id="before-pay">Before you pay</h2>
+<p>Get the total in writing and ask what each charge covers.</p>
+<label><input class="check" type="checkbox" value="Get the move-in total in writing"> Get the move-in total in writing</label>
+<label><input class="check" type="checkbox" value="Ask what the deposit covers"> Ask what the deposit covers</label>
+<label><input class="check" type="checkbox" value="Ask when the deposit may be returned"> Ask when the deposit may be returned</label>
+<label><input class="check" type="checkbox" value="Ask for a receipt"> Ask for a receipt</label>
+<button type="button" id="save-checklist" disabled>Add selected reminders to My List</button>
+<p id="save-status" role="status"></p>
+<p><a href="/sub/housing--deposits-and-move-in-costs.html">Browse deposit help</a> · <a href="/tools/my-list.html">Open My List</a></p>
+</section>
+<footer><nav aria-label="Page shortcuts"><a href="#move-in-form">Back to calculator</a><a href="/tools/contact.html">Contact &amp; Corrections</a></nav><small aria-label="Release 1 · Visual Pass 1 · Dec 5, 2026">404</small></footer>
+</main>
+<script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script>
+</body>
+</html>

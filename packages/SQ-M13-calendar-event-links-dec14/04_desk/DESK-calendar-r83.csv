@@ -1,0 +1,4 @@
+event id,county,what,source,who
+event-0edbf550b9ddb52b9b6a7767,broome,The Nutcracker (Endicott Performing Arts) 2:00 and 7:00 shows on Dec 12 share one id; give each show its own id (saves on My List collide),data/community-calendar.json,Desk
+event-2e6a72d82b5ec28dbccb465a,broome,"Diverse Abilities Events, Dec 17: end time blank; Maxine read the library entry as 1-3 p.m. Eastern, caregivers must stay",https://vestalpubliclibrary.libcal.com/event/17253401 (Maxine MX-053),"Frank verify, then Desk"
+(87 events),broome,Broome events with a start time but no end time: the phone export no longer invents a 1-hour end; fill real end times where the source lists them,data/community-calendar.json,Desk/Frank

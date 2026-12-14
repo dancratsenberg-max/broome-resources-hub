@@ -1,0 +1,2 @@
+/* r55: child-safety panel entries, from this county's own listings (make_r55.py) */
+window.HUB_CHILD=[{"label": "Child Advocacy Center of Northern NY", "name": "Child Advocacy Center of Northern NY", "phone": "315-788-8520", "tel": "+13157888520", "id": "JE-9358"}, {"label": "Talk to someone (national hotline)", "name": "NATIONAL CHILD ABUSE HOTLINE", "phone": "800-422-4453", "tel": "+18004224453", "id": "JE-5637"}];

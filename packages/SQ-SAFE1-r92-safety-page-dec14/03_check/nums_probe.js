@@ -1,0 +1,2 @@
+const fs=require('fs'),vm=require('vm');const h=fs.readFileSync('/home/user/R92/02_files/broome/topics/safety-and-crisis-help.html','utf8');const w={};w.window=w;vm.createContext(w);vm.runInContext(h.match(/<script id="safety-r92-js">([\s\S]*?)<\/script>/)[1],w);
+for(const p of ['607-771-8888 opt3; CPEP 607-762-2302','888-373-7888 ext. 23373','(607) 754-4340 - Website: ny.gov/x','1-800-799-7233 (24/7) ; Text START to 88788','(800) 787-3224 TTY','* 1-800-222-1222'])console.log(p,'=>',JSON.stringify(w.SR92.nums(p)));
