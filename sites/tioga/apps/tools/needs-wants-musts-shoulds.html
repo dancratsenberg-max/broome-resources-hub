@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Needs / Wants / Musts / Shoulds — Four-Bucket Priority Sorter · Tioga Resources Hub</title>
+<meta name="description" content="Needs / Wants / Musts / Shoulds — Four-Bucket Priority Sorter: free local listings and next steps in Tioga County, NY, from the Tioga Resources Hub.">
+<style>
+  :root {
+    --bg-top: #102746;
+    --bg-bottom: #091a30;
+    --glass-bg: rgba(16, 39, 70, 0.74);
+    --glass-border: rgba(241, 214, 162, 0.28);
+    --glass-highlight: rgba(241, 214, 162, 0.10);
+    --text-cream: #fff3dc;
+    --text-muted: rgba(255, 243, 220, 0.80);
+    --accent-gold: #f1d6a2;
+    --accent-gold-hover: #f7e4be;
+    --input-bg: rgba(9, 26, 48, 0.78);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(165deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+    background-attachment: fixed;
+    color: var(--text-cream);
+    min-height: 100vh;
+    line-height: 1.55;
+    padding: 1.25rem;
+    font-size: 18px;
+  }
+
+  .container {
+    max-width: 1020px;
+    margin: 0 auto;
+  }
+
+  header {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .eyebrow {
+    color: var(--accent-gold);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-cream);
+    margin-bottom: 0.45rem;
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+  }
+
+  .privacy-note {
+    margin-top: 0.85rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--glass-border);
+    font-size: 0.9rem;
+    color: var(--accent-gold);
+  }
+
+  .panel {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  h2 {
+    font-size: 1.15rem;
+    color: var(--accent-gold);
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--glass-border);
+  }
+
+  .entry-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  @media (min-width: 760px) {
+    .entry-form {
+      grid-template-columns: 1.6fr 1fr auto;
+      align-items: end;
+    }
+  }
+
+  label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.96rem;
+    margin-bottom: 0.35rem;
+    color: var(--text-cream);
+  }
+
+  input[type="text"],
+  select {
+    width: 100%;
+    background: var(--input-bg);
+    border: 1.5px solid var(--glass-border);
+    border-radius: 10px;
+    color: var(--text-cream);
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.8rem 0.9rem;
+    min-height: 52px;
+  }
+
+  input[type="text"]:focus,
+  select:focus {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: 2px;
+    border-color: var(--accent-gold);
+  }
+
+  button {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    min-height: 52px;
+    padding: 0.75rem 1.25rem;
+    border-radius: 10px;
+    border: 1.5px solid var(--accent-gold);
+    transition: transform 0.08s ease, background-color 0.15s ease;
+  }
+
+  button:focus {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: 2px;
+  }
+
+  button:active {
+    transform: translateY(1px);
+  }
+
+  .btn-primary {
+    background: var(--accent-gold);
+    color: #091a30;
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-gold-hover);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--accent-gold);
+  }
+
+  .btn-secondary:hover {
+    background: var(--glass-highlight);
+  }
+
+  .buckets-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+    margin-bottom: 1.25rem;
+  }
+
+  @media (min-width: 720px) {
+    .buckets-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .bucket-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: 1.35rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bucket-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    border-bottom: 1px solid var(--glass-border);
+    padding-bottom: 0.45rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .bucket-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+  }
+
+  .bucket-count {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+
+  .bucket-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 0.85rem;
+  }
+
+  .item-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    min-height: 72px;
+  }
+
+  .empty-state {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    font-style: italic;
+    padding: 0.75rem 0.25rem;
+  }
+
+  .bucket-item-btn {
+    width: 100%;
+    text-align: left;
+    background: var(--input-bg);
+    border: 1px solid var(--glass-border);
+    color: var(--text-cream);
+    font-weight: 500;
+    font-size: 0.98rem;
+    padding: 0.75rem 0.9rem;
+    min-height: 48px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .bucket-item-btn:hover {
+    border-color: var(--accent-gold);
+    background: rgba(241, 214, 162, 0.12);
+  }
+
+  .remove-tag {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    flex-shrink: 0;
+  }
+
+  .actions-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .status-banner {
+    margin-top: 0.75rem;
+    min-height: 1.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--accent-gold);
+  }
+
+  /* Print Styles */
+  @media print {
+    body {
+      background: #ffffff !important;
+      color: #000000 !important;
+      padding: 0 !important;
+      font-size: 11.5pt !important;
+    }
+
+    .no-print,
+    .remove-tag,
+    .privacy-note,
+    .status-banner {
+      display: none !important;
+    }
+
+    header,
+    .bucket-card {
+      background: #ffffff !important;
+      border: 1px solid #333333 !important;
+      border-radius: 6px !important;
+      padding: 0.85rem !important;
+      margin-bottom: 0.85rem !important;
+      box-shadow: none !important;
+      break-inside: avoid;
+    }
+
+    .eyebrow,
+    h1,
+    .subtitle,
+    .bucket-title,
+    .bucket-count,
+    .bucket-desc,
+    .empty-state {
+      color: #000000 !important;
+    }
+
+    .buckets-grid {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+      gap: 0.75rem !important;
+    }
+
+    .bucket-item-btn {
+      background: #ffffff !important;
+      color: #000000 !important;
+      border: 1px solid #777777 !important;
+      padding: 0.45rem 0.6rem !important;
+      min-height: auto !important;
+    }
+  }
+</style>
+<style id="brh-mobile-repair-20261130">
+/* Progressive mobile repair; content and navigation unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.toolsbar{max-width:100%;box-sizing:border-box}
+.toolsbar .tbsum{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;cursor:pointer}
+.toolsbar .tbsum select{max-width:100%;min-height:40px}
+.toolsbar .wxrow{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.toolsbar .unirow{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){
+  main,.wrap,.container,section{max-width:100%;min-width:0}
+  header{min-width:0}
+  header .brand{padding-right:0!important;overflow-wrap:anywhere}
+  header .tag{padding-right:0!important}
+  .toolsbar{margin-inline:0!important;padding:10px!important;border-radius:14px!important}
+  .toolsbar .tbsum{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .toolsbar .tbsum select{grid-column:1;min-width:0;width:100%}
+  .toolsbar .tbsum .wxnow{grid-column:2;white-space:nowrap}
+  .toolsbar .tbsum .tbright{grid-column:1/-1;justify-self:start}
+  .toolsbar .wxrow{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .wxrow>*{scroll-snap-align:start;flex-shrink:0}
+  .toolsbar .unirow{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:12px;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid>.tool{flex:0 0 min(65vw,190px)!important;min-width:0;scroll-snap-align:start}
+  .tile,.card,.panel{min-width:0;overflow-wrap:anywhere}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+}
+</style><style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css">
+<link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://tioga.resourcehubs.org/apps/tools/needs-wants-musts-shoulds.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><style>body.embed .brh-page-pic,body.embed #brh-quick-exit{display:none!important}</style><script>if(new URLSearchParams(location.search).get("embed"))document.addEventListener("DOMContentLoaded",function(){document.body.classList.add("embed")})</script></head>
+<body>
+
+<div class="container">
+  <header>
+    <p style="margin:0 0 6px"><a href="../../index.html">← Home</a></p>
+    <div class="eyebrow">Broome Resources Hub &mdash; Decision &amp; Task Sorter</div>
+    <h1>Needs / Wants / Musts / Shoulds</h1>
+<img class="brh-page-pic" src="../../images/pages/apps--tools--needs-wants-musts-shoulds.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px"> 
+    <p class="subtitle">Type an item and sort it into one of four clear buckets. Click any item in a bucket to remove it.</p>
+    <p class="privacy-note">Privacy: Everything stays in your browser on this device (localStorage only). Nothing is sent anywhere.</p>
+  </header>
+
+  <main>
+    <section class="panel no-print" aria-label="Add Item Form">
+      <h2>Add an Item to Sort</h2>
+      <form class="entry-form" id="addForm">
+        <div>
+          <label for="itemInput">Item, Task, or Expense</label>
+          <input type="text" id="itemInput" placeholder="[TYPE AN ITEM HERE]" autocomplete="off">
+        </div>
+        <div>
+          <label for="bucketSelect">Choose Bucket</label>
+          <select id="bucketSelect">
+            <option value="must">Must Do Today</option>
+            <option value="need">Core Need</option>
+            <option value="should">Should Do Soon</option>
+            <option value="want">Want</option>
+          </select>
+        </div>
+        <div>
+          <button type="submit" class="btn-primary">Add Item</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="buckets-grid" aria-label="Priority Buckets">
+      <div class="bucket-card">
+        <div class="bucket-header">
+          <span class="bucket-title">Must Do Today</span>
+          <span class="bucket-count" id="count-must">0 items</span>
+        </div>
+        <p class="bucket-desc">Time-sensitive tasks, deadlines, or urgent steps that cannot wait.</p>
+        <ul class="item-list" id="list-must"></ul>
+      </div>
+
+      <div class="bucket-card">
+        <div class="bucket-header">
+          <span class="bucket-title">Core Need</span>
+          <span class="bucket-count" id="count-need">0 items</span>
+        </div>
+        <p class="bucket-desc">Essential basics for housing, food, health, utilities, or stability.</p>
+        <ul class="item-list" id="list-need"></ul>
+      </div>
+
+      <div class="bucket-card">
+        <div class="bucket-header">
+          <span class="bucket-title">Should Do Soon</span>
+          <span class="bucket-count" id="count-should">0 items</span>
+        </div>
+        <p class="bucket-desc">Important follow-ups or planning items to handle after today&rsquo;s musts.</p>
+        <ul class="item-list" id="list-should"></ul>
+      </div>
+
+      <div class="bucket-card">
+        <div class="bucket-header">
+          <span class="bucket-title">Want</span>
+          <span class="bucket-count" id="count-want">0 items</span>
+        </div>
+        <p class="bucket-desc">Nice-to-have items or lower-priority wishes to save for later.</p>
+        <ul class="item-list" id="list-want"></ul>
+      </div>
+    </section>
+
+    <section class="panel no-print" aria-label="Export and Clear Controls">
+      <div class="actions-bar">
+        <button type="button" class="btn-primary" id="copyBtn">Copy Summary</button>
+        <button type="button" class="btn-secondary" id="printBtn">Print Summary</button>
+        <button type="button" class="btn-secondary" id="clearBtn">Clear All Buckets</button>
+      </div>
+      <div id="statusBanner" class="status-banner" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+</div>
+
+<script>
+(function() {
+  const STORAGE_KEY = "brh_four_bucket_sorter_v1";
+
+  const bucketKeys = ["must", "need", "should", "want"];
+  const bucketLabels = {
+    must: "MUST DO TODAY",
+    need: "CORE NEED",
+    should: "SHOULD DO SOON",
+    want: "WANT"
+  };
+
+  let state = {
+    must: [],
+    need: [],
+    should: [],
+    want: []
+  };
+
+  const addForm = document.getElementById("addForm");
+  const itemInput = document.getElementById("itemInput");
+  const bucketSelect = document.getElementById("bucketSelect");
+  const copyBtn = document.getElementById("copyBtn");
+  const printBtn = document.getElementById("printBtn");
+  const clearBtn = document.getElementById("clearBtn");
+  const statusBanner = document.getElementById("statusBanner");
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {
+      // Ignore storage quota or private-mode restrictions
+    }
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      bucketKeys.forEach(function(key) {
+        if (Array.isArray(parsed[key])) {
+          state[key] = parsed[key].filter(function(entry) {
+            return typeof entry === "string" && entry.trim().length > 0;
+          });
+        }
+      });
+    } catch (e) {
+      // Ignore malformed storage
+    }
+  }
+
+  function render() {
+    bucketKeys.forEach(function(key) {
+      const listEl = document.getElementById("list-" + key);
+      const countEl = document.getElementById("count-" + key);
+      const items = state[key];
+
+      countEl.textContent = items.length + (items.length === 1 ? " item" : " items");
+      listEl.innerHTML = "";
+
+      if (items.length === 0) {
+        const emptyLi = document.createElement("li");
+        emptyLi.className = "empty-state";
+        emptyLi.textContent = "[NO ITEMS IN THIS BUCKET]";
+        listEl.appendChild(emptyLi);
+        return;
+      }
+
+      items.forEach(function(text, idx) {
+        const li = document.createElement("li");
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "bucket-item-btn";
+        btn.setAttribute("aria-label", "Remove " + text + " from " + bucketLabels[key]);
+
+        const spanText = document.createElement("span");
+        spanText.textContent = text;
+
+        const spanRemove = document.createElement("span");
+        spanRemove.className = "remove-tag";
+        spanRemove.textContent = "Remove";
+
+        btn.appendChild(spanText);
+        btn.appendChild(spanRemove);
+
+        btn.addEventListener("click", function() {
+          state[key].splice(idx, 1);
+          saveState();
+          render();
+          statusBanner.textContent = "Removed item.";
+        });
+
+        li.appendChild(btn);
+        listEl.appendChild(li);
+      });
+    });
+  }
+
+  function buildSummaryText() {
+    const lines = ["NEEDS / WANTS / MUSTS / SHOULDS SUMMARY", ""];
+    bucketKeys.forEach(function(key) {
+      lines.push(bucketLabels[key] + ":");
+      if (state[key].length === 0) {
+        lines.push("  - [NONE]");
+      } else {
+        state[key].forEach(function(item) {
+          lines.push("  - " + item);
+        });
+      }
+      lines.push("");
+    });
+    return lines.join("\n").trim();
+  }
+
+  addForm.addEventListener("submit", function(e) {
+    e.preventDefault();
+    const text = itemInput.value.trim();
+    if (!text) {
+      statusBanner.textContent = "Enter an item first.";
+      itemInput.focus();
+      return;
+    }
+    const bucket = bucketSelect.value;
+    if (state[bucket]) {
+      state[bucket].push(text);
+      saveState();
+      render();
+      itemInput.value = "";
+      statusBanner.textContent = "Added to " + bucketLabels[bucket] + ".";
+      itemInput.focus();
+    }
+  });
+
+  copyBtn.addEventListener("click", function() {
+    const summary = buildSummaryText();
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(summary).then(function() {
+        statusBanner.textContent = "Summary copied to clipboard.";
+      }).catch(function() {
+        fallbackCopy(summary);
+      });
+    } else {
+      fallbackCopy(summary);
+    }
+  });
+
+  function fallbackCopy(text) {
+    const temp = document.createElement("textarea");
+    temp.value = text;
+    temp.setAttribute("readonly", "");
+    temp.style.position = "absolute";
+    temp.style.left = "-9999px";
+    document.body.appendChild(temp);
+    temp.select();
+    try {
+      document.execCommand("copy");
+      statusBanner.textContent = "Summary copied to clipboard.";
+    } catch (e) {
+      statusBanner.textContent = "Copy blocked by browser. Use Print Summary instead.";
+    }
+    document.body.removeChild(temp);
+  }
+
+  printBtn.addEventListener("click", function() {
+    window.print();
+  });
+
+  clearBtn.addEventListener("click", function() {
+    state = { must: [], need: [], should: [], want: [] };
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch (e) {
+      // Ignore storage remove error
+    }
+    render();
+    statusBanner.textContent = "All buckets cleared.";
+  });
+
+  loadState();
+  render();
+})();
+</script>
+<button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button><script>document.getElementById('brh-quick-exit').addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script></body>
+</html>

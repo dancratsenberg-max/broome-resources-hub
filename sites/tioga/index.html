@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en" data-root=".">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tioga Resources Hub</title>
+<meta name="description" content="Local help, all in one place. Food, housing, health, jobs, events and more in Tioga County, NY.">
+<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/hub-glass.css">
+<link rel="stylesheet" href="./assets/hub-pop.css">
+<link rel="stylesheet" href="/assets/community-calendar.css">
+<link rel="stylesheet" href="./assets/shell.css">
+
+<style>
+/* VOICE everyday civic front door: calm, plain words, one obvious first step
+   IDEA the county's front desk: a river window on top, one red "help now" door, then rooms by need
+   PICTURE the river photo band with the tools floating on it; the Find My Situation door with its crimson urgent-needs button
+   COLOUR Scott's locked spec via hub-glass.css: royal blue depths, frosted glass, gold, crimson only for urgent help
+   TYPE Schibsted Grotesk 800 for titles, 400/700 for text
+   LAYOUT river band; crimson door + five specials; season ribbon; seven need groups of tiles; phone stacks in that order */
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(2.4vw,16px)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99}
+/* view switch */
+.vbar{position:sticky;top:0;z-index:40;background:rgba(1,28,118,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(185,220,248,.25)}
+.vbar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:8px}
+.vbar b{font-size:14px;color:var(--brhg-gold);margin-right:auto}
+.vbar .brhg-pill{min-height:40px;font-size:14px;padding:6px 14px}
+/* river top */
+.top{position:relative;overflow:hidden;padding:18px 0 22px}
+.top>.pic{position:absolute;inset:0;background:url(/images/hero-tioga-county-v1.jpg) center 46%/cover}
+.top>.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,22,44,.30) 0%,rgba(9,22,44,.42) 55%,rgba(9,22,44,.55) 100%)}
+.top .wrap{position:relative}
+.brand{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo img{width:62px;height:62px;border-radius:50%;border:2px solid var(--brhg-gold);box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.logo b{display:block;font-size:clamp(26px,3.6vw,40px);line-height:1.05;letter-spacing:-.02em;font-weight:800;color:var(--brhg-cream);text-shadow:0 2px 12px rgba(1,15,60,.85)}
+.logo span{font-size:15px;color:var(--brhg-gold);text-shadow:0 1px 6px rgba(1,15,60,.9)}
+.corner{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.corner a.sm{font-size:14px;text-decoration:none;color:var(--brhg-cream);padding:10px 6px}
+.corner a.sm:hover{text-decoration:underline}
+.ask{margin-top:clamp(40px,9vw,96px)}
+.ask h1{margin:0 0 12px;font-size:clamp(30px,4.2vw,48px);line-height:1.05;letter-spacing:-.02em;font-weight:800;text-wrap:balance;text-shadow:0 2px 12px rgba(1,15,60,.85)}
+.sline{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.sline .brhg-pill{min-height:52px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.tools select.brhg-pill{max-width:190px}
+.panel{margin-top:10px;padding:14px 16px;font-size:15px;display:none}
+.panel.on{display:block}
+.panel .tools{margin-top:8px}
+/* crisis strip: words and links unchanged from the live page */
+.crisis{margin:16px 0 0;padding:12px 18px;border-radius:22px;background:var(--brhg-crimson);border:var(--brhg-crimson-border);box-shadow:var(--brhg-crimson-rim);color:#fff;font-size:15px;line-height:1.55}
+.crisis a{color:#fff;font-weight:700}
+.es{font-size:14px;margin-top:8px;color:var(--brhg-ice-1)}
+.es a{color:var(--brhg-gold)}
+/* utility row */
+.util{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 6px}
+.util .sp{flex:1}
+.wx{font-weight:500}
+.wx b{font-size:17px}
+/* sections */
+section{padding:22px 0 8px}
+h2{font-size:clamp(22px,2.6vw,28px);line-height:1.1;letter-spacing:-.01em;margin:0 0 4px;font-weight:800}
+.sub{margin:0 0 14px;color:var(--brhg-ice-2);font-size:15px}
+/* start here: crimson door + specials */
+.start{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.85fr);gap:16px}
+.door{position:relative;overflow:hidden;border-radius:24px;padding:22px;background:var(--brhg-sheen),var(--brhg-glass-deep);border:1px solid var(--brhg-gold);box-shadow:var(--brhg-shadow),var(--brhg-rim);color:var(--brhg-cream);display:flex;flex-direction:column;gap:10px;min-height:100%}
+.door .ph{position:absolute;inset:0;background:url(/images/tiles/101-situations.jpg) center/cover;opacity:.16;mix-blend-mode:luminosity}
+.door>*{position:relative}
+.door h3{margin:0;font-size:clamp(26px,3vw,34px);line-height:1.05;font-weight:800;letter-spacing:-.02em}
+.door p{margin:0;font-size:16px;max-width:36ch}
+.paths{display:grid;gap:8px;margin-top:auto}
+.path{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;text-decoration:none;padding:8px 16px 8px 8px;border-radius:9999px;background:var(--brhg-sheen),var(--brhg-glass);border:var(--brhg-border);box-shadow:var(--brhg-lift),var(--brhg-rim)}
+.path:hover{border:var(--brhg-border-hover)}
+.path.urg{background:var(--brhg-crimson);border:var(--brhg-crimson-border);box-shadow:var(--brhg-crimson-rim);color:#fff}
+.path.urg:hover{border-color:#fff}
+.path:focus-visible{outline:3px solid var(--brhg-gold);outline-offset:2px}
+.path i{width:44px;height:44px;border-radius:50%;background:center/cover;border:1.5px solid rgba(255,220,224,.8)}
+.path b{display:block;font-size:16px}
+.path small{display:block;font-size:13px;color:var(--brhg-ice-1)}
+.path.urg small{color:#ffe3e7}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.specs .brhg-tile{min-height:150px}
+.specs .brhg-tile.wide{grid-column:span 2}
+/* season ribbon */
+.season{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 14px;border-radius:9999px;margin-top:18px}
+.season>b{color:var(--brhg-gold);padding:0 6px;font-size:15px}
+.season a.brhg-pill{padding:4px 16px 4px 4px;font-size:14px}
+/* group jump row */
+.jump{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scroll-snap-type:x mandatory}
+.jump a{flex:none;scroll-snap-align:start;font-size:14px;min-height:40px}
+/* category grid */
+.grp{padding-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:12px}
+.grid .brhg-tile{aspect-ratio:16/10;min-height:0}
+.paint{position:absolute;inset:0}
+.badge{position:absolute;top:8px;left:8px;z-index:2;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:9999px;background:var(--brhg-gold);color:var(--brhg-gold-ink);display:none;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.badge.new{background:#fff3dc}
+.badge.mv{background:var(--brhg-ice-2)}
+body.chg .badge{display:block}
+body.chg .brhg-tile.same{opacity:.55}
+.partner{margin-top:6px;padding:18px}
+.partner .grid{margin-top:12px}
+/* footer */
+footer{margin-top:30px;padding:22px 0 90px;border-top:1px solid rgba(185,220,248,.25);font-size:14px;color:var(--brhg-ice-2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.qxf{position:fixed;right:14px;bottom:14px;z-index:50}
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(1,10,40,.6);z-index:60;display:none;align-items:flex-start;justify-content:center;padding:6vh 16px;overflow:auto}
+.scrim.on{display:flex}
+.dlg{width:min(860px,100%);padding:20px}
+.dlg header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.dlg h3{margin:0;font-size:24px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px}
+.cols h4{margin:8px 0 6px;font-size:15px;color:var(--brhg-gold)}
+.cols ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.cols .brhg-pill{min-height:40px;font-size:14px;padding:6px 14px;font-weight:500}
+.note{font-size:13px;color:var(--brhg-ice-2);margin-top:8px}
+/* lineup view */
+#lineup{display:none}
+body.lv #home{display:none}
+body.lv #lineup{display:block}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:12px;margin:14px 0 6px}
+.fig2{padding:14px 16px}
+.fig2 small{display:block;color:var(--brhg-ice-2);font-size:14px}
+.fig2 b{font-size:clamp(24px,3vw,32px);line-height:1.1;white-space:nowrap}
+.fig2 b s{color:var(--brhg-ice-3);font-weight:500;text-decoration-thickness:2px}
+.lpanel{padding:18px;margin-top:14px}
+.lpanel h3{margin:0 0 4px;font-size:20px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid rgba(185,220,248,.2)}
+th{color:var(--brhg-gold);font-weight:700;font-size:14px}
+td.c{white-space:nowrap;font-weight:700}
+.tg{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:9999px;background:var(--brhg-ice-2);color:#102746;white-space:nowrap}
+.tg.k{background:rgba(185,220,248,.18);color:var(--brhg-ice-1)}
+.tg.n{background:var(--brhg-cream)}
+.tg.m{background:var(--brhg-gold)}
+.calls{margin:6px 0 0;padding-left:20px}
+.calls li{margin:6px 0}
+.lead{font-size:17px;max-width:70ch}
+@media(max-width:900px){.start{grid-template-columns:minmax(0,1fr)}.specs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+ .sline{grid-template-columns:minmax(0,1fr)}
+ .specs .brhg-tile.wide{grid-column:auto}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cols{grid-template-columns:minmax(0,1fr)}
+ .season{border-radius:22px}
+ table{font-size:13px}th,td{padding:6px 4px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--brhg-gold);font-weight:700;text-align:left}
+ .stack td.c{white-space:normal}
+}
+html.big body{font-size:18px}
+html.plain body{filter:grayscale(1)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* new-tree additions */
+.top{padding-top:6px}
+.ask{margin-top:clamp(26px,6vw,70px)}
+body[data-page="home"] .sh-search{display:none}
+.wxd{border-radius:22px;position:relative}
+.wxd summary{list-style:none;cursor:pointer}.wxd summary::-webkit-details-marker{display:none}
+.wxd[open]{padding:0 0 10px}.wxbody{padding:6px 14px;max-width:560px}.wxbody h3{font-size:14px;margin:8px 0 4px;color:var(--brhg-gold)}
+.wxrow{display:flex;gap:10px;overflow-x:auto;font-size:13.5px}.wxrow div{text-align:center;min-width:56px}
+.slot{border:1px dashed rgba(241,214,162,.6);border-radius:22px;padding:14px 18px;margin:18px 0}
+
+
+/* Dan Dec13 homepage critique */
+#brh-acctbar{background:transparent!important;border-bottom:0!important}
+.brh-shell{background:transparent}
+.sh-bar{background:transparent!important;border-bottom:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.sh-es{background:transparent}
+.sh-welcome{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;backdrop-filter:none!important}
+.top{padding:10px 0 18px}
+.ask{margin-top:clamp(72px,12vw,140px)!important}
+.crisis{margin-top:12px;padding:8px 14px;border-radius:18px;font-size:14px;line-height:1.4}
+
+/* Dan Dec13 Find My Situation compact */
+.door{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0;padding:6px 2px;gap:6px;min-height:0}
+.door .ph{border-radius:22px}
+.door h3{font-size:clamp(22px,2.4vw,28px)}
+.door p{margin:0;font-size:15px}
+.paths{gap:6px;margin-top:4px}
+.path{grid-template-columns:36px minmax(0,1fr);padding:5px 14px 5px 5px}
+.path i{width:36px;height:36px}
+.county-line{margin:0;padding:8px max(2.4vw,12px);font:700 14px/1.4 system-ui,sans-serif;text-align:center;background:#01195e;color:#fff3dc}
+</style>
+<link rel="canonical" href="https://tioga.resourcehubs.org/">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Tioga Resources Hub", "url": "https://tioga.resourcehubs.org/", "potentialAction": {"@type": "SearchAction", "target": "https://tioga.resourcehubs.org/search.html?q={q}", "query-input": "required name=q"}}, {"@type": "Organization", "name": "Tioga Resources Hub", "url": "https://tioga.resourcehubs.org/", "areaServed": {"@type": "AdministrativeArea", "name": "Tioga County, New York"}, "description": "Free directory of local help in Tioga County, NY: food, housing, health, jobs, crisis help and more."}]}</script>
+<style id="r24-ux">.fl-combo{display:inline-block;max-width:100%}.fl-combo>summary{list-style:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:8px}.fl-combo>summary::-webkit-details-marker{display:none}.fl-combo>summary::after{content:"\25BE";font-size:.9em}.fl-combo[open]>summary::after{content:"\25B4"}.fl-combo .fl-sum{font-weight:400;opacity:.9}.fl-combo .fl-in{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}body.r24-one-bar form.sh-search{display:none!important}</style></head>
+<body class="brhg-backdrop" data-page="home" data-tour="home"><div id="brh-acctbar" style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px max(2.4vw,12px);background:#01195e;border-bottom:1px solid rgba(185,220,248,.35);font:14px/1.4 system-ui,sans-serif;position:relative;z-index:60"><span></span><span><a href="/account/" style="display:inline-flex;align-items:center;box-sizing:border-box;background:#f1d6a2;color:#102746;font-weight:800;text-decoration:none;border-radius:9999px;padding:9px 20px;min-height:40px;line-height:1">Sign in</a> <a href="/support.html" style="display:inline-flex;align-items:center;box-sizing:border-box;background:rgba(16,39,70,.65);color:#fff3dc;font-weight:700;text-decoration:none;border-radius:9999px;padding:9px 20px;min-height:40px;line-height:1;border:1px solid rgba(255,255,255,.28)">&#10084; Support the Hub</a></span></div>
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="./index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Tioga Resources Hub</b><small>Local help, all in one place · Tioga County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="/ask/">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="./my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="/tools/community-tools.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+<header class="top">
+ <div class="pic" aria-hidden="true"></div>
+ <div class="wrap">
+  <div class="ask">
+   <h1 class="brhg-h">What do you need help with today?</h1>
+   <form class="sline" action="/search.html" method="get" role="search">
+    <input class="brhg-input" id="home-q" name="q" type="search" placeholder="Try: food, rent, dentist, bus..." aria-label="Search the Hub" autocomplete="off">
+    <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+    <a class="brhg-pill" href="/ask/">✨ Ask in your own words</a>
+   </form>
+   <div class="crisis crisisstrip" id="crisis-help" tabindex="-1" role="note"><strong>Immediate help</strong> · For an emergency, <a href="tel:911">call 911</a>. For suicide or mental health crisis support, <a href="tel:988">call 988</a> or <a href="sms:988">text 988</a>. Veterans can press 1 after calling. <a href="sms:741741?body=HOME">Text HOME to 741741</a> for the Crisis Text Line. <a href="/cat/safety-and-crisis-help.html">Browse local safety and crisis resources</a>.</div>
+  </div>
+ </div>
+</header>
+<main class="wrap" id="main">
+ <div class="util">
+  <select class="brhg-pill" aria-label="Filter by town" id="home-town-select"><option data-lat="42.1034" data-lon="-76.2622" data-name="Owego">All Tioga towns</option><option data-lat="42.1034" data-lon="-76.2622">Owego</option><option data-lat="42.0104" data-lon="-76.5327">Waverly</option><option data-lat="42.0687" data-lon="-76.1544">Apalachin</option><option data-lat="42.2234" data-lon="-76.1855">Newark Valley</option><option data-lat="42.2151" data-lon="-76.4955">Spencer</option><option data-lat="42.2298" data-lon="-76.3369">Candor</option><option data-lat="42.0234" data-lon="-76.3655">Nichols</option><option data-lat="42.0548" data-lon="-76.3496">Tioga Center</option><option data-lat="42.3509" data-lon="-76.1946">Richford</option><option data-lat="42.3087" data-lon="-76.1866">Berkshire</option></select>
+  <span class="sp"></span>
+  <details class="wxd brhg-glass" id="brh-wxbox"><summary class="brhg-pill wx"><span id="wxsym">⛅</span> <b id="wxtemp">--°</b> <span id="wxcond">Weather</span> · <span id="wxtown">Binghamton</span></summary>
+   <div class="wxbody"><p id="wxrange"></p><h3>Hourly</h3><div class="wxrow" id="wxrow"></div><h3>7-day</h3><div class="wxrow" id="wxdaily"></div><p class="sh-small">Weather from Open-Meteo. Forecasts are not guarantees. <a href="/weather.html">Full weather page</a></p></div></details>
+  <button class="brhg-pill brhg-pill--gold" id="allt" type="button" onclick="document.getElementById('toolsBtn').click();window.scrollTo(0,0)">All tools and mini-apps</button>
+ </div>
+
+ <section aria-labelledby="sh">
+  <h2 id="sh" class="brhg-h">Start here</h2>
+  <p class="sub brhg-on-backdrop">Tell us what is happening and we point you to places that may help. Urgent needs are the red button.</p>
+  <div class="start">
+   <div class="door" id="door-situations">
+    <div class="ph" aria-hidden="true"></div>
+    <h3>Find My Situation</h3>
+    <p>Find your situation, see where to turn, and put it all in one plan.</p>
+    <div class="paths">
+     <a class="path urg" href="/situations/index.html#urgent-needs"><i style="background-image:url(/images/tiles/help-right-now.jpg)"></i><span><b>Urgent needs: where to turn</b><small>A bed tonight, heat, food, money, safety, medical</small></span></a>
+     <a class="path" href="/situations/index.html"><i style="background-image:url(/images/tiles/101-situations.jpg)"></i><span><b>All situations</b><small>Everyday situations in 20 life areas</small></span></a>
+     <a class="path" href="/situations/plan.html"><i style="background-image:url(/images/r18/sit--build-your-own.webp)"></i><span><b>My plan</b><small>Everything you picked, in one plan</small></span></a>
+    </div>
+   </div>
+   <div class="specs" id="specs"></div>
+  </div>
+
+  <nav class="season brhg-glass" aria-label="This season">
+   <b>This December</b>
+   <a class="brhg-pill" href="/door/holidays.html"><span class="brhg-thumb"><img src="/images/tiles/holidays.jpg" alt=""></span>Holiday help</a>
+   <a class="brhg-pill" href="/topics/holiday-and-seasonal-help.html"><span class="brhg-thumb"><img src="/images/winter-frost-bench-v1.jpg" alt=""></span>Staying warm and seasonal help</a>
+   <a class="brhg-pill" href="/calendar/index.html"><span class="brhg-thumb"><img src="/images/tiles-sub/community-information-and-media--public-calendars.jpg" alt=""></span>Community Calendar</a>
+   <a class="brhg-pill" href="/events-calendar.html"><span class="brhg-thumb"><img src="/images/r17/Tioga-Homepage-Upcoming-Events.webp" alt=""></span>Upcoming events</a>
+   <a class="brhg-pill" href="/cat/stretch-your-dollar.html"><span class="brhg-thumb"><img src="/images/tiles/money-bills-and-benefits.jpg" alt=""></span>Stretch Your Dollar</a>
+  </nav>
+  <section class="brhg-glass" id="brh-season" data-county="tioga" aria-label="Winter help" hidden></section>
+  <section class="brhg-glass" id="brh-new" aria-label="New this week" hidden></section>
+ </section>
+
+ <section aria-labelledby="bh">
+  <h2 id="bh" class="brhg-h">Browse by what you need</h2>
+  <p class="sub brhg-on-backdrop">Every topic on the Hub, in seven groups.</p>
+  <nav class="jump" id="jump" aria-label="Jump to a group"></nav>
+  <div id="groups"></div>
+  <div class="partner brhg-panel" id="g-partners">
+   <h2 class="brhg-h">For partners and local business</h2>
+   <p class="sub" style="margin:0">Agencies, helpers and business owners: list with the Hub, find each other, and find suppliers and services.</p>
+   <div class="grid" id="pgrid"></div>
+  </div>
+ </section>
+</main>
+<!-- BRH SHELL BOTTOM -->
+<footer class="sh-foot" id="sh-foot">
+ <div class="sh-foot-in">
+  <p class="sh-contact">Can't find something? Email <a href="mailto:tioga@resourcehubs.org">tioga@resourcehubs.org</a>. A real person reads it.</p>
+  <p>Tioga Resources Hub, Tioga County, NY. Check with providers for current hours and availability.</p>
+  <nav aria-label="Hub links"><a href="/privacy.html">Privacy</a><a href="/tools/contact.html">Contact &amp; corrections</a><a href="/tools/share.html">Share the Hub</a><a href="/offline-readiness.html">Check offline availability</a><a href="/support.html">Support the Hub</a><a href="https://www.paypal.com/ncp/payment/7TDAQQNQ4QWTA" rel="noopener noreferrer">Support Broome Resources Hub</a><a href="/tools/community-tools.html">All tools</a><a href="/calendar/index.html">Community Calendar</a><a href="/terms.html">Copyright &amp; terms</a><a href="/index.html#crisis-help">Immediate help</a></nav>
+  
+   </div>
+</footer>
+<button type="button" class="brhg-pill sh-top" id="sh-top" aria-label="Back to top">↑ Top</button>
+<button type="button" class="brhg-pill brhg-pill--crimson sh-qx-float" data-quick-exit aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+<script src="/mylist-store.js"></script>
+<script src="/urgent66.js" defer></script>
+<script src="/page-translate.js" defer></script>
+<script src="/assets/reader-helper.js" defer></script>
+<script src="/assets/local-qr.js" defer></script>
+<script src="/assets/voice-dictate.js" defer></script>
+<script src="/assets/my-list-drawer.js" defer></script>
+<script src="./assets/shell.js" defer></script>
+<script src="/assets/new-this-week.js" defer></script>
+<!-- /BRH SHELL BOTTOM -->
+
+<script>
+{
+const L='./';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const paints=['#0b4fd6,#012aaa','#1e6fd0,#01207f','#3f95dc,#0034bc','#7fbef0,#012aaa'];
+const SHARP=Object.assign({"peer-advocates-care-managers-and-navigators": "images/tiles/peer-advocates-care-managers-and-navigators.jpg", "community-organizations-leaders-and-groups": "images/tiles/community-organizations-leaders-and-groups.jpg", "food-assistance": "images/tiles/food-assistance.p99.webp", "community-meals": "images/tiles/community-meals.jpg", "emergency-shelter": "images/tiles/emergency-shelter.jpg", "housing": "images/tiles/housing.jpg", "money-bills-and-benefits": "images/tiles/money-bills-and-benefits.jpg", "everyday-essentials": "images/tiles/everyday-essentials.jpg", "safety-and-crisis-help": "images/tiles/safety-and-crisis-help.jpg", "legal-help-and-rights": "images/tiles/legal-help-and-rights.jpg", "healthcare": "images/tiles/healthcare.jpg", "dental-vision-and-hearing": "images/tiles/dental-vision-and-hearing.jpg", "medication-and-coverage": "images/tiles/medication-and-coverage.jpg", "mental-health": "images/tiles/mental-health.jpg", "addiction-and-recovery": "images/tiles/addiction-and-recovery.jpg", "meetings-and-support-groups": "images/tiles/meetings-and-support-groups.jpg", "rehabilitation-and-daily-care": "images/tiles/rehabilitation-and-daily-care.jpg", "seniors": "images/tiles/seniors.jpg", "veterans": "images/tiles/veterans.jpg", "disability-and-accessibility": "images/tiles/disability-and-accessibility.jpg", "employment-and-careers": "images/tiles/employment-and-careers.jpg", "education-and-learning": "images/tiles/education-and-learning.jpg", "child-care-children-and-youth": "images/tiles/child-care-children-and-youth.jpg", "pregnancy-and-new-parents": "images/tiles/pregnancy-and-new-parents.jpg", "transportation-and-getting-around": "images/tiles/transportation-and-getting-around.jpg", "faith-and-spirituality": "images/tiles/faith-and-spirituality.jpg", "directories-and-networks": "images/tiles/directories-and-networks.jpg", "restaurants-and-dining": "images/tiles/restaurants-and-dining.jpg", "groceries-and-food-stores": "images/tiles/groceries-and-food-stores.jpg", "shopping-and-retail": "images/tiles/shopping-and-retail.jpg", "home-property-and-trades": "images/tiles/home-property-and-trades.jpg", "personal-care": "images/tiles/personal-care.jpg", "technology-and-communications": "images/tiles/technology-and-communications.jpg", "automotive-and-vehicles": "images/tiles/automotive-and-vehicles.p99.webp", "pets-and-animals": "images/tiles/pets-and-animals.p99.webp", "government-and-public-services": "images/tiles/government-and-public-services.jpg", "public-facilities-and-utilities": "images/tiles/public-facilities-and-utilities.jpg", "banking-and-personal-finance": "images/tiles/banking-and-personal-finance.jpg", "professional-and-business-services": "images/tiles/professional-and-business-services.jpg", "manufacturing-and-industry": "images/tiles/manufacturing-and-industry.jpg", "agriculture-and-farms": "images/tiles/agriculture-and-farms.p99.webp", "wholesale-distribution-and-logistics": "images/tiles/wholesale-distribution-and-logistics.jpg", "environmental-services": "images/tiles/environmental-services.jpg", "public-bodies-and-civic-participation": "images/tiles/public-bodies-and-civic-participation.jpg", "community-information-and-media": "images/tiles/community-information-and-media.jpg", "end-of-life-and-remembrance": "images/tiles/end-of-life-and-remembrance.jpg", "indoor-fun-and-entertainment": "images/tiles/indoor-fun-and-entertainment.p99.webp", "parks-and-outdoor-places": "images/tiles/parks-and-outdoor-places.p99.webp", "sports-and-active-recreation": "images/tiles/sports-and-active-recreation.jpg", "outdoor-adventure": "images/tiles/outdoor-adventure.jpg", "arts-culture-and-hands-on": "images/tiles/arts-culture-and-hands-on.p99.webp", "travel-and-local-attractions": "images/tiles/travel-and-local-attractions.jpg", "event-venues-and-services": "images/tiles/event-venues-and-services.jpg", "clubs-and-shared-interests": "images/tiles/clubs-and-shared-interests.jpg"},{'peer-advocates':'images/tiles/peer-advocates-care-managers-and-navigators.jpg','events-holiday':'images/tiles/holidays.jpg','community-groups':'images/tiles/community-organizations-leaders-and-groups.jpg','events-calendar':'images/tiles-sub/community-information-and-media--public-calendars.jpg','my-list':'images/tiles-sub/shopping-and-retail--office-supplies.jpg'},{'for-helpers-share-the-hub':'images/tiles/community-information-and-media.jpg','housing':'images/tiles/hub-housing-shelter-v1.jpg','food-assistance':'images/tiles/hub-food-pantries-v1.jpg','mental-health':'images/tiles/hub-mental-health-v1.jpg'},/*ray-v2*/{"coming-home":"images/tiles/tile-coming-home-reentry-v2.jpg","young-people":"images/tiles/tile-youth-teen-programs-v2.jpg","new-to-the-us":"images/tiles/tile-language-new-to-us-v2.jpg","pets-and-animals":"images/tiles/tile-pets-animal-help-v2.jpg","disability-and-accessibility":"images/tiles/tile-disability-accessibility-v2.jpg","pregnancy-and-new-parents":"images/tiles/tile-new-parents-babies-v2.jpg","events-calendar":"images/tiles/tile-community-events-v2.jpg","events-holiday":"images/tiles/tile-volunteer-help-neighbors-v2.jpg","addiction-and-recovery":"images/tiles/tile-recovery-support-v2.jpg","parks-and-outdoor-places":"images/tiles/tile-parks-recreation-free-day-out-v2.jpg","safety-and-crisis-help":"images/tiles/tile-crisis-support-v2.jpg","education-and-learning":"images/tiles/tile-education-classes-v2.jpg","everyday-essentials":"images/tiles/tile-clothing-essentials-v2.jpg","money-bills-and-benefits":"images/tiles/tile-benefits-financial-assistance-v2.jpg","legal-help-and-rights":"images/tiles/tile-legal-assistance-v2.jpg","public-facilities-and-utilities":"images/tiles/tile-utilities-heating-v2.jpg","seniors":"images/tiles/tile-seniors-older-adults-v1.jpg","veterans":"images/tiles/tile-veterans-help-v1.jpg","employment-and-careers":"images/tiles/tile-jobs-employment-v1.jpg","dental-vision-and-hearing":"images/tiles/tile-health-dental-vision-v1.jpg","child-care-children-and-youth":"images/tiles/tile-child-care-family-v1.jpg","transportation-and-getting-around":"images/tiles/tile-transportation-bus-v1.jpg"});/*r30*/
+/*r17*/Object.assign(SHARP,{"lgbtq": "/images/r17/Tioga-Homepage-LGBTQ.webp", "all-7-doors-for-people": "/images/r17/Tioga-Homepage-All-Seven-Doors.webp"});/*r17-end*/
+/*r18*/Object.assign(SHARP,{"r18-community-live-events": "/images/r18/Tioga-Home-Community-Live-Events.webp", "r18-stretch-your-dollar": "/images/r18/Tioga-Home-Stretch-Your-Dollar.webp"});/*r18-end*/
+const tile=(t,i,big)=>{
+ const key=t.img||t.s;
+ const img=t.img===null?`<div class="paint" style="background:linear-gradient(150deg,${paints[i%4]})"></div>`:`<img src="${SHARP[key]||`images/tiles/${key}.jpg`}" alt="" loading="lazy">`;
+ const b=false&&t.ch?`<span class="badge ${t.ch==='New'?'new':t.ch==='Moved'?'mv':''}">${esc(t.ch)}</span>`:'';
+ return `<a class="brhg-tile ${big?'wide':''}" href="${L}${t.u||'topics/'+t.s+'.html'}">${img}<span class="brhg-shade"></span>${b}<span class="brhg-label">${esc(t.n)}${t.d?`<small>${esc(t.d)}</small>`:''}</span></a>`;
+};
+const specs=[
+ {n:'Peer Advocates & Navigators',d:'Find a person who can help',u:'topics/peer-advocates-care-managers-and-navigators.html',img:'peer-advocates',ch:'Kept'},
+ {n:'Volunteering',d:'Give a hand, or ask for one',u:'specials/volunteering/index.html',img:'events-holiday',ch:'Split out'},
+ {n:'Community Groups',d:'Find, run or start a group',u:'topics/community-organizations-leaders-and-groups.html',img:'community-groups',ch:'Split out'},
+ {n:'Community Calendar',d:'Pick a day: events, food and meal times, your own list',u:'calendar/index.html',img:'events-calendar',ch:'New'},
+ {n:'Community & Live Events',d:'What is on, county today, radio, news and sports',u:'events-calendar.html',img:'r18-community-live-events',ch:'Merged'},
+ {n:'Stretch Your Dollar',d:'Free stuff, discounts and making money go further',u:'cat/stretch-your-dollar.html',img:'r18-stretch-your-dollar',ch:'New'},
+ {n:'My List & Workspace',d:'Saved places, notes and plans',u:'tools/my-list.html',img:'my-list',ch:'Kept'}
+];
+document.getElementById('specs').innerHTML=specs.map((t,i)=>tile(t,i,t.big)).join('');
+
+const H='Help & Community Services',D='Daily Life, Business & Civic',E='Explore & Discover';
+const groups=[
+ {id:'today',n:'Get through today',d:'Food, a roof, money, safety and getting there',c:[
+  ['food-assistance','Food Assistance',H],['community-meals','Community Meals',H],['emergency-shelter','Emergency Shelter',H],['housing','Housing & Vouchers',H],['money-bills-and-benefits','Money, Bills & Benefits',H],['everyday-essentials','Everyday Essentials',H],['safety-and-crisis-help','Safety & Crisis Help',H],['legal-help-and-rights','Legal Help & Rights',H],['transportation-and-getting-around','Transportation & Getting Around',H]]},
+ {id:'health',n:'Health and recovery',d:'Body, mind, medicine and support',c:[
+  ['healthcare','Healthcare',H],['dental-vision-and-hearing','Dental, Vision & Hearing',H],['medication-and-coverage','Medication & Coverage',H],['mental-health','Mental Health',H],['addiction-and-recovery','Addiction & Recovery',H],['meetings-and-support-groups','Meetings & Support Groups',H],['rehabilitation-and-daily-care','Rehabilitation & Daily Care',H]]},
+ {id:'people',n:'People and life stages',d:'Help shaped around who you are',c:[
+  ['seniors','Older Adults',H],['veterans','Veterans & Military Families',H],['disability-and-accessibility','Disability & Accessibility',H],['child-care-children-and-youth','Child Care, Children & Youth',H],['pregnancy-and-new-parents','Pregnancy & New Parents',H],['end-of-life-and-remembrance','End-of-Life & Remembrance',D],
+  ['new-to-the-us','New to the U.S.','',1],['coming-home','Coming Home',' ',1],['lgbtq','LGBTQ+','',1],['young-people','Young People','',1],['all','All 7 doors for people','',1]]},
+ {id:'work',n:'Work, money and learning',d:'Jobs, school, banking and staying connected',c:[
+  ['employment-and-careers','Working & Careers',H],['education-and-learning','Education & Learning',H],['banking-and-personal-finance','Banking & Personal Finance',D],['technology-and-communications','Technology & Communications',D]]},
+ {id:'home',n:'Home and everyday living',d:'Shops, food, repairs, cars and pets',c:[
+  ['groceries-and-food-stores','Groceries & Food Stores',D],['restaurants-and-dining','Restaurants & Dining',D],['shopping-and-retail','Shopping & Retail',D],['home-property-and-trades','Home, Property & Trades',D],['personal-care','Personal Care',D],['automotive-and-vehicles','Automotive & Vehicles',D],['pets-and-animals','Pets & Animals',D],['agriculture-and-farms','Farms & Farm Stands',D,0,'Renamed']]},
+ {id:'county',n:'County and community',d:'Government, public places, news and faith',c:[
+  ['government-and-public-services','Government & Public Services',D],['public-facilities-and-utilities','Public Facilities & Utilities',D],['public-bodies-and-civic-participation','Public Bodies & Civic Participation',D],['community-information-and-media','Community Information & Media',D],['faith-and-spirituality','Faith & Spirituality',H]]},
+ {id:'explore',n:'Explore and have fun',d:'Parks, play, arts, clubs and visiting',c:[
+  ['parks-and-outdoor-places','Parks & Outdoor Places',E],['outdoor-adventure','Outdoor Adventure',E,0,'Could merge'],['indoor-fun-and-entertainment','Indoor Fun & Entertainment',E],['sports-and-active-recreation','Sports & Active Recreation',E],['arts-culture-and-hands-on','Arts, Culture & Hands-On',E],['clubs-and-shared-interests','Clubs & Shared Interests',E],['travel-and-local-attractions','Travel & Local Attractions',E],['event-venues-and-services','Event Venues & Services',E]]}
+];
+const partners=[['directories-and-networks','Directories & Networks',H,'topics/directories-and-networks.html'],['professional-and-business-services','Professional & Business Services',D],['manufacturing-and-industry','Manufacturing & Industry',D],['wholesale-distribution-and-logistics','Wholesale, Distribution & Logistics',D],['environmental-services','Environmental Services',D]];
+
+// sections that used to hold each category; a move is a change of old section label vs group meaning
+const oldOf={[H]:'Help & Community Services',[D]:'Daily Life, Business & Civic',[E]:'Explore & Discover'};
+const mvDaily=new Set(['banking-and-personal-finance','technology-and-communications','end-of-life-and-remembrance','faith-and-spirituality']);
+const NEWIMG={'new-to-the-us':'new-to-the-us','coming-home':'coming-home','lgbtq':'lgbtq','young-people':'young-people','all':'all-7-doors-for-people'};
+const toT=(c,i)=>{const[s,n,from,isNew,tag]=c;let ch='';
+ if(isNew)ch='New';else if(tag)ch=tag;else if(mvDaily.has(s))ch='Moved';
+ return {s,n,from,ch,img:isNew?(NEWIMG[s]||null):undefined,u:isNew?'specials/people/index.html'+(s==='all'?'':'#'+s):undefined};};
+document.getElementById('groups').innerHTML=groups.map(g=>`<div class="grp" id="g-${g.id}"><h2 class="brhg-h" style="font-size:22px">${esc(g.n)}</h2><p class="sub brhg-on-backdrop">${esc(g.d)}</p><div class="grid">${g.c.map((c,i)=>tile(toT(c),i)).join('')}</div></div>`).join('');
+document.getElementById('pgrid').innerHTML=partners.map((c,i)=>tile({s:c[0],n:c[1],u:c[3]},i)).join('')+tile({n:'For Helpers & Share the Hub',d:'Flyers, links and partner tools',u:'specials/partners/index.html',img:'for-helpers-share-the-hub',ch:'New'},1);
+document.getElementById('jump').innerHTML=groups.map(g=>`<a class="brhg-pill" href="#g-${g.id}">${esc(g.n)}</a>`).join('')+`<a class="brhg-pill" href="#g-partners">Partners and business</a>`;
+
+}
+</script>
+<script src="./assets/home.js" defer></script>
+<script src="/assets/signin-bar.js" defer></script>
+<script src="/ask-in-search.js" defer></script><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
+<script src="/assets/community-calendar.js" defer></script>
+<script src="/assets/seasonal.js" defer></script>
+<script id="r24-ux-js">(function(){function q(i){return document.getElementById(i)}function sum(){var s=document.querySelector(".fl-combo .fl-sum");if(!s)return;var p=[];["town","day","tod"].forEach(function(i){var e=q(i);if(e&&e.value)p.push(e.options[e.selectedIndex].text)});var ph=q("phone");if(ph&&ph.checked)p.push("Has a phone");var so=q("sort");if(so&&so.value&&so.value!=="rel")p.push(so.options[so.selectedIndex].text);s.textContent=p.length?"\u00b7 "+p.join(" \u00b7 "):"\u00b7 Any town, day and time \u00b7 Best match"}function go(){var c=document.querySelector(".fl-combo");if(c){c.addEventListener("change",sum);var ch=q("chips");if(ch&&window.MutationObserver)new MutationObserver(sum).observe(ch,{childList:true});sum();setTimeout(sum,600)}if(document.querySelector("form#sform,form.sline")&&document.querySelector("form.sh-search"))document.body.classList.add("r24-one-bar")}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script></body>
+</html>

@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caregiver &amp; Benefit Navigator — Checklist &amp; Local Reference · Tioga Resources Hub</title>
+<meta name="description" content="Caregiver &amp; Benefit Navigator — Checklist &amp; Local Reference: free local listings and next steps in Tioga County, NY, from the Tioga Resources Hub.">
+<style>
+  :root {
+    --bg-top: #102746;
+    --bg-bottom: #091a30;
+    --glass-bg: rgba(16, 39, 70, 0.74);
+    --glass-border: rgba(241, 214, 162, 0.28);
+    --glass-highlight: rgba(241, 214, 162, 0.10);
+    --text-cream: #fff3dc;
+    --text-muted: rgba(255, 243, 220, 0.80);
+    --accent-gold: #f1d6a2;
+    --accent-gold-hover: #f7e4be;
+    --input-bg: rgba(9, 26, 48, 0.78);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(165deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+    background-attachment: fixed;
+    color: var(--text-cream);
+    min-height: 100vh;
+    line-height: 1.55;
+    padding: 1.25rem;
+    font-size: 18px;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  header {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .eyebrow {
+    color: var(--accent-gold);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--text-cream);
+    margin-bottom: 0.45rem;
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 1rem;
+  }
+
+  .privacy-note {
+    margin-top: 0.85rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--glass-border);
+    font-size: 0.9rem;
+    color: var(--accent-gold);
+  }
+
+  .panel {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-radius: 14px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--glass-border);
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    color: var(--accent-gold);
+  }
+
+  .count-label {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+  }
+
+  .checklist {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .check-item {
+    background: var(--input-bg);
+    border: 1.5px solid var(--glass-border);
+    border-radius: 12px;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .check-item.checked {
+    border-color: var(--accent-gold);
+    background: rgba(241, 214, 162, 0.08);
+  }
+
+  .check-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 0.95rem 1.1rem;
+    cursor: pointer;
+    min-height: 58px;
+  }
+
+  .check-label input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    margin-top: 2px;
+    border: 2px solid var(--accent-gold);
+    border-radius: 7px;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .check-label input[type="checkbox"]:checked {
+    background: var(--accent-gold);
+  }
+
+  .check-label input[type="checkbox"]:checked::after {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 3px;
+    width: 7px;
+    height: 14px;
+    border: solid #091a30;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+  }
+
+  .check-label input[type="checkbox"]:focus,
+  textarea:focus,
+  input:focus,
+  button:focus {
+    outline: 3px solid var(--accent-gold);
+    outline-offset: 2px;
+  }
+
+  .item-content {
+    flex: 1 1 auto;
+  }
+
+  .item-title {
+    display: block;
+    font-weight: 700;
+    font-size: 1.04rem;
+    color: var(--text-cream);
+    margin-bottom: 0.2rem;
+  }
+
+  .item-desc {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+  }
+
+  .placeholder-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  @media (min-width: 680px) {
+    .placeholder-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .placeholder-box {
+    background: var(--input-bg);
+    border: 1.5px dashed var(--accent-gold);
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+  }
+
+  .placeholder-heading {
+    font-weight: 700;
+    color: var(--accent-gold);
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .placeholder-line {
+    font-size: 0.95rem;
+    color: var(--text-cream);
+    margin-bottom: 0.2rem;
+  }
+
+  .placeholder-line:last-child {
+    margin-bottom: 0;
+  }
+
+  label.field-label {
+    display: block;
+    font-weight: 700;
+    font-size: 0.98rem;
+    margin-bottom: 0.4rem;
+    color: var(--text-cream);
+  }
+
+  textarea {
+    width: 100%;
+    background: var(--input-bg);
+    border: 1.5px solid var(--glass-border);
+    border-radius: 10px;
+    color: var(--text-cream);
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.8rem 0.9rem;
+    min-height: 115px;
+    resize: vertical;
+    line-height: 1.55;
+  }
+
+  textarea:focus {
+    border-color: var(--accent-gold);
+  }
+
+  .button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+
+  button {
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    min-height: 50px;
+    padding: 0.75rem 1.25rem;
+    border-radius: 10px;
+    border: 1.5px solid var(--accent-gold);
+    transition: transform 0.08s ease, background-color 0.15s ease;
+  }
+
+  button:active {
+    transform: translateY(1px);
+  }
+
+  .btn-primary {
+    background: var(--accent-gold);
+    color: #091a30;
+    flex: 1 1 auto;
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-gold-hover);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--accent-gold);
+  }
+
+  .btn-secondary:hover {
+    background: var(--glass-highlight);
+  }
+
+  .status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.85rem;
+    font-size: 0.92rem;
+    color: var(--accent-gold);
+    min-height: 1.5rem;
+  }
+
+  /* Print Styles */
+  @media print {
+    body {
+      background: #ffffff !important;
+      color: #000000 !important;
+      padding: 0 !important;
+      font-size: 11.5pt !important;
+    }
+
+    .no-print,
+    .privacy-note,
+    .status-bar {
+      display: none !important;
+    }
+
+    header,
+    .panel {
+      background: #ffffff !important;
+      border: 1px solid #333333 !important;
+      border-radius: 6px !important;
+      padding: 0.85rem !important;
+      margin-bottom: 0.85rem !important;
+      box-shadow: none !important;
+    }
+
+    .eyebrow,
+    h1,
+    h2,
+    .subtitle,
+    .count-label,
+    .item-title,
+    .item-desc,
+    .placeholder-heading,
+    .placeholder-line,
+    .field-label {
+      color: #000000 !important;
+    }
+
+    .check-item {
+      background: #ffffff !important;
+      border: 1px solid #666666 !important;
+      break-inside: avoid;
+    }
+
+    .check-label input[type="checkbox"] {
+      border: 2px solid #000000 !important;
+      background: #ffffff !important;
+    }
+
+    .check-label input[type="checkbox"]:checked::after {
+      border-color: #000000 !important;
+    }
+
+    textarea,
+    .placeholder-box {
+      background: #ffffff !important;
+      color: #000000 !important;
+      border: 1px solid #555555 !important;
+      break-inside: avoid;
+    }
+  }
+</style>
+<style id="brh-mobile-repair-20261130">
+/* Progressive mobile repair; content and navigation unchanged. */
+html,body{max-width:100%;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.toolsbar{max-width:100%;box-sizing:border-box}
+.toolsbar .tbsum{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;cursor:pointer}
+.toolsbar .tbsum select{max-width:100%;min-height:40px}
+.toolsbar .wxrow{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center}
+.toolsbar .unirow{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}
+@media(max-width:700px){
+  main,.wrap,.container,section{max-width:100%;min-width:0}
+  header{min-width:0}
+  header .brand{padding-right:0!important;overflow-wrap:anywhere}
+  header .tag{padding-right:0!important}
+  .toolsbar{margin-inline:0!important;padding:10px!important;border-radius:14px!important}
+  .toolsbar .tbsum{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .toolsbar .tbsum select{grid-column:1;min-width:0;width:100%}
+  .toolsbar .tbsum .wxnow{grid-column:2;white-space:nowrap}
+  .toolsbar .tbsum .tbright{grid-column:1/-1;justify-self:start}
+  .toolsbar .wxrow{overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .wxrow>*{scroll-snap-align:start;flex-shrink:0}
+  .toolsbar .unirow{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;gap:12px;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .toolsbar .grid>.tool{flex:0 0 min(65vw,190px)!important;min-width:0;scroll-snap-align:start}
+  .tile,.card,.panel{min-width:0;overflow-wrap:anywhere}
+  input,select,textarea{max-width:100%;box-sizing:border-box}
+}
+</style><style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/frosted-surface-theme.css"><link rel="stylesheet" href="/assets/signature-background95.css">
+<link rel="stylesheet" href="/assets/brh-royal-base.css"><link rel="canonical" href="https://tioga.resourcehubs.org/apps/tools/caregiver-benefit-navigator.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body>
+
+<div class="container">
+  <header>
+    <p style="margin:0 0 6px"><a href="../../index.html">← Home</a></p>
+    <div class="eyebrow">Tioga Resources Hub &mdash; Caregiving &amp; Benefits Guide</div>
+    <h1>Caregiver &amp; Benefit Navigator</h1>
+<img class="brh-page-pic" src="../../images/pages/apps--tools--caregiver-benefit-navigator.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px"> 
+    <p class="subtitle">Track everyday care tasks, general benefit categories to review, personal notes, and local contacts when caring for another person.</p>
+    <p class="privacy-note">Privacy: Everything saves automatically in your browser on this device (localStorage only). Nothing is sent anywhere. No program details, benefit amounts, or eligibility rules are pre-filled.</p>
+  </header>
+
+  <main>
+    <section class="panel" aria-label="Care Tasks Checklist">
+      <div class="section-head">
+        <h2>1. Care Tasks Checklist</h2>
+        <span class="count-label" id="careCount">0 of 6 checked</span>
+      </div>
+
+      <ul class="checklist" id="careList">
+        <li class="check-item" data-key="care_meds">
+          <label class="check-label">
+            <input type="checkbox" id="care-meds">
+            <span class="item-content">
+              <span class="item-title">Medication &amp; Dose Tracking</span>
+              <span class="item-desc">Keep an up-to-date list of prescriptions, over-the-counter items, refill dates, and any side effects noticed.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="care_appts">
+          <label class="check-label">
+            <input type="checkbox" id="care-appts">
+            <span class="item-content">
+              <span class="item-title">Appointments &amp; Transportation</span>
+              <span class="item-desc">Record upcoming medical, therapy, or case visits and confirm how the person will get there and back.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="care_daily">
+          <label class="check-label">
+            <input type="checkbox" id="care-daily">
+            <span class="item-content">
+              <span class="item-title">Daily Routines &amp; Safety</span>
+              <span class="item-desc">Check meals, hydration, mobility/fall risks, sleep patterns, and daily comfort or household needs.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="care_docs">
+          <label class="check-label">
+            <input type="checkbox" id="care-docs">
+            <span class="item-content">
+              <span class="item-title">Important Records &amp; Permissions</span>
+              <span class="item-desc">Organize key paperwork, IDs, care contacts, and any signed release or caregiving authorizations in one place.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="care_backup">
+          <label class="check-label">
+            <input type="checkbox" id="care-backup">
+            <span class="item-content">
+              <span class="item-title">Backup Support &amp; Respite</span>
+              <span class="item-desc">Identify trusted backup helpers, scheduled breaks, or rest periods so caregiving is sustainable.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="care_log">
+          <label class="check-label">
+            <input type="checkbox" id="care-log">
+            <span class="item-content">
+              <span class="item-title">Change &amp; Observation Log</span>
+              <span class="item-desc">Jot down new symptoms, mood shifts, or household changes with dates to share at next appointments.</span>
+            </span>
+          </label>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-label="Benefits to Check">
+      <div class="section-head">
+        <h2>2. Benefit Categories to Check</h2>
+        <span class="count-label" id="benefitCount">0 of 7 checked</span>
+      </div>
+
+      <ul class="checklist" id="benefitList">
+        <li class="check-item" data-key="ben_health">
+          <label class="check-label">
+            <input type="checkbox" id="ben-health">
+            <span class="item-content">
+              <span class="item-title">Health Coverage &amp; Long-Term Care</span>
+              <span class="item-desc">Check active health insurance, medical assistance, or home- and community-based care options.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="ben_food">
+          <label class="check-label">
+            <input type="checkbox" id="ben-food">
+            <span class="item-content">
+              <span class="item-title">Food &amp; Nutrition Assistance</span>
+              <span class="item-desc">Review grocery benefit programs, meal delivery, or local food support options.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="ben_income">
+          <label class="check-label">
+            <input type="checkbox" id="ben-income">
+            <span class="item-content">
+              <span class="item-title">Disability &amp; Income Support</span>
+              <span class="item-desc">Check whether the person receives or should ask about disability, retirement, or cash assistance programs.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="ben_housing">
+          <label class="check-label">
+            <input type="checkbox" id="ben-housing">
+            <span class="item-content">
+              <span class="item-title">Housing &amp; Utility Help</span>
+              <span class="item-desc">Look into rent/housing stability resources, heating/cooling support, or utility assistance programs.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="ben_rx">
+          <label class="check-label">
+            <input type="checkbox" id="ben-rx">
+            <span class="item-content">
+              <span class="item-title">Prescription &amp; Medical Supply Support</span>
+              <span class="item-desc">Ask about medication cost help, pharmacy options, or medical equipment/supply coverage.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="ben_caregiver">
+          <label class="check-label">
+            <input type="checkbox" id="ben-caregiver">
+            <span class="item-content">
+              <span class="item-title">Caregiver Support &amp; Respite Programs</span>
+              <span class="item-desc">Check for caregiver training, support groups, or respite options in the area.</span>
+            </span>
+          </label>
+        </li>
+
+        <li class="check-item" data-key="ben_transport">
+          <label class="check-label">
+            <input type="checkbox" id="ben-transport">
+            <span class="item-content">
+              <span class="item-title">Medical &amp; Community Transportation</span>
+              <span class="item-desc">Check what ride options exist for medical appointments, errands, or day programs.</span>
+            </span>
+          </label>
+        </li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-label="Notes and Local Contacts">
+      <h2>3. Care Notes &amp; Local Offices</h2>
+
+      <div style="margin-bottom: 1.15rem;">
+        <label class="field-label" for="careNotes">Your Notes (Saved Automatically in This Browser)</label>
+        <textarea id="careNotes" placeholder="Write care notes, application dates, or follow-up items here"></textarea>
+      </div>
+
+      <div class="placeholder-grid">
+        <div class="placeholder-box">
+          <div class="placeholder-heading">Local Caregiver / Aging or Disability Office</div>
+          <p class="placeholder-line">Office: Tioga Opportunities, Inc. — Office for the Aging</p>
+          <p class="placeholder-line">Phone: <a href="tel:+16076874120" style="color:#fff;font-weight:700;text-decoration:underline">607-687-4120</a></p><p class="placeholder-line">NY Connects (long-term care information) — <a href="tel:+18663523680" style="color:#fff;font-weight:700;text-decoration:underline">866-352-3680</a></p>
+          <p class="placeholder-line">Address: 9 Sheldon Guile Blvd., Owego, NY 13827</p>
+        </div>
+
+        <div class="placeholder-box">
+          <div class="placeholder-heading">Benefits / Social Services Office</div>
+          <p class="placeholder-line">Office: Tioga County Department of Social Services</p>
+          <p class="placeholder-line">Phone: <a href="tel:+16076878300" style="color:#fff;font-weight:700;text-decoration:underline">607-687-8300</a></p>
+          <p class="placeholder-line">Address: 1062 State Route 38, Owego, NY 13827</p>
+        </div>
+
+        <div class="placeholder-box">
+          <div class="placeholder-heading">Primary Care / Clinic Contact</div>
+          <p class="placeholder-line">Clinic / Provider: <input type="text" data-cg="clinic" placeholder="Your clinic or provider" style="width:100%;margin-top:.3rem"></p>
+          <p class="placeholder-line">Phone: <input type="tel" data-cg="clinic_phone" placeholder="Clinic phone" style="width:100%;margin-top:.3rem"></p>
+          <p class="placeholder-line">Pharmacy: <input type="text" data-cg="pharmacy" placeholder="Pharmacy name and phone" style="width:100%;margin-top:.3rem"></p>
+        </div>
+
+        <div class="placeholder-box">
+          <div class="placeholder-heading">Trusted Backup / Family Contact</div>
+          <p class="placeholder-line">Name: <input type="text" data-cg="backup_name" placeholder="Backup contact name" style="width:100%;margin-top:.3rem"></p>
+          <p class="placeholder-line">Phone: <input type="tel" data-cg="backup_phone" placeholder="Backup contact phone" style="width:100%;margin-top:.3rem"></p>
+          <p class="placeholder-line">Role / Availability: <input type="text" data-cg="backup_role" placeholder="How they can help, and when" style="width:100%;margin-top:.3rem"></p>
+        </div>
+      </div>
+
+      <div class="button-row no-print">
+        <button type="button" class="btn-primary" id="printBtn">Print Guide</button>
+        <button type="button" class="btn-secondary" id="clearBtn">Clear All</button>
+      </div>
+
+      <div class="status-bar no-print" role="status" aria-live="polite">
+        <span id="saveStatus">Auto-save active (local browser only)</span>
+        <span id="actionStatus"></span>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+(function() {
+  const STORAGE_KEY = "brh_caregiver_benefit_navigator_v1";
+
+  const careItems = Array.from(document.querySelectorAll("#careList .check-item"));
+  const benefitItems = Array.from(document.querySelectorAll("#benefitList .check-item"));
+  const allItems = careItems.concat(benefitItems);
+
+  const notesEl = document.getElementById("careNotes");
+  const careCountEl = document.getElementById("careCount");
+  const benefitCountEl = document.getElementById("benefitCount");
+  const saveStatus = document.getElementById("saveStatus");
+  const actionStatus = document.getElementById("actionStatus");
+  const printBtn = document.getElementById("printBtn");
+  const clearBtn = document.getElementById("clearBtn");
+
+  function updateCountsAndStyles() {
+    let careChecked = 0;
+    careItems.forEach(function(item) {
+      const cb = item.querySelector('input[type="checkbox"]');
+      if (cb.checked) {
+        careChecked++;
+        item.classList.add("checked");
+      } else {
+        item.classList.remove("checked");
+      }
+    });
+    careCountEl.textContent = careChecked + " of " + careItems.length + " checked";
+
+    let benefitChecked = 0;
+    benefitItems.forEach(function(item) {
+      const cb = item.querySelector('input[type="checkbox"]');
+      if (cb.checked) {
+        benefitChecked++;
+        item.classList.add("checked");
+      } else {
+        item.classList.remove("checked");
+      }
+    });
+    benefitCountEl.textContent = benefitChecked + " of " + benefitItems.length + " checked";
+  }
+
+  function saveState() {
+    const checkedMap = {};
+    allItems.forEach(function(item) {
+      const key = item.getAttribute("data-key");
+      const cb = item.querySelector('input[type="checkbox"]');
+      checkedMap[key] = cb.checked;
+    });
+
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        checked: checkedMap,
+        notes: notesEl.value
+      }));
+      const now = new Date();
+      const timeStr = now.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+      saveStatus.textContent = "Saved in this browser at " + timeStr;
+    } catch (e) {
+      saveStatus.textContent = "Browser storage unavailable — use Print Guide to keep a copy.";
+    }
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (parsed && parsed.checked) {
+        allItems.forEach(function(item) {
+          const key = item.getAttribute("data-key");
+          const cb = item.querySelector('input[type="checkbox"]');
+          if (typeof parsed.checked[key] === "boolean") {
+            cb.checked = parsed.checked[key];
+          }
+        });
+      }
+      if (parsed && typeof parsed.notes === "string") {
+        notesEl.value = parsed.notes;
+      }
+    } catch (e) {
+      // Ignore malformed storage
+    }
+  }
+
+  allItems.forEach(function(item) {
+    const cb = item.querySelector('input[type="checkbox"]');
+    cb.addEventListener("change", function() {
+      actionStatus.textContent = "";
+      updateCountsAndStyles();
+      saveState();
+    });
+  });
+
+  notesEl.addEventListener("input", function() {
+    actionStatus.textContent = "";
+    saveState();
+  });
+
+  printBtn.addEventListener("click", function() {
+    window.print();
+  });
+
+  clearBtn.addEventListener("click", function() {
+    allItems.forEach(function(item) {
+      const cb = item.querySelector('input[type="checkbox"]');
+      cb.checked = false;
+    });
+    notesEl.value = "";
+    try {
+      localStorage.removeItem(STORAGE_KEY);
+    } catch (e) {
+      // Ignore storage remove errors
+    }
+    updateCountsAndStyles();
+    saveStatus.textContent = "Cleared.";
+    actionStatus.textContent = "Checklist and notes reset in this browser.";
+  });
+
+  loadState();
+  updateCountsAndStyles();
+})();
+</script>
+<script>
+(function(){var K='brh_caregiver_contacts_v1';var d={};try{d=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+document.querySelectorAll('[data-cg]').forEach(function(inp){var k=inp.getAttribute('data-cg');if(d[k])inp.value=d[k];
+inp.addEventListener('input',function(){d[k]=inp.value;try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}});});})();
+</script><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button><script>document.getElementById('brh-quick-exit').addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/ask-in-search.js" defer></script><script defer src="/assets/translate-cover.js"></script>
+</body>
+</html>

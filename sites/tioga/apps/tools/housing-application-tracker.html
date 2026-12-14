@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Housing Application Tracker · Tioga Resources Hub</title>
+<meta name="description" content="Housing Application Tracker: free local listings and next steps in Tioga County, NY, from the Tioga Resources Hub.">
+<style>
+:root{--bg-top:#102746;--bg-bottom:#091a30;--glass-bg:rgba(16,39,70,.74);--glass-border:rgba(241,214,162,.28);--text-cream:#fff3dc;--text-muted:rgba(255,243,220,.82);--accent-gold:#f1d6a2;--input-bg:rgba(9,26,48,.78)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(165deg,var(--bg-top),var(--bg-bottom));background-attachment:fixed;color:var(--text-cream);min-height:100vh;line-height:1.55;padding:1.25rem;font-size:18px}
+.container{max-width:960px;margin:0 auto}
+header,.panel{background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:14px;padding:1.25rem;margin-bottom:1.1rem}
+.eyebrow{color:var(--accent-gold);font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:1.7rem;margin:.2rem 0 .4rem}h2{font-size:1.15rem;margin-bottom:.6rem}
+.sub,.note{color:var(--text-muted);font-size:1rem}
+a{color:var(--accent-gold)}
+label{display:block;font-weight:700;margin:.6rem 0 .2rem}
+input,textarea,select{width:100%;font:inherit;padding:.55rem .65rem;border-radius:8px;border:1px solid var(--glass-border);background:var(--input-bg);color:var(--text-cream)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.4rem .9rem}
+button,.btn{font:inherit;font-weight:700;padding:.6rem 1rem;border-radius:10px;border:1px solid var(--accent-gold);background:var(--accent-gold);color:#102746;cursor:pointer;margin:.7rem .5rem 0 0}
+button.ghost{background:transparent;color:var(--accent-gold)}
+table{width:100%;border-collapse:collapse;margin-top:.6rem}th,td{text-align:left;vertical-align:top;padding:.5rem .45rem;border-bottom:1px solid var(--glass-border);font-size:.98rem}
+th{color:var(--accent-gold)}
+.due{font-weight:700;color:#ffd58a}
+.empty{color:var(--text-muted)}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media print{body{background:#fff;color:#000}header,.panel{background:#fff;border-color:#999}.noprint{display:none}th{color:#000}a{color:#000}}
+</style>
+<link rel="canonical" href="https://tioga.resourcehubs.org/apps/tools/housing-application-tracker.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script></head>
+<body>
+<div class="container">
+<header>
+<p class="eyebrow">Housing</p>
+<h1>Housing Application Tracker</h1>
+<p class="sub"><strong>One list for every housing application you send.</strong> Example: you apply to three apartment buildings — add each one here with the date, what you asked for, and when to follow up, so none of them falls through the cracks. The rows below are only yours; there are no sample rows.</p>
+<p class="note" style="margin-top:.6rem">Saved only on this device. Nothing is sent anywhere and you do not need an account. <a href="/my-list/index.html">My List</a> can include this tracker in its "Download my stuff" file.</p>
+<p class="noprint" style="margin-top:.6rem"><a href="/">Back to the Hub</a></p>
+</header>
+<section class="panel noprint" aria-labelledby="addh">
+<h2 id="addh">Add or change an application</h2>
+<form id="hat-form" autocomplete="off">
+<div class="grid">
+<div><label for="hat-where">Where you applied</label><input id="hat-where" maxlength="160" required></div>
+<div><label for="hat-date">Date applied</label><input id="hat-date" type="date"></div>
+<div><label for="hat-asked">What you asked for</label><input id="hat-asked" maxlength="200" placeholder="for example: 2-bedroom, Section 8 voucher"></div>
+<div><label for="hat-next">Next step</label><input id="hat-next" maxlength="200" placeholder="for example: bring pay stubs"></div>
+<div><label for="hat-status">Where it stands</label><select id="hat-status"><option>Waiting to hear back</option><option>Need to send papers</option><option>Approved</option><option>Turned down</option><option>Moved in</option></select></div><div><label for="hat-follow">Follow-up date</label><input id="hat-follow" type="date"></div>
+</div>
+<button type="submit" id="hat-save">Add application</button>
+<button type="button" class="ghost" id="hat-cancel" hidden>Cancel change</button>
+<p id="hat-msg" role="status" aria-live="polite" class="note"></p>
+</form>
+</section>
+<section class="panel" aria-labelledby="listh">
+<h2 id="listh">My applications</h2>
+<div id="hat-list"></div>
+<p class="noprint"><button type="button" class="ghost" onclick="window.print()">Print this list</button></p>
+</section>
+</div>
+<script>
+(function(){'use strict';
+var KEY='brh_housing_tracker_v1';
+function load(){try{var a=JSON.parse(localStorage.getItem(KEY));return Array.isArray(a)?a.filter(function(r){return r&&typeof r==='object'}):[]}catch(e){return []}}
+function store(a){try{localStorage.setItem(KEY,JSON.stringify(a));return true}catch(e){return false}}
+var $=function(i){return document.getElementById(i)},rows=load(),editing=null,confirmId=null;
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fmt(d){if(!d)return '';var p=String(d).split('-');return p.length===3?p[1]+'/'+p[2]+'/'+p[0]:esc(d)}
+function today(){var n=new Date();return n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0')}
+function render(){var el=$('hat-list');if(!rows.length){el.innerHTML='<p class="empty">No applications yet. Add the first one above.</p>';return}
+var t=today(),h='<table><thead><tr><th scope="col">Where</th><th scope="col">Applied</th><th scope="col">Asked for</th><th scope="col">Next step</th><th scope="col">Where it stands</th><th scope="col">Follow up</th><th scope="col" class="noprint">Change</th></tr></thead><tbody>';
+rows.forEach(function(r){var due=r.follow&&r.follow<=t;h+='<tr data-id="'+esc(r.id)+'"><td>'+esc(r.where)+'</td><td>'+fmt(r.applied)+'</td><td>'+esc(r.asked)+'</td><td>'+esc(r.next)+'</td><td'+(due?' class="due"':'')+'>'+fmt(r.follow)+(due?' (due)':'')+'</td><td class="noprint"><button type="button" class="ghost" data-act="edit" data-id="'+esc(r.id)+'" aria-label="Edit '+esc(r.where)+'">Edit</button>'+(confirmId===r.id?'<button type="button" data-act="del-yes" data-id="'+esc(r.id)+'">Yes, delete</button><button type="button" class="ghost" data-act="del-no">Keep it</button>':'<button type="button" class="ghost" data-act="del" data-id="'+esc(r.id)+'" aria-label="Delete '+esc(r.where)+'">Delete</button>')+'</td></tr>'});
+el.innerHTML=h+'</tbody></table>'}
+function reset(){editing=null;$('hat-form').reset();$('hat-save').textContent='Add application';$('hat-cancel').hidden=true}
+$('hat-form').addEventListener('submit',function(e){e.preventDefault();var w=$('hat-where').value.trim();if(!w){$('hat-msg').textContent='Please type where you applied.';return}
+var rec={where:w,applied:$('hat-date').value,asked:$('hat-asked').value.trim(),next:$('hat-next').value.trim(),follow:$('hat-follow').value,status:$('hat-status').value};
+if(editing){rows=rows.map(function(r){return r.id===editing?Object.assign({},r,rec):r});$('hat-msg').textContent='Saved the change.'}else{rec.id='h'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);rows.push(rec);$('hat-msg').textContent='Added.'}
+if(!store(rows))$('hat-msg').textContent='This device would not save it. Nothing was changed.';reset();render()});
+$('hat-cancel').addEventListener('click',function(){reset();$('hat-msg').textContent=''});
+$('hat-list').addEventListener('click',function(e){var b=e.target.closest('button[data-act]');if(!b)return;var id=b.getAttribute('data-id'),a=b.getAttribute('data-act');
+if(a==='edit'){var r=rows.filter(function(x){return x.id===id})[0];if(!r)return;editing=id;$('hat-where').value=r.where||'';$('hat-date').value=r.applied||'';$('hat-asked').value=r.asked||'';$('hat-next').value=r.next||'';$('hat-follow').value=r.follow||'';$('hat-status').value=r.status||'Waiting to hear back';$('hat-save').textContent='Save the change';$('hat-cancel').hidden=false;$('hat-where').focus();window.scrollTo(0,0)}
+else if(a==='del'){confirmId=id;render()}else if(a==='del-no'){confirmId=null;render()}
+else if(a==='del-yes'){rows=rows.filter(function(x){return x.id!==id});confirmId=null;store(rows);$('hat-msg').textContent='Deleted.';render()}});
+render()})();
+</script>
+<script defer src="/assets/translate-cover.js"></script>
+</body>
+</html>

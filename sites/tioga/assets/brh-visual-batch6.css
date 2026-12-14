@@ -1,0 +1,76 @@
+/* =========================================================
+   VISUAL BATCH 6 — Dan's homepage refinements, Dec 5, 2026
+   (after Dan viewed Batch 5 live)
+   Linked in <head> after brh-visual-batch5.css on the homepage.
+   The Immediate Help crisis strip is NOT touched here.
+   ========================================================= */
+
+/* --- 1. The three section bars join the blue family:
+       "My workspace", "Community", "Find and access" are the
+       gold .brh-dropbox-trigger summaries from Batch 1.
+       COLOR ONLY — shape, size and behavior unchanged.
+       (Their open panels were already --brh-drop-surface.) --- */
+body.brh91-home .brh78-nav details.brh-dropbox > summary.brh-dropbox-trigger {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border) !important;
+  color: #fff3dc !important;
+}
+
+/* --- 2. Weather box shrinks to the height of the other pills
+       in its row: one line — symbol, temp + condition, the H/L
+       range beside them instead of stacked underneath, town,
+       arrow. All content kept; the forecast panel is untouched. --- */
+body.brh91-home .brh-wxbox {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+body.brh91-home .brh-wxbox-summary {
+  padding: 5px 14px !important;
+  min-height: 44px;
+  gap: 8px;
+}
+body.brh91-home .brh-wxbox-symbol { font-size: 20px; }
+body.brh91-home .brh-wxbox-main {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 8px;
+}
+body.brh91-home .brh-wxbox-temprow { gap: 6px; }
+body.brh91-home .brh-wxbox-temp { font-size: 20px; letter-spacing: 0; }
+body.brh91-home .brh-wxbox-cond { font-size: 13.5px; }
+body.brh91-home .brh-wxbox-range {
+  margin-top: 0;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+body.brh91-home .brh-wxbox-town { font-size: 13.5px; }
+body.brh91-home .brh-wxbox .brh-dropbox-arrow {
+  width: 26px;
+  height: 26px;
+  font-size: 13px;
+}
+
+/* --- 3. My List rail unified to the Ayuda pill: Saved places,
+       Checklist, Quick note and Full workspace take the exact
+       Batch 5 .brh-tap treatment (same values, incl. hover) --- */
+body.brh91-home .home-workspace-rail button,
+body.brh91-home .home-workspace-rail a.brh-drawer-full-link {
+  background: var(--brh-drop-surface) !important;
+  border: var(--brh-drop-border) !important;
+  color: #fff3dc !important;
+  border-radius: 999px !important;
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+  /* the .brh-tap box itself (Batch 1): same height and padding,
+     so the rail items render identical to the Ayuda pill */
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 14px;
+}
+body.brh91-home .home-workspace-rail button:hover,
+body.brh91-home .home-workspace-rail a.brh-drawer-full-link:hover {
+  border-color: var(--brh-drop-gold) !important;
+}
