@@ -13,6 +13,7 @@
    and pass it real master records — the adapter handles the
    shape. See INTEGRATE.md for the merge verdict and TODOs.
    ============================================================ */
+var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real number in the text*/s=String(s==null?'':s);var m=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/.exec(s);return m?'+1'+m[1]+m[2]+m[3]:s.replace(/[^\d+]/g,'')};
 (function () {
   "use strict";
 
@@ -95,7 +96,7 @@
 
     var contact = el("p", { class: "ss-door-contact" });
     if (rec.phone) {
-      var tel = el("a", { href: "tel:" + String(rec.phone).replace(/[^\d+]/g, "") }, rec.phone);
+      var tel = el("a", { href: "tel:" + brhTel(String(rec.phone)) }, rec.phone);
       contact.appendChild(tel);
     }
     if (rec.website) {

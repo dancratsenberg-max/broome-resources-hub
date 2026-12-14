@@ -24,6 +24,7 @@
    and neither corrupts the other's state. On cat pages the wiring also
    defuses p14's handlers on the kept sort/day/time controls (capture-phase
    stopPropagation) so p14 never re-renders over the full feed. */
+var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real number in the text*/s=String(s==null?'':s);var m=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/.exec(s);return m?'+1'+m[1]+m[2]+m[3]:s.replace(/[^\d+]/g,'')};
 (() => {
   const pathMatch = window.location.pathname.match(/\/(cat|sub)\/([^/]+?)(?:\.html)?$/);
   if (!pathMatch) return;
@@ -247,7 +248,7 @@
           if (pick.phone) {
             pin.appendChild(document.createTextNode(" · "));
             const a = document.createElement("a");
-            a.href = `tel:${pick.phone.replace(/[^0-9+]/g, "")}`;
+            a.href = `tel:${brhTel(pick.phone)}`;
             a.textContent = pick.phone;
             pin.appendChild(a);
           }

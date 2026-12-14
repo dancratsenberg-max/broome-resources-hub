@@ -2,6 +2,7 @@
    ledger situations bring the topics that hold places. Places merge by listing id, no repeats.
    "Save my whole plan" -> places through BRHMyList only; one step per situation in brh_workspace_tasks_v1;
    one brh_mylist_plans_v1 entry per situation (My List shows them together). */
+var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real number in the text*/s=String(s==null?'':s);var m=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/.exec(s);return m?'+1'+m[1]+m[2]+m[3]:s.replace(/[^\d+]/g,'')};
 (function(){'use strict';
 var R=document.documentElement.dataset.root,$=function(s){return document.querySelector(s)};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
@@ -27,7 +28,7 @@ function render(){var picks=BRHPicks.list().map(resolve);
  var need=order.filter(function(id){return !mseen[id]});MUSTP=must.slice();NEEDP=need.slice();
  function card(id){var p=places[id],o=p.o;
    return '<div class="place"><b>'+esc(o.n)+'</b><div class="tags">'+p.for.map(function(t){return '<i>'+esc(t)+'</i>'}).join('')+'</div>'+(o.d?'<p>'+esc(o.d)+'</p>':'')+(o.a?'<p>'+esc(o.a)+'</p>':'')+(o.h?'<p>'+esc(o.h)+'</p>':'')+
-   '<div class="row">'+(o.p?'<a class="brhg-pill" href="tel:'+esc(o.p.replace(/[^\d+]/g,''))+'">Call '+esc(o.p)+'</a>':'')+(o.w?'<a class="brhg-pill" href="'+esc(o.w)+'" target="_blank" rel="noopener">Website</a>':'')+(o.id?'<button type="button" class="brhg-pill" data-save="'+esc(o.id)+'">'+(window.BRHMyList&&BRHMyList.isSaved(o.id)?'★ Saved':'☆ Save')+'</button>':'')+'</div></div>'}
+   '<div class="row">'+(o.p?'<a class="brhg-pill" href="tel:'+esc(brhTel(o.p))+'">Call '+esc(o.p)+'</a>':'')+(o.w?'<a class="brhg-pill" href="'+esc(o.w)+'" target="_blank" rel="noopener">Website</a>':'')+(o.id?'<button type="button" class="brhg-pill" data-save="'+esc(o.id)+'">'+(window.BRHMyList&&BRHMyList.isSaved(o.id)?'★ Saved':'☆ Save')+'</button>':'')+'</div></div>'}
  function tier(id,tag,title,sub,body,open){return '<details class="card brhg-glass tier-box" id="tier-'+id+'"'+(open?' open':'')+'><summary><span class="tag '+id+'">'+tag+'</span> <b>'+title+'</b><small>'+sub+'</small></summary><div class="body">'+body+'</div></details>'}
  var h='<h2 class="brhg-h sorth" id="sort">Sorted for you</h2>';
  var mb=(today?'<p class="urg"><a href="'+R+'/situations/index.html#urgent-needs">Urgent needs: where to turn</a> comes first, because you said this is happening today. If you\'re in danger, <a href="'+R+'/index.html#crisis-help">talk to someone now (crisis lines on the homepage)</a>.</p>':'')+

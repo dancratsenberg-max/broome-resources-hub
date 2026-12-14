@@ -35,6 +35,7 @@ img,video,iframe{max-width:100%}
 <h1>Tioga County Weather</h1>
 <img class="brh-page-pic" src="images/pages/local-weather.jpg" alt="" loading="lazy" style="display:block;width:100%;max-width:860px;height:auto;border-radius:12px;margin:14px auto 6px">
 <p class="muted">Owego and Tioga County — from the National Weather Service and Open-Meteo. Free, no account.</p>
+<p class="wx-pick" style="margin:10px 0"><label for="wx-town" style="font-weight:700;margin-right:6px">Town</label><select id="wx-town" class="brhg-pill" style="font-size:16px;padding:6px 10px"><option data-lat="42.1034" data-lon="-76.2622" data-name="Owego">All Tioga towns</option><option data-lat="42.1034" data-lon="-76.2622">Owego</option><option data-lat="42.0104" data-lon="-76.5327">Waverly</option><option data-lat="42.0687" data-lon="-76.1544">Apalachin</option><option data-lat="42.2234" data-lon="-76.1855">Newark Valley</option><option data-lat="42.2151" data-lon="-76.4955">Spencer</option><option data-lat="42.2298" data-lon="-76.3369">Candor</option><option data-lat="42.0234" data-lon="-76.3655">Nichols</option><option data-lat="42.0548" data-lon="-76.3496">Tioga Center</option><option data-lat="42.3509" data-lon="-76.1946">Richford</option><option data-lat="42.3087" data-lon="-76.1866">Berkshire</option></select> <span id="wx-for" class="muted" aria-live="polite" style="margin-left:6px"></span></p>
 <div id="alerts"></div>
 <div class="now" id="now"><p class="muted">Loading the weather…</p></div>
 <h2 style="color:#f1d6a2">Next hours</h2><div class="hours" id="hours"></div>
@@ -47,16 +48,30 @@ img,video,iframe{max-width:100%}
 var WMO={0:'Clear sky',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Fog',51:'Light drizzle',53:'Drizzle',55:'Drizzle',56:'Freezing drizzle',57:'Freezing drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Light showers',81:'Showers',82:'Heavy showers',85:'Snow showers',86:'Snow showers',95:'Thunderstorm',96:'Thunderstorm with hail',99:'Thunderstorm with hail'};
 function w(c){return WMO[c]||'—'}
 function f(c){return Math.round(c*9/5+32)}
-fetch('https://api.open-meteo.com/v1/forecast?latitude=42.1045&longitude=-76.2616&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=celsius&timezone=America%2FNew_York&forecast_days=7').then(function(r){return r.json()}).then(function(d){
+/*r81*/var WXS=document.getElementById('wx-town'),LAT,LON,WXN,CHK,GEN=0;
+function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function NWS(){return 'https://forecast.weather.gov/MapClick.php?lat='+LAT+'&lon='+LON}
+try{var sv=localStorage.getItem('brh_home_town');if(sv)for(var k=0;k<WXS.options.length;k++)if(WXS.options[k].text===sv){WXS.selectedIndex=k;break}}catch(_){}
+function wxLoad(){var G=++GEN,o=WXS.options[WXS.selectedIndex]||WXS.options[0];LAT=o.getAttribute('data-lat');LON=o.getAttribute('data-lon');WXN=o.getAttribute('data-name')||o.text;
+ CHK=new Date().toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+ document.getElementById('wx-for').textContent='Showing '+WXN+' · checked '+CHK;
+ document.getElementById('alerts').innerHTML='';document.getElementById('now').innerHTML='<p class="muted">Loading the weather…</p>';
+ var rf=document.querySelector('iframe[src*="rainviewer"]');if(rf)rf.src=rf.src.replace(/loc=[\d.,-]+?,(\d+)&/,'loc='+LAT+','+LON+',$1&');
+fetch('https://api.open-meteo.com/v1/forecast?latitude='+LAT+'&longitude='+LON+'&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=celsius&timezone=America%2FNew_York&forecast_days=7').then(function(r){return r.json()}).then(function(d){if(G!==GEN)return;
  var c=d.current;
  document.getElementById('now').innerHTML='<div class="big">'+f(c.temperature_2m)+'°F</div><p style="font-size:19px;margin:6px 0">'+w(c.weather_code)+'</p><p class="muted">Feels like '+f(c.apparent_temperature)+'°F · Humidity '+c.relative_humidity_2m+'% · Wind '+Math.round(c.wind_speed_10m*0.621)+' mph</p>';
  var now=new Date(), h='';
  for(var i=0;i<d.hourly.time.length&&h.split('hour').length<=13;i++){var t=new Date(d.hourly.time[i]);if(t<now)continue;var hr=t.getHours(),lab=(hr%12||12)+(hr<12?' AM':' PM');h+='<div class="hour"><div class="muted">'+lab+'</div><div style="font-weight:750;font-size:19px">'+f(d.hourly.temperature_2m[i])+'°</div><div class="muted" style="font-size:13px">'+w(d.hourly.weather_code[i])+'</div></div>'}
  document.getElementById('hours').innerHTML=h;
  document.getElementById('days').innerHTML=d.daily.time.map(function(t,i){var dt=new Date(t+'T12:00:00');return '<div class="day"><div class="muted">'+dt.toLocaleDateString('en-US',{weekday:'short'})+'</div><div style="font-size:15px;margin:4px 0">'+w(d.daily.weather_code[i])+'</div><div class="hi">'+f(d.daily.temperature_2m_max[i])+'°</div><div class="muted">'+f(d.daily.temperature_2m_min[i])+'°</div><div class="muted" style="font-size:13px">Rain '+(d.daily.precipitation_probability_max[i]==null?'—':d.daily.precipitation_probability_max[i]+'%')+'</div></div>'}).join('');
-}).catch(function(){document.getElementById('now').innerHTML='<p>The weather service did not answer. Try again in a bit, or check <a style="color:#f1d6a2" href="https://www.weather.gov/bgm/">weather.gov/bgm</a>.</p>'});
-fetch('https://api.weather.gov/alerts/active?point=42.1045,-76.2616').then(function(r){return r.json()}).then(function(d){
- if(d.features&&d.features.length){document.getElementById('alerts').innerHTML=d.features.map(function(x){var p=x.properties;return '<div class="alert"><strong>'+p.event+'</strong> — '+(p.headline||'')+'<br><span style="font-size:14px">Until '+(p.ends?new Date(p.ends).toLocaleString():'further notice')+'</span></div>'}).join('')}
-}).catch(function(){});
+}).catch(function(){document.getElementById('now').innerHTML='<p>The weather service did not answer. Try again in a bit, or check <a style="color:#f1d6a2" href="'+NWS()+'">the National Weather Service forecast for '+esc(WXN)+'</a>.</p>'});
+fetch('https://api.weather.gov/alerts/active?point='+LAT+','+LON).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(G!==GEN)return;var A=document.getElementById('alerts');
+ if(d.features&&d.features.length){A.innerHTML=d.features.map(function(x){var p=x.properties;return '<div class="alert"><strong>'+esc(p.event)+'</strong> — '+esc(p.headline||'')+'<br><span style="font-size:14px">Until '+(p.ends?new Date(p.ends).toLocaleString():'further notice')+'</span></div>'}).join('')}
+ else A.innerHTML='<p class="muted">No active National Weather Service alerts for '+esc(WXN)+' as of '+CHK+'.</p>';
+}).catch(function(){document.getElementById('alerts').innerHTML='<p class="muted">Weather alerts did not load. Before you travel, check <a style="color:#f1d6a2" href="'+NWS()+'">the National Weather Service forecast for '+esc(WXN)+'</a>.</p>'});
+}
+WXS.addEventListener('change',function(){try{localStorage.setItem('brh_home_town',WXS.options[WXS.selectedIndex].text)}catch(_){}wxLoad()});
+wxLoad();
 </script><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>
-<script src="/ask-in-search.js" defer></script></body></html>
+<script src="/ask-in-search.js" defer></script>
+</body></html>

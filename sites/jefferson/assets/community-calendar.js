@@ -4,6 +4,7 @@
    Private view = this device's My List calendar (brh_calendar_v1 + step due dates). Private entries never enter the public view
    and are never sent anywhere. Save = existing My List mechanism (brh_calendar_v1 for events, BRHMyList for places).
    No dates or times are invented: missing times are labelled; weekly rows say "from the listing, call to check". */
+var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real number in the text*/s=String(s==null?'':s);var m=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/.exec(s);return m?'+1'+m[1]+m[2]+m[3]:s.replace(/[^\d+]/g,'')};
 (function(){'use strict';
 var TZ='America/New_York',DATA='/data/community-calendar.json',CALK='brh_calendar_v1';
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -65,7 +66,7 @@ function help(){var D=S.D||{};return D.inbox?'<p class="cc-help">Know of an even
 function item(e,d,i){
   var t=when(e),cancelled=e.status==='cancelled',tag=e.kind==='weekly'?'Weekly':(e.cat||''),
     time=t||(e.kind==='event'?(e.ongoing?'Ongoing':'Time not listed'):(e.kind==='weekly'?'Hours not listed':''));
-  var meta='<div class="cc-meta"><span class="cc-time">'+esc(time)+'</span>'+(e.loc?' · <span>'+esc(e.loc)+'</span>':'')+(e.kind==='weekly'&&e.phone?' · <a href="tel:'+esc(e.phone.replace(/[^\d+]/g,''))+'">'+esc(e.phone)+'</a>':'')+'</div>';
+  var meta='<div class="cc-meta"><span class="cc-time">'+esc(time)+'</span>'+(e.loc?' · <span>'+esc(e.loc)+'</span>':'')+(e.kind==='weekly'&&e.phone?' · <a href="tel:'+esc(brhTel(e.phone))+'">'+esc(e.phone)+'</a>':'')+'</div>';
   var sub='';
   if(e.kind==='weekly')sub='<p class="cc-small">Weekly time from the listing. Call to check before you go; places change.</p>';
   if(e.ongoing&&e.through)sub='<p class="cc-small">Runs through '+esc(short(e.through))+'.</p>';
@@ -73,10 +74,10 @@ function item(e,d,i){
   var acts='';
   if(e.kind==='event'){
     acts+=(e.url?'<a class="cc-btn" href="'+esc(e.url)+'" target="_blank" rel="noopener">Source</a>':'')+'<a class="cc-btn" href="'+esc(S.D.listUrl||'/events-calendar.html')+'">More on the Hub</a>';
-    if(!cancelled)acts+=saveBtn(savedEv(e,d),'ev',e.id,d)+'<button type="button" class="cc-btn" data-ics="'+esc(e.id)+'" data-date="'+d+'">Add to phone calendar</button>'}
+    if(!cancelled)acts+=saveBtn(savedEv(e,d),'ev',e.id,d)+'<button type="button" class="cc-btn" data-ics="'+esc(e.id)+'" data-date="'+d+'" data-st="'+esc(e.start||'')+'">Add to phone calendar</button><button type="button" class="cc-btn" data-link="'+esc(e.id)+'" data-date="'+d+'" data-st="'+esc(e.start||'')+'">Copy link</button>'}
   else if(e.kind==='weekly'){acts+=(e.page?'<a class="cc-btn" href="/'+esc(e.page)+'">See the listing</a>':'')+(e.url?'<a class="cc-btn" href="'+esc(e.url)+'" target="_blank" rel="noopener">Source</a>':'')+saveBtn(savedPlace(e.id),'pl',e.id,d)}
   else if(e.kind==='mine')acts+='<a class="cc-btn" href="'+esc((S.D&&S.D.mylist)||'/my-list/index.html')+'">Open My List</a>';
-  return '<li class="cc-item'+(cancelled?' is-cancelled':'')+'"><div class="cc-row"><b class="cc-title">'+esc(e.title)+'</b>'+(tag?'<span class="cc-tag">'+esc(tag)+'</span>':'')+'</div>'+meta+sub+(acts?'<div class="cc-acts">'+acts+'</div>':'')+'</li>'}
+  return '<li class="cc-item'+(cancelled?' is-cancelled':'')+'"'+(e.kind==='event'?' data-ev="'+esc(e.id)+'" data-st="'+esc(e.start||'')+'" tabindex="-1"':'')+'><div class="cc-row"><b class="cc-title">'+esc(e.title)+'</b>'+(tag?'<span class="cc-tag">'+esc(tag)+'</span>':'')+'</div>'+meta+sub+(acts?'<div class="cc-acts">'+acts+'</div>':'')+'</li>'}
 function saveBtn(on,kind,id,d){return '<button type="button" class="cc-btn cc-save" data-save="'+kind+'" data-id="'+esc(id)+'" data-date="'+d+'" aria-pressed="'+on+'">'+(on?'★ Saved to My List':'☆ Save to My List')+'</button>'}
 /* ---- actions ---- */
 function doSave(b){
@@ -99,26 +100,41 @@ function onClick(e){
   else if('today' in b.dataset){go(today());render();var n3=$('[data-d="'+S.sel+'"]',box);n3&&n3.focus()}
   else if(b.dataset.f){S.f=b.dataset.f;keep(render)}
   else if(b.dataset.mode){S.mode=b.dataset.mode;keep(render)}
-  else if(b.dataset.ics)ics(b.dataset.ics,b.dataset.date);
+  else if(b.dataset.ics)ics(b.dataset.ics,b.dataset.date,b.dataset.st);else if(b.dataset.link)copyLink(b);
   else if(b.dataset.save)doSave(b);
   else if('close' in b.dataset)close();
   else if('qe' in b.dataset){var q=document.getElementById('brh-quick-exit');q?q.click():location.replace('https://www.weather.gov/')}}
 function icsEsc(t){return String(t||'').replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n')}
-function ics(id,d){
-  var e=null;(S.D.events||[]).forEach(function(x){if(x.id===id)e=x});if(!e)return;
-  var ymd=d.replace(/-/g,''),L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Resource Hub//Community Calendar//EN','BEGIN:VEVENT','UID:'+id+'-'+ymd+'@resourcehubs.org','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'')];
-  var st=(e.start||'').replace(':',''),en=(e.end||'').replace(':','');
-  if(/^\d{4}$/.test(st)){
-    L.push('DTSTART:'+ymd+'T'+st+'00');
-    if(/^\d{4}$/.test(en)&&en>st)L.push('DTEND:'+ymd+'T'+en+'00');else{var h=Math.min(23,+st.slice(0,2)+1);L.push('DTEND:'+ymd+'T'+('0'+h).slice(-2)+st.slice(2)+'00')}
-  }else{
-    var n=new Date(d+'T12:00:00');n.setDate(n.getDate()+1);var nx=n.getFullYear()+('0'+(n.getMonth()+1)).slice(-2)+('0'+n.getDate()).slice(-2);
+function hm(t){var m=/^(\d{1,2}):(\d{2})$/.exec(t||'');return m?('0'+m[1]).slice(-2)+m[2]:''}
+var VTZ=['BEGIN:VTIMEZONE','TZID:America/New_York','BEGIN:DAYLIGHT','TZOFFSETFROM:-0500','TZOFFSETTO:-0400','TZNAME:EDT','DTSTART:20070311T020000','RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU','END:DAYLIGHT','BEGIN:STANDARD','TZOFFSETFROM:-0400','TZOFFSETTO:-0500','TZNAME:EST','DTSTART:20071104T020000','RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU','END:STANDARD','END:VTIMEZONE'];
+function ics(id,d,st){/*r83: right show when two share an id; New York time zone; no invented end time*/
+  var e=null,f=null;(S.D.events||[]).forEach(function(x){if(x.id!==id)return;if(!f)f=x;if(!e&&d>=x.date&&d<=(x.end_date||x.date)&&(!st||(x.start||'')===st))e=x});e=e||f;if(!e)return;
+  var ymd=d.replace(/-/g,''),a=hm(e.start),b=hm(e.end),noEnd=false,L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Resource Hub//Community Calendar//EN'];
+  if(a)L=L.concat(VTZ);
+  L.push('BEGIN:VEVENT','UID:'+id+'-'+ymd+(a?'-'+a:'')+'@resourcehubs.org','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,''));
+  if(a){L.push('DTSTART;TZID=America/New_York:'+ymd+'T'+a+'00');if(b&&b>a)L.push('DTEND;TZID=America/New_York:'+ymd+'T'+b+'00');else noEnd=true}
+  else{var n=new Date(d+'T12:00:00');n.setDate(n.getDate()+1);var nx=n.getFullYear()+('0'+(n.getMonth()+1)).slice(-2)+('0'+n.getDate()).slice(-2);
     L.push('DTSTART;VALUE=DATE:'+ymd,'DTEND;VALUE=DATE:'+nx)}
   L.push('SUMMARY:'+icsEsc(e.title));if(e.loc)L.push('LOCATION:'+icsEsc(e.loc));
-  L.push('DESCRIPTION:'+icsEsc('Check with the organizer before you go; dates and times change.'+(e.url?' '+e.url:'')));
+  L.push('DESCRIPTION:'+icsEsc((noEnd?'End time not listed - check with the organizer. ':'')+'Check with the organizer before you go; dates and times change.'+(e.url?' '+e.url:'')));
   if(e.url)L.push('URL:'+e.url);L.push('END:VEVENT','END:VCALENDAR');
-  var blob=new Blob([L.join('\r\n')+'\r\n'],{type:'text/calendar'}),a=document.createElement('a');
-  a.href=URL.createObjectURL(blob);a.download='event-'+ymd+'.ics';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)}
+  var blob=new Blob([L.join('\r\n')+'\r\n'],{type:'text/calendar'}),k=document.createElement('a');
+  k.href=URL.createObjectURL(blob);k.download='event-'+ymd+'.ics';document.body.appendChild(k);k.click();setTimeout(function(){URL.revokeObjectURL(k.href);k.remove()},500)}
+function evLink(id,d,st){return location.origin+'/calendar/?d='+d+'&ev='+encodeURIComponent(id)+(st?'&t='+encodeURIComponent(st):'')}
+function copyLink(b){var u=evLink(b.dataset.link,b.dataset.date,b.dataset.st);
+  function show(lead){var li=b.closest('li');if(!li)return;var old=li.querySelector('.cc-linkbox');if(old)old.remove();
+    li.insertAdjacentHTML('beforeend','<p class="cc-small cc-linkbox" role="status">'+lead+'<input type="text" readonly value="'+esc(u)+'" aria-label="Link to this event" style="display:block;width:100%;margin-top:4px;font-size:15px"></p>');
+    var i=li.querySelector('.cc-linkbox input');if(i&&i.select)try{i.select()}catch(_){}}
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(function(){show('Link copied. It opens this event on this date: ')},function(){show('Copy this link: ')});return}}catch(_){}
+  show('Copy this link: ')}
+function qp(){var o={};try{var u=new URLSearchParams(location.search),d=u.get('d'),ev=u.get('ev'),t=u.get('t');
+  if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(new Date(d+'T12:00:00').getTime()))o.d=d;if(o.d&&ev&&/^[\w.-]{1,100}$/.test(ev))o.ev=ev;if(o.ev&&t&&/^\d{1,2}:\d{2}$/.test(t))o.t=t}catch(_){}return o}
+var QP=qp();
+function focusLinked(){if(!QP.ev||!box)return;var want=QP.ev,wt=QP.t;QP.ev='';
+  var n=$$('li[data-ev]',box).filter(function(x){return x.getAttribute('data-ev')===want&&(!wt||x.getAttribute('data-st')===wt)})[0];
+  if(!document.getElementById('cc-r83')){var sy=document.createElement('style');sy.id='cc-r83';sy.textContent='.cc-item.cc-linked{outline:3px solid #f1ae19;outline-offset:3px;border-radius:10px}';document.head.appendChild(sy)}
+  if(!n){var ag=$('#cc-agenda',box);if(ag)ag.insertAdjacentHTML('afterbegin','<p class="cc-small" role="status">The event in your link is not listed on this date any more. It may have moved or ended. Check other dates, or the organizer.</p>');return}
+  n.classList.add('cc-linked');if(n.scrollIntoView)n.scrollIntoView({block:'center'});if(n.focus)n.focus()}
 function onKey(e){
   if(e.key==='Escape'&&!S.inline){e.preventDefault();e.stopPropagation();close();return}
   if(e.key==='Tab'&&!S.inline){var f=$$('button:not([disabled]),a[href],[tabindex="0"]',box).filter(function(x){return x.offsetParent!==null});if(!f.length)return;var a=f[0],z=f[f.length-1];
@@ -129,7 +145,7 @@ function onKey(e){
   else if(e.key==='Home'){e.preventDefault();move(-dow(S.sel))}else if(e.key==='End'){e.preventDefault();move(6-dow(S.sel))}}
 /* ---- load + open ---- */
 function load(){if(S.D||S.err)return Promise.resolve();return fetch(DATA).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){S.D=j}).catch(function(){S.err=true;S.D=S.D||{listUrl:'/events-calendar.html'}})}
-function init(){var t=today(),p=parse(t);S.y=p.y;S.m=p.m;S.sel=t;S.f='all';S.mode='public'}
+function init(){var t=QP.d||today(),p=parse(t);S.y=p.y;S.m=p.m;S.sel=t;S.f='all';S.mode='public'}
 function open(opener){
   if(box&&!S.inline)return;S.opener=opener||document.activeElement;init();S.inline=false;
   var ov=document.createElement('div');ov.className='cc-overlay';ov.id='cc-overlay';
@@ -139,11 +155,11 @@ function open(opener){
   box.innerHTML='<div class="cc-head"><h2 id="cc-title">Community Calendar</h2></div><p class="cc-empty">Loading the calendar…</p>';
   box.addEventListener('click',onClick);box.addEventListener('keydown',onKey,true);
   ov.addEventListener('mousedown',function(e){if(e.target===ov)close()});
-  load().then(function(){render();var s=$('[data-d="'+S.sel+'"]',box);(s||$('.cc-x',box)).focus()})}
+  load().then(function(){render();var s=$('[data-d="'+S.sel+'"]',box);(s||$('.cc-x',box)).focus();focusLinked()})}
 function close(){var ov=$('#cc-overlay');if(!ov)return;ov.remove();box=null;document.documentElement.classList.remove('cc-lock');
   $$('[data-cc-inert]').forEach(function(n){n.inert=false;n.removeAttribute('data-cc-inert')});
   if(S.opener&&S.opener.focus&&document.contains(S.opener))S.opener.focus();if(location.hash==='#calendar')history.replaceState(null,'',location.pathname+location.search)}
-function inline(el){S.inline=true;init();box=el;box.classList.add('cc','cc-inline');box.addEventListener('click',onClick);box.addEventListener('keydown',onKey,true);load().then(render)}
+function inline(el){S.inline=true;init();box=el;box.classList.add('cc','cc-inline');box.addEventListener('click',onClick);box.addEventListener('keydown',onKey,true);load().then(function(){render();focusLinked()})}
 document.addEventListener('click',function(e){var a=e.target.closest('a[data-cal-open],a[href$="calendar/index.html"],a[href="/calendar/"]');
   if(!a||e.metaKey||e.ctrlKey||e.shiftKey||e.button||$('#cc-inline'))return;e.preventDefault();open(a)});
 function boot(){var el=$('#cc-inline');if(el)inline(el);else if(location.hash==='#calendar')open(null)}

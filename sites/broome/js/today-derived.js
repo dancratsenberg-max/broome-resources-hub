@@ -3,6 +3,7 @@
    back the "Open / happening today" list derived from the listings
    themselves (a listing appears only if its own hours/description/title
    names today's weekday). Logic lifted from today-page-desk-assembled.js. */
+var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real number in the text*/s=String(s==null?'':s);var m=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/.exec(s);return m?'+1'+m[1]+m[2]+m[3]:s.replace(/[^\d+]/g,'')};
 (function () {
   "use strict";
   var MAX_DERIVED = 12;
@@ -19,7 +20,7 @@
     if (e.what) bits.push("<p>" + esc(e.what) + "</p>");
     if (e.hours) bits.push('<p class="small">Hours: ' + esc(e.hours) + "</p>");
     if (e.address) bits.push('<p class="small">' + esc(e.address) + "</p>");
-    if (e.phone) bits.push('<p class="small">Call: <a href="tel:' + esc(e.phone.replace(/[^0-9+]/g, "")) + '">' + esc(e.phone) + "</a></p>");
+    if (e.phone) bits.push('<p class="small">Call: <a href="tel:' + esc(brhTel(e.phone)) + '">' + esc(e.phone) + "</a></p>");
     if (e.website) bits.push('<p class="small"><a href="' + esc(e.website) + '" target="_blank" rel="noopener">Website</a></p>');
     bits.push("</article>");
     return bits.join("");

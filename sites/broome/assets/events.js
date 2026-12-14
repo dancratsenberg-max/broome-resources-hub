@@ -7,20 +7,25 @@ var KIND={shows:'Shows & concerts',library:'Library programs',festive:'Holiday &
 var EV=[],st={when:'week',day:'',tod:'',kind:'',town:'',free:false,q:'',view:'list',month:null};
 function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
 var TODAY=iso(new Date());
+/*r87*/function nyParts(){try{var o={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});if(o.year&&o.hour)return {day:o.year+'-'+o.month+'-'+o.day,hm:(o.hour==='24'?'00':o.hour)+':'+o.minute}}catch(_){}var d=new Date();return {day:iso(d),hm:String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}}
+var NY=nyParts(),NOW=NY.hm;TODAY=NY.day;
+function hm(t){var m=/^(\d{1,2}):(\d{2})$/.exec(t||'');return m?('0'+m[1]).slice(-2)+':'+m[2]:''}
+function overToday(e){var x=hm(e.en);return !!x&&on(e,TODAY)&&NOW>=x}
+function stillOn(e,day){return on(e,day)&&!(day===TODAY&&overToday(e))}
 function add(s,n){var d=new Date(s+'T12:00');d.setDate(d.getDate()+n);return iso(d)}
-function on(e,day){return e.d<=day&&(e.e||e.d)>=day}
+function on(e,day){/*r72*/if(e.days&&e.days.length)return e.days.indexOf(day)>=0;return e.d<=day&&(e.e||e.d)>=day}
 function long(s){return new Date(s+'T12:00').toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})}
 function short(s){return new Date(s+'T12:00').toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'})}
 function t12(s){if(!s)return '';var p=s.split(':'),h=+p[0];return (h%12||12)+(p[1]!=='00'?':'+p[1]:'')+(h<12?' AM':' PM')}
 function weekend(){var d=new Date(TODAY+'T12:00'),k=d.getDay(),sat=add(TODAY,(6-k+7)%7);if(k===0)return [TODAY];return [sat,add(sat,1)]}
 function tod(e){if(!e.s)return '';var h=+e.s.split(':')[0];return h<12?'am':h<17?'pm':'eve'}
-function inWhen(e){var w=st.when;if(st.day)return on(e,st.day);if(w==='all')return (e.e||e.d)>=TODAY;if(w==='today')return on(e,TODAY);if(w==='tomorrow')return on(e,add(TODAY,1));
- if(w==='weekend')return weekend().some(function(d){return on(e,d)});var end=add(TODAY,7);return e.d<=end&&(e.e||e.d)>=TODAY}
+function inWhen(e){var w=st.when;if(st.day)return on(e,st.day);if(w==='all')return (e.days&&e.days.length)?e.days.some(function(x){return x>TODAY||(x===TODAY&&!overToday(e))}):((e.e||e.d)>TODAY||((e.e||e.d)===TODAY&&!overToday(e)));if(w==='today')return stillOn(e,TODAY);if(w==='tomorrow')return on(e,add(TODAY,1));
+ if(w==='weekend')return weekend().some(function(d){return stillOn(e,d)});var end=add(TODAY,7);if(e.days&&e.days.length)return e.days.some(function(x){return (x>TODAY||(x===TODAY&&!overToday(e)))&&x<=end});return e.d<=end&&((e.e||e.d)>TODAY||((e.e||e.d)===TODAY&&!overToday(e)))}
 function match(e){if(st.kind&&e.k!==st.kind)return false;if(st.town&&e.town!==st.town)return false;if(st.free&&e.free!==true)return false;if(st.tod&&tod(e)!==st.tod)return false;
  if(st.q){var t=(e.t+' '+e.desc+' '+e.loc+' '+e.town+' '+(KIND[e.k]||'')).toLowerCase();if(!st.q.split(/\s+/).every(function(w){return t.indexOf(w)>=0}))return false}return true}
-function ics(e){var dt=e.d.replace(/-/g,''),s=e.s?e.s.replace(':','')+'00':'';
+function ics(e){var nx=(e.days&&e.days.length)?(e.days.filter(function(x){return x>=TODAY})[0]||e.days[e.days.length-1]):'',dd=(st.day&&on(e,st.day))?st.day:(nx||(e.d<TODAY&&(e.e||e.d)>=TODAY?TODAY:e.d)),dt=dd.replace(/-/g,''),/*r58: export the day shown, not the first day of a running event*/s=e.s?e.s.replace(':','')+'00':'';
  var body=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Broome Resources Hub//Events//EN','BEGIN:VEVENT','UID:'+e.id+'@broome-resources-hub','DTSTAMP:'+TODAY.replace(/-/g,'')+'T000000Z',
-  s?'DTSTART:'+dt+'T'+s:'DTSTART;VALUE=DATE:'+dt,'SUMMARY:'+e.t.replace(/[,;]/g,' '),'LOCATION:'+(e.loc||'').replace(/[,;]/g,' '),'DESCRIPTION:'+((e.desc||'')+' '+(e.url||'')).replace(/[,;\n]/g,' '),'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  s?'DTSTART:'+dt+'T'+s:'DTSTART;VALUE=DATE:'+dt,'SUMMARY:'+e.t.replace(/[,;]/g,' '),'LOCATION:'+(e.loc||'').replace(/[,;]/g,' '),(s&&e.en?'DTEND:'+dt+'T'+e.en.replace(':','')+'00':null),'DESCRIPTION:'+((!(e.days&&e.days.length)&&e.e&&e.e!==e.d&&/select dates/i.test(e.desc||'')?'Runs on select dates only - check the dates before you go. ':'')+(s&&!e.en?'End time not listed - check with the organizer. ':'')+(e.desc||'')+' '+(e.url||'')).replace(/[,;\n]/g,' '),/*r65*/'END:VEVENT','END:VCALENDAR'].filter(Boolean).join('\r\n');
  return 'data:text/calendar;charset=utf-8,'+encodeURIComponent(body)}
 function card(e){var when=(e.e&&e.e!==e.d?short(e.d)+' to '+short(e.e):short(e.d))+(e.s?' · '+t12(e.s)+(e.en?' to '+t12(e.en):''):'');
  return '<article class="ev brhg-glass"><span class="when">'+esc(when)+'</span><b>'+esc(e.t)+(e.free===true?'<span class="tag">Free</span>':'')+'</b>'+
@@ -31,7 +36,7 @@ function card(e){var when=(e.e&&e.e!==e.d?short(e.d)+' to '+short(e.e):short(e.d
 function list(sel,a,empty){$(sel).innerHTML=a.length?a.map(card).join(''):'<p class="ev-empty brhg-on-backdrop">'+empty+'</p>'}
 function sortEv(a){return a.sort(function(x,y){return (x.d+(x.s||'99')).localeCompare(y.d+(y.s||'99'))})}
 function today(){$('#today-date').textContent=long(TODAY);
- list('#ev-today',sortEv(EV.filter(function(e){return on(e,TODAY)})),'Nothing on the list for today. The calendar has the rest of the week.');
+ list('#ev-today',sortEv(EV.filter(function(e){return stillOn(e,TODAY)})),'Nothing on the list for today. The calendar has the rest of the week.');
  list('#ev-soon',sortEv(EV.filter(function(e){return e.d>TODAY&&e.d<=add(TODAY,3)})).slice(0,6),'Nothing on the list for the next few days.')}
 function month(){var base=st.month||TODAY.slice(0,7),y=+base.slice(0,4),m=+base.slice(5,7)-1,first=new Date(y,m,1),start=first.getDay(),days=new Date(y,m+1,0).getDate();
  var a=EV.filter(match),h='<div class="mh"><button class="brhg-pill" data-mon="-1">‹ Last month</button><b>'+first.toLocaleDateString(undefined,{month:'long',year:'numeric'})+'</b><button class="brhg-pill" data-mon="1">Next month ›</button></div><table><thead><tr>'+

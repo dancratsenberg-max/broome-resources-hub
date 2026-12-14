@@ -400,7 +400,8 @@ details.hlp p{margin:0 0 12px;color:var(--soft)}
   </div>
  </main>
 </div>
-<script>
+<script>var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real number in the text*/s=String(s==null?'':s);var m=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/.exec(s);return m?'+1'+m[1]+m[2]+m[3]:s.replace(/[^\d+]/g,'')};
+
 {
 const HUB='/';
 const wk=[1,2,3,4,5];
@@ -556,7 +557,7 @@ function planText(){const T=rd(RK.tasks,[])||[],L2=['must','need','should','want
  let o='My plan, '+new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})+'\n';
  for(const k of L2){const a=T.filter(t=>t&&!t.done&&(t.priority||'need')===k);if(a.length){o+='\n'+N[k]+'\n'+a.map(t=>'- '+t.text+(t.due?' (by '+t.due+')':'')).join('\n')+'\n'}}
  const dn=T.filter(t=>t&&t.done);if(dn.length)o+='\nDone\n'+dn.map(t=>'- '+t.text).join('\n')+'\n';
- const pl=(S.saved||[]).map(id=>L[id]&&L[id].n).filter(Boolean);if(pl.length)o+='\nMy saved places\n'+pl.map(x=>'- '+x).join('\n')+'\n';
+ const pl=(S.saved||[]).filter(id=>L[id]&&L[id].n).map(id=>{const x=L[id],u=cardLink65(id);return x.n+(x.p?', '+x.p:'')+(u?'\n  '+u:'')});if(pl.length)o+='\nMy saved places\n'+pl.map(x=>'- '+x).join('\n')+'\n';
  const ct=ctRead().filter(c=>c.n);if(ct.length)o+='\nMy contacts\n'+ct.map(c=>'- '+c.n+(c.p?', '+c.p:'')).join('\n')+'\n';
  return o}
 function wsHits(q){q=String(q||'').trim().toLowerCase();if(q.length<2)return null;const h=[],m=x=>String(x||'').toLowerCase().includes(q);
@@ -566,9 +567,10 @@ function wsHits(q){q=String(q||'').trim().toLowerCase();if(q.length<2)return nul
  ctRead().forEach(c=>{if(m(c.n)||m(c.p))h.push(['Contact',c.n+(c.p?', '+c.p:''),'contacts'])});
  return h}
 function wsFind(v){const el=$('wsRes');if(!el)return;const h=wsHits(v);el.innerHTML=h===null?'<p class="soft">Type at least two letters.</p>':h.length?'<ul class="clean">'+h.map(x=>`<li><b>${esc(x[0])}</b>: ${esc(x[1])} <button class="btn sm" data-app="${x[2]}">Open</button></li>`).join('')+'</ul>':'<p>Nothing found in your steps, documents, saved places or contacts.</p>'}
+let CL65=null;/*r65*/function cardLink65(id){try{if(!CL65||!CL65.p||!CL65.i)return '';const k=CL65.i[id];if(k==null||!CL65.p[k])return '';const h=CL65.p[k];return location.origin+'/'+h+(h.indexOf('#')<0&&/^[A-Za-z]{1,3}-[0-9A-Za-z]+$/.test(String(id))?'#r-'+id:'')}catch(e){return ''}}
 function realDetails(){
  const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>Array.isArray(a)?a:[]).catch(()=>null);
- return Promise.all([get('/data/broome/listings.json'),get('/data/events96-saved.json')]).then(([a,b])=>{
+ const getO65=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null);return Promise.all([get('/data/broome/listings.json'),get('/data/events96-saved.json'),getO65('/data/broome/card-links.json')]).then(([a,b,cl])=>{CL65=(cl&&typeof cl==='object')?cl:null;
   const M=new Map();[a,b].forEach(rows=>(rows||[]).forEach(r=>{if(r&&r.id!=null)M.set(String(r.id),r)}));
   const ok=!!(a||b);
   S.saved.forEach(id=>{const r=M.get(id);L[id]=r?{n:r.title||r.name||id,a:[r.address,r.town].filter(Boolean).join(', '),p:r.phone||'',h:r.hours||r.schedule||'',w:r.website||r.url||'',raw:r}
@@ -603,7 +605,7 @@ function detour(s){const pick=S.wall[s.id]||s.walls[0];const w=SIT.walls[pick];
 const B={
  next(){const st=allSteps(),nx=st.find(s=>!S.done[s.id]);if(!st.length)return '<p class="big">No steps yet.</p><p class="soft">Start one from <a href="'+HUB+'situations/index.html">Find My Situation</a> or <a href="'+HUB+'tools/read-my-letter/index.html">Read my letter</a>. Its steps land here.</p>';if(!nx)return '<p class="big">Every step is done.</p><p class="soft">Pick what comes next, or plan something fun.</p>';const r=nx.door&&L[nx.door];
   return `<p class="big"><span class="chip t-${nx.tier}">${nx.tl}</span> ${esc(nx.text)}</p>${r?`<p class="soft" style="margin:0 0 10px">${esc(r.n)} · ${esc(r.a||'')} · ${esc(r.h||'')}</p>`:`<p class="gap" style="margin:0 0 10px">${esc(nx.gap||'')}</p>`}
-  <div class="row">${r&&r.p?`<a class="btn primary" href="tel:${r.p.replace(/[^\d+]/g,'')}">${ic('i-phone')}Call ${esc(r.p)}</a>`:''}${r&&r.sch?`<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.a+', NY')}">${ic('i-pin')}Directions</a>`:''}<a class="btn" href="${HUB}apps/my-list/letter-helper.html">${ic('i-doc')}Help me write</a><button class="btn" data-check="${nx.id}" data-g="markdone">Mark done</button></div>`},
+  <div class="row">${r&&r.p?`<a class="btn primary" href="tel:${brhTel(r.p)}">${ic('i-phone')}Call ${esc(r.p)}</a>`:''}${r&&r.sch?`<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.a+', NY')}">${ic('i-pin')}Directions</a>`:''}<a class="btn" href="${HUB}apps/my-list/letter-helper.html">${ic('i-doc')}Help me write</a><button class="btn" data-check="${nx.id}" data-g="markdone">Mark done</button></div>`},
  progress(){const st=allSteps(),done=st.filter(s=>S.done[s.id]).length,C=2*Math.PI*48;
   return `<div class="ringwrap"><svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${done} of ${st.length} steps done"><defs><linearGradient id="rg"><stop offset="0" stop-color="#8fd0ff"/><stop offset="1" stop-color="#0038bb"/></linearGradient></defs><circle cx="60" cy="60" r="48" fill="none" stroke="rgba(127,190,240,.2)" stroke-width="12"/><circle cx="60" cy="60" r="48" fill="none" stroke="url(#rg)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C*done/(st.length||1)} ${C}" transform="rotate(-90 60 60)"/><text x="60" y="58" text-anchor="middle" font-size="26" font-weight="800" fill="#eaf2ff">${done}/${st.length}</text><text x="60" y="78" text-anchor="middle" font-size="12" fill="#b3c6e6">steps done</text></svg>
   <div class="bars">${SIT.tiers.map(t=>{const d=t.steps.filter(s=>S.done[s.id]).length;return `<div class="bar"><span>${t.label}</span><i><b style="width:${d/(t.steps.length||1)*100}%;background:${TC[t.k]}"></b></i><span>${d}/${t.steps.length}</span></div>`}).join('')}</div></div>`},
@@ -668,7 +670,7 @@ const A={
 stretch(){const L2=[['Food assistance','topics/food-assistance.html'],['Grocery stores','topics/groceries-and-food-stores.html'],['Bills and benefits','topics/money-bills-and-benefits.html'],['Discounts','topics/seniors-and-veterans-discounts.html'],['Transportation','topics/transportation-and-getting-around.html'],['Learning','topics/education-and-learning.html'],['Recreation','topics/sports-and-active-recreation.html'],['Food budget guide','guides/stretch-your-food-budget.html'],['Budget tools','guides/budget-tools.html'],['Stock-up guide','guides/when-to-buy-stock-up.html'],['Find My Situation','situations/index.html']];
   return `<p class="soft" style="margin-top:0">Plan everyday expenses, find local help and make room for things you enjoy. Choose what fits your household.</p><div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:12px">${L2.map(([n,u])=>`<a class="btn sm" href="${HUB+u}">${esc(n)}</a>`).join('')}<a class="btn sm" href="${HUB}specials/stretch-your-dollar/index.html">More Stretch Your Dollar</a></div><p class="soft">Use your step list for shopping, meal planning, bills and errands. Add a date or priority only if useful.</p>`+stepForm('want')},
  backup(){return bkBox()},
- contacts(){const c=ctRead();return `<p class="soft" style="margin-top:0">People you want close by. Saved only on this device.</p>${c.length?'<ul class="clean">'+c.map(x=>`<li><b>${esc(x.n||'Contact')}</b> ${x.p?`<a href="tel:${esc(x.p.replace(/[^+\d]/g,''))}">${esc(x.p)}</a> `:''}<button class="btn sm" data-ctdel="${esc(x.id)}" aria-label="Remove ${esc(x.n)}">Remove</button></li>`).join('')+'</ul>':'<p>No contacts yet.</p>'}<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><input id="ctName" placeholder="Name" aria-label="Contact name" maxlength="80"><input id="ctPhone" placeholder="Phone" aria-label="Contact phone" maxlength="30"><button class="btn primary" data-ct="add">Add contact</button></div>`},
+ contacts(){const c=ctRead();return `<p class="soft" style="margin-top:0">People you want close by. Saved only on this device.</p>${c.length?'<ul class="clean">'+c.map(x=>`<li><b>${esc(x.n||'Contact')}</b> ${x.p?`<a href="tel:${esc(brhTel(x.p))}">${esc(x.p)}</a> `:''}<button class="btn sm" data-ctdel="${esc(x.id)}" aria-label="Remove ${esc(x.n)}">Remove</button></li>`).join('')+'</ul>':'<p>No contacts yet.</p>'}<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><input id="ctName" placeholder="Name" aria-label="Contact name" maxlength="80"><input id="ctPhone" placeholder="Phone" aria-label="Contact phone" maxlength="30"><button class="btn primary" data-ct="add">Add contact</button></div>`},
  find(){return `<label for="wsQ" class="soft">Search your steps, documents, saved places and contacts</label><input id="wsQ" type="search" placeholder="Type a word" style="width:100%;margin:6px 0"><div id="wsRes" aria-live="polite"><p class="soft">Type at least two letters.</p></div>`},
  review(){const T=rd(RK.tasks,[])||[],today=new Date().toISOString().slice(0,10),open=T.filter(t=>t&&!t.done),late=open.filter(t=>t.due&&t.due<today),cnt=k=>open.filter(t=>(t.priority||'need')===k).length;return `<p style="margin-top:0"><b>${open.length}</b> steps to do, <b>${T.length-open.length}</b> done${late.length?`, <b>${late.length}</b> past their date`:''}.</p><ul class="clean"><li>Must: ${cnt('must')}</li><li>Need: ${cnt('need')}</li><li>Should: ${cnt('should')}</li><li>Want: ${cnt('want')}</li></ul>${late.length?'<p><b>Past their date</b></p><ul class="clean">'+late.map(t=>`<li>${esc(t.text)} (by ${esc(t.due)})</li>`).join('')+'</ul>':''}<div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn primary" data-pl="copy">Copy my plan</button><button class="btn" data-pl="dl">Download my plan</button><button class="btn" data-pl="print">Print my plan</button><button class="btn" data-pl="text">Text my plan to my phone</button></div><div role="status" aria-live="polite" id="plMsg" style="margin-top:10px"></div><details style="margin-top:10px"><summary>Preview</summary><pre style="white-space:pre-wrap">${esc(planText())}</pre></details>`},
  navplans(){return `<p class="soft" style="margin-top:0">General planning checklist, not eligibility or emergency advice.</p><div id="navplan"></div><p><a class="btn sm" href="${HUB}situations/index.html">Find a situation</a></p>`},
@@ -920,5 +922,6 @@ $('boot').onclick=()=>$('boot').classList.add('gone');
 
 <script src="/assets/signin-bar.js" defer></script>
 <script src="/ask-in-search.js" defer></script><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
+
 </body>
 </html>

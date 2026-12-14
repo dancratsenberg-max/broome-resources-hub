@@ -59,7 +59,7 @@ function dates(t){var res=[],seen={},m,rx=new RegExp('\\b(?:('+MON+')\\.?\\s+(\\
   seen[key]={d:d,lab:lab,kind:kind};res.push(seen[key])}
  var today=new Date();today.setHours(0,0,0,0);res.sort(function(a,b){return a.d-b.d});
  var soon=res.filter(function(x){return x.kind==='key'&&x.d>=today})[0]||res.filter(function(x){return x.d>=today&&x.kind!=='sent'})[0];if(soon)soon.soon=true;
- var within=[];(t.match(/within\s+(\d{1,3}|ten|fourteen|thirty|sixty|ninety)\s+(calendar\s+|business\s+)?days?/gi)||[]).forEach(function(w){if(within.indexOf(w.toLowerCase())<0)within.push(w.toLowerCase())});
+ var within=[];/*r80*/(t.match(/within\s+(\d{1,3}|ten|fourteen|thirty|sixty|ninety)\s+(calendar\s+|business\s+)?days?(?:\s+(?:of|from|after)\s+[^.;\n]{1,80})?/gi)||[]).forEach(function(w){if(within.indexOf(w.toLowerCase())<0)within.push(w.toLowerCase())});
  return {list:res,within:within}}
 function phones(t){var out=[];(t.match(/(?:1[\s.-])?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}/g)||[]).forEach(function(p){var n=p.replace(/\D/g,'');if(n.length===11)n=n.slice(1);if(n.length===10&&out.indexOf(n)<0)out.push(n)});return out.slice(0,4)}
 var fmtD=function(d){return d.toLocaleDateString('en-US',{weekday:'short',month:'long',day:'numeric',year:'numeric'})};
@@ -77,7 +77,7 @@ function render(k,o){current={k:k,o:o};var h='',key=o.ds&&o.ds.list.filter(funct
  else h+='<h2 class="lt-kind">We couldn\'t tell what kind of letter this is</h2><p class="lt-plain">That\'s OK. Answer two quick questions and we\'ll point you the right way. The dates and phone numbers we found are below.</p><div class="lt-row"><button type="button" class="brhg-pill brhg-pill--gold" data-act="ask">Answer 2 questions</button></div>';
  if(o.ds&&(o.ds.list.length||o.ds.within.length)){h+='<h3>Dates on your letter</h3><ul class="lt-dates">'+o.ds.list.map(function(x){var n=days(x.d);
    return '<li'+(x.soon?' class="soon"':'')+'><b>'+esc(fmtD(x.d))+'</b>'+(x.kind!=='sent'&&n>=0?' · '+(n===0?'today':n===1?'tomorrow':'in '+n+' days'):'')+(x.soon?' · <b>the date to watch</b>':'')+'<small>'+esc(x.lab)+'</small></li>'}).join('')+
-   o.ds.within.map(function(w){return '<li><b>It says “'+esc(w)+'”</b><small>Count from the date on the letter (or the postmark). When in doubt, act sooner.</small></li>'}).join('')+'</ul>'}
+   o.ds.within.map(function(w){return '<li><b>It says “'+esc(w)+'”</b><small>'+(/\b(?:of|from|after)\b/.test(w)?'Count from what the letter says. If you are not sure when that was, call the number on the letter and ask.':'The letter does not say when to start counting. Call the number on the letter and ask. When in doubt, act sooner.')+'</small></li>'}).join('')+'</ul>'}
  if(o.ph&&o.ph.length)h+='<h3>Phone numbers on the letter</h3><div class="lt-phones">'+o.ph.map(function(n){return '<a class="brhg-pill" href="tel:'+n+'">Call '+fmtP(n)+'</a>'}).join('')+'</div>';
  if(k){h+='<h3>What to do</h3><ul class="lt-steps">'+k.steps.map(function(s){return '<li><span class="lt-tag '+s.p+'">'+(s.p==='must'?'Must':s.p==='need'?'Need':'Should')+'</span><span>'+esc(s.t)+'</span></li>'}).join('')+'</ul>';
   h+='<div class="lt-row"><button type="button" class="brhg-pill brhg-pill--gold" data-act="plan">Add these steps and places to My List</button><button type="button" class="brhg-pill" data-act="speak">Read it out loud</button></div>'}
