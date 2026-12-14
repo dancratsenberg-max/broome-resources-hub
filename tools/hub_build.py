@@ -1,0 +1,169 @@
+#!/usr/bin/env python3
+"""Hub builder: the master is the record; the site is built from it, one direction.
+
+  masters/<county>.json  ->  sites/<county>/data/<county>/listings.json
+                         ->  cross-placed cards on shelf pages (column "shelves")
+                         ->  Wikipedia-style place pages for EVERY listing (/place/<id>)
+
+Commands
+  python3 tools/hub_build.py init <county> [placements.csv]
+      One-time: make masters/<county>.json from today's live listings.json (the newest record),
+      adding the columns the master never had: shelves (every shelf a record sits on),
+      date_checked, and placed_by. placements.csv = labeled filing fixes (status open only).
+  python3 tools/hub_build.py build <county>
+      Rebuild the site parts that come from the master. Idempotent.
+
+Place pages: Cloudflare's free plan allows 20,000 files per site, so a page per listing
+(23,000+ in Broome alone) won't fit. Instead one renderer page (/place/view.html) draws any
+listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> to it.
+"""
+import csv, html, json, os, re, sys
+
+FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by']
+NAMES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
+
+def slug(s): return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', str(s).lower().replace('&', 'and'))).strip('-')
+def e(s): return html.escape(str(s or '').strip())
+def tel(p):
+    m = re.search(r'(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)', str(p or ''))
+    return '+1' + ''.join(m.groups()) if m else ''
+def shard(i):
+    d = re.sub(r'\D', '', i)
+    return str(int(d) // 100) if d else 'x'
+def mpath(c): return f'masters/{c}.json'
+def home_shelf(r):
+    return f"{slug(r.get('lane'))}--{slug(r.get('sub') or r.get('category'))}" if r.get('lane') and (r.get('sub') or r.get('category')) else ''
+
+def init(c, pcsv=None):
+    L = json.load(open(f'sites/{c}/data/{c}/listings.json', encoding='utf-8'))
+    extra = {}
+    if pcsv:
+        for row in csv.DictReader(open(pcsv, encoding='utf-8')):
+            if row['county'].lower() == c and row['status'] == 'open':
+                extra.setdefault(row['record_id'], []).append(row['shelf'])
+    for r in L:
+        sh = [home_shelf(r)] if home_shelf(r) else []
+        for s in extra.get(r['id'], []):
+            if s not in sh: sh.append(s)
+        r['shelves'] = sh
+        r.setdefault('date_checked', '')
+        r['placed_by'] = 'filing pass Dec 14 (unverified)' if r['id'] in extra else ''
+    os.makedirs('masters', exist_ok=True)
+    json.dump(L, open(mpath(c), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    print(json.dumps({'county': c, 'records': len(L), 'cross_placed_records': len(extra)}))
+
+CARD = ('<details class="lrow" id="r-{id}" data-town="{town}" data-schedule="[]" data-resource-card data-placed="1">'
+        '<summary><b>{name}</b>{town_s}{tel_s}</summary><div class="lrowbody">{body}'
+        '<p><a href="/place/{id}">Full page</a></p>'
+        '<p><button type="button" onclick="saveToMyList(\'{id}\')">☆ Save to My List</button></p></div></details>')
+
+def card(r):
+    t = tel(r.get('phone'))
+    body = ''
+    if r.get('what') or r.get('description'): body += f'<p>{e(r.get("what") or r.get("description"))}</p>'
+    if r.get('address'): body += f'<p>{e(r["address"])}</p>'
+    if r.get('phone'): body += f'<p>{f"<a href=\"tel:{t}\">{e(r["phone"])}</a>" if t else e(r["phone"])}</p>'
+    if r.get('website'): body += f'<p><a href="{e(r["website"])}">{e(r["website"])}</a></p>'
+    return CARD.format(id=e(r['id']), town=e(r.get('town')), name=e(r.get('name')),
+                       town_s=f' · {e(r["town"])}' if r.get('town') else '',
+                       tel_s=f' · <a href="tel:{t}" onclick="event.stopPropagation()">{e(r["phone"])}</a>' if t else '', body=body)
+
+PLACED_RE = re.compile(r'<details class="lrow" id="r-[^"]+"[^>]*data-placed="1".*?</details>', re.S)
+
+def place_cards(c, M):
+    root = f'sites/{c}'; want = {}
+    for r in M:
+        for s in r.get('shelves', [])[1:]:
+            want.setdefault(s, []).append(r)
+    stats = {'pages': 0, 'cards': 0, 'empty_filled': 0, 'missing_page': 0}
+    sub = f'{root}/sub'
+    for f in sorted(os.listdir(sub)):
+        if not f.endswith('.html'): continue
+        p = f'{sub}/{f}'; s = open(p, encoding='utf-8').read()
+        s2 = PLACED_RE.sub('', s)
+        rows = want.pop(f[:-5], [])
+        if rows:
+            existing = set(re.findall(r'id="r-([^"]+)"', s2))
+            add = ''.join(card(r) for r in rows if r['id'] not in existing)
+            if add:
+                i = s2.find('<div class="empty"')
+                if i >= 0:
+                    d, j = 0, i
+                    for m in re.finditer(r'<div\b|</div>', s2[i:]):
+                        d += 1 if m.group() == '<div' else -1
+                        if d == 0: j = i + m.end(); break
+                    s2 = s2[:i] + add + s2[j:]; stats['empty_filled'] += 1
+                else:
+                    k = s2.rfind('</details>')
+                    if k < 0: continue
+                    k += len('</details>'); s2 = s2[:k] + add + s2[k:]
+                stats['cards'] += add.count('data-placed="1"')
+        if s2 != s:
+            open(p, 'w', encoding='utf-8').write(s2); stats['pages'] += 1
+    stats['missing_page'] = len(want)
+    return stats
+
+def full_page_links(c):
+    """Add a 'Full page' link to every existing card that doesn't have one."""
+    n = 0
+    rx = re.compile(r'(<details class="lrow" id="r-([^"]+)"(?![^>]*data-placed)[^>]*>.*?)(<p><button type="button" onclick="saveToMyList)', re.S)
+    for dp, _, fs in os.walk(f'sites/{c}'):
+        if '/place' in dp: continue
+        for f in fs:
+            if not f.endswith('.html'): continue
+            p = os.path.join(dp, f); s = open(p, encoding='utf-8').read()
+            if 'class="lrow"' not in s: continue
+            def add(m):
+                if '/place/' in m.group(1)[-200:]: return m.group(0)
+                return m.group(1) + f'<p><a href="/place/{m.group(2)}">Full page</a></p>' + m.group(3)
+            s2 = rx.sub(add, s)
+            if s2 != s: open(p, 'w', encoding='utf-8').write(s2); n += 1
+    return n
+
+def place_data(c, M):
+    root = f'sites/{c}/place'; d = f'{root}/d'
+    os.makedirs(d, exist_ok=True)
+    for f in os.listdir(d): os.remove(os.path.join(d, f))
+    by_town, by_sub = {}, {}
+    for r in M:
+        by_town.setdefault(r.get('town') or '', []).append(r)
+        by_sub.setdefault(home_shelf(r), []).append(r)
+    shards = {}
+    keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
+            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves']
+    for r in M:
+        x = {k: r.get(k) for k in keep if r.get(k)}
+        near = [y for y in by_town.get(r.get('town') or '', []) if y['id'] != r['id']][:8] if r.get('town') else []
+        like = [y for y in by_sub.get(home_shelf(r), []) if y['id'] != r['id']][:8]
+        x['near'] = [[y['id'], y.get('name')] for y in near]
+        x['like'] = [[y['id'], y.get('name')] for y in like]
+        shards.setdefault(shard(r['id']), {})[r['id']] = x
+    for k, v in shards.items():
+        json.dump(v, open(f'{d}/{k}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    tpl = open('tools/place_view.html', encoding='utf-8').read().replace('__COUNTY__', NAMES[c])
+    open(f'{root}/view.html', 'w', encoding='utf-8').write(tpl)
+    idx = open('tools/place_index.html', encoding='utf-8').read().replace('__COUNTY__', NAMES[c]).replace('__COUNT__', f'{len(M):,}')
+    open(f'{root}/index.html', 'w', encoding='utf-8').write(idx)
+    rp = f'sites/{c}/_redirects'; s = open(rp, encoding='utf-8').read() if os.path.exists(rp) else ''
+    rule = '/place/:id /place/view.html 200'
+    if rule not in s:
+        s = s.rstrip('\n') + '\n' + rule + '\n'
+        open(rp, 'w', encoding='utf-8').write(s)
+    return {'records': len(M), 'shards': len(shards)}
+
+def build(c):
+    M = json.load(open(mpath(c), encoding='utf-8'))
+    L = []
+    for r in M:
+        x = {k: v for k, v in r.items() if k not in FIELDS_EXTRA}
+        L.append(x)
+    json.dump(L, open(f'sites/{c}/data/{c}/listings.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    out = {'county': c, 'listings': len(L)}
+    out['shelf_cards'] = place_cards(c, M)
+    out['full_page_links'] = full_page_links(c)
+    out['place'] = place_data(c, M)
+    print(json.dumps(out))
+
+if __name__ == '__main__':
+    cmd, c = sys.argv[1], sys.argv[2]
+    init(c, sys.argv[3] if len(sys.argv) > 3 else None) if cmd == 'init' else build(c)
