@@ -24,7 +24,7 @@ on:
         required: true
         default: tioga
       target:
-        description: "proof (preview only) or production"
+        description: "proof (test page, preview), preview (this county's tree on the preview branch) or production"
         required: true
         default: proof
 
@@ -76,6 +76,9 @@ jobs:
           if [ "$TARGET" = "proof" ]; then
             echo "dir=tools/deploy-proof" >> "$GITHUB_OUTPUT"
             echo "branch=deploy-proof" >> "$GITHUB_OUTPUT"
+          elif [ "$TARGET" = "preview" ]; then
+            echo "dir=sites/${{ matrix.county }}" >> "$GITHUB_OUTPUT"
+            echo "branch=preview" >> "$GITHUB_OUTPUT"
           elif [ "$TARGET" = "production" ]; then
             echo "dir=sites/${{ matrix.county }}" >> "$GITHUB_OUTPUT"
             echo "branch=main" >> "$GITHUB_OUTPUT"
@@ -83,7 +86,7 @@ jobs:
             echo "::error::target must be proof or production"; exit 1
           fi
       - name: Wipe guard (production only)
-        if: env.TARGET == 'production'
+        if: env.TARGET != 'proof'
         run: python3 tools/deploy_guard.py "${{ steps.pick.outputs.dir }}"
       - name: Deploy
         id: deploy
