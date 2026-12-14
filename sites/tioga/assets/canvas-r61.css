@@ -1,0 +1,30 @@
+/* canvas-r61.css: universal page backdrop (Sarge, Dec 14 2026). Shared design standard (Dec 13) section 1.
+   Loaded as the LAST stylesheet on every page so it is the one owner of the html/body canvas on all 3 Hubs.
+   Composition = the Support / pantry treatment already in brh-royal-base.css: base #012AAA, soft highlights at 18% 12% and 82% 24%,
+   165deg #0038BB -> #012AAA (52%) -> #0034BC. Per-template canvas textures (hub-pop / hub-glass crackle + marble stacks,
+   frosted light canvas, phase17 and inline body gradients) are neutralised; component art (heroes, tiles, cards, Events image) is untouched.
+   The royal crackle stays defined ONCE (brh-royal-base.css body::before, opacity .22). CRACKLE_OFF below turns it off if Dan rules so.
+   Not applied in: plainer colors (html.a-plain), night (html.a-night), data-theme dark / high-contrast, .high-contrast, .dark-mode,
+   forced colors, print. Calm motion (html.a-calm) / reduced motion: no fixed attachment. */
+@media screen and (forced-colors: none) {
+  html:not(.a-plain):not(.a-night) { background: #012aaa !important; }
+  html:root:not(.a-plain):not(.a-night) > body:not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode) {
+    background-color: #012aaa !important;
+    background-image:
+      radial-gradient(circle at 18% 12%, rgba(0, 126, 202, 0.36) 0%, transparent 48%),
+      radial-gradient(circle at 82% 24%, rgba(1, 116, 199, 0.28) 0%, transparent 52%),
+      linear-gradient(165deg, #0038bb 0%, #012aaa 52%, #0034bc 100%) !important;
+    background-attachment: fixed !important;
+    background-size: auto !important;
+    background-repeat: no-repeat !important;
+  }
+  /* one crackle, owned once */
+  html:root:not(.a-plain):not(.a-night) > body:not([data-theme="dark"]):not([data-theme="high-contrast"]):not(.high-contrast):not(.dark-mode)::before {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.22; mix-blend-mode: screen;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cfilter id='brh-gold-crackle'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.026' numOctaves='4' seed='21' result='turb'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.63  0 0 0 0 0.53  0 0 0 0 0.43  0 0 0 3.4 -1.38' in='turb' result='crk'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23brh-gold-crackle)'/%3E%3C/svg%3E") !important;
+    background-size: 320px 320px !important;
+  }
+  /* CRACKLE_OFF: html:root > body::before { content: none !important; } */
+}
+@media screen and (prefers-reduced-motion: reduce) { html:root > body { background-attachment: scroll !important; } }
+html.a-calm > body { background-attachment: scroll !important; }
