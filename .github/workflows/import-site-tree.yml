@@ -1,0 +1,81 @@
+name: Import site tree
+
+# One-time (or occasional) import of a county's full site tree from a zip
+# into sites/<county>/. Checks the zip's md5, refuses partial trees (deploy
+# guard), keeps local secret files out of git, scans for credentials, then
+# commits. It does NOT deploy: deploying is a separate, logged step.
+
+on:
+  workflow_dispatch:
+    inputs:
+      county:
+        description: "tioga, broome or jefferson"
+        required: true
+      zip_url:
+        description: "Short-lived download link for the zip"
+        required: true
+      md5:
+        description: "Expected md5 of the zip (from Drive)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-site-tree
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Hide the link in logs
+        run: echo "::add-mask::${{ inputs.zip_url }}"
+      - uses: actions/checkout@v5
+      - name: Check county
+        run: echo "${{ inputs.county }}" | grep -qE '^(tioga|broome|jefferson)$'
+      - name: Download and verify
+        env:
+          URL: ${{ inputs.zip_url }}
+        run: |
+          curl -fsSL "$URL" -o /tmp/site.zip
+          got=$(md5sum /tmp/site.zip | cut -d' ' -f1)
+          echo "md5 $got"
+          [ "$got" = "${{ inputs.md5 }}" ] || { echo "::error::md5 mismatch"; exit 1; }
+      - name: Unzip and find the site root
+        id: root
+        run: |
+          rm -rf /tmp/x && mkdir /tmp/x && unzip -q /tmp/site.zip -d /tmp/x
+          root=$(find /tmp/x -name index.html -printf '%h\n' | while read d; do [ -d "$d/functions" ] && echo "$d"; done | awk '{print length, $0}' | sort -n | head -1 | cut -d' ' -f2-)
+          [ -n "$root" ] || { echo "::error::no folder with index.html and functions/"; exit 1; }
+          echo "root=$root" >> "$GITHUB_OUTPUT"
+          echo "site root: ${root#/tmp/x}"
+      - name: Keep local secret files out
+        run: |
+          cd "${{ steps.root.outputs.root }}"
+          find . \( -name '.dev.vars' -o -name '.env' -o -name '.env.*' -o -name 'node_modules' -o -name '.wrangler' -o -name '.DS_Store' \) -prune -print -exec rm -rf {} + || true
+      - name: Credential scan on the tree
+        run: |
+          pattern='ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----|xox[baprs]-[A-Za-z0-9-]{10,}|AIza[0-9A-Za-z_-]{30,}|sk-ant-[A-Za-z0-9_-]{20,}|sk-[A-Za-z0-9]{40,}'
+          if grep -rIlE "$pattern" "${{ steps.root.outputs.root }}"; then
+            echo "::error::Possible credential in the files above. Not committed."; exit 1
+          fi
+      - name: Wipe guard
+        run: python3 tools/deploy_guard.py "${{ steps.root.outputs.root }}"
+      - name: Big files
+        run: |
+          big=$(find "${{ steps.root.outputs.root }}" -type f -size +95M)
+          [ -z "$big" ] || { echo "::error::files over 95 MB: $big"; exit 1; }
+      - name: Replace sites/<county> and commit
+        run: |
+          c=${{ inputs.county }}
+          rm -rf "sites/$c" && mkdir -p "sites/$c"
+          cp -a "${{ steps.root.outputs.root }}/." "sites/$c/"
+          n=$(find "sites/$c" -type f | wc -l)
+          git config user.name "Sarge (import action)"
+          git config user.email "sarge@resourcehubs.org"
+          git add "sites/$c"
+          git commit -qm "Import $c site tree ($n files, zip md5 ${{ inputs.md5 }})"
+          git push origin HEAD:main
+          echo "### Imported $c: $n files" >> "$GITHUB_STEP_SUMMARY"
