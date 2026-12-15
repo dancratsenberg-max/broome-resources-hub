@@ -60,10 +60,10 @@ if 'fdic' in ONLY: run('fdic', fdic)
 def nces():
     rows = []
     for yr in (2023, 2022, 2021):
-        for fips in FIPS:
-            url = f'https://educationdata.urban.org/api/v1/schools/ccd/directory/{yr}/?county_code={fips}'
-            while url:
-                d = json.loads(get(url)); rows += d.get('results', []); url = d.get('next')
+        url = f'https://educationdata.urban.org/api/v1/schools/ccd/directory/{yr}/?fips=36'
+        while url:
+            d = json.loads(get(url)); url = d.get('next')
+            rows += [r for r in d.get('results', []) if str(r.get('county_code', ''))[:5] in FIPS]
         if rows: save('nces', rows, f'NCES CCD {yr}'); return
     save('nces', rows, 'none')
 if 'nces' in ONLY: run('nces', nces)
