@@ -40,7 +40,7 @@ for c in ['broome', 'tioga', 'jefferson']:
                 audit.append([c.upper(), r['id'], r.get('name'), 'address', 'org site differs', r['address'], x['address'], x.get('url')])
         if x.get('phone') and r.get('phone') and d(x['phone']) and d(x['phone']) not in d(r['phone']) and d(x['phone']) not in re.sub(r'\D', '', r['phone']):
             audit.append([c.upper(), r['id'], r.get('name'), 'phone', 'org site shows a different number', r['phone'], x['phone'], x.get('url')])
-        r['checked_url'] = x.get('url'); r['date_checked'] = '2026-12-14'; r['fill_note'] = 'detail read from the org\'s own site'
+        r['checked_url'] = x.get('url'); r['date_checked'] = __import__('datetime').date.today().isoformat(); r['fill_note'] = 'detail read from the org\'s own site'
         st['filled'] += 1
     json.dump(M, open(f'masters/{c}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 with open(sys.argv[3], 'w', newline='', encoding='utf-8') as f:
