@@ -173,6 +173,9 @@ def render(c, ed, keep, archive):
     if ex.get('trivia'):
         t = ex['trivia']
         rail.append(f'<div class="box trivia"><h3>Daily Trivia</h3><p>{e(t["q"])}</p><p class="a"><b>Answer:</b> {e(t["a"])}</p></div>')
+    if ex.get('ny_scores'):
+        rows = ''.join(f'<p><small><b>{e(s["league"])} · {e(s["day"])}</b></small><br>{e(s["text"])}</p>' for s in ex['ny_scores'])
+        rail.append(f'<div class="box"><h3>New York Scores</h3>{rows}</div>')
     if ex.get('on_this_day'):
         rows = ''.join(f'<p><b>{e(o["year"])}</b> — {e(o["text"])}</p>' for o in ex['on_this_day'])
         rail.append(f'<div class="box"><h3>On This Day</h3>{rows}</div>')
