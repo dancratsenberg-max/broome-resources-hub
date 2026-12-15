@@ -20,7 +20,7 @@ listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> 
 import glob, html, csv, html, json, os, re, sys
 
 FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
-                'official', 'website_status', 'website_check', 'website_was', 'website_parent', 'hide_street']
+                'official', 'website_status', 'website_check', 'verification', 'added', 'website_was', 'website_parent', 'hide_street']
 
 def public(r):
     """What the public sees: no dead website links, no street for home day-cares."""
@@ -84,8 +84,14 @@ def place_cards(c, M):
     """Cross-placed cards live in one marked box inside the shelf's main list (section.brh5-content).
     Rebuilds replace the box, so running twice never moves or duplicates cards."""
     root = f'sites/{c}'; want = {}
+    # cards already on any shelf page (desk-built, not our placed box)
+    onshelf = set()
+    for f in glob.glob(f'{root}/sub/*.html'):
+        onshelf |= set(re.findall(r'id="r-([^"]+)"', BOX_RE.sub('', PLACED_RE.sub('', open(f, encoding='utf-8').read()))))
     for r in M:
-        for s in r.get('shelves', [])[1:]:
+        sh = r.get('shelves', [])
+        # home shelf too, but only for records on no shelf at all (new records, strays) — never a duplicate
+        for s in (sh if r['id'] not in onshelf else sh[1:]):
             want.setdefault(s, []).append(r)
     stats = {'pages': 0, 'cards': 0, 'empty_filled': 0, 'missing_page': 0, 'no_list_section': 0}
     sub = f'{root}/sub'
@@ -149,6 +155,7 @@ def place_data(c, M):
         x = {k: r.get(k) for k in keep if r.get(k)}
         if r0.get('official'): x['official'] = r0['official']
         if r0.get('website_status'): x['website_status'] = r0['website_status']
+        if r0.get('verification'): x['verification'] = r0['verification']
         near = [y for y in by_town.get(r.get('town') or '', []) if y['id'] != r['id']][:8] if r.get('town') else []
         like = [y for y in by_sub.get(home_shelf(r), []) if y['id'] != r['id']][:8]
         x['near'] = [[y['id'], y.get('name')] for y in near]
@@ -201,6 +208,19 @@ def patch_static(c, M):
         if h2 != h: open(f, 'w', encoding='utf-8').write(h2)
     return n
 
+def search_add(c, M):
+    """Listings added to the masters after the search index was built get their own search entries (idempotent)."""
+    p = f'sites/{c}/phase20-search-index.json'
+    X = [x for x in json.load(open(p, encoding='utf-8')) if not x.get('_added')]
+    have = {x['id'] for x in X}; n = 0
+    for r0 in M:
+        if not r0.get('added') or r0['id'] in have: continue
+        r = public(r0); sh = (r.get('shelves') or [''])[0]
+        X.append({'id': r['id'], 'title': r.get('name') or r['id'], 'shelf': f"{r.get('lane','')} / {r.get('sub','')}", 'href': f'sub/{sh}.html#r-{r["id"]}', 'img': '',
+                  'text': ' '.join(v for v in [r.get('what'), r.get('address'), r.get('town')] if v), 'canSave': True, '_added': 1}); n += 1
+    json.dump(X, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    return n
+
 def build(c):
     M = json.load(open(mpath(c), encoding='utf-8'))
     L = []
@@ -213,6 +233,7 @@ def build(c):
     out['full_page_links'] = full_page_links(c)
     out['place'] = place_data(c, M)
     out['static_cards'] = patch_static(c, M)
+    out['search_added'] = search_add(c, M)
     print(json.dumps(out))
 
 if __name__ == '__main__':

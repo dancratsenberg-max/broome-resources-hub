@@ -63,6 +63,7 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  var refs='';
  if(src) refs+='<li><a href="'+esc(src)+'" rel="nofollow noopener">'+esc(src)+'</a> — where this listing\'s facts came from.</li>';
  if(web&&web!==src) refs+='<li><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web)+'</a> — the organization\'s own website.</li>';
+ if(r.verification) refs+='<li>How this listing was checked: '+esc(r.verification)+'.</li>';
  if(r.official) refs+='<li><a href="'+esc(r.official.url)+'" rel="nofollow noopener">'+esc(r.official.registry)+'</a> — listed there as “'+esc(r.official.listed_as||'')+'”; matched by '+esc(r.official.match)+', checked '+esc(r.official.date)+'.</li>';
  if(r.website_status) refs+='<li>Website: '+esc(r.website_status)+'. Call to confirm before you go.</li>';
  if(r.checked_url) refs+='<li><a href="'+esc(r.checked_url)+'" rel="nofollow noopener">'+esc(r.checked_url)+'</a> — the organization\'s own site, read '+esc(r.date_checked||'')+' for this page.</li>';
