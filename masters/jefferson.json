@@ -193102,7 +193102,7 @@
 "county": "Jefferson",
 "town": null,
 "address": "",
-"phone": "1-866-305-1915",
+"phone": "1-866-305-1915 (EAP enrollment only); billing/customer service 800-642-4272; payment agreements 800-443-1837",
 "source": "https://www.nationalgridus.com/Default.aspx",
 "description": "Monthly utility bill discounts: National Grid's Energy Affordability Program gives a monthly bill credit to customers who receive a HEAP grant or participate in a qualifying government assistance program (tiered credit amounts; the credit runs 18 months and continues when a new HEAP grant is applied). Customers are automatically enrolled when a HEAP grant is added to their National Grid account; others can self-enroll with a current award letter. Apply at ngrid.com/eap, email Affordability@nationalgrid.com or call 1-866-305-1915. National Grid is the electric/gas utility for Jefferson County.",
 "hours": "Mon-Fri 8:00 a.m. - 4:30 p.m. (EAP phone line)",
@@ -193125,12 +193125,15 @@
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "Dec 15, 2026",
 "placed_by": "",
 "website_parent": "https://www.nationalgridus.com/Default.aspx",
 "checked_url": "https://www.nationalgridus.com/Upstate-NY-Home/Monthly-Bill-Credits/Energy-Affordability-Program",
 "overview": "National Grid's Energy Affordability Program.",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"phone_was": "1-866-305-1915",
+"refresh_card": true,
+"verification": "nationalgridus.com Upstate call-us page (checked Dec 15, 2026; Maxine filing)."
 },
 {
 "id": "JE-4827",
@@ -321249,18 +321252,18 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "629 Washington Street, Watertown, NY 13601",
-"phone": "(315) 755-3656",
+"phone": "315-755-3450",
 "source": "https://samaritanhealth.com/locations/",
-"description": "Health care facility (state health facility record).",
+"description": "Samaritan Medical Center rheumatology department. For a Samaritan bill: Patient Accounting 315-786-4900 (weekdays 8–4:30); financial counseling 315-785-4308.",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
 "sub": "Rheumatology",
 "delivery": null,
 "title": "Samaritan Medical Center - Rheumatology Clinic",
-"what": "Health care facility (state health facility record).",
+"what": "Samaritan Medical Center rheumatology department. For a Samaritan bill: Patient Accounting 315-786-4900 (weekdays 8–4:30); financial counseling 315-785-4308.",
 "who": "",
-"website": "https://samaritanhealth.com/locations/",
+"website": "https://samaritanhealth.com/service/rheumatology/",
 "email": "",
 "apply": "",
 "cost": "",
@@ -321272,7 +321275,7 @@
 "shelves": [
 "healthcare--rheumatology"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "Dec 15, 2026",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -321283,7 +321286,10 @@
 "facts": [
 "Licensed by the NYS Department of Health as a hospital extension clinic; operator: Samaritan Medical Center."
 ]
-}
+},
+"phone_was": "(315) 755-3656",
+"refresh_card": true,
+"verification": "samaritanhealth.com/service/rheumatology (checked Dec 15, 2026; Maxine filing)."
 },
 {
 "id": "JE-8197",
@@ -402838,5 +402844,24 @@
 "added": "Dec 15, 2026 by Sarge — Maxine filing \"Premiums Deducted After Coverage Ended\": Jefferson had no Labor Standards claim card",
 "verification": "Office and county assignment checked against dol.ny.gov/location/contact-division-labor-standards on Dec 15, 2026.",
 "source": "https://dol.ny.gov/location/contact-division-labor-standards"
+},
+{
+"id": "JE-K902",
+"name": "Watertown City School District — Food Service",
+"lane": "Food Assistance",
+"sub": "School & summer meals",
+"category": "School meals",
+"what": "Watertown City School District Food Service. Every student gets free breakfast and lunch at participating schools. For a meal-account balance or a charge you think is wrong, ask the cafeteria manager to make sure your child gets the regular meal today, then call Food Service for an itemized account.",
+"description": "Watertown City School District Food Service. Every student gets free breakfast and lunch at participating schools. For a meal-account balance or a charge you think is wrong, ask the cafeteria manager to make sure your child gets the regular meal today, then call Food Service for an itemized account.",
+"phone": "315-785-3844",
+"website": "https://www.watertowncsd.org/about-us/departments/food-servicemenus",
+"town": "Watertown",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"date_checked": "Dec 15, 2026",
+"added": "Dec 15, 2026 by Sarge — Maxine filing \"Free School Meals, School Says We Owe\"",
+"verification": "Food Service Director line per watertowncsd.org food-service page (checked Dec 15, 2026).",
+"source": "https://www.watertowncsd.org/about-us/departments/food-servicemenus"
 }
 ]
