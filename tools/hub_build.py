@@ -184,6 +184,8 @@ def patch_static(c, M):
         old = r.get('website_was') or r.get('website_parent')
         if old and r.get('website') and old != r['website'] and not r.get('website_status'): swap[r['id']] = (old, r['website'])
     dead = {r['website'] for r in M if r.get('website_status') and r.get('website')}
+    nurl = lambda u: re.sub(r'^https?://(www\.)?', '', (u or '').strip().split(' ')[0]).rstrip('/').lower()
+    deadn = {nurl(w) for w in dead}
     streets = {r['address'].split(',')[0].strip() for r in M if r.get('hide_street') and (r.get('address') or '')[:1].isdigit()}
     n = 0
     for f in glob.glob(f'sites/{c}/**/*.html', recursive=True):
@@ -195,16 +197,16 @@ def patch_static(c, M):
             b = m.group(0)
             if m.group(1) in swap:
                 old, new = swap[m.group(1)]; b = b.replace(f'href="{old}"', f'href="{new}"')
-            for w in dead:
-                if f'href="{w}"' in b:
-                    b = re.sub(r'<p>\s*<a[^>]*href="' + re.escape(w) + r'"[^>]*>.*?</a>\s*</p>', '', b, flags=re.S)
-                    b = re.sub(r'<a[^>]*href="' + re.escape(w) + r'"[^>]*>.*?</a>', '', b, flags=re.S)
+            for h in set(re.findall(r'href="(https?://[^"]+)"', b)):
+                if nurl(h) in deadn:
+                    b = re.sub(r'<p>\s*<a[^>]*href="' + re.escape(h) + r'"[^>]*>.*?</a>\s*</p>', '', b, flags=re.S)
+                    b = re.sub(r'<a[^>]*href="' + re.escape(h) + r'"[^>]*>.*?</a>', '', b, flags=re.S)
             if daycare or any(st in b for st in streets):
                 for st in streets:
                     if st in b and ('day' in b.lower() or 'child' in b.lower() or daycare): b = b.replace(st, '')
             if b != m.group(0): n += 1
             return b
-        h2 = re.sub(r'<details class="lrow" id="r-([^"]+)".*?</details>', sub, h, flags=re.S)
+        h2 = re.sub(r'<details class="lrow"[^>]*?\bid="r-([^"]+)".*?</details>', sub, h, flags=re.S)
         if h2 != h: open(f, 'w', encoding='utf-8').write(h2)
     return n
 
