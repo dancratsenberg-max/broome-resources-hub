@@ -1,0 +1,24 @@
+name: NPI registry lookup for health listings
+# Reads tools/fill/sites.json, fetches each organization's own website as plain text,
+# and commits it to the work/webtext branch (data only; nothing deploys).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install aiohttp
+      - run: python3 tools/fill/npi.py tools/fill/npi_jobs.json /tmp/npi.json
+      - name: Commit to work/npi
+        run: |
+          git config user.name "Sarge (find action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/npi
+          git rm -rq --cached . ; mkdir -p out; cp /tmp/npi.json out/npi.json
+          git add out/npi.json; git commit -qm "pages $(date -u +%F)"
+          git push -f origin work/npi
