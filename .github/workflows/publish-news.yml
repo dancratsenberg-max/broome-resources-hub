@@ -1,0 +1,67 @@
+name: Publish Yesterday's News (6:30 AM)
+# Every morning at 6:30 New York time: render the staged edition for each county
+# (staging/news/<county>/<yesterday>.json, put there by the courier from Runt's Drive staging folder)
+# into the Hub with the builder, commit, and ship it. No staged edition = nothing published.
+on:
+  schedule:
+    - cron: "30 10 * * *"   # 6:30 EDT
+    - cron: "30 11 * * *"   # 6:30 EST  (the job checks New York time and runs only once)
+  workflow_dispatch:
+    inputs:
+      news_date:
+        description: "YYYY-MM-DD of the news day (blank = yesterday in New York)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: publish-news
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Is it 6 AM in New York?
+        id: gate
+        run: |
+          H=$(TZ=America/New_York date +%H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "06" ]; then echo "go=1" >> $GITHUB_OUTPUT; else echo "Not 6 AM in New York ($H); skipping."; fi
+          D="${{ github.event.inputs.news_date }}"; [ -z "$D" ] && D=$(TZ=America/New_York date -d yesterday +%F)
+          echo "date=$D" >> $GITHUB_OUTPUT; echo "News day: $D"
+      - name: Build the news pages
+        if: steps.gate.outputs.go == '1'
+        id: build
+        run: |
+          CH=""
+          for c in broome tioga jefferson; do
+            f=staging/news/$c/${{ steps.gate.outputs.date }}.json
+            if [ ! -f "$f" ]; then echo "::warning::$c: no edition staged for ${{ steps.gate.outputs.date }}"; continue; fi
+            python3 tools/news/news.py check "$f" || { echo "::error::$c edition failed its checks"; continue; }
+            python3 tools/hub_build.py news $c ${{ steps.gate.outputs.date }}
+            if [ -n "$(git status --porcelain sites/$c)" ]; then CH="$CH $c"; fi
+          done
+          echo "changed=$CH" >> $GITHUB_OUTPUT; echo "Changed:$CH"
+      - name: Commit and ship
+        if: steps.gate.outputs.go == '1' && steps.build.outputs.changed != ''
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git config user.name "Yesterday's News publisher"; git config user.email "sarge@resourcehubs.org"
+          git add sites; git commit -qm "Yesterday's News ${{ steps.gate.outputs.date }}:${{ steps.build.outputs.changed }}"
+          git push -q origin HEAD:main
+          for c in ${{ steps.build.outputs.changed }}; do gh workflow run deploy.yml -f county=$c -f target=production; sleep 5; done
+      - name: Check it is live
+        if: steps.gate.outputs.go == '1' && steps.build.outputs.changed != ''
+        run: |
+          for c in ${{ steps.build.outputs.changed }}; do
+            ok=0
+            for i in $(seq 1 40); do
+              if curl -fsSL "https://$c.resourcehubs.org/news/${{ steps.gate.outputs.date }}.html" | grep -q "Yesterday's News"; then ok=1; break; fi
+              sleep 20
+            done
+            [ $ok = 1 ] && echo "$c: live" || { echo "::error::$c: news page not live after 13 minutes"; exit 1; }
+          done
