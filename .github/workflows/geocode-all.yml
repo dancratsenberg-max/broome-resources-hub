@@ -1,0 +1,22 @@
+name: Geocode all listings (Census batch)
+# Coordinates for honest 'Nearby' lists on place pages. Data only; commits to work/geo2.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  geo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: python3 tools/fill/geocode_all.py /tmp/coords.json
+      - name: Commit
+        run: |
+          git config user.name "Sarge (geo action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/geo2
+          git rm -rq --cached . ; mkdir -p out; cp /tmp/coords.json out/
+          git add out; git commit -qm "coords $(date -u +%F)"
+          git push -f origin work/geo2
