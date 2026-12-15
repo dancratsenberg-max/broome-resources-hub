@@ -5,8 +5,9 @@ Usage: osm_pull.py OUT.json"""
 import json, sys, time, urllib.parse, urllib.request
 UA = 'ResourceHubChecker/1.0 (+https://resourcehubs.org)'
 Q = '''[out:json][timeout:600];
-area["boundary"="administrative"]["admin_level"="6"]["name"~"^(Broome|Tioga|Jefferson) County$"]["is_in:state_code"!="PA"]->.c;
-area.c["wikidata"~"^(Q115104|Q115306|Q115227)$"]->.a;
+area["ISO3166-2"="US-NY"]->.ny;
+rel(area.ny)["boundary"="administrative"]["admin_level"="6"]["name"~"^(Broome|Tioga|Jefferson) County$"];
+map_to_area->.a;
 (nwr(area.a)["name"]["website"]; nwr(area.a)["name"]["contact:website"]; nwr(area.a)["name"]["phone"]; nwr(area.a)["name"]["opening_hours"];);
 out center tags;'''
 for ep in ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter', 'https://overpass.private.coffee/api/interpreter']:
