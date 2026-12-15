@@ -111697,8 +111697,8 @@
 "end": "18:00"
 }
 ],
-"lane": "Personal Care",
-"sub": "Hair salons",
+"lane": "Healthcare",
+"sub": "Imaging and laboratory",
 "delivery": null,
 "title": "Test Me DNA",
 "what": "Test Me DNA — DNA paternity testing in Watertown (19436 Howell Dr Ste 2; 'Watertown Patient Service Center located next door to Classic Designs Hair Salon'). 'Test Me DNA provides Legal DNA Tests and Home Paternity Tests in Watertown. Testing also available nationwide. Test Me DNA works with a fully accredited laboratory specializing in paternity testing and family relationship DNA testing. Having an AABB accreditation is key to ensuring accurate DNA test results, and most government agencies and courts require it to accept the results.' Options: Home Paternity Kit ('Home DNA Testing kits allow two or more individuals to collect their own DNA sample and send it to the laboratory for testing. It can be used for paternity or other types of family relationships'), Legal Paternity Test ('Legal DNA testing is performed to resolve many legal matters such as child support disputes, child custody disputes, name change, social security benefit claims as well as many other legal issues'), Sibling DNA Test ('compares 2 or more individuals to determine if they are biologically siblings... a full sibling or a half sibling relationship'), and Grandparent DNA Test. 'A simple and painless mouth swab that collects skin cells is all that is necessary to prove relationships in most cases.' (Page copy as crawled 2024-10-29.)",
@@ -111713,11 +111713,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"healthcare--imaging-and-laboratory"
 ],
 "date_checked": "",
-"placed_by": "",
-"website_check": "could not check from our checker 2026-12-14 (ERR ServerDisconnectedError)"
+"placed_by": "Sarge Dec 15, 2026: DNA testing service misfiled under Hair salons (Maxine \"Test Result in the Wrong Chart\")",
+"website_check": "could not check from our checker 2026-12-14 (ERR ServerDisconnectedError)",
+"moved_from": [
+"personal-care--hair-salons"
+]
 },
 {
 "id": "JE-2548",
@@ -112205,16 +112208,16 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "Watertown",
-"phone": "315-779-5200",
+"phone": "315-779-5200 option 5 (infusion scheduling, weekdays 7:30 AM–5 PM)",
 "source": "https://samaritanhealth.com/",
-"description": "Hospital or emergency care facility in Watertown",
+"description": "Samaritan Medical Center outpatient infusion center. The listed line is for scheduling during business hours, not a night triage line; for an urgent clinical question about tomorrow's treatment, use your treating team's after-hours instructions.",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
 "sub": "Hospitals",
 "delivery": null,
 "title": "SMC Infusion Center",
-"what": "Hospital or emergency care facility in Watertown",
+"what": "Samaritan Medical Center outpatient infusion center. The listed line is for scheduling during business hours, not a night triage line; for an urgent clinical question about tomorrow's treatment, use your treating team's after-hours instructions.",
 "who": "",
 "website": "https://samaritanhealth.com/service/infusion/",
 "email": "",
@@ -112228,12 +112231,15 @@
 "shelves": [
 "healthcare--hospitals"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "Dec 15, 2026",
 "placed_by": "",
 "website_parent": "https://samaritanhealth.com/",
 "overview": "Samaritan Health has a page for its infusion service.",
 "checked_url": "https://samaritanhealth.com/service/infusion/",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"phone_was": "315-779-5200",
+"refresh_card": true,
+"verification": "samaritanhealth.com/service/infusion (checked Dec 15, 2026; Maxine filing)."
 },
 {
 "id": "JE-2560",
