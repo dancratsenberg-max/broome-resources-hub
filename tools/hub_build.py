@@ -238,7 +238,9 @@ def build(c):
 
 if __name__ == '__main__':
     cmd, c = sys.argv[1], sys.argv[2]
-    if cmd == 'news':   # Yesterday's News: render the staged edition (staging/news/<county>/) into the Hub
+    if cmd == 'answers':   # step-by-step answer pages (staging/answers/)
+        sys.path.insert(0, 'tools/answers'); import answers; answers.build(c)
+    elif cmd == 'news':   # Yesterday's News: render the staged edition (staging/news/<county>/) into the Hub
         sys.path.insert(0, 'tools/news'); import news; news.build(c, sys.argv[3] if len(sys.argv) > 3 else None)
     else:
         init(c, sys.argv[3] if len(sys.argv) > 3 else None) if cmd == 'init' else build(c)
