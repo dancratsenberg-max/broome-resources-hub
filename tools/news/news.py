@@ -27,7 +27,29 @@ sign-in/support function, same Quick Exit in the tail.
 DAILY FUNNY SOURCING RULE (Dan, Dec 15, 2026): the Daily Funny is made by
 Deeds (Deeds & Gizmo) — never generate a substitute panel. If no Deeds funny
 asset is on hand for an edition, the missing-asset fallback card ships
-instead. The Daily Picture is a Runt-generated original B&W illustration."""
+instead. The Daily Picture is a Runt-generated original B&W illustration.
+
+V3.2 (Dan approved, Dec 15, 2026 — live review batch): the lead at the top
+of the page is headline + deck ONLY; the lead body follows as one wide
+column underneath, never set in narrow columns under the deck. The Daily
+Picture is flanked by side stories (or widened when the day is thin) and
+its placement rotates (extras.picture.place = left/right/center, else it
+rotates by date). The Daily Funny runs in a full-width band below the
+columns — never squeezed into a column, and NY Scores stays with Sports,
+never floating above the Funny. Daily Trivia carries up to 3 questions;
+answers print at the bottom of the edition, not under the questions.
+Weather box links to the Hub's own /weather.html. Quick Exit sits at the
+top of the sheet, on the paper — no site background shows around the sheet
+at the bottom either. The Runt Line (extras.runt_line) prints under the
+footer byline. Slots exist for Sally's Tip of the Day (extras.sally_tip)
+and Annabelle's Corner (extras.annabelle) — they render ONLY when that
+content is actually in the edition; never ship an empty placeholder.
+
+CONTENT DENSITY (Dan, Dec 15, 2026): sections carry as many stories as the
+day has — no fixed count per section, bold headlines are the separators
+(no box per story), and the edition is one page of variable length. Small
+local stories, service news (a new shelter, changed Code Blue hours) and
+resurfaced existing Hub listings all belong in the paper."""
 import datetime as dt, glob, html, json, os, re, sys, urllib.parse
 COUNTIES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 SECTIONS = ['Local', 'Government', 'Schools', 'Safety', 'Weather', 'Health', 'Community', 'Business', 'Sports', 'High School Sports', 'Other']
@@ -60,13 +82,19 @@ def check(ed):
     return hard, p, keep
 PAGE = open(os.path.join(os.path.dirname(__file__), '..', 'place_view.html'), encoding='utf-8').read()
 HEAD = PAGE.split('<body>')[0]
-TAIL = PAGE[PAGE.index('<button type="button" id="brh-quick-exit"'):]
+_qei = PAGE.index('<button type="button" id="brh-quick-exit"')
+QE_BTN = PAGE[_qei:PAGE.index('</button>', _qei) + 9]
+TAIL = PAGE[PAGE.index('<script>', _qei):]
 TAIL = TAIL[:TAIL.index('</script>') + 9] + '\n<script src="/assets/signin-bar.js" defer></script></body></html>'
 def long(d): return d.strftime('%A, %B ') + str(d.day) + d.strftime(', %Y')
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip('-')
 CSS = """
 .ppr{background:#f3ede0;padding:0;font-family:'Libre Baskerville',Georgia,'Times New Roman',serif;color:#191715}
+html{background:#f3ede0}
 body.pprbody{margin:0;background:#f3ede0}
+body.pprbody:has(#brh-quick-exit){padding-bottom:0!important}
+.ppr .qerow{display:flex;justify-content:flex-end;margin:0 0 2px}
+.ppr #brh-quick-exit{position:static!important;background:#7a1f1f;color:#fff;border:1.5px solid #191715;border-radius:999px;padding:4px 13px;font:700 12px system-ui,sans-serif;cursor:pointer;box-shadow:none}
 .ppr .sheet{background:#f3ede0;padding:13px 20px 11px}
 .ppr #brh-acctbar{border-bottom:1px solid #191715!important;margin:0 0 9px;padding:5px 2px 7px!important;font-family:'Libre Baskerville',Georgia,serif!important;font-size:13px!important}
 .ppr #brh-acctbar a,.ppr #brh-acctbar button{background:transparent!important;color:#191715!important;border:1px solid #191715!important;box-shadow:none!important;text-shadow:none!important}
@@ -102,21 +130,34 @@ body.pprbody{margin:0;background:#f3ede0}
 .ppr .lead h2 a:hover{text-decoration:underline}
 .ppr .lead .credit{text-align:center;font:10.5px/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.09em;color:#4a453e;margin:0 0 6px}
 .ppr .lead .deck{font-style:italic;font-size:15px;line-height:1.42;text-align:center;max-width:74ch;margin:0 auto 8px;color:#262019}
-.ppr .lead .cols3{column-count:3;column-gap:19px;column-rule:1px solid rgba(25,23,21,.30);font-size:13px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto;max-width:1240px;margin:0 auto}
-.ppr .lead .cols3 p{margin:0}
-.ppr .lead .cols3 p::first-letter{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:2.55em;line-height:.85;float:left;padding:2px 6px 0 0}
+.ppr .leadbody{font-size:13.5px;line-height:1.5;text-align:justify;max-width:82ch;margin:0 auto;padding:9px 0 2px}
+.ppr .leadbody p{margin:0}
+.ppr .leadbody p::first-letter{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:2.55em;line-height:.85;float:left;padding:2px 6px 0 0}
 .ppr .dl{text-transform:uppercase;font-weight:700;font-size:.93em;letter-spacing:.02em}
 .ppr .picband{padding:10px 0 9px;border-bottom:1px solid rgba(25,23,21,.28)}
 .ppr .picband figure{max-width:470px;margin:0 auto}
+.ppr .picgrid{display:grid;grid-template-columns:1fr minmax(300px,470px) 1fr;gap:16px;align-items:start}
+.ppr .picgrid figure{max-width:470px;margin:0 auto;width:100%}
+.ppr .picgrid.wide2{grid-template-columns:minmax(300px,470px) 1fr}
+.ppr .picgrid.wide2 figure{margin:0}
+.ppr .picgrid.wide2.rev{grid-template-columns:1fr minmax(300px,470px)}
+.ppr .picgrid.wide2.rev figure{margin:0 0 0 auto}
+.ppr .picband.solo figure{max-width:640px}
+.ppr .sidestory{border-top:2px solid #191715;padding-top:5px}
+.ppr .sidestory h4{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:15px;line-height:1.16;margin:0 0 2px}
+.ppr .sidestory h4 a{text-decoration:none}
+.ppr .sidestory .credit{font:9.5px/1.35 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#4a453e;margin:0 0 3px}
+.ppr .sidestory p.body{margin:0 0 10px;font-size:12.5px;line-height:1.4;text-align:justify}
+@media (max-width:800px){.ppr .picgrid,.ppr .picgrid.wide2,.ppr .picgrid.wide2.rev{grid-template-columns:1fr}.ppr .picgrid figure{margin:0 auto}}
 .ppr .picband .kick{text-align:center}
 .ppr .frame{border:1px solid #191715;padding:4px;background:#ebe3d1}
 .ppr .frame img{width:100%;height:auto;display:block;filter:grayscale(100%) contrast(1.12)}
 .ppr .cap{font-size:11.5px;font-style:italic;margin-top:5px;line-height:1.4;color:#33302a}
 .ppr .cap .cred{float:right;font-style:normal;font:10px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#4a453e;padding-left:10px}
-.ppr .cols{column-width:222px;column-gap:17px;column-rule:1px solid rgba(25,23,21,.30);margin-top:10px}
+.ppr .cols{column-width:222px;column-gap:17px;column-rule:1px solid rgba(25,23,21,.30);column-fill:balance;margin-top:10px}
 .ppr .sechead{font-family:'Playfair Display',Georgia,serif;font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;border-top:2px solid #191715;border-bottom:1px solid #191715;padding:3px 0 4px;margin:11px 0 7px;break-after:avoid;break-inside:avoid}
 .ppr .sechead:first-child{margin-top:0}
-.ppr .cstory{border-bottom:1px solid rgba(25,23,21,.30);padding-bottom:7px;margin-bottom:8px;break-inside:avoid}
+.ppr .cstory{border-bottom:1px solid rgba(25,23,21,.30);padding-bottom:7px;margin-bottom:8px}
 .ppr .cstory h4{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:15.5px;line-height:1.16;margin:0 0 2px}
 .ppr .cstory h4 a{text-decoration:none}
 .ppr .cstory h4 a:hover{text-decoration:underline}
@@ -129,13 +170,20 @@ body.pprbody{margin:0;background:#f3ede0}
 .ppr .brief .meta{font:9.5px system-ui,sans-serif;color:#4a453e;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
 .ppr .scores p{margin:0 0 5px;font-size:12.5px;line-height:1.4;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .ppr .scores .lg{display:block;font:9.5px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:#4a453e;margin-bottom:1px}
-.ppr .funny{break-inside:avoid;border-bottom:1px solid rgba(25,23,21,.30);padding-bottom:7px;margin-bottom:8px}
+.ppr .tailrow{display:flex;gap:18px;margin-top:12px;border-top:2px solid #191715;padding-top:9px;align-items:flex-start;flex-wrap:wrap}
+.ppr .tailrow .funny{flex:2 1 340px;max-width:640px;margin:0 auto}
+.ppr .tailrow .funny .kick{text-align:center}
+.ppr .tailrow .side{flex:1 1 200px;min-width:0}
+.ppr .tailrow .side > *{margin-bottom:10px}
+@media (max-width:700px){.ppr .tailrow{flex-direction:column}.ppr .tailrow .funny,.ppr .tailrow .side{flex:none;width:100%}}
 .ppr .callout{border:1.5px solid #191715;background:#ebe3d1;padding:8px 10px 9px;break-inside:avoid;margin-bottom:8px}
 .ppr .callout h3{font-family:'Playfair Display',Georgia,serif;font-size:11.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;text-align:center;margin:0 0 6px;border-bottom:1px solid rgba(25,23,21,.4);padding-bottom:4px}
 .ppr .callout p{margin:.22rem 0;font-size:12.5px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .ppr .trivia{break-inside:avoid;border-bottom:1px solid rgba(25,23,21,.30);padding-bottom:7px;margin-bottom:8px}
 .ppr .trivia p{margin:.2rem 0;font-size:12.5px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
-.ppr .trivia .a{border-top:1px dotted #8a7f63;margin-top:5px;padding-top:5px}
+.ppr .trivia .note{font-style:italic;color:#4a453e}
+.ppr .answ{margin-top:11px;border-top:1px solid rgba(25,23,21,.28);padding-top:6px;font-size:11.5px;line-height:1.5;color:#4a453e}
+.ppr .answ b{font-family:'Playfair Display',Georgia,serif;letter-spacing:.1em;text-transform:uppercase;font-size:10.5px;color:#191715}
 .ppr .coupon{border:2.5px dashed #8a2a1d;background:#fdf8ea;margin-top:13px;padding:9px 14px 10px}
 .ppr .coupon h3{font-family:'Playfair Display',Georgia,serif;text-align:center;letter-spacing:.14em;text-transform:uppercase;font-size:13.5px;margin:0 0 5px;color:#8a2a1d}
 .ppr .coupon .deal{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:18px;text-align:center;line-height:1.3;margin:2px 0 7px}
@@ -144,11 +192,12 @@ body.pprbody{margin:0;background:#f3ede0}
 .ppr .coupon td.k{font-family:'Playfair Display',Georgia,serif;font-weight:700;text-transform:uppercase;font-size:11px;letter-spacing:.08em;white-space:nowrap;padding-top:4px}
 .ppr .coupon .fine{text-align:center;font-size:11.5px;color:#4a453e;font-style:italic;margin-top:6px}
 .ppr .arch{margin-top:12px;border-top:3px double #191715;padding-top:7px;font:12.5px/1.6 system-ui,sans-serif}
+.ppr a.wxlink{display:block;text-decoration:none;color:inherit}
+.ppr .runtline{margin:6px 0 0;text-align:center;font-style:italic;font-size:12.5px;color:#262019}
+.ppr .runtline b{font-family:'Playfair Display',Georgia,serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;font-size:11px}
 .ppr .foot{margin-top:9px;border-top:1px solid #191715;padding-top:7px;font:11.5px/1.55 system-ui,sans-serif;color:#4a453e;text-align:center}
-@media (max-width:950px){.ppr .lead .cols3{column-count:2}}
 @media (max-width:640px){.ppr .mastwrap{grid-template-columns:1fr}.ppr .strip{flex-direction:column}.ppr .strip .cell + .cell{border-left:none;border-top:1px solid rgba(25,23,21,.28)}.ppr .motto{flex-direction:column;text-align:center;gap:2px}}
 @media (max-width:560px){.ppr .cols{column-width:auto;column-count:1}}
-@media (max-width:480px){.ppr .lead .cols3{column-count:1}}
 """
 
 
@@ -208,8 +257,11 @@ def _lead_html(i):
     h.append(f'<h2><a href="{e(i["url"])}" rel="nofollow noopener" target="_blank">{e(i["headline"])}</a></h2>')
     h.append(f'<p class="credit">{credit}</p>')
     if deck: h.append(f'<p class="deck">{e(deck)}</p>')
-    if body: h.append(f'<div class="cols3"><p>{dl}{e(body)}</p></div>')
     h.append('</div>')
+    # V3.2: the top of the page is headline + deck ONLY. The rest of the
+    # lead story follows as one wide column — never narrow columns under
+    # the deck, where it bled in broken and broke mid-word.
+    if body: h.append(f'<div class="leadbody"><p>{dl}{e(body)}</p></div>')
     return ''.join(h)
 
 def render(c, ed, keep, archive):
@@ -225,6 +277,7 @@ def render(c, ed, keep, archive):
     B.append(f'<style>{CSS}</style></head><body class="pprbody">')
     B.append('<div class="ppr"><div class="sheet">')
     B.append('<div id="brh-acctbar"></div>')
+    B.append(f'<div class="qerow">{QE_BTN}</div>')
     B.append(f'<p class="crumb"><a href="/">← {N} Resources Hub — Home</a> · <a href="/news/">Yesterday\'s News — all editions</a></p>')
     wx = ex.get('weather_box') or {}
     town = wx.get('town') or (ex.get('almanac') or {}).get('town') or N
@@ -261,7 +314,7 @@ def render(c, ed, keep, archive):
     # front strip: Weather (boxed) · On the Radio (flow) · Almanac (flow)
     strip = []
     if wx:
-        strip.append(f'<div class="cell"><div class="wxbox"><h3>The Weather</h3><p><b>{e(wx.get("town",""))}</b> — {e(wx.get("line",""))}</p></div></div>')
+        strip.append(f'<div class="cell"><a class="wxlink" href="/weather.html" title="The Hub weather page"><div class="wxbox"><h3>The Weather</h3><p><b>{e(wx.get("town",""))}</b> — {e(wx.get("line",""))}</p></div></a></div>')
     if ex.get('radio'):
         def _nm(r):
             return f'<a href="{e(r[3])}">{e(r[0])}</a>' if len(r) > 3 and r[3] else e(r[0])
@@ -275,13 +328,42 @@ def render(c, ed, keep, archive):
     # lead story across the top, its text set in narrow columns
     if big:
         B.append(_lead_html(big[0]))
-    # Daily Picture: front-page photo size, in the flow under the lead —
-    # thin frame, small italic caption, right-aligned illustration credit
+    # Daily Picture: front-page photo size under the lead — thin frame,
+    # small italic caption, right-aligned illustration credit. V3.2: no
+    # dead paper at its sides — up to two stories flank it, placement
+    # rotates by day (extras.picture.place overrides), and on a thin day
+    # (no side stories to spare) the picture simply runs wider.
+    side = []
+    if ex.get('picture'):
+        pool = []
+        for i in big[1:] + rest:
+            if not str(i.get('summary') or '').strip(): continue
+            # never strand a section: don't pull a section's only story
+            if i in rest and sum(1 for j in rest if j.get('section') == i.get('section')) < 2: continue
+            pool.append(i)
+            if len(pool) == 2: break
+        side = pool
+        for i in side:
+            if i in big: big.remove(i)
+            if i in rest: rest.remove(i)
     if ex.get('picture'):
         pic = ex['picture']
-        B.append('<div class="picband"><figure><h3 class="kick">The Daily Picture</h3><div class="frame">'
-                 + _img_html(c, pic, 'The Daily Picture', 'Illustration unavailable for this edition', 'Black and white newspaper illustration')
-                 + f'</div><figcaption class="cap"><span class="cred">Illustration — Yesterday&rsquo;s News</span>{e(pic.get("caption",""))}</figcaption></figure></div>')
+        place = pic.get('place') or ['left', 'center', 'right'][nd.toordinal() % 3]
+        fig = ('<figure><h3 class="kick">The Daily Picture</h3><div class="frame">'
+               + _img_html(c, pic, 'The Daily Picture', 'Illustration unavailable for this edition', 'Black and white newspaper illustration')
+               + f'</div><figcaption class="cap"><span class="cred">Illustration — Yesterday&rsquo;s News</span>{e(pic.get("caption",""))}</figcaption></figure>')
+        def _side(i):
+            dl = f'<span class="dl">{e(i["town"])} — </span>' if str(i.get('town') or '').strip() else ''
+            return (f'<div class="sidestory"><h4><a href="{e(i["url"])}" rel="nofollow noopener" target="_blank">{e(i["headline"])}</a></h4>'
+                    f'<p class="credit">{e(i["source"])}</p><p class="body">{dl}{e(i["summary"])}</p></div>')
+        if not side:
+            B.append(f'<div class="picband solo">{fig}</div>')
+        elif place == 'center' and len(side) > 1:
+            B.append('<div class="picband"><div class="picgrid">' + _side(side[0]) + fig + _side(side[1]) + '</div></div>')
+        elif place == 'right':
+            B.append('<div class="picband"><div class="picgrid wide2 rev"><div>' + ''.join(_side(i) for i in side) + '</div>' + fig + '</div></div>')
+        else:
+            B.append('<div class="picband"><div class="picgrid wide2">' + fig + '<div>' + ''.join(_side(i) for i in side) + '</div></div></div>')
     # the rest of the front page: narrow newsprint columns with column rules.
     # Sections run in order, Sports low, High School Sports its own head;
     # the Funny, On This Day and Trivia close the columns like an inside page.
@@ -293,21 +375,41 @@ def render(c, ed, keep, archive):
         if not its: continue
         cols.append(f'<h2 class="sechead" id="sec-{slug(s)}">{e(DISPLAY.get(s, s))}</h2>' + ''.join(_item_html(i) for i in its))
         if s == 'Sports' and ex.get('ny_scores'):
-            rows = ''.join(f'<p><span class="lg"><b>{e(x["league"])} · {e(x["day"])}</b></span>{e(x["text"])}</p>' for x in ex['ny_scores'])
+            def _sc(x):
+                t = e(x['text'])
+                if x.get('url'): t = f'<a href="{e(x["url"])}" rel="nofollow noopener" target="_blank">{t}</a>'
+                return f'<p><span class="lg"><b>{e(x["league"])} · {e(x["day"])}</b></span>{t}</p>'
+            rows = ''.join(_sc(x) for x in ex['ny_scores'])
             cols.append(f'<h2 class="sechead" id="sec-ny-scores">New York Scores</h2><div class="scores">{rows}</div>')
-    if ex.get('funny'):
-        f = ex['funny']
-        cols.append('<div class="funny"><h3 class="kick">The Daily Funny</h3><div class="frame">'
-                    + _img_html(c, f, 'The Daily Funny', 'Cartoon panel unavailable for this edition', 'The Daily Funny cartoon')
-                    + f'</div><p class="cap">By {e(f.get("credit",""))}</p></div>')
-    if ex.get('on_this_day'):
-        rows = ''.join(f'<p><b>{e(o["year"])}</b> — {e(o["text"])}</p>' for o in ex['on_this_day'])
-        cols.append(f'<div class="callout"><h3>On This Day</h3>{rows}</div>')
-    if ex.get('trivia'):
-        t = ex['trivia']
-        cols.append(f'<div class="trivia"><h3 class="kick">Daily Trivia</h3><p>{e(t["q"])}</p><p class="a"><b>Answer:</b> {e(t["a"])}</p></div>')
     if cols:
         B.append('<div class="cols">' + ''.join(cols) + '</div>')
+    # Closing band, OUTSIDE the columns (V3.2): the Funny gets real width
+    # here instead of being squeezed into a column — which also ends the
+    # stray NY Scores line that column flow parked right above it. On This
+    # Day, Trivia, and the crew slots (Sally / Annabelle — rendered only
+    # when their content is actually in the edition) sit alongside.
+    tail = []
+    if ex.get('funny'):
+        f = ex['funny']
+        tail.append('<div class="funny"><h3 class="kick">The Daily Funny</h3><div class="frame">'
+                    + _img_html(c, f, 'The Daily Funny', 'Cartoon panel unavailable for this edition', 'The Daily Funny cartoon')
+                    + f'</div><p class="cap">By {e(f.get("credit",""))}</p></div>')
+    side = []
+    if ex.get('sally_tip'):
+        side.append(f'<div class="callout"><h3>Sally&rsquo;s Tip of the Day</h3><p>{e(ex["sally_tip"])}</p></div>')
+    if ex.get('annabelle'):
+        side.append(f'<div class="callout"><h3>Annabelle&rsquo;s Corner</h3><p>{e(ex["annabelle"])}</p></div>')
+    if ex.get('on_this_day'):
+        rows = ''.join(f'<p><b>{e(o["year"])}</b> — {e(o["text"])}</p>' for o in ex['on_this_day'])
+        side.append(f'<div class="callout"><h3>On This Day</h3>{rows}</div>')
+    trivia_qs = []
+    if ex.get('trivia'):
+        t = ex['trivia']
+        trivia_qs = t if isinstance(t, list) else [t]
+        qs = ''.join(f'<p><b>{n}.</b> {e(x["q"])}</p>' for n, x in enumerate(trivia_qs, 1))
+        side.append(f'<div class="trivia"><h3 class="kick">Daily Trivia</h3>{qs}<p class="note">Answers at the bottom of the page.</p></div>')
+    if tail or side:
+        B.append('<div class="tailrow">' + ''.join(tail) + ('<div class="side">' + ''.join(side) + '</div>' if side else '') + '</div>')
     if ex.get('coupon'):
         cp = ex['coupon']
         B.append('<div class="coupon" id="sec-stretch-your-dollar"><h3>✂ &nbsp;Stretch Your Dollar&nbsp; ✂</h3>'
@@ -318,7 +420,12 @@ def render(c, ed, keep, archive):
                  '<p class="fine">A deal we found and checked — not a coupon. The park&rsquo;s own terms decide at the gate.</p></div>')
     if archive:
         B.append('<details class="arch"><summary>Earlier editions</summary><ul>' + ''.join(f'<li><a href="/news/{d}.html">{e(long(dt.date.fromisoformat(d)))}</a></li>' for d in archive[:60]) + '</ul></details>')
+    if trivia_qs:
+        ans = ' &nbsp;·&nbsp; '.join(f'<b>{n}.</b> {e(x["a"])}' for n, x in enumerate(trivia_qs, 1))
+        B.append(f'<p class="answ"><b>Daily Trivia — Answers</b><br>{ans}</p>')
     B.append(f'<p class="foot">Edition by {e(ed.get("edition_by") or "the Hub crew")} · {len(keep)} items · Headlines belong to their sources — each one links to the full story there. The Hub gathers and lays out the news; it does not write it.<br>Yesterday&rsquo;s News is gathered and published nightly at midnight.</p>')
+    if str(ex.get('runt_line') or '').strip():
+        B.append(f'<p class="runtline"><b>The Runt Line</b> — &ldquo;{e(ex["runt_line"])}&rdquo;</p>')
     B.append('</div></div>')
     B.append(TAIL)
     return ''.join(B)

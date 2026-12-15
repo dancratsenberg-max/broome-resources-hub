@@ -37,7 +37,8 @@
    [
     "WEBO",
     "1330 AM",
-    "News / Talk · Owego"
+    "News / Talk · Owego",
+    "https://myhometowntoday.com"
    ],
    [
     "WSKG",
@@ -48,22 +49,34 @@
    [
     "WHWK",
     "98.1 FM",
-    "Country"
+    "Country",
+    "https://981thehawk.com"
    ]
   ],
   "picture": {
    "src": "assets/picture-2026-12-14.webp",
    "caption": "The river towns under snow, the bridge standing its watch. Winter is the quiet season on the Susquehanna.",
-   "credit": "Illustration by the Hub crew"
+   "credit": "Illustration by the Hub crew",
+   "place": "right"
   },
   "funny": {
    "src": "assets/daily-funny-2026-12-15.webp",
    "credit": "Deeds & Gizmo"
   },
-  "trivia": {
-   "q": "Owego's name comes from the Iroquois word Ahwaga. What does it mean?",
-   "a": "'Where the valley widens' — look at the river flats east of town and you'll see it."
-  },
+  "trivia": [
+   {
+    "q": "Owego's name comes from the Iroquois word Ahwaga. What does it mean?",
+    "a": "'Where the valley widens' — look at the river flats east of town and you'll see it."
+   },
+   {
+    "q": "Four Tioga County parishes made the Catholic Courier's Christmas Mass list. Can you name two?",
+    "a": "St. James in Waverly, St. John the Evangelist in Newark Valley, St. Margaret Mary in Apalachin and St. Patrick in Owego."
+   },
+   {
+    "q": "How much daylight did Owego get yesterday?",
+    "a": "9 hours 8 minutes — sunrise 7:26 AM, sunset 4:34 PM."
+   }
+  ],
   "on_this_day": [
    {
     "year": "1911",
@@ -112,6 +125,7 @@
     "day": "Sun.",
     "text": "Rangers 2, Blue Jackets 1 — at Madison Square Garden."
    }
-  ]
+  ],
+  "runt_line": "Yesterday's already gone — the useful part of it is right here on the page."
  }
 }
