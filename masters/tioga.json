@@ -64388,14 +64388,8 @@
 "phone": "(607) 565-8718",
 "source": "https://www.thevalleybridge.com/get-help/food/",
 "description": "CALL AHEAD: the holiday schedule details were not supplied — call ahead to confirm holiday hours before you go.",
-"hours": "Mon, Tue, Thu, Fri 10:00 AM - noon; Tue and Wed 2-4 PM; 3rd Saturday 10:00 AM - noon",
-"schedule": [
-{
-"day": 3,
-"start": "14:00",
-"end": "16:00"
-}
-],
+"hours": "3rd Saturday of each month (see description for time)",
+"schedule": [],
 "lane": "Food Assistance",
 "sub": "Food pantries",
 "delivery": null,
@@ -64414,15 +64408,24 @@
 "shelves": [
 "food-assistance--food-pantries"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "Dec 15, 2026",
 "placed_by": "",
 "overview": "The Valley Food Pantry provides an emergency supply of five days of food once a month. It is located behind Smith Brothers Insurance in Waverly.",
 "services": [
 "Emergency food"
 ],
 "checked_url": "https://www.thevalleybridge.com/get-help/food/",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 15, 2026: weekly 'open today' schedule removed — this program runs only some weeks of the month (Maxine filing 'Grocery Order Canceled'); the site's schedule badge cannot express nth-week rules yet.",
+"town_source": "read from the listing address (Dec 14)",
+"schedule_was": [
+{
+"day": 3,
+"start": "14:00",
+"end": "16:00"
+}
+],
+"hours_was": "Mon, Tue, Thu, Fri 10:00 AM - noon; Tue and Wed 2-4 PM; 3rd Saturday 10:00 AM - noon",
+"refresh_card": true
 },
 {
 "id": "TI-1741",
@@ -151833,23 +151836,23 @@
 },
 {
 "id": "TI-4407",
-"name": "NYS Department of Labor — Division of Labor Standards, Binghamton Sub-District Office",
+"name": "NYS Department of Labor — Division of Labor Standards, Rochester District Office (covers Tioga County)",
 "category": "Legal aid",
 "county": "Tioga",
 "town": "Binghamton",
-"address": "State Office Building, 44 Hawley St, Room 909, Binghamton, NY 13901",
-"phone": "(607) 721-8014",
+"address": "276 Waring Road, Room 104, Rochester, NY 14609",
+"phone": "(585) 258-4550",
 "source": "https://dol.ny.gov/labor-standards-0",
-"description": "The district office that investigates Tioga County workers' complaints of unpaid wages, minimum wage and overtime violations, illegal deductions, missed meal periods or days of rest, and missing paystubs (complaint form LS223); Tioga County is in this office's coverage area.",
+"description": "The NYS Labor Standards district office assigned to Tioga County (per the state's current county table): investigates complaints of unpaid wages, minimum wage and overtime violations, illegal deductions, missed meal periods or days of rest, and missing paystubs. File a claim with form LS223 (online at dol.ny.gov/file-labor-standards-wage-theft-claim) or call the office.",
 "hours": "",
 "schedule": null,
 "lane": "Legal Help & Rights",
 "sub": "Legal aid",
 "delivery": null,
 "title": "NYS Department of Labor — Division of Labor Standards, Binghamton Sub-District Office",
-"what": "The district office that investigates Tioga County workers' complaints of unpaid wages, minimum wage and overtime violations, illegal deductions, missed meal periods or days of rest, and missing paystubs (complaint form LS223); Tioga County is in this office's coverage area.",
+"what": "The NYS Labor Standards district office assigned to Tioga County (per the state's current county table): investigates complaints of unpaid wages, minimum wage and overtime violations, illegal deductions, missed meal periods or days of rest, and missing paystubs. File a claim with form LS223 (online at dol.ny.gov/file-labor-standards-wage-theft-claim) or call the office.",
 "who": "",
-"website": "https://dol.ny.gov/labor-standards-0",
+"website": "https://dol.ny.gov/location/contact-division-labor-standards",
 "email": "",
 "apply": "",
 "cost": "",
@@ -151861,9 +151864,13 @@
 "shelves": [
 "legal-help-and-rights--legal-aid"
 ],
-"date_checked": "",
+"date_checked": "Dec 15, 2026",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"phone_was": "(607) 721-8014",
+"address_was": "State Office Building, 44 Hawley St, Room 909, Binghamton, NY 13901",
+"refresh_card": true,
+"verification": "Office assignment checked against dol.ny.gov/location/contact-division-labor-standards on Dec 15, 2026 (Tioga → Rochester, District 7); Maxine filing 'Premiums Deducted After Coverage Ended'."
 },
 {
 "id": "TI-4408",

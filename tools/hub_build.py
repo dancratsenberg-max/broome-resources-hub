@@ -263,6 +263,19 @@ def build(c):
         L.append(x)
     json.dump(L, open(f'sites/{c}/data/{c}/listings.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     out = {'county': c, 'listings': len(L)}
+    # schedule feed ("open today" badges) follows the master: corrected schedules and pulls carry through
+    fp = f'sites/{c}/data/{c}/schedule-feed.json'
+    if os.path.exists(fp):
+        F = json.load(open(fp, encoding='utf-8')); byid = {r['id']: r for r in M}; F2 = []; ch = 0
+        for x in F:
+            r = byid.get(x.get('id'))
+            if r is not None and r.get('pulled'): ch += 1; continue
+            if r is not None and 'schedule' in r and x.get('schedule') != r['schedule']:
+                x['schedule'] = r['schedule']; ch += 1
+            if r is not None and r.get('hours') and x.get('hours') not in (None, r['hours']): x['hours'] = r['hours']
+            F2.append(x)
+        if ch: json.dump(F2, open(fp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        out['schedule_feed_changes'] = ch
     out['shelf_cards'] = place_cards(c, M)
     out['full_page_links'] = full_page_links(c)
     out['place'] = place_data(c, M)
