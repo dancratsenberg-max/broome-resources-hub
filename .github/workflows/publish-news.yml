@@ -1,8 +1,13 @@
 name: Publish Yesterday's News (6:30 AM)
-# Every morning at 6:30 New York time: render the staged edition for each county
-# (staging/news/<county>/<yesterday>.json, put there by the courier from Runt's Drive staging folder)
-# into the Hub with the builder, commit, and ship it. No staged edition = nothing published.
+# Runt publishes Yesterday's News himself: he adds staging/news/<county>/<news day>.json to main.
+# - Added before 6:30 AM New York time: it waits and ships at 6:30.
+# - Added after 6:30 AM: it ships right away (this workflow runs on that push).
+# - Or run it by hand (Actions > this workflow > Run workflow).
+# The builder renders the edition into the Hub, commits, and ships it. No edition = nothing published.
 on:
+  push:
+    branches: [main]
+    paths: ["staging/news/**"]
   schedule:
     - cron: "30 10 * * *"   # 6:30 EDT
     - cron: "30 11 * * *"   # 6:30 EST  (the job checks New York time and runs only once)
@@ -30,7 +35,11 @@ jobs:
         id: gate
         run: |
           H=$(TZ=America/New_York date +%H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$H" = "06" ]; then echo "go=1" >> $GITHUB_OUTPUT; else echo "Not 6 AM in New York ($H); skipping."; fi
+          HM=$(TZ=America/New_York date +%H%M)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=1" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$H" = "06" ]; then echo "go=1" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event_name }}" = "push" ] && [ "$HM" -ge 0630 ]; then echo "go=1" >> $GITHUB_OUTPUT
+          else echo "Not time yet ($HM New York, ${{ github.event_name }}); the 6:30 run will publish it."; fi
           D="${{ github.event.inputs.news_date }}"; [ -z "$D" ] && D=$(TZ=America/New_York date -d yesterday +%F)
           echo "date=$D" >> $GITHUB_OUTPUT; echo "News day: $D"
       - name: Build the news pages
