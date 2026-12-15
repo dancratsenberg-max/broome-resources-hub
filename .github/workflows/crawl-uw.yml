@@ -1,0 +1,22 @@
+name: Crawl United Way volunteers (for Frank)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python3 tools/crawl/uw_volunteers.py /tmp/uw.json
+      - name: Commit to work/crawl
+        run: |
+          git config user.name "Sarge (crawl action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/crawl
+          git rm -rq --cached . ; mkdir -p out; gzip -c /tmp/uw.json > out/uw.json.gz
+          git add out/uw.json.gz; git commit -qm "uw crawl $(date -u +%F)"
+          git push -f origin work/crawl
