@@ -41,8 +41,9 @@ answers print at the bottom of the edition, not under the questions.
 Weather box links to the Hub's own /weather.html. Quick Exit sits at the
 top of the sheet, on the paper — no site background shows around the sheet
 at the bottom either. The Runt Line (extras.runt_line) prints under the
-footer byline. Slots exist for Sally's Tip of the Day (extras.sally_tip)
-and Annabelle's Corner (extras.annabelle) — they render ONLY when that
+footer byline. Slots exist for Sally's Tip of the Day (extras.sally_tip),
+Annabelle's Corner (extras.annabelle), and her Dear Annabelle advice
+column (extras.dear_annabelle — full-width feature band) — they render ONLY when that
 content is actually in the edition; never ship an empty placeholder.
 
 CONTENT DENSITY (Dan, Dec 15, 2026): sections carry as many stories as the
@@ -195,6 +196,12 @@ body.pprbody:has(#brh-quick-exit){padding-bottom:0!important}
 .ppr a.wxlink{display:block;text-decoration:none;color:inherit}
 .ppr .runtline{margin:6px 0 0;text-align:center;font-style:italic;font-size:12.5px;color:#262019}
 .ppr .runtline b{font-family:'Playfair Display',Georgia,serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;font-size:11px}
+.ppr .dearab{margin-top:14px;border-top:3px double #191715;padding-top:9px}
+.ppr .dearab .inner{max-width:680px;margin:0 auto}
+.ppr .dearab h3{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:900;text-align:center;margin:0 0 7px;letter-spacing:.02em}
+.ppr .dearab p{font-size:13.5px;line-height:1.55;margin:.45rem 0;text-align:left}
+.ppr .dearab p.note{font-style:italic;color:#4a453e}
+.ppr .dearab p.sig{text-align:right;font-style:italic}
 .ppr .foot{margin-top:9px;border-top:1px solid #191715;padding-top:7px;font:11.5px/1.55 system-ui,sans-serif;color:#4a453e;text-align:center}
 @media (max-width:640px){.ppr .mastwrap{grid-template-columns:1fr}.ppr .strip{flex-direction:column}.ppr .strip .cell + .cell{border-left:none;border-top:1px solid rgba(25,23,21,.28)}.ppr .motto{flex-direction:column;text-align:center;gap:2px}}
 @media (max-width:560px){.ppr .cols{column-width:auto;column-count:1}}
@@ -410,6 +417,20 @@ def render(c, ed, keep, archive):
         side.append(f'<div class="trivia"><h3 class="kick">Daily Trivia</h3>{qs}<p class="note">Answers at the bottom of the page.</p></div>')
     if tail or side:
         B.append('<div class="tailrow">' + ''.join(tail) + ('<div class="side">' + ''.join(side) + '</div>' if side else '') + '</div>')
+    # Dear Annabelle (extras.dear_annabelle): Annabelle's advice column —
+    # a letter + answer feature, so it runs as its own full-width band at
+    # readable measure, never squeezed into the news columns or a callout.
+    # Renders only when the column is actually in the edition.
+    if ex.get('dear_annabelle'):
+        da = ex['dear_annabelle']
+        paras = da.get('paras') if isinstance(da, dict) else None
+        if paras:
+            ps = []
+            for p in paras:
+                cls = ' class="note"' if p.get('italic') else (' class="sig"' if p.get('sig') else '')
+                lab = f'<b>{e(p["label"])}</b> ' if p.get('label') else ''
+                ps.append(f'<p{cls}>{lab}{e(p["text"])}</p>')
+            B.append('<div class="dearab"><div class="inner"><h3>Dear Annabelle</h3>' + ''.join(ps) + '</div></div>')
     if ex.get('coupon'):
         cp = ex['coupon']
         B.append('<div class="coupon" id="sec-stretch-your-dollar"><h3>✂ &nbsp;Stretch Your Dollar&nbsp; ✂</h3>'
