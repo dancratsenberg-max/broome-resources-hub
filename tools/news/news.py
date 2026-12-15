@@ -5,7 +5,7 @@
 Staged editions live in staging/news/<county>/<news_date>.json (the news day = the day before publishing)."""
 import datetime as dt, glob, html, json, os, re, sys
 COUNTIES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
-SECTIONS = ['Local', 'Government', 'Schools', 'Safety', 'Weather', 'Health', 'Community', 'Business', 'Sports', 'Other']
+SECTIONS = ['Local', 'Government', 'Schools', 'Safety', 'Weather', 'Health', 'Community', 'Business', 'Sports', 'High School Sports', 'Other']
 GRADES = {'A': 'Top stories', 'B': 'Also yesterday', 'C': 'In brief'}
 CRISIS = re.compile(r'(?<!\d)(911|988|741741)(?!\d)')      # crisis numbers live only in the crisis block and Safety page
 e = lambda s: html.escape(str(s or ''), quote=True)
@@ -140,7 +140,9 @@ def render(c, ed, keep, archive):
     if wx:
         strip.append(f'<div class="box stripbox"><h3>The Weather</h3><p><b>{e(wx.get("town",""))}</b> — {e(wx.get("line",""))}</p></div>')
     if ex.get('radio'):
-        rows = ''.join(f'<tr><td><b>{e(r[0])}</b></td><td>{e(r[1])}</td><td><small>{e(r[2])}</small></td></tr>' for r in ex['radio'])
+        def _nm(r):
+            return f'<a href="{e(r[3])}">{e(r[0])}</a>' if len(r) > 3 and r[3] else e(r[0])
+        rows = ''.join(f'<tr><td><b>{_nm(r)}</b></td><td>{e(r[1])}</td><td><small>{e(r[2])}</small></td></tr>' for r in ex['radio'])
         strip.append(f'<div class="box stripbox"><h3>On the Radio</h3><table class="radio">{rows}</table></div>')
     if ex.get('almanac'):
         a = ex['almanac']
