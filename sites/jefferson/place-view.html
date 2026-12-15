@@ -37,6 +37,7 @@ var q=new URLSearchParams(location.search).get('id');
 var id=q||decodeURIComponent(location.pathname.replace(/\/+$/,'').split('/').pop()).replace(/\.html$/,'');
 var out=document.getElementById('wk-out');
 if(!id||id==='view'||id==='place'||id==='place-view'){out.innerHTML='<p>No place chosen. <a href="/place/">Browse place pages</a>.</p>';return}
+function sitLinks(r){var sh=(r.shelves||[]).slice();if(r.lane&&(r.sub||r.category)){var h=slug(r.lane)+'--'+slug(r.sub||r.category);if(sh.indexOf(h)<0)sh.unshift(h)}if(!sh.length)return;fetch('/data/situation-links.json').then(function(x){return x.ok?x.json():{}}).then(function(M){var seen={},L=[];sh.forEach(function(s){(M[s]||[]).forEach(function(a){if(!seen[a[0]]&&L.length<5){seen[a[0]]=1;L.push(a)}})});if(!L.length)return;var d=document.createElement('section');d.className='wk-sit';d.setAttribute('aria-label','Real-life situations');d.innerHTML='<h2 class="small">Real-life situations</h2><p><small>Step-by-step help for problems people bring to places like this one.</small></p><ul>'+L.map(function(a){return '<li><a href="/answers/'+esc(a[0])+'.html">'+esc(a[1])+'</a></li>'}).join('')+'</ul><p><small><a href="/answers/">All step-by-step answers</a> · <a href="/situations/index.html">All situations</a></small></p>';out.appendChild(d)}).catch(function(){})}
 fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).then(function(D){
  var r=D[id];
  if(!r){out.innerHTML='<h1>Not found</h1><p>This place isn\'t in the Hub any more, or the link is wrong. <a href="/search.html">Search the Hub</a>.</p>';return}
@@ -66,6 +67,7 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
   if(r.near&&r.near.length) navb+='<details class="nav"><summary>'+(r.near_mi!=null?'Nearby':'Other places in '+esc(r.town))+'</summary><ul>'+nlb(r.near)+'</ul></details>';
   var tagb='';(r.shelves||[]).forEach(function(s){var p=s.split('--')[1]||s;tagb+='<a href="/sub/'+esc(s)+'.html">'+esc(p.replace(/-/g,' '))+'</a>'});
   out.innerHTML='<h1>'+esc(name)+'</h1>'+(kind?'<p class="kind">'+esc(kind)+'</p>':'')+(what?'<p>'+esc(what)+'</p>':'')+bl+offb+srcb+navb+'<div class="tags">'+tagb+'</div>';
+  sitLinks(r);
   return;
  }
  var box='<aside class="wk-box" aria-label="Quick facts"><h2>'+esc(name)+'</h2><p class="band">Contact</p><dl>';
@@ -109,6 +111,7 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  if(r.town) tags+='<span>'+esc(r.town)+'</span>';
  var crumb=document.querySelector('.crumb'); if(r.lane) crumb.innerHTML+=' · <a href="/topics/'+slug(r.lane)+'.html">'+esc(r.lane)+'</a>';
  out.innerHTML='<h1>'+esc(name)+'</h1><div class="wk-grid">'+rail+'<div>'+box+'<div class="lead">'+lead+'</div>'+body+navs+'<div class="tags">'+tags+'</div></div></div>';
+ sitLinks(r);
 }).catch(function(){out.innerHTML='<p>Couldn\'t load this page. Check your connection and try again.</p>'});
 })();
 </script>
