@@ -1,0 +1,24 @@
+name: Fetch org sites — round 2 (all remaining place pages)
+# Reads tools/fill/sites.json, fetches each organization's own website as plain text,
+# and commits it to the work/webtext2 branch (data only; nothing deploys).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install aiohttp
+      - run: python3 tools/fill/fetch_sites.py tools/fill/sites2.json /tmp/webtext.jsonl
+      - name: Commit to work/webtext2
+        run: |
+          git config user.name "Sarge (fetch action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/webtext2
+          git rm -rq --cached . ; mkdir -p out; gzip -c /tmp/webtext.jsonl > out/webtext.jsonl.gz
+          git add out/webtext.jsonl.gz; git commit -qm "webtext $(date -u +%F)"
+          git push -f origin work/webtext2
