@@ -254,6 +254,26 @@ def search_add(c, M):
     json.dump(X, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return n
 
+def conn_fix(c, M):
+    """Corrected phone/address text inside desk-built cards on non-shelf pages (conn/, door/): swap old for new within that card."""
+    fixes = {r['id']: r for r in M if r.get('refresh_card') and (r.get('address_was') or r.get('phone_was'))}
+    n = 0
+    for f in glob.glob(f'sites/{c}/conn/*.html') + glob.glob(f'sites/{c}/door/*.html'):
+        t = open(f, encoding='utf-8').read(); t0 = t
+        for i, r in fixes.items():
+            def sub(m):
+                b = m.group(0)
+                for k in ('address', 'phone'):
+                    old, new = r.get(k + '_was'), r.get(k)
+                    if old and new and old in b: b = b.replace(e(old), e(new)).replace(old, new)
+                    if k == 'phone' and old and new:
+                        to, tn = tel(old), tel(new)
+                        if to and tn: b = b.replace('tel:' + to, 'tel:' + tn)
+                return b
+            t = re.sub(r'<details class="lrow"[^>]*?\bid="(?:[a-z]+-)?r-' + re.escape(i) + r'"[^>]*>.*?</details>', sub, t, flags=re.S)
+        if t != t0: open(f, 'w', encoding='utf-8').write(t); n += 1
+    return n
+
 def build(c):
     M = json.load(open(mpath(c), encoding='utf-8'))
     L = []
@@ -281,6 +301,7 @@ def build(c):
     out['place'] = place_data(c, M)
     out['static_cards'] = patch_static(c, M)
     out['search_added'] = search_add(c, M)
+    out['conn_fixed'] = conn_fix(c, M)
     print(json.dumps(out))
 
 if __name__ == '__main__':
