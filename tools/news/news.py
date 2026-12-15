@@ -474,6 +474,9 @@ def build(c, want=None):
     for f in sorted(glob.glob(f'staging/news/{c}/*.json')):
         ed = json.load(open(f, encoding='utf-8')); hard, p, keep = check(ed)
         if ed.get('county') == c and not hard and ed.get('status') == 'ready': eds.append((ed['news_date'], ed, keep, p))
+    if not eds: print(json.dumps({'county': c, 'published': None, 'reason': 'no ready edition staged'})); return False
+    nd, ned, nkeep, np_ = max(eds, key=lambda x: x[0])
+    full_archive = sorted({x[0] for x in eds}, reverse=True)
     if want: eds = [x for x in eds if x[0] <= want]
     if not eds: print(json.dumps({'county': c, 'published': None, 'reason': 'no ready edition staged'})); return False
     os.makedirs(f'sites/{c}/news', exist_ok=True)
@@ -481,13 +484,13 @@ def build(c, want=None):
     for d, ed, keep, p in eds:
         pg = render(c, ed, keep, [a for a in archive if a != d])
         open(f'sites/{c}/news/{d}.html', 'w', encoding='utf-8').write(pg)
-    d, ed, keep, p = eds[-1]
-    open(f'sites/{c}/news/index.html', 'w', encoding='utf-8').write(render(c, ed, keep, archive[1:]))
+    d = nd
+    open(f'sites/{c}/news/index.html', 'w', encoding='utf-8').write(render(c, ned, nkeep, [a for a in full_archive if a != nd]))
     ip = f'sites/{c}/index.html'; s = open(ip, encoding='utf-8').read()
     if 'id="news-door"' not in s:
         k = s.find('id="people-doors"'); k = s.find('</nav>', k) + len('</nav>') if k >= 0 else s.find('<section')
         s = s[:k] + '\n' + LINK + '\n' + s[k:]; open(ip, 'w', encoding='utf-8').write(s)
-    print(json.dumps({'county': c, 'published': d, 'items': len(keep), 'left_out': p}))
+    print(json.dumps({'county': c, 'published': d, 'items': len(nkeep), 'left_out': np_}))
     return True
 if __name__ == '__main__':
     if sys.argv[1] == 'check':
