@@ -38399,11 +38399,13 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"emergency-shelter--crisis-respite",
 "mental-health--counseling"
 ],
 "date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"placed_by": "Sally safety-shelf check Dec 14 (approved), placed Dec 15, 2026",
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": []
 },
 {
 "id": "JE-10072",
@@ -49651,11 +49653,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"safety-and-crisis-help--poison-control"
 ],
 "date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"placed_by": "Sally safety-shelf check Dec 14 (approved), placed Dec 15, 2026",
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"seniors--senior-benefits"
+]
 },
 {
 "id": "JE-10365",
@@ -170146,7 +170151,7 @@
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "22 Sisson St, Alexandria Bay, NY 13607-1304",
-"phone": "+103154829956",
+"phone": "(315) 482-9956",
 "source": "",
 "description": "Park and picnic area in Alexandria Bay",
 "hours": "",
@@ -170169,7 +170174,7 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "Dec 15, 2026",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -170180,7 +170185,8 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1991-12-06 (DOS ID 1594655; listed as “RIVER WATCH YACHT BASIN, INC.”)."
 ]
-}
+},
+"refresh_card": true
 },
 {
 "id": "JE-4111",
@@ -365273,10 +365279,11 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"emergency-shelter--crisis-respite",
 "safety-and-crisis-help--mobile-crisis"
 ],
 "date_checked": "2026-12-14",
-"placed_by": "",
+"placed_by": "Sally safety-shelf check Dec 14 (approved), placed Dec 15, 2026",
 "overview": "The Therapeutic Crisis Residence Program is a voluntary, short-term residential respite program for youth experiencing mental health crises. It provides a structured setting for stabilization and skill building, with the goal of supporting a safe return home.",
 "services": [
 "24/7 supervision in a therapeutic residential setting",
@@ -365288,7 +365295,8 @@
 ],
 "checked_url": "https://www.chjc.org/programs-services/youth-family-support-services/therapeutic-crisis-respite-center/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": []
 },
 {
 "id": "JE-9462",
@@ -367251,7 +367259,7 @@
 "county": "Jefferson",
 "town": null,
 "address": "",
-"phone": "888-9 PREVENT",
+"phone": "",
 "source": "",
 "description": "AMERICAN ASSOCIATION OF SUICIDOLOGY: specialized information and referral service",
 "hours": "Office: M-F 9:00AM-5:00PM.",
@@ -367274,8 +367282,10 @@
 "shelves": [
 "peer-advocates-care-managers-and-navigators--general-information-and-referral"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "Dec 15, 2026",
+"placed_by": "",
+"phone_was": "888-9 PREVENT",
+"refresh_card": true
 },
 {
 "id": "JE-9520",
@@ -368138,7 +368148,7 @@
 "county": "Jefferson",
 "town": null,
 "address": "",
-"phone": "(000) 000-0000",
+"phone": "",
 "source": "https://www.psychologytoday.com/us/therapists?tr=Hdr_Brand",
 "description": "PSYCHOLOGY TODAY: therapy referrals service",
 "hours": "24 hours.",
@@ -368161,8 +368171,10 @@
 "shelves": [
 "mental-health--counseling"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "Dec 15, 2026",
+"placed_by": "",
+"phone_was": "(000) 000-0000",
+"refresh_card": true
 },
 {
 "id": "JE-9552",

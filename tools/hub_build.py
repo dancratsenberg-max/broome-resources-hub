@@ -84,6 +84,21 @@ def place_cards(c, M):
     """Cross-placed cards live in one marked box inside the shelf's main list (section.brh5-content).
     Rebuilds replace the box, so running twice never moves or duplicates cards."""
     root = f'sites/{c}'; want = {}
+    # moves: a record with moved_from leaves those shelf pages (its desk-built card is removed there)
+    moved = {}
+    for r in M:
+        if r.get('refresh_card'):  # data fixed after the desk built the card: rebuild the card from the master
+            for f in glob.glob(f'{root}/sub/*.html'): moved.setdefault(os.path.basename(f)[:-5], set()).add(r['id'])
+        for s0 in r.get('moved_from') or []:
+            if s0 not in (r.get('shelves') or []): moved.setdefault(s0, set()).add(r['id'])
+    for s0, ids in moved.items():
+        p = f'{root}/sub/{s0}.html'
+        if not os.path.exists(p): continue
+        t = open(p, encoding='utf-8').read(); t2 = t
+        for i in ids:
+            if not re.search(r'id="(?:[a-z]+-)?r-' + re.escape(i) + '"', t2): continue
+            t2 = re.sub(r'<details class="lrow"[^>]*?\bid="(?:[a-z]+-)?r-' + re.escape(i) + r'"[^>]*>.*?</details>', '', t2, flags=re.S)
+        if t2 != t: open(p, 'w', encoding='utf-8').write(t2)
     # cards already on any shelf page (desk-built, not our placed box)
     onshelf = set()
     for f in glob.glob(f'{root}/sub/*.html'):
@@ -92,7 +107,7 @@ def place_cards(c, M):
         if r.get('pulled'): continue
         sh = r.get('shelves', [])
         # home shelf too, but only for records on no shelf at all (new records, strays) — never a duplicate
-        for s in (sh if r['id'] not in onshelf else sh[1:]):
+        for s in (sh if (r['id'] not in onshelf or 'moved_from' in r or r.get('refresh_card')) else sh[1:]):
             want.setdefault(s, []).append(r)
     stats = {'pages': 0, 'cards': 0, 'empty_filled': 0, 'missing_page': 0, 'no_list_section': 0}
     sub = f'{root}/sub'
@@ -146,6 +161,7 @@ def place_data(c, M):
     for f in os.listdir(d): os.remove(os.path.join(d, f))
     by_town, by_sub = {}, {}
     for r in M:
+        if r.get('pulled'): continue
         by_town.setdefault(r.get('town') or '', []).append(r)
         by_sub.setdefault(home_shelf(r), []).append(r)
     shards = {}

@@ -24,7 +24,8 @@ def page(c, a):
     if con:
         b.append(f'<h2>Who to contact in {N} County</h2><ul class="con">')
         for x in con:
-            ph = f' · <a href="tel:+1{re.sub(r"[^0-9]", "", x["phone"])}">{e(x["phone"])}</a>' if x.get('phone') else ''
+            _m = re.search(r'(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)', x.get('phone') or '')
+            ph = (f' · <a href="tel:+1{_m.group(1)}{_m.group(2)}{_m.group(3)}">{e(x["phone"])}</a>' if _m else f' · {e(x["phone"])}') if x.get('phone') else ''
             nm = f'<a href="{e(x["url"])}" rel="nofollow noopener">{e(x["name"])}</a>' if x.get('url') else e(x['name'])
             b.append(f'<li>{nm}{ph}</li>')
         b.append('</ul>')
