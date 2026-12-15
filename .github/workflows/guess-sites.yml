@@ -1,0 +1,23 @@
+name: Guess sites for no-website listings
+# Free lane: likely domains from the org's own name, kept only when the page carries the listing's phone or address.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guess:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install aiohttp
+      - run: python3 tools/fill/guess_sites.py tools/fill/hunt_guess.json /tmp/guess.json
+      - name: Commit
+        run: |
+          git config user.name "Sarge (guess action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/guess
+          git rm -rq --cached . ; mkdir -p out; cp /tmp/guess.json out/
+          git add out; git commit -qm "guess $(date -u +%F)"
+          git push -f origin work/guess
