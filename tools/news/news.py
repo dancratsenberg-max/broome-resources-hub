@@ -180,6 +180,38 @@ def render(c, ed, keep, archive):
         rows = ''.join(f'<p><b>{e(o["year"])}</b> — {e(o["text"])}</p>' for o in ex['on_this_day'])
         rail.append(f'<div class="box"><h3>On This Day</h3>{rows}</div>')
     lead = '<div class="lead" id="sec-big-stories"><h2>Big Stories</h2>' + ''.join(_item_html(i, first=(n == 0)) for n, i in enumerate(big)) + '</div>' if big else ''
+    boxes = []
+    for s in SECTIONS:
+        its = [i for i in rest if i.get('section') == s]
+        if not its: continue
+        slug = re.sub(r"[^a-z0-9]+", "-", s.lower())
+        inner = ''.join(_item_html(i, compact=(i.get('grade', 'B') == 'C')) for i in its)
+        boxes.append(f'<div class="box" id="sec-{slug}"><h3>{e(s)}</h3>{inner}</div>')
+    leftcol = lead + ''.join(boxes)
+    if thin and rail:
+        B.append('<div class="boxes" style="display:block">' + rail[0] + '</div>')
+        B.append(f'<div class="main"><div>{leftcol}</div><div class="rail">' + ''.join(rail[1:]) + '</div></div>')
+    else:
+        B.append(f'<div class="main"><div>{leftcol}</div><div class="rail">' + ''.join(rail) + '</div></div>')
+    if ex.get('coupon'): present.append('Stretch Your Dollar')
+    B.append('<p class="inside">Inside today: ' + ' · '.join(f'<a href="#sec-{slug}">{s}</a>' for s, slug in [(s, re.sub(r"[^a-z0-9]+", "-", s.lower())) for s in present]) + '</p>')
+    rail = []
+    pic = ex.get('picture')
+    if pic:
+        rail.append(f'<div class="box pic"><h3>The Daily Picture</h3><img src="{e(_asset_uri(c, pic["src"]))}" alt="Black and white newspaper illustration"><p class="cap">{e(pic.get("caption",""))}</p><p><small>{e(pic.get("credit","Illustration"))} — an illustration, not a photograph.</small></p></div>')
+    if ex.get('funny'):
+        f = ex['funny']
+        rail.append(f'<div class="box funny"><h3>The Daily Funny</h3><img src="{e(_asset_uri(c, f["src"]))}" alt="The Daily Funny cartoon"><p><small>By {e(f.get("credit",""))}</small></p></div>')
+    if ex.get('trivia'):
+        t = ex['trivia']
+        rail.append(f'<div class="box trivia"><h3>Daily Trivia</h3><p>{e(t["q"])}</p><p class="a"><b>Answer:</b> {e(t["a"])}</p></div>')
+    if ex.get('ny_scores'):
+        rows = ''.join(f'<p><small><b>{e(s["league"])} · {e(s["day"])}</b></small><br>{e(s["text"])}</p>' for s in ex['ny_scores'])
+        rail.append(f'<div class="box"><h3>New York Scores</h3>{rows}</div>')
+    if ex.get('on_this_day'):
+        rows = ''.join(f'<p><b>{e(o["year"])}</b> — {e(o["text"])}</p>' for o in ex['on_this_day'])
+        rail.append(f'<div class="box"><h3>On This Day</h3>{rows}</div>')
+    lead = '<div class="lead" id="sec-big-stories"><h2>Big Stories</h2>' + ''.join(_item_html(i, first=(n == 0)) for n, i in enumerate(big)) + '</div>' if big else ''
     if thin and rail:
         B.append('<div class="boxes" style="display:block">' + rail[0] + '</div>')
         B.append(f'<div class="main"><div>{lead}</div><div class="rail">' + ''.join(rail[1:]) + '</div></div>')
