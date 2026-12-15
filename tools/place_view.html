@@ -30,6 +30,7 @@ var COUNTY='__COUNTY__';
 function esc(s){return String(s==null?'':s).trim().replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function slug(s){return String(s||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,'')}
 function tel(p){var m=String(p||'').match(/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/);return m?'+1'+m[1]+m[2]+m[3]:''}
+function phones(p){var out=[],seen={};String(p||'').split(/\s*(?:;|\s\/\s|\bor\b)\s*/).forEach(function(seg){var re=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/g,m,any=0;while((m=re.exec(seg))){var t='+1'+m[1]+m[2]+m[3];if(seen[t])continue;seen[t]=1;any=1;var lab=seg.replace(m[0],'').replace(/^[\s,:;\-–—]+|[\s,:;\-–—]+$/g,'');out.push({t:t,num:m[0].trim(),lab:lab})}});return out}
 function url(u){u=String(u||'').trim();if(!u)return '';return /^https?:\/\//.test(u)?u:'https://'+u.replace(/^\/+/,'')}
 function shard(id){var d=String(id).replace(/\D/g,'');return d?String(Math.floor(parseInt(d,10)/100)):'x'}
 var q=new URLSearchParams(location.search).get('id');
@@ -48,7 +49,8 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  else if(r.official&&r.official.facts&&r.official.facts.length){var f0=r.official.facts[0];f0=(typeof f0==='object')?f0.text:f0;lead='<p><b>'+esc(name)+'</b>'+(r.town?' in '+esc(r.town):'')+(r.sub?' · '+esc(r.sub):'')+'. From the official record: '+esc(f0)+' <a href="#official">See the record.</a></p><p class="thin">The Hub doesn\'t have its own description of this place yet. Call before you go.</p>'}
  else lead='<p class="thin"><b>'+esc(name)+'</b>'+(r.town?' in '+esc(r.town):'')+(r.sub?' · listed under '+esc(r.sub):'')+'. This is a brief page: the Hub doesn\'t have a description of this place yet. Call before you go.</p>';
  var box='<aside class="wk-box" aria-label="Quick facts"><h2>'+esc(name)+'</h2><p class="band">Contact</p><dl>';
- if(r.phone) box+='<dt>Phone</dt><dd>'+(t?'<a href="tel:'+t+'">'+esc(r.phone)+'</a>':esc(r.phone))+'</dd>';
+ var PH=phones(r.phone);
+ if(r.phone) box+='<dt>Phone</dt><dd>'+(PH.length>1?PH.map(function(x){return '<a href="tel:'+x.t+'">'+esc(x.num)+'</a>'+(x.lab?' <small>'+esc(x.lab)+'</small>':'')}).join('<br>'):(t?'<a href="tel:'+t+'">'+esc(r.phone)+'</a>':esc(r.phone)))+'</dd>';
  if(r.address) box+='<dt>Address</dt><dd>'+esc(r.address)+'</dd>';
  if(web) box+='<dt>Website</dt><dd><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))+'</a></dd>';
  else if(r.website_status) box+='<dt>Website</dt><dd>'+esc(r.website_status.charAt(0).toUpperCase()+r.website_status.slice(1))+'</dd>';
@@ -57,7 +59,8 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  box+='<p class="band">Who it serves</p><dl><dd>'+(esc(who)||'Not listed.')+'</dd></dl>';
  box+='<p class="band">Last checked</p><dl><dd>'+(esc(r.date_checked)||'Not recorded yet')+'</dd></dl></aside>';
  var how='';
- if(t) how+='<p><a class="call" href="tel:'+t+'">Call '+esc(r.phone)+'</a></p>';
+ if(PH.length>1) how+='<p>'+PH.map(function(x){return '<a class="call" href="tel:'+x.t+'">Call '+esc(x.num)+(x.lab?' ('+esc(x.lab)+')':'')+'</a>'}).join(' ')+'</p>';
+ else if(t) how+='<p><a class="call" href="tel:'+t+'">Call '+esc(r.phone)+'</a></p>';
  if(r.apply) how+='<p>'+esc(r.apply)+'</p>';
  if(r.cost) how+='<p>Cost: '+esc(r.cost)+'</p>';
  if(web) how+='<p>Website: <a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web)+'</a></p>';
