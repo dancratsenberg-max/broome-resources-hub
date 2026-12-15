@@ -152,7 +152,7 @@
       var sum = card.querySelector('summary');
       if (st && st.text && sum) { var chip = document.createElement('span'); chip.className = 'cp-chip ' + st.state; chip.textContent = st.text; sum.appendChild(chip); }
       // what to bring
-      if (bring && d.body && !/\bbring\b/i.test(d.text)) {
+      if (bring && d.body && !/\bbring\b/i.test(d.text) && !/\bno (documentation|documents|paperwork|application|prescription|referral|id required|proof)|without (an? )?(application|paperwork|documentation|referral)|nothing to bring/i.test(d.text)) {
         var pb = document.createElement('p'); pb.className = 'cp-bring';
         pb.innerHTML = '<b>Often asked to bring:</b> ' + bring + ' <small>Not confirmed for this place. Call to check.</small>';
         var save = d.body.querySelector('button'); var host = save && save.closest('p') ? save.closest('p') : null;
