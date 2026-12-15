@@ -193,7 +193,7 @@ def patch_static(c, M):
     n = 0
     for f in glob.glob(f'sites/{c}/**/*.html', recursive=True):
         h = open(f, encoding='utf-8').read()
-        if 'id="r-' not in h: continue
+        if 'r-' not in h or 'class="lrow"' not in h: continue
         daycare = 'daycare' in f or 'child-care' in f
         def sub(m):
             nonlocal n
@@ -211,7 +211,7 @@ def patch_static(c, M):
                     if st in b and ('day' in b.lower() or 'child' in b.lower() or daycare): b = b.replace(st, '')
             if b != m.group(0): n += 1
             return b
-        h2 = re.sub(r'<details class="lrow"[^>]*?\bid="r-([^"]+)".*?</details>', sub, h, flags=re.S)
+        h2 = re.sub(r'<details class="lrow"[^>]*?\bid="(?:[a-z]+-)?r-([^"]+)".*?</details>', sub, h, flags=re.S)
         if h2 != h: open(f, 'w', encoding='utf-8').write(h2)
     return n
 
