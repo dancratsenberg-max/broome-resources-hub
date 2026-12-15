@@ -159,11 +159,23 @@ def place_data(c, M):
     root = f'sites/{c}/place'; d = f'{root}/d'
     os.makedirs(d, exist_ok=True)
     for f in os.listdir(d): os.remove(os.path.join(d, f))
-    by_town, by_sub = {}, {}
+    by_town, by_sub, by_org, by_tl = {}, {}, {}, {}
+    GENERIC = re.compile(r'(^|\.)(facebook|instagram|google|goo|yelp|wix|wixsite|business\.site|squarespace|weebly|godaddysites|linktr|square\.site|webs|blogspot|wordpress|yahoo|mapquest|tripadvisor|nextdoor|linkedin|twitter|x|youtube|tiktok|icarol|findhelp|211|healthcare\.ascension|hilton|marriott|ihg|choicehotels|wyndhamhotels|walmart|cvs|walgreens|riteaid|dollargeneral|familydollar|dunkindonuts|mcdonalds|subway|pizzahut|dominos|kwikfill|mirabito|stewartsshops|fastrac|sunoco|citgo|mobil|shell|edwardjones|allstate|statefarm|nationwide|farmers|c21|century21|realtyusa|howardhanna|coldwellbanker|kw|remax|exitrealty)\.(com|org|net|info|co|io|us)$', re.I)
+    def org_key(r):
+        if r.get('website_parent'): return 'p:' + str(r['website_parent'])
+        u = (r.get('website') or '').strip().lower()
+        m = re.match(r'(?:https?://)?(?:www\.)?([^/\s?#]+)', u)
+        if not m or '.' not in m.group(1): return None
+        h = m.group(1)
+        if GENERIC.search(h) or h.endswith('.gov') and h.count('.') <= 1: return None
+        return 'h:' + h
     for r in M:
         if r.get('pulled'): continue
         by_town.setdefault(r.get('town') or '', []).append(r)
         by_sub.setdefault(home_shelf(r), []).append(r)
+        k = org_key(r)
+        if k: by_org.setdefault(k, []).append(r)
+        r['_hs'] = home_shelf(r); by_tl.setdefault((r.get('town') or '', r.get('lane')), []).append(r)
     shards = {}
     keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
             'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url']
@@ -174,11 +186,20 @@ def place_data(c, M):
         if r0.get('official'): x['official'] = r0['official']
         if r0.get('website_status'): x['website_status'] = r0['website_status']
         if r0.get('verification'): x['verification'] = r0['verification']
-        near = [y for y in by_town.get(r.get('town') or '', []) if y['id'] != r['id']][:8] if r.get('town') else []
+        near = []
+        if r.get('town'):
+            hs = home_shelf(r0); tl = by_tl.get((r.get('town'), r0.get('lane')), [])
+            for pool in ([y for y in tl[:400] if y['_hs'] == hs], tl, by_town.get(r.get('town'), [])):
+                for y in pool:
+                    if len(near) >= 8: break
+                    if y['id'] != r['id'] and y not in near: near.append(y)
+        k = org_key(r0); grp = [y for y in by_org.get(k, []) if y['id'] != r['id']] if k else []
+        if 2 <= len(grp) + 1 <= 80: x['org'] = [[y['id'], y.get('name')] for y in grp[:60]]; x['org_n'] = len(grp)
         like = [y for y in by_sub.get(home_shelf(r), []) if y['id'] != r['id']][:8]
         x['near'] = [[y['id'], y.get('name')] for y in near]
         x['like'] = [[y['id'], y.get('name')] for y in like]
         shards.setdefault(shard(r['id']), {})[r['id']] = x
+    for r in M: r.pop('_hs', None)
     for k, v in shards.items():
         json.dump(v, open(f'{d}/{k}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     tpl = open('tools/place_view.html', encoding='utf-8').read().replace('__COUNTY__', NAMES[c])

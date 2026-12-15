@@ -77,7 +77,8 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  var body=secs.map(function(s){return '<details id="'+s[0]+'" open><summary>'+s[1]+'</summary>'+s[2]+'</details>'}).join('');
  function nl(a){return a.map(function(x){return '<li><a href="/place/'+esc(x[0])+'">'+esc(x[1]||x[0])+'</a></li>'}).join('')}
  var navs='';
- if(r.near&&r.near.length) navs+='<details class="nav"><summary>Nearby in '+esc(r.town)+'</summary><ul>'+nl(r.near)+'</ul></details>';
+ if(r.org&&r.org.length) navs+='<details class="nav"><summary>Same organization or network ('+(r.org_n||r.org.length)+' more '+(((r.org_n||r.org.length)===1)?'listing':'listings')+')</summary><ul>'+nl(r.org)+'</ul>'+((r.org_n||0)>r.org.length?'<p class="thin">Showing the first '+r.org.length+'.</p>':'')+'</details>';
+ if(r.near&&r.near.length) navs+='<details class="nav"><summary>Other places in '+esc(r.town)+' (same kind first)</summary><ul>'+nl(r.near)+'</ul></details>';
  if(r.like&&r.like.length) navs+='<details class="nav"><summary>More like this</summary><ul>'+nl(r.like)+'</ul></details>';
  var tags='';
  if(r.lane) tags+='<a href="/topics/'+slug(r.lane)+'.html">'+esc(r.lane)+'</a>';
