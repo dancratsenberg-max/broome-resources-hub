@@ -17,9 +17,17 @@ Place pages: Cloudflare's free plan allows 20,000 files per site, so a page per 
 (23,000+ in Broome alone) won't fit. Instead one renderer page (/place-view.html) draws any
 listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> to it.
 """
-import csv, html, json, os, re, sys
+import glob, html, csv, html, json, os, re, sys
 
-FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note']
+FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
+                'official', 'website_status', 'website_check', 'website_was', 'website_parent', 'hide_street']
+
+def public(r):
+    """What the public sees: no dead website links, no street for home day-cares."""
+    x = dict(r)
+    if x.get('website_status'): x.pop('website', None)
+    if x.get('hide_street'): x['address'] = ', '.join(v for v in [x.get('town'), 'NY'] if v)
+    return x
 NAMES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 
 def slug(s): return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', str(s).lower().replace('&', 'and'))).strip('-')
@@ -58,6 +66,7 @@ CARD = ('<details class="lrow" id="r-{id}" data-town="{town}" data-schedule="[]"
         '<p><button type="button" onclick="saveToMyList(\'{id}\')">☆ Save to My List</button></p></div></details>')
 
 def card(r):
+    r = public(r)
     t = tel(r.get('phone'))
     body = ''
     if r.get('what') or r.get('description'): body += f'<p>{e(r.get("what") or r.get("description"))}</p>'
@@ -135,8 +144,11 @@ def place_data(c, M):
     shards = {}
     keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
             'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url']
-    for r in M:
+    for r0 in M:
+        r = public(r0)
         x = {k: r.get(k) for k in keep if r.get(k)}
+        if r0.get('official'): x['official'] = r0['official']
+        if r0.get('website_status'): x['website_status'] = r0['website_status']
         near = [y for y in by_town.get(r.get('town') or '', []) if y['id'] != r['id']][:8] if r.get('town') else []
         like = [y for y in by_sub.get(home_shelf(r), []) if y['id'] != r['id']][:8]
         x['near'] = [[y['id'], y.get('name')] for y in near]
@@ -157,17 +169,50 @@ def place_data(c, M):
         open(rp, 'w', encoding='utf-8').write(s)
     return {'records': len(M), 'shards': len(shards)}
 
+def patch_static(c, M):
+    """Bring the desk-built shelf cards in line with the master: swap moved websites, drop dead website links
+    (in any card that shows them), take home day-care streets off day-care cards."""
+    swap = {}
+    for r in M:
+        old = r.get('website_was') or r.get('website_parent')
+        if old and r.get('website') and old != r['website'] and not r.get('website_status'): swap[r['id']] = (old, r['website'])
+    dead = {r['website'] for r in M if r.get('website_status') and r.get('website')}
+    streets = {r['address'].split(',')[0].strip() for r in M if r.get('hide_street') and (r.get('address') or '')[:1].isdigit()}
+    n = 0
+    for f in glob.glob(f'sites/{c}/**/*.html', recursive=True):
+        h = open(f, encoding='utf-8').read()
+        if 'id="r-' not in h: continue
+        daycare = 'daycare' in f or 'child-care' in f
+        def sub(m):
+            nonlocal n
+            b = m.group(0)
+            if m.group(1) in swap:
+                old, new = swap[m.group(1)]; b = b.replace(f'href="{old}"', f'href="{new}"')
+            for w in dead:
+                if f'href="{w}"' in b:
+                    b = re.sub(r'<p>\s*<a[^>]*href="' + re.escape(w) + r'"[^>]*>.*?</a>\s*</p>', '', b, flags=re.S)
+                    b = re.sub(r'<a[^>]*href="' + re.escape(w) + r'"[^>]*>.*?</a>', '', b, flags=re.S)
+            if daycare or any(st in b for st in streets):
+                for st in streets:
+                    if st in b and ('day' in b.lower() or 'child' in b.lower() or daycare): b = b.replace(st, '')
+            if b != m.group(0): n += 1
+            return b
+        h2 = re.sub(r'<details class="lrow" id="r-([^"]+)".*?</details>', sub, h, flags=re.S)
+        if h2 != h: open(f, 'w', encoding='utf-8').write(h2)
+    return n
+
 def build(c):
     M = json.load(open(mpath(c), encoding='utf-8'))
     L = []
     for r in M:
-        x = {k: v for k, v in r.items() if k not in FIELDS_EXTRA}
+        x = {k: v for k, v in public(r).items() if k not in FIELDS_EXTRA}
         L.append(x)
     json.dump(L, open(f'sites/{c}/data/{c}/listings.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     out = {'county': c, 'listings': len(L)}
     out['shelf_cards'] = place_cards(c, M)
     out['full_page_links'] = full_page_links(c)
     out['place'] = place_data(c, M)
+    out['static_cards'] = patch_static(c, M)
     print(json.dumps(out))
 
 if __name__ == '__main__':
