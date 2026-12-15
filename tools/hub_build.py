@@ -20,7 +20,7 @@ listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> 
 import glob, html, csv, html, json, os, re, sys
 
 FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
-                'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'website_was', 'website_parent', 'hide_street']
+                'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street']
 
 def public(r):
     """What the public sees: no dead website links, no street for home day-cares."""
@@ -89,6 +89,7 @@ def place_cards(c, M):
     for f in glob.glob(f'{root}/sub/*.html'):
         onshelf |= set(re.findall(r'id="r-([^"]+)"', BOX_RE.sub('', PLACED_RE.sub('', open(f, encoding='utf-8').read()))))
     for r in M:
+        if r.get('pulled'): continue
         sh = r.get('shelves', [])
         # home shelf too, but only for records on no shelf at all (new records, strays) — never a duplicate
         for s in (sh if r['id'] not in onshelf else sh[1:]):
@@ -151,6 +152,7 @@ def place_data(c, M):
     keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
             'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url']
     for r0 in M:
+        if r0.get('pulled'): continue
         r = public(r0)
         x = {k: r.get(k) for k in keep if r.get(k)}
         if r0.get('official'): x['official'] = r0['official']
@@ -187,6 +189,7 @@ def patch_static(c, M):
     nurl = lambda u: re.sub(r'^https?://(www\.)?', '', (u or '').strip().split(' ')[0]).rstrip('/').lower()
     deadn = {nurl(w) for w in dead}
     streets = {r['address'].split(',')[0].strip() for r in M if r.get('hide_street') and (r.get('address') or '')[:1].isdigit()}
+    pulled = {r['id'] for r in M if r.get('pulled')}
     n = 0
     for f in glob.glob(f'sites/{c}/**/*.html', recursive=True):
         h = open(f, encoding='utf-8').read()
@@ -195,6 +198,8 @@ def patch_static(c, M):
         def sub(m):
             nonlocal n
             b = m.group(0)
+            if m.group(1) in pulled:
+                n += 1; return ''
             if m.group(1) in swap:
                 old, new = swap[m.group(1)]; b = b.replace(f'href="{old}"', f'href="{new}"')
             for h in set(re.findall(r'href="(https?://[^"]+)"', b)):
@@ -213,10 +218,17 @@ def patch_static(c, M):
 def search_add(c, M):
     """Listings added to the masters after the search index was built get their own search entries (idempotent)."""
     p = f'sites/{c}/phase20-search-index.json'
-    X = [x for x in json.load(open(p, encoding='utf-8')) if not x.get('_added')]
+    pulled = {r['id'] for r in M if r.get('pulled')}
+    X = [x for x in json.load(open(p, encoding='utf-8')) if not x.get('_added') and x.get('id') not in pulled]
+    for extra in (f'sites/{c}/data/search-contacts.json', f'sites/{c}/data/card-links.json'):
+        if os.path.exists(extra):
+            D = json.load(open(extra, encoding='utf-8'))
+            if isinstance(D, dict): D2 = {k: v for k, v in D.items() if k not in pulled}
+            else: D2 = [d for d in D if not (isinstance(d, dict) and d.get('id') in pulled)]
+            if D2 != D: json.dump(D2, open(extra, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     have = {x['id'] for x in X}; n = 0
     for r0 in M:
-        if not r0.get('added') or r0['id'] in have: continue
+        if not r0.get('added') or r0['id'] in have or r0.get('pulled'): continue
         r = public(r0); sh = (r.get('shelves') or [''])[0]
         X.append({'id': r['id'], 'title': r.get('name') or r['id'], 'shelf': f"{r.get('lane','')} / {r.get('sub','')}", 'href': f'sub/{sh}.html#r-{r["id"]}', 'img': '',
                   'text': ' '.join(v for v in [r.get('what'), r.get('address'), r.get('town')] if v), 'canSave': True, '_added': 1}); n += 1
@@ -227,6 +239,7 @@ def build(c):
     M = json.load(open(mpath(c), encoding='utf-8'))
     L = []
     for r in M:
+        if r.get('pulled'): continue
         x = {k: v for k, v in public(r).items() if k not in FIELDS_EXTRA}
         L.append(x)
     json.dump(L, open(f'sites/{c}/data/{c}/listings.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
