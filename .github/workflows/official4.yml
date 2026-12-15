@@ -20,6 +20,6 @@ jobs:
         run: |
           git config user.name "Sarge (find action)"; git config user.email "sarge@resourcehubs.org"
           git checkout --orphan work/off4-nyopen2
-          git rm -rq --cached . ; mkdir -p out; cp /tmp/off/*.json out/
+          git rm -rq --cached . ; mkdir -p out; cp /tmp/off/*.json out/; gzip -f out/ny_*.json; find out -size +95M -print -delete
           git add out; git commit -qm "off4 nyopen2 $(date -u +%F)"
           git push -f origin work/off4-nyopen2
