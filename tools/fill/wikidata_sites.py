@@ -11,7 +11,7 @@ out = []
 for name, qid in [('Broome', None)]:
     pass
 # resolve county ids by label first (do not trust hard-coded ids)
-LQ = '''SELECT ?c ?cLabel WHERE { ?c wdt:P31 wd:Q47168; wdt:P131 wd:Q1384 . ?c rdfs:label ?l . FILTER(LANG(?l)="en" && STR(?l) IN ("Broome County","Tioga County","Jefferson County")) SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }'''
+LQ = '''SELECT ?c ?cLabel WHERE { VALUES ?l { "Broome County"@en "Tioga County"@en "Jefferson County"@en } ?c rdfs:label ?l ; wdt:P131 wd:Q1384 . SERVICE wikibase:label { bd:serviceParam wikibase:language "en". } }'''
 def run(q):
     u = 'https://query.wikidata.org/sparql?' + urllib.parse.urlencode({'query': q, 'format': 'json'})
     return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA, 'Accept': 'application/sparql-results+json'}), timeout=300).read())['results']['bindings']
