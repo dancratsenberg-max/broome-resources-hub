@@ -22,7 +22,8 @@ async def q(s, params):
         except Exception: pass
         await asyncio.sleep(1.5)
     return []
-def best(j, res):
+ORG = re.compile(r'\b(center|clinic|associates|group|services|health|care|medical|dental|family|practice|hospital|pharmacy|therapy|counseling|wellness|rehab|institute|office|llp|partners|cvs|rite|walgreens)\b', re.I)
+def best(j, res, strict=False):
     out = None
     for x in res:
         b = x.get('basic', {}); nm = b.get('organization_name') or f"{b.get('first_name','')} {b.get('last_name','')}"
@@ -31,7 +32,9 @@ def best(j, res):
         loc = next((a for a in x.get('addresses', []) if a.get('address_purpose') == 'LOCATION'), {})
         ph = re.sub(r'\D', '', loc.get('telephone_number', ''))[-10:]
         same = (j['phone'] and ph == j['phone']) or (j['zip'] and loc.get('postal_code', '')[:5] == j['zip']) or (j['town'] and loc.get('city', '').lower() == j['town'].lower())
-        if sc >= 0.72 and same and (not out or sc > out['score']):
+        if strict:
+            same = (j['phone'] and ph == j['phone']) or (j['zip'] and loc.get('postal_code', '')[:5] == j['zip'])
+        if sc >= (0.85 if strict else 0.72) and same and (not out or sc > out['score']):
             tx = [t.get('desc') for t in x.get('taxonomies', []) if t.get('desc')]
             prim = next((t.get('desc') for t in x.get('taxonomies', []) if t.get('primary')), tx[0] if tx else '')
             out = {'npi': x.get('number'), 'kind': x.get('enumeration_type'), 'name': nm, 'score': round(sc, 2), 'primary': prim, 'taxonomies': tx[:4],
@@ -45,6 +48,14 @@ async def main():
         async def one(j):
             async with sem:
                 p = person(j['name']); res = []
+                if not p and j.get('loose'):
+                    t = [w for w in nn(j['name'].split('(')[0]) if len(w) > 1]
+                    if 2 <= len(t) <= 3 and not ORG.search(j['name']):
+                        res = await q(s, {'first_name': t[0], 'last_name': t[-1], 'enumeration_type': 'NPI-1'})
+                        if not res: res = await q(s, {'first_name': t[-1], 'last_name': t[0], 'enumeration_type': 'NPI-1'})
+                        b = best(j, res, strict=True)
+                        if b: out[j['id']] = b
+                        if b or res: return
                 if p: res = await q(s, {'first_name': p[0], 'last_name': p[1], 'enumeration_type': 'NPI-1'})
                 else:
                     base = re.split(r'\s[-–—|:(]\s?', j['name'])[0][:60]
