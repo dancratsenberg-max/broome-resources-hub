@@ -1,1 +1,164 @@
-ewogImxhYmVsIjogIlllc3RlcmRheSdzIE5ld3MiLAogImNvdW50eSI6ICJicm9vbWUiLAogIm5ld3NfZGF0ZSI6ICIyMDI2LTEyLTE0IiwKICJwdWJsaXNoX2RhdGUiOiAiMjAyNi0xMi0xNSIsCiAiZWRpdGlvbl9ieSI6ICJSdW50IiwKICJzdGF0dXMiOiAicmVhZHkiLAogIml0ZW1zIjogWwogIHsKICAgImhlYWRsaW5lIjogIkluY2FyY2VyYXRlZCBJbmRpdmlkdWFsIENoYXJnZWQgd2l0aCBGZWRlcmFsIENoaWxkIFNleCBDcmltZXMgRm91bmQgVW5yZXNwb25zaXZlIGF0IHRoZSBCcm9vbWUgQ291bnR5IENvcnJlY3Rpb25hbCBGYWNpbGl0eSIsCiAgICJzdW1tYXJ5IjogIkEgMzIteWVhci1vbGQgR3JvdG9uIG1hbiBoZWxkIGFzIGEgZmVkZXJhbCBkZXRhaW5lZSB3YXMgZm91bmQgdW5yZXNwb25zaXZlIGluIGhpcyBob3VzaW5nIHVuaXQgU3VuZGF5IG1vcm5pbmcgYW5kIHByb25vdW5jZWQgZGVhZCBhdCB0aGUgamFpbC4gVGhlIFNoZXJpZmYncyBPZmZpY2UgaXMgaW52ZXN0aWdhdGluZywgYW5kIHN0YXRlIGFuZCBmZWRlcmFsIHJldmlld2VycyBhcmUgYWxzbyBleGFtaW5pbmcgdGhlIGRlYXRoLiIsCiAgICJzb3VyY2UiOiAiQnJvb21lIENvdW50eSBTaGVyaWZmJ3MgT2ZmaWNlIiwKICAgInVybCI6ICJodHRwczovL2Jyb29tZWNvdW50eW55Lmdvdi9pbmNhcmNlcmF0ZWQtaW5kaXZpZHVhbC1mb3VuZC11bnJlc3BvbnNpdmUtYXQtdGhlLWJyb29tZS1jb3VudHktY29ycmVjdGlvbmFsLWZhY2lsaXR5LyIsCiAgICJwdWJsaXNoZWQiOiAiMjAyNi0xMi0xNCAxNDowMCIsCiAgICJzZWN0aW9uIjogIlNhZmV0eSIsCiAgICJ0b3duIjogIkRpY2tpbnNvbiIsCiAgICJncmFkZSI6ICJBIgogIH0sCiAgewogICAiaGVhZGxpbmUiOiAiVGVlbmFnZXJzIGluZGljdGVkIG9uIG11cmRlciBjaGFyZ2VzIGFmdGVyIGRlYXRoIG9mIGhvbWVsZXNzIG1hbiIsCiAgICJzdW1tYXJ5IjogIlRoZSBCcm9vbWUgQ291bnR5IERBIHNheXMgZml2ZSB0ZWVuYWdlcnMsIGFnZXMgMTMgdG8gMTUsIGhhdmUgYmVlbiBpbmRpY3RlZCBvbiBzZWNvbmQtZGVncmVlIG11cmRlciBjaGFyZ2VzIGluIHRoZSBBcHJpbCBhdHRhY2sgb24gUGV0ZXIgQmVubmVkdW0sIHdobyBkaWVkIG9mIGhpcyBpbmp1cmllcyBpbiBNYXkuIFRoZSBmaXZlIHdpbGwgYmUgdHJpZWQgYXMgYWR1bHRzLiIsCiAgICJzb3VyY2UiOiAiV0JORyAxMiBOZXdzIiwKICAgInVybCI6ICJodHRwczovL3d3dy53dmx0LnR2LzIwMjYvMTIvMTQvdGVlbmFnZXJzLWluZGljdGVkLW11cmRlci1jaGFyZ2VzLWFmdGVyLWRlYXRoLWhvbWVsZXNzLW1hbi8iLAogICAicHVibGlzaGVkIjogIjIwMjYtMTItMTQgMTU6MTciLAogICAic2VjdGlvbiI6ICJTYWZldHkiLAogICAidG93biI6ICJCaW5naGFtdG9uIiwKICAgImdyYWRlIjogIkEiCiAgfSwKICB7CiAgICJoZWFkbGluZSI6ICJOWSB0cm9vcGVyLCBkZXB1dHkgc2hvb3QgYXJtZWQgbWFuIGR1cmluZyBidXJnbGFyeSBpbnZlc3RpZ2F0aW9uIiwKICAgInN1bW1hcnkiOiAiU3RhdGUgUG9saWNlIHNheSBhIHRyb29wZXIgYW5kIGEgQnJvb21lIENvdW50eSBkZXB1dHkgc2hvdCBhbmQgd291bmRlZCBhIG1hbiB3aG8gYnJhbmRpc2hlZCBhIGZpcmVhcm0gZHVyaW5nIGFuIGF0dGVtcHRlZC1idXJnbGFyeSBjYWxsIG9uIEZsaW50IFJvYWQgaW4gTWFpbmUgZWFybHkgU3VuZGF5LiBIZSB3YXMgdGFrZW4gdG8gVUhTIFdpbHNvbiBNZWRpY2FsIENlbnRlcjsgU3RhdGUgUG9saWNlIGFyZSBpbnZlc3RpZ2F0aW5nLiIsCiAgICJzb3VyY2UiOiAiRGVtb2NyYXQgYW5kIENocm9uaWNsZSIsCiAgICJ1cmwiOiAiaHR0cHM6Ly93d3cuZGVtb2NyYXRhbmRjaHJvbmljbGUuY29tL3N0b3J5L25ld3MvMjAyNi8xMi8xNC9ueS1zdGF0ZS1wb2xpY2UtZGVwdXR5LXNob290LWFybWVkLW1hbi1icm9vbWUtY291bnR5LzkzMjI3MDk4MDA3LyIsCiAgICJwdWJsaXNoZWQiOiAiMjAyNi0xMi0xNCAwOTowMCIsCiAgICJzZWN0aW9uIjogIlNhZmV0eSIsCiAgICJ0b3duIjogIk1haW5lIiwKICAgImdyYWRlIjogIkIiCiAgfSwKICB7CiAgICJoZWFkbGluZSI6ICJCcm9vbWUgQ291bnR5IE1vYmlsZSBETVYgVW5pdCBDbG9zZWQgTW9uZGF5IER1ZSB0byBJbnRlcm5ldCBPdXRhZ2UiLAogICAic3VtbWFyeSI6ICJBbiBpbnRlcm5ldCBvdXRhZ2UgYXQgdGhlIE5vcnRoZXJuIEJyb29tZSBTZW5pb3IgQ2VudGVyIGNsb3NlZCB0aGUgY291bnR5J3MgbW9iaWxlIERNViB1bml0IGluIFdoaXRuZXkgUG9pbnQgb24gTW9uZGF5LiBDdXN0b21lcnMgd2VyZSBkaXJlY3RlZCB0byB0aGUgQmluZ2hhbXRvbiBETVYgb2ZmaWNlLCBhbmQgdGhlIGNvdW50eSBzYWlkIHRoZSB1bml0IGNvdWxkIHJlb3BlbiBUdWVzZGF5IGluIEhhcnB1cnN2aWxsZS4iLAogICAic291cmNlIjogIldCTkcgMTIgTmV3cyIsCiAgICJ1cmwiOiAiaHR0cHM6Ly91cHN0YXRlbnlicmllZi5jb20vc3RvcnkvYnJvb21lLWNvdW50eS1tb2JpbGUtZG12LXVuaXQtY2xvc2VkLW1vbmRheS1kdWUtdG8taW50ZXJuZXQtb3V0YWdlLTk4YzQzM2QiLAogICAicHVibGlzaGVkIjogIjIwMjYtMTItMTQgMDg6MzAiLAogICAic2VjdGlvbiI6ICJHb3Zlcm5tZW50IiwKICAgInRvd24iOiAiV2hpdG5leSBQb2ludCIsCiAgICJncmFkZSI6ICJCIgogIH0sCiAgewogICAiaGVhZGxpbmUiOiAiQmluZ2hhbXRvbiBVbml2ZXJzaXR5IHJlc2VhcmNoZXJzIGV4cGxvcmUgYnJlYXRoIHRlc3QgZm9yIGx1bmcgY2FuY2VyIiwKICAgInN1bW1hcnkiOiAiQmluZ2hhbXRvbiBVbml2ZXJzaXR5IHJlc2VhcmNoZXJzIGFyZSBzdHVkeWluZyBwYXJ0aWNsZXMgY29sbGVjdGVkIGZyb20gYSBwZXJzb24ncyBicmVhdGggdGhhdCBjb3VsZCBvbmUgZGF5IGhlbHAgZmxhZyBsdW5nIGNhbmNlciBlYXJseS4gVGhlIHdvcmssIGxlZCBieSBhc3NvY2lhdGUgcHJvZmVzc29yIFl1YW4gV2FuLCBpcyByZXNlYXJjaCBvbmx5IOKAlCBubyBjbGluaWNhbCB0ZXN0IGlzIGF2YWlsYWJsZSB5ZXQuIiwKICAgInNvdXJjZSI6ICJXQk5HIDEyIE5ld3MiLAogICAidXJsIjogImh0dHBzOi8vdXBzdGF0ZW55YnJpZWYuY29tL3N0b3J5L2JpbmdoYW10b24tdW5pdmVyc2l0eS1yZXNlYXJjaGVycy1zdHVkeS1leHRyYWNlbGx1bGFyLXZlc2ljbGUtdGVzdC1mb3ItZWFybHktbC1jYzY4NzJkIiwKICAgInB1Ymxpc2hlZCI6ICIyMDI2LTEyLTE0IDExOjAwIiwKICAgInNlY3Rpb24iOiAiSGVhbHRoIiwKICAgInRvd24iOiAiVmVzdGFsIiwKICAgImdyYWRlIjogIkIiCiAgfSwKICB7CiAgICJoZWFkbGluZSI6ICJCYW5nbGFkZXNoIFNvY2lldHkgb2YgR3JlYXRlciBCaW5naGFtdG9uIEhvbGRzIFdpbnRlciBGZXN0aXZhbCIsCiAgICJzdW1tYXJ5IjogIlRoZSBCYW5nbGFkZXNoIFNvY2lldHkgb2YgR3JlYXRlciBCaW5naGFtdG9uIGhvc3RlZCBpdHMgV2ludGVyIEZlc3RpdmFsIGluIEVuZGljb3R0LCB3aXRoIHRyYWRpdGlvbmFsIGZvb2QsIGNsb3RoaW5nLCBtdXNpYyBhbmQgbG9jYWwgYnVzaW5lc3Nlcy4gVGhlIGdyb3VwIGlzIHBsYW5uaW5nIEJlbmdhbGkgTmV3IFllYXIgZmVzdGl2aXRpZXMgaW4gQXByaWwgYW5kIGEgc3VtbWVyIHBpY25pYyBpbiBKdW5lLiIsCiAgICJzb3VyY2UiOiAiV0JORyAxMiBOZXdzIiwKICAgInVybCI6ICJodHRwczovL3Vwc3RhdGVueWJyaWVmLmNvbS9zdG9yeS9iYW5nbGFkZXNoLXNvY2lldHktb2YtZ3JlYXRlci1iaW5naGFtdG9uLWhvbGRzLXdpbnRlci1mZXN0aXZhbC00N2NjNzg4IiwKICAgInB1Ymxpc2hlZCI6ICIyMDI2LTEyLTE0IDEzOjMwIiwKICAgInNlY3Rpb24iOiAiQ29tbXVuaXR5IiwKICAgInRvd24iOiAiRW5kaWNvdHQiLAogICAiZ3JhZGUiOiAiQiIKICB9LAogIHsKICAgImhlYWRsaW5lIjogIkNsb3VkeSwgbWlsZCBNb25kYXkgaW4gQmluZ2hhbXRvbiDigJQgcmFpbiBtb3ZlcyBpbiBUdWVzZGF5IiwKICAgInN1bW1hcnkiOiAiTW9uZGF5IHN0YXllZCBjbG91ZHkgYW5kIG1pbGQgaW4gQmluZ2hhbXRvbiwgYXJvdW5kIDU3IGRlZ3JlZXMgd2l0aCBzb3V0aGVhc3Qgd2luZHMgYW5kIG5vIHdlYXRoZXIgYWxlcnRzLiBSYWluIGNoYW5jZXMgYnVpbGQgdGhyb3VnaCBUdWVzZGF5LCB3aXRoIGhpZ2hzIGluIHRoZSBtaWQtNTBzIGJlZm9yZSBjb2xkZXIgYWlyIGFycml2ZXMgVHVlc2RheSBuaWdodC4iLAogICAic291cmNlIjogIlRoZSBXZWF0aGVyIENoYW5uZWwiLAogICAidXJsIjogImh0dHBzOi8vd2VhdGhlci5jb20vdXMvbmV3LXlvcmsvY2l0eS9iaW5naGFtdG9uL2hvdXJieWhvdXIiLAogICAicHVibGlzaGVkIjogIjIwMjYtMTItMTQgMTg6MDAiLAogICAic2VjdGlvbiI6ICJXZWF0aGVyIiwKICAgInRvd24iOiAiQmluZ2hhbXRvbiIsCiAgICJncmFkZSI6ICJCIgogIH0sCiAgewogICAiaGVhZGxpbmUiOiAiQmxhY2sgQmVhcnMgc3BsaXQgd2Vla2VuZCBhdCBQb3J0IEh1cm9uOyBEYW5idXJ5IHZpc2l0cyBGcmlkYXkiLAogICAic3VtbWFyeSI6ICJCaW5naGFtdG9uJ3MgQmxhY2sgQmVhcnMgc3BsaXQgdGhlaXIgd2Vla2VuZCBzZXJpZXMgYXQgUG9ydCBIdXJvbiwgZmFsbGluZyA2LTAgb24gRnJpZGF5IGFuZCB3aW5uaW5nIDQtMiBvbiBTYXR1cmRheS4gVGhleSBhcmUgaG9tZSB0aGlzIHdlZWtlbmQ6IERhbmJ1cnkgb24gRnJpZGF5IGFuZCB0aGUgV2F0ZXJ0b3duIFdvbHZlcyBvbiBTYXR1cmRheSwgYm90aCBhdCA3IHAubS4iLAogICAic291cmNlIjogIk91clNwb3J0cyBDZW50cmFsIiwKICAgInVybCI6ICJodHRwczovL3d3dy5vdXJzcG9ydHNjZW50cmFsLmNvbS9zZXJ2aWNlcy9zY2hlZHVsZS9iaW5naGFtdG9uLWJsYWNrLWJlYXJzL3QtNDQ2MSIsCiAgICJwdWJsaXNoZWQiOiAiMjAyNi0xMi0xNCAyMDowMCIsCiAgICJzZWN0aW9uIjogIlNwb3J0cyIsCiAgICJ0b3duIjogIkJpbmdoYW10b24iLAogICAiZ3JhZGUiOiAiQiIKICB9LAogIHsKICAgImhlYWRsaW5lIjogIkNydW5jaCB3aW4gdHdpY2Ugb24gdGhlIHJvYWQ7IGF0IFJvY2hlc3RlciBXZWRuZXNkYXkiLAogICAic3VtbWFyeSI6ICJUaGUgU3lyYWN1c2UgQ3J1bmNoIHdvbiAzLTIgYXQgQmVsbGV2aWxsZSBvbiBTYXR1cmRheSBhbmQgOC0zIGF0IFRvcm9udG8gb24gU3VuZGF5LiBUaGV5IHBsYXkgYXQgUm9jaGVzdGVyIG9uIFdlZG5lc2RheSBuaWdodCBhbmQgYXQgQ2xldmVsYW5kIG9uIEZyaWRheS4iLAogICAic291cmNlIjogIkluc2lkZSB0aGUgUmluayIsCiAgICJ1cmwiOiAiaHR0cHM6Ly9pbnNpZGV0aGVyaW5rLmNvbS9zdGF0cy9haGwvdGVhbXMvc3lyLyIsCiAgICJwdWJsaXNoZWQiOiAiMjAyNi0xMi0xNCAyMDowNSIsCiAgICJzZWN0aW9uIjogIlNwb3J0cyIsCiAgICJ0b3duIjogIlN5cmFjdXNlIiwKICAgImdyYWRlIjogIkMiCiAgfQogXQp9
+{
+ "label": "Yesterday's News",
+ "county": "broome",
+ "news_date": "2026-12-14",
+ "publish_date": "2026-12-15",
+ "edition_by": "Runt",
+ "status": "ready",
+ "items": [
+  {
+   "headline": "Incarcerated Individual Charged with Federal Child Sex Crimes Found Unresponsive at the Broome County Correctional Facility",
+   "summary": "A 32-year-old Groton man held as a federal detainee was found unresponsive in his housing unit Sunday morning and pronounced dead at the jail. The Sheriff's Office is investigating, and state and federal reviewers are also examining the death.",
+   "source": "Broome County Sheriff's Office",
+   "url": "https://broomecountyny.gov/incarcerated-individual-found-unresponsive-at-the-broome-county-correctional-facility/",
+   "published": "2026-12-14 14:00",
+   "section": "Safety",
+   "town": "Dickinson",
+   "grade": "A"
+  },
+  {
+   "headline": "Teenagers indicted on murder charges after death of homeless man",
+   "summary": "The Broome County DA says five teenagers, ages 13 to 15, have been indicted on second-degree murder charges in the April attack on Peter Bennedum, who died of his injuries in May. The five will be tried as adults.",
+   "source": "WBNG 12 News",
+   "url": "https://www.wvlt.tv/2026/12/14/teenagers-indicted-murder-charges-after-death-homeless-man/",
+   "published": "2026-12-14 15:17",
+   "section": "Safety",
+   "town": "Binghamton",
+   "grade": "A"
+  },
+  {
+   "headline": "NY trooper, deputy shoot armed man during burglary investigation",
+   "summary": "State Police say a trooper and a Broome County deputy shot and wounded a man who brandished a firearm during an attempted-burglary call on Flint Road in Maine early Sunday. He was taken to UHS Wilson Medical Center; State Police are investigating.",
+   "source": "Democrat and Chronicle",
+   "url": "https://www.democratandchronicle.com/story/news/2026/12/14/ny-state-police-deputy-shoot-armed-man-broome-county/93227098007/",
+   "published": "2026-12-14 09:00",
+   "section": "Safety",
+   "town": "Maine",
+   "grade": "B"
+  },
+  {
+   "headline": "Broome County Mobile DMV Unit Closed Monday Due to Internet Outage",
+   "summary": "An internet outage at the Northern Broome Senior Center closed the county's mobile DMV unit in Whitney Point on Monday. Customers were directed to the Binghamton DMV office, and the county said the unit could reopen Tuesday in Harpursville.",
+   "source": "WBNG 12 News",
+   "url": "https://upstatenybrief.com/story/broome-county-mobile-dmv-unit-closed-monday-due-to-internet-outage-98c433d",
+   "published": "2026-12-14 08:30",
+   "section": "Government",
+   "town": "Whitney Point",
+   "grade": "B"
+  },
+  {
+   "headline": "Binghamton University researchers explore breath test for lung cancer",
+   "summary": "Binghamton University researchers are studying particles collected from a person's breath that could one day help flag lung cancer early. The work, led by associate professor Yuan Wan, is research only — no clinical test is available yet.",
+   "source": "WBNG 12 News",
+   "url": "https://upstatenybrief.com/story/binghamton-university-researchers-study-extracellular-vesicle-test-for-early-l-cc6872d",
+   "published": "2026-12-14 11:00",
+   "section": "Health",
+   "town": "Vestal",
+   "grade": "B"
+  },
+  {
+   "headline": "Bangladesh Society of Greater Binghamton Holds Winter Festival",
+   "summary": "The Bangladesh Society of Greater Binghamton hosted its Winter Festival in Endicott, with traditional food, clothing, music and local businesses. The group is planning Bengali New Year festivities in April and a summer picnic in June.",
+   "source": "WBNG 12 News",
+   "url": "https://upstatenybrief.com/story/bangladesh-society-of-greater-binghamton-holds-winter-festival-47cc788",
+   "published": "2026-12-14 13:30",
+   "section": "Community",
+   "town": "Endicott",
+   "grade": "B"
+  },
+  {
+   "headline": "Cloudy, mild Monday in Binghamton — rain moves in Tuesday",
+   "summary": "Monday stayed cloudy and mild in Binghamton, around 57 degrees with southeast winds and no weather alerts. Rain chances build through Tuesday, with highs in the mid-50s before colder air arrives Tuesday night.",
+   "source": "The Weather Channel",
+   "url": "https://weather.com/us/new-york/city/binghamton/hourbyhour",
+   "published": "2026-12-14 18:00",
+   "section": "Weather",
+   "town": "Binghamton",
+   "grade": "B"
+  },
+  {
+   "headline": "Black Bears split weekend at Port Huron; Danbury visits Friday",
+   "summary": "Binghamton's Black Bears split their weekend series at Port Huron, falling 6-0 on Friday and winning 4-2 on Saturday. They are home this weekend: Danbury on Friday and the Watertown Wolves on Saturday, both at 7 p.m.",
+   "source": "OurSports Central",
+   "url": "https://www.oursportscentral.com/services/schedule/binghamton-black-bears/t-4461",
+   "published": "2026-12-14 20:00",
+   "section": "Sports",
+   "town": "Binghamton",
+   "grade": "B"
+  },
+  {
+   "headline": "Crunch win twice on the road; at Rochester Wednesday",
+   "summary": "The Syracuse Crunch won 3-2 at Belleville on Saturday and 8-3 at Toronto on Sunday. They play at Rochester on Wednesday night and at Cleveland on Friday.",
+   "source": "Inside the Rink",
+   "url": "https://insidetherink.com/stats/ahl/teams/syr/",
+   "published": "2026-12-14 20:05",
+   "section": "Sports",
+   "town": "Syracuse",
+   "grade": "C"
+  }
+ ],
+ "extras": {
+  "template": "briefing",
+  "weather_box": {
+   "town": "Binghamton",
+   "line": "Cloudy & mild · around 57° · southeast winds · no alerts · rain moves in Tuesday"
+  },
+  "radio": [
+   [
+    "WNBF",
+    "1290 AM",
+    "News / Talk"
+   ],
+   [
+    "WSKG",
+    "89.3 FM",
+    "Public Radio"
+   ],
+   [
+    "WHWK",
+    "98.1 FM",
+    "Country"
+   ],
+   [
+    "WAAL",
+    "99.1 FM",
+    "Classic Rock"
+   ]
+  ],
+  "picture": {
+   "src": "assets/picture-2026-12-14.webp",
+   "caption": "Winter comes to the carousel grounds. The Triple Cities' six antique carousels rest under snow until spring.",
+   "credit": "Illustration by the Hub crew"
+  },
+  "funny": {
+   "src": "assets/daily-funny-2026-12-15.webp",
+   "credit": "Deeds & Gizmo"
+  },
+  "trivia": {
+   "q": "How many antique carousels still turn in the Triple Cities — every one of them free to ride?",
+   "a": "Six. George F. Johnson gave them a century ago on one condition: never charge admission. Nobody has."
+  },
+  "on_this_day": [
+   {
+    "year": "1911",
+    "text": "Roald Amundsen and four companions reach the South Pole — the first people ever to stand there."
+   },
+   {
+    "year": "1799",
+    "text": "George Washington dies at Mount Vernon, three years after leaving the presidency."
+   }
+  ],
+  "almanac": {
+   "town": "Binghamton",
+   "sunrise": "7:25 AM",
+   "sunset": "4:33 PM",
+   "daylight": "9 hrs 8 mins"
+  },
+  "coupon": {
+   "who": "NY State Parks — Golden Park Program (try it at Chenango Valley State Park)",
+   "save": "Free vehicle entry to most state parks, boat launches & arboretums, Monday–Friday except holidays",
+   "qualifies": "New York State residents, 62 or older",
+   "id": "Your valid NY driver license or non-driver ID — the license IS the pass. No application."
+  }
+ }
+}
