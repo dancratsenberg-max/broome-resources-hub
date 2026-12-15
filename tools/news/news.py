@@ -16,7 +16,18 @@ shadows, no cards. Boxed only: ear boxes, Weather box, On This Day, and the
 dashed Stretch Your Dollar coupon. Daily Picture / Daily Funny ride inside the
 page as data URIs — the build verifies each asset exists and is non-empty
 before writing the page, and every <img> carries an onerror swap to a visible
-newsprint fallback card, never bare alt text."""
+newsprint fallback card, never bare alt text.
+
+The paper IS the page: on news pages the sheet fills its section edge-to-edge
+(no site background around it, flat body in paper color), and the Hub account
+bar (#brh-acctbar, filled in place by signin-bar.js) sits inside the top of
+the sheet, restyled ink-on-paper with a hairline under it — same links, same
+sign-in/support function, same Quick Exit in the tail.
+
+DAILY FUNNY SOURCING RULE (Dan, Dec 15, 2026): the Daily Funny is made by
+Deeds (Deeds & Gizmo) — never generate a substitute panel. If no Deeds funny
+asset is on hand for an edition, the missing-asset fallback card ships
+instead. The Daily Picture is a Runt-generated original B&W illustration."""
 import datetime as dt, glob, html, json, os, re, sys, urllib.parse
 COUNTIES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 SECTIONS = ['Local', 'Government', 'Schools', 'Safety', 'Weather', 'Health', 'Community', 'Business', 'Sports', 'High School Sports', 'Other']
@@ -54,8 +65,11 @@ TAIL = TAIL[:TAIL.index('</script>') + 9] + '\n<script src="/assets/signin-bar.j
 def long(d): return d.strftime('%A, %B ') + str(d.day) + d.strftime(', %Y')
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip('-')
 CSS = """
-.ppr{background:#e6dec8;padding:10px 8px 22px;font-family:'Libre Baskerville',Georgia,'Times New Roman',serif;color:#191715}
-.ppr .sheet{max-width:1180px;margin:0 auto;background:#f3ede0;border:1px solid #8a7f63;padding:13px 20px 11px}
+.ppr{background:#f3ede0;padding:0;font-family:'Libre Baskerville',Georgia,'Times New Roman',serif;color:#191715}
+body.pprbody{margin:0;background:#f3ede0}
+.ppr .sheet{background:#f3ede0;padding:13px 20px 11px}
+.ppr #brh-acctbar{border-bottom:1px solid #191715!important;margin:0 0 9px;padding:5px 2px 7px!important;font-family:'Libre Baskerville',Georgia,serif!important;font-size:13px!important}
+.ppr #brh-acctbar a,.ppr #brh-acctbar button{background:transparent!important;color:#191715!important;border:1px solid #191715!important;box-shadow:none!important;text-shadow:none!important}
 .ppr a{color:#191715}
 .ppr .crumb{font:11px/1.4 system-ui,sans-serif;color:#5a5344;margin:0 0 8px}
 .ppr .crumb a{color:#5a5344}
@@ -88,7 +102,7 @@ CSS = """
 .ppr .lead h2 a:hover{text-decoration:underline}
 .ppr .lead .credit{text-align:center;font:10.5px/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.09em;color:#4a453e;margin:0 0 6px}
 .ppr .lead .deck{font-style:italic;font-size:15px;line-height:1.42;text-align:center;max-width:74ch;margin:0 auto 8px;color:#262019}
-.ppr .lead .cols3{column-count:3;column-gap:19px;column-rule:1px solid rgba(25,23,21,.30);font-size:13px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.ppr .lead .cols3{column-count:3;column-gap:19px;column-rule:1px solid rgba(25,23,21,.30);font-size:13px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto;max-width:1240px;margin:0 auto}
 .ppr .lead .cols3 p{margin:0}
 .ppr .lead .cols3 p::first-letter{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:2.55em;line-height:.85;float:left;padding:2px 6px 0 0}
 .ppr .dl{text-transform:uppercase;font-weight:700;font-size:.93em;letter-spacing:.02em}
@@ -99,7 +113,7 @@ CSS = """
 .ppr .frame img{width:100%;height:auto;display:block;filter:grayscale(100%) contrast(1.12)}
 .ppr .cap{font-size:11.5px;font-style:italic;margin-top:5px;line-height:1.4;color:#33302a}
 .ppr .cap .cred{float:right;font-style:normal;font:10px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#4a453e;padding-left:10px}
-.ppr .cols{column-count:5;column-gap:17px;column-rule:1px solid rgba(25,23,21,.30);margin-top:10px}
+.ppr .cols{column-width:222px;column-gap:17px;column-rule:1px solid rgba(25,23,21,.30);margin-top:10px}
 .ppr .sechead{font-family:'Playfair Display',Georgia,serif;font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;border-top:2px solid #191715;border-bottom:1px solid #191715;padding:3px 0 4px;margin:11px 0 7px;break-after:avoid;break-inside:avoid}
 .ppr .sechead:first-child{margin-top:0}
 .ppr .cstory{border-bottom:1px solid rgba(25,23,21,.30);padding-bottom:7px;margin-bottom:8px;break-inside:avoid}
@@ -131,11 +145,10 @@ CSS = """
 .ppr .coupon .fine{text-align:center;font-size:11.5px;color:#4a453e;font-style:italic;margin-top:6px}
 .ppr .arch{margin-top:12px;border-top:3px double #191715;padding-top:7px;font:12.5px/1.6 system-ui,sans-serif}
 .ppr .foot{margin-top:9px;border-top:1px solid #191715;padding-top:7px;font:11.5px/1.55 system-ui,sans-serif;color:#4a453e;text-align:center}
-@media (max-width:1150px){.ppr .cols{column-count:4}}
-@media (max-width:950px){.ppr .cols{column-count:3}.ppr .lead .cols3{column-count:2}}
-@media (max-width:720px){.ppr .cols{column-count:2}}
+@media (max-width:950px){.ppr .lead .cols3{column-count:2}}
 @media (max-width:640px){.ppr .mastwrap{grid-template-columns:1fr}.ppr .strip{flex-direction:column}.ppr .strip .cell + .cell{border-left:none;border-top:1px solid rgba(25,23,21,.28)}.ppr .motto{flex-direction:column;text-align:center;gap:2px}}
-@media (max-width:480px){.ppr .cols{column-count:1}.ppr .lead .cols3{column-count:1}}
+@media (max-width:560px){.ppr .cols{column-width:auto;column-count:1}}
+@media (max-width:480px){.ppr .lead .cols3{column-count:1}}
 """
 
 
@@ -209,8 +222,9 @@ def render(c, ed, keep, archive):
     B.append('<link rel="stylesheet" href="/assets/brh-royal-base.css">')
     B.append('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>')
     B.append('<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">')
-    B.append(f'<style>{CSS}</style></head><body>')
+    B.append(f'<style>{CSS}</style></head><body class="pprbody">')
     B.append('<div class="ppr"><div class="sheet">')
+    B.append('<div id="brh-acctbar"></div>')
     B.append(f'<p class="crumb"><a href="/">← {N} Resources Hub — Home</a> · <a href="/news/">Yesterday\'s News — all editions</a></p>')
     wx = ex.get('weather_box') or {}
     town = wx.get('town') or (ex.get('almanac') or {}).get('town') or N
