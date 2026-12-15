@@ -375,6 +375,14 @@ def render(c, ed, keep, archive):
     # Sections run in order, Sports low, High School Sports its own head;
     # the Funny, On This Day and Trivia close the columns like an inside page.
     cols = []
+    scores_done = False
+    def _scores_block():
+        def _sc(x):
+            t = e(x['text'])
+            if x.get('url'): t = f'<a href="{e(x["url"])}" rel="nofollow noopener" target="_blank">{t}</a>'
+            return f'<p><span class="lg"><b>{e(x["league"])} · {e(x["day"])}</b></span>{t}</p>'
+        rows = ''.join(_sc(x) for x in ex['ny_scores'])
+        return f'<h2 class="sechead" id="sec-ny-scores">New York Scores</h2><div class="scores">{rows}</div>'
     if len(big) > 1:
         cols.append('<h2 class="sechead">Big Stories</h2>' + ''.join(_item_html(i, top=True) for i in big[1:]))
     for s in SECTIONS:
@@ -382,12 +390,13 @@ def render(c, ed, keep, archive):
         if not its: continue
         cols.append(f'<h2 class="sechead" id="sec-{slug(s)}">{e(DISPLAY.get(s, s))}</h2>' + ''.join(_item_html(i) for i in its))
         if s == 'Sports' and ex.get('ny_scores'):
-            def _sc(x):
-                t = e(x['text'])
-                if x.get('url'): t = f'<a href="{e(x["url"])}" rel="nofollow noopener" target="_blank">{t}</a>'
-                return f'<p><span class="lg"><b>{e(x["league"])} · {e(x["day"])}</b></span>{t}</p>'
-            rows = ''.join(_sc(x) for x in ex['ny_scores'])
-            cols.append(f'<h2 class="sechead" id="sec-ny-scores">New York Scores</h2><div class="scores">{rows}</div>')
+            cols.append(_scores_block()); scores_done = True
+    if ex.get('ny_scores') and not scores_done:
+        # No Sports section in this edition (e.g. Tioga): the scores box
+        # still runs, low on the page — the "Inside today" list links to
+        # #sec-ny-scores whenever ny_scores exists, so the anchor must
+        # always resolve and the scores must not be dropped.
+        cols.append(_scores_block())
     if cols:
         B.append('<div class="cols">' + ''.join(cols) + '</div>')
     # Closing band, OUTSIDE the columns (V3.2): the Funny gets real width
