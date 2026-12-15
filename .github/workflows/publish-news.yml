@@ -29,30 +29,47 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5
+        with: { fetch-depth: 0 }
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
-      - name: Is it 6 AM in New York?
+      - name: Is it time to publish?
         id: gate
         run: |
-          H=$(TZ=America/New_York date +%H)
-          HM=$(TZ=America/New_York date +%H%M)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "go=1" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event_name }}" = "schedule" ] && [ "$H" = "06" ]; then echo "go=1" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event_name }}" = "push" ] && [ "$HM" -ge 0630 ]; then echo "go=1" >> $GITHUB_OUTPUT
-          else echo "Not time yet ($HM New York, ${{ github.event_name }}); the 6:30 run will publish it."; fi
-          D="${{ github.event.inputs.news_date }}"; [ -z "$D" ] && D=$(TZ=America/New_York date -d yesterday +%F)
-          echo "date=$D" >> $GITHUB_OUTPUT; echo "News day: $D"
+          cat > /tmp/gate.py <<'PY'
+          import datetime as dt, json, os, subprocess, sys, zoneinfo
+          ny = dt.datetime.now(zoneinfo.ZoneInfo('America/New_York'))
+          ev, want, before, sha = sys.argv[1], sys.argv[2].strip(), sys.argv[3], sys.argv[4]
+          yday = (ny.date() - dt.timedelta(days=1)).isoformat()
+          dates = set()
+          if ev == 'workflow_dispatch': dates.add(want or yday)
+          elif ev == 'schedule':
+              if ny.hour == 6: dates.add(yday)
+          elif ev == 'push':
+              # editions Runt just added: each publishes once 6:30 AM on its publish_date has passed
+              changed = subprocess.run(['git', 'diff', '--name-only', before, sha, '--', 'staging/news'], capture_output=True, text=True).stdout.split()
+              for f in changed:
+                  if not f.endswith('.json') or not os.path.exists(f): continue
+                  try: ed = json.load(open(f)); pd = dt.date.fromisoformat(ed['publish_date'])
+                  except Exception: continue
+                  if ny >= dt.datetime.combine(pd, dt.time(6, 30), ny.tzinfo): dates.add(ed['news_date'])
+          d = sorted(dates)
+          print('go=' + ('1' if d else '0')); print('dates=' + ' '.join(d)); print('last=' + (d[-1] if d else ''))
+          print(f'{ev} at {ny:%Y-%m-%d %H:%M} New York -> news days: {d or "none yet (the 6:30 run will publish it)"}', file=sys.stderr)
+          PY
+          python3 /tmp/gate.py "${{ github.event_name }}" "${{ github.event.inputs.news_date }}" "${{ github.event.before }}" "${{ github.sha }}" >> $GITHUB_OUTPUT
       - name: Build the news pages
         if: steps.gate.outputs.go == '1'
         id: build
         run: |
           CH=""
-          for c in broome tioga jefferson; do
-            f=staging/news/$c/${{ steps.gate.outputs.date }}.json
-            if [ ! -f "$f" ]; then echo "::warning::$c: no edition staged for ${{ steps.gate.outputs.date }}"; continue; fi
-            python3 tools/news/news.py check "$f" || { echo "::error::$c edition failed its checks"; continue; }
-            python3 tools/hub_build.py news $c ${{ steps.gate.outputs.date }}
-            if [ -n "$(git status --porcelain sites/$c)" ]; then CH="$CH $c"; fi
+          for D in ${{ steps.gate.outputs.dates }}; do
+            for c in broome tioga jefferson; do
+              f=staging/news/$c/$D.json
+              if [ ! -f "$f" ]; then echo "::warning::$c: no edition staged for $D"; continue; fi
+              python3 tools/news/news.py check "$f" || { echo "::error::$c $D edition failed its checks"; continue; }
+              python3 tools/hub_build.py news $c $D
+              if [ -n "$(git status --porcelain sites/$c)" ]; then case " $CH " in *" $c "*) ;; *) CH="$CH $c";; esac; fi
+            done
           done
           echo "changed=$CH" >> $GITHUB_OUTPUT; echo "Changed:$CH"
       - name: Commit and ship
@@ -60,7 +77,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git config user.name "Yesterday's News publisher"; git config user.email "sarge@resourcehubs.org"
-          git add sites; git commit -qm "Yesterday's News ${{ steps.gate.outputs.date }}:${{ steps.build.outputs.changed }}"
+          git add sites; git commit -qm "Yesterday's News ${{ steps.gate.outputs.dates }}:${{ steps.build.outputs.changed }}"
           git push -q origin HEAD:main
           for c in ${{ steps.build.outputs.changed }}; do gh workflow run deploy.yml -f county=$c -f target=production; sleep 5; done
       - name: Check it is live
@@ -69,7 +86,7 @@ jobs:
           for c in ${{ steps.build.outputs.changed }}; do
             ok=0
             for i in $(seq 1 40); do
-              if curl -fsSL "https://$c.resourcehubs.org/news/${{ steps.gate.outputs.date }}.html" | grep -q "Yesterday's News"; then ok=1; break; fi
+              if curl -fsSL "https://$c.resourcehubs.org/news/${{ steps.gate.outputs.last }}.html" | grep -q "Yesterday's News"; then ok=1; break; fi
               sleep 20
             done
             [ $ok = 1 ] && echo "$c: live" || { echo "::error::$c: news page not live after 13 minutes"; exit 1; }
