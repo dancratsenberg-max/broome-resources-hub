@@ -202,6 +202,9 @@ def patch_static(c, M):
                 n += 1; return ''
             if m.group(1) in swap:
                 old, new = swap[m.group(1)]; b = b.replace(f'href="{old}"', f'href="{new}"')
+                if f'href="{new}"' not in b and '<p><a href="/place/' in b:   # link was taken off earlier; put the working one back
+                    k = b.find('<p><a href="/place/')
+                    b = b[:k] + f'<p><a href="{html.escape(new)}">{html.escape(new)}</a></p>' + b[k:]
             for h in set(re.findall(r'href="(https?://[^"]+)"', b)):
                 if nurl(h) in deadn:
                     b = re.sub(r'<p>\s*<a[^>]*href="' + re.escape(h) + r'"[^>]*>.*?</a>\s*</p>', '', b, flags=re.S)
