@@ -35,7 +35,7 @@ function mine(d){var o=[];read(CALK).forEach(function(c){if(c&&String(c.date)===
   read('brh_workspace_tasks_v1').forEach(function(t){if(t&&t.due===d&&!t.done)o.push({kind:'step',title:t.text||'Step',start:'',end:'',loc:''})});return o}
 function count(d){return S.mode==='mine'?mine(d).length:listFor(d).length}
 function savedEv(e,d){return read(CALK).some(function(c){return c&&c.eventId===e.id&&c.date===d})}
-function savedPlace(id){return !!(window.BRHMyList&&BRHMyList.isSaved&&BRHMyList.isSaved(id))}
+function savedPlace(id){try{return !!(window.BRHMyList&&BRHMyList.isSaved&&BRHMyList.isSaved(id))}catch(e){return false}}
 /* ---- render ---- */
 function head(){return '<h2 id="cc-title">Community Calendar</h2>'}
 function render(){

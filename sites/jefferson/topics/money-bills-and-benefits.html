@@ -526,7 +526,7 @@ function bind(){
  $('#tools').onclick=e=>{const b=e.target.closest('[data-tool]');b&&tool(b.dataset.tool)};
  $('#dlgx').onclick=closeDlg;$('#scrim').onclick=e=>{if(e.target.id==='scrim')closeDlg()};
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#scrim').classList.contains('on'))closeDlg()})}
-function clear(k){if(k==='all'){st={...st,q:'',town:'',day:'',tod:'',local:false,phone:false,shelf:''};$('#q').value='';['town','day','tod'].forEach(i=>$('#'+i).value='');$('#local').checked=$('#phone').checked=false}else{st[k]=k==='local'||k==='phone'?false:'';if(k==='q')$('#q').value='';if($('#'+k)){if(k==='local'||k==='phone')$('#'+k).checked=false;else if(k!=='q')$('#'+k).value=''}}st.shown=20;renderAll()}
+function clear(k){if(k==='all'){st={...st,q:'',town:'',day:'',tod:'',local:false,phone:false,shelf:''};$('#q').value='';['town','day','tod'].forEach(i=>$('#'+i).value='');$('#local').checked=$('#phone').checked=false}else{if(k==='day'){st.tod='';if($('#tod'))$('#tod').value=''}st[k]=k==='local'||k==='phone'?false:'';if(k==='q')$('#q').value='';if($('#'+k)){if(k==='local'||k==='phone')$('#'+k).checked=false;else if(k!=='q')$('#'+k).value=''}}st.shown=20;renderAll()}
 function sug(){const q=st.q;const box=$('#sug');if(q.length<2){box.classList.remove('on');return}
  const T=terms(q);const shs=SHELVES.filter(s=>s.no!=='19.99'&&T.every(a=>a.some(x=>s.label.toLowerCase().includes(x)))).slice(0,3);
  const its=ALL.map(it=>({it,sc:score(it,T)})).filter(x=>x.sc).sort((a,b)=>b.sc-a.sc).slice(0,6);
