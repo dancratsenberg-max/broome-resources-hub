@@ -36,13 +36,14 @@ def zip_ok(z): return str(z or '')[:3] in ZIP3
 def fmcsa():
     rows, off = [], 0
     while True:
-        q = urllib.parse.urlencode({'$where': "phy_state='NY'", '$limit': 50000, '$offset': off, '$order': ':id'})
+        q = urllib.parse.urlencode({'$where': "phy_state='NY' AND (starts_with(phy_zip,'136') OR starts_with(phy_zip,'137') OR starts_with(phy_zip,'138'))", '$limit': 50000, '$offset': off, '$order': ':id'})
         part = json.loads(get(f'https://data.transportation.gov/resource/az4n-8mr2.json?{q}'))
         rows += [r for r in part if zip_ok(r.get('phy_zip'))]
         if len(part) < 50000: break
         off += 50000
     save('fmcsa', rows, 'data.transportation.gov az4n-8mr2')
-run('fmcsa', fmcsa)
+ONLY = sys.argv[2:] or ['fmcsa', 'fdic', 'nces', 'nyopen']
+if 'fmcsa' in ONLY: run('fmcsa', fmcsa)
 
 # 2. FDIC bank branch locations
 def fdic():
@@ -53,7 +54,7 @@ def fdic():
         d = json.loads(get(f'https://api.fdic.gov/banks/locations?{q}'))
         rows += [x['data'] for x in d.get('data', [])]
     save('fdic', rows, 'api.fdic.gov/banks/locations')
-run('fdic', fdic)
+if 'fdic' in ONLY: run('fdic', fdic)
 
 # 3. NCES public school directory (via the Urban Institute Education Data API, which republishes NCES CCD)
 def nces():
@@ -65,7 +66,7 @@ def nces():
                 d = json.loads(get(url)); rows += d.get('results', []); url = d.get('next')
         if rows: save('nces', rows, f'NCES CCD {yr}'); return
     save('nces', rows, 'none')
-run('nces', nces)
+if 'nces' in ONLY: run('nces', nces)
 
 # 4. data.ny.gov licensing files, found through the Socrata catalog
 def nyopen():
@@ -90,9 +91,13 @@ def nyopen():
         cc = next((c for c in ds['columns'] if c.lower() in ('county', 'business_county', 'county_name', 'facility_county', 'program_county')), None)
         if not (zc or cc): continue
         rows, off = [], 0
+        conds = []
+        if cc: conds.append(f"upper({cc}) in ('BROOME','TIOGA','JEFFERSON','BROOME COUNTY','TIOGA COUNTY','JEFFERSON COUNTY')")
+        if zc: conds.append(f"starts_with({zc},'136') OR starts_with({zc},'137') OR starts_with({zc},'138')")
+        where = ' OR '.join(f'({c})' for c in conds)
         try:
             while off < 2_000_000:
-                q = urllib.parse.urlencode({'$limit': 50000, '$offset': off, '$order': ':id'})
+                q = urllib.parse.urlencode({'$where': where, '$limit': 50000, '$offset': off, '$order': ':id'})
                 part = json.loads(get(f"https://{ds['domain']}/resource/{ds['id']}.json?{q}"))
                 for r in part:
                     if (cc and str(r.get(cc, '')).upper().replace(' COUNTY', '') in COUNTIES) or (zc and zip_ok(r.get(zc))):
@@ -102,7 +107,7 @@ def nyopen():
             save(f"ny_{ds['id']}", rows, f"{ds['domain']} {ds['name']}")
         except Exception as e:
             report[f"ny_{ds['id']}"] = {'error': repr(e)[:300], 'name': ds['name']}
-run('nyopen', nyopen)
+if 'nyopen' in ONLY: run('nyopen', nyopen)
 
 json.dump(report, open(f'{OUT}/report.json', 'w'), indent=1)
 print(json.dumps(report, indent=1))

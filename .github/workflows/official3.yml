@@ -1,0 +1,27 @@
+name: Official registries pull 3
+# Same as pull 2, one parallel job per source with server-side county filters.
+# Each job commits its rows to work/off3-<source> (data only; nothing deploys).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [fmcsa, fdic, nces, nyopen]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: python3 tools/fill/official2.py /tmp/off ${{ matrix.source }}
+      - name: Commit
+        run: |
+          git config user.name "Sarge (find action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/off3-${{ matrix.source }}
+          git rm -rq --cached . ; mkdir -p out; cp /tmp/off/*.json out/
+          git add out; git commit -qm "off3 ${{ matrix.source }} $(date -u +%F)"
+          git push -f origin work/off3-${{ matrix.source }}
