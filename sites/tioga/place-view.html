@@ -21,7 +21,7 @@
 @media(max-width:760px){.wk-grid{grid-template-columns:1fr}.wk-rail{position:static}.wk-box{float:none;width:auto;margin:0 0 1rem}.wk .nav ul{columns:1}}
 #brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}
 body:has(#brh-quick-exit){padding-bottom:76px}
-</style><link rel="stylesheet" href="/assets/canvas-r61.css"></head><body>
+.kind{color:#555;margin:-.4em 0 .8em}dl.basic{display:grid;grid-template-columns:max-content 1fr;gap:.35em 1em;max-width:40em}dl.basic dt{font-weight:600}h2.small{font-size:1.05em;margin:1.2em 0 .3em}</style><link rel="stylesheet" href="/assets/canvas-r61.css"></head><body>
 <main class="wk"><div class="wk-page" id="top"><p class="crumb"><a href="/">← Home</a> · <a href="/search.html">Search</a></p><div id="wk-out"><p>Loading…</p></div></div></main>
 <button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button><script>document.getElementById('brh-quick-exit').addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script>
 <script>
@@ -48,6 +48,26 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
   lead='<p><b>'+esc(name)+'</b>'+(r.town?' in '+esc(r.town):'')+': '+esc(first)+(first.length<what.length?' <a href="#overview">More below.</a>':'')+'</p>'+(who?'<p>Who it is for: '+esc(who)+'</p>':'')}
  else if(r.official&&r.official.facts&&r.official.facts.length){var f0=r.official.facts[0];f0=(typeof f0==='object')?f0.text:f0;lead='<p><b>'+esc(name)+'</b>'+(r.town?' in '+esc(r.town):'')+(r.sub?' · '+esc(r.sub):'')+'. From the official record: '+esc(f0)+' <a href="#official">See the record.</a></p><p class="thin">The Hub doesn\'t have its own description of this place yet. Call before you go.</p>'}
  else lead='<p class="thin"><b>'+esc(name)+'</b>'+(r.town?' in '+esc(r.town):'')+(r.sub?' · listed under '+esc(r.sub):'')+'. This is a brief page: the Hub doesn\'t have a description of this place yet. Call before you go.</p>';
+ if(r.tier==='basic'){
+  var PB=phones(r.phone), bl='<dl class="basic">';
+  if(PB.length) bl+='<dt>Phone</dt><dd>'+PB.map(function(x){return '<a class="call" href="tel:'+x.t+'">Call '+esc(x.num)+(x.lab?' ('+esc(x.lab)+')':'')+'</a>'}).join(' ')+'</dd>';
+  else if(r.phone) bl+='<dt>Phone</dt><dd>'+esc(r.phone)+'</dd>';
+  if(r.address) bl+='<dt>Address</dt><dd>'+esc(r.address)+'</dd>';
+  if(web) bl+='<dt>Website</dt><dd><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))+'</a></dd>';
+  else if(r.website_status) bl+='<dt>Website</dt><dd>'+esc(r.website_status)+'</dd>';
+  if(r.email) bl+='<dt>Email</dt><dd><a href="mailto:'+esc(r.email)+'">'+esc(r.email)+'</a></dd>';
+  bl+='</dl>';
+  var kind=(r.sub||'')+(r.town?(r.sub?' in ':'In ')+r.town:'');
+  var offb=(r.official&&r.official.facts&&r.official.facts.length)?'<h2 class="small">Official record</h2><ul>'+r.official.facts.map(function(f){var o=(typeof f==='object')?f:{text:f,source:r.official.registry,url:r.official.url,date:r.official.date};return '<li>'+esc(o.text)+' <small>Source: <a href="'+esc(o.url)+'" rel="nofollow noopener">'+esc(o.source)+'</a>, checked '+esc(o.date)+'</small></li>'}).join('')+'</ul>':'';
+  var srcb='<p class="thin">Basic listing: the Hub has contact details for this place, not a full description. Call before you go.'+(src?' Listed from <a href="'+esc(src)+'" rel="nofollow noopener">this source</a>.':'')+(r.date_checked?' Last checked '+esc(r.date_checked)+'.':'')+' Record '+esc(r.id)+'.</p>';
+  var navb='';
+  function nlb(a){return a.map(function(x){return '<li><a href="/place/'+esc(x[0])+'">'+esc(x[1]||x[0])+'</a></li>'}).join('')}
+  if(r.org&&r.org.length) navb+='<details class="nav"><summary>Same organization or network ('+(r.org_n||r.org.length)+' more)</summary><ul>'+nlb(r.org)+'</ul></details>';
+  if(r.near&&r.near.length) navb+='<details class="nav"><summary>'+(r.near_mi!=null?'Nearby':'Other places in '+esc(r.town))+'</summary><ul>'+nlb(r.near)+'</ul></details>';
+  var tagb='';(r.shelves||[]).forEach(function(s){var p=s.split('--')[1]||s;tagb+='<a href="/sub/'+esc(s)+'.html">'+esc(p.replace(/-/g,' '))+'</a>'});
+  out.innerHTML='<h1>'+esc(name)+'</h1>'+(kind?'<p class="kind">'+esc(kind)+'</p>':'')+(what?'<p>'+esc(what)+'</p>':'')+bl+offb+srcb+navb+'<div class="tags">'+tagb+'</div>';
+  return;
+ }
  var box='<aside class="wk-box" aria-label="Quick facts"><h2>'+esc(name)+'</h2><p class="band">Contact</p><dl>';
  var PH=phones(r.phone);
  if(r.phone) box+='<dt>Phone</dt><dd>'+(PH.length>1?PH.map(function(x){return '<a href="tel:'+x.t+'">'+esc(x.num)+'</a>'+(x.lab?' <small>'+esc(x.lab)+'</small>':'')}).join('<br>'):(t?'<a href="tel:'+t+'">'+esc(r.phone)+'</a>':esc(r.phone)))+'</dd>';
@@ -55,8 +75,8 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  if(web) box+='<dt>Website</dt><dd><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))+'</a></dd>';
  else if(r.website_status) box+='<dt>Website</dt><dd>'+esc(r.website_status.charAt(0).toUpperCase()+r.website_status.slice(1))+'</dd>';
  if(r.email) box+='<dt>Email</dt><dd><a href="mailto:'+esc(r.email)+'">'+esc(r.email)+'</a></dd>';
- box+='</dl><p class="band">Hours</p><dl><dd>'+(esc(r.hours)||'Not listed. Call first.')+'</dd></dl>';
- box+='<p class="band">Who it serves</p><dl><dd>'+(esc(who)||'Not listed.')+'</dd></dl>';
+ box+='</dl>'+(r.hours?'<p class="band">Hours</p><dl><dd>'+esc(r.hours)+'</dd></dl>':'');
+ box+=(who?'<p class="band">Who it serves</p><dl><dd>'+esc(who)+'</dd></dl>':'');
  box+='<p class="band">Last checked</p><dl><dd>'+(esc(r.date_checked)||'Not recorded yet')+'</dd></dl></aside>';
  var how='';
  if(PH.length>1) how+='<p>'+PH.map(function(x){return '<a class="call" href="tel:'+x.t+'">Call '+esc(x.num)+(x.lab?' ('+esc(x.lab)+')':'')+'</a>'}).join(' ')+'</p>';
@@ -74,7 +94,7 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  if(r.checked_url) refs+='<li><a href="'+esc(r.checked_url)+'" rel="nofollow noopener">'+esc(r.checked_url)+'</a> — the organization\'s own site, read '+esc(r.date_checked||'')+' for this page.</li>';
  refs+='<li>Hub listing record '+esc(r.id)+' ('+COUNTY+' County). '+(r.date_checked?'Last checked '+esc(r.date_checked)+'.':'Date last checked is not recorded on this record yet.')+'</li>';
  var svc=(r.services&&r.services.length)?'<ul>'+r.services.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'';
- var secs=[['overview','Overview',what?'<p>'+esc(what)+'</p>':'<p class="thin">No description yet.</p>']].concat(svc?[['services','Services',svc]]:[]).concat([['who','Who qualifies',who?'<p>'+esc(who)+'</p>':'<p>Not listed. Ask when you call.</p>'],['get-in','How to get in',how||'<p>Call first to check hours and what to bring.</p>'],['refs','References','<ol class="refs">'+refs+'</ol>']]);
+ var secs=[['overview','Overview',what?'<p>'+esc(what)+'</p>':'<p class="thin">No description yet.</p>']].concat(svc?[['services','Services',svc]]:[]).concat(who?[['who','Who qualifies','<p>'+esc(who)+'</p>']]:[]).concat([['get-in','How to get in',how||'<p>Call first to check hours and what to bring.</p>'],['refs','References','<ol class="refs">'+refs+'</ol>']]);
  if(offhtml){var ri=secs.findIndex(function(s){return s[0]==='refs'||s[0]==='references'});secs.splice(ri<0?secs.length:ri,0,['official','Official record',offhtml]);}
  var rail='<nav class="wk-rail" aria-label="Contents"><b>Contents</b><a href="#top">(Top)</a>'+secs.map(function(s){return '<a href="#'+s[0]+'">'+s[1]+'</a>'}).join('')+'</nav>';
  var body=secs.map(function(s){return '<details id="'+s[0]+'" open><summary>'+s[1]+'</summary>'+s[2]+'</details>'}).join('');

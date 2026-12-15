@@ -22,6 +22,8 @@ import glob, html, csv, html, json, os, re, sys
 FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
                 'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street']
 
+GENERIC_WHAT = re.compile(r'^(Park( and picnic area)?|Listing from|Business listed|Retail|Restaurant|Food service establishment|Health clinic|Apartment complex|Mobile home park)\\b|^[^.]{0,70}\\.?$', re.I)
+
 def public(r):
     """What the public sees: no dead website links, no street for home day-cares."""
     x = dict(r)
@@ -187,6 +189,9 @@ def place_data(c, M):
         if r0.get('pulled'): continue
         r = public(r0)
         x = {k: r.get(k) for k in keep if r.get(k)}
+        _w = (r.get('overview') or r.get('what') or '').strip()
+        _sub = bool(_w) and len(_w) >= 100 and not GENERIC_WHAT.search(_w)
+        x['tier'] = 'deep' if (r.get('services') or r.get('hours') or r.get('schedule') or (r.get('who') or '').strip() or r.get('apply') or _sub) else 'basic'
         if r0.get('official'): x['official'] = r0['official']
         if r0.get('website_status'): x['website_status'] = r0['website_status']
         if r0.get('verification'): x['verification'] = r0['verification']
