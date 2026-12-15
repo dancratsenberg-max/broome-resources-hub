@@ -311,6 +311,32 @@ def conn_fix(c, M):
         if t != t0: open(f, 'w', encoding='utf-8').write(t); n += 1
     return n
 
+
+TEL_A = re.compile(r'<a href="tel:[^"]*"([^>]*)>([^<]{0,400})</a>')
+PHN = re.compile(r'(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)')
+def split_tel(c):
+    """A tel: link whose text holds several numbers dialed only the first. Give each number its own link."""
+    n = 0
+    def rep(m):
+        nonlocal n
+        attrs, txt = m.group(1), m.group(2)
+        nums = list(PHN.finditer(txt))
+        if len(nums) < 2: return m.group(0)
+        out, last = [], 0
+        for k in nums:
+            out.append(txt[last:k.start()])
+            out.append(f'<a href="tel:+1{k.group(1)}{k.group(2)}{k.group(3)}"{attrs}>{k.group(0)}</a>')
+            last = k.end()
+        out.append(txt[last:]); n += 1
+        return ''.join(out)
+    for f in glob.glob(f'sites/{c}/**/*.html', recursive=True):
+        if '/place/' in f: continue
+        h = open(f, encoding='utf-8').read()
+        if 'tel:' not in h: continue
+        h2 = TEL_A.sub(rep, h)
+        if h2 != h: open(f, 'w', encoding='utf-8').write(h2)
+    return n
+
 def build(c):
     M = json.load(open(mpath(c), encoding='utf-8'))
     L = []
@@ -339,6 +365,7 @@ def build(c):
     out['static_cards'] = patch_static(c, M)
     out['search_added'] = search_add(c, M)
     out['conn_fixed'] = conn_fix(c, M)
+    out['tel_split'] = split_tel(c)
     print(json.dumps(out))
 
 if __name__ == '__main__':
