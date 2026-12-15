@@ -1,0 +1,24 @@
+name: IRS exempt organizations match
+# Reads tools/fill/sites.json, fetches each organization's own website as plain text,
+# and commits it to the work/webtext branch (data only; nothing deploys).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install aiohttp
+      - run: python3 tools/fill/irs.py tools/fill/irs_jobs.json /tmp/irs.json
+      - name: Commit to work/irs
+        run: |
+          git config user.name "Sarge (find action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/irs
+          git rm -rq --cached . ; mkdir -p out; cp /tmp/irs.json out/irs.json
+          git add out/irs.json; git commit -qm "pages $(date -u +%F)"
+          git push -f origin work/irs
