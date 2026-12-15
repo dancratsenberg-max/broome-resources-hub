@@ -256,7 +256,13 @@ body[data-page="home"] .sh-search{display:none}
   <button class="brhg-pill brhg-pill--gold" id="allt" type="button" onclick="document.getElementById('toolsBtn').click();window.scrollTo(0,0)">All tools and mini-apps</button>
  </div>
 
- <section aria-labelledby="sh">
+ 
+<nav class="brhg-glass" style="margin:12px auto;max-width:1100px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;border-radius:18px" aria-label="Older adults and veterans" id="people-doors">
+   <b>Seniors &amp; Veterans</b>
+   <a class="brhg-pill" href="./topics/seniors.html"><span class="brhg-thumb"><img src="/images/tiles/tile-seniors-older-adults-v1.jpg" alt=""></span>Older Adults &amp; Seniors</a>
+   <a class="brhg-pill" href="./topics/veterans.html"><span class="brhg-thumb"><img src="/images/tiles/tile-veterans-help-v1.jpg" alt=""></span>Veterans &amp; Military Families</a>
+  </nav>
+<section aria-labelledby="sh">
   <h2 id="sh" class="brhg-h">Start here</h2>
   <p class="sub brhg-on-backdrop">Tell us what is happening and we point you to places that may help. Urgent needs are the red button.</p>
   <div class="start">
@@ -281,6 +287,7 @@ body[data-page="home"] .sh-search{display:none}
    <a class="brhg-pill" href="./specials/county-today/index.html#calendar"><span class="brhg-thumb"><img src="/images/r17/Broome-Homepage-Upcoming-Events.webp" alt=""></span>Upcoming events</a>
    <a class="brhg-pill" href="./specials/stretch-your-dollar/index.html"><span class="brhg-thumb"><img src="/images/tiles/money-bills-and-benefits.jpg" alt=""></span>Stretch Your Dollar</a>
   </nav>
+
   <section class="brhg-glass" id="brh-season" data-county="broome" aria-label="Winter help" hidden></section>
   <section class="brhg-glass" id="brh-new" aria-label="New this week" hidden></section>
  </section>
@@ -350,7 +357,7 @@ const groups=[
  {id:'health',n:'Health and recovery',d:'Body, mind, medicine and support',c:[
   ['healthcare','Healthcare',H],['dental-vision-and-hearing','Dental, Vision & Hearing',H],['medication-and-coverage','Medication & Coverage',H],['mental-health','Mental Health',H],['addiction-and-recovery','Addiction & Recovery',H],['meetings-and-support-groups','Meetings & Support Groups',H],['rehabilitation-and-daily-care','Rehabilitation & Daily Care',H]]},
  {id:'people',n:'People and life stages',d:'Help shaped around who you are',c:[
-  ['seniors','Older Adults',H],['veterans','Veterans & Military Families',H],['disability-and-accessibility','Disability & Accessibility',H],['child-care-children-and-youth','Child Care, Children & Youth',H],['pregnancy-and-new-parents','Pregnancy & New Parents',H],['end-of-life-and-remembrance','End-of-Life & Remembrance',D],
+  ['seniors','Older Adults & Seniors',H],['veterans','Veterans & Military Families',H],['disability-and-accessibility','Disability & Accessibility',H],['child-care-children-and-youth','Child Care, Children & Youth',H],['pregnancy-and-new-parents','Pregnancy & New Parents',H],['end-of-life-and-remembrance','End-of-Life & Remembrance',D],
   ['new-to-the-us','New to the U.S.','',1],['coming-home','Coming Home',' ',1],['lgbtq','LGBTQ+','',1],['young-people','Young People','',1],['all','All 7 doors for people','',1]]},
  {id:'work',n:'Work, money and learning',d:'Jobs, school, banking and staying connected',c:[
   ['employment-and-careers','Working & Careers',H],['education-and-learning','Education & Learning',H],['banking-and-personal-finance','Banking & Personal Finance',D],['technology-and-communications','Technology & Communications',D]]},
