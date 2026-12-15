@@ -1,0 +1,22 @@
+name: Polite retry of unreadable sites
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: pip install aiohttp
+      - run: python3 tools/fill/retry_sites.py tools/fill/retry_sites.json /tmp/retry.jsonl
+      - name: Commit
+        run: |
+          git config user.name "Sarge (retry action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/retry
+          git rm -rq --cached . ; mkdir -p out; gzip -c /tmp/retry.jsonl > out/retry.jsonl.gz
+          git add out; git commit -qm "retry $(date -u +%F)"
+          git push -f origin work/retry
