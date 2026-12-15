@@ -22,7 +22,7 @@ import glob, html, csv, html, json, os, re, sys
 FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
                 'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street']
 
-GENERIC_WHAT = re.compile(r'^(Park( and picnic area)?|Listing from|Business listed|Retail|Restaurant|Food service establishment|Health clinic|Apartment complex|Mobile home park)\\b|^[^.]{0,70}\\.?$', re.I)
+GENERIC_WHAT = re.compile(r'^(Park( and picnic area)?|Listing from|Business listed|Retail|Restaurant|Food service establishment|Health clinic|Apartment complex|Mobile home park)\b|^[^.]{0,70}\.?$', re.I)
 
 def public(r):
     """What the public sees: no dead website links, no street for home day-cares."""
@@ -184,7 +184,7 @@ def place_data(c, M):
         if r['id'] in GEO: grid.setdefault((int(GEO[r['id']][0] * 50), int(GEO[r['id']][1] * 37)), []).append(r)
     shards = {}
     keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
-            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url']
+            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url', 'website_status']
     for r0 in M:
         if r0.get('pulled'): continue
         r = public(r0)
