@@ -43,7 +43,7 @@ top of the sheet, on the paper — no site background shows around the sheet
 at the bottom either. The Runt Line (extras.runt_line) prints under the
 footer byline. Slots exist for Sally's Tip of the Day (extras.sally_tip),
 Annabelle's Corner (extras.annabelle), and her Dear Annabelle advice
-column (extras.dear_annabelle — full-width feature band) — they render ONLY when that
+column (extras.dear_annabelle — WSJ-style side-rail column beside the news flow) — they render ONLY when that
 content is actually in the edition; never ship an empty placeholder.
 
 CONTENT DENSITY (Dan, Dec 15, 2026): sections carry as many stories as the
@@ -196,12 +196,14 @@ body.pprbody:has(#brh-quick-exit){padding-bottom:0!important}
 .ppr a.wxlink{display:block;text-decoration:none;color:inherit}
 .ppr .runtline{margin:6px 0 0;text-align:center;font-style:italic;font-size:12.5px;color:#262019}
 .ppr .runtline b{font-family:'Playfair Display',Georgia,serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;font-size:11px}
-.ppr .dearab{margin-top:14px;border-top:3px double #191715;padding-top:9px}
-.ppr .dearab .inner{max-width:680px;margin:0 auto}
-.ppr .dearab h3{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:900;text-align:center;margin:0 0 7px;letter-spacing:.02em}
-.ppr .dearab p{font-size:13.5px;line-height:1.55;margin:.45rem 0;text-align:left}
+.ppr .frontflow{display:grid;grid-template-columns:minmax(0,1fr) 302px;gap:0 18px;align-items:start}
+.ppr .frontflow .ff-main{min-width:0}
+.ppr .dearab{border-left:1px solid #191715;padding-left:14px}
+.ppr .dearab h3{font-family:'Playfair Display',Georgia,serif;font-size:19px;font-weight:900;text-align:center;margin:2px 0 7px;letter-spacing:.02em;border-top:2px solid #191715;border-bottom:1px solid #191715;padding:4px 0 5px}
+.ppr .dearab p{font-size:13px;line-height:1.5;margin:.45rem 0;text-align:left}
 .ppr .dearab p.note{font-style:italic;color:#4a453e}
 .ppr .dearab p.sig{text-align:right;font-style:italic}
+@media (max-width:800px){.ppr .frontflow{grid-template-columns:1fr}.ppr .dearab{border-left:none;padding-left:0;margin-top:12px}}
 .ppr .foot{margin-top:9px;border-top:1px solid #191715;padding-top:7px;font:11.5px/1.55 system-ui,sans-serif;color:#4a453e;text-align:center}
 @media (max-width:640px){.ppr .mastwrap{grid-template-columns:1fr}.ppr .strip{flex-direction:column}.ppr .strip .cell + .cell{border-left:none;border-top:1px solid rgba(25,23,21,.28)}.ppr .motto{flex-direction:column;text-align:center;gap:2px}}
 @media (max-width:560px){.ppr .cols{column-width:auto;column-count:1}}
@@ -397,8 +399,28 @@ def render(c, ed, keep, archive):
         # #sec-ny-scores whenever ny_scores exists, so the anchor must
         # always resolve and the scores must not be dropped.
         cols.append(_scores_block())
-    if cols:
+    # Dear Annabelle (extras.dear_annabelle): Annabelle's advice column —
+    # a letter + answer feature. WSJ-style (Dan, Dec 15): it runs as a
+    # side-rail column squeezed to one side of the front page, with the
+    # news columns flowing beside it — not a full-width band. Text is
+    # printed verbatim. Renders only when the column is in the edition.
+    dearab_html = ''
+    if ex.get('dear_annabelle'):
+        da = ex['dear_annabelle']
+        paras = da.get('paras') if isinstance(da, dict) else None
+        if paras:
+            ps = []
+            for p in paras:
+                cls = ' class="note"' if p.get('italic') else (' class="sig"' if p.get('sig') else '')
+                lab = f'<b>{e(p["label"])}</b> ' if p.get('label') else ''
+                ps.append(f'<p{cls}>{lab}{e(p["text"])}</p>')
+            dearab_html = '<aside class="dearab"><h3>Dear Annabelle</h3>' + ''.join(ps) + '</aside>'
+    if cols and dearab_html:
+        B.append('<div class="frontflow"><div class="ff-main"><div class="cols">' + ''.join(cols) + '</div></div>' + dearab_html + '</div>')
+    elif cols:
         B.append('<div class="cols">' + ''.join(cols) + '</div>')
+    elif dearab_html:
+        B.append(dearab_html)
     # Closing band, OUTSIDE the columns (V3.2): the Funny gets real width
     # here instead of being squeezed into a column — which also ends the
     # stray NY Scores line that column flow parked right above it. On This
@@ -426,20 +448,6 @@ def render(c, ed, keep, archive):
         side.append(f'<div class="trivia"><h3 class="kick">Daily Trivia</h3>{qs}<p class="note">Answers at the bottom of the page.</p></div>')
     if tail or side:
         B.append('<div class="tailrow">' + ''.join(tail) + ('<div class="side">' + ''.join(side) + '</div>' if side else '') + '</div>')
-    # Dear Annabelle (extras.dear_annabelle): Annabelle's advice column —
-    # a letter + answer feature, so it runs as its own full-width band at
-    # readable measure, never squeezed into the news columns or a callout.
-    # Renders only when the column is actually in the edition.
-    if ex.get('dear_annabelle'):
-        da = ex['dear_annabelle']
-        paras = da.get('paras') if isinstance(da, dict) else None
-        if paras:
-            ps = []
-            for p in paras:
-                cls = ' class="note"' if p.get('italic') else (' class="sig"' if p.get('sig') else '')
-                lab = f'<b>{e(p["label"])}</b> ' if p.get('label') else ''
-                ps.append(f'<p{cls}>{lab}{e(p["text"])}</p>')
-            B.append('<div class="dearab"><div class="inner"><h3>Dear Annabelle</h3>' + ''.join(ps) + '</div></div>')
     if ex.get('coupon'):
         cp = ex['coupon']
         B.append('<div class="coupon" id="sec-stretch-your-dollar"><h3>✂ &nbsp;Stretch Your Dollar&nbsp; ✂</h3>'
