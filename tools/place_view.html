@@ -45,7 +45,8 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  var lead;
  if(what){var first=what.split(/(?<=[.!?])\s+/)[0];if(first.length>220){first=first.slice(0,220).replace(/\s+\S*$/,'').replace(/[,;:]$/,'')+'…'}
   lead='<p><b>'+esc(name)+'</b>'+(r.town?' in '+esc(r.town):'')+': '+esc(first)+(first.length<what.length?' <a href="#overview">More below.</a>':'')+'</p>'+(who?'<p>Who it is for: '+esc(who)+'</p>':'')}
- else lead='<p class="thin"><b>'+esc(name)+'</b>. This is a brief page: the Hub doesn\'t have a description of this place yet. Call before you go.</p>';
+ else if(r.official&&r.official.facts&&r.official.facts.length){var f0=r.official.facts[0];f0=(typeof f0==='object')?f0.text:f0;lead='<p><b>'+esc(name)+'</b>'+(r.town?' in '+esc(r.town):'')+(r.sub?' · '+esc(r.sub):'')+'. From the official record: '+esc(f0)+' <a href="#official">See the record.</a></p><p class="thin">The Hub doesn\'t have its own description of this place yet. Call before you go.</p>'}
+ else lead='<p class="thin"><b>'+esc(name)+'</b>'+(r.town?' in '+esc(r.town):'')+(r.sub?' · listed under '+esc(r.sub):'')+'. This is a brief page: the Hub doesn\'t have a description of this place yet. Call before you go.</p>';
  var box='<aside class="wk-box" aria-label="Quick facts"><h2>'+esc(name)+'</h2><p class="band">Contact</p><dl>';
  if(r.phone) box+='<dt>Phone</dt><dd>'+(t?'<a href="tel:'+t+'">'+esc(r.phone)+'</a>':esc(r.phone))+'</dd>';
  if(r.address) box+='<dt>Address</dt><dd>'+esc(r.address)+'</dd>';
