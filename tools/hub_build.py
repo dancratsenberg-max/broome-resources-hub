@@ -160,6 +160,8 @@ def place_data(c, M):
     os.makedirs(d, exist_ok=True)
     for f in os.listdir(d): os.remove(os.path.join(d, f))
     by_town, by_sub, by_org, by_tl = {}, {}, {}, {}
+    GEO = json.load(open('tools/fill/coords.json')) if os.path.exists('tools/fill/coords.json') else {}
+    grid = {}
     GENERIC = re.compile(r'(^|\.)(facebook|instagram|google|goo|yelp|wix|wixsite|business\.site|squarespace|weebly|godaddysites|linktr|square\.site|webs|blogspot|wordpress|yahoo|mapquest|tripadvisor|nextdoor|linkedin|twitter|x|youtube|tiktok|icarol|findhelp|211|healthcare\.ascension|hilton|marriott|ihg|choicehotels|wyndhamhotels|walmart|cvs|walgreens|riteaid|dollargeneral|familydollar|dunkindonuts|mcdonalds|subway|pizzahut|dominos|kwikfill|mirabito|stewartsshops|fastrac|sunoco|citgo|mobil|shell|edwardjones|allstate|statefarm|nationwide|farmers|c21|century21|realtyusa|howardhanna|coldwellbanker|kw|remax|exitrealty)\.(com|org|net|info|co|io|us)$', re.I)
     def org_key(r):
         if r.get('website_parent'): return 'p:' + str(r['website_parent'])
@@ -176,6 +178,8 @@ def place_data(c, M):
         k = org_key(r)
         if k: by_org.setdefault(k, []).append(r)
         r['_hs'] = home_shelf(r); by_tl.setdefault((r.get('town') or '', r.get('lane')), []).append(r)
+        r['_priv'] = bool(re.search(r'child-care|daycare', ' '.join(r.get('shelves') or []) + ' ' + (r.get('category') or ''), re.I))
+        if r['id'] in GEO: grid.setdefault((int(GEO[r['id']][0] * 50), int(GEO[r['id']][1] * 37)), []).append(r)
     shards = {}
     keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
             'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url']
@@ -186,8 +190,20 @@ def place_data(c, M):
         if r0.get('official'): x['official'] = r0['official']
         if r0.get('website_status'): x['website_status'] = r0['website_status']
         if r0.get('verification'): x['verification'] = r0['verification']
-        near = []
-        if r.get('town'):
+        near = []; x.pop('near_mi', None)
+        g = GEO.get(r['id'])
+        if g:
+            la, lo = g[0], g[1]; cand = []
+            for di in (-1, 0, 1):
+                for dj in (-1, 0, 1):
+                    for y in grid.get((int(la * 50) + di, int(lo * 37) + dj), []):
+                        if y['id'] == r['id'] or y['_priv']: continue
+                        gy = GEO[y['id']]; dd = ((gy[0] - la) * 69) ** 2 + ((gy[1] - lo) * 51) ** 2
+                        if dd > 0 or y.get('name') != r.get('name'): cand.append((dd, y['id'], y))
+            cand.sort(key=lambda t: (t[0], t[1]))
+            near = [t[2] for t in cand[:8]]
+            if near: x['near_mi'] = round(cand[min(7, len(near) - 1)][0] ** 0.5, 1)
+        if not near and r.get('town'):
             hs = home_shelf(r0); tl = by_tl.get((r.get('town'), r0.get('lane')), [])
             for pool in ([y for y in tl[:400] if y['_hs'] == hs], tl, by_town.get(r.get('town'), [])):
                 for y in pool:
@@ -199,7 +215,7 @@ def place_data(c, M):
         x['near'] = [[y['id'], y.get('name')] for y in near]
         x['like'] = [[y['id'], y.get('name')] for y in like]
         shards.setdefault(shard(r['id']), {})[r['id']] = x
-    for r in M: r.pop('_hs', None)
+    for r in M: r.pop('_hs', None); r.pop('_priv', None)
     for k, v in shards.items():
         json.dump(v, open(f'{d}/{k}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     tpl = open('tools/place_view.html', encoding='utf-8').read().replace('__COUNTY__', NAMES[c])
