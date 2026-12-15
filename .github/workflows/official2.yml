@@ -1,0 +1,23 @@
+name: Official registries pull 2
+# Pulls public official registries (FMCSA, FDIC, NCES, data.ny.gov licensing) for the three counties
+# and commits the filtered rows to the work/official2 branch (data only; nothing deploys).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: python3 tools/fill/official2.py /tmp/off2
+      - name: Commit to work/official2
+        run: |
+          git config user.name "Sarge (find action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/official2
+          git rm -rq --cached . ; mkdir -p out; cp /tmp/off2/*.json out/
+          git add out; git commit -qm "official2 $(date -u +%F)"
+          git push -f origin work/official2
