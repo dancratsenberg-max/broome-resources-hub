@@ -20,7 +20,7 @@ listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> 
 import glob, html, csv, html, json, os, re, sys
 
 FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
-                'official', 'website_status', 'website_check', 'verification', 'added', 'website_was', 'website_parent', 'hide_street']
+                'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'website_was', 'website_parent', 'hide_street']
 
 def public(r):
     """What the public sees: no dead website links, no street for home day-cares."""
