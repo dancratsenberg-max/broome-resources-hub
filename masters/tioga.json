@@ -56006,14 +56006,14 @@
 "address": "119 Whig St, Newark Valley, NY 13811-2423",
 "phone": "+16076425211",
 "source": "",
-"description": "Community clinic / primary care provider in Newark Valley, Tioga County.",
-"hours": "",
+"description": "UHS blood-draw (lab collection) site in Newark Valley. Appointment only. If a lab says your sample could not be used, ask which test must be repeated, whether the order is still active, and how to prepare before you go back. UHS lab questions: 607-763-5780.",
+"hours": "By appointment only — Tuesday 7:30–10 AM (published schedule)",
 "schedule": null,
 "lane": "Healthcare",
-"sub": "Primary care",
+"sub": "Imaging and laboratory",
 "delivery": null,
 "title": "UHS Lab Service-Newark Valley",
-"what": "Community clinic / primary care provider in Newark Valley, Tioga County.",
+"what": "UHS blood-draw (lab collection) site in Newark Valley. Appointment only. If a lab says your sample could not be used, ask which test must be repeated, whether the order is still active, and how to prepare before you go back. UHS lab questions: 607-763-5780.",
 "who": "",
 "website": "",
 "email": "",
@@ -56025,10 +56025,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"healthcare--imaging-and-laboratory"
+],
+"date_checked": "Dec 15, 2026",
+"placed_by": "Sarge Dec 15, 2026: UHS lab draw site misfiled under Primary care (Maxine \"Lab Couldn't Use My Sample\")",
+"moved_from": [
 "healthcare--primary-care"
 ],
-"date_checked": "",
-"placed_by": ""
+"refresh_card": true,
+"verification": "nyuhs.org/location-search/uhs-lab-service-newark-valley (checked Dec 15, 2026; Maxine filing)."
 },
 {
 "id": "TI-1495",
@@ -158675,21 +158680,21 @@
 },
 {
 "id": "TI-4590",
-"name": "NY STATE OF HEALTH: THE OFFICIAL HEALTH PLAN MARKETPLACE",
+"name": "NY State of Health — official health plan marketplace",
 "category": "Counseling",
 "county": "Tioga",
 "town": null,
 "address": "Albany, NY 12237",
 "phone": "(855) 355-5777",
 "source": "https://nystateofhealth.ny.gov/individual/",
-"description": "NY STATE OF HEALTH: THE OFFICIAL HEALTH PLAN MARKETPLACE: affordable care act insurance information/counseling service for children and youth, families",
+"description": "New York's official marketplace to apply for or change health coverage (Medicaid, Essential Plan, Child Health Plus, Qualified Health Plans). It can confirm a new plan and its start date; whether an upcoming treatment is covered is decided by the plan itself — call its Member Services.",
 "hours": "",
 "schedule": null,
-"lane": "Mental Health",
-"sub": "Counseling",
+"lane": "Medication & Coverage",
+"sub": "Insurance enrollment",
 "delivery": null,
 "title": "NY STATE OF HEALTH: THE OFFICIAL HEALTH PLAN MARKETPLACE",
-"what": "NY STATE OF HEALTH: THE OFFICIAL HEALTH PLAN MARKETPLACE: affordable care act insurance information/counseling service for children and youth, families",
+"what": "New York's official marketplace to apply for or change health coverage (Medicaid, Essential Plan, Child Health Plus, Qualified Health Plans). It can confirm a new plan and its start date; whether an upcoming treatment is covered is decided by the plan itself — call its Member Services.",
 "who": "Anyone who needs health insurance can apply. Individuals and families may qualify for free or low-cost coverage through Medicaid, Child Health Plus, or the Essential Plan.",
 "website": "https://nystateofhealth.ny.gov/individual/",
 "email": "",
@@ -158701,10 +158706,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"mental-health--counseling"
+"medication-and-coverage--insurance-enrollment"
 ],
 "date_checked": "2026-12-14",
-"placed_by": "",
+"placed_by": "Sarge Dec 15, 2026: state health-plan marketplace misfiled under Mental health counseling (Maxine \"Plan Changed Mid-Treatment\")",
 "overview": "The New York State of Health Marketplace lets individuals and families compare and apply for health insurance plans. Applicants may also apply for financial assistance to lower coverage costs.",
 "services": [
 "Compare health plans",
@@ -158713,7 +158718,10 @@
 "Apply for Medicaid, Child Health Plus, or the Essential Plan"
 ],
 "checked_url": "https://nystateofhealth.ny.gov/individual/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"moved_from": [
+"mental-health--counseling"
+]
 },
 {
 "id": "TI-4591",
