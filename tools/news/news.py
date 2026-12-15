@@ -4,13 +4,19 @@
   python3 tools/news/news.py build  <county> [news_date]     -> renders the newest ready edition (or that date)
 Staged editions live in staging/news/<county>/<news_date>.json (the news day = the day before publishing).
 
-Renderer V2 — Flow-First Broadsheet (Scott's spec, Dec 15, 2026):
-stories flow in ruled columns; only the ear boxes, the Weather box, On This Day
-and the Stretch Your Dollar coupon are boxed. Playfair Display nameplate (no
-blackletter). Daily Picture / Daily Funny ride inside the page as data URIs —
-the build verifies each asset file exists and is non-empty before writing the
-page, and every <img> carries an onerror swap to a visible newsprint fallback
-card, never bare alt text."""
+Renderer V3 — Print-Fidelity pass (Dan's ruling, Dec 15, 2026: "look like a real
+newspaper page"): a genuine broadsheet front page. Playfair Display nameplate
+over a thick-thin rule with full folio furniture (Vol./No., Free line, county
+dateline, motto, weather ear). The lead story runs across the top — headline,
+deck (the summary's first sentence), credit line, then the rest of the story
+set in narrow justified columns. Everything below flows through 4–5 narrow
+newsprint columns with column rules: compact story blocks (headline, small-caps
+credit line, town dateline, justified hyphenated body ~13px). Flat paper, no
+shadows, no cards. Boxed only: ear boxes, Weather box, On This Day, and the
+dashed Stretch Your Dollar coupon. Daily Picture / Daily Funny ride inside the
+page as data URIs — the build verifies each asset exists and is non-empty
+before writing the page, and every <img> carries an onerror swap to a visible
+newsprint fallback card, never bare alt text."""
 import datetime as dt, glob, html, json, os, re, sys, urllib.parse
 COUNTIES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 SECTIONS = ['Local', 'Government', 'Schools', 'Safety', 'Weather', 'Health', 'Community', 'Business', 'Sports', 'High School Sports', 'Other']
@@ -48,74 +54,88 @@ TAIL = TAIL[:TAIL.index('</script>') + 9] + '\n<script src="/assets/signin-bar.j
 def long(d): return d.strftime('%A, %B ') + str(d.day) + d.strftime(', %Y')
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip('-')
 CSS = """
-.ppr{background:#e9e2cf;background-image:radial-gradient(#ddd2b2 1px,transparent 1px);background-size:5px 5px;padding:18px 10px 30px;font-family:'Libre Baskerville',Georgia,'Times New Roman',serif;color:#191715}
-.ppr .sheet{max-width:1180px;margin:0 auto;background:#f3ede0;border:1px solid #b9b09e;box-shadow:0 10px 30px rgba(25,23,21,.22);padding:20px 26px 16px}
+.ppr{background:#e6dec8;padding:10px 8px 22px;font-family:'Libre Baskerville',Georgia,'Times New Roman',serif;color:#191715}
+.ppr .sheet{max-width:1180px;margin:0 auto;background:#f3ede0;border:1px solid #8a7f63;padding:13px 20px 11px}
 .ppr a{color:#191715}
-.ppr .crumb{font:12px/1.4 system-ui,sans-serif;color:#5a5344;margin:0 0 10px}
+.ppr .crumb{font:11px/1.4 system-ui,sans-serif;color:#5a5344;margin:0 0 8px}
 .ppr .crumb a{color:#5a5344}
-.ppr .mastwrap{display:grid;grid-template-columns:190px 1fr 190px;gap:14px;align-items:center;padding-bottom:8px}
-.ppr .ear{border:1px solid #191715;background:#ebe3d1;padding:6px 8px;font:11px/1.35 system-ui,sans-serif;text-align:center;text-transform:uppercase;letter-spacing:.05em}
-.ppr .ear strong{display:block;font-size:12.5px;margin-bottom:2px}
+.ppr .topline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;font:10.5px/1.3 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.09em;color:#33302a;border-bottom:1px solid rgba(25,23,21,.45);padding-bottom:4px}
+.ppr .mastwrap{display:grid;grid-template-columns:178px 1fr 178px;gap:12px;align-items:center;padding:7px 0 6px}
+.ppr .ear{border:1px solid #191715;background:#ebe3d1;padding:5px 7px;font:10.5px/1.35 system-ui,sans-serif;text-align:center;text-transform:uppercase;letter-spacing:.05em}
+.ppr .ear strong{display:block;font-size:12px;margin-bottom:2px}
 .ppr .mast{text-align:center}
-.ppr .mast h1{font-family:'Playfair Display','Times New Roman',Georgia,serif;font-weight:900;font-size:clamp(40px,7vw,72px);line-height:1.02;letter-spacing:.01em;word-spacing:.06em;margin:0;color:#14100a}
-.ppr .folio{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;border-top:3px double #191715;border-bottom:1px solid #191715;padding:6px 2px;font:11.5px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em}
-.ppr .motto{display:flex;justify-content:space-between;gap:8px;font-style:italic;font-size:13.5px;color:#4a453e;border-bottom:1px solid rgba(25,23,21,.28);padding:6px 2px 8px}
-.ppr .inside{font:12.5px/1.6 system-ui,sans-serif;text-align:center;color:#4a453e;margin:8px 0 2px}
+.ppr .mast h1{font-family:'Playfair Display','Times New Roman',Georgia,serif;font-weight:900;font-size:clamp(38px,6.4vw,64px);line-height:1.0;letter-spacing:.01em;word-spacing:.06em;margin:0;color:#14100a}
+.ppr .tt{border-top:5px solid #191715;border-bottom:1px solid #191715;height:2px;margin-top:1px}
+.ppr .folio{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 8px;border-bottom:1px solid #191715;padding:5px 2px;font:11px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em}
+.ppr .motto{display:flex;justify-content:space-between;gap:8px;font-style:italic;font-size:12.5px;color:#4a453e;border-bottom:1px solid rgba(25,23,21,.28);padding:5px 2px 6px}
+.ppr .inside{font:11.5px/1.55 system-ui,sans-serif;text-align:center;color:#4a453e;margin:7px 0 0}
 .ppr .inside a{color:#191715;text-decoration:none;border-bottom:1px dotted #8a7f63;margin:0 4px;white-space:nowrap}
-.ppr .strip{display:flex;gap:0;margin:10px 0 2px;border-top:2px solid #191715;border-bottom:1px solid rgba(25,23,21,.28)}
-.ppr .strip .cell{flex:1;padding:9px 14px;min-width:0}
+.ppr .strip{display:flex;gap:0;margin-top:9px;border-top:2px solid #191715;border-bottom:1px solid rgba(25,23,21,.28)}
+.ppr .strip .cell{flex:1;padding:7px 11px;min-width:0}
 .ppr .strip .cell + .cell{border-left:1px solid rgba(25,23,21,.28)}
-.ppr .strip h3,.ppr .kick{font-family:'Playfair Display',Georgia,serif;font-size:12.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin:0 0 6px;border-bottom:1.5px solid #191715;padding-bottom:4px}
-.ppr .strip p{margin:.25rem 0;font-size:13.5px;line-height:1.45}
+.ppr .strip h3,.ppr .kick{font-family:'Playfair Display',Georgia,serif;font-size:11.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin:0 0 5px;border-bottom:1.5px solid #191715;padding-bottom:3px}
+.ppr .strip p{margin:.22rem 0;font-size:12.5px;line-height:1.42}
 .ppr .strip small{color:#4a453e}
-.ppr .wxbox{border:1.5px solid #191715;background:#ebe3d1;padding:8px 12px 9px}
+.ppr .wxbox{border:1.5px solid #191715;background:#ebe3d1;padding:7px 10px 8px}
 .ppr .wxbox h3{border-bottom:1px solid rgba(25,23,21,.4)}
-.ppr .radio{border-collapse:collapse;font-size:13px;width:100%}
-.ppr .radio td{padding:2px 4px;vertical-align:top;border-bottom:1px dotted rgba(25,23,21,.28)}
+.ppr .radio{border-collapse:collapse;font-size:12px;width:100%}
+.ppr .radio td{padding:2px 3px;vertical-align:top;border-bottom:1px dotted rgba(25,23,21,.28)}
 .ppr .radio tr:last-child td{border-bottom:none}
-.ppr .main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:0;align-items:start;margin-top:6px}
-.ppr .flow{padding-right:20px}
-.ppr .rail{border-left:1px solid rgba(25,23,21,.28);padding-left:18px;display:grid;gap:16px;align-content:start}
-.ppr .sechead{font-family:'Playfair Display',Georgia,serif;font-size:14px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin:16px 0 2px;border-bottom:2px solid #191715;padding-bottom:4px}
-.ppr .sechead:first-child{margin-top:4px}
-.ppr .story{border-bottom:1px solid rgba(25,23,21,.28);padding:9px 0}
-.ppr .story:last-child{border-bottom:none}
-.ppr .story h4{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:20px;line-height:1.22;margin:0 0 3px}
-.ppr .story h4 a{text-decoration:none}
-.ppr .story h4 a:hover{text-decoration:underline}
-.ppr .story.first h4{font-size:28px;font-weight:900}
-.ppr .story.first p{font-size:15px}
-.ppr .story.first p::first-letter{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:2.6em;line-height:.85;float:left;padding:3px 7px 0 0}
-.ppr .story .meta{font:11px/1.4 system-ui,sans-serif;color:#4a453e;text-transform:uppercase;letter-spacing:.05em}
-.ppr .story p{margin:.3rem 0 .1rem;font-size:14.5px;line-height:1.5}
-.ppr .brief{font-size:13.5px;line-height:1.45;padding:5px 0;border-bottom:1px dotted rgba(25,23,21,.28)}
-.ppr .brief:last-child{border-bottom:none}
+.ppr .lead{border-bottom:2px solid #191715;padding:9px 0 10px}
+.ppr .lead .kick{font-family:'Playfair Display',Georgia,serif;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-align:center;margin:0 0 5px;border-bottom:none;padding-bottom:0}
+.ppr .lead h2{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:clamp(23px,3.3vw,35px);line-height:1.09;text-align:center;margin:0 auto 3px;max-width:36ch}
+.ppr .lead h2 a{text-decoration:none}
+.ppr .lead h2 a:hover{text-decoration:underline}
+.ppr .lead .credit{text-align:center;font:10.5px/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.09em;color:#4a453e;margin:0 0 6px}
+.ppr .lead .deck{font-style:italic;font-size:15px;line-height:1.42;text-align:center;max-width:74ch;margin:0 auto 8px;color:#262019}
+.ppr .lead .cols3{column-count:3;column-gap:19px;column-rule:1px solid rgba(25,23,21,.30);font-size:13px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.ppr .lead .cols3 p{margin:0}
+.ppr .lead .cols3 p::first-letter{font-family:'Playfair Display',Georgia,serif;font-weight:900;font-size:2.55em;line-height:.85;float:left;padding:2px 6px 0 0}
+.ppr .dl{text-transform:uppercase;font-weight:700;font-size:.93em;letter-spacing:.02em}
+.ppr .picband{padding:10px 0 9px;border-bottom:1px solid rgba(25,23,21,.28)}
+.ppr .picband figure{max-width:470px;margin:0 auto}
+.ppr .picband .kick{text-align:center}
+.ppr .frame{border:1px solid #191715;padding:4px;background:#ebe3d1}
+.ppr .frame img{width:100%;height:auto;display:block;filter:grayscale(100%) contrast(1.12)}
+.ppr .cap{font-size:11.5px;font-style:italic;margin-top:5px;line-height:1.4;color:#33302a}
+.ppr .cap .cred{float:right;font-style:normal;font:10px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#4a453e;padding-left:10px}
+.ppr .cols{column-count:5;column-gap:17px;column-rule:1px solid rgba(25,23,21,.30);margin-top:10px}
+.ppr .sechead{font-family:'Playfair Display',Georgia,serif;font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;border-top:2px solid #191715;border-bottom:1px solid #191715;padding:3px 0 4px;margin:11px 0 7px;break-after:avoid;break-inside:avoid}
+.ppr .sechead:first-child{margin-top:0}
+.ppr .cstory{border-bottom:1px solid rgba(25,23,21,.30);padding-bottom:7px;margin-bottom:8px;break-inside:avoid}
+.ppr .cstory h4{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:15.5px;line-height:1.16;margin:0 0 2px}
+.ppr .cstory h4 a{text-decoration:none}
+.ppr .cstory h4 a:hover{text-decoration:underline}
+.ppr .cstory.top h4{font-size:18.5px;font-weight:900;line-height:1.14}
+.ppr .cstory .credit{font:9.5px/1.35 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#4a453e;margin:0 0 3px}
+.ppr .cstory p.body{margin:0;font-size:12.5px;line-height:1.4;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.ppr .brief{font-size:12.5px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto;padding-bottom:6px;margin:0 0 7px;border-bottom:1px dotted rgba(25,23,21,.30);break-inside:avoid}
 .ppr .brief a{font-family:'Playfair Display',Georgia,serif;font-weight:700;text-decoration:none}
 .ppr .brief a:hover{text-decoration:underline}
-.ppr .brief .meta{font:10.5px system-ui,sans-serif;color:#4a453e;text-transform:uppercase;letter-spacing:.05em}
-.ppr .scores{font-size:13.5px;line-height:1.5}
-.ppr .scores p{margin:.3rem 0}
-.ppr .scores .lg{font:10.5px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#4a453e}
-.ppr .frame{border:1px solid #191715;padding:5px;background:#ebe3d1}
-.ppr .frame img{width:100%;height:auto;display:block;filter:grayscale(100%) contrast(1.12)}
-.ppr .cap{font-size:12.5px;font-style:italic;margin-top:6px;line-height:1.4;color:#33302a}
-.ppr .caprule{border-bottom:1px solid rgba(25,23,21,.28);padding-bottom:8px}
-.ppr .callout{border:1.5px solid #191715;background:#ebe3d1;padding:9px 12px 10px}
-.ppr .callout h3{font-family:'Playfair Display',Georgia,serif;font-size:12.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;text-align:center;margin:0 0 7px;border-bottom:1px solid rgba(25,23,21,.4);padding-bottom:5px}
-.ppr .callout p{margin:.25rem 0;font-size:13.5px;line-height:1.45}
-.ppr .trivia .a{border-top:1px dotted #8a7f63;margin-top:6px;padding-top:6px;font-size:13.5px;line-height:1.45}
-.ppr .trivia p{margin:.2rem 0;font-size:13.5px;line-height:1.45}
-.ppr .picwide{margin:10px 0 2px}
-.ppr .coupon{border:2.5px dashed #8a2a1d;background:#fdf8ea;margin-top:16px;padding:10px 16px 12px}
-.ppr .coupon h3{font-family:'Playfair Display',Georgia,serif;text-align:center;letter-spacing:.14em;text-transform:uppercase;font-size:14px;margin:0 0 6px;color:#8a2a1d}
-.ppr .coupon .deal{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:19px;text-align:center;line-height:1.3;margin:2px 0 8px}
-.ppr .coupon table{margin:0 auto;font-size:14px}
+.ppr .brief .meta{font:9.5px system-ui,sans-serif;color:#4a453e;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.ppr .scores p{margin:0 0 5px;font-size:12.5px;line-height:1.4;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.ppr .scores .lg{display:block;font:9.5px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:#4a453e;margin-bottom:1px}
+.ppr .funny{break-inside:avoid;border-bottom:1px solid rgba(25,23,21,.30);padding-bottom:7px;margin-bottom:8px}
+.ppr .callout{border:1.5px solid #191715;background:#ebe3d1;padding:8px 10px 9px;break-inside:avoid;margin-bottom:8px}
+.ppr .callout h3{font-family:'Playfair Display',Georgia,serif;font-size:11.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;text-align:center;margin:0 0 6px;border-bottom:1px solid rgba(25,23,21,.4);padding-bottom:4px}
+.ppr .callout p{margin:.22rem 0;font-size:12.5px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.ppr .trivia{break-inside:avoid;border-bottom:1px solid rgba(25,23,21,.30);padding-bottom:7px;margin-bottom:8px}
+.ppr .trivia p{margin:.2rem 0;font-size:12.5px;line-height:1.42;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.ppr .trivia .a{border-top:1px dotted #8a7f63;margin-top:5px;padding-top:5px}
+.ppr .coupon{border:2.5px dashed #8a2a1d;background:#fdf8ea;margin-top:13px;padding:9px 14px 10px}
+.ppr .coupon h3{font-family:'Playfair Display',Georgia,serif;text-align:center;letter-spacing:.14em;text-transform:uppercase;font-size:13.5px;margin:0 0 5px;color:#8a2a1d}
+.ppr .coupon .deal{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:18px;text-align:center;line-height:1.3;margin:2px 0 7px}
+.ppr .coupon table{margin:0 auto;font-size:13px}
 .ppr .coupon td{padding:1.5px 8px;vertical-align:top}
-.ppr .coupon td.k{font-family:'Playfair Display',Georgia,serif;font-weight:700;text-transform:uppercase;font-size:11.5px;letter-spacing:.08em;white-space:nowrap;padding-top:4px}
-.ppr .coupon .fine{text-align:center;font-size:12px;color:#4a453e;font-style:italic;margin-top:7px}
-.ppr .arch{margin-top:14px;border-top:3px double #191715;padding-top:8px;font:13px/1.6 system-ui,sans-serif}
-.ppr .foot{margin-top:10px;border-top:1px solid #191715;padding-top:8px;font:12px/1.55 system-ui,sans-serif;color:#4a453e;text-align:center}
-@media (max-width:900px){.ppr .main{grid-template-columns:1fr}.ppr .flow{padding-right:0}.ppr .rail{border-left:none;padding-left:0;border-top:2px solid #191715;padding-top:12px;margin-top:8px}.ppr .mastwrap{grid-template-columns:1fr}.ppr .strip{flex-direction:column}.ppr .strip .cell + .cell{border-left:none;border-top:1px solid rgba(25,23,21,.28)}.ppr .motto{flex-direction:column;text-align:center;gap:2px}}
+.ppr .coupon td.k{font-family:'Playfair Display',Georgia,serif;font-weight:700;text-transform:uppercase;font-size:11px;letter-spacing:.08em;white-space:nowrap;padding-top:4px}
+.ppr .coupon .fine{text-align:center;font-size:11.5px;color:#4a453e;font-style:italic;margin-top:6px}
+.ppr .arch{margin-top:12px;border-top:3px double #191715;padding-top:7px;font:12.5px/1.6 system-ui,sans-serif}
+.ppr .foot{margin-top:9px;border-top:1px solid #191715;padding-top:7px;font:11.5px/1.55 system-ui,sans-serif;color:#4a453e;text-align:center}
+@media (max-width:1150px){.ppr .cols{column-count:4}}
+@media (max-width:950px){.ppr .cols{column-count:3}.ppr .lead .cols3{column-count:2}}
+@media (max-width:720px){.ppr .cols{column-count:2}}
+@media (max-width:640px){.ppr .mastwrap{grid-template-columns:1fr}.ppr .strip{flex-direction:column}.ppr .strip .cell + .cell{border-left:none;border-top:1px solid rgba(25,23,21,.28)}.ppr .motto{flex-direction:column;text-align:center;gap:2px}}
+@media (max-width:480px){.ppr .cols{column-count:1}.ppr .lead .cols3{column-count:1}}
 """
 
 
@@ -150,20 +170,38 @@ def _img_html(c, block, title, note, alt):
         return f'<img src="{uri}" alt="{e(alt)}" onerror="this.onerror=null;this.src=\'{fb}\'">'
     return f'<img src="{fb}" alt="{e(alt)}">'
 
-def _item_html(i, first=False):
-    t = str(i.get('published'))[11:16]
-    meta = ' · '.join(x for x in [e(i.get('town')), e(i['source']), (t and e(t))] if x)
+def _item_html(i, top=False):
     if not str(i.get('summary') or '').strip():
         # No summary on file: a clean one-line brief (headline + source), never a stub box.
+        meta = ' · '.join(x for x in [e(i['source']), e(i.get('town'))] if x)
         return f'<p class="brief"><a href="{e(i["url"])}" rel="nofollow noopener" target="_blank">{e(i["headline"])}</a> <span class="meta">· {meta}</span></p>'
-    cls = 'story first' if first else 'story'
+    dl = f'<span class="dl">{e(i["town"])} — </span>' if str(i.get('town') or '').strip() else ''
+    cls = 'cstory top' if top else 'cstory'
     return (f'<div class="{cls}"><h4><a href="{e(i["url"])}" rel="nofollow noopener" target="_blank">{e(i["headline"])}</a></h4>'
-            f'<div class="meta">{meta}</div><p>{e(i["summary"])}</p></div>')
+            f'<p class="credit">{e(i["source"])}</p><p class="body">{dl}{e(i["summary"])}</p></div>')
+
+def _lead_html(i):
+    """The lead story across the top: kicker, headline, credit line, a deck
+    (the summary's first sentence) and the rest of the story set in narrow
+    justified columns with a drop cap and a town dateline. Only text from the
+    item itself — nothing added. No byline is ever invented: the credit line
+    is the source name as published (the JSON carries no author field)."""
+    s = str(i.get('summary') or '').strip()
+    m = re.match(r'^(.*?[.!?])\s+(.*)$', s, re.S)
+    deck, body = (m.group(1), m.group(2)) if m else ('', s)
+    credit = ' · '.join(x for x in [e(i['source']), e(i.get('town'))] if x)
+    dl = f'<span class="dl">{e(i["town"])} — </span>' if str(i.get('town') or '').strip() else ''
+    h = ['<div class="lead" id="sec-big-stories"><p class="kick">Big Stories</p>']
+    h.append(f'<h2><a href="{e(i["url"])}" rel="nofollow noopener" target="_blank">{e(i["headline"])}</a></h2>')
+    h.append(f'<p class="credit">{credit}</p>')
+    if deck: h.append(f'<p class="deck">{e(deck)}</p>')
+    if body: h.append(f'<div class="cols3"><p>{dl}{e(body)}</p></div>')
+    h.append('</div>')
+    return ''.join(h)
 
 def render(c, ed, keep, archive):
     nd = dt.date.fromisoformat(ed['news_date']); pd = dt.date.fromisoformat(ed['publish_date']); N = COUNTIES[c]
     ex = ed.get('extras') or {}
-    thin = len(keep) <= 3
     B = []
     B.append('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">')
     B.append(f"<title>Yesterday's News · {e(long(nd))} · {N} Resources Hub</title>")
@@ -175,12 +213,19 @@ def render(c, ed, keep, archive):
     B.append('<div class="ppr"><div class="sheet">')
     B.append(f'<p class="crumb"><a href="/">← {N} Resources Hub — Home</a> · <a href="/news/">Yesterday\'s News — all editions</a></p>')
     wx = ex.get('weather_box') or {}
-    # masthead: ear boxes + Playfair nameplate (V2 — no blackletter)
+    town = wx.get('town') or (ex.get('almanac') or {}).get('town') or N
+    # nameplate block: folio topline (Vol./No. · county dateline · Free),
+    # ear boxes + Playfair nameplate, thick-thin rule, folio line, motto row
+    B.append('<div class="topline">'
+             f'<span>Vol. I · No. {nd.day}</span>'
+             f'<span>{e(town)}, N.Y. — {e(long(nd))}</span>'
+             '<span>Free</span></div>')
     B.append('<div class="mastwrap">'
              f'<div class="ear"><strong>Free · Local Edition</strong>{N} County, New York</div>'
              '<div class="mast"><h1>Yesterday&rsquo;s News</h1></div>'
-             f'<div class="ear"><strong>No. {nd.day} · The Weather</strong>{e(wx.get("line", "Yesterday\'s news, gathered nightly"))}</div>'
+             f'<div class="ear"><strong>The Weather</strong>{e(wx.get("line", "Yesterday\'s news, gathered nightly"))}</div>'
              '</div>')
+    B.append('<div class="tt"></div>')
     B.append(f'<div class="folio"><span>{e(long(nd))}</span><span>{N} County Edition</span><span>Published {e(pd.strftime("%B"))} {pd.day}, {pd.year}</span></div>')
     B.append('<div class="motto"><span>All the news from yesterday</span><span>Gathered nightly, printed by midnight</span><span>Read it with your coffee</span></div>')
     # place items
@@ -213,43 +258,42 @@ def render(c, ed, keep, archive):
         strip.append(f'<div class="cell"><h3>Almanac — Today</h3><p>Sunrise <b>{e(a["sunrise"])}</b> · Sunset <b>{e(a["sunset"])}</b><br>Daylight: {e(a["daylight"])} over {e(a["town"])}</p></div>')
     if strip:
         B.append('<div class="strip">' + ''.join(strip) + '</div>')
-    # rail blocks: Daily Picture + Daily Funny (thin frames, in the flow),
-    # On This Day (boxed), Daily Trivia (ruled item)
-    pic_html = ''
+    # lead story across the top, its text set in narrow columns
+    if big:
+        B.append(_lead_html(big[0]))
+    # Daily Picture: front-page photo size, in the flow under the lead —
+    # thin frame, small italic caption, right-aligned illustration credit
     if ex.get('picture'):
         pic = ex['picture']
-        pic_html = ('<div><h3 class="kick">The Daily Picture</h3><div class="frame">'
-                    + _img_html(c, pic, 'The Daily Picture', 'Illustration unavailable for this edition', 'Black and white newspaper illustration')
-                    + f'</div><p class="cap caprule">{e(pic.get("caption",""))}<br><small>{e(pic.get("credit","Illustration"))} — an illustration, not a photograph.</small></p></div>')
-    rail = []
-    if ex.get('funny'):
-        f = ex['funny']
-        rail.append('<div><h3 class="kick">The Daily Funny</h3><div class="frame">'
-                    + _img_html(c, f, 'The Daily Funny', 'Cartoon panel unavailable for this edition', 'The Daily Funny cartoon')
-                    + f'</div><p class="cap caprule">By {e(f.get("credit",""))}</p></div>')
-    if ex.get('on_this_day'):
-        rows = ''.join(f'<p><b>{e(o["year"])}</b> — {e(o["text"])}</p>' for o in ex['on_this_day'])
-        rail.append(f'<div class="callout"><h3>On This Day</h3>{rows}</div>')
-    if ex.get('trivia'):
-        t = ex['trivia']
-        rail.append(f'<div class="trivia"><h3 class="kick">Daily Trivia</h3><p>{e(t["q"])}</p><p class="a"><b>Answer:</b> {e(t["a"])}</p></div>')
-    # main flow: Big Stories lead, then sections in order (Sports low, per Scott's layout ruling)
-    flow = []
-    if big:
-        flow.append('<h2 class="sechead" id="sec-big-stories">Big Stories</h2>' + ''.join(_item_html(i, first=(n == 0)) for n, i in enumerate(big)))
+        B.append('<div class="picband"><figure><h3 class="kick">The Daily Picture</h3><div class="frame">'
+                 + _img_html(c, pic, 'The Daily Picture', 'Illustration unavailable for this edition', 'Black and white newspaper illustration')
+                 + f'</div><figcaption class="cap"><span class="cred">Illustration — Yesterday&rsquo;s News</span>{e(pic.get("caption",""))}</figcaption></figure></div>')
+    # the rest of the front page: narrow newsprint columns with column rules.
+    # Sections run in order, Sports low, High School Sports its own head;
+    # the Funny, On This Day and Trivia close the columns like an inside page.
+    cols = []
+    if len(big) > 1:
+        cols.append('<h2 class="sechead">Big Stories</h2>' + ''.join(_item_html(i, top=True) for i in big[1:]))
     for s in SECTIONS:
         its = [i for i in rest if i.get('section') == s]
         if not its: continue
-        flow.append(f'<h2 class="sechead" id="sec-{slug(s)}">{e(DISPLAY.get(s, s))}</h2>' + ''.join(_item_html(i) for i in its))
+        cols.append(f'<h2 class="sechead" id="sec-{slug(s)}">{e(DISPLAY.get(s, s))}</h2>' + ''.join(_item_html(i) for i in its))
         if s == 'Sports' and ex.get('ny_scores'):
-            rows = ''.join(f'<p><span class="lg"><b>{e(x["league"])} · {e(x["day"])}</b></span><br>{e(x["text"])}</p>' for x in ex['ny_scores'])
-            flow.append(f'<h2 class="sechead" id="sec-ny-scores">New York Scores</h2><div class="scores">{rows}</div>')
-    if thin and pic_html:
-        B.append(f'<div class="picwide">{pic_html}</div>')
-        B.append(f'<div class="main"><div class="flow">' + ''.join(flow) + '</div><div class="rail">' + ''.join(rail) + '</div></div>')
-    else:
-        if pic_html: rail.insert(0, pic_html)
-        B.append(f'<div class="main"><div class="flow">' + ''.join(flow) + '</div><div class="rail">' + ''.join(rail) + '</div></div>')
+            rows = ''.join(f'<p><span class="lg"><b>{e(x["league"])} · {e(x["day"])}</b></span>{e(x["text"])}</p>' for x in ex['ny_scores'])
+            cols.append(f'<h2 class="sechead" id="sec-ny-scores">New York Scores</h2><div class="scores">{rows}</div>')
+    if ex.get('funny'):
+        f = ex['funny']
+        cols.append('<div class="funny"><h3 class="kick">The Daily Funny</h3><div class="frame">'
+                    + _img_html(c, f, 'The Daily Funny', 'Cartoon panel unavailable for this edition', 'The Daily Funny cartoon')
+                    + f'</div><p class="cap">By {e(f.get("credit",""))}</p></div>')
+    if ex.get('on_this_day'):
+        rows = ''.join(f'<p><b>{e(o["year"])}</b> — {e(o["text"])}</p>' for o in ex['on_this_day'])
+        cols.append(f'<div class="callout"><h3>On This Day</h3>{rows}</div>')
+    if ex.get('trivia'):
+        t = ex['trivia']
+        cols.append(f'<div class="trivia"><h3 class="kick">Daily Trivia</h3><p>{e(t["q"])}</p><p class="a"><b>Answer:</b> {e(t["a"])}</p></div>')
+    if cols:
+        B.append('<div class="cols">' + ''.join(cols) + '</div>')
     if ex.get('coupon'):
         cp = ex['coupon']
         B.append('<div class="coupon" id="sec-stretch-your-dollar"><h3>✂ &nbsp;Stretch Your Dollar&nbsp; ✂</h3>'
