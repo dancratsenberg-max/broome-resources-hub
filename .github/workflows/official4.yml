@@ -1,0 +1,25 @@
+name: Official registries pull 4 (NY open data, round 2)
+# More NY open-data registries for listings that still have no official facts.
+# Commits rows to work/off4-nyopen2 (data only; nothing deploys).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - run: python3 tools/fill/official2.py /tmp/off nyopen2
+        env:
+          NYQ: "retail food stores|liquor authority active licenses|motor vehicle repair shops|motor vehicle dealers registered|fire departments|cemeteries|state park facilities|child care regulated programs|food service establishments|veterinarians|places of worship|farm products dealers|pesticide applicator businesses|plumbing|electrical contractors|funeral firms"
+      - name: Commit
+        run: |
+          git config user.name "Sarge (find action)"; git config user.email "sarge@resourcehubs.org"
+          git checkout --orphan work/off4-nyopen2
+          git rm -rq --cached . ; mkdir -p out; cp /tmp/off/*.json out/
+          git add out; git commit -qm "off4 nyopen2 $(date -u +%F)"
+          git push -f origin work/off4-nyopen2

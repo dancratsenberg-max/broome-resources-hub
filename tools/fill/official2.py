@@ -71,9 +71,10 @@ if 'nces' in ONLY: run('nces', nces)
 # 4. data.ny.gov licensing files, found through the Socrata catalog
 def nyopen():
     found = {}
-    for q in ['appearance enhancement', 'real estate brokers', 'licensed businesses department of state',
+    QS = os.environ.get('NYQ', '').split('|') if os.environ.get('NYQ') else ['appearance enhancement', 'real estate brokers', 'licensed businesses department of state',
               'barber', 'home inspectors', 'security guard companies', 'adult care facilities', 'nursing homes',
-              'pharmacies', 'child care regulated programs', 'libraries public', 'farmers markets', 'veterinary']:
+              'pharmacies', 'child care regulated programs', 'libraries public', 'farmers markets', 'veterinary']
+    for q in QS:
         try:
             d = json.loads(get('https://api.us.socrata.com/api/catalog/v1?' + urllib.parse.urlencode(
                 {'domains': 'data.ny.gov,health.data.ny.gov', 'q': q, 'only': 'datasets', 'limit': 6})))
@@ -107,7 +108,7 @@ def nyopen():
             save(f"ny_{ds['id']}", rows, f"{ds['domain']} {ds['name']}")
         except Exception as e:
             report[f"ny_{ds['id']}"] = {'error': repr(e)[:300], 'name': ds['name']}
-if 'nyopen' in ONLY: run('nyopen', nyopen)
+if 'nyopen' in ONLY or 'nyopen2' in ONLY: run('nyopen', nyopen)
 
 json.dump(report, open(f'{OUT}/report.json', 'w'), indent=1)
 print(json.dumps(report, indent=1))
