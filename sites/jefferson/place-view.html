@@ -64,12 +64,14 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  if(src) refs+='<li><a href="'+esc(src)+'" rel="nofollow noopener">'+esc(src)+'</a> — where this listing\'s facts came from.</li>';
  if(web&&web!==src) refs+='<li><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web)+'</a> — the organization\'s own website.</li>';
  if(r.verification) refs+='<li>How this listing was checked: '+esc(r.verification)+'.</li>';
+ var offhtml=(r.official&&r.official.facts&&r.official.facts.length)?'<ul>'+r.official.facts.map(function(f){return '<li>'+esc(f)+' <small>Source: <a href="'+esc(r.official.url)+'" rel="nofollow noopener">'+esc(r.official.registry)+'</a>, checked '+esc(r.official.date)+'</small></li>'}).join('')+'</ul>':'';
  if(r.official) refs+='<li><a href="'+esc(r.official.url)+'" rel="nofollow noopener">'+esc(r.official.registry)+'</a> — listed there as “'+esc(r.official.listed_as||'')+'”; matched by '+esc(r.official.match)+', checked '+esc(r.official.date)+'.</li>';
  if(r.website_status) refs+='<li>Website: '+esc(r.website_status)+'. Call to confirm before you go.</li>';
  if(r.checked_url) refs+='<li><a href="'+esc(r.checked_url)+'" rel="nofollow noopener">'+esc(r.checked_url)+'</a> — the organization\'s own site, read '+esc(r.date_checked||'')+' for this page.</li>';
  refs+='<li>Hub listing record '+esc(r.id)+' ('+COUNTY+' County). '+(r.date_checked?'Last checked '+esc(r.date_checked)+'.':'Date last checked is not recorded on this record yet.')+'</li>';
  var svc=(r.services&&r.services.length)?'<ul>'+r.services.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'';
  var secs=[['overview','Overview',what?'<p>'+esc(what)+'</p>':'<p class="thin">No description yet.</p>']].concat(svc?[['services','Services',svc]]:[]).concat([['who','Who qualifies',who?'<p>'+esc(who)+'</p>':'<p>Not listed. Ask when you call.</p>'],['get-in','How to get in',how||'<p>Call first to check hours and what to bring.</p>'],['refs','References','<ol class="refs">'+refs+'</ol>']]);
+ if(offhtml){var ri=secs.findIndex(function(s){return s[0]==='refs'||s[0]==='references'});secs.splice(ri<0?secs.length:ri,0,['official','Official record',offhtml]);}
  var rail='<nav class="wk-rail" aria-label="Contents"><b>Contents</b><a href="#top">(Top)</a>'+secs.map(function(s){return '<a href="#'+s[0]+'">'+s[1]+'</a>'}).join('')+'</nav>';
  var body=secs.map(function(s){return '<details id="'+s[0]+'" open><summary>'+s[1]+'</summary>'+s[2]+'</details>'}).join('');
  function nl(a){return a.map(function(x){return '<li><a href="/place/'+esc(x[0])+'">'+esc(x[1]||x[0])+'</a></li>'}).join('')}
