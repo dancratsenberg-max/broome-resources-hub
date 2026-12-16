@@ -3,7 +3,7 @@
 
   python3 tools/apps/place_apps.py <county>      idempotent; rewrites only the marked block
 
-Each matched sub page gets one "Tools for this" group at the front of its existing
+Each matched sub page gets one "Mini-apps for this shelf" group at the front of its existing
 workspace nav (nav.brh78-nav). Only apps that exist in that county's own tree are linked.
 Rules live in PLACEMENT below: a shelf matches a rule by exact shelf slug or by lane prefix.
 Re-running replaces the block, so changing a rule and re-running is the whole edit.
@@ -54,7 +54,7 @@ def run(c):
             if s0 != s: open(p, 'w', encoding='utf-8').write(s0)
             skipped += 1; continue
         k = s0.find('>', k) + 1
-        blk = MARK_A + '<details open><summary>Tools for this</summary><div class="brh78-links">' + ''.join(f'<a href="/apps/{u}">{l.replace("&", "&amp;")}</a>' for u, l in have) + '</div></details>' + MARK_B
+        blk = MARK_A + '<details open><summary>Mini-apps for this shelf</summary><div class="brh78-links">' + ''.join(f'<a href="/apps/{u}">{l.replace("&", "&amp;")}</a>' for u, l in have) + '</div></details>' + MARK_B
         s1 = s0[:k] + blk + s0[k:]
         if s1 != s: open(p, 'w', encoding='utf-8').write(s1); n += 1
     print({'county': c, 'pages_with_tools': n, 'no_match': skipped})
