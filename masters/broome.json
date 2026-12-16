@@ -292556,7 +292556,7 @@
 "county": "Broome",
 "town": "Binghamton",
 "address": "5 Merrick St, Binghamton, NY",
-"phone": "722-898-7232",
+"phone": "607-722-8987",
 "source": "https://www.frsinc.org/",
 "description": "Outpatient treatment & clinics in Binghamton.",
 "hours": "",
@@ -292579,10 +292579,10 @@
 "shelves": [
 "addiction-and-recovery--outpatient-treatment"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "website_parent": "https://www.frsinc.org/",
-"checked_url": "https://www.frsinc.org/residential-reintegration-for-men",
+"checked_url": "https://broomecountyny.gov/mh/alcohol&substanceuseservices",
 "official": {
 "registry": "NYS Department of Health food service permits",
 "listed_as": "FAIRVIEW RECOVERY SERVICES, INC.",
@@ -292594,7 +292594,7 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: malformed phone fixed; Fairview residential line per county Mental Health page"
 },
 {
 "id": "P-16968",
@@ -305481,7 +305481,7 @@
 {
 "id": "P-17228",
 "name": "FAMILY ENRICHMENT NETWORK-CHERRY ST.",
-"category": "Restaurants",
+"category": "Daycare",
 "county": "Broome",
 "town": "Johnson City",
 "address": "30 CHERRY STREET, JOHNSON CITY, NY",
@@ -305490,8 +305490,8 @@
 "description": "Food service establishment — restaurant, event kitchen or club (Broome County health-department food permit).",
 "hours": "",
 "schedule": null,
-"lane": "Restaurants & Dining",
-"sub": "Restaurants",
+"lane": "Child Care, Children & Youth",
+"sub": "Daycare",
 "delivery": null,
 "title": "FAMILY ENRICHMENT NETWORK-CHERRY ST.",
 "what": "Food service establishment — restaurant, event kitchen or club (Broome County health-department food permit).",
@@ -305506,7 +305506,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"child-care-children-and-youth--daycare"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15, 2026: food-service permit records were mislabeled \"Community clinics & primary care\" (same defect as P-17364 The Little Oak; Maxine filings \"Approval Names the Wrong Facility\", \"Field Trip\")",
@@ -305528,7 +305528,8 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"restaurants-and-dining--restaurants"
 ],
 "overview": "Family Enrichment Network of Greater Binghamton offers programs in care coordination, special education, early childhood education, and community services. The site lists services including Head Start, family support, housing, and nutrition education.",
 "services": [
@@ -305542,7 +305543,7 @@
 "Affordable housing"
 ],
 "checked_url": "https://familyenrichment.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: Family Enrichment Network child care center was on Restaurants"
 },
 {
 "id": "P-17229",
@@ -321322,7 +321323,7 @@
 {
 "id": "P-17504",
 "name": "FAMILY ENRICHMENT NETWORK-WILSON",
-"category": "Restaurants",
+"category": "Daycare",
 "county": "Broome",
 "town": "Binghamton",
 "address": "287 Prospect STREET, BINGHAMTON, NY",
@@ -321331,8 +321332,8 @@
 "description": "Food service establishment — restaurant, event kitchen or club (Broome County health-department food permit).",
 "hours": "",
 "schedule": null,
-"lane": "Restaurants & Dining",
-"sub": "Restaurants",
+"lane": "Child Care, Children & Youth",
+"sub": "Daycare",
 "delivery": null,
 "title": "FAMILY ENRICHMENT NETWORK-WILSON",
 "what": "Food service establishment — restaurant, event kitchen or club (Broome County health-department food permit).",
@@ -321347,7 +321348,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"child-care-children-and-youth--daycare"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15, 2026: food-service permit records were mislabeled \"Community clinics & primary care\" (same defect as P-17364 The Little Oak; Maxine filings \"Approval Names the Wrong Facility\", \"Field Trip\")",
@@ -321369,7 +321370,8 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"restaurants-and-dining--restaurants"
 ],
 "overview": "Family Enrichment Network of Greater Binghamton offers programs and services including care coordination, special education, Head Start, community services, family support, and housing support.",
 "services": [
@@ -321383,7 +321385,7 @@
 "Affordable housing"
 ],
 "checked_url": "https://familyenrichment.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: Family Enrichment Network child care center was on Restaurants"
 },
 {
 "id": "P-17506",
@@ -357834,7 +357836,7 @@
 {
 "id": "P-18407",
 "name": "Addiction Center of Broome County",
-"category": "Food pantries",
+"category": "Medication-assisted treatment",
 "county": "Broome",
 "town": "Binghamton",
 "address": "30 West State Street, Binghamton, NY",
@@ -357869,8 +357871,8 @@
 "end": "16:00"
 }
 ],
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Addiction & Recovery",
+"sub": "Medication-assisted treatment",
 "delivery": null,
 "title": "Addiction Center of Broome County",
 "what": "Programs: Food Pantry; Vivery/AccessFood",
@@ -357885,7 +357887,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-pantries"
+"addiction-and-recovery--medication-assisted-treatment"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -357901,7 +357903,7 @@
 "Certified recovery peer advocates"
 ],
 "checked_url": "https://acbcservices.org",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: Addiction Center of Broome County was on Food pantries",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -357918,7 +357920,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"moved_from": [
+"food-assistance--food-pantries"
+]
 },
 {
 "id": "P-18408",
@@ -372417,7 +372422,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-18815",
@@ -373154,7 +373161,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-18837",
@@ -373966,7 +373975,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-1886",
@@ -374533,7 +374544,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-18875",
@@ -376585,7 +376598,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-18938",
@@ -383615,7 +383630,8 @@
 "Local post programs"
 ],
 "checked_url": "https://mylegion.org/personifyebusiness/Post-Detail?@IP_IDENTITY_MCID=00035058300L&@IP_IDENTITY_SCID=0",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-19138",
@@ -383648,7 +383664,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-1914",
@@ -388630,7 +388648,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-19281",
@@ -396454,7 +396474,7 @@
 "county": "Broome",
 "town": "",
 "address": "Online, statewide.",
-"phone": "607-778-2278",
+"phone": "866-946-9733",
 "source": "https://opwdd.ny.gov",
 "description": "A starting-point gateway from the NY Connects Helpful Links page: Office for People With Developmental Disabilities (OPWDD) – Front Door Home. Use it as a doorway to that agency's long-term services and supports information.",
 "hours": "",
@@ -396477,8 +396497,10 @@
 "shelves": [
 "disability-and-accessibility--developmental-disability-services"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-16",
+"placed_by": "",
+"fill_note": "Dec 16 2026 Sarge: OPWDD Front Door line per opwdd.ny.gov (was 607-778-2278)",
+"checked_url": "https://opwdd.ny.gov/get-started/front-door"
 },
 {
 "id": "P-1950",
@@ -408157,7 +408179,7 @@
 "Canteen"
 ],
 "checked_url": "https://mylegion.org/personifyebusiness/Post-Detail?@IP_IDENTITY_MCID=00035006100L&@IP_IDENTITY_SCID=0",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
 "official": {
 "registry": "NYS Department of Health food service inspections",
 "listed_as": "AMERICAN LEGION POST #61",
@@ -408172,7 +408194,8 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-19837",
@@ -416150,7 +416173,7 @@
 "county": "Broome",
 "town": "",
 "address": "Online, statewide.",
-"phone": "607-778-2278",
+"phone": "866-946-9733",
 "source": "https://opwdd.ny.gov",
 "description": "A starting-point gateway from the NY Connects Helpful Links page: OPWDD – Access Supports. Use it as a doorway to that agency's long-term services and supports information.",
 "hours": "",
@@ -416173,8 +416196,10 @@
 "shelves": [
 "disability-and-accessibility--developmental-disability-services"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-16",
+"placed_by": "",
+"fill_note": "Dec 16 2026 Sarge: OPWDD Front Door line per opwdd.ny.gov (was 607-778-2278)",
+"checked_url": "https://opwdd.ny.gov/get-started/front-door"
 },
 {
 "id": "P-2010",
@@ -417755,7 +417780,8 @@
 "Veterans peer support project"
 ],
 "checked_url": "https://www.tiogacountyny.gov/departments/veterans-service-agency",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: Tioga County office, not Broome; already in the Tioga master as TI-1873",
+"pulled": "Tioga County office, not Broome; already in the Tioga master as TI-1873"
 },
 {
 "id": "P-20138",
@@ -417791,7 +417817,8 @@
 "placed_by": "",
 "overview": "Tioga County is a member of the Joseph P. Dwyer Veterans Peer Support Project. The provided site text identifies the county Veterans’ Service Agency as the contact for the project.",
 "checked_url": "https://www.tiogacountyny.gov/departments/veterans-service-agency",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: Tioga County office, not Broome; already in the Tioga master as TI-1874",
+"pulled": "Tioga County office, not Broome; already in the Tioga master as TI-1874"
 },
 {
 "id": "P-20139",
@@ -421041,7 +421068,8 @@
 "placed_by": "",
 "overview": "This is the Tioga County government page for the Public Defender. The provided text does not describe its services or role.",
 "checked_url": "https://www.tiogacountyny.gov/departments/public-defender/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: Tioga County office, not Broome; already in the Tioga master as TI-2890",
+"pulled": "Tioga County office, not Broome; already in the Tioga master as TI-2890"
 },
 {
 "id": "P-2024",
@@ -421598,7 +421626,8 @@
 "Payments for assigned counsel services"
 ],
 "checked_url": "https://www.tiogacountyny.gov/programs-agencies/assigned-counsel/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: Tioga County office, not Broome; already in the Tioga master as TI-3093",
+"pulled": "Tioga County office, not Broome; already in the Tioga master as TI-3093"
 },
 {
 "id": "P-20257",
@@ -425491,7 +425520,7 @@
 "county": "Broome",
 "town": "City Of Binghamton",
 "address": "135 E. Frederick St.",
-"phone": "607-724-1111 ext. 385",
+"phone": "607-724-2111 ext. 385",
 "source": "https://www.stic-cil.org/education-advocacy",
 "description": "Special education advocacy: STIC's Education Advocate provides information about education-related laws and regulations, the Committees on Special Education and Individualized Education Programs, helps parents understand their children's rights, and can advocate with them at CSE and other school meetings. Per STIC's own site, Education Advocacy is available free of charge to any family of a child identified or suspected of having a disability — a confirmed diagnosis is not required. Program contact: Amy Harrington. The Education Advocate is not an attorney and does not provide legal advice. ST",
 "hours": "",
@@ -425514,11 +425543,11 @@
 "shelves": [
 "disability-and-accessibility--special-education-support"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "Southern Tier Independence Center has an Education Advocacy page. The site text does not provide further details about the program.",
-"checked_url": "https://www.stic-cil.org/education-advocacy",
-"fill_note": "detail read from the org's own site",
+"checked_url": "https://stic-cil.org",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: STIC main line is 724-2111 (was 724-1111)",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -431347,7 +431376,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-20514",
@@ -431622,7 +431653,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-20521",
@@ -432886,7 +432919,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-20558",
@@ -432919,7 +432954,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-20559",
@@ -437585,7 +437622,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-20691",
@@ -441422,7 +441461,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-20795",
@@ -446666,7 +446707,9 @@
 "veterans--veteran-posts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)",
+"fill_note": "Dec 16 2026 Sarge: pulled: Jefferson County post, not Broome (matching record in the Jefferson master, or a Jefferson place name)"
 },
 {
 "id": "P-20962",
@@ -457637,7 +457680,7 @@
 "category": "Daycare",
 "county": "Broome",
 "town": null,
-"address": "36-42 Main St",
+"address": "Career & Community Services Center, 501 Reynolds Road, Johnson City, NY 13790",
 "phone": "607-778-2628",
 "source": "https://gobroomecounty.com",
 "description": "Authorizes child care subsidy eligible TANF + low income families. Day Care Unit DSS.",
@@ -457661,8 +457704,11 @@
 "shelves": [
 "child-care-children-and-youth--daycare"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-16",
+"placed_by": "",
+"address_was": "36-42 Main St",
+"fill_note": "Dec 16 2026 Sarge: county Day Care Unit page",
+"checked_url": "https://www.broomecountyny.gov/dss/other/daycareunit"
 },
 {
 "id": "P-21326",
@@ -517859,7 +517905,7 @@
 "category": "Veteran posts",
 "county": "Broome",
 "town": "Binghamton",
-"address": "44 Hawley St #4, Binghamton",
+"address": "Broome County Veterans Center, 11 Frederick Street, Binghamton, NY 13901",
 "phone": "+16077782147",
 "source": "http://gobroomecounty.com/",
 "description": "",
@@ -517884,15 +517930,16 @@
 "veterans--veteran-posts",
 "government-and-public-services--county-offices"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "Broome County’s website lists Veterans Assistance among its services. The site does not describe the assistance offered.",
 "services": [
 "Veterans assistance"
 ],
-"checked_url": "http://gobroomecounty.com/",
-"fill_note": "detail read from the org's own site",
-"refresh_card": true
+"checked_url": "https://broomecountyny.gov/veterans",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: county Veterans page",
+"refresh_card": true,
+"address_was": "44 Hawley St #4, Binghamton"
 },
 {
 "id": "P-22689",
@@ -548769,7 +548816,7 @@
 {
 "id": "P-23540",
 "name": "Health Insurance Assistance - Mothers and Babies - Mothers and Babies Perinatal Network of South Central New York",
-"category": "Insurance agents",
+"category": "Insurance enrollment",
 "county": "Broome",
 "town": "Johnson City",
 "address": "346 Grand Ave, Johnson City",
@@ -548778,8 +548825,8 @@
 "description": "One of several community based organizations working to ensure that every individual, family, and sm...",
 "hours": "",
 "schedule": null,
-"lane": "Banking & Personal Finance",
-"sub": "Insurance agents",
+"lane": "Medication & Coverage",
+"sub": "Insurance enrollment",
 "delivery": null,
 "title": "Health Insurance Assistance - Mothers and Babies - Mothers and Babies Perinatal Network of South Central New York",
 "what": "One of several community based organizations working to ensure that every individual, family, and sm...",
@@ -548794,7 +548841,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"banking-and-personal-finance--insurance-agents"
+"medication-and-coverage--insurance-enrollment"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -548804,7 +548851,10 @@
 "Care coordination and navigation"
 ],
 "checked_url": "https://mothersandbabies.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: Mothers & Babies insurance help was on Insurance agents",
+"moved_from": [
+"banking-and-personal-finance--insurance-agents"
+]
 },
 {
 "id": "P-23541",
@@ -563480,9 +563530,9 @@
 "category": "Public benefits",
 "county": "Broome",
 "town": "Binghamton",
-"address": "Apply through Broome County DSS, 36-42 Main Street, Binghamton, NY 13905, or online.",
-"phone": "607-778-1100",
-"source": "https://mybenefits.ny.gov",
+"address": "Apply through Social Security: online at ssa.gov, by phone, or at the Binghamton Social Security office, 2 Court St, Suite 300.",
+"phone": "1-800-772-1213",
+"source": "https://www.ssa.gov/ssi",
 "description": "The state's Disability Determination Services reviews medical evidence for Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI) claims filed with the Social Security Administration.",
 "hours": "",
 "schedule": null,
@@ -563492,7 +563542,7 @@
 "title": "SSI / Disability Determinations",
 "what": "The state's Disability Determination Services reviews medical evidence for Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI) claims filed with the Social Security Administration.",
 "who": "New York State residents who meet the program's rules.",
-"website": "https://mybenefits.ny.gov",
+"website": "https://www.ssa.gov/ssi",
 "email": "",
 "apply": "",
 "cost": "",
@@ -563504,9 +563554,13 @@
 "shelves": [
 "money-bills-and-benefits--public-benefits"
 ],
-"date_checked": "",
+"date_checked": "2026-12-16",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Apply through Broome County DSS, 36-42 Main Street, Binghamton, NY 13905, or online.",
+"fill_note": "Dec 16 2026 Sarge: SSI and SSDI are filed with Social Security, not DSS | Dec 16 2026 Sarge: Social Security national line | Dec 16 2026 Sarge: Social Security SSI page",
+"checked_url": "https://www.ssa.gov/ssi",
+"website_was": "https://mybenefits.ny.gov"
 },
 {
 "id": "P-2390",
@@ -596563,7 +596617,7 @@
 {
 "id": "P-24756",
 "name": "Fairview Alcoholism Crisis Center",
-"category": "Primary care",
+"category": "Detox & withdrawal management",
 "county": "Broome",
 "town": "City Of Binghamton",
 "address": "247 Court St",
@@ -596572,8 +596626,8 @@
 "description": "Substance use disorder services — residential stabilization and reintegration programs, Medication Assisted Treatment (MAT), vocational counseling, recreation therapy, mental health services, case management and peer support",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Addiction & Recovery",
+"sub": "Detox & withdrawal management",
 "delivery": null,
 "title": "Fairview Alcoholism Crisis Center",
 "what": "Substance use disorder services — residential stabilization and reintegration programs, Medication Assisted Treatment (MAT), vocational counseling, recreation therapy, mental health services, case management and peer support",
@@ -596588,11 +596642,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"addiction-and-recovery--detox-and-withdrawal-management"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"moved_from": [
+"healthcare--primary-care"
+],
+"fill_note": "Dec 16 2026 Sarge: Fairview crisis center was on Primary care"
 },
 {
 "id": "P-24757",
@@ -608057,7 +608115,7 @@
 {
 "id": "P-25076",
 "name": "Fairview Alcoholic Crisis Center",
-"category": "Printing & copying",
+"category": "Inpatient treatment",
 "county": "Broome",
 "town": "City Of Binghamton",
 "address": "5 Merrick St",
@@ -608066,8 +608124,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Technology & Communications",
-"sub": "Printing & copying",
+"lane": "Addiction & Recovery",
+"sub": "Inpatient treatment",
 "delivery": null,
 "title": "Fairview Alcoholic Crisis Center",
 "what": "",
@@ -608082,11 +608140,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"technology-and-communications--printing-and-copying"
+"addiction-and-recovery--inpatient-treatment"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"moved_from": [
+"technology-and-communications--printing-and-copying"
+],
+"fill_note": "Dec 16 2026 Sarge: Fairview recovery program was on Printing"
 },
 {
 "id": "P-25077",
@@ -639096,7 +639158,7 @@
 {
 "id": "P-25862",
 "name": "Women, Infants, and Children Program (WIC)",
-"category": "Benefits appeals",
+"category": "SNAP & WIC",
 "county": "Broome",
 "town": "Binghamton",
 "address": "225 Front Street, Binghamton, NY 13905",
@@ -639105,8 +639167,8 @@
 "description": "Program types: Welfare Rights Assistance, Mothers, Nutrition Related Public Assistance Programs, Nutrition Assessment Services",
 "hours": "",
 "schedule": null,
-"lane": "Legal Help & Rights",
-"sub": "Benefits appeals",
+"lane": "Food Assistance",
+"sub": "SNAP & WIC",
 "delivery": null,
 "title": "Women, Infants, and Children Program (WIC)",
 "what": "Program types: Welfare Rights Assistance, Mothers, Nutrition Related Public Assistance Programs, Nutrition Assessment Services",
@@ -639121,14 +639183,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--benefits-appeals"
+"food-assistance--snap-and-wic"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The site identifies the Women, Infants, and Children Program (WIC) as a Broome County program. The provided site text does not describe its services or how to access them.",
 "checked_url": "https://www.gobroomecounty.com/wic/",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: WIC was on Benefits appeals",
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"legal-help-and-rights--benefits-appeals"
+]
 },
 {
 "id": "P-25863",
@@ -648629,7 +648694,7 @@
 "county": "Broome",
 "town": "Endicott",
 "address": "P.O. Box 393, Endicott, NY 13767",
-"phone": "(607) 748-5174 (Main)",
+"phone": "607-754-4340; 1-877-754-4340",
 "source": "https://www.rise-ny.org",
 "description": "Program types: Crisis Intervention Hotlines/Helplines, Domestic Violence Issues, Crime Prevention, Elder Abuse Issues",
 "hours": "",
@@ -648652,7 +648717,7 @@
 "shelves": [
 "safety-and-crisis-help--domestic-violence-services"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "Rise provides comprehensive domestic violence services, including a hotline. The organization describes domestic violence as a pattern of coercive behavior within families or intimate relationships.",
 "services": [
@@ -648661,8 +648726,8 @@
 "Advocacy services",
 "Counseling services"
 ],
-"checked_url": "https://www.rise-ny.org",
-"fill_note": "detail read from the org's own site",
+"checked_url": "https://rise-ny.org/",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: RISE hotline per rise-ny.org (was the counseling line)",
 "town_source": "read from the listing address (Dec 14)"
 },
 {
@@ -658156,7 +658221,7 @@
 {
 "id": "P-26313",
 "name": "Addiction Stabilization Center",
-"category": "Developmental disability services",
+"category": "Detox & withdrawal management",
 "county": "Broome",
 "town": "Binghamton",
 "address": "5 Merrick Street, Binghamton, NY 13904",
@@ -658165,8 +658230,8 @@
 "description": "Program types: Substance Use Disorder Treatment Programs, Drug Detoxification",
 "hours": "",
 "schedule": null,
-"lane": "Disability & Accessibility",
-"sub": "Developmental disability services",
+"lane": "Addiction & Recovery",
+"sub": "Detox & withdrawal management",
 "delivery": null,
 "title": "Addiction Stabilization Center",
 "what": "Program types: Substance Use Disorder Treatment Programs, Drug Detoxification",
@@ -658181,13 +658246,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--developmental-disability-services"
+"addiction-and-recovery--detox-and-withdrawal-management"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "website_parent": "https://www.frsinc.org/addiction-stabilization-center",
 "checked_url": "https://www.frsinc.org/addiction-stabilization-center",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"disability-and-accessibility--developmental-disability-services"
+],
+"fill_note": "Dec 16 2026 Sarge: Addiction Stabilization Center was on Developmental disabilities"
 },
 {
 "id": "P-26314",
@@ -691304,7 +691373,9 @@
 "veterans--va-claims-and-disability-compensation"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "wrong phone (VA benefits line, not a crisis line); crisis lines are on the Safety page",
+"fill_note": "Dec 16 2026 Sarge: pulled: wrong phone (VA benefits line, not a crisis line); crisis lines are on the Safety page"
 },
 {
 "id": "P-27153",
@@ -766849,7 +766920,7 @@
 "county": "Broome",
 "town": "Binghamton",
 "address": "29 Riverside Drive, Binghamton, NY (the Bar Association's current site — updated Nov 10, 2026; see the preserved-history note in this entry)",
-"phone": "(607) 644-2002",
+"phone": "(607) 723-6331",
 "source": "http://www.bcbar.org/LRS.php",
 "description": "Provides referrals to attorneys for a half-hour consultation.",
 "hours": "",
@@ -766872,7 +766943,7 @@
 "shelves": [
 "legal-help-and-rights--court-forms"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "town_source": "read from the listing address (Dec 14)",
@@ -766887,7 +766958,9 @@
 ]
 },
 "website_dead": "http://www.bcbar.org/LRS.php",
-"refresh_card": true
+"refresh_card": true,
+"fill_note": "Dec 16 2026 Sarge: NYS Bar and county courts list 723-6331 for Broome lawyer referral",
+"checked_url": "https://nysba.org/other-new-york-state-lawyer-referral-services/"
 },
 {
 "id": "P-5210",
@@ -822113,7 +822186,8 @@
 "placed_by": "",
 "overview": "People's Arc of Suffolk describes itself as a community of opportunity.",
 "checked_url": "https://www.peoplesarc.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: OPWDD provider far outside Broome (not a Southern Tier provider)",
+"pulled": "OPWDD provider far outside Broome (not a Southern Tier provider)"
 },
 {
 "id": "P-6523",
@@ -822159,7 +822233,8 @@
 "Day services"
 ],
 "checked_url": "https://arcghvny.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: OPWDD provider far outside Broome (not a Southern Tier provider)",
+"pulled": "OPWDD provider far outside Broome (not a Southern Tier provider)"
 },
 {
 "id": "P-6524",
@@ -822195,7 +822270,8 @@
 "placed_by": "",
 "overview": "Arc Herkimer is an organization in Herkimer, New York. Its website describes its work as building community.",
 "checked_url": "https://archerkimer.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: OPWDD provider far outside Broome (not a Southern Tier provider)",
+"pulled": "OPWDD provider far outside Broome (not a Southern Tier provider)"
 },
 {
 "id": "P-6525",
@@ -822299,7 +822375,8 @@
 "placed_by": "",
 "overview": "The site is the homepage for Ohel Children’s Home and Family Services. The provided text does not describe its programs or services.",
 "checked_url": "https://www.ohelfamily.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: OPWDD provider far outside Broome (not a Southern Tier provider)",
+"pulled": "OPWDD provider far outside Broome (not a Southern Tier provider)"
 },
 {
 "id": "P-6528",
@@ -822382,7 +822459,8 @@
 "Transportation"
 ],
 "checked_url": "https://www.cpunlimited.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: OPWDD provider far outside Broome (not a Southern Tier provider)",
+"pulled": "OPWDD provider far outside Broome (not a Southern Tier provider)"
 },
 {
 "id": "P-653",
@@ -822457,7 +822535,8 @@
 "placed_by": "",
 "overview": "The site identifies the organization as Heritage Farm.",
 "checked_url": "https://www.heritagefarminc.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: pulled: OPWDD provider far outside Broome (not a Southern Tier provider)",
+"pulled": "OPWDD provider far outside Broome (not a Southern Tier provider)"
 },
 {
 "id": "P-6531",
@@ -822529,7 +822608,9 @@
 "disability-and-accessibility--developmental-disability-services"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "OPWDD provider far outside Broome (not a Southern Tier provider)",
+"fill_note": "Dec 16 2026 Sarge: pulled: OPWDD provider far outside Broome (not a Southern Tier provider)"
 },
 {
 "id": "P-6533",
@@ -962728,7 +962809,7 @@
 {
 "id": "P-27420",
 "name": "AMERICAN LEGION #80",
-"category": "Restaurants",
+"category": "Veteran posts",
 "county": "Broome",
 "town": "Binghamton",
 "address": "76 Main Street, Binghamton, NY 13904",
@@ -962737,8 +962818,8 @@
 "description": "Food service establishment — restaurant, event kitchen or club (Broome County health-department food permit).",
 "hours": "Open 7 days from 2pm",
 "schedule": [],
-"lane": "Restaurants & Dining",
-"sub": "Restaurants",
+"lane": "Veterans",
+"sub": "Veteran posts",
 "delivery": null,
 "title": "AMERICAN LEGION #80",
 "what": "Food service establishment — restaurant, event kitchen or club (Broome County health-department food permit).",
@@ -962753,7 +962834,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"veterans--veteran-posts"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15, 2026: food-service permit records were mislabeled \"Community clinics & primary care\" (same defect as P-17364 The Little Oak; Maxine filings \"Approval Names the Wrong Facility\", \"Field Trip\")",
@@ -962774,10 +962855,11 @@
 ]
 },
 "moved_from": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"restaurants-and-dining--restaurants"
 ],
 "checked_url": "https://www.binghamtonlegionpost80.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: American Legion post was on Restaurants"
 },
 {
 "id": "P-27421",
@@ -988769,7 +988851,9 @@
 "date_checked": "",
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "VERIFIED-WITH-CORRECTIONS by Candidate Checks (own-site check), sheet row 34362",
-"added": "2026-12-14"
+"added": "2026-12-14",
+"pulled": "record for an individual staff member, not a service (Fairview is P-398)",
+"fill_note": "Dec 16 2026 Sarge: pulled: record for an individual staff member, not a service (Fairview is P-398)"
 },
 {
 "id": "P-28179",
@@ -989346,7 +989430,9 @@
 "date_checked": "",
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 34878",
-"added": "2026-12-14"
+"added": "2026-12-14",
+"pulled": "record for an individual staff member, not a service (ACBC is P-010)",
+"fill_note": "Dec 16 2026 Sarge: pulled: record for an individual staff member, not a service (ACBC is P-010)"
 },
 {
 "id": "P-28200",
