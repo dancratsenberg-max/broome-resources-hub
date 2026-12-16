@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Broome Pulse news channel</title>
+<meta name="claude:search" content="A phone-width mockup of a local news channel inside a community events page. It shows three daily editions, a quick-hits strip, top local headlines with links to the newsroom, a scoreboard for high school, college and local teams, radio and TV to listen or watch, checked posts from local groups, and the week's events. Dark blue glass with gold accents and rounded pill buttons.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a friendly local station, calm and trustworthy, never breathless.
+   IDEA: the Hub's own newsroom desk: three editions a day, like morning, noon and evening news.
+   PICTURE: the phone itself, live: edition switch, quick hits, headlines, scoreboard.
+   COLOUR and TYPE: Hub navy #102746, our blue glass #0038bb/#012aaa/#007eca, cream #fff3dc, gold #f1d6a2 (Scott's locked spec). Schibsted Grotesk.
+   LAYOUT: one phone column (max 420px) centered; desktop shows notes beside it. */
+:root{color-scheme:dark;--navy:#102746;--deep:#0b1c35;--blue:#0038bb;--royal:#012aaa;--azure:#007eca;--cream:#fff3dc;--gold:#f1d6a2;--muted:#c9d4ea;--glass:rgba(1,42,170,.42);--rim:rgba(241,214,162,.35)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;color:var(--cream);overflow-x:clip;
+ background:radial-gradient(120% 60% at 50% 0%,#1d4f9a 0%,var(--navy) 55%,var(--deep) 100%) fixed}
+a{color:var(--gold)}
+.wrap{display:flex;gap:40px;justify-content:center;align-items:flex-start;padding:24px 12px 60px}
+.phone{width:100%;max-width:420px;border-radius:34px;border:1px solid var(--rim);background:rgba(11,28,53,.55);box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden}
+.notes{max-width:420px;position:sticky;top:24px}
+@media(max-width:900px){.wrap{flex-direction:column;align-items:center}.notes{position:static}}
+@media(max-width:460px){.wrap{padding:0}.phone{border-radius:0;border:0}}
+.top{padding:16px 16px 8px;background:linear-gradient(180deg,rgba(0,56,187,.55),transparent)}
+.crumb{font-size:13px;color:var(--muted)}
+.doors{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}
+.pill{flex:none;font:inherit;font-size:15px;color:var(--cream);background:var(--glass);border:1px solid rgba(255,255,255,.22);border-radius:9999px;padding:9px 15px;min-height:44px;cursor:pointer}
+.pill[aria-pressed=true]{background:var(--gold);color:#102746;border-color:var(--gold);font-weight:600}
+.pill:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.mast{display:flex;align-items:center;gap:10px;margin:10px 0 2px}
+.mast h1{font-size:32px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:13px;background:rgba(0,126,202,.35);border:1px solid rgba(255,255,255,.25);border-radius:9999px;padding:3px 10px}
+.dot{width:8px;height:8px;border-radius:50%;background:#7fe0ff;box-shadow:0 0 0 0 rgba(127,224,255,.7);animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 8px rgba(127,224,255,0)}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+.sub{font-size:14px;color:var(--muted);margin:0}
+.ed{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}
+.ed button{font:inherit;font-size:14px;line-height:1.2;color:var(--cream);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:9999px;padding:8px 4px;min-height:44px;cursor:pointer}
+.ed button b{display:block;font-size:15px}
+.ed button[aria-pressed=true]{background:var(--blue);border-color:var(--gold)}
+.hits{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 16px;scrollbar-width:none}
+.hit{flex:none;width:78%;scroll-snap-align:start;border-radius:18px;padding:10px 12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:14px}
+.hit b{display:block;font-size:12px;color:var(--gold);font-weight:600}
+.sec{padding:6px 16px 14px}
+.sec h2{font-size:20px;margin:14px 0 8px}
+.sec h2 small{display:block;font-size:13px;font-weight:400;color:var(--muted)}
+.card{border-radius:20px;background:var(--glass);border:1px solid rgba(255,255,255,.18);padding:12px 14px;margin-bottom:10px;backdrop-filter:blur(6px)}
+.drive{display:grid;gap:8px}
+.drive .row{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:start}
+.ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(241,214,162,.18);color:var(--gold);font-weight:800;font-size:15px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 16px 2px;scrollbar-width:none;position:sticky;top:0;background:rgba(11,28,53,.92);z-index:2}
+.story .src{font-size:12px;color:var(--gold);display:flex;gap:8px;align-items:center}
+.tag{font-size:11px;border:1px solid var(--rim);border-radius:9999px;padding:1px 8px;color:var(--cream)}
+.story h3{font-size:17px;line-height:1.25;margin:4px 0}
+.story p{margin:0;font-size:15px;color:var(--muted)}
+.story a.go{display:inline-block;margin-top:6px;font-size:14px}
+.score{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:15px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.score:last-child{border:0}
+.score .n{font-weight:800;text-align:right;white-space:nowrap}
+.score .m{grid-column:1/-1;font-size:12px;color:var(--muted)}
+.lvl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:8px}
+.lvl .pill{font-size:14px;padding:6px 4px}
+.media{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.st{flex:none;width:132px;border-radius:18px;padding:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:13px}
+.st b{display:block;font-size:16px;color:var(--cream)}
+.st .play{margin-top:8px;font-size:13px;min-height:36px;padding:6px 12px}
+.grp .who{font-size:12px;color:var(--gold)}
+.ok{font-size:12px;color:#a8f0c6}
+.ev{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.ev:last-child{border:0}
+.ev time{font-weight:800;font-size:14px;line-height:1.2;color:var(--gold)}
+.ev small{display:block;color:var(--muted);font-size:13px}
+.foot{padding:16px;font-size:13px;color:var(--muted);border-top:1px solid rgba(255,255,255,.12)}
+.sample{font-size:12px;color:var(--muted);margin:0 0 8px}
+.cl{display:grid;gap:4px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.18)}
+.cl:last-child{border:0}
+.cl .ty{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.cl h3{font-size:16px;margin:0}.cl p{margin:0;font-size:14px;color:var(--muted)}
+.cltypes{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-bottom:8px}.cltypes .pill{flex:none;font-size:13px;padding:5px 12px}
+.frm{display:grid;gap:8px;margin-top:8px}.frm label{display:grid;gap:3px;font-size:13px;color:var(--muted)}
+.frm input,.frm select,.frm textarea{font:inherit;font-size:15px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.25);color:var(--cream);padding:8px 10px}
+.frm .chk{display:flex;gap:8px;align-items:flex-start}
+.comic{aspect-ratio:3/1;border-radius:14px;border:1px dashed rgba(241,214,162,.5);display:grid;place-items:center;color:var(--muted);font-size:14px;text-align:center;padding:10px}
+.opt{font-size:11px;border:1px solid var(--gold);color:var(--gold);border-radius:9999px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.hide{display:none}
+.notes .card{background:rgba(255,255,255,.06)}
+.notes h2{font-size:20px;margin:0 0 8px}.notes ul{padding-left:18px;margin:6px 0}.notes li{margin:4px 0;font-size:15px}
+</style></head><body>
+<div class="wrap">
+<main class="phone" aria-label="Phone preview">
+ <div class="top">
+  <div class="crumb">Community &amp; Live Events</div>
+  <nav class="doors" aria-label="Doors">
+   <button class="pill">Today</button><button class="pill">Events calendar</button><button class="pill" aria-pressed="true">Broome Pulse</button><button class="pill">Share an event</button>
+  </nav>
+  <div class="mast"><h1>Broome Pulse</h1><span class="live"><span class="dot"></span><span id="when">Noon edition</span></span></div>
+  <p class="sub" id="upd">Updated 12:05 PM · next update 5 PM</p>
+  <div class="ed" role="group" aria-label="Edition">
+   <button data-e="am"><b>Morning</b>6 AM</button><button data-e="noon" aria-pressed="true"><b>Noon</b>12 PM</button><button data-e="pm"><b>Evening</b>5 PM</button>
+  </div>
+ </div>
+
+ <div class="hits" id="hits" aria-label="Quick hits"></div>
+
+ <nav class="chips" aria-label="Channels" id="chips">
+  <button class="pill" data-c="all" aria-pressed="true">Everything</button><button class="pill" data-c="news">Top stories</button><button class="pill" data-c="sports">Sports</button><button class="pill" data-c="school">Schools &amp; college</button><button class="pill" data-c="groups">From local groups</button><button class="pill" data-c="listen">Listen &amp; watch</button><button class="pill" data-c="events">Coming up</button><button class="pill" data-c="class">Classifieds</button><button class="pill" data-c="fun">Fun</button>
+ </nav>
+
+ <section class="sec" data-s="news">
+  <h2 id="dtitle">Before you head out</h2>
+  <p class="sample">Sample content: weather comes from the National Weather Service, roads and help from the Hub's own lists.</p>
+  <div class="card drive" id="drive"></div>
+ </section>
+
+ <section class="sec" data-s="news">
+  <h2>Top local stories <small>in our words, read the rest at the source</small></h2>
+  <p class="sample">Headlines taken from the stations' own feeds on Dec 8; summaries are ours.</p>
+  <div id="stories"></div>
+ </section>
+
+ <section class="sec" data-s="sports">
+  <h2>Scoreboard <small>from team and station feeds</small></h2>
+  <div class="lvl" role="group" aria-label="Level"><button class="pill" data-l="hs" aria-pressed="true">High school</button><button class="pill" data-l="col">College</button><button class="pill" data-l="pro">Local teams</button></div>
+  <div class="card" id="scores"></div>
+ </section>
+
+ <section class="sec" data-s="school">
+  <h2>Schools &amp; college</h2>
+  <div class="card story"><div class="src">SCHOOL CLOSINGS · WBNG <span class="tag">checked 5:40 AM</span></div><h3>No delays or closings this morning</h3><p>On storm mornings this card turns gold and lists every district that's closed or late, right at the top of the Pulse.</p></div>
+  <div class="card story"><div class="src">BINGHAMTON UNIVERSITY ATHLETICS</div><h3>Student-athletes adopt a family for Christmas</h3><p>The Bearcats' student-athlete committee took on a family's holiday list, and collected canned goods for the campus food pantry.</p><a class="go" href="https://binghamtonbearcats.com/news/2026/12/8/general-making-the-holidays-merry-and-bright.aspx">Read on bubearcats.com ›</a></div>
+  <div class="card story"><div class="src">SUNY BROOME <span class="tag">college</span></div><h3>Spring semester starts in January</h3><p>Free tuition through SUNY Reconnect for ages 25 to 55 in some programs. <a href="#">See College help on the Hub ›</a></p></div>
+ </section>
+
+ <section class="sec" data-s="groups">
+  <h2>From local groups <small>found on Facebook three times a day</small></h2>
+  <p class="sample">Examples of the kind of post that shows here. The Hub's machine can't read Facebook, so Runt's sweeps at 6:30 AM, noon and 6 PM bring these in.</p>
+  <div class="card grp"><div class="who">Broome County Community · Facebook group</div><h3 style="margin:4px 0;font-size:17px">Free winter coats this Saturday</h3><p class="sub">A church in Johnson City is giving out coats, hats and gloves, all sizes, no questions asked.</p><div class="ok">✓ Checked with the church's own page</div></div>
+  <div class="card grp"><div class="who">Tioga County Local Entertainment · Facebook group</div><h3 style="margin:4px 0;font-size:17px">Owego tree lighting moved to Friday</h3><p class="sub">The village moved it a day earlier because of the forecast.</p><div class="ok">✓ Checked with the Village of Owego</div></div>
+ </section>
+
+ <section class="sec" data-s="listen">
+  <h2>Listen &amp; watch</h2>
+  <div class="media" id="radio"></div>
+  <div class="media" id="tv" style="margin-top:8px"></div>
+ </section>
+
+ <section class="sec" data-s="events">
+  <h2>Coming up this week <small><a href="#">Open the calendar ›</a></small></h2>
+  <div class="card" id="events"></div>
+ </section>
+
+ <section class="sec" data-s="news">
+  <h2>Sunday spotlight <small>a different kind each week</small></h2>
+  <div class="card story"><div class="src">THIS WEEK: ATHLETE OF THE WEEK <span class="tag">sample</span></div><h3>Picked up from the local station or paper that named them</h3><p>When a station, paper or school names a student athlete, the Pulse shows the name, school and sport with a link to their story. <a href="#">Read the full story ›</a></p></div>
+  <p class="sub">Rotates every Sunday: a student athlete, a local business, an event coming up, a local group, or something new the county announced.</p>
+ </section>
+
+
+ <section class="sec" data-s="class">
+  <h2>Classifieds <small>like the back pages of a real paper. Free to place.</small></h2>
+  <div class="cltypes" id="cltypes"><button class="pill" data-t="" aria-pressed="true">All</button><button class="pill" data-t="job">Help wanted</button><button class="pill" data-t="vol">Volunteers needed</button><button class="pill" data-t="hand">Neighbor needs a hand</button><button class="pill" data-t="free">Free stuff</button><button class="pill" data-t="pet">Lost &amp; found pets</button><button class="pill" data-t="sale">Yard &amp; rummage sales</button><button class="pill" data-t="thanks">Thank-yous</button></div>
+  <p class="sample">Sample ads, to show the look.</p>
+  <div class="card" id="cls">
+   <div class="cl" data-t="job"><span class="ty">Help wanted · Johnson City</span><h3>Line cook, full time, $17.50 an hour</h3><p>Diner on Main St. Days, no nights. On the 7 bus line. Apply in person or call the restaurant. <a href="#">Full posting on Jobs ›</a></p></div>
+   <div class="cl" data-t="vol"><span class="ty">Volunteers needed · Binghamton</span><h3>Sort and pack winter coats, Sat 9 AM to noon</h3><p>4 people. Standing work, elevator on site. Sign up through the group's phone line. <a href="#">See it on Volunteering ›</a></p></div>
+   <div class="cl" data-t="hand"><span class="ty">Neighbor needs a hand · Endwell</span><h3>Front steps shoveled after snowfalls</h3><p>"A neighbor," senior, can't do it this winter. Reply through the Hub's contact route.</p></div>
+   <div class="cl" data-t="free"><span class="ty">Free stuff · Vestal</span><h3>Kids' winter boots, sizes 10 to 13</h3><p>Pick up at the library lobby Saturday. First come.</p></div>
+   <div class="cl" data-t="pet"><span class="ty">Lost pet · Owego</span><h3>Gray tabby, green collar, near Front St</h3><p>Answers to Pickles. Call the number on the poster at the Coburn Free Library.</p></div>
+   <div class="cl" data-t="sale"><span class="ty">Rummage sale · Endicott</span><h3>Church rummage sale, Fri and Sat 9 to 3</h3><p>Coats, dishes, toys. Bag sale Saturday at 1.</p></div>
+   <div class="cl" data-t="thanks"><span class="ty">Thank-you · Kirkwood</span><h3>To whoever plowed out our road at 5 AM</h3><p>You know who you are. The whole street says thanks.</p></div>
+  </div>
+  <details class="card"><summary class="pill" style="width:100%;list-style:none;text-align:center">Place a free classified</summary>
+   <form class="frm" id="clf">
+    <label>What kind<select id="c-type"><option>Help wanted (job)</option><option>Volunteers needed</option><option>Neighbor needs a hand</option><option>Free stuff</option><option>Lost or found pet</option><option>Yard or rummage sale</option><option>Thank-you or shout-out</option></select></label>
+    <label>Headline<input id="c-title" required placeholder="Kids' winter boots, free"></label>
+    <label>Town<input id="c-town" placeholder="Vestal"></label>
+    <label>Details<textarea id="c-body" rows="3" placeholder="Pay for jobs. When and where for sales and volunteering."></textarea></label>
+    <label>How people reach you (public: a work phone, group email or link, never a home address)<input id="c-contact" required></label>
+    <label class="chk"><input type="checkbox" id="c-ok" required> No private details about anyone are in this ad</label>
+    <button class="pill">Send it</button><p class="sub" id="c-sent"></p>
+   </form>
+  </details>
+  <p class="sub">It goes to the county's Hub inbox by email. A person gives it a quick look, usually the same day. Jobs come down after 21 days, volunteer asks after 30, everything else after 14.</p>
+ </section>
+
+ <section class="sec" data-s="fun">
+  <h2>Fun <span class="opt">optional</span> <small>the light page</small></h2>
+  <div class="card story"><div class="src">TODAY'S COMIC · DOWN THE BLOCK <span class="tag">sample</span></div><div style="border-radius:12px;overflow:hidden"><svg style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" role="img" aria-label="Route 17: Rosa says Thirty years I drove a bus on these hills. Dev says Did you ever get stuck? Rosa says Only behind Walt's plow." font-family="Georgia, 'Times New Roman', serif">
+<rect width="1200" height="470" fill="#102746"/><g><rect x="8" y="8" width="384" height="424" rx="18" fill="#fff3dc" stroke="#102746" stroke-width="4"/>
+<rect x="8" y="330" width="384" height="102" fill="#e9dcc0"/>
+<rect x="186" y="286" width="28" height="24" fill="#c58c63"/><rect x="130" y="302" width="140" height="130" rx="56" fill="#007eca"/><rect x="130" y="400" width="140" height="32" fill="#007eca"/>
+<circle cx="200" cy="250" r="46" fill="#c58c63"/><path d="M156 240 q4 -56 44 -56 q40 0 44 56 q-10 -30 -44 -30 q-34 0 -44 30z" fill="#d9d9d9"/><circle cx="230" cy="204" r="14" fill="#d9d9d9"/><circle cx="188" cy="244" r="3.5" fill="#102746"/><circle cx="212" cy="244" r="3.5" fill="#102746"/><path d="M181 234 h12 M207 230 h12" stroke="#102746" stroke-width="3"/><path d="M192 263 h14" stroke="#102746" stroke-width="3"/>
+<rect x="164" y="392" width="72" height="26" rx="13" fill="#102746"/><text x="200" y="411" text-anchor="middle" font-size="16" font-weight="700" fill="#fff3dc">Rosa</text>
+<rect x="28" y="24" width="344" height="74" rx="18" fill="#fff" stroke="#102746" stroke-width="3"/>
+<path d="M190 96 l14 26 l8 -26z" fill="#fff" stroke="#102746" stroke-width="3" stroke-linejoin="round"/>
+<rect x="186" y="94" width="30" height="6" fill="#fff"/>
+<text x="200" y="54" text-anchor="middle" font-size="20" fill="#102746">Thirty years I drove a</text><text x="200" y="78" text-anchor="middle" font-size="20" fill="#102746">bus on these hills.</text></g><g><rect x="408" y="8" width="384" height="424" rx="18" fill="#fff3dc" stroke="#102746" stroke-width="4"/>
+<rect x="408" y="330" width="384" height="102" fill="#e9dcc0"/>
+<rect x="586" y="286" width="28" height="24" fill="#8d5a3b"/><rect x="530" y="302" width="140" height="130" rx="56" fill="#f1d6a2"/><rect x="530" y="400" width="140" height="32" fill="#f1d6a2"/>
+<circle cx="600" cy="250" r="46" fill="#8d5a3b"/><path d="M558 236 q0 -44 42 -44 q42 0 42 44 l-10 -16 l-10 10 l-10 -14 l-12 12 l-12 -12 l-10 14 l-10 -10z" fill="#2b1d14"/><circle cx="588" cy="244" r="5" fill="#102746"/><circle cx="612" cy="244" r="5" fill="#102746"/><ellipse cx="600" cy="264" rx="6" ry="8" fill="#102746"/>
+<rect x="564" y="392" width="72" height="26" rx="13" fill="#102746"/><text x="600" y="411" text-anchor="middle" font-size="16" font-weight="700" fill="#fff3dc">Dev</text>
+<rect x="428" y="24" width="344" height="74" rx="18" fill="#fff" stroke="#102746" stroke-width="3"/>
+<path d="M590 96 l14 26 l8 -26z" fill="#fff" stroke="#102746" stroke-width="3" stroke-linejoin="round"/>
+<rect x="586" y="94" width="30" height="6" fill="#fff"/>
+<text x="600" y="54" text-anchor="middle" font-size="20" fill="#102746">Did you ever get</text><text x="600" y="78" text-anchor="middle" font-size="20" fill="#102746">stuck?</text></g><g><rect x="808" y="8" width="384" height="424" rx="18" fill="#fff3dc" stroke="#102746" stroke-width="4"/>
+<rect x="808" y="330" width="384" height="102" fill="#e9dcc0"/>
+<rect x="986" y="286" width="28" height="24" fill="#c58c63"/><rect x="930" y="302" width="140" height="130" rx="56" fill="#007eca"/><rect x="930" y="400" width="140" height="32" fill="#007eca"/>
+<circle cx="1000" cy="250" r="46" fill="#c58c63"/><path d="M956 240 q4 -56 44 -56 q40 0 44 56 q-10 -30 -44 -30 q-34 0 -44 30z" fill="#d9d9d9"/><circle cx="1030" cy="204" r="14" fill="#d9d9d9"/><circle cx="988" cy="244" r="3.5" fill="#102746"/><circle cx="1012" cy="244" r="3.5" fill="#102746"/><path d="M988 260 q12 12 24 0" stroke="#102746" stroke-width="3" fill="none"/>
+<rect x="964" y="392" width="72" height="26" rx="13" fill="#102746"/><text x="1000" y="411" text-anchor="middle" font-size="16" font-weight="700" fill="#fff3dc">Rosa</text>
+<rect x="828" y="24" width="344" height="74" rx="18" fill="#fff" stroke="#102746" stroke-width="3"/>
+<path d="M990 96 l14 26 l8 -26z" fill="#fff" stroke="#102746" stroke-width="3" stroke-linejoin="round"/>
+<rect x="986" y="94" width="30" height="6" fill="#fff"/>
+<text x="1000" y="54" text-anchor="middle" font-size="20" fill="#102746">Only behind Walt's</text><text x="1000" y="78" text-anchor="middle" font-size="20" fill="#102746">plow.</text></g>
+<text x="16" y="458" font-size="14" fill="#f1d6a2">Down the Block · Route 17 · 2026-12-09</text></svg></div><p class="sub" style="margin-top:6px">A new strip every morning before the 6 AM edition. Rosa, Dev and Walt are our own characters.</p></div>
+  <div class="card story"><div class="src">ON THIS DAY IN BROOME</div><h3>A local history note each morning</h3><p>Pulled from the county historian, the library and local history groups, with a link to the source.</p></div>
+  <div class="card story"><div class="src">TRIVIA</div><h3>How many antique carousels does Broome County have, and what does a ride cost?</h3><p>Answer: six, and they're free. (sample)</p></div>
+ </section>
+ <div class="sec"><button class="pill" style="width:100%">Send the Hub a news tip or flyer</button></div>
+ <div class="foot">The Pulse updates at 6 AM, noon and 5 PM. We write a short summary in our own words and link to the newsroom for the full story. We never copy their articles. Local stories only. National news shows only when something big happens.</div>
+</main>
+
+<aside class="notes">
+ <div class="card"><h2>What this mockup shows</h2>
+ <ul>
+  <li><b>Broome Pulse</b> becomes the third door of Community &amp; Live Events, beside Today and the Events calendar.</li>
+  <li><b>Three editions a day</b>: Morning at 6 AM, Noon at 12 PM and Evening at 5 PM. Tap one to see how each edition opens.</li>
+  <li><b>Quick hits</b>: weather alerts, road and school news. Swipe sideways.</li>
+  <li><b>Top stories</b>: links to WIVT, WBNG, WNBF, WICZ and WSKG, with our own one-line summary.</li>
+  <li><b>Scoreboard</b>: high school, college and local teams.</li>
+  <li><b>From local groups</b>: Facebook finds from Runt's three-a-day sweeps.</li>
+  <li><b>Sunday spotlight</b>: rotates each Sunday between Athlete of the Week, a local business, an event coming up and a local group. Filled automatically: athletes from the stations, papers and schools that name them (never our own pick of a student), businesses and groups from Hub listings, events from the event feed.</li>
+  <li><b>Listen &amp; watch</b>: all 13 radio stations and the 4 TV stations already in the Hub.</li>
+  <li><b>Coming up</b>: comes from the event feed that's already on Cloudflare.</li>
+  <li><b>Classifieds</b>: help wanted, volunteers needed, neighbors who need a hand, free stuff, lost and found pets, yard sales, thank-yous. Sent in by email to the county's Hub inbox, shown after a quick look. A volunteer request or job posting sent from the Volunteering or Jobs page can show here too, so it only gets sent once.</li>
+  <li><b>Fun</b> (optional): a new comic strip every morning, "Down the Block" (our own cast: Rosa, Dev and Walt). The script is written automatically each day and drawn from fixed characters, so they always look the same. If a script fails the family-friendly check, a hand-written strip runs instead. Free: it fits in Cloudflare's free daily AI allowance. Plus a local history note and trivia. No horoscope: it would need a paid feed or made-up text, and it isn't local.</li>
+ </ul>
+ <p class="sub">Tioga and Jefferson get the same page: Tioga Pulse and Jefferson Pulse.</p></div>
+ <div class="card"><h2>Sources and when they update</h2>
+ <p class="sub">The Pulse checks every source at 6 AM, noon and 5 PM. Weather alerts are also checked every 15 minutes.</p>
+ <ul>
+  <li><b>Weather alerts</b>: National Weather Service, one feed per county. Works today. Shows on its own.</li>
+  <li><b>WIVT NewsChannel 34</b> news and sports feeds. Work today. Show on their own as headline links.</li>
+  <li><b>WBNG 12</b>: the old feed address is broken, but its newer feed works. It mixes in stories from sister stations in other states, so it needs a local-only filter.</li>
+  <li><b>WICZ Fox 40</b>: works today (the desk checked it Dec 7).</li>
+  <li><b>WNBF News Radio</b>: works today. Shows on its own.</li>
+  <li><b>WSKG</b>: the feed is there but empty. Left out until it works.</li>
+  <li><b>Binghamton Bearcats</b>: works today, for college sports news and scores.</li>
+  <li><b>High school sports</b>: Section IV's site has no feed, so Broome and Tioga scores come from the WIVT and WBNG sports feeds. Jefferson's Section III feed works today, and so does the Watertown Daily Times (NNY360), which carries high school roundups.</li>
+  <li><b>Jefferson</b>: WWTI ABC50 and NNY360 work today. WWNY 7 has the same sister-station mix as WBNG.</li>
+  <li><b>Tioga</b>: the Morning Times feed works but is mostly national wire, so it gets the local-only filter. Owego Pennysaver, Tioga County Courier and WEBO are still to check.</li>
+  <li><b>Runt's list</b>: 123 more news, radio and sports sources across the three counties. Each gets checked for a feed; the ones without one come in through Runt.</li>
+  <li><b>Facebook groups and pages</b>: the machine can't read Facebook. Runt already sweeps them at 6:30 AM, noon and 6 PM, and his finds come in from there.</li>
+  <li><b>Broome County government</b>: its announcements feed works today (health department, county news). These also count for the Sunday spotlight, like the new overnight warming shelter.</li>
+  <li><b>Reddit</b>: blocks automated reads (Sally, Dec 7). Left out.</li>
+  <li><b>Events</b>: the event feed Worker the desk set up on Cloudflare Dec 8.</li>
+ </ul></div>
+ <div class="card"><h2>Rules this follows</h2><ul>
+  <li>Summaries in our own words, with a link to the newsroom. We never copy their articles.</li>
+  <li>No desk check: headlines from the tied-in news, radio, team and league feeds go up on their own (Dan, Dec 9).</li>
+  <li>Local only. Crime and court news from the real newsrooms is fine. National news shows only for something big, like COVID.</li>
+  <li>Classifieds: no rentals, no selling items for money, no personal ads. Those draw scams. Never a home address.</li>
+  <li>If a source breaks, the last good edition stays up. The page never shows a broken box.</li>
+ </ul></div>
+</aside>
+</div>
+<script>{
+document.getElementById('cltypes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#cltypes button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('#cls .cl').forEach(c=>c.classList.toggle('hide',!!b.dataset.t&&c.dataset.t!==b.dataset.t))});
+document.getElementById('clf').addEventListener('submit',e=>{e.preventDefault();const v=id=>document.getElementById(id).value;const body=['Kind: '+v('c-type'),'Headline: '+v('c-title'),'Town: '+v('c-town'),'Details: '+v('c-body'),'Public contact: '+v('c-contact'),'','(Sent from the Broome Pulse classifieds.)'].join('\n');document.getElementById('c-sent').textContent='Your email app opens with this filled in, addressed to broome@resourcehubs.org. Press send there.'/* live build: location.href='mailto:'+inbox+'?subject=Classified: '+type+'&body='+body, same as the Volunteering form */});
+
+const $=s=>document.querySelector(s);
+const ED={
+ am:{when:'Morning edition',upd:'Updated 6:02 AM · next update 12 PM',title:'Three things before you head out',
+  drive:[['☀','28°, light snow ending by 9','Roads slick on Route 17 near Kirkwood until plows pass.'],['!','Court Street lane closed','Water main repair in Binghamton through Thursday. Take Henry Street.'],['✓','Food today','27 pantries are open today. Tap to see the closest one.']]},
+ noon:{when:'Noon edition',upd:'Updated 12:05 PM · next update 5 PM',title:'At midday',
+  drive:[['☀','34°, cloudy','No weather alerts for Broome County right now.'],['!','Court Street lane still closed','Back to two lanes Thursday evening.'],['✓','Warming center tonight','Open at 7 PM when it drops below 32°.']]},
+ pm:{when:'Evening edition',upd:'Updated 5:04 PM · next update 6 AM',title:'Tonight',
+  drive:[['☾','22° tonight, clear','Black ice likely by morning.'],['★','3 things on tonight','Carol sing in Endicott, Black Bears home game, library movie night.'],['✓','Free dinner tonight','Two community meals are serving. Tap for times.']]}};
+const HITS=[['Weather','No alerts for Broome County right now · NWS'],['Roads','Court St, Binghamton: one lane through Thu · City of Binghamton'],['Schools','No delays or closings · WBNG'],['Scores','Bearcats men win in OT, 81–76 · bubearcats.com']];
+const ST=[
+ ['WBNG 12','Arts','Roberson Museum brings back its Masquerade in the Mansion','The costume party at the Roberson returns after an eight-year break.','https://www.wbng.com/'],
+ ['WNBF News Radio','Business','Vestal’s "Skate Estate" will become a car dealership','The former roller rink on the Vestal Parkway has a new owner with new plans.','https://wnbf.com/'],
+ ['WNBF News Radio','Community','Benefit planned for a first responder fighting cancer','Friends are holding a fundraiser to help with her treatment costs.','https://wnbf.com/'],
+ ['WIVT NewsChannel 34','Community','Holiday events fill the weekend across Broome and Tioga','Parades, tree lightings and craft fairs. Every one is also on our calendar.','https://www.binghamtonhomepage.com/']];
+const SC={
+ hs:[['Union-Endicott vs. Vestal','Example','Girls basketball · Fri 7 PM'],['Owego Free Academy at Waverly','Example','Boys basketball · Sat 1 PM'],['Section IV wrestling: Johnson City duals','Example','Wed 6 PM']],
+ col:[['Binghamton 81, Alfred State 76 (OT)','Final','Men’s basketball · Sat, Dec 5'],['Binghamton 80, UMass 79','Final','Women’s basketball · Sat, Dec 5'],['Binghamton at Temple','6:30 PM','Women’s basketball · Tue, Dec 8']],
+ pro:[['Binghamton Black Bears','Home Fri','Hockey at Visions Veterans Memorial Arena · example'],['Binghamton Rumble Ponies','Off-season','Baseball returns in April']]};
+const RADIO=[['WNBF','1290 AM · 92.1 FM','News and talk'],['WSKG','89.3 FM','Public radio'],['WBDY','99.5 FM','Community radio'],['WHRW','90.5 FM','Student radio'],['WENE','1430 AM','Sports radio']];
+const TV=[['WBNG','Channel 12'],['WIVT','Channel 34'],['WICZ','Fox 40'],['WSKG','Public TV']];
+const EVS=[['Fri 11','Community carol sing','Endicott · free · example'],['Sat 12','Kids’ Paint and Learn','Coburn Free Library, Owego'],['Sat 12','Holiday craft fair','Johnson City · example'],['Sun 13','Holiday concert','The Forum, Binghamton · example']];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function edition(k){const e=ED[k];$('#when').textContent=e.when;$('#upd').textContent=e.upd;$('#dtitle').textContent=e.title;
+ $('#drive').innerHTML=e.drive.map(d=>`<div class="row"><span class="ic" aria-hidden="true">${esc(d[0])}</span><div><b>${esc(d[1])}</b><div class="sub">${esc(d[2])}</div></div></div>`).join('');
+ document.querySelectorAll('.ed button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.e===k));}
+$('#hits').innerHTML=HITS.map(h=>`<div class="hit"><b>${esc(h[0])}</b>${esc(h[1])}</div>`).join('');
+$('#stories').innerHTML=ST.map(s=>`<article class="card story"><div class="src">${esc(s[0])} <span class="tag">${esc(s[1])}</span></div><h3>${esc(s[2])}</h3><p>${esc(s[3])}</p><a class="go" href="${esc(s[4])}">Read the full story ›</a></article>`).join('');
+function scores(k){$('#scores').innerHTML=SC[k].map(r=>`<div class="score"><span>${esc(r[0])}</span><span class="n">${esc(r[1])}</span><span class="m">${esc(r[2])}</span></div>`).join('');
+ document.querySelectorAll('.lvl .pill').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===k));}
+$('#radio').innerHTML=RADIO.map(r=>`<div class="st"><b>${esc(r[0])}</b>${esc(r[1])}<div class="sub">${esc(r[2])}</div><button class="pill play">Listen live</button></div>`).join('');
+$('#tv').innerHTML=TV.map(r=>`<div class="st"><b>${esc(r[0])}</b>${esc(r[1])}<button class="pill play">Watch news</button></div>`).join('');
+$('#events').innerHTML=EVS.map(e=>`<div class="ev"><time>${esc(e[0])}</time><div>${esc(e[1])}<small>${esc(e[2])}</small></div></div>`).join('');
+document.querySelector('.ed').addEventListener('click',e=>{const b=e.target.closest('button');if(b)edition(b.dataset.e)});
+document.querySelector('.lvl').addEventListener('click',e=>{const b=e.target.closest('button');if(b)scores(b.dataset.l)});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=b.dataset.c;
+ document.querySelectorAll('#chips .pill').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ document.querySelectorAll('[data-s]').forEach(s=>s.classList.toggle('hide',c!=='all'&&s.dataset.s!==c));});
+edition('noon');scores('hs');
+}</script>
+</body></html>
