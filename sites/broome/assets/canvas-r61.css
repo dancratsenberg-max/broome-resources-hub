@@ -108,3 +108,10 @@ body[data-page="home"] header.top{width:min(1240px,calc(100% - 2*max(2.4vw,16px)
 body[data-page="home"] header.top>.pic{background-position:center center!important;background-size:cover!important;filter:saturate(1.14) contrast(1.07) brightness(1.08)}
 body[data-page="home"] header.top>.pic::after{display:none}
 @media (max-width:700px){ body[data-page="home"] header.top{aspect-ratio:3/2!important;height:auto!important;border-radius:16px} }
+
+/* Dec 16 2026 (Sarge, Dan's call): no boxes inside boxes. Winter help is one box: the bench picture, then Heating help and
+   Warming up / Code Blue as plain text columns (a thin line between them), not cards. */
+#brh-season .brh-ss-cards{gap:0 28px}
+#brh-season .brh-ss-card{padding:0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+#brh-season .brh-ss-card+.brh-ss-card{border-left:1px solid rgba(255,255,255,.22)!important;padding-left:28px!important}
+@media(max-width:640px){#brh-season .brh-ss-card+.brh-ss-card{border-left:0!important;padding-left:0!important;border-top:1px solid rgba(255,255,255,.22)!important;padding-top:12px!important;margin-top:12px}}
