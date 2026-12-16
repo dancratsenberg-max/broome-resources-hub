@@ -19,7 +19,7 @@ listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> 
 """
 import glob, html, csv, html, json, os, re, sys
 
-FIELDS_EXTRA = ['shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
+FIELDS_EXTRA = ['internal_note', 'shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
                 'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street']
 
 GENERIC_WHAT = re.compile(r'^(Park( and picnic area)?|Listing from|Listed under|Business listed|Retail|Restaurant|Food service establishment|Health clinic|Apartment complex|Mobile home park)\b|^[^.]{0,70}\.?$', re.I)
