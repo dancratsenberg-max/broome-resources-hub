@@ -36,7 +36,9 @@ html.a-calm > body { background-attachment: scroll !important; }
    Quick Exit (crimson) and the cream/gold primary buttons keep their own colors. */
 @media screen and (forced-colors: none) {
   html:not(.a-plain):not(.a-night) .brhg-pill:not(.brhg-pill--crimson):not(.brhg-pill--gold),
-  html:not(.a-plain):not(.a-night) #brh-acctbar a[href="/support.html"] {
+  html:not(.a-plain):not(.a-night) #brh-acctbar a[href="/support.html"],
+  html:not(.a-plain):not(.a-night) #brh-acctbar a[href="/account/"],
+  html:not(.a-plain):not(.a-night) #allt {
     background-image: linear-gradient(172deg, rgba(255,255,255,0.17) 0%, rgba(255,255,255,0.05) 38%, rgba(255,255,255,0) 52%),
                       linear-gradient(160deg, rgba(1,26,102,0.99) 0%, rgba(1,16,68,0.99) 100%) !important;
     background-color: #011a66 !important; color: #fff !important;
