@@ -301,7 +301,10 @@
   "title": "I need to cash a check and have no bank account",
   "html": "cash-check.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0165"
+  "queue_id": "S0165",
+  "also": [
+   "S1039"
+  ]
  },
  "rep-payee": {
   "title": "I need a representative payee",
@@ -355,7 +358,10 @@
   "title": "I need work today, any work",
   "html": "work-today.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1035"
+  "queue_id": "S1035",
+  "also": [
+   "S0173"
+  ]
  },
  "ride-to-work": {
   "title": "I start a job and need a ride for the first two weeks",
@@ -392,5 +398,17 @@
   "html": "cdl-license.html",
   "checked": "Dec 16, 2026",
   "queue_id": "S0171"
+ },
+ "hours-cut": {
+  "title": "My hours got cut and I can't make rent this month",
+  "html": "hours-cut.html",
+  "checked": "Dec 16, 2026",
+  "queue_id": "S1040"
+ },
+ "employer-closed": {
+  "title": "My employer closed or laid everyone off",
+  "html": "employer-closed.html",
+  "checked": "Dec 16, 2026",
+  "queue_id": "S1041"
  }
 }
