@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Need food — Broome draft</title>
+<meta name="claude:search" content="A draft situation page for a county resource hub, laid out like an encyclopedia article: a short summary, an at-a-glance side box, numbered steps for someone who needs food, places to get food and benefits, and numbered sources. White page, serif headings, a sticky contents list.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#1b1d21,#e8e9ec);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#d6d9de,#2f333a);--band:light-dark(#eef2f7,#1c2128);--hub:light-dark(#1f4fa3,#8db4ff);--warn:light-dark(#9a2b12,#ff9b7a);--warnbg:light-dark(#fdf1ec,#2a1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:var(--hub)}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.draft{background:var(--warnbg);color:var(--warn);font-size:14px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.draft div{max-width:1180px;margin:auto}
+.top{border-bottom:1px solid var(--rule);padding:12px 16px}
+.top div{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.top b{color:var(--hub);font-family:"Source Serif 4",serif;font-size:18px}
+</style><style>
+.wrap{max-width:1180px;margin:auto;padding:0 16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:16px;align-self:start;padding-top:28px;font-size:14px}
+nav.toc p{margin:0 0 8px;font-weight:600}
+nav.toc a{display:block;padding:5px 0;color:var(--soft);text-decoration:none;border-left:2px solid var(--rule);padding-left:10px}
+nav.toc a:hover{color:var(--hub);border-color:var(--hub)}
+main{padding:24px 0 64px}
+h1{font-size:clamp(30px,4.6vw,44px);margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+aside.box{float:right;width:310px;margin:0 0 18px 28px;border:1px solid var(--rule);background:var(--bg);font-size:14.5px}
+aside.box h3{margin:0;padding:10px 12px;background:var(--hub);color:#fff;font-size:18px;text-align:center}
+aside.box dl{margin:0}
+aside.box dt{background:var(--band);padding:6px 12px;font-weight:600;font-size:13px}
+aside.box dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--rule)}
+.lead{font-size:18px}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}nav.toc{display:none}aside.box{float:none;width:auto;margin:0 0 20px}}
+</style><style>
+.first{clear:both;border:2px solid var(--hub);border-radius:6px;padding:14px 18px;margin:26px 0}
+.first h2{margin:0 0 6px;font-size:22px}
+.first p{margin:0}
+</style><style>
+.which{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 4px}
+.which div{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--band)}
+.which b{display:block;margin-bottom:4px}
+.which p{margin:0;font-size:14.5px}
+</style><style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px;border-left:2px solid var(--rule);margin-left:16px}
+ol.steps li:last-child{border-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-17px;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--hub);color:#fff;display:grid;place-items:center;font-weight:600}
+ol.steps h3{margin:0 0 4px;font-size:19px}
+ol.steps p{margin:0 0 6px}
+h2{font-size:26px;margin:36px 0 12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+</style><style>
+dl.words{display:grid;grid-template-columns:minmax(140px,190px) minmax(0,1fr);gap:0;border-top:1px solid var(--rule);margin:8px 0}
+dl.words dt,dl.words dd{margin:0;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+dl.words dt{font-weight:600}
+@media(max-width:600px){dl.words{grid-template-columns:minmax(0,1fr)}dl.words dt{border:0;padding-bottom:0}}
+</style><style>
+.bars{display:grid;gap:8px;margin:10px 0 6px;max-width:620px}
+.bars div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.bars span{display:block;background:var(--band);border-radius:4px;position:relative;height:30px}
+.bars i{position:absolute;inset:0 auto 0 0;background:var(--hub);border-radius:4px;opacity:.9}
+.bars em{position:absolute;left:10px;top:4px;font-style:normal;color:#fff;font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+</style><style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--bg)}
+.card h3{font-family:Inter,sans-serif;font-size:15.5px;margin:0 0 4px}
+.card p{margin:0;font-size:14px;color:var(--soft)}
+.card .ph{color:var(--ink);font-weight:600;margin-top:6px}
+.card .src{font-size:12.5px;margin-top:6px}
+.group{font-weight:600;margin:20px 0 8px;font-size:15px}
+</style><style>
+ol.src{font-size:13.5px;color:var(--soft);padding-left:22px}
+ol.src li{margin-bottom:5px}
+.review{margin-top:40px;border:1px dashed var(--warn);border-radius:6px;padding:14px 18px;background:var(--warnbg);font-size:14.5px}
+.review h2{border:0;margin:0 0 8px;font-size:20px;color:var(--warn)}
+.review ul{margin:0;padding-left:20px}
+</style>
+<div class="draft"><div><b>Draft for Dan's look.</b> Not on the live site. Facts checked Dec 16, 2026 against the sources at the bottom. Built and verified by Sarge; the crew looks it over for anything missed.</div></div>
+<div class="top"><div><b>Broome Resources Hub</b><span>Situations › Food › Need food · <a href="index.html">All draft pages</a></span></div></div>
+<div class="wrap">
+<nav class="toc" aria-label="Contents"><p>Contents</p>
+<a href="#first">Do this first</a><a href="#which">Which one sounds like you?</a><a href="#steps">Step by step</a><a href="#words">Words you'll hear</a><a href="#qualify">Who may qualify</a><a href="#bring">What to bring</a><a href="#where">Where to go</a><a href="#related">Related situations</a><a href="#sources">Sources</a></nav>
+<main>
+<h1>Need food</h1>
+<p class="sub">Broome County, New York · for anyone who needs food today or help paying for groceries</p>
+
+<aside class="box" aria-label="At a glance">
+<h3>At a glance</h3>
+<dl>
+<dt>Food today</dt><dd>Dial <b>2-1-1</b> (or 1-800-901-2180) to be sent to a pantry or meal near you<sup><a href="#s1">1</a> <a href="#s2">2</a></sup></dd>
+<dt>Pantry referral</dt><dd>CHOW hotline <b>(607) 723-8960</b><sup><a href="#s2">2</a></sup></dd>
+<dt>SNAP (food stamps)</dt><dd>Apply at mybenefits.ny.gov or Broome DSS. SNAP line <b>607-778-1100</b>, weekdays 11–3<sup><a href="#s3">3</a> <a href="#s4">4</a></sup></dd>
+<dt>Pregnant or kids under 5</dt><dd>WIC: <b>607-778-2881</b><sup><a href="#s5">5</a></sup></dd>
+<dt>Age 60+</dt><dd>Office for Aging: <b>607-778-2411</b>, weekdays 8–3:30<sup><a href="#s1">1</a></sup></dd>
+<dt>Cost</dt><dd>Free</dd>
+<dt>Last checked</dt><dd>Dec 16, 2026</dd>
+</dl>
+</aside>
+
+<p class="lead">If you need food today, you don't have to figure it all out first. One call to 2-1-1 can point you to a food pantry or community meal near you in Broome County.<sup><a href="#s1">1</a></sup></p>
+<p>For food every month, SNAP (food stamps) puts money on a card you use at the grocery store. If you're pregnant or have a child under 5, WIC adds healthy foods on top of that. You can get pantry food and apply for benefits at the same time.</p>
+
+<section class="first" id="first">
+<h2>Do this first</h2>
+<p><b>Out of food now?</b> Call 2-1-1 or the CHOW hotline at (607) 723-8960 for a pantry referral.<sup><a href="#s2">2</a></sup> If you have little or no money, also ask DSS for <b>expedited SNAP</b>, which is faster emergency food stamps.<sup><a href="#s6">6</a></sup></p>
+</section>
+
+<h2 id="which">Which one sounds like you?</h2>
+<div class="which">
+<div><b>I need food today</b><p>Call 2-1-1 or the CHOW hotline for the closest pantry or meal, then ask DSS about expedited SNAP. Start with step 1.<sup><a href="#s2">2</a> <a href="#s6">6</a></sup></p></div>
+<div><b>I need help with groceries every month</b><p>Apply for SNAP. Pantries can help while you wait. Start with step 3.<sup><a href="#s3">3</a></sup></p></div>
+<div><b>I'm pregnant or have a child under 5</b><p>Call WIC, and apply for SNAP too. Start with step 4.<sup><a href="#s5">5</a></sup></p></div>
+<div><b>I'm 60 or older</b><p>The Office for Aging can help with rides to food and with senior programs. Start with step 5.<sup><a href="#s1">1</a></sup></p></div>
+</div>
+
+<h2 id="steps">Step by step</h2>
+<ol class="steps">
+<li><h3>Get food today</h3>
+<p>Dial 2-1-1. The county says it connects you with food pantries, community meals and other local help across Broome.<sup><a href="#s1">1</a></sup> You can also look up sites yourself on the Food Bank of the Southern Tier's Find Food tool.<sup><a href="#s1">1</a></sup></p></li>
+<li><h3>Get a CHOW pantry referral</h3>
+<p>CHOW is Broome County's network of emergency food pantries. Call the CHOW hotline at (607) 723-8960 or dial 211 for a referral, or use the "Need Food?" form on CHOW's website.<sup><a href="#s2">2</a></sup></p></li>
+<li><h3>Apply for SNAP</h3>
+<p>Apply online through MyBenefits, or pick up an application at DSS: 36–42 Main Street in Binghamton or 501 Reynolds Road in Johnson City, weekdays 8 to 4.<sup><a href="#s3">3</a> <a href="#s4">4</a></sup> If you have little or no money right now, tell the front desk you need <b>expedited</b> SNAP. You qualify if your household has less than $150 in income this month and $100 or less in cash and bank accounts, or if your income plus cash is less than your rent and utilities. If you qualify, DSS has to get benefits to you by the 7th day after you apply.<sup><a href="#s6">6</a></sup></p></li>
+<li><h3>If you're pregnant or have a child under 5, call WIC</h3>
+<p>Call 607-778-2881 to apply or make an appointment. Virtual and in-person visits are both offered. The main WIC office is at the Health Department, 225 Front Street, Binghamton, with monthly clinics in Endicott, Johnson City and Whitney Point.<sup><a href="#s5">5</a></sup></p></li>
+<li><h3>If you're 60 or older</h3>
+<p>Call the Office for Aging at 607-778-2411. Its Mini-Bus gives rides in the urban parts of Broome on weekdays, and it works with a partner for rides in rural areas.<sup><a href="#s1">1</a></sup></p></li>
+<li><h3>Kids out of school for the summer</h3>
+<p>Free summer meals are offered at schools, parks, pools and recreation centers. Call 211 or text "food" or "comida" to 877-877 to find one.<sup><a href="#s3">3</a></sup></p></li>
+</ol>
+
+<h2 id="words">Words you'll hear</h2>
+<dl class="words">
+<dt>SNAP</dt><dd>Food stamps. A monthly benefit for buying groceries.<sup><a href="#s3">3</a></sup></dd>
+<dt>EBT card</dt><dd>The card your SNAP benefits go on. For a lost card or your balance, call 1-888-328-6399.<sup><a href="#s3">3</a></sup></dd>
+<dt>Expedited SNAP</dt><dd>Faster SNAP for people in urgent need, available by the 7th day after you apply.<sup><a href="#s6">6</a></sup></dd>
+<dt>WIC</dt><dd>Healthy foods and nutrition help for pregnant and postpartum women and children up to age 5.<sup><a href="#s5">5</a></sup></dd>
+<dt>CHOW</dt><dd>Community Hunger Outreach Warehouse, Broome's network of emergency food pantries.<sup><a href="#s2">2</a></sup></dd>
+<dt>Pantry referral</dt><dd>A call that matches you to a pantry near you. CHOW pantries go through a referral.<sup><a href="#s2">2</a></sup></dd>
+</dl>
+
+<h2 id="qualify">Who may qualify</h2>
+<p><b>Pantries and community meals:</b> for people who need food now. Call 2-1-1 or CHOW to find one that fits you.<sup><a href="#s1">1</a> <a href="#s2">2</a></sup></p>
+<p><b>SNAP:</b> depends on your household's income and size.<sup><a href="#s8">8</a></sup></p>
+<p><b>WIC:</b> pregnant women, women who recently had a baby, and children up to age 5, with income under limits set each year.<sup><a href="#s5">5</a></sup></p>
+
+<h2 id="bring">What to bring</h2>
+<ul>
+<li><b>WIC:</b> proof of identity, proof of where you live, and proof of income.<sup><a href="#s5">5</a></sup></li>
+<li><b>SNAP:</b> DSS will ask you to prove who you are, and may ask about where you live and your income. Don't wait to collect everything before applying for expedited SNAP.<sup><a href="#s6">6</a></sup></li>
+<li><b>Pantries:</b> ask when you get your referral. Rules differ by pantry.</li>
+</ul>
+
+<h2 id="where">Where to go</h2>
+<p>These are Broome County listings on the Hub. Tap one for hours, address and directions.</p>
+<div id="where-list"></div>
+
+<h2 id="related">Related situations</h2>
+<ul><li><a href="#">Food delivered when I can't leave home</a></li><li><a href="#">Food for kids on weekends and school breaks</a></li><li><a href="#">At risk of losing my housing</a></li><li><a href="#">Can't pay heat or utilities</a></li></ul>
+
+<h2 id="sources">Sources</h2>
+<ol class="src">
+<li id="s1">Broome County, Emergency Food Assistance page. broomecountyny.gov/foodassistance. Checked Dec 16, 2026.</li>
+<li id="s2">Broome County Council of Churches, CHOW page. broomecouncil.net/our-services/chow. Checked Dec 16, 2026.</li>
+<li id="s3">Broome County DSS, SNAP page. broomecountyny.gov/dss/assistance/snap. Checked Dec 16, 2026.</li>
+<li id="s4">Broome County DSS home page (MyBenefits link). broomecountyny.gov/dss. Checked Dec 16, 2026.</li>
+<li id="s5">Broome County Health Department, WIC page. broomecountyny.gov/wic. Checked Dec 16, 2026.</li>
+<li id="s6">New York State regulation 18 NYCRR 387.8, SNAP application process (who qualifies for expedited processing; benefits no later than the 7th day after applying). Read via law.cornell.edu. Checked Dec 16, 2026.</li>
+<li id="s7">LawHelpNY, "Expedited Food Stamps." lawhelpny.org. Checked Dec 16, 2026.</li>
+<li id="s8">Federal SNAP rules on household income tests, 7 CFR 273.9.</li>
+</ol>
+
+<section class="review">
+<h2>For Dan and the crew (not part of the public page)</h2>
+<ul>
+<li><b>Records absorbed:</b> none. This page links to existing listings.</li>
+<li><b>Duplicates folded:</b> none yet. Seen while matching: Loaves & Fishes is listed 3 times (P-149, P-15497, P-18399); Broome WIC twice plus clinic-site entries (P-20464, P-18515, P-21245); Meals on Wheels of Western Broome twice (P-155, P-20479); 2-1-1 three times (P-001, P-18670, P-27222).</li>
+<li><b>Misfiled records found:</b> P-19156 (WIC, LeRay Medical Center) and P-19481 (M.I.L.K. Group, Jefferson & Lewis) are Jefferson County entries sitting in the Broome master. P-1469 Broome Bounty sits on Restaurants.</li>
+<li><b>Missing listings:</b> the CHOW hotline (607) 723-8960 isn't on the main CHOW listing P-065, which shows the council's main line. I'd add it.</li>
+<li><b>Still open (not confirmed yet):</b> [1] 2-1-1, Food Bank tool, Office for Aging line and Mini-Bus: checked by Sarge on broomecountyny.gov/foodassistance Dec 16. [2] CHOW hotline and form: checked by Sarge on broomecouncil.net Dec 16. [3] SNAP offices, hours, SNAP line, EBT line, summer meals: checked by Sarge on the DSS SNAP page Dec 16. [4] Expedited SNAP: now from the state regulation (18 NYCRR 387.8), checked by Sarge Dec 16. I cut the same-day interview line because the state rule doesn't say it. [5] WIC sites, schedule, phone, who qualifies, what to bring: checked by Sarge on broomecountyny.gov/wic Dec 16. [6] I left out "anyone can apply for SNAP" because the only source I found was NYC's HRA page. A state source would let it go back in.</li>
+</ul>
+</section>
+</main>
+</div>
+
+<script>
+{
+const base='https://broome.resourcehubs.org/place/';
+const groups=[
+['Food today',[
+['P-001','2-1-1 Susquehanna River Region','Free 24/7 help finding food pantries and community meals.','Dial 211 or 1-800-901-2180','Checked Dec 16 (county page)'],
+['P-065','CHOW — Community Hunger Outreach Warehouse','Broome\'s network of emergency food pantries. Call for a pantry referral.','Hotline (607) 723-8960','Checked on its own site Dec 16'],
+['P-298','Food Bank of the Southern Tier — Find Food tool','Look up pantries and mobile pantries near you.','1-800-901-2180','Checked Dec 16 (county page)'],
+['P-052','Catholic Charities Community Empowerment Center Pantry','Food pantry at 100 Main Street, Binghamton.','607-723-4563','From our records'],
+['P-149','Loaves & Fishes Food Pantry','Food pantry in Binghamton.','607-724-5304','From our records'],
+]],
+['Benefits',[
+['P-029','Broome County DSS — SNAP','Apply for SNAP. 36–42 Main St, Binghamton, or 501 Reynolds Rd, Johnson City. Weekdays 8–4.','607-778-1100 (11–3)','Checked on its own site Dec 16'],
+['P-20464','Broome County WIC','For pregnant and postpartum women and children under 5. 225 Front St, Binghamton.','607-778-2881','Checked on its own site Dec 16'],
+['P-102','SNAP outreach — Family Enrichment Network','Help understanding and applying for SNAP.','(607) 723-8313 ext. 827','From our records'],
+]],
+['Age 60+ and at home',[
+['P-034','Broome County Office for Aging — Mini-Bus and rides','Weekday rides in urban Broome; rural rides through a partner.','607-778-2411','Checked Dec 16 (county page)'],
+['P-156','Meals on Wheels — Office for Aging','Home-delivered meals.','607-778-2411','From our records'],
+['P-155','Meals on Wheels of Western Broome','Home-delivered meals.','607-754-7856','From our records'],
+]]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('where-list').innerHTML=groups.map(([g,items])=>`<p class="group">${esc(g)}</p><div class="cards">${items.map(([id,n,d,ph,src])=>`<div class="card"><h3><a href="${base}${id}">${esc(n)}</a></h3><p>${esc(d)}</p>${ph?`<p class="ph">${esc(ph)}</p>`:''}<p class="src">${esc(src)} · ${id}</p></div>`).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>
