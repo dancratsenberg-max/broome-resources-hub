@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-root="..">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scam Alerts · Broome Resources Hub</title>
+<meta name="description" content="Scams going around in Broome County, NY: fake toll and ticket texts, utility shutoff calls, EBT skimming, government impostors and gift card scams. What to do and where to report.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/hub-glass.css">
+<link rel="stylesheet" href="../assets/shell.css">
+
+<link rel="stylesheet" href="../assets/page.css">
+<link rel="stylesheet" href="../assets/scams.css?v=20261216c">
+<style>
+.tu{padding:18px 20px;border-radius:24px;margin:0 0 16px;max-width:760px}
+.tu label{display:block;margin:0 0 12px;font-weight:700}
+.tu .brhg-input{display:block;width:100%;margin-top:4px;font-weight:400}
+.tu small{display:block;font-weight:400;opacity:.85}
+.tu .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.tu .chk{display:flex;gap:8px;align-items:flex-start;font-weight:400}
+</style>
+<link rel="canonical" href="https://resourcehubs.org/calendar/">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css" data-r61></head>
+<body class="brhg-backdrop" data-page="tell-us">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ <div class="sh-bar">
+  <a class="sh-brand" href="../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Broome Resources Hub</b><small>Local help, all in one place · Broome County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="../my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">A Hub account is optional and only needed for Community Groups: <a href="../account/index.html">Sign in</a> (top left of every page). My List stays on this device either way.</p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="../tools/index.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+
+<main class="wrap pg" id="main">
+ <p class="crumb"><a href="../index.html">Home</a> › Scam Alerts</p>
+ <h1 class="brhg-h">Scam Alerts</h1>
+ <p class="lead brhg-on-backdrop">Scams going around Broome County right now, how to spot them, and what to do. One rule beats them all: hang up and call back yourself, using a number you know is real.</p>
+ <div class="sc-grid"><article class="sc-card"><h2><span aria-hidden="true">📱</span> Text about an unpaid toll or E-ZPass bill</h2><p class="sc-what"><b>What it looks like:</b> "Your vehicle has an unpaid toll. Pay now to avoid late fees." It comes from a strange number with a link.</p><ul><li>Do not tap the link.</li><li>Real E-ZPass texts come from 39769 and start with "EZPNY." E-ZPass and Tolls By Mail never ask for card numbers or passwords by text or email.</li><li>To check, call E-ZPass at <a href="tel:+18003338655">1-800-333-8655</a> or Tolls By Mail at <a href="tel:+18448268400">1-844-826-8400</a>.</li></ul><p class="sc-src"><a href="https://www.governor.ny.gov/news/governor-hochul-warns-consumers-e-zpass-text-message-scam" target="_blank" rel="noopener">NY State warning about E-ZPass texts</a> <span class="sc-ext">(opens another website)</span></p></article><article class="sc-card"><h2><span aria-hidden="true">🚗</span> Text about a traffic ticket or DMV fine</h2><p class="sc-what"><b>What it looks like:</b> A text says you owe a ticket or DMV fee and links to a site that looks official.</p><ul><li>Do not tap the link or type in personal information.</li><li>Look up any ticket yourself on the real DMV or court website, or call the court.</li></ul><p class="sc-src"><a href="https://www.governor.ny.gov/news/governor-hochul-warns-new-yorkers-about-scam-texts-and-imitation-websites-seeking-personal" target="_blank" rel="noopener">NY State warning about ticket and fee texts</a> <span class="sc-ext">(opens another website)</span></p></article><article class="sc-card"><h2><span aria-hidden="true">💡</span> Call saying your power or heat gets shut off today</h2><p class="sc-what"><b>What it looks like:</b> Someone says they are from NYSEG: pay right now or your service is cut off, often with a prepaid card.</p><ul><li>Hang up. Do not use the call-back number they give you.</li><li>Call your utility yourself. NYSEG customer service: <a href="tel:+18005722111">1-800-572-1111</a>, or the number on your bill.</li><li>Real utilities send notices before a shutoff and do not take prepaid debit cards. They do not come to your door to sign you up for savings.</li></ul><p class="sc-src"><a href="https://www.nyseg.com/w/nyseg-and-rge-warn-customers-of-new-scam-attempts" target="_blank" rel="noopener">NYSEG scam warning</a> <span class="sc-ext">(opens another website)</span></p></article><article class="sc-card"><h2><span aria-hidden="true">💳</span> Someone stealing SNAP or cash benefits off your EBT card</h2><p class="sc-what"><b>What it looks like:</b> Thieves put card readers ("skimmers") over store machines and copy your card and PIN, then drain your benefits.</p><ul><li>Freeze your EBT card in the ebtEDGE app when you are not using it, and change your PIN often.</li><li>Cover the keypad when you type your PIN. If a card reader looks loose or bulky, tell the store and don't swipe.</li><li>If benefits go missing, call the EBT helpline at <a href="tel:+18883286399">1-888-328-6399</a> for a new card and PIN, and tell your county Social Services office.</li></ul><p class="sc-src"><a href="https://otda.ny.gov/cardfreeze" target="_blank" rel="noopener">NY OTDA: freeze your EBT card</a> <span class="sc-ext">(opens another website)</span> · <a href="https://otda.ny.gov/workingfamilies/EBT-scam-alert.asp" target="_blank" rel="noopener">NY OTDA: EBT scam alert</a> <span class="sc-ext">(opens another website)</span></p></article><article class="sc-card"><h2><span aria-hidden="true">🏛️</span> Caller says they are from the government</h2><p class="sc-what"><b>What it looks like:</b> Social Security, the IRS, Medicare, police or a court calls and says something bad happens unless you pay or give your information.</p><ul><li>Hang up. Government agencies do not call to demand payment right away.</li><li>Never pay with gift cards, wire transfers, crypto or a payment app. Medicare sends its cards free; you never pay for one.</li></ul><p class="sc-src"><a href="https://consumer.ftc.gov/articles/how-avoid-government-impersonation-scam" target="_blank" rel="noopener">FTC: government impersonation scams</a> <span class="sc-ext">(opens another website)</span></p></article><article class="sc-card"><h2><span aria-hidden="true">🎁</span> Anyone who asks you to pay with gift cards</h2><p class="sc-what"><b>What it looks like:</b> A caller or message tells you to buy gift cards and read them the numbers or send a photo of the back.</p><ul><li>Stop. Anyone who asks to be paid with gift cards is a scammer.</li><li>If you already did, call the gift card company right away with your receipt, then report it.</li></ul><p class="sc-src"><a href="https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams" target="_blank" rel="noopener">FTC: gift card scams</a> <span class="sc-ext">(opens another website)</span></p></article><article class="sc-card"><h2><span aria-hidden="true">🏠</span> Someone trying to steal your house (deed theft)</h2><p class="sc-what"><b>What it looks like:</b> A fake deed or mortgage is filed in your name, often against older or inherited homes.</p><ul><li>Sign up for the Broome County Clerk's free Fraud Alert. It emails you when anything is recorded in your name.</li></ul><p class="sc-src"><a href="https://searchiqs.com/fraudalert/?CC=NYBRO" target="_blank" rel="noopener">Sign up for Fraud Alert</a> <span class="sc-ext">(opens another website)</span> · <a href="https://ag.ny.gov/publications/deed-theft" target="_blank" rel="noopener">NY Attorney General: deed theft guide</a> <span class="sc-ext">(opens another website)</span></p></article></div>
+ <section class="sc-report"><h2>Got scammed, or almost?</h2><ul><li>Report it to the Federal Trade Commission: <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener">ReportFraud.ftc.gov</a> <span class="sc-ext">(opens another website)</span></li><li>Report it to New York State: <a href="https://dos.ny.gov/consumer-protection" target="_blank" rel="noopener">NYS Division of Consumer Protection</a> <span class="sc-ext">(opens another website)</span> (helpline <a href="tel:+18006971220">1-800-697-1220</a>) or the <a href="https://ag.ny.gov/consumer-frauds/filing-a-consumer-complaint" target="_blank" rel="noopener">NY Attorney General</a> <span class="sc-ext">(opens another website)</span> (help line <a href="tel:+18007717755">1-800-771-7755</a>)</li><li>If you lost money or someone threatened you, call your local police (use 911 only for an emergency).</li><li>Call your bank or card company right away if you gave out a card or account number.</li></ul><p class="sc-small">Not sure if something is real? Hang up and call the company or agency yourself, using a number from your bill, the back of your card, or their official website. Never use a number or link the caller or message gives you.</p></section>
+ <p class="sc-small brhg-on-backdrop">Checked against official warnings Dec 16, 2026. Scams change fast; if you see a new one, <a href="/tools/contact.html">tell us</a>.</p>
+</main>
+
+<!-- BRH SHELL BOTTOM -->
+<footer class="sh-foot" id="sh-foot">
+ <div class="sh-foot-in">
+  <p class="sh-contact">Can't find something? Email <a href="mailto:broome@resourcehubs.org">broome@resourcehubs.org</a>. A real person reads it.</p>
+  <p>Broome Resources Hub, Broome County, NY. Check with providers for current hours and availability.</p>
+  <nav aria-label="Hub links"><a href="/privacy.html">Privacy</a><a href="/tools/contact.html">Contact &amp; corrections</a><a href="/share-hub.html">Share the Hub</a><a href="/offline-readiness.html">Check offline availability</a><a href="/support.html">Support the Hub</a><a href="../tools/index.html">All tools</a><a href="../terms.html">Copyright &amp; terms</a><a href="../index.html#crisis-help">Immediate help</a></nav>
+  
+ </div>
+</footer>
+<button type="button" class="brhg-pill sh-top" id="sh-top" aria-label="Back to top">↑ Top</button>
+<button type="button" class="brhg-pill brhg-pill--crimson sh-qx-float" data-quick-exit aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+<script src="/mylist-store.js"></script>
+<script src="/urgent66.js" defer></script>
+<script src="/page-translate.js" defer></script>
+<script src="/assets/reader-helper.js" defer></script>
+<script src="/assets/local-qr.js" defer></script>
+<script src="/assets/voice-dictate.js" defer></script>
+<script src="/assets/my-list-drawer.js" defer></script>
+<script src="../assets/shell.js" defer></script>
+<script src="/assets/signin-bar.js"></script>
+<script src="/ask-in-search.js"></script>
+<!-- /BRH SHELL BOTTOM -->
+
+<script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
+</body>
+</html>
