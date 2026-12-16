@@ -230,23 +230,20 @@ body[data-page="home"] .sh-search{display:none}
   <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
  </div>
  <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="/tools/community-tools.html">Open the full tools page</a></p></div>
- <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
-</div>
+ </div>
 <!-- /BRH SHELL TOP -->
-<header class="top">
- <div class="pic" aria-hidden="true"></div>
- <div class="wrap">
-  <div class="ask">
+<section class="hubfind"><div class="wrap"><div class="ask">
    <h1 class="brhg-h">What do you need help with today?</h1>
    <form class="sline" action="/search.html" method="get" role="search">
     <input class="brhg-input" id="home-q" name="q" type="search" placeholder="Try: food, rent, dentist, bus..." aria-label="Search the Hub" autocomplete="off">
     <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
     <a class="brhg-pill" href="/ask/">✨ Ask in your own words</a>
    </form>
-   <div class="crisis crisisstrip" id="crisis-help" tabindex="-1" role="note"><strong>Immediate help</strong> · For an emergency, <a href="tel:911">call 911</a>. For suicide or mental health crisis support, <a href="tel:988">call 988</a> or <a href="sms:988">text 988</a>. Veterans can press 1 after calling. <a href="sms:741741?body=HOME">Text HOME to 741741</a> for the Crisis Text Line. <a href="/cat/safety-and-crisis-help.html">Browse local safety and crisis resources</a>.</div>
-  </div>
- </div>
+  </div></div></section>
+<header class="top">
+ <div class="pic" aria-hidden="true"></div>
 </header>
+<div class="wrap crisiswrap"><div class="crisis crisisstrip" id="crisis-help" tabindex="-1" role="note"><strong>Need help now?</strong> <a href="tel:911">911</a> emergency · <a href="tel:988">988</a> crisis line (<a href="sms:988">text</a> or call; Veterans press 1) · <a href="sms:741741?body=HOME">Text HOME to 741741</a> · <a href="/cat/safety-and-crisis-help.html">Safety resources</a> · <a href="/tools/ayuda.html">Ayuda en español</a></div></div>
 <main class="wrap" id="main">
  <div class="util">
   <select class="brhg-pill" aria-label="Filter by town" id="home-town-select"><option data-lat="42.1034" data-lon="-76.2622" data-name="Owego">All Tioga towns</option><option data-lat="42.1034" data-lon="-76.2622">Owego</option><option data-lat="42.0104" data-lon="-76.5327">Waverly</option><option data-lat="42.0687" data-lon="-76.1544">Apalachin</option><option data-lat="42.2234" data-lon="-76.1855">Newark Valley</option><option data-lat="42.2151" data-lon="-76.4955">Spencer</option><option data-lat="42.2298" data-lon="-76.3369">Candor</option><option data-lat="42.0234" data-lon="-76.3655">Nichols</option><option data-lat="42.0548" data-lon="-76.3496">Tioga Center</option><option data-lat="42.3509" data-lon="-76.1946">Richford</option><option data-lat="42.3087" data-lon="-76.1866">Berkshire</option></select>
@@ -393,5 +390,6 @@ document.getElementById('jump').innerHTML=groups.map(g=>`<a class="brhg-pill" hr
 <script src="/ask-in-search.js" defer></script><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
 <script src="/assets/community-calendar.js" defer></script>
 <script src="/assets/seasonal.js" defer></script>
-<script id="r24-ux-js">(function(){function q(i){return document.getElementById(i)}function sum(){var s=document.querySelector(".fl-combo .fl-sum");if(!s)return;var p=[];["town","day","tod"].forEach(function(i){var e=q(i);if(e&&e.value)p.push(e.options[e.selectedIndex].text)});var ph=q("phone");if(ph&&ph.checked)p.push("Has a phone");var so=q("sort");if(so&&so.value&&so.value!=="rel")p.push(so.options[so.selectedIndex].text);s.textContent=p.length?"\u00b7 "+p.join(" \u00b7 "):"\u00b7 Any town, day and time \u00b7 Best match"}function go(){var c=document.querySelector(".fl-combo");if(c){c.addEventListener("change",sum);var ch=q("chips");if(ch&&window.MutationObserver)new MutationObserver(sum).observe(ch,{childList:true});sum();setTimeout(sum,600)}if(document.querySelector("form#sform,form.sline")&&document.querySelector("form.sh-search"))document.body.classList.add("r24-one-bar")}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script></body>
+<script id="r24-ux-js">(function(){function q(i){return document.getElementById(i)}function sum(){var s=document.querySelector(".fl-combo .fl-sum");if(!s)return;var p=[];["town","day","tod"].forEach(function(i){var e=q(i);if(e&&e.value)p.push(e.options[e.selectedIndex].text)});var ph=q("phone");if(ph&&ph.checked)p.push("Has a phone");var so=q("sort");if(so&&so.value&&so.value!=="rel")p.push(so.options[so.selectedIndex].text);s.textContent=p.length?"\u00b7 "+p.join(" \u00b7 "):"\u00b7 Any town, day and time \u00b7 Best match"}function go(){var c=document.querySelector(".fl-combo");if(c){c.addEventListener("change",sum);var ch=q("chips");if(ch&&window.MutationObserver)new MutationObserver(sum).observe(ch,{childList:true});sum();setTimeout(sum,600)}if(document.querySelector("form#sform,form.sline")&&document.querySelector("form.sh-search"))document.body.classList.add("r24-one-bar")}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><script id="hero-mic">(function(){function go(){var w=document.querySelector("form.sline .vask-wrap");if(!w)return false;if(w.querySelector(".vmic"))return true;var b=document.createElement("button");b.type="button";b.className="vmic";b.textContent="\uD83C\uDF99";b.setAttribute("aria-label","Speak your search");b.title="Speak your search";b.addEventListener("click",function(e){e.preventDefault();var s=document.getElementById("speakBtn");if(s)s.click()});var a=w.querySelector(".vask");w.insertBefore(b,a);return true}var n=0;(function t(){if(go()||++n>40)return;setTimeout(t,150)})()})();</script>
+</body>
 </html>

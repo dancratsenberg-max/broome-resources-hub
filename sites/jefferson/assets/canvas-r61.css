@@ -46,3 +46,25 @@ html.a-calm > body { background-attachment: scroll !important; }
   }
   html:not(.a-plain):not(.a-night) .brhg-pill.sh-lang select { background: transparent !important; border: 0 !important; color: #fff !important; }
 }
+
+/* Dec 16 2026 (Sarge, Dan's layout): home hero. Heading + search sit ABOVE the picture; the picture is just a picture;
+   the 911/988 help is one thin muted line under it. Mic and Ask live inside the search bar. Phone: no Search button (keyboard Search/Enter submits). */
+body[data-page="home"] .hubfind{padding:6px 0 4px}
+body[data-page="home"] .hubfind .ask{margin-top:clamp(10px,2vw,22px)!important}
+body[data-page="home"] .hubfind .brhg-h{margin:0 0 12px}
+body[data-page="home"] header.top{padding:0!important;height:clamp(150px,22vw,290px);margin-top:10px}
+body[data-page="home"] header.top>.pic::after{background:linear-gradient(180deg,rgba(9,22,44,.10) 0%,rgba(9,22,44,.20) 100%)}
+body[data-page="home"] .crisiswrap{margin-top:10px}
+body[data-page="home"] .crisis.crisisstrip{margin:0;padding:6px 14px;border-radius:12px;font-size:13px;line-height:1.45;background:rgba(1,20,80,.55)!important;border:1px solid rgba(255,255,255,.2)!important;box-shadow:none!important;color:#dbe8f6;text-align:center}
+body[data-page="home"] .crisis.crisisstrip a{color:#fff;font-weight:700}
+body[data-page="home"] .sline .vask-wrap>input{padding-right:150px!important}
+.vmic{position:absolute;right:88px;top:50%;transform:translateY(-50%);min-height:36px;min-width:40px;margin:0;padding:4px 8px;border:0;border-radius:9999px;background:transparent;color:#fff;font:700 20px/1 system-ui,sans-serif;cursor:pointer;z-index:1}
+.vmic:hover{background:rgba(255,255,255,.14)}.vmic:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (max-width:700px){
+  body[data-page="home"] .sline{grid-template-columns:minmax(0,1fr)!important}
+  body[data-page="home"] .sline>button[type="submit"]{display:none}
+  body[data-page="home"] .sline .vask-wrap>input{padding-right:112px!important}
+  .vmic{right:78px}
+  body[data-page="home"] .hubfind .brhg-h{font-size:clamp(26px,8vw,34px)}
+}
+body[data-page="home"] #speakBtn{display:none}
