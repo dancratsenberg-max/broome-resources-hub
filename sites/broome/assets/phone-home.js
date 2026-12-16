@@ -11,6 +11,7 @@
   'use strict';
   var C = window.BRH_PHONE || {};
   if (document.body.getAttribute('data-page') !== 'home') return;
+  var phone = window.matchMedia('(max-width:700px)').matches;
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var now = new Date(), m = now.getMonth() + 1, d = now.getDate();
   var md = m * 100 + d;

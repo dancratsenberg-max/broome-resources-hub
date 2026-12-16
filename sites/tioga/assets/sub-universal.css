@@ -41,3 +41,4 @@ body[data-page="sub"] .brh-slice-bar,body[data-page="sub"] .brh-urgent-listing-p
   border-left:4px solid var(--brhg-gold,#e8c46a)!important;border-radius:16px!important;padding:10px 14px!important;max-width:none!important}
 body[data-page="sub"] .brh-slice-bar *,body[data-page="sub"] .brh-urgent-listing-pin *{color:#fff3dc!important}
 body[data-page="sub"] .brh-slice-bar a,body[data-page="sub"] .brh-urgent-listing-pin a{color:var(--brhg-gold,#e8c46a)!important}
+body[data-page="sub"] main.brh5-workspace:has(.brh5-content > .empty) > .brh-slice-bar{display:none!important}

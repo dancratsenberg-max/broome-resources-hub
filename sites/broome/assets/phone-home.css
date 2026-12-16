@@ -25,3 +25,16 @@
   html.ph-has-bar .sh-top{bottom:84px}
 }
 @media (max-width:700px) and (prefers-reduced-motion:reduce){.ph-bar{transition:none}}
+/* Desktop, same order as the phone (Dan Dec 16): card row under the search, shorter picture, each thing once */
+@media (min-width:701px){
+  .ph-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:8px;width:min(1240px,calc(100% - 2*max(2.4vw,16px)));margin:14px auto 0;padding:0}
+  .ph-card{min-height:88px;display:flex;flex-direction:column;justify-content:space-between;gap:2px;padding:10px 12px;border-radius:18px;
+    background:rgba(8,20,58,.78);border:1px solid rgba(255,255,255,.2);color:#fff;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s ease,border-color .15s ease}
+  .ph-card:hover,.ph-card:focus-visible{transform:translateY(-2px);border-color:rgba(241,214,162,.8)}
+  .ph-card b{font-size:15px;line-height:1.2}.ph-card small{font-size:12.5px;opacity:.85}.ph-ic{font-size:22px;line-height:1}
+  .ph-season{border-color:rgba(241,214,162,.75)}.ph-card[data-k="wx"] b{font-size:24px}
+  body[data-page="home"] header.top{aspect-ratio:auto!important;height:clamp(200px,22vw,300px)!important}
+  body[data-page="home"] #news-door,body[data-page="home"] #brh-wxbox,body[data-page="home"] #allt{display:none!important}
+  body[data-page="home"] .start>.door{position:sticky;top:12px;align-self:start;min-height:0}
+  body[data-page="home"] #specs>.brhg-tile:last-child:nth-child(3n+1){grid-column:1/-1;aspect-ratio:auto;min-height:150px}
+}
