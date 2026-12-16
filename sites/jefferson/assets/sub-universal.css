@@ -1,0 +1,43 @@
+/* sub-universal.css: universal subfolder page, Everyday Essentials look (Sarge, Dec 16, 2026).
+   Loaded last on /sub/ pages, so it wins over the old header and panel styles. */
+body[data-page="sub"]{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+body[data-page="sub"] h1,body[data-page="sub"] h2,body[data-page="sub"] h3{font-family:inherit}
+/* old pre-glass chrome that may still be drawn by scripts */
+body[data-page="sub"] header.compact,body[data-page="sub"] .tbsum-row,body[data-page="sub"] .unirow,body[data-page="sub"] form.searchbar{display:none!important}
+.su-band{max-width:1480px;margin:6px auto 10px;padding:18px clamp(12px,2.4vw,28px) 6px;color:#fff;
+  background:linear-gradient(rgba(9,22,64,.35),rgba(9,22,64,.55)),url('/images/scenic-river.webp') center/cover;border-radius:24px}
+.su-band .crumbs{font-size:14px;margin:0 0 4px;opacity:.95}
+.su-band .crumbs a{color:var(--brhg-cream,#fff3dc)}
+.su-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px}
+.su-head h1{margin:0;font-size:clamp(30px,4.4vw,52px);line-height:1.05;color:#fff3dc;text-shadow:0 2px 12px rgba(0,0,0,.45);font-weight:800;
+  background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+.su-stats{display:flex;gap:18px;font-size:13.5px;opacity:.95}
+.su-stats b{display:block;font-size:26px;line-height:1}
+.su-find{display:flex;gap:10px;align-items:center;margin:12px 0 4px}
+.su-find input{flex:1;min-width:0}
+.su-count{min-height:1.2em;margin:4px 0 6px;font-size:14px;color:#fff3dc}
+/* three glass columns, like the topic pages */
+body[data-page="sub"] main.brh5-workspace{max-width:1480px!important;margin:0 auto!important;padding:0 clamp(12px,2.4vw,28px) 24px!important;background:transparent!important}
+body[data-page="sub"] .brh5-panel,body[data-page="sub"] .brh5-content{background:rgba(8,20,58,.62)!important;border:1px solid rgba(255,255,255,.18)!important;
+  border-radius:22px!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;box-shadow:0 10px 28px rgba(0,0,0,.22)!important}
+body[data-page="sub"] .brh5-panel h2,body[data-page="sub"] .brh5-content h2{color:var(--brhg-gold,#e8c46a)!important;font-size:1.05rem!important}
+body[data-page="sub"] .brh5-nav a{display:block;color:#fff!important;background:rgba(1,25,94,.72)!important;border:1px solid rgba(255,255,255,.2)!important;
+  border-radius:999px!important;padding:8px 14px!important;margin:0 0 7px!important;text-decoration:none!important;font-weight:600}
+body[data-page="sub"] .brh5-nav a.brh5-active{background:var(--brhg-gold,#e8c46a)!important;color:#0d2138!important}
+body[data-page="sub"] .brh5-nav a.brh5-back{background:transparent!important;border-color:transparent!important;color:var(--brhg-cream,#fff3dc)!important;text-decoration:underline!important}
+body[data-page="sub"] details.lrow{background:rgba(1,25,94,.62)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:18px!important;color:#fff!important;margin:0 0 10px!important}
+body[data-page="sub"] details.lrow summary{color:#fff!important;font-family:inherit!important}
+body[data-page="sub"] details.lrow a{color:var(--brhg-gold,#e8c46a)!important}
+body[data-page="sub"] .lrowbody{color:#eef3ff!important}
+body[data-page="sub"] .su-apps details{background:rgba(1,25,94,.6);border-radius:16px;padding:8px 12px;margin:0 0 10px}
+body[data-page="sub"] .su-apps summary{font-weight:700;color:var(--brhg-gold,#e8c46a);cursor:pointer}
+body[data-page="sub"] .su-apps a{display:block;color:#fff;margin:6px 0}
+body[data-page="sub"] #p14{background:rgba(1,25,94,.5)!important;border-radius:18px!important;color:#fff!important}
+@media (max-width:700px){.su-band{border-radius:18px;margin:6px 8px 10px}.su-stats b{font-size:20px}}
+/* script-added bars sit above the three columns, full width, and readable */
+body[data-page="sub"] main.brh5-workspace>.brh-slice-bar,body[data-page="sub"] main.brh5-workspace>.brh-urgent-listing-pin{grid-column:1/-1}
+body[data-page="sub"] .brh-urgent-listing-pin:empty,body[data-page="sub"] .brh-slice-bar:empty{display:none}
+body[data-page="sub"] .brh-slice-bar,body[data-page="sub"] .brh-urgent-listing-pin{background:rgba(1,25,94,.85)!important;color:#fff3dc!important;border:1px solid rgba(241,214,162,.6)!important;
+  border-left:4px solid var(--brhg-gold,#e8c46a)!important;border-radius:16px!important;padding:10px 14px!important;max-width:none!important}
+body[data-page="sub"] .brh-slice-bar *,body[data-page="sub"] .brh-urgent-listing-pin *{color:#fff3dc!important}
+body[data-page="sub"] .brh-slice-bar a,body[data-page="sub"] .brh-urgent-listing-pin a{color:var(--brhg-gold,#e8c46a)!important}
