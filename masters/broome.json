@@ -176131,7 +176131,7 @@
 "title": "Cornell Law Tenants Advocacy Program",
 "what": "Website: cornell.edu/tenants-advocacy - What it provides: Free legal advice on civil residential landlord-tenant disputes — evictions, security deposits, leases, rent-to-own, repairs, disability/accessibility, privacy/safety, voucher and subsidized-housing disputes, DV-related lease terminations/evictions, housing discrimination — plus free court representation in 14 counties including Broome and Chenango. Cannot hel",
 "who": "",
-"website": "https://www.cornell.edu/",
+"website": "https://sites.lawschool.cornell.edu/tenants-advocacy/",
 "email": "",
 "apply": "",
 "cost": "Free.",
@@ -176143,9 +176143,10 @@
 "shelves": [
 "legal-help-and-rights--tenant-rights"
 ],
-"date_checked": "",
+"date_checked": "2026-12-16",
 "placed_by": "",
-"website_was": "https://cornell.edu/tenants-advocacy"
+"website_was": "https://cornell.edu/tenants-advocacy; https://www.cornell.edu/",
+"checked_url": "https://sites.lawschool.cornell.edu/tenants-advocacy/"
 },
 {
 "id": "P-14120",
@@ -234261,7 +234262,7 @@
 {
 "id": "P-15561",
 "name": "STIC Navigator Program",
-"category": "Investment services",
+"category": "Insurance enrollment",
 "county": "Broome",
 "town": "Binghamton",
 "address": "135 E Frederick St, Binghamton, NY",
@@ -234270,8 +234271,8 @@
 "description": "Financial advising in Binghamton.",
 "hours": "Mon-Thu 8:30-4:30, Fri 8:30-3",
 "schedule": null,
-"lane": "Banking & Personal Finance",
-"sub": "Investment services",
+"lane": "Medication & Coverage",
+"sub": "Insurance enrollment",
 "delivery": null,
 "title": "STIC Navigator Program",
 "what": "Financial advising in Binghamton.",
@@ -234286,12 +234287,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"banking-and-personal-finance--investment-services"
+"medication-and-coverage--insurance-enrollment"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_was": "https://stic-cil.org/index.php/hab/",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"banking-and-personal-finance--investment-services"
+],
+"fill_note": "Dec 16 2026 Sarge: STIC health insurance Navigator was misfiled on Investment services."
 },
 {
 "id": "P-15562",
@@ -294869,7 +294874,7 @@
 {
 "id": "P-1702",
 "name": "TBI Waiver Service Coordination (STIC regional center)",
-"category": "Counseling",
+"category": "Nursing & rehabilitation centers",
 "county": "Broome",
 "town": "Binghamton",
 "address": "135 East Frederick Street, Binghamton, NY 13904",
@@ -294878,8 +294883,8 @@
 "description": "Service-coordination pathway for the Traumatic Brain Injury Medicaid waiver — for people with a qualifying brain injury seeking to leave or avoid a nursing home (diversion/transition). Distinct from the NHTD waiver and from STIC's unrestricted peer counseling.",
 "hours": "MON – THUR 8:30AM – 4:30PM FRIDAY 8:30AM – 3:00PM",
 "schedule": null,
-"lane": "Mental Health",
-"sub": "Counseling",
+"lane": "Rehabilitation & Daily Care",
+"sub": "Nursing & rehabilitation centers",
 "delivery": null,
 "title": "TBI Waiver Service Coordination (STIC regional center)",
 "what": "Service-coordination pathway for the Traumatic Brain Injury Medicaid waiver — for people with a qualifying brain injury seeking to leave or avoid a nursing home (diversion/transition). Distinct from the NHTD waiver and from STIC's unrestricted peer counseling.",
@@ -294894,7 +294899,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"mental-health--counseling"
+"rehabilitation-and-daily-care--nursing-and-rehabilitation-centers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -294903,8 +294908,11 @@
 "NHTD/TBI inquiries"
 ],
 "checked_url": "https://www.stic-cil.org/our-services",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site; Dec 16 2026 Sarge: TBI waiver regional center (STIC) moved off Counseling to sit with the NHTD waiver center P-560.",
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"mental-health--counseling"
+]
 },
 {
 "id": "P-17021",
@@ -822212,7 +822220,8 @@
 "disability-and-accessibility--developmental-disability-services"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Out of county: AHRC NYC chapter (New York City), not a Broome provider. Pulled Dec 16, 2026 by Sarge."
 },
 {
 "id": "P-6526",
@@ -923987,7 +923996,7 @@
 {
 "id": "P-9272",
 "name": "STIC Rapid Transition Housing Program (RTHP)",
-"category": "Affordable housing",
+"category": "Independent living",
 "county": "Broome",
 "town": "Binghamton",
 "address": "135 E. Frederick St, Binghamton, NY 13904",
@@ -923996,8 +924005,8 @@
 "description": "A housing program at the Southern Tier Independence Center (STIC) supporting people transitioning from homelessness into stable housing — focused on high utilizers identified by hospitals, managed care organizations, and other providers. The program handles intakes, eligibility, enrollment, housing search, and coordination with service providers.",
 "hours": "",
 "schedule": null,
-"lane": "Housing",
-"sub": "Affordable housing",
+"lane": "Disability & Accessibility",
+"sub": "Independent living",
 "delivery": null,
 "title": "STIC Rapid Transition Housing Program (RTHP)",
 "what": "A housing program at the Southern Tier Independence Center (STIC) supporting people transitioning from homelessness into stable housing — focused on high utilizers identified by hospitals, managed care organizations, and other providers. The program handles intakes, eligibility, enrollment, housing search, and coordination with service providers.",
@@ -924012,11 +924021,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--affordable-housing"
+"disability-and-accessibility--independent-living"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"housing--affordable-housing"
+],
+"fill_note": "Dec 16 2026 Sarge: moved off general Affordable housing; STIC RTHP is for Medicaid members leaving nursing homes or unstable housing (stic-cil.org/housing). Eligibility wording conflicts with older record text; Sally to settle."
 },
 {
 "id": "P-9273",
@@ -1007666,5 +1007679,60 @@
 "url": "https://data.ny.gov/d/nhjr-rpi2",
 "date": "2026-12-14"
 }
+},
+{
+"id": "P-28750",
+"name": "Shelter Arrears Eviction Forestallment (SAEF) — Broome County DSS",
+"county": "Broome",
+"town": "Binghamton",
+"address": "Thomas P. Hoke Human Services Center, 36-42 Main Street, Binghamton, NY 13905",
+"phone": "607-778-1100",
+"website": "https://www.broomecountyny.gov/dss/assistance/ta",
+"hours": "Office Mon–Fri 8 AM–4 PM; Temporary Assistance phone line Mon–Fri 11 AM–3 PM",
+"what": "Broome County DSS help for households behind on rent or other shelter costs who are at risk of losing their housing. Can cover qualifying unpaid rent, mortgage arrears, HOA fees, legal or late fees and tax arrears.",
+"description": "Broome County DSS help for households behind on rent or other shelter costs who are at risk of losing their housing. Can cover qualifying unpaid rent, mortgage arrears, HOA fees, legal or late fees and tax arrears. Contact DSS early, before an eviction is imminent. A request doesn't guarantee payment.",
+"who": "Households that meet Temporary Assistance or Emergency Assistance rules. Households not on public assistance must meet EAF (200% of poverty) or ESNA (125% of poverty) income limits, counting everyone in the household.",
+"apply": "Apply for Temporary Assistance or Emergency Assistance first: online at mybenefits.ny.gov or in person at 36-42 Main St. Bring your lease, landlord information, proof of what you owe, any eviction notice or court papers, and proof of income.",
+"cost": "Free",
+"lane": "Housing",
+"sub": "Eviction prevention",
+"category": "Eviction prevention",
+"shelves": [
+"housing--eviction-prevention",
+"money-bills-and-benefits--emergency-cash"
+],
+"source": "https://www.broomecountyny.gov/dss/assistance/ta",
+"checked_url": "https://www.broomecountyny.gov/dss/assistance/ta",
+"date_checked": "2026-12-16",
+"placed_by": "Sarge housing situation page 2026-12-16",
+"added": "2026-12-16",
+"verification": "checked on county's own page 2026-12-16"
+},
+{
+"id": "P-28751",
+"name": "After-hours emergency housing line — Broome County DSS",
+"county": "Broome",
+"town": "Binghamton",
+"address": "",
+"phone": "607-778-3885",
+"website": "https://www.broomecountyny.gov/dss/assistance/ta",
+"hours": "Nights, weekends and holidays (when the DSS office is closed)",
+"what": "Broome County DSS phone line for emergency housing when the office is closed.",
+"description": "Broome County DSS phone line for emergency housing when the office is closed. During office hours, go to DSS at 36-42 Main St, Binghamton, or call 607-778-1100.",
+"who": "Anyone in Broome County who needs emergency housing tonight.",
+"cost": "Free",
+"lane": "Emergency Shelter",
+"sub": "Shelters tonight",
+"category": "Shelters tonight",
+"shelves": [
+"emergency-shelter--shelters-tonight",
+"housing--eviction-prevention"
+],
+"source": "https://www.broomecountyny.gov/dss/assistance/ta",
+"checked_url": "https://www.broomecountyny.gov/dss/assistance/ta",
+"date_checked": "2026-12-16",
+"placed_by": "Sarge housing situation page 2026-12-16",
+"added": "2026-12-16",
+"verification": "checked on county's own page 2026-12-16"
 }
 ]
