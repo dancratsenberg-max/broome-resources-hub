@@ -1,4 +1,5 @@
-/* Broome Resources Hub — page translation wiring (r176, Nov 27 2026).
+/* Broome Resources Hub — page translation wiring (r176, Nov 27 2026; Dec 16 fix by Sarge: retries when Google is busy,
+   one run at a time, viewport first, a failed piece no longer throws the whole page back to English).
    The language pick used to set only the search/voice language; this wires
    it to full-page translation of the visible wording through the existing
    Gemini back end (functions/api/translate.js, POST /api/translate).
@@ -72,7 +73,17 @@
     while ((n = walker.nextNode())) out.push(n);
     return out;
   }
-  function callApi(text, target) {
+  function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  // Dec 16 (Sarge): Google rate-limits bursts (429) and sometimes hiccups (502). Retry those with a pause
+  // instead of giving up on the whole page.
+  function callApi(text, target, tries) {
+    tries = tries || 0;
+    return callApiOnce(text, target).catch(function (err) {
+      if (err && err.retryable && tries < 4) return wait(1500 * Math.pow(2, tries)).then(function () { return callApi(text, target, tries + 1); });
+      throw err;
+    });
+  }
+  function callApiOnce(text, target) {
     return fetch('/api/translate', {
       method: 'POST',
       signal: AbortSignal.timeout(20000),
@@ -83,6 +94,7 @@
         if (!r.ok || !j.result) {
           var err = new Error(j.error || (r.status === 405 ? 'Translation is not enabled on this deployment. Try your browser translation feature.' : 'Translation unavailable.'));
           err.notConfigured = r.status === 503;
+          err.retryable = r.status === 429 || r.status === 502 || r.status === 504;
           throw err;
         }
         return j.result;
@@ -95,12 +107,13 @@
     var chunks = [], cur = [], len = 0;
     strings.forEach(function (s) {
       var add = s.length + SEP.length;
-      if (len + add > 3400 && cur.length) { chunks.push(cur); cur = []; len = 0; }
+      if (len + add > 1800 && cur.length) { chunks.push(cur); cur = []; len = 0; }
       cur.push(s); len += add;
     });
     if (cur.length) chunks.push(cur);
-    return chunks.reduce(function (p, chunk) {
-      return p.then(function () {
+    var failed = 0, lastErr = null;
+    return chunks.reduce(function (p, chunk, ci) {
+      return p.then(function () { return ci ? wait(250) : null; }).then(function () {
         if (chunk.length === 1) {
           return callApi(chunk[0], target).then(function (r) { loadCache(target)[chunk[0]] = r; });
         }
@@ -114,9 +127,12 @@
             }, Promise.resolve());
           }
           chunk.forEach(function (s, i) { loadCache(target)[s] = parts[i]; });
-        });
+        }).catch(function (err) { failed++; lastErr = err; if (err && err.notConfigured) throw err; });
       });
-    }, Promise.resolve());
+    }, Promise.resolve()).then(function () {
+      if (failed && failed === chunks.length) throw lastErr || new Error('Translation unavailable.');
+      return { failed: failed, total: chunks.length };
+    });
   }
   var _enBtn = null;
   function enBtn(show) {
@@ -140,6 +156,9 @@
     current = target;
     document.documentElement.lang = target;
     var nodes = collect();
+    var vh = window.innerHeight || 800;
+    var top = function (n) { try { var r = n.parentElement.getBoundingClientRect(); return r.top < 0 ? 1e6 + r.top : r.top; } catch (e) { return 1e7; } };
+    nodes.sort(function (a, b) { return (top(a) > vh * 1.5) - (top(b) > vh * 1.5); });
     var strings = [], seen = {};
     nodes.forEach(function (n) {
       if (!originals.has(n)) originals.set(n, n.nodeValue);
@@ -148,10 +167,10 @@
     });
     if (!strings.length) { paint(nodes, target); enBtn(true); return Promise.resolve(); }
     pill('Translating this page\u2026', true);
-    return translateStrings(strings, target).then(function () {
+    return translateStrings(strings, target).then(function (res) {
       saveCache(target);
       paint(nodes, target);
-      pill(null);
+      pill(res && res.failed ? 'Part of this page is still in English. It will fill in as you scroll or open things.' : null);
       enBtn(true);
     }).catch(function (err) {
       // Graceful degradation: page stays in English, no stuck UI.
@@ -202,10 +221,22 @@
     var want = stored();
     if (want && backendCode(want) !== 'en') setLang(want);
     var pending = null;
-    var obs = new MutationObserver(function () {
+    var running = false, dirty = false;
+    function rerun() {
+      if (running) { dirty = true; return; }
+      running = true;
+      apply(current).then(function () { running = false; if (dirty && current !== 'en') { dirty = false; setTimeout(rerun, 600); } });
+    }
+    var obs = new MutationObserver(function (muts) {
       if (applying || current === 'en') return;
+      var ours = muts.every(function (m) {
+        var t = m.target; return t && t.closest && t.closest('#brh-i18n-pill,#brh-en-btn') ||
+          Array.prototype.every.call(m.addedNodes, function (n) { return n.id === 'brh-i18n-pill' || n.id === 'brh-en-btn'; }) &&
+          Array.prototype.every.call(m.removedNodes, function (n) { return n.id === 'brh-i18n-pill' || n.id === 'brh-en-btn'; });
+      });
+      if (ours) return;
       clearTimeout(pending);
-      pending = setTimeout(function () { apply(current); }, 450);
+      pending = setTimeout(rerun, 600);
     });
     if (document.body) obs.observe(document.body, { childList: true, subtree: true });
   }
