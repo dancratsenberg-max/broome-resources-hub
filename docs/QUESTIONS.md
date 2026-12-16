@@ -1,0 +1,26 @@
+# QUESTIONS — open questions for the desk (one list, batched; Vinny hands it over once a day)
+
+Format: Q-n, asked date, the choice, what I assumed meanwhile. Answers move to `docs/RULINGS.md`; this file only holds what is open.
+
+## Open
+
+**Q-1 (Dec 6) Fence by pattern, not by file.** R-5(3) says Quick Exit and the crisis numbers live ONLY in the `index.html` homepage block. In the Dec 6 bundle, `741741` also appears in `phase20-search.js`, `phase20-search-index.json`, `urgent66.js` (a regex) and the Crisis Text Line listing (P-765) in the listings data; Quick Exit text is on at least 10 pages. *Assumed:* the fence test protects by pattern across the whole tree. Confirm.
+
+**Q-2 (Dec 6) Who owns `brh_mylist`?** `mylist-store.js` declares `PRIMARY_KEY='brh_mylist'` and calls `setItem` on it. R-5 names `assets/my-list-drawer.js`, `apps/my-list/` and `restore69.js`. 14 files mention the key. *Assumed:* all of them are hands-off; the fence test lists them as read-only.
+
+**Q-3 (Dec 6) Malformed master website.** P-25676 in the Broome master has `http:\\www.judgerc.org` (backslashes). The bundle has `https://www.judgerc.org`. Website is a protected field (R-5, R-8), so I will not touch either side. Desk or Dan to rule; this is master data, not a pipeline defect.
+
+**Q-4 (Dec 6) Leaked flag text in master titles.** 8 Broome master titles end in "— PHONE CONFLICT PRE..." or "— LOCATION CONFLICT P..." (for example P-1565, P-1688, P-1745, P-1746). The bundle strips it. Master data, not mine; flagging.
+
+**Q-5 (Dec 6) R-8 against F-01.** `1_group` blanks `website` in `orgs.json` for Facebook/Instagram-only orgs (F-01). Under R-8 that is a fence violation. *Assumed:* the fix keeps `website` exactly as the master has it and adds `social_url` (R-1). Confirm.
+
+**Q-6 (Dec 6) README counts are stale.** `README.md` says masters of record are 37,192 (Broome 23,672 / Tioga 3,865 / Jefferson 9,655). The crew rulebook and the masters I was given say 36,316 (23,053 / 3,758 / 9,505). The README itself says never grade against a number copied into the repo. *Assumed:* 36,316. Who updates the README, and to what?
+
+**Q-7 (Dec 6) README names files the repo does not have.** It describes `.github/workflows/site-watcher.yml`, `watcher.db` and `watcher/reports/`. At the time I cloned (commit 61a6c65) none is in the tree. Not my lane; flagging in case something did not get pushed.
+
+**Q-8 (Dec 6) Where do the site source and bundle live?** README says the repo exists so "the site source and its automation live in one versioned place", but only the watcher is here. I have not added the bundle. *Assumed:* the bundle is test input only and stays out of the repo (fixtures only), until told otherwise.
+
+**Q-9 (Dec 6) Layout.** I put the pipeline under `pipeline/` and left `watcher/` alone. `CLAUDE.md` is at the repo root. Say if you want a different layout.
+
+## Answered
+See `docs/RULINGS.md` (R-1..R-8, masters policy, version, current files).

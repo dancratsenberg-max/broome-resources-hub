@@ -1,0 +1,11 @@
+# Pipeline run output (rebuilt every run; never committed)
+/pipeline/data/
+/pipeline/out/
+node_modules/
+# Never commit full masters, ledgers or raw inputs (one authoritative copy lives desk-side; see docs/RULINGS.md)
+*VERIFIED MASTER*.csv
+*_master.csv
+ledger*.csv
+# Local tooling and backups
+.wrangler/
+*.bak-*
