@@ -504943,7 +504943,7 @@
 "sub": "Licenses & permits",
 "delivery": null,
 "title": "Broome County DMV — Binghamton office, Endicott office (CLOSED), and Mobile DMV",
-"what": "The county-run DMV offices (County Clerk Aaron Martin is the county's DMV agent): licenses, permits and testing, registrations, plates, and non-driver IDs. Walk-ins are welcome and the county's preferred method; appointments are also available.",
+"what": "Broome County DMV (run by the County Clerk). Binghamton office, 81 Chenango St: Mon–Fri 8 a.m.–4 p.m., last transaction 3:45; Saturday service moved here while Endicott is closed. Walk-ins welcome and preferred; appointments at broomecountyclerk.setmore.com. Endicott office (137 Washington Ave) closed until further notice. Mobile units (walk-in only, 9 a.m.–1 p.m.): Whitney Point Mon/Fri, Harpursville Tue, Conklin Wed, Windsor Thu.",
 "who": "Broome County residents",
 "website": "https://broomecountyny.gov/dmv",
 "email": "",
@@ -504955,9 +504955,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--licenses-and-permits"
+"government-and-public-services--licenses-and-permits",
+"government-and-public-services--county-offices"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "Broome County Department of Motor Vehicles offices provide motor vehicle services. The Endicott office is closed until further notice due to a potential building safety concern.",
 "services": [
@@ -516778,7 +516779,8 @@
 "government-and-public-services--county-offices"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-2231 (Broome County DMV, Binghamton office; folded into one record)"
 },
 {
 "id": "P-22652",
@@ -517270,7 +517272,8 @@
 "placed_by": "",
 "overview": "Broome County DMV provides motor vehicle services at its offices and through a Mobile DMV unit. The page says the Endicott DMV is closed until further notice due to a potential building safety concern; Binghamton and the Mobile DMV unit continue regular business.",
 "checked_url": "https://broomecountyny.gov/clerk/dmv/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-2231 (Broome County DMV, Binghamton office; folded into one record)"
 },
 {
 "id": "P-22666",
@@ -648808,7 +648811,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "overview": "The Broome County Department of Motor Vehicles page provides information about the county's DMV.",
 "checked_url": "https://broomecountyny.gov/clerk/dmv/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-2231 (Broome County DMV, Binghamton office; folded into one record)"
 },
 {
 "id": "P-2608",
@@ -648879,7 +648883,7 @@
 },
 {
 "id": "P-26080",
-"name": "DMV - Conklin Office",
+"name": "Broome County Mobile DMV — Conklin Town Hall (Wednesdays)",
 "category": "Licenses & permits",
 "county": "Broome",
 "town": "Conklin",
@@ -648893,7 +648897,7 @@
 "sub": "Licenses & permits",
 "delivery": null,
 "title": "DMV - Conklin Office",
-"what": "Program types: Driver Licenses, Mature Driver Training",
+"what": "Mobile DMV unit at Conklin Town Hall, 1271 Conklin Rd: Wednesdays 9 a.m.–1 p.m. (closed 11:30–12), walk-in only, last transaction 12:45.",
 "who": "Department of Motor Vehicles",
 "website": "http://www.gobroomecounty.com/dmv",
 "email": "clerkinfo@co.broome.ny.us",
@@ -648907,12 +648911,14 @@
 "shelves": [
 "government-and-public-services--licenses-and-permits"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "The Broome County Department of Motor Vehicles page provides information about the county's DMV.",
 "checked_url": "https://broomecountyny.gov/clerk/dmv/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "DMV - Conklin Office",
+"org_id": "P-2231"
 },
 {
 "id": "P-26081",
@@ -648920,8 +648926,8 @@
 "category": "Licenses & permits",
 "county": "Broome",
 "town": "Endicott",
-"address": "124-132 Washington Avenue, Endicott, NY 13760",
-"phone": "(607)-778-2337 (Main)",
+"address": "137 Washington Ave, Endicott, NY 13760",
+"phone": "607-754-2147",
 "source": "http://www.gobroomecounty.com/dmv",
 "description": "Program types: Driver Licenses, Mature Driver Training",
 "hours": "",
@@ -648944,20 +648950,23 @@
 "shelves": [
 "government-and-public-services--licenses-and-permits"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Broome County Department of Motor Vehicles.",
 "checked_url": "https://broomecountyny.gov/clerk/dmv/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "CLOSED until further notice (potential building safety concern), per county DMV page Dec 16, 2026; Saturday service moved to Binghamton.",
+"address_was": "124-132 Washington Avenue, Endicott, NY 13760",
+"phone_was": "(607)-778-2337 (Main)",
+"org_id": "P-2231"
 },
 {
 "id": "P-26082",
-"name": "DMV - Triangle Office",
+"name": "Broome County Mobile DMV — Whitney Point (Mondays and Fridays)",
 "category": "Licenses & permits",
 "county": "Broome",
 "town": "Whitney Point",
-"address": "2612 Liberty Street, Whitney Point, NY 13862",
+"address": "Northern Broome Senior Center, 12 Strongs Place, Whitney Point, NY 13862",
 "phone": "(607) 778-2337 (Main)",
 "source": "http://www.gobroomecounty.com/dmv",
 "description": "Program types: Driver Licenses, Mature Driver Training",
@@ -648967,7 +648976,7 @@
 "sub": "Licenses & permits",
 "delivery": null,
 "title": "DMV - Triangle Office",
-"what": "Program types: Driver Licenses, Mature Driver Training",
+"what": "Mobile DMV unit: Mondays and Fridays 9 a.m.–1 p.m. (closed 11:30–12), walk-in only, last transaction 12:45.",
 "who": "Department of Motor Vehicles",
 "website": "http://www.gobroomecounty.com/dmv",
 "email": "clerkinfo@co.broome.ny.us",
@@ -648981,12 +648990,15 @@
 "shelves": [
 "government-and-public-services--licenses-and-permits"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Broome County Department of Motor Vehicles.",
 "checked_url": "https://broomecountyny.gov/clerk/dmv/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "DMV - Triangle Office",
+"address_was": "2612 Liberty Street, Whitney Point, NY 13862",
+"org_id": "P-2231"
 },
 {
 "id": "P-26083",
