@@ -82091,7 +82091,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--hospitals",
+"dental-vision-and-hearing--dentists"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -217304,7 +217305,8 @@
 "Licensed by the NYS Department of Health as a hospital extension clinic; operator: Our Lady of Lourdes Memorial Hospital Inc."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-119 (same Guthrie dental clinic, 219 Front St, same phone; folded into one record)"
 },
 {
 "id": "P-15146",
@@ -228592,7 +228594,8 @@
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TooManyRedirects)",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-281 (same Wilson Dental practice; folded into one record)"
 },
 {
 "id": "P-15421",
@@ -253953,7 +253956,8 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": "Duplicate of P-383 (same 276 Robinson St location; this record was misnamed as the hospital; folded into one record)"
 },
 {
 "id": "P-16044",
@@ -279266,7 +279270,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"healthcare--public-health-and-screenings"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -461551,7 +461556,7 @@
 "county": "Broome",
 "town": "Endicott",
 "address": "1302 E Main St, Endicott",
-"phone": "+16077542323",
+"phone": "607-754-7171",
 "source": "https://www.nyuhs.org/location-search/uhs-walk-in-endicott",
 "description": "Walk-in / urgent care, same building as UHS Primary Care Endicott but a separate door (UHS's own location page).",
 "hours": "8:00 AM–8:00 PM, all 7 days",
@@ -461572,15 +461577,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"healthcare--urgent-care"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "UHS Walk-In Endicott is a walk-in care location in Endicott. It provides walk-in care, and patients can save a spot in line for a future time or let the clinic know they are on their way.",
 "services": [
 "Walk-in care"
 ],
-"checked_url": "https://www.nyuhs.org/location-search/uhs-walk-in-endicott",
+"checked_url": "https://www.nyuhs.org/location-search/uhs-walk-endicott",
 "fill_note": "detail read from the org's own site",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -461591,7 +461597,8 @@
 "facts": [
 "Licensed by the NYS Department of Health as a hospital extension clinic; operator: United Health Services Hospitals Inc."
 ]
-}
+},
+"phone_was": "+16077542323"
 },
 {
 "id": "P-2141",
@@ -539013,7 +539020,7 @@
 "category": "Primary care",
 "county": "Broome",
 "town": null,
-"address": "See its website for the street address (any address or hours stated inside What came off the provider's own page)",
+"address": "17 Chenango Bridge Rd, Binghamton, NY 13901",
 "phone": "607-763-8520",
 "source": "https://www.guthrie.org/locations/chenango-bridge-walk-care",
 "description": "Guthrie's walk-in care for immediate, non-emergency needs at 17 Chenango Bridge Road. Phone (607) 763-8520. Contact: Via its website (any number stated inside What came off the provider's.",
@@ -539035,7 +539042,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"healthcare--public-health-and-screenings"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -539051,7 +539059,8 @@
 "Colds, coughs, flu symptoms, and respiratory infections"
 ],
 "checked_url": "https://www.guthrie.org/locations/chenango-bridge-walk-care",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"address_was": "See its website for the street address (any address or hours stated inside What came off the provider's own page)"
 },
 {
 "id": "P-23270",
@@ -647234,7 +647243,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-9460 (same Health Department immunization clinic, 225 Front St; folded into one record)"
 },
 {
 "id": "P-26044",
@@ -650463,7 +650473,8 @@
 "UTI care"
 ],
 "checked_url": "https://www.guthrie.org/locations/chenango-bridge-walk-care",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-2327 (same Guthrie Chenango Bridge walk-in, same 607-763-8520; folded into one record)"
 },
 {
 "id": "P-26117",
@@ -653935,7 +653946,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the old lourdes.com site did not load in a browser; Lourdes is now Guthrie Lourdes Hospital, so the link now points to its Guthrie page (checked Dec 15, 2026)",
 "website_was": "https://www.lourdes.com",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of P-16655 (same 415 E Main St walk-in, same phone; folded into one record)"
 },
 {
 "id": "P-26197",
@@ -718018,7 +718030,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"healthcare--hospitals"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -932091,7 +932104,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"healthcare--public-health-and-screenings"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -956076,7 +956090,8 @@
 "date_checked": "2026-12-14",
 "placed_by": "",
 "website_parent": "https://www.catholiccharitiesbc.org",
-"checked_url": "https://www.catholiccharitiesbc.org/programs/pantry-services"
+"checked_url": "https://www.catholiccharitiesbc.org/programs/pantry-services",
+"pulled": "Duplicate of P-052 (same 100 Main St pantry, same phone; folded into one record)"
 },
 {
 "id": "P-27256",
@@ -988719,7 +988734,8 @@
 "date_checked": "",
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "VERIFIED-WITH-CORRECTIONS by Candidate Checks (own-site check), sheet row 34035",
-"added": "2026-12-14"
+"added": "2026-12-14",
+"pulled": "Staff-person record (dentist at Wilson Dental); the practice listing P-281 covers it"
 },
 {
 "id": "P-28158",
@@ -989531,7 +989547,8 @@
 "date_checked": "",
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "VERIFIED-WITH-CORRECTIONS by Candidate Checks (own-site check), sheet row 34514",
-"added": "2026-12-14"
+"added": "2026-12-14",
+"pulled": "Staff-person record (dentist at Wilson Dental); the practice listing P-281 covers it"
 },
 {
 "id": "P-28186",
