@@ -315,7 +315,7 @@
 "placed_by": "",
 "overview": "ACCORD is a nonprofit community dispute resolution center in Binghamton.",
 "checked_url": "https://accordny.com/",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-20416, P-21265, P-7883; took their shelves",
 "official": {
 "registry": "NYS Department of State active corporations",
 "listed_as": "ACCORD, A CENTER FOR DISPUTE RESOLUTION, INC.",
@@ -1239,7 +1239,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the court's own page",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of P-9702 (Broome County Help Center, 92 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-9702"
 },
 {
 "id": "P-029",
@@ -1810,13 +1812,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"veterans--va-claims-and-disability-compensation"
+"veterans--va-claims-and-disability-compensation",
+"veterans--veterans",
+"veterans--veteran-posts",
+"government-and-public-services--county-offices"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "Broome County’s Veterans Services page is about services for veterans. The supplied site text does not specify what services are offered.",
 "checked_url": "https://broomecountyny.gov/veterans/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-21391, P-22688, P-25961; took their shelves",
+"org_role": "organization"
 },
 {
 "id": "P-042",
@@ -2606,12 +2612,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"child-care-children-and-youth--childcare-subsidies"
+"child-care-children-and-youth--childcare-subsidies",
+"child-care-children-and-youth--daycare"
 ],
 "date_checked": "",
 "placed_by": "",
 "address_was": "Broome County DSS, 36-42 Main Street, Binghamton, NY 13905",
-"refresh_card": true
+"refresh_card": true,
+"fill_note": "Dec 16 2026 Sarge: keeper for P-21325, P-27240; took their shelves"
 },
 {
 "id": "P-063",
@@ -2961,7 +2969,8 @@
 },
 "moved_from": [],
 "checked_url": "https://cvac.us",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-20336",
+"pulled": "Duplicate of P-20336 (Crime Victims Assistance Center; folded into one record)"
 },
 {
 "id": "P-071",
@@ -8370,14 +8379,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"safety-and-crisis-help--victim-advocacy"
+"safety-and-crisis-help--victim-advocacy",
+"government-and-public-services--county-offices"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "website_parent": "https://cvac.us",
 "checked_url": "https://cvac.us/broome-county-child-advocacy-center/",
 "town_source": "read from the listing address (Dec 14)",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-23027; took their shelves",
+"org_id": "P-20336"
 },
 {
 "id": "P-10100",
@@ -121803,8 +121814,9 @@
 "Referrals to services"
 ],
 "checked_url": "https://rise-ny.org/",
-"fill_note": "detail read from the org's own site | Dec 16 Sarge: street address removed, domestic violence program; RISE's own site gives only PO Box 393, Endicott.",
-"hide_street": true
+"fill_note": "detail read from the org's own site | Dec 16 Sarge: street address removed, domestic violence program; RISE's own site gives only PO Box 393, Endicott. | Dec 16 2026 Sarge: folded into P-219",
+"hide_street": true,
+"pulled": "Duplicate of P-219 (RISE, formerly SOS Shelter; folded into one record)"
 },
 {
 "id": "P-128",
@@ -122070,7 +122082,7 @@
 "Counseling"
 ],
 "checked_url": "https://rise-ny.org/",
-"fill_note": "detail read from the org's own site | Dec 16 Sarge: street address removed, domestic violence program; RISE's own site gives only PO Box 393, Endicott.",
+"fill_note": "detail read from the org's own site | Dec 16 Sarge: street address removed, domestic violence program; RISE's own site gives only PO Box 393, Endicott. | Dec 16 2026 Sarge: folded into P-219",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
 "registry": "IRS Exempt Organizations Business Master File (New York)",
@@ -122087,7 +122099,8 @@
 }
 ]
 },
-"hide_street": true
+"hide_street": true,
+"pulled": "Duplicate of P-219 (RISE, formerly SOS Shelter; folded into one record)"
 },
 {
 "id": "P-12804",
@@ -172502,7 +172515,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"org_id": "P-041"
 },
 {
 "id": "P-14030",
@@ -183653,7 +183667,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--tenant-rights"
+"legal-help-and-rights--tenant-rights",
+"professional-and-business-services--attorneys",
+"legal-help-and-rights--disability-rights",
+"legal-help-and-rights--legal-aid"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -183668,7 +183685,8 @@
 "Additional services"
 ],
 "checked_url": "https://www.lasmny.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-15037, P-15385, P-25751; took their shelves",
+"org_role": "organization"
 },
 {
 "id": "P-1430",
@@ -204035,7 +204053,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://ny.gov/survivors-access-financial-empowerment-safe"
+"website_was": "https://ny.gov/survivors-access-financial-empowerment-safe",
+"org_id": "P-219"
 },
 {
 "id": "P-14810",
@@ -212802,7 +212821,8 @@
 "Agricultural Worker Project"
 ],
 "checked_url": "https://www.lasmny.org/services/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-143",
+"pulled": "Duplicate of P-143 (Legal Aid Society of Mid-New York, Binghamton office; folded into one record)"
 },
 {
 "id": "P-15038",
@@ -226993,7 +227013,7 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.lasmny.org/about/office-locations/binghamton/",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-143",
 "official": {
 "registry": "NYS Department of State active corporations",
 "listed_as": "LEGAL AID FOR BROOME AND CHENANGO, INC.",
@@ -227010,7 +227030,8 @@
 }
 ]
 },
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of P-143 (Legal Aid Society of Mid-New York, Binghamton office; folded into one record)"
 },
 {
 "id": "P-15386",
@@ -294052,7 +294073,7 @@
 "placed_by": "",
 "overview": "Mothers & Babies Perinatal Network has a Family Support Services program.",
 "checked_url": "https://mothersandbabies.org",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-20340; took their shelves",
 "official": {
 "registry": "IRS Exempt Organizations Business Master File (New York)",
 "listed_as": "MOTHER AND BABIES PERINATAL NETWORK OF SCNY INC",
@@ -294068,7 +294089,8 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"org_role": "organization"
 },
 {
 "id": "P-1700",
@@ -362174,7 +362196,9 @@
 "food-assistance--snap-and-wic"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-20464 (Broome County WIC, 225 Front St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20464"
 },
 {
 "id": "P-18516",
@@ -363026,7 +363050,8 @@
 "veterans--va-claims-and-disability-compensation"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"org_id": "P-041"
 },
 {
 "id": "P-1854",
@@ -366322,7 +366347,8 @@
 "overview": "Mothers & Babies lists PAL Centers for children ages 0–5. The supplied site text does not describe the services offered at this specific Family Resource Center.",
 "checked_url": "https://mothersandbabies.org/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-170"
 },
 {
 "id": "P-18634",
@@ -424402,7 +424428,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"safety-and-crisis-help--victim-advocacy"
+"safety-and-crisis-help--victim-advocacy",
+"safety-and-crisis-help--sexual-assault-support"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -424419,7 +424446,8 @@
 },
 "overview": "The website identifies the organization as Crime Victims Assistance Center (CVAC). The text provides privacy and cookie policy links but does not describe its programs or services.",
 "checked_url": "https://cvac.us/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-070; took their shelves",
+"org_role": "organization"
 },
 {
 "id": "P-20339",
@@ -424549,7 +424577,7 @@
 "Family support services"
 ],
 "checked_url": "https://mothersandbabies.org/",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-170",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -424560,7 +424588,8 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1995-07-13 (DOS ID 1938733; listed as “MOTHERS & BABIES PERINATAL NETWORK OF SOUTH CENTRAL NEW YORK, INC.”)."
 ]
-}
+},
+"pulled": "Duplicate of P-170 (Mothers & Babies Perinatal Network; folded into one record)"
 },
 {
 "id": "P-20341",
@@ -424737,7 +424766,8 @@
 "Other legal aid services"
 ],
 "checked_url": "https://www.lasmny.org/apply/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-143"
 },
 {
 "id": "P-20346",
@@ -424853,8 +424883,9 @@
 "Agricultural worker assistance"
 ],
 "checked_url": "https://www.lasmny.org",
-"fill_note": "detail read from the org's own site",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-935",
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-935 (LASMNY Legal Services for the Elderly; folded into one record)"
 },
 {
 "id": "P-20348",
@@ -425078,7 +425109,9 @@
 "fallbackFor": "",
 "shelves": [
 "veterans--va-healthcare",
-"mental-health--medication-management"
+"mental-health--medication-management",
+"healthcare--primary-care",
+"mental-health--counseling"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -425094,8 +425127,9 @@
 "Tobacco cessation"
 ],
 "checked_url": "https://www.va.gov/syracuse-health-care/locations/binghamton-va-clinic/",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-21250, P-21251, P-21252, P-22749, P-23725, P-413, P-25428, P-23539; took their shelves",
+"town_source": "read from the listing address (Dec 14)",
+"org_role": "organization"
 },
 {
 "id": "P-20354",
@@ -425211,7 +425245,9 @@
 "website_parent": "https://www.lasmny.org/services/disability-advocacy-project/",
 "overview": "The page is for the Disability Advocacy Project.",
 "checked_url": "https://www.lasmny.org/services/disability-advocacy-project/",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"fill_note": "Dec 16 2026 Sarge: keeper for P-26088; took their shelves",
+"org_id": "P-143"
 },
 {
 "id": "P-20357",
@@ -425267,7 +425303,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--legal-aid"
+"legal-help-and-rights--legal-aid",
+"housing--rental-applications-and-waiting-lists"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -425277,7 +425314,9 @@
 "Eviction legal help"
 ],
 "checked_url": "https://www.lasmny.org/services/tenant-defense-project/",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"fill_note": "Dec 16 2026 Sarge: keeper for P-9368; took their shelves",
+"org_id": "P-143"
 },
 {
 "id": "P-20358",
@@ -425689,7 +425728,8 @@
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
 "checked_url": "https://mothersandbabies.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-170"
 },
 {
 "id": "P-20366",
@@ -427836,8 +427876,9 @@
 "Community dispute resolution"
 ],
 "checked_url": "https://accordny.com/",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-007",
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-007 (ACCORD, 350 State St; folded into one record)"
 },
 {
 "id": "P-20417",
@@ -429036,7 +429077,9 @@
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the court's own page",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of P-9702 (Broome County Help Center, 92 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-9702"
 },
 {
 "id": "P-2045",
@@ -429705,7 +429748,7 @@
 "Women, Infants & Children program"
 ],
 "checked_url": "https://broomecountyny.gov/wic/",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-18515, P-21270, P-25862; took their shelves",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
 },
 {
@@ -454825,7 +454868,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-20353 (Binghamton VA Clinic, 203 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20353"
 },
 {
 "id": "P-21251",
@@ -454859,7 +454904,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-20353 (Binghamton VA Clinic, 203 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20353"
 },
 {
 "id": "P-21252",
@@ -454893,7 +454940,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-20353 (Binghamton VA Clinic, 203 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20353"
 },
 {
 "id": "P-21253",
@@ -455375,8 +455424,9 @@
 "Dispute resolution"
 ],
 "checked_url": "https://accordny.com/",
-"fill_note": "detail read from the org's own site",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-007",
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-007 (ACCORD, 350 State St; folded into one record)"
 },
 {
 "id": "P-21266",
@@ -455611,7 +455661,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-20464 (Broome County WIC, 225 Front St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20464"
 },
 {
 "id": "P-21271",
@@ -456997,7 +457049,8 @@
 ],
 "checked_url": "https://www.lasmny.org/",
 "fill_note": "detail read from the org's own site",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"org_id": "P-143"
 },
 {
 "id": "P-21306",
@@ -457176,7 +457229,8 @@
 ],
 "checked_url": "https://www.uwbroomevolunteers.org/need/detail/?need_id=1207538",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-170"
 },
 {
 "id": "P-21313",
@@ -457745,8 +457799,9 @@
 "date_checked": "2026-12-16",
 "placed_by": "",
 "address_was": "36-42 Main St",
-"fill_note": "Dec 16 2026 Sarge: county Day Care Unit page",
-"checked_url": "https://www.broomecountyny.gov/dss/other/daycareunit"
+"fill_note": "Dec 16 2026 Sarge: county Day Care Unit page | Dec 16 2026 Sarge: folded into P-062",
+"checked_url": "https://www.broomecountyny.gov/dss/other/daycareunit",
+"pulled": "Duplicate of P-062 (Broome DSS Day Care Unit / Child Care Assistance; folded into one record)"
 },
 {
 "id": "P-21326",
@@ -458662,7 +458717,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"org_id": "P-170"
 },
 {
 "id": "P-21349",
@@ -459885,7 +459941,8 @@
 ],
 "checked_url": "https://broomecountyny.gov/bcstopdwi/victimimpact/",
 "fill_note": "detail read from the org's own site",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"org_id": "P-20336"
 },
 {
 "id": "P-21373",
@@ -460768,7 +460825,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-041 (Broome County Veterans Service Agency; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-041"
 },
 {
 "id": "P-21399",
@@ -486512,7 +486571,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"emergency-shelter--domestic-violence-shelters"
+"emergency-shelter--domestic-violence-shelters",
+"community-organizations-leaders-and-groups--nonprofits",
+"emergency-shelter--shelters-tonight"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -486524,8 +486585,9 @@
 "Community presentations about domestic violence"
 ],
 "checked_url": "https://rise-ny.org",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-12799, P-12803; took their shelves",
+"town_source": "read from the listing address (Dec 14)",
+"org_role": "organization"
 },
 {
 "id": "P-2190",
@@ -517977,9 +518039,10 @@
 "Veterans assistance"
 ],
 "checked_url": "https://broomecountyny.gov/veterans",
-"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: county Veterans page",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: county Veterans page | Dec 16 2026 Sarge: folded into P-041",
 "refresh_card": true,
-"address_was": "44 Hawley St #4, Binghamton"
+"address_was": "44 Hawley St #4, Binghamton",
+"pulled": "Duplicate of P-041 (Broome County Veterans Service Agency; folded into one record)"
 },
 {
 "id": "P-22689",
@@ -520245,7 +520308,9 @@
 "healthcare--primary-care"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-20353 (Binghamton VA Clinic, 203 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20353"
 },
 {
 "id": "P-2275",
@@ -530441,7 +530506,8 @@
 "Foreclosure prevention"
 ],
 "checked_url": "https://www.lasmny.org/services/foreclosure/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-751",
+"pulled": "Duplicate of P-751 (LASMNY Homeownership Protection / Foreclosure Prevention; folded into one record)"
 },
 {
 "id": "P-23026",
@@ -530521,7 +530587,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "http://www.cvac.us/child-advocacy-center.html"
+"website_was": "http://www.cvac.us/child-advocacy-center.html",
+"pulled": "Duplicate of P-1010 (CVAC Child Advocacy Center; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-1010"
 },
 {
 "id": "P-23028",
@@ -531616,7 +531684,9 @@
 "government-and-public-services--county-offices"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-919 (CVAC Safe Harbour; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-919"
 },
 {
 "id": "P-23057",
@@ -548818,7 +548888,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://www.va.gov/syracuse-health-"
+"website_was": "https://www.va.gov/syracuse-health-",
+"pulled": "Duplicate of P-20353 (Binghamton VA Clinic, 203 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20353"
 },
 {
 "id": "P-2354",
@@ -548894,7 +548966,8 @@
 "fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: Mothers & Babies insurance help was on Insurance agents",
 "moved_from": [
 "banking-and-personal-finance--insurance-agents"
-]
+],
+"org_id": "P-170"
 },
 {
 "id": "P-23541",
@@ -550084,7 +550157,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://www.va.gov/binghamton-vet-c"
+"website_was": "https://www.va.gov/binghamton-vet-c",
+"pulled": "Duplicate of P-527 (Binghamton Vet Center, 53 Chenango St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-527"
 },
 {
 "id": "P-23571",
@@ -556891,7 +556966,8 @@
 "Tobacco cessation programs"
 ],
 "checked_url": "https://www.va.gov/syracuse-health-care/locations/binghamton-va-clinic/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-20353",
+"pulled": "Duplicate of P-20353 (Binghamton VA Clinic, 203 Court St; folded into one record)"
 },
 {
 "id": "P-23726",
@@ -620500,7 +620576,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-20353 (Binghamton VA Clinic, 203 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20353"
 },
 {
 "id": "P-2543",
@@ -634346,7 +634424,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-143 (Legal Aid Society of Mid-New York, Binghamton office; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-143"
 },
 {
 "id": "P-25752",
@@ -637483,7 +637563,8 @@
 "website_parent": "https://www.lasmny.org",
 "checked_url": "https://www.lasmny.org/services/domestic-violence/",
 "town_source": "read from the listing address (Dec 14)",
-"moved_from": []
+"moved_from": [],
+"org_id": "P-143"
 },
 {
 "id": "P-25822",
@@ -639241,11 +639322,12 @@
 "placed_by": "",
 "overview": "The site identifies the Women, Infants, and Children Program (WIC) as a Broome County program. The provided site text does not describe its services or how to access them.",
 "checked_url": "https://www.gobroomecounty.com/wic/",
-"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: WIC was on Benefits appeals",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: WIC was on Benefits appeals | Dec 16 2026 Sarge: folded into P-20464",
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "legal-help-and-rights--benefits-appeals"
-]
+],
+"pulled": "Duplicate of P-20464 (Broome County WIC, 225 Front St; folded into one record)"
 },
 {
 "id": "P-25863",
@@ -641027,7 +641109,8 @@
 ],
 "checked_url": "https://veterans.ny.gov/health-care",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-20353"
 },
 {
 "id": "P-25903",
@@ -643126,7 +643209,8 @@
 ],
 "checked_url": "https://www.rise-ny.org",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-219"
 },
 {
 "id": "P-25951",
@@ -643537,8 +643621,9 @@
 "placed_by": "",
 "overview": "Broome County Veterans Services is a county service for veterans.",
 "checked_url": "https://www.gobroomecounty.com/veterans/",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-041",
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-041 (Broome County Veterans Service Agency; folded into one record)"
 },
 {
 "id": "P-25962",
@@ -645419,7 +645504,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-143"
 },
 {
 "id": "P-26008",
@@ -647844,8 +647930,9 @@
 "Veterans Crisis Line"
 ],
 "checked_url": "https://www.va.gov/health-care/health-needs-conditions/mental-health/",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-527",
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-527 (Binghamton Vet Center, 53 Chenango St; folded into one record)"
 },
 {
 "id": "P-26064",
@@ -648782,7 +648869,8 @@
 "checked_url": "https://rise-ny.org/",
 "fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: RISE hotline per rise-ny.org (was the counseling line)",
 "town_source": "read from the listing address (Dec 14)",
-"phone_was": "(607) 748-5174 (Main)"
+"phone_was": "(607) 748-5174 (Main)",
+"org_id": "P-219"
 },
 {
 "id": "P-26085",
@@ -648925,8 +649013,9 @@
 "Civil legal aid"
 ],
 "checked_url": "https://www.lasmny.org",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-20356",
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-20356 (LASMNY Disability Advocacy; folded into one record)"
 },
 {
 "id": "P-26089",
@@ -651084,8 +651173,9 @@
 "Legal services for older Americans"
 ],
 "checked_url": "https://www.lasmny.org",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-935",
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-935 (LASMNY Legal Services for the Elderly; folded into one record)"
 },
 {
 "id": "P-26137",
@@ -651941,7 +652031,9 @@
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "town_source": "read from the listing address (Dec 14)",
 "website_dead": "https://www.bcbar.org",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of P-9685 (Broome County Bar Lawyer Referral; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-9685"
 },
 {
 "id": "P-26156",
@@ -652626,7 +652718,8 @@
 ],
 "checked_url": "https://www.rise-ny.org",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-219"
 },
 {
 "id": "P-26172",
@@ -659580,7 +659673,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-170"
 },
 {
 "id": "P-26348",
@@ -662250,7 +662344,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-170"
 },
 {
 "id": "P-26413",
@@ -689233,7 +689328,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-20353"
 },
 {
 "id": "P-2710",
@@ -719347,7 +719443,9 @@
 "veterans--va-healthcare"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-20353 (Binghamton VA Clinic, 203 Court St; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-20353"
 },
 {
 "id": "P-414",
@@ -767015,9 +767113,10 @@
 },
 "website_dead": "http://www.bcbar.org/LRS.php",
 "refresh_card": true,
-"fill_note": "Dec 16 2026 Sarge: NYS Bar and county courts list 723-6331 for Broome lawyer referral",
+"fill_note": "Dec 16 2026 Sarge: NYS Bar and county courts list 723-6331 for Broome lawyer referral | Dec 16 2026 Sarge: folded into P-9685",
 "checked_url": "https://nysba.org/other-new-york-state-lawyer-referral-services/",
-"phone_was": "(607) 644-2002"
+"phone_was": "(607) 644-2002",
+"pulled": "Duplicate of P-9685 (Broome County Bar Lawyer Referral; folded into one record)"
 },
 {
 "id": "P-5210",
@@ -769686,7 +769785,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"veterans--peer-support"
+"veterans--peer-support",
+"healthcare--primary-care",
+"mental-health--counseling"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -769696,7 +769797,8 @@
 "Connections to additional VA and community support"
 ],
 "checked_url": "https://www.va.gov/binghamton-vet-center/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-23570, P-26063; took their shelves",
+"org_role": "organization"
 },
 {
 "id": "P-5270",
@@ -806089,7 +806191,8 @@
 "PAL Centers"
 ],
 "checked_url": "https://mothersandbabies.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-170"
 },
 {
 "id": "P-6160",
@@ -860862,7 +860965,8 @@
 "placed_by": "",
 "overview": "This is the LawHelpNY page for the Legal Aid Society of Mid-New York, Inc., Binghamton office. The page identifies the organization and its Binghamton office.",
 "checked_url": "https://www.lawhelpny.org/organization/legal-aid-society-mid-new-york-binghamton",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-143"
 },
 {
 "id": "P-7500",
@@ -861286,14 +861390,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--tenant-rights"
+"legal-help-and-rights--tenant-rights",
+"professional-and-business-services--attorneys"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "This is the LawHelpNY page for the Legal Aid Society of Mid-New York, Inc., Binghamton office. The supplied text does not describe its work or services.",
 "checked_url": "https://www.lawhelpny.org/organization/legal-aid-society-mid-new-york-binghamton",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-23023; took their shelves",
+"org_id": "P-143"
 },
 {
 "id": "P-7510",
@@ -861692,7 +861798,8 @@
 "legal-help-and-rights--tenant-rights"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"org_id": "P-143"
 },
 {
 "id": "P-7520",
@@ -871299,7 +871406,8 @@
 ],
 "checked_url": "https://www.va.gov/binghamton-vet-center/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-527"
 },
 {
 "id": "P-7755",
@@ -871379,7 +871487,8 @@
 "Stress management"
 ],
 "checked_url": "https://www.va.gov/binghamton-vet-center/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-527"
 },
 {
 "id": "P-7757",
@@ -871459,7 +871568,8 @@
 "Referrals to VA and community resources"
 ],
 "checked_url": "https://www.va.gov/binghamton-vet-center/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-527"
 },
 {
 "id": "P-7759",
@@ -871499,7 +871609,8 @@
 "Select services at satellite facilities"
 ],
 "checked_url": "https://www.va.gov/binghamton-vet-center/locations/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-527"
 },
 {
 "id": "P-776",
@@ -871580,7 +871691,8 @@
 "Community referrals"
 ],
 "checked_url": "https://www.va.gov/binghamton-vet-center/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-527"
 },
 {
 "id": "P-7761",
@@ -874068,7 +874180,8 @@
 ],
 "checked_url": "https://www.va.gov/binghamton-vet-center/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-527"
 },
 {
 "id": "P-7822",
@@ -874225,7 +874338,8 @@
 ],
 "checked_url": "https://www.va.gov/syracuse-health-care/locations/binghamton-va-clinic/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-20353"
 },
 {
 "id": "P-783",
@@ -874375,7 +874489,8 @@
 ],
 "checked_url": "https://www.va.gov/binghamton-vet-center/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-527"
 },
 {
 "id": "P-7832",
@@ -876077,8 +876192,9 @@
 "placed_by": "",
 "overview": "ACCORD is a nonprofit community dispute resolution center in Binghamton. The site identifies it as a community dispute resolution center.",
 "checked_url": "https://accordny.com/",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-007",
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-007 (ACCORD, 350 State St; folded into one record)"
 },
 {
 "id": "P-7884",
@@ -899912,7 +900028,8 @@
 "veterans--va-claims-and-disability-compensation"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"org_id": "P-041"
 },
 {
 "id": "P-8420",
@@ -921218,13 +921335,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"safety-and-crisis-help--victim-advocacy"
+"safety-and-crisis-help--victim-advocacy",
+"government-and-public-services--county-offices"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "overview": "The site identifies the organization as Crime Victims Assistance Center. The text does not describe Safe Harbour or its services.",
 "checked_url": "https://cvac.us",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-23056; took their shelves",
+"org_id": "P-20336"
 },
 {
 "id": "P-9194",
@@ -922598,7 +922717,8 @@
 "Safe Sleep Support"
 ],
 "checked_url": "https://mothersandbabies.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-170"
 },
 {
 "id": "P-9240",
@@ -923437,9 +923557,10 @@
 "Connections to local resources"
 ],
 "checked_url": "https://mothersandbabies.org/programs/family-support-services/",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-27725; took their shelves",
 "town_source": "read from the listing address (Dec 14)",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"org_id": "P-170"
 },
 {
 "id": "P-9259",
@@ -923494,7 +923615,8 @@
 "Dinner Bell meals"
 ],
 "checked_url": "https://mothersandbabies.org/programs/family-support-services/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-170"
 },
 {
 "id": "P-926",
@@ -923576,7 +923698,8 @@
 "Dinner Bell meals for families"
 ],
 "checked_url": "https://mothersandbabies.org/programs/family-support-services/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-170"
 },
 {
 "id": "P-9261",
@@ -927495,11 +927618,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--tenant-rights"
+"legal-help-and-rights--tenant-rights",
+"legal-help-and-rights--legal-aid",
+"seniors--elder-law"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"fill_note": "Dec 16 2026 Sarge: keeper for P-20347, P-26136, P-9369; took their shelves",
+"org_id": "P-143"
 },
 {
 "id": "P-9350",
@@ -928131,8 +928258,9 @@
 "Tenant defense"
 ],
 "checked_url": "https://www.lasmny.org/",
-"fill_note": "detail read from the org's own site",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-20357",
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-20357 (LASMNY Tenant Defense / Eviction Defense; folded into one record)"
 },
 {
 "id": "P-9369",
@@ -928171,8 +928299,9 @@
 "Free elder law legal services"
 ],
 "checked_url": "https://www.lasmny.org/",
-"fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-935",
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-935 (LASMNY Legal Services for the Elderly; folded into one record)"
 },
 {
 "id": "P-937",
@@ -941486,7 +941615,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--legal-help-and-rights"
+"legal-help-and-rights--legal-help-and-rights",
+"disability-and-accessibility--advocacy",
+"legal-help-and-rights--court-forms"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -941495,7 +941626,7 @@
 "Lawyer referral services"
 ],
 "checked_url": "https://search.211newyork.org/search/a50ff70e-fcff-562f-aefa-d3e438a0017c",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: keeper for P-26155, P-521; took their shelves",
 "official": {
 "registry": "NYS Department of State active corporations",
 "listed_as": "BROOME COUNTY BAR ASSOCIATION",
@@ -942227,7 +942358,8 @@
 }
 ]
 },
-"refresh_card": true
+"refresh_card": true,
+"fill_note": "Dec 16 2026 Sarge: keeper for P-028, P-20449; took their shelves"
 },
 {
 "id": "P-9703",
@@ -955065,7 +955197,8 @@
 "placed_by": "",
 "overview": "The page is for the Broome County DSS Daycare Unit. The provided site text does not describe its services.",
 "checked_url": "https://www.gobroomecounty.com/dss/other/daycareunit/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 16 2026 Sarge: folded into P-062",
+"pulled": "Duplicate of P-062 (Broome DSS Day Care Unit / Child Care Assistance; folded into one record)"
 },
 {
 "id": "P-27241",
@@ -976408,7 +976541,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": "Duplicate of P-9258 (Mothers & Babies PAL Center, 346 Grand Ave; folded into one record)",
+"fill_note": "Dec 16 2026 Sarge: folded into P-9258"
 },
 {
 "id": "P-27726",
