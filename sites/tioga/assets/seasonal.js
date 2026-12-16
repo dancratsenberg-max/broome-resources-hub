@@ -20,7 +20,7 @@ var HEAP={
 function emergency(){var d=new Date(2027,0,4);var t=new Date(now.getFullYear(),now.getMonth(),now.getDate());return t>=d?'opened':'opens'}
 var WINTER='<h2>Winter help</h2><div class="brh-ss-cards">'+
  '<div class="brh-ss-card"><h3>Heating help (HEAP)</h3><p>The 2026-2027 Regular HEAP benefit opened Nov 2, 2026, and the Emergency HEAP benefit '+emergency()+' Jan 4, 2027. Apply online at mybenefits.ny.gov or through the county DSS HEAP office.'+HEAP.extra+'</p><p>'+HEAP.links.join(' · ')+'</p></div>'+
- '<div class="brh-ss-card"><h3>Warming up: Code Blue</h3><p>New York\'s Code Blue rule (18 NYCRR 304.1) applies when the forecast is below 32°F, wind chill included, for at least two hours in a row. While it is in effect, shelters must take people in.</p><p><a href="/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html">Shelter tonight and warming centers</a></p></div></div>';
+ '<div class="brh-ss-card"><h3>Warming up: Code Blue</h3><p>New York\'s Code Blue rule (18 NYCRR 304.1) applies when the forecast is below 32°F, wind chill included, for at least two hours in a row. While it is in effect, shelters must take people in.</p><p><a href="/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html">Shelter tonight and warming centers</a> · <a href="/topics/holiday-and-seasonal-help.html">Staying warm and seasonal help</a></p></div></div>';
 var SUMMER=null; // empty slot: cooling assistance and summer meals, copy to be checked in May
 var html=winter?WINTER:(summer&&SUMMER?SUMMER:'');
 if(!html){box.hidden=true;return}

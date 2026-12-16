@@ -273,15 +273,6 @@ body[data-page="home"] .sh-search{display:none}
    <div class="specs" id="specs"></div>
   </div>
 
-  <nav class="season brhg-glass" aria-label="This season">
-   <b>This December</b>
-   <a class="brhg-pill" href="/door/holidays.html"><span class="brhg-thumb"><img src="/images/tiles/holidays.jpg" alt=""></span>Holiday help</a>
-   <a class="brhg-pill" href="./topics/holiday-and-seasonal-help.html"><span class="brhg-thumb"><img src="/images/winter-frost-bench-v1.jpg" alt=""></span>Staying warm and seasonal help</a>
-   <a class="brhg-pill" href="./calendar/index.html"><span class="brhg-thumb"><img src="/images/tiles-sub/community-information-and-media--public-calendars.jpg" alt=""></span>Community Calendar</a>
-   <a class="brhg-pill" href="./specials/county-today/index.html#calendar"><span class="brhg-thumb"><img src="/images/r17/Broome-Homepage-Upcoming-Events.webp" alt=""></span>Upcoming events</a>
-   <a class="brhg-pill" href="./specials/stretch-your-dollar/index.html"><span class="brhg-thumb"><img src="/images/tiles/money-bills-and-benefits.jpg" alt=""></span>Stretch Your Dollar</a>
-  </nav>
-
   <section class="brhg-glass" id="brh-season" data-county="broome" aria-label="Winter help" hidden></section>
   <section class="brhg-glass" id="brh-new" aria-label="New this week" hidden></section>
  </section>
@@ -333,6 +324,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const paints=['#0b4fd6,#012aaa','#1e6fd0,#01207f','#3f95dc,#0034bc','#7fbef0,#012aaa'];
 const SHARP=Object.assign({'peer-advocates':'images/tiles/peer-advocates-care-managers-and-navigators.jpg','events-holiday':'images/tiles/holidays.jpg','community-groups':'images/tiles/community-organizations-leaders-and-groups.jpg','events-calendar':'images/tiles-sub/community-information-and-media--public-calendars.jpg','my-list':'images/tiles-sub/shopping-and-retail--office-supplies.jpg'},{'housing':'images/tiles/hub-housing-shelter-v1.jpg','food-assistance':'images/tiles/hub-food-pantries-v1.jpg','mental-health':'images/tiles/hub-mental-health-v1.jpg'},/*ray-v2*/{"coming-home":"images/tiles/tile-coming-home-reentry-v2.jpg","young-people":"images/tiles/tile-youth-teen-programs-v2.jpg","new-to-the-us":"images/tiles/tile-language-new-to-us-v2.jpg","pets-and-animals":"images/tiles/tile-pets-animal-help-v2.jpg","disability-and-accessibility":"images/tiles/tile-disability-accessibility-v2.jpg","pregnancy-and-new-parents":"images/tiles/tile-new-parents-babies-v2.jpg","events-calendar":"images/tiles/tile-community-events-v2.jpg","events-holiday":"images/tiles/tile-volunteer-help-neighbors-v2.jpg","addiction-and-recovery":"images/tiles/tile-recovery-support-v2.jpg","parks-and-outdoor-places":"images/tiles/tile-parks-recreation-free-day-out-v2.jpg","safety-and-crisis-help":"images/tiles/tile-crisis-support-v2.jpg","education-and-learning":"images/tiles/tile-education-classes-v2.jpg","everyday-essentials":"images/tiles/tile-clothing-essentials-v2.jpg","money-bills-and-benefits":"images/tiles/tile-benefits-financial-assistance-v2.jpg","legal-help-and-rights":"images/tiles/tile-legal-assistance-v2.jpg","public-facilities-and-utilities":"images/tiles/tile-utilities-heating-v2.jpg","seniors":"images/tiles/tile-seniors-older-adults-v1.jpg","veterans":"images/tiles/tile-veterans-help-v1.jpg","employment-and-careers":"images/tiles/tile-jobs-employment-v1.jpg","dental-vision-and-hearing":"images/tiles/tile-health-dental-vision-v1.jpg","child-care-children-and-youth":"images/tiles/tile-child-care-family-v1.jpg","transportation-and-getting-around":"images/tiles/tile-transportation-bus-v1.jpg"});/*r30*/
 /*r18*/Object.assign(SHARP,{"r18-community-live-events": "/images/r18/Broome-Home-Community-Live-Events.webp", "r18-stretch-your-dollar": "/images/r18/Broome-Home-Stretch-Your-Dollar.webp"});/*r18-end*/
+SHARP["r17-upcoming"]="/images/r17/Broome-Homepage-Upcoming-Events.webp";
 const tile=(t,i,big)=>{
  const key=t.img||t.s;
  const img=t.img===null?`<div class="paint" style="background:linear-gradient(150deg,${paints[i%4]})"></div>`:`<img src="${SHARP[key]||`images/tiles/${key}.jpg`}" alt="" loading="lazy">`;
@@ -344,7 +336,9 @@ const specs=[
  {n:'Volunteering',d:'Give a hand, or ask for one',u:'specials/volunteering/index.html',img:'events-holiday',ch:'Split out'},
  {n:'Community Groups',d:'Find, run or start a group',u:'specials/community-groups/index.html',img:'community-groups',ch:'Split out'},
  {n:'Community Calendar',d:'Pick a day: events, food and meal times, your own list',u:'calendar/index.html',img:'events-calendar',ch:'New'},
+ {n:'Upcoming events',d:'What is happening, day by day',u:'specials/county-today/index.html#calendar',img:'r17-upcoming'},
  {n:'Community & Live Events',d:'What is on, county today, radio, news and sports',u:'specials/county-today/index.html',img:'r18-community-live-events',ch:'Merged'},
+ {n:'Holiday help',d:'Meals, gifts, warm places and more this season',u:'door/holidays.html',img:'events-holiday'},
  {n:'Stretch Your Dollar',d:'Free stuff, discounts and making money go further',u:'specials/stretch-your-dollar/index.html',img:'r18-stretch-your-dollar',ch:'New'},
  {n:'My List & Workspace',d:'Saved places, notes and plans',u:'my-list/index.html',img:'my-list',ch:'Kept'}
 ];
