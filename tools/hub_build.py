@@ -342,6 +342,27 @@ def split_tel(c):
         if h2 != h: open(f, 'w', encoding='utf-8').write(h2)
     return n
 
+def strip_gone_cards(c, M):
+    """Dec 16 (Sarge): a record that is pulled (duplicate folded, wrong county, closed) or gone from the master
+    no longer shows as a card on any shelf or topic page. The builder used to only ADD cards, so 1,670 pulled
+    duplicates were still on Broome pages. Master is the record: no record, no card."""
+    live = {r['id'] for r in M if not r.get('pulled')}
+    pre = {'broome': 'P-', 'tioga': 'TI-', 'jefferson': 'JE-'}.get(c, '')
+    rx = re.compile(r'<details class="lrow"[^>]*?\bid="(?:[a-z]+-)?r-([^"]+)"[^>]*>.*?</details>', re.S)
+    n = pages = 0
+    for d in ('sub', 'topics'):
+        for f in glob.glob(f'sites/{c}/{d}/*.html'):
+            t = open(f, encoding='utf-8').read()
+            def drop(m):
+                nonlocal n
+                i = m.group(1)
+                if i.startswith(pre) and i not in live:
+                    n += 1; return ''
+                return m.group(0)
+            t2 = rx.sub(drop, t)
+            if t2 != t: open(f, 'w', encoding='utf-8').write(t2); pages += 1
+    return {'cards_removed': n, 'pages': pages}
+
 def build(c):
     M = json.load(open(mpath(c), encoding='utf-8'))
     L = []
@@ -365,6 +386,7 @@ def build(c):
         if ch: json.dump(F2, open(fp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         out['schedule_feed_changes'] = ch
     out['shelf_cards'] = place_cards(c, M)
+    out['gone_cards'] = strip_gone_cards(c, M)
     out['full_page_links'] = full_page_links(c)
     out['place'] = place_data(c, M)
     out['static_cards'] = patch_static(c, M)

@@ -279,15 +279,15 @@ body[data-page="home"] .sh-search{display:none}
 
  <section aria-labelledby="bh">
   <h2 id="bh" class="brhg-h">Browse by what you need</h2>
-  <p class="sub brhg-on-backdrop">Every topic on the Hub, in seven groups.</p>
+  <p class="sub brhg-on-backdrop">Every topic on the Hub, grouped by what you need. Food and a roof come first.</p>
+
+  <nav class="jump" id="jump" aria-label="Jump to a group"></nav>
+  <div id="groups"></div>
 <nav class="brhg-glass" style="margin:12px auto;max-width:1100px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;border-radius:18px" aria-label="Older adults and veterans" id="people-doors">
    <b>Seniors &amp; Veterans</b>
    <a class="brhg-pill" href="./topics/seniors.html"><span class="brhg-thumb"><img src="/images/tiles/tile-seniors-older-adults-v1.jpg" alt=""></span>Older Adults &amp; Seniors</a>
    <a class="brhg-pill" href="./topics/veterans.html"><span class="brhg-thumb"><img src="/images/tiles/tile-veterans-help-v1.jpg" alt=""></span>Veterans &amp; Military Families</a>
   </nav>
-
-  <nav class="jump" id="jump" aria-label="Jump to a group"></nav>
-  <div id="groups"></div>
   <div class="partner brhg-panel" id="g-partners">
    <h2 class="brhg-h">For partners and local business</h2>
    <p class="sub" style="margin:0">Agencies, helpers and business owners: list with the Hub, find each other, and find suppliers and services.</p>
@@ -333,6 +333,7 @@ const tile=(t,i,big)=>{
  return `<a class="brhg-tile ${big?'wide':''}" href="${L}${t.u||'topics/'+t.s+'.html'}">${img}<span class="brhg-shade"></span>${b}<span class="brhg-label">${esc(t.n)}${t.d?`<small>${esc(t.d)}</small>`:''}</span></a>`;
 };
 const specs=[
+ {n:'Food & Basics Today',d:'Free meals, pantries, clothing and basics open today, all in one spot',u:'today/index.html',img:'food-and-community-meals'},
  {n:'Peer Advocates & Navigators',d:'Find a person who can help',u:'topics/peer-advocates-care-managers-and-navigators.html',img:'peer-advocates',ch:'Kept'},
  {n:'Volunteering',d:'Give a hand, or ask for one',u:'specials/volunteering/index.html',img:'events-holiday',ch:'Split out'},
  {n:'Community Groups',d:'Find, run or start a group',u:'topics/community-organizations-leaders-and-groups.html',img:'community-groups',ch:'Split out'},

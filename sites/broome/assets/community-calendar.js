@@ -1,4 +1,4 @@
-/* community-calendar.js: Community Calendar (Dan approved Dec 9, build brief to Vinny and Otis).
+/* community-calendar.js (Dec 16 Sarge: Food chip now Food & basics: meals, pantries, clothing closets, showers, hygiene; ?f=food opens it): Community Calendar (Dan approved Dec 9, build brief to Vinny and Otis).
    A floating month calendar over the current page (full screen on phones) or inline on /calendar/.
    Public view = this county's dated events + weekly food & meal times from its own listings (data/community-calendar.json).
    Private view = this device's My List calendar (brh_calendar_v1 + step due dates). Private entries never enter the public view
@@ -30,7 +30,7 @@ function listFor(d){
   if(d>=today())(D.weekly||[]).forEach(function(w){var wd=dow(d);(w.days||[]).forEach(function(x){if(x.d===wd&&pass(w))out.push({kind:'weekly',id:w.id,title:w.name,cat:w.cat,start:x.start,end:x.end,loc:[w.addr||'',w.town||''].filter(Boolean).join(', '),phone:w.phone||'',page:w.page||'',url:w.source||'',free:w.free})})});
   out.sort(function(a,b){return (a.start?0:1)-(b.start?0:1)||String(a.start).localeCompare(b.start)||a.title.localeCompare(b.title)});
   return out}
-function pass(e){var f=S.f;if(f==='all')return e.kind!=='x'&&(e.cat!=='Support meetings');if(f==='food')return e.cat==='Food & meals'||e.cat==='Food';if(f==='support')return e.cat==='Support meetings';return e.cat===f}
+function pass(e){var f=S.f;if(f==='all')return e.kind!=='x'&&(e.cat!=='Support meetings');if(f==='food')return e.cat==='Food & meals'||e.cat==='Food'||e.cat==='Clothing & basics';if(f==='support')return e.cat==='Support meetings';return e.cat===f}
 function mine(d){var o=[];read(CALK).forEach(function(c){if(c&&String(c.date)===d)o.push({kind:'mine',title:c.title||'Planned',start:c.time||'',end:c.end||'',loc:c.place||'',id:c.id})});
   read('brh_workspace_tasks_v1').forEach(function(t){if(t&&t.due===d&&!t.done)o.push({kind:'step',title:t.text||'Step',start:'',end:'',loc:''})});return o}
 function count(d){return S.mode==='mine'?mine(d).length:listFor(d).length}
@@ -46,7 +46,7 @@ function render(){
     lab=nice(d)+(d===t?', today':'')+(n?', '+n+(n===1?' item':' items'):', nothing listed');
     cells+='<button type="button" class="'+cls+'" data-d="'+d+'" aria-label="'+esc(lab)+'" aria-pressed="'+(d===S.sel)+'" tabindex="'+(d===S.sel?0:-1)+'"><b>'+i+'</b>'+(n?'<i aria-hidden="true">'+(n>3?'●●●':'●'.repeat(n))+'</i>':'')+'</button>'}
   var chips='';
-  if(S.mode==='public'&&D){chips='<div class="cc-chips" role="group" aria-label="Filter the calendar">'+[['all','Everything'],['food','Food & meals']].concat(cats().filter(function(c){return c!=='Food'}).map(function(c){return [c,c]})).concat(D.weekly&&D.weekly.some(function(w){return w.cat==='Support meetings'})?[['support','Support meetings']]:[]).map(function(c){return '<button type="button" class="cc-chip" data-f="'+esc(c[0])+'" aria-pressed="'+(S.f===c[0])+'">'+esc(c[1])+'</button>'}).join('')+'</div>'}
+  if(S.mode==='public'&&D){chips='<div class="cc-chips" role="group" aria-label="Filter the calendar">'+[['all','Everything'],['food','Food & basics']].concat(cats().filter(function(c){return c!=='Food'}).map(function(c){return [c,c]})).concat(D.weekly&&D.weekly.some(function(w){return w.cat==='Support meetings'})?[['support','Support meetings']]:[]).map(function(c){return '<button type="button" class="cc-chip" data-f="'+esc(c[0])+'" aria-pressed="'+(S.f===c[0])+'">'+esc(c[1])+'</button>'}).join('')+'</div>'}
   var note=S.mode==='mine'?'<p class="cc-note">This is your own calendar from My List. It lives on this device only and is never shown to anyone else.</p>':(D?'<p class="cc-note">'+esc(D.note||'')+'</p>':'');
   box.innerHTML=(S.inline?'<div class="cc-head">'+head()+modeSw()+'</div>':'<div class="cc-head">'+head()+modeSw()+'<button type="button" class="cc-qe" data-qe>✕ Quick Exit</button><button type="button" class="cc-x" data-close aria-label="Close calendar">✕ Close</button></div>')+
    '<div class="cc-body"><section class="cc-cal" aria-label="Month">'+
@@ -128,7 +128,7 @@ function copyLink(b){var u=evLink(b.dataset.link,b.dataset.date,b.dataset.st);
   try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(function(){show('Link copied. It opens this event on this date: ')},function(){show('Copy this link: ')});return}}catch(_){}
   show('Copy this link: ')}
 function qp(){var o={};try{var u=new URLSearchParams(location.search),d=u.get('d'),ev=u.get('ev'),t=u.get('t');
-  if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(new Date(d+'T12:00:00').getTime()))o.d=d;if(o.d&&ev&&/^[\w.-]{1,100}$/.test(ev))o.ev=ev;if(o.ev&&t&&/^\d{1,2}:\d{2}$/.test(t))o.t=t}catch(_){}return o}
+  if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(new Date(d+'T12:00:00').getTime()))o.d=d;if(o.d&&ev&&/^[\w.-]{1,100}$/.test(ev))o.ev=ev;if(o.ev&&t&&/^\d{1,2}:\d{2}$/.test(t))o.t=t;var f=u.get('f');if(f&&/^(all|food|support)$/.test(f))o.f=f}catch(_){}return o}
 var QP=qp();
 function focusLinked(){if(!QP.ev||!box)return;var want=QP.ev,wt=QP.t;QP.ev='';
   var n=$$('li[data-ev]',box).filter(function(x){return x.getAttribute('data-ev')===want&&(!wt||x.getAttribute('data-st')===wt)})[0];
@@ -145,7 +145,7 @@ function onKey(e){
   else if(e.key==='Home'){e.preventDefault();move(-dow(S.sel))}else if(e.key==='End'){e.preventDefault();move(6-dow(S.sel))}}
 /* ---- load + open ---- */
 function load(){if(S.D||S.err)return Promise.resolve();return fetch(DATA).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){S.D=j}).catch(function(){S.err=true;S.D=S.D||{listUrl:'/events-calendar.html'}})}
-function init(){var t=QP.d||today(),p=parse(t);S.y=p.y;S.m=p.m;S.sel=t;S.f='all';S.mode='public'}
+function init(){var t=QP.d||today(),p=parse(t);S.y=p.y;S.m=p.m;S.sel=t;S.f=QP.f||'all';S.mode='public'}
 function open(opener){
   if(box&&!S.inline)return;S.opener=opener||document.activeElement;init();S.inline=false;
   var ov=document.createElement('div');ov.className='cc-overlay';ov.id='cc-overlay';
