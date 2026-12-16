@@ -13,6 +13,7 @@
     var bar = document.getElementById('brh-acctbar');
     if (bar && bar.getAttribute('data-filled')) return;
     var existing = !!bar;
+    var brand = document.querySelector('.sh-brand'); /* Dec 16 (Dan): the Hub name + logo sit in the top bar, centered between Sign in and Support */
     if (existing) { while (bar.firstChild) bar.removeChild(bar.firstChild); } else { bar = document.createElement('div'); }
     bar.id = 'brh-acctbar';
     bar.setAttribute('data-filled', '1');
@@ -30,6 +31,7 @@
     bar.appendChild(left);
     var right = document.createElement('span');
     right.innerHTML = '<a href="/support.html" style="' + SUPPORTPILL + '">&#10084; Support the Hub</a>';
+    if (brand) bar.appendChild(brand);
     bar.appendChild(right);
     try { document.querySelectorAll('.sh-btns a.sh-support, .tr-top a.sup').forEach(function (e) { e.remove(); }); } catch (e) {}
     if (!existing) document.body.insertBefore(bar, document.body.firstChild);

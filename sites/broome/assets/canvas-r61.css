@@ -68,3 +68,22 @@ body[data-page="home"] .sline .vask-wrap>input{padding-right:150px!important}
   body[data-page="home"] .hubfind .brhg-h{font-size:clamp(26px,8vw,34px)}
 }
 body[data-page="home"] #speakBtn{display:none}
+
+/* Dec 16 2026 (Sarge, Dan's call): the Hub name + logo live in the top bar, centered between Sign in and Support the Hub.
+   Bigger logo, bold name (white with a black edge so it reads over the veins), tagline in the same white as the buttons.
+   Phone: the name drops to its own centered row under the two corner buttons. */
+#brh-acctbar{padding-block:4px!important}
+#brh-acctbar>span:first-child{flex:1 1 0;min-width:0}
+#brh-acctbar>span:last-child{flex:1 1 0;display:flex;justify-content:flex-end}
+#brh-acctbar .sh-brand{margin:0 auto;flex:0 1 auto;gap:12px;justify-content:center;text-align:left}
+#brh-acctbar .sh-brand img{width:60px;height:60px;border-radius:50%}
+#brh-acctbar .sh-brand b{font-size:clamp(22px,2.4vw,30px);font-weight:800;color:#fff;letter-spacing:-.01em;line-height:1.1;
+  text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000,0 3px 8px rgba(0,0,0,.55)}
+#brh-acctbar .sh-brand small{font-size:14px;font-weight:600;color:#fff;opacity:1;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+@media (max-width:760px){
+  #brh-acctbar{flex-wrap:wrap}
+  #brh-acctbar .sh-brand{order:3;flex:0 0 100%;margin:2px 0 0}
+  #brh-acctbar .sh-brand img{width:48px;height:48px}
+  #brh-acctbar .sh-brand b{font-size:22px}
+  #brh-acctbar .sh-brand small{display:block;font-size:12.5px}
+}
