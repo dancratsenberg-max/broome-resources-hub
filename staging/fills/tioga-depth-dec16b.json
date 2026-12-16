@@ -1,0 +1,28 @@
+{
+ "note": "Otis Dec 16, 2026: Tioga depth pass 2; placed from the provider's own page",
+ "add": [
+  {"id": "TI-O001", "name": "Tioga County Public Health — Immunization Clinic", "category": "Vaccinations", "county": "Tioga", "town": "Owego",
+   "address": "1062 State Route 38, Owego, NY 13827", "phone": "607-687-8600", "website": "https://www.tiogacountyny.com/departments/public-health/",
+   "source": "https://www.tiogacountyny.com/departments/public-health/", "lane": "Healthcare", "sub": "Vaccinations",
+   "shelves": ["healthcare--vaccinations"],
+   "who": "Uninsured children under 19 who qualify for the Vaccines for Children (VFC) program.",
+   "what": "Tioga County Public Health gives vaccines to uninsured children under 19 through the federal Vaccines for Children program. Call 607-687-8600 to ask if your child qualifies and to make an appointment. The department also posts New York school vaccine requirements and immunization schedules on its page.",
+   "description": "Immunization clinic for uninsured children under 19 (Vaccines for Children program).", "hours": "",
+   "checked_url": "https://www.tiogacountyny.com/departments/public-health/", "date_checked": "2026-12-16",
+   "placed_by": "Otis Dec 16, 2026: new from the provider's own page", "verification": "provider page read 2026-12-16", "added": "2026-12-16"},
+  {"id": "TI-O002", "name": "Catholic Charities Tompkins/Tioga — Emergency Financial Assistance (Tioga Outreach Center)", "category": "Emergency cash", "county": "Tioga", "town": "Nichols",
+   "address": "932 W. River Rd, Nichols, NY 13812", "phone": "(607) 414-1023", "website": "https://www.catholiccharitiestt.org/programs/tioga-outreach-services/emergency-financial-assistance/",
+   "source": "https://www.catholiccharitiestt.org/programs/tioga-outreach-services/emergency-financial-assistance/", "lane": "Housing", "sub": "Deposits & move-in costs",
+   "shelves": ["housing--deposits-and-move-in-costs", "housing--rent-arrears-help", "money-bills-and-benefits--emergency-cash"],
+   "who": "Tioga County residents, based on income. Decided case by case; funds are limited.",
+   "what": "Limited emergency money for Tioga County residents: help with a security deposit to move into suitable housing, help with rent you are behind on, and utility help to avoid a shut-off. Call ahead to make an appointment and say what you need help with.",
+   "description": "Emergency financial assistance for Tioga County residents: security deposits, rent arrears, utility shut-off help.",
+   "hours": "Mon closed except emergencies and appointments; Tue-Fri 9:00 AM-12:15 PM and 1:00-3:15 PM",
+   "checked_url": "https://www.catholiccharitiestt.org/programs/tioga-outreach-services/emergency-financial-assistance/", "date_checked": "2026-12-16",
+   "placed_by": "Otis Dec 16, 2026: new from the provider's own page (phone and address from the Tioga Outreach Center listing TI-3146)", "verification": "provider page read 2026-12-16", "added": "2026-12-16"}
+ ],
+ "place": {
+  "money-bills-and-benefits--medical-debt": ["TI-4323"],
+  "money-bills-and-benefits--utility-and-heating-help": ["TI-O002"]
+ }
+}

@@ -4,7 +4,9 @@
   python3 tools/fills/place_shelves.py <county> <placements.json>
   then: python3 tools/hub_build.py build <county>
 
-placements.json = {"note": "...", "place": {"<shelf>": ["<id>", ...]}}
+placements.json = {"note": "...", "add": [<new record>, ...], "place": {"<shelf>": ["<id>", ...]}}
+"add" (optional) appends researched records whose id is not in the master yet; each needs
+id, name, lane, sub, shelves, source and checked_url. An id already present is left as is.
 Only adds a shelf to `shelves` (never removes, never edits any other field except
 appending the note to placed_by). Each id must exist, not be pulled, and the shelf
 page must exist in sites/<county>/sub/. Re-running changes nothing.
@@ -17,6 +19,13 @@ def main(c, pf):
     M = json.load(open(mp, encoding='utf-8'))
     by = {r['id']: r for r in M}
     added = 0
+    for x in P.get('add', []):
+        for k in ('id', 'name', 'lane', 'sub', 'shelves', 'source', 'checked_url'):
+            if not x.get(k): sys.exit(f'new record {x.get("id")} lacks {k}')
+        for sh in x['shelves']:
+            if not os.path.exists(f'sites/{c}/sub/{sh}.html'): sys.exit(f'no shelf page: {sh}')
+        if x['id'] in by: continue
+        M.append(x); by[x['id']] = x; added += 1
     for shelf, ids in P['place'].items():
         if not os.path.exists(f'sites/{c}/sub/{shelf}.html'):
             sys.exit(f'no shelf page: {shelf}')
