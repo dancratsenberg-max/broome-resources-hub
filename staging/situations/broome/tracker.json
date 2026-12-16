@@ -7,7 +7,10 @@
  "work": {
   "title": "Find work, training and job search help",
   "html": "work.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S1043"
+  ]
  },
  "veterans": {
   "title": "Veteran and military family help",
@@ -43,7 +46,10 @@
  "childcare": {
   "title": "Need childcare",
   "html": "childcare.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S1042"
+  ]
  },
  "snap-cut": {
   "title": "My SNAP got cut, delayed or sanctioned",
@@ -340,7 +346,10 @@
   "title": "I need a job and have a record",
   "html": "job-with-record.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0169"
+  "queue_id": "S0169",
+  "also": [
+   "S1049"
+  ]
  },
  "interview-clothes": {
   "title": "I need interview clothes or resume help",
@@ -352,7 +361,10 @@
   "title": "I was fired or laid off today",
   "html": "fired-laid-off.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0178"
+  "queue_id": "S0178",
+  "also": [
+   "S1093"
+  ]
  },
  "work-today": {
   "title": "I need work today, any work",
@@ -360,7 +372,9 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S1035",
   "also": [
-   "S0173"
+   "S0173",
+   "S1061",
+   "S1062"
   ]
  },
  "ride-to-work": {
@@ -391,7 +405,11 @@
   "title": "I want an apprenticeship",
   "html": "apprenticeship.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0172"
+  "queue_id": "S0172",
+  "also": [
+   "S1069",
+   "S1071"
+  ]
  },
  "cdl-license": {
   "title": "I want to get a CDL or trade license",
@@ -410,5 +428,11 @@
   "html": "employer-closed.html",
   "checked": "Dec 16, 2026",
   "queue_id": "S1041"
+ },
+ "insurance-after-job": {
+  "title": "I need health insurance after losing my job",
+  "html": "insurance-after-job.html",
+  "checked": "Dec 16, 2026",
+  "queue_id": "S1096"
  }
 }
