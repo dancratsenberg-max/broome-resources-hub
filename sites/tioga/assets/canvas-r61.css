@@ -31,12 +31,14 @@
 @media screen and (prefers-reduced-motion: reduce) { html:root > body { background-attachment: scroll !important; } }
 html.a-calm > body { background-attachment: scroll !important; }
 
-/* Dec 16 2026 (Sarge, Dan's call): clickable pills/controls use the footer's deep navy with white text, so they stand out from the veined background.
+/* Dec 16 2026 (Sarge, Dan's call): clickable pills/controls use the footer's deep navy glass (keeps the gloss highlight, like Support the Hub) with white text, so they stand out from the veined background.
    Quick Exit (crimson) and the cream/gold primary buttons keep their own colors. Navy = footer .sh-foot tint over royal blue. */
 @media screen and (forced-colors: none) {
   html:not(.a-plain):not(.a-night) .brhg-pill:not(.brhg-pill--crimson):not(.brhg-pill--gold) {
-    background-image: none !important; background-color: #011a66 !important; color: #fff !important;
-    border: 1px solid rgba(185, 220, 248, 0.28) !important;
+    background-image: linear-gradient(172deg, rgba(255,255,255,0.26) 0%, rgba(255,255,255,0.08) 38%, rgba(255,255,255,0) 52%),
+                      linear-gradient(160deg, rgba(2,36,120,0.97) 0%, rgba(1,22,84,0.98) 100%) !important;
+    background-color: #011a66 !important; color: #fff !important;
+    border: 1px solid rgba(255, 255, 255, 0.28) !important;
   }
   html:not(.a-plain):not(.a-night) .brhg-pill.sh-lang select { background: transparent !important; border: 0 !important; color: #fff !important; }
 }
