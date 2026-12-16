@@ -24845,12 +24845,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"transportation-and-getting-around--transportation-and-getting-around"
+"transportation-and-getting-around--transportation-and-getting-around",
+"healthcare--primary-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://gettherescny.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_role": "organization"
 },
 {
 "id": "P-1050",
@@ -357516,7 +357518,8 @@
 "placed_by": "",
 "overview": "The site identifies itself as GetThereSCNY. The supplied site text does not describe its services.",
 "checked_url": "https://gettherescny.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-740 (GetThere Volunteer Transportation Service; folded into one record)"
 },
 {
 "id": "P-18397",
@@ -357549,7 +357552,8 @@
 "transportation-and-getting-around--transportation-and-getting-around"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-741 (GetThere Transportation to Employment Program; folded into one record)"
 },
 {
 "id": "P-18398",
@@ -359459,7 +359463,8 @@
 "transportation-and-getting-around--transportation-and-getting-around"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-105 (GetThere call center 855-373-4040; folded into one record)"
 },
 {
 "id": "P-18438",
@@ -431287,7 +431292,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"org_id": "P-105"
 },
 {
 "id": "P-20506",
@@ -454897,7 +454903,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-741 (GetThere Transportation to Employment Program; folded into one record)"
 },
 {
 "id": "P-21249",
@@ -530638,7 +530645,8 @@
 "placed_by": "",
 "overview": "This is the GetThereSCNY page for GetThere. The supplied site text does not describe its services.",
 "checked_url": "https://gettherescny.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-105 (GetThere call center 855-373-4040; folded into one record)"
 },
 {
 "id": "P-23023",
@@ -548423,7 +548431,8 @@
 "healthcare--primary-care"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-741 (GetThere Transportation to Employment Program; folded into one record)"
 },
 {
 "id": "P-23523",
@@ -712384,7 +712393,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"org_id": "P-105"
 },
 {
 "id": "P-3107",
@@ -856917,7 +856927,8 @@
 "placed_by": "",
 "overview": "The site identifies itself as GetThereSCNY. The excerpt does not provide details about the program or its services.",
 "checked_url": "https://gettherescny.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"org_id": "P-105"
 },
 {
 "id": "P-7391",
@@ -857281,7 +857292,8 @@
 "transportation-and-getting-around--volunteer-drivers"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"org_id": "P-105"
 },
 {
 "id": "P-7400",
@@ -857731,7 +857743,7 @@
 "sub": "Career counseling",
 "delivery": null,
 "title": "GetThere — Transportation to Employment Program (TEP)",
-"what": "GetThere's Transportation to Employment Program, named in GetThere materials alongside a vanpool partnership example and transportation-to-employment coordination; GetThere provides transportation to employment services through its call center / mobility management work across the five-county area",
+"what": "GetThere's Transportation to Employment Program (TEP) helps Broome, Chenango, Cortland, Delaware, Otsego and Tioga County residents get to a new job: short-term bus passes, taxi rides, volunteer drivers and fuel cards for a personal car or carpool, plus a plan to cover your own rides long-term. It works mainly by referral from social services, workforce and human-service agencies; you may be asked for proof of the job (offer letter, supervisor contact or pay stub). Call GetThere at 855-373-4040.",
 "who": "Residents needing transportation to employment in Broome, Chenango, Delaware, Otsego and Tioga counties",
 "website": "https://gettherescny.org",
 "email": "",
@@ -857743,10 +857755,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--career-counseling"
+"employment-and-careers--career-counseling",
+"transportation-and-getting-around--transportation-and-getting-around",
+"healthcare--primary-care"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-16",
+"placed_by": "",
+"org_id": "P-105",
+"what_was": "GetThere's Transportation to Employment Program, named in GetThere materials alongside a vanpool partnership example and transportation-to-employment coordination; GetThere provides transportation to employment services through its call center / mobility management work across the five-county area",
+"checked_url": "https://form.jotform.com/210953500926150"
 },
 {
 "id": "P-7410",
@@ -876585,7 +876602,8 @@
 "overview": "GetThere Mobility Management is represented by the GetThereSCNY website. The provided site text does not describe its services or how to access them.",
 "checked_url": "https://gettherescny.org/",
 "fill_note": "detail read from the org's own site",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"org_id": "P-105"
 },
 {
 "id": "P-7885",
