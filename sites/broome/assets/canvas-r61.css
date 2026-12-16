@@ -87,3 +87,24 @@ body[data-page="home"] #speakBtn{display:none}
   #brh-acctbar .sh-brand b{font-size:22px}
   #brh-acctbar .sh-brand small{display:block;font-size:12.5px}
 }
+
+/* Dec 16 2026 (Sarge, Dan's tweaks, round 2): button row sits right over the heading; taller river picture so the sun shows;
+   Yesterday's News joins the town / weather / tools row; tighter gap from that row up to "Start here". */
+body[data-page="home"] #brh-acctbar{padding-top:10px!important;padding-bottom:18px!important}
+body[data-page="home"] .sh-bar{padding-bottom:0!important;margin-bottom:0!important}
+body[data-page="home"] .hubfind{padding:0}
+body[data-page="home"] .hubfind .ask{margin-top:0!important}
+body[data-page="home"] header.top{height:clamp(230px,34vw,440px)}
+body[data-page="home"] header.top>.pic{background-position:center 32%!important}
+body[data-page="home"] .util{margin-bottom:0!important;align-items:center}
+body[data-page="home"] .util #news-door{white-space:nowrap}
+body[data-page="home"] main#main>:not(.util):first-of-type{margin-top:6px}
+@media (max-width:700px){ body[data-page="home"] header.top{height:clamp(190px,52vw,260px)} }
+
+/* Round 2b: the river file is only 1536 px wide, so a full-bleed, tall crop upscaled it and looked soft. Show it at its own 3:1 shape inside the page width
+   (never stretched past ~1240 px), rounded, with no dark overlay and a touch more punch. Phone: 3:2 so it stays tall enough to show the sun. */
+body[data-page="home"] .hubfind .ask{margin-top:8px!important}
+body[data-page="home"] header.top{width:min(1240px,calc(100% - 2*max(2.4vw,16px)));margin:12px auto 0!important;height:auto!important;aspect-ratio:3/1;border-radius:20px;box-shadow:0 8px 26px rgba(0,10,60,.45);border:1px solid rgba(255,255,255,.22)}
+body[data-page="home"] header.top>.pic{background-position:center center!important;background-size:cover!important;filter:saturate(1.14) contrast(1.07) brightness(1.08)}
+body[data-page="home"] header.top>.pic::after{display:none}
+@media (max-width:700px){ body[data-page="home"] header.top{aspect-ratio:3/2!important;height:auto!important;border-radius:16px} }
