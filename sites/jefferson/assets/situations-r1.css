@@ -1,0 +1,10 @@
+/* situations-r1.css (Otis, Dec 16 2026): Real Life Situations page tidy + speed. Page-scoped: loaded only by door/101-situations.html.
+   1) Each "Select this situation" button sits beside its card instead of on its own row (half the scroll length).
+   2) The Build Your Own picture is a short banner here, not a full-screen picture.
+   3) Closed cards far off screen skip rendering until you scroll near them (content-visibility). */
+.sit-card-list{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-auto-flow:row dense;column-gap:8px;row-gap:9px;align-items:start}
+.sit-card-list>.sit-pick-btn{grid-column:2;margin:0!important;max-width:9.5rem!important;white-space:normal!important;line-height:1.2;font-size:.85rem;padding:8px 10px}
+.sit-card-list>.sit-card{grid-column:1}
+.sit-card-list>.sit-card:not([open]){content-visibility:auto;contain-intrinsic-size:auto 80px}
+.sit-main>.tiles .tile-full-art img,main>.tiles .tile-full-art img{max-height:150px;width:100%;object-fit:cover;object-position:center 62%}
+@media(max-width:480px){.sit-card-list>.sit-pick-btn{max-width:112px!important;white-space:normal!important;font-size:13px;padding:6px 8px}}
