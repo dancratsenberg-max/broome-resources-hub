@@ -32,7 +32,7 @@ a{color:#f1d6a2}
 <body>
 <main class="wrap">
  <h1>Hub inbox</h1>
- <p class="sub">Everything people sent through the Hub forms on all three Hubs (Start a group, group news, volunteer asks, neighbor asks), waiting for a person to look at it. Only someone with the Hub's review code can open this list.</p>
+ <p class="sub">Everything people sent through the Hub forms on all three Hubs (Start a group, group news, volunteer asks, neighbor asks), waiting for a person to look at it. Opens for a signed-in Hub admin or reviewer, or with the Hub's review code.</p>
  <form id="f" autocomplete="off">
   <input id="code" type="password" placeholder="Review code" aria-label="Review code" autocomplete="current-password">
   <button type="submit">Open inbox</button>
@@ -73,7 +73,7 @@ a{color:#f1d6a2}
   if(!confirm(words[a]))return;
   b.disabled=true;
   try{
-   var r=await fetch('/api/hub-send',{method:'POST',headers:{authorization:'Bearer '+getCode(),'content-type':'application/json'},body:JSON.stringify({id:id,action:a})});
+   var hd={'content-type':'application/json'};if(getCode())hd.authorization='Bearer '+getCode();var r=await fetch('/api/hub-send'+(getCode()?'':'?review=1'),{method:'POST',headers:hd,credentials:'same-origin',body:JSON.stringify({id:id,action:a})});
    var j=await r.json().catch(function(){return{}});
    if(r.ok&&j.ok){items=items.filter(function(x){return String(x.id)!==String(id)});$('#st').textContent=a==='approve'?'Approved. The group card is on the Community Groups page now.':'Done. '+items.length+' left.';draw()}
    else{b.disabled=false;$('#st').textContent=j.error||('That did not work ('+r.status+').')}
@@ -82,17 +82,17 @@ a{color:#f1d6a2}
  async function load(code){
   $('#st').textContent='Opening…';
   try{
-   var r=await fetch('/api/hub-send',{headers:{authorization:'Bearer '+code},cache:'no-store'});
+   var r=await fetch('/api/hub-send',{headers:code?{authorization:'Bearer '+code}:{},credentials:'same-origin',cache:'no-store'});
    var j=await r.json().catch(function(){return{}});
-   if(!r.ok||!j.ok){$('#st').textContent=r.status===403?'That review code did not work.':'Could not open the inbox ('+r.status+').';setCode('');return}
-   setCode(code);items=j.items||[];
+   if(!r.ok||!j.ok){if(!code){$('#st').textContent='Sign in with your Hub account (admin or reviewer), or enter the review code.';return}$('#st').textContent=r.status===403?'That review code did not work.':'Could not open the inbox ('+r.status+').';setCode('');return}
+   if(code)setCode(code);else $('#f').hidden=true;items=j.items||[];
    $('#st').textContent=items.length?items.length+' waiting. Newest first.':'Nothing waiting right now.';
    draw();
   }catch(e){$('#st').textContent='Could not reach the inbox. Check the connection and try again.'}
  }
  $('#f').onsubmit=function(e){e.preventDefault();var v=$('#code').value.trim();if(v)load(v)};
  $('#forget').onclick=function(){setCode('');items=[];draw();$('#code').value='';$('#st').textContent='Forgotten on this device.'};
- var c=getCode();if(c)load(c);
+ var c=getCode();load(c||'');
 })();
 </script>
 </body>

@@ -17,7 +17,15 @@ function sameSite(req) {
 const PUBLIC_GROUPS = ['Group name', 'What is it for?', 'Who is it for?', 'Area', 'Organizer (public name)', 'Who can find it', 'Public way to ask to join (email, phone or link)'];
 async function isReviewer(request, env) {
   const t = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
-  return !!(env.ADMIN_TOKEN && t && (await sha(t)) === (await sha(env.ADMIN_TOKEN)));
+  if (t) return !!(env.ADMIN_TOKEN && (await sha(t)) === (await sha(env.ADMIN_TOKEN)));
+  // Dec 16 Sarge (Deeds: "needs Review code to mark #3/#5 Done"): a signed-in Hub account with the admin or reviewer
+  // role can use the inbox without the review code. Changes from a session must come from a Hub page.
+  if (request.method !== 'GET' && !sameSite(request)) return false;
+  const m = (request.headers.get('cookie') || '').match(/(?:^|;\s*)brh_session=([^;]+)/);
+  if (!m) return false;
+  const h = btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(m[1])))));
+  const row = await env.DB.prepare('SELECT u.role, u.disabled, s.expires_at FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ?1').bind(h).first();
+  return !!(row && !row.disabled && row.expires_at > new Date().toISOString() && (row.role === 'admin' || row.role === 'reviewer'));
 }
 async function reviewAction(request, env) {
   if (!(await isReviewer(request, env))) return json({ ok: false, error: 'Reviewers only.' }, 403);
@@ -34,7 +42,7 @@ async function reviewAction(request, env) {
   return json({ ok: true, id, status: to });
 }
 export async function onRequestPost({ request, env, waitUntil }) {
-  if (request.headers.get('authorization')) return reviewAction(request, env);
+  if (request.headers.get('authorization') || new URL(request.url).searchParams.get('review') === '1') return reviewAction(request, env);
   if (!sameSite(request)) return json({ ok: false, error: 'Not allowed.' }, 403);
   if (!(request.headers.get('content-type') || '').includes('application/json')) return json({ ok: false, error: 'Send as JSON.' }, 415);
   const raw = await request.text(); if (raw.length > MAX_BODY) return json({ ok: false, error: 'That is too long.' }, 413);
@@ -88,8 +96,7 @@ export async function onRequestGet({ request, env }) {
     }
     return new Response(JSON.stringify({ ok: true, groups }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60' } });
   }
-  const t = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
-  if (!env.ADMIN_TOKEN || !t || (await sha(t)) !== (await sha(env.ADMIN_TOKEN))) return json({ ok: false, error: 'Reviewers only.' }, 403);
+  if (!(await isReviewer(request, env))) return json({ ok: false, error: 'Reviewers only.' }, 403);
   const rows = await env.DB.prepare("SELECT id, kind, status, payload, created_at FROM submissions WHERE status = 'pending' ORDER BY id DESC LIMIT 200").all();
   return json({ ok: true, items: (rows.results || []).map(x => ({ ...x, payload: JSON.parse(x.payload) })) });
 }

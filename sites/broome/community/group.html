@@ -16,6 +16,18 @@ header.top h1{margin:4px 0 6px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
 body{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
 @media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}header.top{margin:6px 8px 10px}}
 </style>
+<style id="gp-dec16">/* Dec 16 Sarge (Deeds: group page crowded/duplicated) */
+body{background-attachment:fixed}
+.gp-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:1100px;margin:0 auto}
+.gp-grid:has(.gp-side){grid-template-columns:minmax(0,1fr) 340px}
+.gp-side .card{position:sticky;top:12px}
+main.wrap:has(.gp-side){max-width:1160px!important;width:auto}
+.gp-run h3{font-size:1rem;margin:12px 0 6px}
+.gp-run details{border-top:1px solid rgba(255,255,255,.14);padding:8px 0}
+.gp-run summary{cursor:pointer;font-weight:700}
+.gp-run .row{flex-wrap:wrap;gap:6px;margin:6px 0}
+@media(max-width:900px){.gp-grid:has(.gp-side){grid-template-columns:minmax(0,1fr)}.gp-side .card{position:static}}
+</style>
 </head><body class="brhg-backdrop">
 <!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
 <a class="sh-skip" href="#main">Skip to main content</a>
@@ -70,12 +82,15 @@ const P='/groups/'+encodeURIComponent(slug);
 async function load(){let r;try{r=await api('GET',P)}catch(e){$('#gname').textContent='Group not found';$('#main').innerHTML=`<p>${esc(e.message)}. <a href="groups.html">See all groups</a></p>`;return}
  const g=r.group,you=r.you,run=you&&you.state==='active'&&(you.role==='organizer'||you.role==='moderator');
  document.body.classList.add(g.kind==='business'?'g-biz':'g-res');$('#gname').textContent=g.name;$('#gsub').textContent=`${g.area} · ${g.members} ${g.members===1?'member':'members'}`;document.title=g.name+' · Broome Resources Hub';
- let h=`<p><a class="brhg-pill" href="groups.html">All community groups</a></p><div class="card brhg-panel">${g.sector?`<p><span class="chip">${esc(g.sector)}</span></p>`:''}<div class="sp-cover" data-cover="${esc(g.cover||'river')}"><span>${esc(g.name)}</span></div><p>${esc(g.purpose)}</p>${g.about?`<p>${esc(g.about)}</p>`:''}${g.meets?`<p class="meta"><b>Meets:</b> ${esc(g.meets)}</p>`:''}${(()=>{const L=g.links||[];if(!L.length)return'';const by={};L.forEach(l=>{const k=l.section||'Quick links';(by[k]=by[k]||[]).push(l)});return '<div class="qlinks">'+Object.keys(by).map(k=>`<h3 class="qlh">${esc(k)}</h3><div class="qlrow">${by[k].map(l=>`<a class="brhg-pill sm" href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${esc(l.label)} ↗</a>`).join(' ')}</div>`).join('')+'</div>'})()}${g.website?`<p class="meta">Website: <a href="${esc(g.website)}" rel="noopener nofollow">${esc(g.website.replace(/^https?:\/\//,'').replace(/\/$/,''))}</a></p>`:''}${g.who_for?`<p class="meta">For: ${esc(g.who_for)}</p>`:''}<p class="meta">How to ask to join: ${esc(g.contact)}</p><div class="row" id="act"></div></div>`;
- h+=`<div class="card brhg-panel"><h2>News</h2>${r.news.map(n=>`<p><b>${esc(n.headline)}</b><br><span class="muted">Posted ${when(n.posted)} · comes down ${when(n.comes_down)}</span>${n.details?'<br>'+esc(n.details):''}</p>`).join('')||'<p class="muted">No news right now.</p>'}</div>`;
- if(run){h+=`<div class="card brhg-panel"><h2>Waiting to join</h2>${r.join_requests.map(j=>`<div class="row"><b>${esc(j.username)}</b><button class="brhg-pill" data-a="approve" data-u="${esc(j.username)}">Let in</button><button class="brhg-pill" data-a="decline" data-u="${esc(j.username)}">Decline</button></div>`).join('')||'<p class="muted">Nobody is waiting.</p>'}</div>
-  <div class="card brhg-panel"><h2>Members</h2>${r.members.map(m=>`<div class="row"><b>${esc(m.username)}</b> <span class="muted">${esc(m.role)}</span>${m.role==='member'?`<button class="brhg-pill" data-a="make_moderator" data-u="${esc(m.username)}">Make moderator</button><button class="brhg-pill" data-a="remove" data-u="${esc(m.username)}">Remove</button>`:''}</div>`).join('')}</div>
-  <div class="card brhg-panel"><h2>Invite link</h2><p class="muted">Links stop working after 7 days or 25 uses. You can turn one off any time.</p><div class="row"><button class="brhg-pill" id="mkinv">Make an invite link</button><button class="brhg-pill" id="rvinv" hidden>Turn this link off</button></div><p id="inv"></p></div>
-  <div class="card brhg-panel"><h2>Share news with the community</h2><p class="muted">The Hub checks it first. Keep member names and private details out.</p><form id="nf"><label>The update, in one line<input name="headline" required minlength="5" maxlength="140"></label><label>Details (optional)<textarea name="details" maxlength="600"></textarea></label><button class="brhg-pill brhg-pill--gold">Send for review</button></form></div>`}
+ let h=`<p><a class="brhg-pill" href="groups.html">All community groups</a></p><div class="card brhg-panel">${g.sector?`<p><span class="chip">${esc(g.sector)}</span></p>`:''}<p>${esc(g.purpose)}</p>${g.about?`<p>${esc(g.about)}</p>`:''}${g.meets?`<p class="meta"><b>Meets:</b> ${esc(g.meets)}</p>`:''}${(()=>{const L=g.links||[];if(!L.length)return'';const by={};L.forEach(l=>{const k=l.section||'Quick links';(by[k]=by[k]||[]).push(l)});return '<div class="qlinks">'+Object.keys(by).map(k=>`<h3 class="qlh">${esc(k)}</h3><div class="qlrow">${by[k].map(l=>`<a class="brhg-pill sm" href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${esc(l.label)} ↗</a>`).join(' ')}</div>`).join('')+'</div>'})()}${g.website?`<p class="meta">Website: <a href="${esc(g.website)}" rel="noopener nofollow">${esc(g.website.replace(/^https?:\/\//,'').replace(/\/$/,''))}</a></p>`:''}${g.who_for?`<p class="meta">For: ${esc(g.who_for)}</p>`:''}<p class="meta">How to ask to join: ${esc(g.contact)}</p><div class="row" id="act"></div></div>`;
+ const NEWS=r.news.length?`<div class="card brhg-panel"><h2>News</h2>${r.news.map(n=>`<p><b>${esc(n.headline)}</b><br><span class="muted">Posted ${when(n.posted)} · comes down ${when(n.comes_down)}</span>${n.details?'<br>'+esc(n.details):''}</p>`).join('')}</div>`:'';
+ h='<div class="gp-grid"><div class="gp-main">'+h+NEWS+'</div>';
+ if(run){const W=r.join_requests;h+=`<aside class="gp-side"><div class="card brhg-panel gp-run"><h2>Run this group</h2><p><a class="brhg-pill brhg-pill--gold" href="workspace.html?g=${encodeURIComponent(slug)}">Open in My groups</a></p>
+  ${W.length?`<h3>Waiting to join (${W.length})</h3>${W.map(j=>`<div class="row"><b>${esc(j.username)}</b><button class="brhg-pill sm" data-a="approve" data-u="${esc(j.username)}">Let in</button><button class="brhg-pill sm" data-a="decline" data-u="${esc(j.username)}">Decline</button></div>`).join('')}`:''}
+  <details><summary>Members (${r.members.length})</summary>${r.members.map(m=>`<div class="row"><b>${esc(m.username)}</b> <span class="muted">${esc(m.role)}</span>${m.role==='member'?`<button class="brhg-pill sm" data-a="make_moderator" data-u="${esc(m.username)}">Make moderator</button><button class="brhg-pill sm" data-a="remove" data-u="${esc(m.username)}">Remove</button>`:''}</div>`).join('')}</details>
+  <details><summary>Invite link</summary><p class="muted">Links stop working after 7 days or 25 uses. You can turn one off any time.</p><div class="row"><button class="brhg-pill sm" id="mkinv">Make an invite link</button><button class="brhg-pill sm" id="rvinv" hidden>Turn this link off</button></div><p id="inv"></p></details>
+  <details><summary>Share news with the community</summary><p class="muted">The Hub checks it first. Keep member names and private details out.</p><form id="nf"><label>The update, in one line<input name="headline" required minlength="5" maxlength="140"></label><label>Details (optional)<textarea name="details" maxlength="600"></textarea></label><button class="brhg-pill brhg-pill--gold">Send for review</button></form></details></div></aside>`}
+ h+='</div>';
  $('#main').innerHTML=h;
  const act=$('#act');
  if(!ME)act.innerHTML=`<a class="brhg-pill" style="color:#fff" href="account.html?next=${encodeURIComponent(location.pathname+location.search)}">Sign in to join</a>`;
