@@ -3,7 +3,7 @@
 - vocab: every word the Hub knows (phrases, guide titles, listing titles and shelves), for typo correction.
 Re-run after new Frank phrase docs land:  python3 tools/search/build_brain.py /path/frank_phrases.json"""
 import json,re,sys,os,collections
-SRC=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'frank_phrases.json')
+SRC=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'frank_phrases_dec17.json')
 MAP={ # Frank situation (prefix) -> (label, urgent, guides in order, listing query)
  "Applying for SSI":("SSI, SSDI or benefits cut or denied",True,['ssi-ssdi','benefits-cut','benefits-appeal','snap-cut'],'social security disability'),
  "Can't pay heat":("Can't pay heat or utilities, or heat is off",True,['heat','utility-shutoff','hazards'],'heating assistance'),
