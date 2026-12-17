@@ -37,6 +37,11 @@ def phone(p):
     d = re.sub(r'\D', '', p or '')
     if len(d) == 11 and d[0] == '1': d = d[1:]
     return f'{d[:3]}-{d[3:6]}-{d[6:]}' if len(d) == 10 else ''
+import glob as _glob
+CREW = {}
+for _f in sorted(_glob.glob(os.path.join(ROOT, 'tools/match/helps/*.json'))):
+    for _id, _h in json.load(open(_f, encoding='utf-8')).items():
+        CREW.setdefault(_id, {}).update({k: v for k, v in _h.items() if k in [t for t, _ in TAGS] and isinstance(v, str) and v.strip()})
 for c in ['broome', 'tioga', 'jefferson']:
     L = json.load(open(os.path.join(ROOT, 'sites', c, 'data', c, 'listings.json')))
     L = L if isinstance(L, list) else L.get('listings', [])
@@ -52,6 +57,7 @@ for c in ['broome', 'tioga', 'jefferson']:
         bits = 0
         for i, (t, rx) in enumerate(RX):
             if rx.search(text): bits |= 1 << i
+        for t in CREW.get(x['id'], {}): bits |= 1 << [k for k, _ in TAGS].index(t)
         what = re.sub(r'\s+', ' ', str(x.get('what') or x.get('description') or '')).strip()[:110]
         items.append([x['id'], x['name'], x.get('town') or '', phone(x.get('phone')), li.get(slug, -1), x.get('sub') or x.get('category') or '', bits, what])
     out = {'tags': [t for t, _ in TAGS], 'lanes': lanes, 'items': items}
@@ -91,6 +97,7 @@ for c in ['broome', 'tioga', 'jefferson']:
             if t in ('free',): continue
             s = snippet(text, rx)
             if s: h[t] = s
+        h.update(CREW.get(x['id'], {}))
         if h: out.setdefault(shard(x['id']), {})[x['id']] = h
     d = os.path.join(ROOT, 'sites', c, 'place', 'h'); os.makedirs(d, exist_ok=True)
     for k, v in out.items():
