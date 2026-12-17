@@ -27,14 +27,15 @@ BAR_CSS = ('<style>.hubbar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:
 def bar(crumb):
     return (BAR_CSS + '<nav class="hubbar" aria-label="Site">'
             '<a class="home" href="/index.html">Broome Resources Hub</a>'
+            '<a class="hb-home" href="/index.html">⌂ Home</a>'
             '<a href="/situations/index.html">Find My Situation</a>'
             '<a href="/situations/guide/index.html">All situation guides</a>'
-            '<a href="/search.html">Search</a></nav>'
+            '<a href="/search.html">Search</a><a href="/my-list/">☆ My List</a></nav>'
             f'<p class="crumbline">{crumb}</p>')
 
 
 HUBLOOK = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">'
-           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217b">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
+           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217c">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
 
 
 M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
