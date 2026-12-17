@@ -115,3 +115,14 @@ body[data-page="home"] header.top>.pic::after{display:none}
 #brh-season .brh-ss-card{padding:0!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important}
 #brh-season .brh-ss-card+.brh-ss-card{border-left:1px solid rgba(255,255,255,.22)!important;padding-left:28px!important}
 @media(max-width:640px){#brh-season .brh-ss-card+.brh-ss-card{border-left:0!important;padding-left:0!important;border-top:1px solid rgba(255,255,255,.22)!important;padding-top:12px!important;margin-top:12px}}
+
+/* ===== Dec 17 (Dan): the bright river from the homepage, on every page band =====
+   Same treatment as the homepage photo: no dark wash over the picture, a little extra color and light.
+   A soft fade only at the very bottom and a text shadow keep the words readable. */
+.top .river::before{filter:saturate(1.14) contrast(1.07) brightness(1.08)}
+.top .river::after{background:linear-gradient(180deg,rgba(9,22,44,0) 0%,rgba(9,22,44,.06) 55%,rgba(9,22,44,.38) 100%)!important}
+.top h1,.top .stat b,.top .stats b,.top .stat span,.top .stats span{text-shadow:0 2px 10px rgba(0,10,40,.65),0 0 2px rgba(0,10,40,.5)}
+.su-band{background:linear-gradient(180deg,rgba(9,22,44,0) 0%,rgba(9,22,44,.06) 55%,rgba(9,22,44,.42) 100%),url('/images/scenic-river.webp') center 38%/cover!important}
+.su-band h1,.su-band .su-stats,.su-band .crumbs,.su-band a{text-shadow:0 2px 10px rgba(0,10,40,.7)}
+.fms-band{background:linear-gradient(180deg,rgba(9,22,44,0) 0%,rgba(9,22,44,.08) 50%,rgba(9,22,44,.5) 100%),url("/images/scenic-river.webp") center 40%/cover!important}
+.fms-band p,.fms-band .crumb{text-shadow:0 1px 8px rgba(0,10,40,.85)}

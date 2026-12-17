@@ -56,3 +56,6 @@ details.lrow[hidden] + .cp-row{display:none!important}
 
 /* Dec 17 Sarge: the gold Ask button next to the folder search no longer wraps onto two lines on phones */
 .su-band a.brhg-pill--gold,.su-band .brhg-pill--gold,.vask{white-space:nowrap}
+/* Dec 17 (Dan): bright river (sub) — same as the homepage photo */
+body .su-band{background:linear-gradient(180deg,rgba(9,22,44,0) 0%,rgba(9,22,44,.06) 55%,rgba(9,22,44,.42) 100%),url('/images/scenic-river.webp') center 38%/cover!important}
+body .su-band h1,body .su-band .su-stats,body .su-band .crumbs{text-shadow:0 2px 10px rgba(0,10,40,.75)}
