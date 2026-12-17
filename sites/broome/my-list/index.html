@@ -263,7 +263,14 @@ details.hlp p{margin:0 0 12px;color:var(--soft)}
 
 <style>#strip{display:none!important}</style>
 <link rel="canonical" href="https://resourcehubs.org/my-list/">
-<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css" data-r61></head>
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css" data-r61><style id="ml-dec16">
+/* Dec 16 Sarge (Dan: "the top part is kind of overlapping"): My List is a full-screen workspace with its own top bar
+   (forecast, Musts left, Urgent, Quick Exit) and its own Back to the Hub. The Hub's page top and the floating
+   Sign in / Support bar were drawn over it, so they are hidden here. */
+#brh-shell,.sh-skip,#brh-acctbar,.brh-acctbar,#sh-foot{display:none!important}
+body{padding-top:0!important}
+</style>
+</head>
 <body data-wall="arc" data-accent="hub">
 <!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
 <a class="sh-skip" href="#main">Skip to main content</a>
@@ -630,12 +637,12 @@ const B={
 const APPS={plan:[SIT.title==='My steps'?'My steps':'My steps: '+SIT.title,'i-list','a1','My situation'],day:['My day: '+new Date().toLocaleDateString('en-US',{weekday:'long'}),'i-route','a2','My day'],saved:['Saved places','i-mark','a3','Saved places'],
  calendar:['Calendar','i-cal','a4','Calendar'],docs:['Documents','i-doc','a1','Documents'],suggest:['Ideas and who works together','i-bulb','a3','Ideas'],
  tools:['Tools for this','i-grid','a2','Tools'],pins:['Pinned','i-pin','a4','Pinned'],media:['Local Media Center','i-tv','a2','Media'],
- backup:['Save or bring back my list','i-doc','a4','Back up'],contacts:['Personal contacts','i-phone','a2','Contacts'],find:['Find in my list','i-search','a3','Find'],review:['Review and copy my plan','i-list','a1','Review'],stretch:['Stretch Your Dollar','i-bulb','a2','Stretch Your Dollar'],navplans:['Saved situation plans','i-route','a3','Saved plans'],
+ backup:['Save or bring back my list','i-doc','a4','Back up'],contacts:['Personal contacts','i-phone','a2','Contacts'],find:['Find in my list','i-search','a3','Find'],review:['Review and copy my plan','i-list','a1','Review'],groups:['My groups','i-grid','a2','My groups'],stretch:['Stretch Your Dollar','i-bulb','a2','Stretch Your Dollar'],navplans:['Saved situation plans','i-route','a3','Saved plans'],
  help:['Help and getting started','i-help','a3','Help'],settings:['Layouts and settings','i-gear','a4','Settings']};
 const WIDGETS={clock:['Today','i-sun'],next:['Next action','i-flag'],progress:['Progress','i-ring'],countdown:['Next stop','i-route'],note:['Sticky note','i-note'],
  cal:['This month','i-cal'],media:['Local radio and games','i-tv'],timer:['Focus and calm timer','i-timer'],quick:['Quick settings','i-gear']};
-const ICONS=['plan','day','saved','calendar','docs','media','help'];
-const PINNED=['plan','day','saved','calendar','docs'];
+const ICONS=['plan','day','saved','calendar','groups','docs','media','help'];
+const PINNED=['plan','day','saved','calendar','groups','docs'];
 const HUBTOOLS=[['Letter Helper','Plain-English letters','i-doc','apps/my-list/letter-helper.html'],['Bus planner','Routes to any listing','i-bus','bus-planner.html'],
  ['Paper to Plan','Turn a paper checklist into a plan','i-list','guide/paper-to-plan'],['Community Navigator','Pick needs, get steps','i-route','guide/community-navigator'],
  ['Find My Situation','Start a new situation','i-layers','door/101-situations.html'],['Resume starter','Clean resume','i-doc','cat/employment-and-careers.html'],
@@ -667,7 +674,8 @@ function calMonth(y,m,label,marks){const first=new Date(y,m,1).getDay(),days=new
  for(let d=1;d<=days;d++){const k=marks[d];h+=`<span class="${k==='today'?'today':k?'has dot':''}" ${k&&k!=='today'?`title="${esc(k)}"`:''}>${d}</span>`}return h+'</div></div>'}
 const A={
  plan:()=>B.plan(),day:()=>B.day(),saved:()=>B.saved(),tools:()=>B.tools(),pins:()=>B.pins(),
-stretch(){const L2=[['Food assistance','topics/food-assistance.html'],['Grocery stores','topics/groceries-and-food-stores.html'],['Bills and benefits','topics/money-bills-and-benefits.html'],['Discounts','topics/seniors-and-veterans-discounts.html'],['Transportation','topics/transportation-and-getting-around.html'],['Learning','topics/education-and-learning.html'],['Recreation','topics/sports-and-active-recreation.html'],['Food budget guide','guides/stretch-your-food-budget.html'],['Budget tools','guides/budget-tools.html'],['Stock-up guide','guides/when-to-buy-stock-up.html'],['Find My Situation','situations/index.html']];
+groups(){return `<iframe class="grp-frame" src="/community/workspace.html?embed=1" title="My groups" loading="lazy" style="width:100%;height:min(72vh,760px);border:0;border-radius:12px;background:transparent"></iframe><p class="soft" style="margin:8px 0 0">Your community groups: talk, quick links and people. <a href="/community/workspace.html">Open full screen</a></p>`},
+  stretch(){const L2=[['Food assistance','topics/food-assistance.html'],['Grocery stores','topics/groceries-and-food-stores.html'],['Bills and benefits','topics/money-bills-and-benefits.html'],['Discounts','topics/seniors-and-veterans-discounts.html'],['Transportation','topics/transportation-and-getting-around.html'],['Learning','topics/education-and-learning.html'],['Recreation','topics/sports-and-active-recreation.html'],['Food budget guide','guides/stretch-your-food-budget.html'],['Budget tools','guides/budget-tools.html'],['Stock-up guide','guides/when-to-buy-stock-up.html'],['Find My Situation','situations/index.html']];
   return `<p class="soft" style="margin-top:0">Plan everyday expenses, find local help and make room for things you enjoy. Choose what fits your household.</p><div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:12px">${L2.map(([n,u])=>`<a class="btn sm" href="${HUB+u}">${esc(n)}</a>`).join('')}<a class="btn sm" href="${HUB}specials/stretch-your-dollar/index.html">More Stretch Your Dollar</a></div><p class="soft">Use your step list for shopping, meal planning, bills and errands. Add a date or priority only if useful.</p>`+stepForm('want')},
  backup(){return bkBox()},
  contacts(){const c=ctRead();return `<p class="soft" style="margin-top:0">People you want close by. Saved only on this device.</p>${c.length?'<ul class="clean">'+c.map(x=>`<li><b>${esc(x.n||'Contact')}</b> ${x.p?`<a href="tel:${esc(brhTel(x.p))}">${esc(x.p)}</a> `:''}<button class="btn sm" data-ctdel="${esc(x.id)}" aria-label="Remove ${esc(x.n)}">Remove</button></li>`).join('')+'</ul>':'<p>No contacts yet.</p>'}<div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap"><input id="ctName" placeholder="Name" aria-label="Contact name" maxlength="80"><input id="ctPhone" placeholder="Phone" aria-label="Contact phone" maxlength="30"><button class="btn primary" data-ct="add">Add contact</button></div>`},
