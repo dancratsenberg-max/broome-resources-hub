@@ -202443,7 +202443,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-1722 (Broome County Dog Shelter; folded into one record)"
 },
 {
 "id": "P-14765",
@@ -305304,8 +305305,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"pets-and-animals--animal-shelters",
-"pets-and-animals--adoption"
+"pets-and-animals--adoption",
+"pets-and-animals--animal-shelters"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -465535,7 +465536,8 @@
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "website_status": "read in a browser Dec 15, 2026; this phone number does not appear on the City's site",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of P-5252 (Binghamton Police Department; folded into one record)"
 },
 {
 "id": "P-21481",
@@ -570799,7 +570801,8 @@
 "Dog licenses"
 ],
 "checked_url": "https://townofunionny.gov/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-4565 (Town of Union Dog Control; folded into one record)"
 },
 {
 "id": "P-24066",
@@ -741940,6 +741943,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"government-and-public-services--county-offices",
 "pets-and-animals--animal-control"
 ],
 "date_checked": "2026-12-15",
@@ -769650,7 +769654,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_source": "OpenStreetMap (name + location match), 2026-12-15",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the City's own page",
-"refresh_card": true
+"refresh_card": true,
+"fill_note": "Dec 17 (Sarge): folded P-21480 which listed 607-343-3670; kept 723-5321. Confirm."
 },
 {
 "id": "P-5253",
@@ -1010025,5 +1010030,27 @@
 "date_checked": "2026-12-16",
 "fill_note": "Added Dec 17 (Sarge): missed in Hub.",
 "website": "https://broomecountyny.gov/readybroome"
+},
+{
+"category": null,
+"lane": null,
+"sub": null,
+"shelves": [
+"pets-and-animals--adoption",
+"pets-and-animals--animal-shelters"
+],
+"county": null,
+"id": "P-28809",
+"name": "City of Binghamton Dog Control",
+"title": null,
+"phone": "607-772-7158",
+"address": null,
+"town": null,
+"what": "Dog Control Officer for the City of Binghamton: stray dogs, dog bites, barking complaints and dog licensing. Strays go to the Broome County Dog Shelter.",
+"source": null,
+"checked_url": "https://broomecountyny.gov/shelter/found",
+"date_checked": "2026-12-16",
+"fill_note": "Added Dec 17 (Sarge): missed in Hub. Phone from county Found-a-Dog list.",
+"website": "https://binghamton-ny.gov/government/departments/dog-control"
 }
 ]
