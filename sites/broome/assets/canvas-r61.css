@@ -35,7 +35,7 @@ html.a-calm > body { background-attachment: scroll !important; }
    (.sh-foot), with the soft gloss highlight kept and white text, so they stand out from the veined background.
    Quick Exit (crimson) and the cream/gold primary buttons keep their own colors. */
 @media screen and (forced-colors: none) {
-  html:not(.a-plain):not(.a-night) .brhg-pill:not(.brhg-pill--crimson):not(.brhg-pill--gold),
+  html:not(.a-plain):not(.a-night) .brhg-pill:not(.brhg-pill--crimson):not(.brhg-pill--gold):not([aria-pressed="true"]):not([aria-selected="true"]),
   html:not(.a-plain):not(.a-night) #brh-acctbar a[href="/support.html"],
   html:not(.a-plain):not(.a-night) #brh-acctbar a[href="/account/"],
   html:not(.a-plain):not(.a-night) #allt {
