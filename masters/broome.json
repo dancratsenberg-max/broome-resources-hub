@@ -386,8 +386,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"community-organizations-leaders-and-groups--charities",
 "seniors--senior-benefits",
-"community-organizations-leaders-and-groups--charities"
+"seniors--seniors"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -2601,7 +2602,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"medication-and-coverage--insurance-enrollment"
+"medication-and-coverage--insurance-enrollment",
+"volunteering-and-giving--volunteer-opportunities-and-networks"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -425066,7 +425068,7 @@
 "Independent living services"
 ],
 "checked_url": "https://www.stic-cil.org/",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site Dec 17 (Sarge): phone 722-1251 is Action for Older Persons, not STIC; confirm this program.",
 "org_id": "P-237"
 },
 {
@@ -425921,7 +425923,8 @@
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://actionforolderpersons.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-009 (Action for Older Persons; folded into one record)"
 },
 {
 "id": "P-20362",
@@ -531330,7 +531333,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"banking-and-personal-finance--insurance-agents"
+"banking-and-personal-finance--insurance-agents",
+"medication-and-coverage--insurance-enrollment"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -635448,7 +635452,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--advocacy"
+"disability-and-accessibility--advocacy",
+"medication-and-coverage--insurance-enrollment"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -640964,7 +640969,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-6535 (TechSmart; folded into one record)"
 },
 {
 "id": "P-25888",
@@ -644957,7 +644963,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"fill_note": "Dec 17 (Sarge): 722-1251 is Action for Older Persons (runs ombudsman programs), not STIC."
 },
 {
 "id": "P-2598",
@@ -646856,7 +646863,8 @@
 ],
 "checked_url": "https://actionforolderpersons.org/programs/health-insurance-information-counseling-and-assistance-program-hiicap/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-23034 (AOP HIICAP; folded into one record)"
 },
 {
 "id": "P-26024",
@@ -664354,7 +664362,8 @@
 "File complaints against insurance companies",
 "Appeal insurance denials"
 ],
-"checked_url": "https://champny.org/how-to-get-help/"
+"checked_url": "https://champny.org/how-to-get-help/",
+"pulled": "Duplicate of P-061 (CHAMP; folded into one record)"
 },
 {
 "id": "P-26448",
@@ -687701,7 +687710,8 @@
 "date_checked": "2026-12-15",
 "placed_by": "",
 "checked_url": "https://www.medicarerights.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-25760 (Medicare Rights Center; folded into one record)"
 },
 {
 "id": "P-27044",
@@ -693976,7 +693986,8 @@
 ],
 "checked_url": "https://www.health.ny.gov/health_care/epic/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-082 (EPIC; folded into one record)"
 },
 {
 "id": "P-27198",
@@ -708657,7 +708668,7 @@
 "county": "Broome",
 "town": null,
 "address": "",
-"phone": "888-614-5400",
+"phone": null,
 "source": "https://www.lawhelpny.org",
 "description": "Free legal-services directory for New York — housing, family, debt, employment, civil.",
 "hours": "**Monday–Friday, 9 AM–4 PM** (communityhealthadvocates.org, read Nov 12, 2026). A LawHelpNY hotline listing shows a 5 PM closing; CHA's own site governs — use 4",
@@ -708713,7 +708724,8 @@
 "Free legal help"
 ],
 "checked_url": "https://www.lawhelpny.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site Dec 17 (Sarge): 888-614-5400 is Community Health Advocates, not LawHelpNY; removed.",
+"phone_was": "888-614-5400"
 },
 {
 "id": "P-3020",
@@ -823682,6 +823694,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"education-and-learning--literacy-and-esl",
 "seniors--lifelong-learning"
 ],
 "date_checked": "",
@@ -925245,6 +925258,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"medication-and-coverage--health-advocacy",
 "medication-and-coverage--insurance-enrollment"
 ],
 "date_checked": "2026-12-14",
@@ -942439,7 +942453,8 @@
 "Information about low-cost healthcare"
 ],
 "checked_url": "https://communityhealthadvocates.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-9273 (Community Health Advocates; folded into one record)"
 },
 {
 "id": "P-9681",
@@ -1010312,5 +1010327,26 @@
 "date_checked": "2026-12-16",
 "fill_note": "Added Dec 17 (Sarge): missed in Hub. TTY line also listed by DOJ.",
 "website": "https://www.ada.gov"
+},
+{
+"category": null,
+"lane": null,
+"sub": null,
+"shelves": [
+"healthcare--primary-care"
+],
+"county": null,
+"id": "P-28814",
+"name": "Gender Wellness Center at Susquehanna Family Practice (Bassett Healthcare Network, Oneonta)",
+"title": null,
+"phone": "607-431-5757",
+"address": "FoxCare Center, Suite 103, 5432 State Highway 7, Oneonta, NY 13820",
+"town": null,
+"what": "Transgender health care including hormone therapy (informed consent model), primary care and on-site mental health services. About an hour from Binghamton; serves Broome residents.",
+"source": null,
+"checked_url": "https://assets2.hrc.org/files/assets/resources/A.O._Fox.pdf",
+"date_checked": "2026-12-16",
+"fill_note": "Added Dec 17 (Sarge): missed in Hub. Address/phone from HRC-hosted center brochure (2017); confirm current.",
+"website": "https://www.bassett.org"
 }
 ]
