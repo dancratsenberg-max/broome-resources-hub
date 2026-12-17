@@ -33,7 +33,7 @@ async function reviewAction(request, env) {
   await env.DB.prepare('INSERT INTO audit_log (at, user_id, action, detail) VALUES (?1, NULL, ?2, ?3)').bind(new Date().toISOString(), 'hub_review', act + ' #' + id).run();
   return json({ ok: true, id, status: to });
 }
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (request.headers.get('authorization')) return reviewAction(request, env);
   if (!sameSite(request)) return json({ ok: false, error: 'Not allowed.' }, 403);
   if (!(request.headers.get('content-type') || '').includes('application/json')) return json({ ok: false, error: 'Send as JSON.' }, 415);
@@ -61,6 +61,14 @@ export async function onRequestPost({ request, env }) {
   const r = await env.DB.prepare("INSERT INTO submissions (kind, status, payload, created_at, expires_at) VALUES (?1, 'pending', ?2, ?3, ?4)").bind(kind, payload, now.toISOString(), exp).run();
   const id = r.meta && r.meta.last_row_id;
   await env.DB.prepare('INSERT INTO audit_log (at, user_id, action, detail) VALUES (?1, NULL, ?2, ?3)').bind(now.toISOString(), 'hub_send', kind + ' ' + county + ' #' + id).run();
+  // Dec 16 Sarge: email the county's Hub inbox (Zapier 'Hub forms to email' workflow). Set NOTIFY_HOOK as an encrypted
+  // variable on each Pages project. If it's missing, the form still saves; it just isn't emailed.
+  if (env.NOTIFY_HOOK) {
+    const title = clean['Group name'] || clean['Your group'] || clean['The update, in one line'] || String(d.form || '').slice(0, 80);
+    const text = Object.keys(clean).map(k => k + ': ' + clean[k]).join('\n') + (d.page ? '\n\nSent from: ' + String(d.page).slice(0, 200) : '');
+    const send = fetch(env.NOTIFY_HOOK, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ county, kind, id, title, text, reply_email: email }) }).catch(() => {});
+    if (typeof waitUntil === 'function') waitUntil(send); else await send;
+  }
   return json({ ok: true, id });
 }
 export async function onRequestGet({ request, env }) {
