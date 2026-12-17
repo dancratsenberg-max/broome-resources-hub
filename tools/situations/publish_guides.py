@@ -35,7 +35,7 @@ def bar(crumb):
 
 
 HUBLOOK = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">'
-           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217d">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
+           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217ac">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
 
 
 M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
@@ -70,6 +70,8 @@ def convert(t, slug, held):
     t = tidy_src(t)  # public cards: no internal ids, plain dates (main-thread Sarge, Dec 17)
     if 'guide-hub.css' not in t:
         t = t.replace('</body>', HUBLOOK + '\n</body>', 1)
+    if 'guide-fallbacks.js' not in t:  # If it doesn't work out + Don't forget (main-thread Sarge, Dec 17)
+        t = t.replace('</body>', '<script defer src="/assets/guide-fallbacks.js?v=20261217a"></script></body>', 1)
     if 'guide-places.js' not in t:  # Places that fit you (main-thread Sarge, Dec 17)
         t = t.replace('</body>', '<script defer src="/assets/fms-places.js?v=20261217ad"></script><script defer src="/assets/guide-places.js?v=20261217ab"></script></body>', 1)
     return t

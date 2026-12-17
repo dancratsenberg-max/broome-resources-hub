@@ -39,6 +39,7 @@ Tioga County, NY. Free, plain-language directory of local help and everyday plac
 - 2026-12-17 · [Food & Basics Today: pick a day and town](https://tioga.resourcehubs.org/today/): Pick today, tomorrow or any day this week, and your town. Many more pantries and meals now show their times, read straight from each place's own hours, and every other food place is listed with a call-first note.
 - 2026-12-17 · [Cleaner help pages and real pictures](https://tioga.resourcehubs.org/door/holidays.html): Shelter, holiday and other help pages have the Hub look, and about 340 folder pictures that were blank placeholders now show real pictures.
 - 2026-12-17 · [Narrow it down in every folder](https://tioga.resourcehubs.org/sub/parks-and-outdoor-places--public-parks.html): Every folder of places now has a Narrow it down box that fits it: parks by playground, swimming, grills or trails; pantries by no ID needed or delivery; plumbers by 24/7 emergency or free estimates; doctors by Medicaid or walk-ins. Pick a day, a town, or both. A place shows under a choice only if its own listing says so.
+- 2026-12-17 · [If it doesn't work out](https://tioga.resourcehubs.org/situations/guide/eviction.html#if-not): Every Broome guide and My plan now say what to do if a place is closed, has a waitlist, says no, says you don't qualify, wants papers you don't have, or sends you somewhere else, plus things people in that spot often forget they need.
 
 ## Categories and topics
 ### [Addiction & Recovery](https://tioga.resourcehubs.org/cat/addiction-and-recovery.html)

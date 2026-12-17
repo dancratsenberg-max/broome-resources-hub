@@ -68,3 +68,11 @@ body{background-color:#01279a!important;
 .fp-why{margin:4px 0;display:flex;flex-wrap:wrap;gap:6px}.fp-why span{font-size:12.5px;background:rgba(242,201,107,.16);border:1px solid rgba(242,201,107,.5);border-radius:999px;padding:2px 9px}
 .fp-act{margin:6px 0 0;display:flex;gap:8px;flex-wrap:wrap}.fp-act a{display:inline-flex;align-items:center;min-height:34px;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none;font-size:14px}
 .fp-act a.brhg-pill--gold{background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402;border:0;font-weight:700}
+/* Dec 17 Sarge: If it doesn't work out + Don't forget (guide-fallbacks.js) */
+.gf-box{margin:26px 0;padding:18px 20px;border-radius:20px;background:rgba(4,20,80,.5);border:1px solid rgba(242,201,107,.55);color:#fff}
+.gf-box h2{margin:0 0 4px;color:#f2c96b}.gf-h2b{margin-top:18px!important}.gf-sub{margin:0 0 10px;opacity:.85}
+.gf-list{display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+.gf-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:10px 14px}
+.gf-item summary{cursor:pointer;font-weight:700}.gf-item p{margin:8px 0 2px;line-height:1.45}
+.gf-dont{margin:0;padding-left:20px;columns:2;column-gap:28px}.gf-dont li{margin:0 0 6px;break-inside:avoid}.gf-dont a{color:#f2c96b}
+@media (max-width:640px){.gf-dont{columns:1}}

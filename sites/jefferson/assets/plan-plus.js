@@ -63,7 +63,9 @@ function fitGuides(){
 
 /* ---- Next steps ---- */
 function stepId(slug,i){return 'gs-'+slug+'-'+i}
+var FB=null; fetch('/data/guide-fallbacks.json?v=20261217a').then(function(r){return r.ok?r.json():{}}).then(function(d){FB=d||{}; if(document.getElementById('pp-steps')) render();}).catch(function(){FB={}});
 function card(p,slug,g){
+  var fb=FB&&FB[slug];
   var plan=COUNTY+':g-'+slug;
   var li=function(id,html,txt){return '<li><label><input type="checkbox" data-task="'+id+'" data-plan="'+plan+'" data-txt="'+esc(txt)+'"'+(isDone(id)?' checked':'')+'> <span>'+html+'</span></label></li>'};
   var steps=[];
@@ -72,6 +74,8 @@ function card(p,slug,g){
   return '<article class="pp-card" data-slug="'+slug+'" data-title="'+esc(p.t)+'"><h3>'+esc(p.t)+'</h3>'+
     '<ol class="pp-steps">'+steps.join('')+'</ol>'+
     (g.bring.length?'<details class="pp-bring"><summary>What to bring</summary><ul>'+g.bring.map(function(b){return '<li>'+esc(b)+'</li>'}).join('')+'</ul></details>':'')+
+    (fb&&fb.t.length?'<details class="pp-bring"><summary>If it doesn\'t work out</summary><ul>'+fb.t.map(function(x){return '<li><b>'+esc(x[0])+':</b> '+esc(x[1])+'</li>'}).join('')+'</ul></details>':'')+
+    (fb&&fb.o.length?'<details class="pp-bring"><summary>Don\'t forget</summary><ul>'+fb.o.map(function(x){return '<li><a href="'+esc(x[1])+'">'+esc(x[0])+'</a></li>'}).join('')+'</ul></details>':'')+
     '<p class="pp-small"><a href="/situations/guide/'+slug+'.html">Read the whole guide: '+esc(g.title)+' ›</a></p></article>';
 }
 function render(){
