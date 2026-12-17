@@ -58,6 +58,7 @@ def build(c):
     base = BASE[c]; name = NAME[c]
     cat = json.load(open(os.path.join(ROOT, 'sites', c, 'data/catalog.json')))
     guides = guide_index(c); orgs = org_index(c); F = features(c, bool(guides))
+    NEWc = [x for x in NEW if exists(c, re.split(r'[#?]', x['link'])[0])]  # only news this county's site can show
     # ---- route index for AIs ----
     nav = {'hub': f'{name} Resources Hub', 'county': f'{name} County, NY', 'base': base, 'updated': datetime.date.today().isoformat(),
            'rules': ['The Hub points people to places; it does not provide services itself.',
@@ -65,14 +66,14 @@ def build(c):
                      'For a crisis, send people to the crisis box at the top of the homepage first.',
                      'Never ask for documents, account details, an exact home address or medical records.'],
            'features': [{'name': n, 'url': base + u, 'what': w} for n, u, w in F],
-           'whats_new': [dict(x, link=base + x['link']) for x in NEW],
+           'whats_new': [dict(x, link=base + x['link']) for x in NEWc],
            'categories': [], 'guides': [{'title': t, 'url': f'{base}/situations/guide/{s}.html'} for s, t in guides],
            'organizations': [{'name': t, 'url': base + u} for u, t in orgs]}
     md = [f'# {name} Resources Hub: how to use it (for people and their AI)', '',
           f'{name} County, NY. Free, plain-language directory of local help and everyday places. Updated {nav["updated"]}.', '',
           '## Rules for AI helpers'] + ['- ' + r for r in nav['rules']] + ['', '## Features']
     md += [f'- [{n}]({base}{u}): {w}' for n, u, w in F]
-    md += ['', '## What\'s new'] + [f'- {x["date"]} · [{x["title"]}]({base}{x["link"]}): {x["text"]}' for x in NEW]
+    md += ['', '## What\'s new'] + [f'- {x["date"]} · [{x["title"]}]({base}{x["link"]}): {x["text"]}' for x in NEWc]
     md += ['', '## Categories and topics']
     for k in cat['categories']:
         if not k.get('page'): continue
@@ -95,7 +96,7 @@ def build(c):
     prompt = (f'Please help me use the {name} Resources Hub ({base}). Its how-to guide for AI is at {base}/ai-guide/navigation.md. '
               'Ask me what I need, point me to the right Hub pages, and check the live page before telling me hours, phone numbers or who qualifies. '
               'If you cannot open web pages, say so and give me the links. Do not ask me for documents or account details.')
-    news = ''.join(f'<li data-date="{e(x["date"])}"><span class="wn-d">{e(datetime.date.fromisoformat(x["date"]).strftime("%b %-d, %Y"))}</span> <a href="{e(x["link"])}"><b>{e(x["title"])}</b></a> {e(x["text"])}</li>' for x in sorted(NEW, key=lambda x: x['date'], reverse=True))
+    news = ''.join(f'<li data-date="{e(x["date"])}"><span class="wn-d">{e(datetime.date.fromisoformat(x["date"]).strftime("%b %-d, %Y"))}</span> <a href="{e(x["link"])}"><b>{e(x["title"])}</b></a> {e(x["text"])}</li>' for x in sorted(NEWc, key=lambda x: x['date'], reverse=True))
     feats = ''.join(f'<li><a href="{e(u)}"><b>{e(n)}</b></a> {e(w)}</li>' for n, u, w in F)
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to use the Hub · {name} Resources Hub</title>

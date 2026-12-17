@@ -57,6 +57,8 @@ body{background-color:#01279a!important;
 /* Dec 17 Sarge (Dan): a real Home button in the top bar of org pages (the Hub name was a plain link) */
 .hubbar:not(:has(.hb-home)) a.home{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402!important;border-radius:999px;padding:5px 14px;text-decoration:none;font-weight:800}
 .hubbar:not(:has(.hb-home)) a.home::before{content:"\2302  Home \00b7 ";white-space:pre}
+.hubbar:not(:has(.hb-home)) a.home{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402!important;border-radius:999px;padding:5px 14px;text-decoration:none;font-weight:800}
+.hubbar:not(:has(.hb-home)) a.home::before{content:"\2302  Home \00b7 ";white-space:pre}
 
 /* Dec 17 (Dan): Places that fit you on guide pages (same refined search as Find My Situation) */
 .gp{margin:28px 0;padding:20px 22px;border-radius:20px;background:rgba(255,255,255,.07);border:1px solid rgba(242,201,107,.55)}
