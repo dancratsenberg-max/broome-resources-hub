@@ -1,0 +1,12 @@
+/* refine-sub.css: "Narrow it down" on subfolder pages (Sarge, Dec 17) */
+.rf-box{margin:12px 0 6px;padding:14px 16px;border-radius:18px;background:rgba(4,20,80,.6);border:1px solid rgba(242,201,107,.55);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.rf-head{display:flex;align-items:center;gap:12px;margin:0 0 8px}.rf-head b{font-size:1.1rem;color:#f2c96b}.rf-n{opacity:.85;font-size:.95rem}
+.rf-clear{margin-left:auto;font:inherit;font-weight:700;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:4px 12px;cursor:pointer}
+.rf-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}.rf-row label{font-weight:700}
+.rf-row select{font:inherit;border-radius:10px;padding:5px 8px;margin-left:4px}
+.rf-chips{display:flex;flex-wrap:wrap;gap:8px}
+.rf-chips button{font:inherit;font-weight:600;font-size:.95rem;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 13px;cursor:pointer}
+.rf-chips button[aria-pressed="true"]{background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402;border-color:transparent}
+.rf-nohrs{display:block;margin-top:8px;font-size:.95rem}
+details.lrow.rf-hide{display:none!important}
+details.lrow.rf-hide+.cp-row,details.lrow[hidden]+.cp-row{display:none!important}
