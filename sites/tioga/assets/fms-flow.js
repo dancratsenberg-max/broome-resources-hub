@@ -398,3 +398,21 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
   if(!build()){var mo=new MutationObserver(function(){if(build()) mo.disconnect();}); mo.observe(document.body,{childList:true,subtree:true});}
   document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target&&e.target.id==='sit-search-input'){e.preventDefault(); run();}});
 })();
+
+/* ---- Dec 17 (Dan): "Narrow it down" is the header of the page: one panel holds the search box, life area,
+   help-for, the about-you questions, the today question and the search button ---- */
+(function(){
+  function go(){
+    var s=document.getElementById('find'); if(!s||s.classList.contains('fms-head')) return !!s;
+    var r=s.querySelector('details.fms-refine'), g=s.querySelector('.fms-go'), t=document.getElementById('today-q');
+    if(!r||!g) return false;
+    s.classList.add('fms-head','brhg-glass');
+    var h=document.getElementById('find-h'); if(h){h.textContent='Narrow it down';}
+    if(h&&!s.querySelector('.fms-head-sub')){var p=document.createElement('p');p.className='fms-head-sub';p.textContent='Say what is going on, pick a life area or who it\u2019s for, and tell us a little about you. Everything is optional.';h.parentNode.insertBefore(p,h.nextSibling);}
+    var lbl=s.querySelector('p.lbl'); if(lbl) lbl.hidden=true;
+    var sum=r.querySelector('summary'); if(sum){var b=sum.querySelector('b'); if(b) b.textContent='About you'; var sp=sum.querySelector('span:not(.fms-n)'); if(sp) sp.textContent='age, income, insurance, benefits, veteran, disability, recovery, family \u00b7 optional';}
+    if(t){ t.classList.remove('brhg-glass'); s.insertBefore(t,g); }
+    return true;
+  }
+  if(!go()){var n=0,iv=setInterval(function(){if(go()||++n>40)clearInterval(iv);},150);}
+})();

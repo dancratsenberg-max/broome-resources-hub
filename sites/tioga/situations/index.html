@@ -152,7 +152,16 @@ html .fms-refine .fms-q .brhg-pill.brhg-pill.brhg-pill[aria-pressed="true"]{back
 .fms-go-btn.fms-dirty{box-shadow:0 0 0 3px rgba(242,201,107,.55),0 8px 24px rgba(0,0,0,.3)}
 .fms-sum{color:#fff;font-size:14px;opacity:.95}
 </style>
-</head>
+<style id="fms-head-css">
+/* Dec 17 (Dan): Narrow it down as the page header */
+#find.fms-head{padding:24px 24px 18px;border-radius:24px;border:1px solid rgba(242,201,107,.7)!important;margin-top:8px}
+#find.fms-head>h2#find-h{font-size:clamp(28px,3.4vw,40px);margin:0 0 4px;font-weight:800;letter-spacing:-.02em}
+#find.fms-head .fms-head-sub{margin:0 0 14px;color:#dbe4ff;font-size:16px;max-width:70ch}
+#find.fms-head .fms-refine{background:rgba(255,255,255,.06)!important;box-shadow:none!important;margin-top:12px}
+#find.fms-head .today{background:transparent!important;border:0!important;box-shadow:none!important;padding:10px 0 4px!important;margin:6px 0 0}
+#find.fms-head .fms-go{margin-top:10px;padding-top:12px;border-top:1px solid rgba(255,255,255,.15)}
+#find.fms-head>p:last-child{margin:12px 0 0;font-size:14px;color:#cfd9ff}
+</style></head>
 <body class="brhg-backdrop" data-page="situations">
 <!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
 <a class="sh-skip" href="#main">Skip to main content</a>
@@ -276,7 +285,7 @@ html .fms-refine .fms-q .brhg-pill.brhg-pill.brhg-pill[aria-pressed="true"]{back
 <script src="../assets/picks.js"></script>
 <script src="../assets/places.js"></script>
 <script src="../assets/situations.js?v=20261217w"></script>
-<script src="../assets/fms-flow.js?v=20261217w"></script>
+<script src="../assets/fms-flow.js?v=20261217y"></script>
 <script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
 </body>
 </html>
