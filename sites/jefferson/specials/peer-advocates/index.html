@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../..">
+<head><script src="/assets/hub-send-r26.js" id="r26-send"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peer Advocates & Navigators · Jefferson Resources Hub</title>
+<meta name="description" content="Peer Advocates &amp; Navigators: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<style>:root{--brhg-crackle-gold:url("/images/brh-crackle-gold.webp");--brhg-crackle-gold-size:660px 660px}</style>
+<style>
+
+/* Category template layout. Colours, glass, pills and tiles come from hub-glass.css (Scott's locked spec).
+   VOICE everyday civic tool, calm and readable
+   IDEA a frosted-ice-blue hub page: river photo at the top, glass controls, picture tiles
+   PICTURE the working three-column page on real Employment & Careers listings
+   COLOUR our royal blue only, in depths; cream ink; gold accent; smoked crimson for urgent help only
+   TYPE Schibsted Grotesk
+   LAYOUT laptop: river header, three columns (topics 290 / feed / tools 270); 1080px tools drop under; phone stacks */
+:root{color-scheme:dark;--ink:var(--brhg-cream);--mute:var(--brhg-ice-2);--line:rgba(185,220,248,.24);--pan:rgba(1,30,120,.42);--pan2:rgba(1,30,120,.62);--hi:rgba(241,214,162,.42);--acc:var(--brhg-gold)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;color:var(--ink)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:var(--brhg-gold)}
+:focus-visible{outline:3px solid var(--brhg-gold);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(2vw,16px)}
+/* header over the river */
+.top{position:relative;color:#fff;padding:16px 0 22px;overflow:hidden}
+.river{position:absolute;inset:0;z-index:0}
+.river svg{position:absolute;inset:0;width:100%;height:100%}
+.river::before{content:"";position:absolute;inset:0;z-index:1;background:url("/images/scenic-river.webp") center 38%/cover}
+.river::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(rgba(1,42,170,.22),rgba(1,42,170,.55) 60%,rgba(1,42,170,.92))}
+.rin{position:relative;z-index:1}
+.brand{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:start}
+.brand a{color:#fff;text-decoration:none}
+.brand b{font-size:clamp(22px,3vw,30px);font-weight:800;display:block;line-height:1.1;text-shadow:0 1px 4px rgba(0,0,0,.45)}
+.tag{font-size:14px;opacity:.95}
+.tr-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;padding:18px 0 6px}
+h1{font-size:clamp(30px,4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance;color:var(--brhg-cream);text-shadow:0 2px 10px rgba(1,20,80,.6)}
+.stats{display:flex;gap:22px;flex-wrap:wrap}
+.stats div{font-size:13px;color:var(--brhg-gold)}
+.stats b{display:block;font-size:26px;color:#fff;line-height:1.1}
+.sbox{position:relative;margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+.sbox .brhg-pill{min-height:52px}
+.sug{position:absolute;left:0;right:0;top:60px;z-index:20;max-height:420px;overflow:auto;display:none;padding:6px}
+.sug.on{display:block}
+.sug h6{margin:0;padding:10px 14px 4px;font-size:13px;color:var(--brhg-gold);font-weight:500}
+.sug button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:9999px;padding:8px 14px;font-size:15px;color:var(--ink)}
+.sug button:hover{background:rgba(127,190,240,.18)}
+.sug small{color:var(--mute)}
+mark{background:var(--hi);color:inherit;border-radius:3px}
+.hrow,.fl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.wx{font-size:14px;margin-left:auto;color:var(--brhg-cream)}
+.hpanel{padding:12px 16px;margin-top:10px;font-size:15px}
+.hpanel[hidden]{display:none}
+.hpanel label{display:inline-flex;gap:6px;align-items:center;margin:4px 14px 4px 0;min-height:32px}
+.hpanel input[type=checkbox]{width:18px;height:18px;accent-color:var(--brhg-gold)}
+.hpanel p{margin:6px 0 0}
+.tp{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.tp h4{margin:0 0 6px;font-size:13px;color:var(--brhg-gold);font-weight:600}
+.tp .brhg-pill{display:flex;justify-content:flex-start;margin-bottom:6px;min-height:40px;font-size:14px}
+.hnote{font-size:13px;color:var(--mute);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips .brhg-pill{min-height:36px;padding:4px 14px;font-size:14px}
+.samp{font-size:13px;color:var(--mute);margin:14px 0 12px}
+/* columns */
+.grid{display:grid;grid-template-columns:290px minmax(0,1fr) 270px;gap:20px;align-items:start;padding-bottom:30px}
+.rail{padding:12px}
+.rail h2,.mid h2{font-size:15px;margin:2px 4px 10px;font-weight:700;color:var(--brhg-cream)}
+.left{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto}
+/* topics: oval pills with a round picture */
+.shelf{margin-bottom:8px}
+.topic{width:100%;justify-content:flex-start;text-align:left;padding:6px 14px 6px 6px;min-height:54px}
+.topic .lbl{flex:1;font-size:15px;line-height:1.2}
+.topic .lbl small{display:block;font-weight:400;font-size:12.5px;color:var(--brhg-gold);margin-top:1px}
+.topic[aria-expanded=true] .lbl small{color:var(--brhg-gold-ink)}
+.topic i{flex:none;width:9px;height:9px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 4px 4px 0;transition:transform .15s}
+.shelf.open .topic i{transform:rotate(-135deg);margin:4px 4px 0 0}
+.shelf.sel .topic{outline:2px solid var(--brhg-gold);outline-offset:2px}
+.pic{position:absolute;inset:0;overflow:hidden;background:var(--brhg-royal-deep)}
+.pic svg,.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic img{opacity:0;transition:opacity .3s}
+.pic img.ok{opacity:1}
+.sbody{display:none;padding:8px 2px 4px}
+.shelf.open .sbody{display:block}
+.sbody input{min-height:42px;font-size:16px}
+.vl{position:relative;overflow:auto;margin-top:8px;border-radius:18px;background:rgba(1,24,100,.35)}
+.vl button{position:absolute;left:4px;right:4px;height:34px;margin-top:2px;border:1px solid transparent;border-radius:9999px;background:none;text-align:left;padding:0 12px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)}
+.vl button:hover{background:rgba(127,190,240,.16);border-color:var(--line)}
+.sfoot{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute);margin-top:8px;align-items:center;flex-wrap:wrap}
+.sfoot .brhg-pill{min-height:36px;font-size:13.5px;padding:4px 14px}
+.lnk{background:none;border:0;color:var(--brhg-gold);font-weight:700;padding:4px 0;font-size:14px}
+.empty{font-size:14px;color:var(--mute);padding:6px 2px}
+/* middle */
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tabs .brhg-pill{flex:1}
+.opt{font-size:13px;color:var(--mute);margin:-2px 4px 12px}
+.bar{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px;font-size:14px;color:var(--mute)}
+.card{margin-bottom:10px;border-radius:20px}
+.card>button{display:block;width:100%;text-align:left;background:none;border:0;padding:14px 18px;color:var(--ink);border-radius:20px}
+.card .nm{font-weight:700;font-size:16.5px}
+.card .meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mute);margin-top:2px}
+.card .meta .sh{color:var(--brhg-gold)}
+.card .sn{font-size:14.5px;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:var(--brhg-cream-soft)}
+.card.open .sn{display:none}
+.det{display:none;padding:0 18px 16px;font-size:15px}
+.card.open .det{display:block}
+.det p{margin:6px 0}
+.det b{color:var(--brhg-gold);font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.open-now{color:var(--brhg-gold);font-weight:700}
+.more{width:100%;margin-top:6px}
+.sits{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.sit{flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;padding:16px 28px;min-height:96px}
+.sit b{font-size:16.5px}
+.sit span{font-size:13.5px;font-weight:400;color:var(--brhg-ice-2)}
+/* open hours (kept as Dan approved it) */
+.wk{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr);gap:6px 10px;font-size:14px;align-items:center;padding:14px;border-radius:20px}
+.wk .tr{position:relative;height:22px;background:rgba(1,24,100,.5);border-radius:9999px}
+.wk .tr s{position:absolute;top:3px;bottom:3px;background:linear-gradient(var(--brhg-ice-3),var(--brhg-ice-4));border-radius:9999px}
+.wk .tr s.now{background:linear-gradient(#fbe7bf,var(--brhg-gold))}
+.wk .tr u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--brhg-cream)}
+.wk .nmw{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink)!important}
+.axis{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);grid-column:2}
+.days{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.days .brhg-pill{min-height:40px;padding:4px 14px;font-size:14px}
+/* tools */
+.tools{display:grid;gap:10px}
+.tool{width:100%;height:100px;padding:0;text-align:left}
+.tool .pic{z-index:0}
+.tool .brhg-label b{display:block;font-size:16px}
+.tool .brhg-label span{color:var(--brhg-gold);font-size:12.5px;font-weight:400}
+.rnote{font-size:13px;color:var(--mute);margin:10px 4px 2px}
+/* overlay */
+.scrim{position:fixed;inset:0;background:rgba(1,12,48,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.scrim.on{display:flex}
+.dlg{width:min(760px,100%);max-height:min(88vh,900px);display:flex;flex-direction:column;background:var(--brhg-sheen),var(--brhg-glass-deep)}
+.dlg header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.dlg header h3{margin:0;font-size:20px}
+.dlg .bd{padding:16px 18px;overflow:auto}
+.frm{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:12px}
+.frm label{font-size:13px;color:var(--mute);display:grid;gap:4px}
+.frm input,.frm select{min-height:44px;border:var(--brhg-border);border-radius:9999px;padding:0 16px;background:rgba(1,24,100,.6);color:var(--ink);font-size:16px}
+.frm select option,.bd select option{color:#102746;background:#fff}
+.frm textarea{min-height:84px;border:var(--brhg-border);border-radius:18px;padding:10px 16px;background:rgba(1,24,100,.6);color:var(--ink)}
+.bd td select{border:var(--brhg-border);border-radius:9999px;background:rgba(1,24,100,.6);min-height:36px;padding:0 10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+pre.out{white-space:pre-wrap;background:rgba(1,24,100,.55);border:var(--brhg-border);border-radius:18px;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.qcard{border-radius:24px;padding:28px 26px;font-size:22px;line-height:1.3;min-height:150px;display:flex;align-items:center}
+/* builder notes */
+.notes{padding:clamp(24px,4vw,48px) 0}
+.notes .in{padding:22px}
+.notes h2{font-size:26px;line-height:1.1;margin:0 0 6px}
+.ncols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;margin-top:16px}
+.notes h3{font-size:18px;margin:0 0 8px;color:var(--brhg-gold)}
+.notes li{margin-bottom:6px}
+.bad{color:#ffb3bd;font-weight:700}
+/* access options */
+html.a-big body{font-size:18.5px}
+html.a-small body{font-size:14.5px}
+html.a-plain body{filter:grayscale(1) contrast(1.15)}
+html.a-night body.brhg-backdrop{background-color:#011a66;filter:brightness(.82)}
+html.a-calm *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+@media(max-width:1080px){.grid{grid-template-columns:270px minmax(0,1fr)}.right{grid-column:1/-1}.tools{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.left{position:static;max-height:420px}.ncols{grid-template-columns:minmax(0,1fr)}.sbox{grid-template-columns:minmax(0,1fr) auto}.sbox select{grid-column:1/-1}.sbox .brhg-pill{min-height:46px}.wx{margin-left:0;width:100%}.tabs .brhg-pill{flex:1 1 30%;padding:6px 10px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.hb select{background:transparent;border:0;color:inherit;font-weight:650;min-height:40px;padding:0 4px}
+.hb select option{color:#102746;background:#fff}
+</style>
+<style>
+/* ===== Specials only (peer advocates, volunteering, community groups). Everything else comes from hub-glass.css and the template. ===== */
+.lede{margin:2px 0 0;color:var(--brhg-cream);font-size:17px;max-width:60ch;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.doors.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.door{height:118px;width:100%;padding:0;text-align:left}
+.door[aria-selected=true]{outline:3px solid var(--brhg-gold);outline-offset:3px}
+.dpic{position:absolute;inset:0}
+.d1{background:radial-gradient(circle at 80% 32%,var(--brhg-gold) 0 13%,transparent 14%),radial-gradient(circle at 66% 40%,#cfe6fb 0 10%,transparent 11%),linear-gradient(135deg,#007eca,#012aaa)}
+.d2{background:radial-gradient(circle at 76% 36%,#9fd2f6 0 17%,transparent 18%),radial-gradient(circle at 90% 56%,#5fb4ea 0 11%,transparent 12%),linear-gradient(135deg,#0174c7,#0038bb)}
+.d3{background:radial-gradient(circle at 70% 30%,var(--brhg-gold) 0 9%,transparent 10%),radial-gradient(circle at 82% 30%,#fbe7bf 0 9%,transparent 10%),radial-gradient(circle at 94% 30%,var(--brhg-gold) 0 9%,transparent 10%),linear-gradient(135deg,#0038bb,#011a6e)}
+.d4{background:radial-gradient(circle at 80% 35%,#cfe6fb 0 14%,transparent 15%),radial-gradient(circle at 66% 45%,#7fc2ef 0 11%,transparent 12%),linear-gradient(135deg,#012aaa,#00145a)}
+.door .brhg-label b{display:block;font-size:19px;line-height:1.15}
+.door .brhg-label span{color:var(--brhg-gold);font-size:13.5px;font-weight:400}
+.topic .pic,.tool .pic{position:absolute;inset:0;background:linear-gradient(135deg,hsl(var(--h),85%,42%),hsl(var(--h),95%,20%))}
+.topic .pic svg{position:absolute;inset:8px;width:auto;height:auto;stroke:#fff;fill:none;stroke-width:1.8;opacity:.85}
+.tool .pic svg{position:absolute;inset:10px 12px auto auto;width:46px;height:46px;stroke:#fff;fill:none;stroke-width:1.6;opacity:.35}
+.pic img{opacity:0;transition:opacity .3s}.pic img.ok{opacity:1}
+.topic .lbl small.z{color:var(--brhg-ice-2)}
+.grp{font-size:13px;color:var(--brhg-gold);margin:16px 4px 8px;font-weight:700}
+.mid .vh{font-size:21px;margin:6px 0 4px;color:var(--brhg-cream)}
+.vsub{margin:0 0 12px;color:var(--mute);font-size:15px}
+.strip{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin-bottom:14px}
+.strip .brhg-pill{justify-content:flex-start;text-align:left;min-height:60px;padding:8px 20px}
+.tag2{display:inline-block;font-size:12px;border-radius:9999px;padding:1px 9px;background:var(--pan2);color:var(--ink);margin-left:4px;font-weight:400}
+.tag2.ex{background:var(--brhg-gold);color:#102746}
+.req{border:1px solid var(--line);border-radius:22px;background:var(--pan);padding:12px 16px;margin-bottom:8px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start}
+.req .need{background:var(--brhg-glass-deep,#011a6e);border:1px solid var(--line);color:var(--brhg-cream);border-radius:18px;text-align:center;padding:8px 4px;font-size:12px;line-height:1.1}
+.req .need b{display:block;font-size:24px;color:#fff}
+.req h4{margin:0;font-size:16px}.req p{margin:4px 0 0;font-size:14.5px}.req .meta{font-size:13px;color:var(--mute);margin-top:2px}
+.ask{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+.ask .frm{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.ask .frm .w{grid-column:1/-1}
+.frm textarea{min-height:90px;border:var(--brhg-border);border-radius:22px;padding:10px 16px;background:rgba(1,24,100,.6);color:var(--ink);font-size:16px}
+.frm input[type=checkbox]{min-height:auto;width:20px;height:20px;accent-color:var(--brhg-gold)}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.seg .brhg-pill{flex:1 1 220px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0}
+.steps li{counter-increment:s;position:relative;padding-left:34px;margin-bottom:8px;font-size:14.5px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--brhg-gold);color:#102746;font-size:13px;font-weight:700;display:grid;place-items:center}
+.warn{background:var(--pan);border:1px solid var(--line);border-radius:20px;padding:10px 16px;font-size:14px;margin:10px 0}
+.ok{color:var(--brhg-gold);font-weight:700}
+.mq{font-size:18px;font-weight:700;margin:0 0 10px}
+.mopts{display:grid;gap:8px}.mopts .brhg-pill{justify-content:flex-start}
+.scan{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;border:2px dashed var(--brhg-gold);border-radius:28px;padding:12px 18px;margin-bottom:14px;background:var(--pan)}
+.scan svg{width:44px;height:44px;stroke:var(--brhg-gold);fill:none;stroke-width:1.6}
+.scan b{display:block;font-size:17px}.scan span.t{font-size:14px;color:var(--mute)}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.app{border:var(--brhg-border);border-radius:22px;background:var(--pan);padding:10px 16px}
+.app summary{cursor:pointer;list-style:none;min-height:44px}
+.app summary b{display:block;font-size:16px}.app summary span{font-size:13px;color:var(--mute)}
+.app ol{padding-left:18px;font-size:14px;margin:8px 0}
+body.lead .mid{border-radius:28px;padding:18px;background:var(--brhg-sheen,none),rgba(1,20,90,.55);border:1px solid rgba(241,214,162,.55);box-shadow:0 0 0 1px rgba(241,214,162,.25),0 18px 44px rgba(1,10,60,.55)}
+.joinl{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.joinl .brhg-pill{flex-direction:column;align-items:flex-start;text-decoration:none;min-height:64px;padding:8px 20px}
+.joinl .brhg-pill span{font-size:13px;color:var(--brhg-ice-2);font-weight:400}
+@media(max-width:900px){.ask{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.doors,.doors.two{grid-template-columns:minmax(0,1fr);gap:8px}.door{height:74px}.door .brhg-label b{font-size:17px}.scan{grid-template-columns:44px minmax(0,1fr)}.scan .brhg-pill{grid-column:1/-1}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/hub-glass.css">
+<link rel="stylesheet" href="../../assets/hub-pop.css">
+<link rel="stylesheet" href="../../assets/shell.css">
+
+<style>#strip{display:none!important}</style>
+<link rel="canonical" href="https://jefferson.resourcehubs.org/specials/peer-advocates/">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><style id="r24-ux">.fl-combo{display:inline-block;max-width:100%}.fl-combo>summary{list-style:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:8px}.fl-combo>summary::-webkit-details-marker{display:none}.fl-combo>summary::after{content:"\25BE";font-size:.9em}.fl-combo[open]>summary::after{content:"\25B4"}.fl-combo .fl-sum{font-weight:400;opacity:.9}.fl-combo .fl-in{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}body.r24-one-bar form.sh-search{display:none!important}</style><link rel="stylesheet" href="/assets/canvas-r61.css?v=20261217u" data-r61></head>
+<body class="brhg-backdrop">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="../../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Jefferson Resources Hub</b><small>Local help, all in one place · Jefferson County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="../../my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <a class="brhg-pill sh-support" href="/support.html">❤ Support the Hub</a>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="../../tools/index.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+
+<header class="top">
+ <div class="river" aria-hidden="true"><svg viewBox="0 0 1600 420" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fa6c9"/><stop offset="1" stop-color="#d9c7a3"/></linearGradient><linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fb9cf"/><stop offset="1" stop-color="#3f6584"/></linearGradient></defs><rect width="1600" height="420" fill="url(#sky)"/><path d="M0 200 C200 150 360 175 520 160 S880 120 1040 150 1380 130 1600 165 V260 H0Z" fill="#6f8aa0" opacity=".7"/><path d="M0 230 C180 200 330 225 520 205 S900 185 1100 215 1420 190 1600 210 V300 H0Z" fill="#3f5f4d"/><path d="M0 290 C300 270 520 300 800 285 S1300 265 1600 290 V420 H0Z" fill="url(#wat)"/><path d="M120 330 h220 M520 350 h300 M980 320 h260 M1300 360 h200" stroke="#e8eef3" stroke-width="3" opacity=".5" stroke-linecap="round"/><path d="M0 250 C140 240 260 262 380 300 L0 420Z" fill="#2c4636"/><path d="M1600 245 C1460 250 1330 275 1240 310 L1600 420Z" fill="#2c4636"/></svg></div>
+ <div class="wrap rin">
+  <div class="brand"><div><a href="/index.html"><b>Jefferson Resources Hub</b></a><span class="tag">Local help, all in one place · Jefferson County, NY</span></div><div class="tr-top"><a class="sup brhg-pill" href="/support.html">Support the Hub</a><button class="qx brhg-pill brhg-pill--crimson" id="qx" type="button">Quick Exit</button></div></div>
+  <div class="head"><h1>Peer Advocates, Care Managers &amp; Navigators</h1><p><a class="brhg-pill brhg-pill--gold" href="/apps/paper-scan/?advocate=1">Scan a What would help you? sheet with an advocate</a></p></div>
+  <p class="lede">A person whose job is to walk with you through forms, programs and next steps.</p>
+  <form class="sbox" id="sform" role="search" autocomplete="off">
+   <input class="brhg-input" id="q" type="search" placeholder="Search: try Medicaid, family, veterans, older adult…" aria-label="Search this section">
+   <button type="button" class="hb brhg-pill" id="mic" aria-label="Speak your search"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Speak</span></button>
+   <select class="brhg-pill" id="scope" aria-label="Search scope"><option value="cat">This section</option><option value="hub">Whole hub</option></select>
+  </form>
+  <div class="hrow">
+   <button type="button" class="hb brhg-pill" id="accBtn" aria-expanded="false" aria-controls="accP"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M5 8.5l7 1.5 7-1.5M12 10v5l-3 6M12 15l3 6"/></svg><span>Access</span></button>
+   <label class="hb brhg-pill"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="lang" aria-label="Choose your language"><option value="en">English</option><option>Español</option><option>Français</option><option>Deutsch</option><option>Italiano</option><option>Português</option><option>Polski</option><option>Українська</option><option>Русский</option><option>العربية</option><option>Kreyòl Ayisyen</option><option>中文 (简体)</option><option>한국어</option><option>日本語</option></select></label>
+   <button type="button" class="hb brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsP"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Hub tools</span></button>
+   <span class="wx" id="wx">Watertown 44°, cloudy</span>
+  </div>
+  <div class="hpanel brhg-glass" id="accP" hidden>
+   <label><input type="checkbox" data-a="big"> Bigger text</label><label><input type="checkbox" data-a="small"> Smaller text</label><label><input type="checkbox" data-a="plain"> Plainer colors (black &amp; white)</label><label><input type="checkbox" data-a="night"> Night view</label><label><input type="checkbox" data-a="calm"> Calm motion</label>
+   <p>¿Español? Llame al 211, ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a></p>
+  </div>
+  <div class="hpanel tp brhg-glass" id="toolsP" hidden>
+   <div><h4>My workspace</h4><a href="/tools/my-list.html">My List</a><a href="/apps/tools/personal-calendar.html">My Calendar</a><a href="/apps/my-list/my-day-my-path.html">My Day</a><a href="/apps/my-list/letter-helper.html">Help Me Write</a></div>
+   <div><h4>Get there</h4><a href="/bus-planner.html">Find a Bus</a><a href="/whats-open-now.html">Find Open Now</a><a href="/guide/schedule-finder.html">Schedule Finder</a><a href="/weather.html">Weather</a></div>
+   <div><h4>Find help</h4><a href="../../situations/index.html">101 Situations</a><a href="/tools/guides-index.html">Step-by-Step Guides</a><a href="/guide/community-navigator.html">Navigator</a><a href="/tools/ayuda.html" lang="es">Ayuda en español</a></div>
+   <div><h4>Community</h4><a href="../../specials/county-today/index.html#calendar">Upcoming Events</a><a href="../../specials/volunteering/index.html">Volunteering</a><a href="/residents/groups.html">Groups</a><a href="/tools/contact.html">Contact &amp; Corrections</a></div>
+  </div>
+  
+ </div>
+</header>
+<p class="hnote wrap" id="hnote" hidden></p>
+
+<div class="wrap">
+ <div class="grid">
+  <aside class="rail left brhg-glass" aria-label="Browse by topic">
+   <h2 id="railH">Browse by topic</h2>
+   <div id="topics"></div>
+  </aside>
+  <main class="mid" id="view" aria-live="polite"></main>
+  <aside class="rail right brhg-glass" aria-label="Tools for this section">
+   <h2>Tools for helpers</h2>
+   <div class="tools" id="tools"></div>
+   <p class="rnote">Each tool opens over the page, so you keep your place.</p>
+  </aside>
+ </div>
+</div>
+
+<div class="scrim" id="scrim"><div class="dlg brhg-glass" role="dialog" aria-modal="true" aria-labelledby="dlgt"><header><h3 id="dlgt"></h3><button class="brhg-pill brhg-pill--icon" id="dlgx" aria-label="Close">×</button></header><div class="bd" id="dlgb"></div></div></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SITE='/';
+const G={person:'<circle cx="12" cy="7" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/>',two:'<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 20c1-4 3-6 6-6s5 2 6 6M10 20c1-4 3-6 6-6s5 2 6 6"/>',heart:'<path d="M12 20s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/>',house:'<path d="M3 11l9-7 9 7v9H3z"/><path d="M10 20v-5h4v5"/>',doc:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',hand:'<path d="M7 12V5a1.5 1.5 0 0 1 3 0v6M10 11V3.5a1.5 1.5 0 0 1 3 0V11M13 11V5a1.5 1.5 0 0 1 3 0v8c0 4-2 7-6 7-3 0-5-2-6-5l-1-3a1.5 1.5 0 0 1 3-1z"/>',ask:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/>',star:'<path d="M12 3l2.6 5.6 6 .6-4.5 4 1.3 6-5.4-3.2L6.6 19l1.3-6-4.5-4 6-.6z"/>',bell:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/>',bus:'<rect x="4" y="3" width="16" height="14" rx="2"/><path d="M4 11h16M7 20v-3M17 20v-3"/>',phone:'<path d="M5 3h4l2 5-3 2a11 11 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',shield:'<path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/>',box:'<path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/>',chat:'<path d="M4 5h16v11H9l-5 4z"/>',cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',list:'<path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>',bank:'<path d="M3 10l9-6 9 6M5 10v8M10 10v8M14 10v8M19 10v8M3 21h18"/>',flag:'<path d="M5 21V4M5 4h12l-2 4 2 4H5"/>'};
+const svg=g=>`<svg viewBox="0 0 24 24" aria-hidden="true">${G[g]||G.box}</svg>`;
+const hue=k=>{let h=7;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;return [214,206,220,200,225,210][h%6]};
+function tiles(list,sel,img,unit){return list.map(t=>{const n=t.n??t.it.length,im=img?`<img src="${img+t.s}.jpg" alt="" loading="lazy" onload="this.classList.add('ok')">`:'';
+ return `<div class="shelf${sel===t.s?' sel':''}"><button class="topic brhg-pill" data-t="${t.s}" aria-pressed="${sel===t.s}" style="--h:${hue(t.s)}"><span class="brhg-thumb"><span class="pic">${svg(t.g)}${im}</span></span><span class="lbl">${esc(t.l)}<small${n?'':' class="z"'}>${n?n.toLocaleString()+' '+(n===1?unit[0]:unit[1]):'Coming soon'}</small></span></button></div>`}).join('')}
+function card(r,tl){const[n,town,ph,d]=r;return `<div class="card brhg-panel"><button><div class="nm">${esc(n)}</div><div class="meta">${town?`<span>${esc(town)}</span>`:''}${ph?`<span>${esc(ph)}</span>`:''}${tl?`<span class="sh">${esc(tl)}</span>`:''}</div>${d?`<div class="sn">${esc(d)}</div>`:''}</button></div>`}
+const match=(r,q)=>!q||r.join(' ').toLowerCase().includes(q.toLowerCase());
+let lastF;const open=(t,h)=>{lastF=document.activeElement;$('#dlgt').textContent=t;$('#dlgb').innerHTML=h;$('#scrim').classList.add('on');$('#dlgx').focus()};
+const close=()=>{$('#scrim').classList.remove('on');lastF&&lastF.focus()};
+$('#dlgx').onclick=close;$('#scrim').onclick=e=>{if(e.target.id==='scrim')close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+function toolTiles(T,h){$('#tools').innerHTML=T.map(t=>`<button class="tool brhg-tile" data-tool="${t.id}" style="--h:${hue(t.id)}"><span class="pic">${svg(t.g)}</span><span class="brhg-shade"></span><span class="brhg-label"><b>${esc(t.t)}</b><span>${esc(t.d)}</span></span></button>`).join('');
+ document.querySelectorAll('#tools .tool').forEach(b=>b.onclick=()=>h[b.dataset.tool]())}
+const linkTool=(t,txt,href,label)=>()=>open(t,`<p>${txt}</p><p><a class="brhg-pill brhg-pill--gold" href="${SITE+href}">${label}</a></p>`);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function logTool(title,key,cols,note){let L=store.get(key,[]);
+ const draw=()=>{$('#ll').innerHTML=L.map((r,i)=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}<td><button class="lnk" data-i="${i}">Remove</button></td></tr>`).join('')||`<tr><td colspan="${cols.length+1}" class="empty">Nothing yet.</td></tr>`;
+  $('#ll').querySelectorAll('button').forEach(b=>b.onclick=()=>{L.splice(b.dataset.i,1);store.set(key,L);draw()})};
+ open(title,`<form class="frm" id="lf">${cols.map((c,i)=>`<label>${esc(c[0])}<input id="lc${i}" ${i?'':'required'} placeholder="${esc(c[1])}"></label>`).join('')}<label>&nbsp;<button class="brhg-pill brhg-pill--gold">Add</button></label></form><div class="scroll"><table><thead><tr>${cols.map(c=>`<th>${esc(c[0])}</th>`).join('')}<th></th></tr></thead><tbody id="ll"></tbody></table></div><p id="lx"></p>`);
+ $('#lf').onsubmit=e=>{e.preventDefault();L.push(cols.map((c,i)=>$('#lc'+i).value));store.set(key,L);$('#lc0').value='';draw();if(key==='brh-hours')$('#lx').innerHTML=`<b>Total: ${L.reduce((a,r)=>a+(+r[2]||0),0)} hours</b>`};draw()}
+$('#sform').onsubmit=e=>e.preventDefault();
+$('#qx').onclick=()=>{location.href='https://www.google.com/search?q=weather'};
+const note=m=>{const n=$('#hnote');n.textContent=m;n.hidden=!m};
+const tog=(btn,pan)=>{const o=$(btn).getAttribute('aria-expanded')!=='true';['#accBtn','#toolsBtn'].forEach(b=>$(b).setAttribute('aria-expanded','false'));$('#accP').hidden=$('#toolsP').hidden=true;$(btn).setAttribute('aria-expanded',o);$(pan).hidden=!o};
+$('#accBtn').onclick=()=>tog('#accBtn','#accP');$('#toolsBtn').onclick=()=>tog('#toolsBtn','#toolsP');
+const acc=store.get('brh-acc',{});
+document.querySelectorAll('#accP input').forEach(c=>{c.checked=!!acc[c.dataset.a];document.documentElement.classList.toggle('a-'+c.dataset.a,c.checked);c.onchange=()=>{if(c.checked&&(c.dataset.a==='big'||c.dataset.a==='small')){const o=c.dataset.a==='big'?'small':'big';const oc=document.querySelector(`#accP [data-a=${o}]`);oc.checked=false;acc[o]=false;document.documentElement.classList.remove('a-'+o)}acc[c.dataset.a]=c.checked;store.set('brh-acc',acc);document.documentElement.classList.toggle('a-'+c.dataset.a,c.checked);if(c.dataset.a==='night')document.documentElement.dataset.theme=c.checked?'dark':''}});
+if(acc.night)document.documentElement.dataset.theme='dark';
+$('#lang').onchange=e=>note(e.target.value==='en'?'':`On the live site this switches the whole page to ${e.target.value} using the hub's existing translator. The preview stays in English.`);
+$('#mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){note('Voice search needs Chrome, Edge or Safari. You can type instead.');return}try{const r=new SR();r.lang='en-US';$('#mic').classList.add('rec');r.onresult=e=>{$('#q').value=e.results[0][0].transcript;$('#q').dispatchEvent(new Event('input'))};r.onerror=()=>note('Voice search works on the live site. This preview is not allowed to use the microphone.');r.onend=()=>$('#mic').classList.remove('rec');r.start()}catch(err){$('#mic').classList.remove('rec');note('Voice search isn’t available in this browser. You can type instead.')}};
+function doors(cur){document.querySelectorAll('.door').forEach(d=>d.setAttribute('aria-selected',d.dataset.v===cur))}
+function reqForm(o){/* o: {fields:[[id,label,type,ph,wide,opts]], preview:fn(vals), steps:[], done:''} */
+ return `<div class="ask"><form class="frm" id="rf">${o.fields.map(f=>{const[id,l,ty,ph,w,opts]=f;const cls=w?' class="w"':'';
+  if(ty==='select')return `<label${cls}>${esc(l)}<select id="f-${id}">${opts.map(x=>`<option>${esc(x)}</option>`).join('')}</select></label>`;
+  if(ty==='area')return `<label${cls}>${esc(l)}<textarea id="f-${id}" placeholder="${esc(ph)}"></textarea></label>`;
+  if(ty==='check')return `<label${cls}><span><input type="checkbox" id="f-${id}" required> ${esc(l)}</span></label>`;
+  return `<label${cls}>${esc(l)}<input id="f-${id}" type="${ty||'text'}" placeholder="${esc(ph||'')}" ${ty==='number'?'min="1" value="'+ph+'"':''}></label>`}).join('')}<button class="brhg-pill brhg-pill--gold">${esc(o.btn)}</button></form>
+ <div><h3 class="grp" style="margin-top:0">How it will look</h3><div id="pv"></div><ol class="steps">${o.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><p id="sent"></p></div></div>`}
+function bindForm(o){const f=$('#rf');if(!f)return;const vals=()=>{const v={};o.fields.forEach(x=>{const el=$('#f-'+x[0]);v[x[0]]=el?(el.type==='number'||el.tagName==='SELECT'?el.value:el.value):''});return v};
+ const pv=()=>$('#pv').innerHTML=o.preview(vals());f.oninput=pv;f.onchange=pv;pv();
+ f.onsubmit=e=>{e.preventDefault();const v=vals();const body=o.fields.map(x=>x[1]+': '+(v[x[0]]||'-')).join('\n')+'\n\n(Sent from '+document.title+'. A person at the Hub reads this and checks it before anything goes public.)';HubSend.go('mailto:jefferson@resourcehubs.org?subject='+encodeURIComponent((o.btn||'Hub form')+': '+document.title.split(' · ')[0])+'&body='+encodeURIComponent(body));$('#sent').innerHTML=`<span class="ok">Your email app should open with this filled in. Press send there.</span> A person at the Hub reads it and checks it before anything goes public.`}}
+
+const IMG=SITE+'images/tiles-sub/peer-advocates-care-managers-and-navigators--';
+const PEOPLE=[
+ {s:'peer-advocates',l:'Peer advocates',g:'two',it:[]},
+ {s:'care-managers',l:'Care managers',g:'heart',it:[['Advocacy and Case Management Services','','(585) 442-6420','Advocacy and Case Management Services: disease/disability information service for children and youth, families, people with disabilities'],['Case/Care Management','','866-406-8449','Case/Care Management: at risk for homelessness service for veterans, families, people experiencing homelessness'],['Health Homes Care Management - ACR Health','Syracuse','(315) 475-2430','Provides a support program for people living with chronic health conditions.'],['Nursing Home Transition & Diversion','Syracuse','315-472-3171 (Main)','Program types: Transitional Case/Care Management'],['Traumatic Brain Injury Program','Syracuse','315-671-2980 (Main)','Program types: Advocacy, Long Term Case/Care Management'],['Central New York Health Home Network - CNYHHN — Care Management','Utica','315-624-9670 (Main)','Program types: Case/Care Management'],['Adult Case Management','Watertown','315-782-1777','Adult Case Management: case/care management service'],['CNYVOC CASE MANAGEMENT','Watertown','(315) 681-6294','CNYVOC CASE MANAGEMENT: information and referral service for veterans, families'],['Care Coordination','Watertown','315-788-7430','Care Coordination: case/care management service for children and youth'],['Case Management','Watertown','(315)782-0415 (Main)','Program types: Medical Social Work, Case/Care Management'],['Health Home - Care Coordination','Watertown','315-782-8064','Health Home - Care Coordination: children and youth with emotional disturbance service for families'],['RYAN WHITE CASE MANAGEMENT','Watertown','(315) 475-2430','RYAN WHITE CASE MANAGEMENT: non-emergency medical transportation service'],['Single Point of Access for Adults (A-SPOA)','Watertown','315-777-9716','Single Point of Access for Adults (A-SPOA): central intake/assessment for mental health services service'],['Single Point of Access for Children (C-SPOA)','Watertown','315-777-9706','Single Point of Access for Children (C-SPOA): central intake/assessment for mental health services service for children and youth, families']]},
+ {s:'community-health-workers',l:'Community health workers',g:'person',it:[]},
+ {s:'benefits-navigators',l:'Benefits navigators',g:'doc',it:[]},
+ {s:'housing-navigators',l:'Housing navigators',g:'house',it:[]},
+ {s:'recovery-coaches',l:'Recovery coaches',g:'star',it:[]},
+ {s:'disability-advocates',l:'Disability advocates',g:'shield',it:[]},
+ {s:'family-resource-navigators',l:'Family resource navigators',g:'heart',it:[]},
+ {s:'general-information-and-referral',l:'Not sure where to start',g:'ask',it:[['Information and Referral','','800-242-4277','Information and Referral: stroke service'],['Information and Referral','','315-281-9847','Information and Referral: individuals/families affected by perinatal loss service for families, pregnant people, parents'],['LGBTQ2+ Helplines','','866-488-7386','Lgbtq2+ helplines service for children and youth'],['NOVEL CORONAVIRUS HELPLINE','','(888) 364-3065','NOVEL CORONAVIRUS HELPLINE: covid-19 control service'],['211 CNY','East Syracuse','844-245-1922 (Main)','Community assistance services — Services: 211 Systems, Comprehensive Information and Referral'],['INFORMATION & REFERRAL (I&R)','Fort Drum','315-772-6799','Information & Referral is your source for an array of on- and off-post information designed to assist Soldiers, families, civilians, and ret'],['Henderson School','Syracuse','(315)-424-1821 (Main)','Program types: Senior Housing Information and Referral, Elderly/Disabled Home Rental Listings, Low Income/Subsidized Private Rental Housing'],['Henry Keep','Syracuse','(315)-424-1821 (Main)','Program types: Elderly/Disabled Home Rental Listings, Senior Housing Information and Referral, Low Income/Subsidized Private Rental Housing'],['Information and Referral — Outreach Services','Watertown','315-785-3023','Information and Referral: motor vehicle inspection programs service'],['Information and Referral — The WorkPlace','Watertown','315-786-3651','Information and referral service for veterans, children and youth, people with disabilities'],['NY Connects - Jefferson County','Watertown','(315) 785-3191','Long-term care referrals - NY Connects: statewide system for information on long-term services and supports for people with disabilities, ol'],['AMERICAN ASSOCIATION OF SUICIDOLOGY','','','AMERICAN ASSOCIATION OF SUICIDOLOGY: specialized information and referral service']]}
+];
+const SIT=[['I need help with Medicaid or benefits','benefits-navigators'],['I\'m raising kids and stuck','family-resource-navigators'],['I\'m caring for an older adult','care-managers'],['I\'m coming home from jail or prison','','release'],['I\'m a veteran','','veteran'],['I don\'t know where to start','general-information-and-referral']];
+let st={topic:'',q:''};
+function render(){const tot=PEOPLE.reduce((a,t)=>a+t.it.length,0);
+ 
+ $('#railH').textContent='People who help';$('#topics').innerHTML=tiles(PEOPLE,st.topic,IMG,['listing','listings']);
+ document.querySelectorAll('#topics .tile').forEach(b=>b.onclick=()=>{st.topic=st.topic===b.dataset.t?'':b.dataset.t;render()});
+ const L=PEOPLE.filter(t=>!st.topic||t.s===st.topic),out=[];L.forEach(t=>t.it.forEach(r=>{if(match(r,st.q))out.push(card(r,t.l))}));
+ const tl=st.topic?L[0].l:'';
+ $('#view').innerHTML=`<h2 class="vh">Find someone to walk with you</h2><p class="vsub">These people's job is helping you get through forms, programs and next steps. Tap what fits.</p><div class="scan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l2-3h4l2 3"/></svg><div><b>Got a letter or paper you don\'t understand? <span class="tag2 ex">Coming soon</span></b><span class="t">Take a picture of it. The Hub shows who can help and adds the next steps to My List.</span></div><button class="brhg-pill brhg-pill--gold" id="scanB">Take a picture</button></div><div class="strip">${SIT.map((s,i)=>`<button class="brhg-pill" data-i="${i}"><b>${esc(s[0])}</b></button>`).join('')}</div>
+ <div class="bar"><span>Showing ${out.length}${tl?' in '+esc(tl):''}${st.q?` for “${esc(st.q)}”`:''}</span>${st.topic||st.q?'<button class="lnk" id="clr">See all</button>':''}</div>${out.join('')||(st.topic&&!L[0].it.length?'<p class="empty">This topic is still being filled. Try “Not sure where to start”, or call 211.</p>':'<p class="empty">Nothing matches. Try fewer words.</p>')}`;
+ $('#scanB').onclick=scanTool;document.querySelectorAll('.strip button').forEach(b=>b.onclick=()=>{const s=SIT[b.dataset.i];st.topic=s[1];st.q=s[2]||'';$('#q').value=st.q;render()});
+ const c=$('#clr');if(c)c.onclick=()=>{st.topic='';st.q='';$('#q').value='';render()}}
+$('#q').oninput=e=>{st.q=e.target.value.trim();render()};
+const MQ=[['Who needs help?',[['Me','a'],['My child or family','f'],['An older adult','o'],['A veteran','v']]],['What is the hardest part right now?',[['Forms and benefits','benefits-navigators'],['Too many appointments and programs','care-managers'],['I don\'t know what exists','general-information-and-referral']]]];
+function matcher(step,ans){const b=$('#dlgb');if(step<MQ.length){const[q,o]=MQ[step];b.innerHTML=`<p class="mq">${esc(q)}</p><div class="mopts">${o.map(x=>`<button class="brhg-pill" data-a="${x[1]}">${esc(x[0])}</button>`).join('')}</div>`;b.querySelectorAll('.mopts button').forEach(x=>x.onclick=()=>matcher(step+1,[...ans,x.dataset.a]));return}
+ let t=ans[1];if(ans[0]==='f')t='family-resource-navigators';if(ans[0]==='o'&&t!=='benefits-navigators')t='care-managers';const T=PEOPLE.find(p=>p.s===t);
+ b.innerHTML=`<p class="mq">Start with: ${esc(T.l)}</p>${T.it.slice(0,3).map(r=>card(r,T.l)).join('')}<div style="display:flex;gap:8px;margin-top:10px"><button class="brhg-pill brhg-pill--gold" id="mgo">Show all ${T.it.length}</button><button class="brhg-pill" id="mre">Start over</button></div>`;
+ $('#mgo').onclick=()=>{st.topic=t;st.q='';close();render()};$('#mre').onclick=()=>matcher(0,[])}
+function scanTool(){open('Take a picture of a paper',`<p class="warn"><b>Placeholder.</b> Dan is designing this. It isn't built yet, and nothing you pick here leaves your device.</p><ol class="steps"><li>Take a picture of a letter, notice or form, or pick one you already have.</li><li>The app reads it and matches it to a Real-Life Situation, like “Medicaid renewal” or “eviction notice.”</li><li>It shows the peer advocates and navigators who handle that situation.</li><li>The steps go into My List so you don't lose them.</li></ol><label class="brhg-pill" style="cursor:pointer">Choose a picture<input type="file" accept="image/*" id="scanF" hidden></label> <span class="samp" id="scanM"></span>`);$('#scanF').onchange=e=>{const f=e.target.files[0];$('#scanM').textContent=f?'Got “'+f.name+'”. In the finished version, your options would show here.':''}}
+toolTiles([
+ {id:'scan',t:'Take a picture of a paper',d:'Coming soon: see your options',g:'doc'},
+ {id:'kit',t:'Peer Advocate Toolkit',d:'Guidance, shared plan, fallbacks',g:'doc'},
+ {id:'match',t:'60-second matcher',d:'Three taps to the right helper',g:'clock'},
+ {id:'call',t:'Call prep',d:'What to say when you call',g:'phone'},
+ {id:'bring',t:'What to bring',d:'A checklist for your first meeting',g:'list'},
+ {id:'alerts',t:'Rapid alerts for helpers',d:'Urgent updates by text or email',g:'bell'},
+ {id:'bus',t:'Plan a trip there',d:'Bus routes to any listing',g:'bus'}],{
+ scan:scanTool,
+ kit:()=>open('Peer Advocate Toolkit',`<p>On the live site this opens the existing toolkit page inside this box.</p><p>Dan's Dec 4 plan adds three guidance boxes: <b>guidance</b> as the opener, a <b>checklist</b> as the plan you share with the person you're helping, and a <b>fallback menu</b> for when the first door closes.</p><p><a class="brhg-pill brhg-pill--gold" href="${SITE}guide/peer-advocacy-workspace.html">Open the toolkit</a></p>`),
+ match:()=>{open('60-second matcher','');matcher(0,[])},
+ call:()=>open('Call prep',`<pre class="out">Hi, my name is ____. I'm calling because I need help with ____.\nI was told you might have someone who can walk me through it.\nDo I need an appointment, or can I come in?\nWhat should I bring?\nIs there a cost, and do I need Medicaid or insurance?</pre>`),
+ bring:()=>open('What to bring',`<ul><li>A photo ID, if you have one</li><li>Your Medicaid, insurance or benefits card</li><li>Any letters you got about the problem, even the confusing ones</li><li>A list of your medicines and doctors</li><li>Proof of income and address, if it's about benefits or housing</li><li>Names and numbers of anyone already helping you</li></ul>`),
+ alerts:()=>open('Rapid alerts for helpers',`<p class="warn"><b>Sketch only.</b> Nothing is set up and nothing is collected.</p><p>Dan's Dec 4 idea: a list for <b>peer advocates and care managers</b> that gets urgent changes fast, like a warming center opening or a program closing. Dan gets a text for anything alert-worthy. It needs the Hub's own phone/text number and a sign-up service.</p>`),
+ bus:linkTool('Plan a trip there','On the live site this opens the Bus Planner inside this box.','bus-planner.html','Open Bus Planner')});
+render();
+
+}
+</script>
+<link rel="stylesheet" href="../../assets/extras.css">
+<section class="nx brhg-panel" id="care-paths" aria-labelledby="cp-h">
+ <h2 id="cp-h">Care paths: when you need someone to walk with you</h2>
+ <p>Four paths where a person who knows the system makes the biggest difference. Each one starts with the place to call and a backup.</p>
+ <div class="brhg-glass lt-callout" style="padding:14px 18px;border-radius:22px;margin:0 0 12px"><b>Got a letter you can't make sense of?</b><span> Take a picture. Your phone reads it and explains it in plain words, with the dates that matter and who can help. Helpers can use it side by side with someone, too. Nothing is uploaded.</span>
+   <div class="row"><a class="brhg-pill brhg-pill--gold" href="../../tools/read-my-letter/index.html">Read my letter</a><a class="brhg-pill" href="../../tools/read-my-letter/index.html?ask=1">No picture? Answer 2 questions</a></div></div>
+ <div class="nx-grid">
+  <div class="brhg-glass"><b>Leaving a dangerous home</b><span>Confidential advocates, safe shelter, orders of protection.</span>
+   <div class="row"><a class="brhg-pill" href="/door/help-right-now--domestic-violence-sexual-assault-and-victim-support.html">Advocates and support</a><a class="brhg-pill" href="../../situations/index.html?area=Safety%2C%20Crisis%20%26%20Survivor%20Support#find">Situations like this</a></div></div>
+  <div class="brhg-glass"><b>Facing eviction</b><span>Eviction defense, rent arrears help and your rights in court.</span>
+   <div class="row"><a class="brhg-pill" href="../../topics/housing.html">Housing help</a><a class="brhg-pill" href="../../topics/legal-help-and-rights.html">Legal help</a><a class="brhg-pill" href="../../situations/index.html?q=evict#find">Situations like this</a></div></div>
+  <div class="brhg-glass"><b>Living with a disability</b><span>Care coordination, benefits, equipment and getting around.</span>
+   <div class="row"><a class="brhg-pill" href="../../topics/disability-and-accessibility.html">Disability help</a><a class="brhg-pill" href="../../situations/index.html?door=disabilities#find">Situations like this</a></div></div>
+  <div class="brhg-glass"><b>Veterans and military families</b><span>VA navigation, benefits claims, housing and peer support.</span>
+   <div class="row"><a class="brhg-pill" href="../../topics/veterans.html">Veterans help</a><a class="brhg-pill" href="../../situations/index.html?door=veterans#find">Situations like this</a></div></div>
+ </div>
+ <p class="nx-note">For helpers: pick a person's life area and door on <a href="../../situations/index.html#find">Find My Situation</a> to pull up matching situations in seconds.</p>
+ <!-- BUILD NOTE: the care-management section was never built (Sally Bucket 2 C-7; floor of four paths: DV, eviction defense,
+      disability, veterans; college second). Runt's Dec 3 peer-advocate & care-manager sweeps (Jefferson/Tioga/Jefferson/regional)
+      and the money-managers sweep are unfiled drafts ("Drafts wait for Dan's filing go"), so none of their bodies are shown.
+      The 60-second matcher stays paper-only; the situations page's door + life-area filter is the closest working piece. -->
+</section>
+
+<!-- BRH SHELL BOTTOM -->
+<footer class="sh-foot" id="sh-foot">
+ <div class="sh-foot-in">
+  <p class="sh-contact">Can't find something? Email <a href="mailto:jefferson@resourcehubs.org">jefferson@resourcehubs.org</a>. A real person reads it.</p>
+  <p>Jefferson Resources Hub, Jefferson County, NY. Check with providers for current hours and availability.</p>
+  <nav aria-label="Hub links"><a href="/privacy.html">Privacy</a><a href="/tools/contact.html">Contact &amp; corrections</a><a href="/share-hub.html">Share the Hub</a><a href="/offline-readiness.html">Check offline availability</a><a href="/support.html">Support the Hub</a><a href="../../tools/index.html">All tools</a><a href="../../terms.html">Copyright &amp; terms</a><a href="../../index.html#crisis-help">Immediate help</a></nav>
+  
+ </div>
+</footer>
+<button type="button" class="brhg-pill sh-top" id="sh-top" aria-label="Back to top">↑ Top</button>
+<button type="button" class="brhg-pill brhg-pill--crimson sh-qx-float" data-quick-exit aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+<script src="/mylist-store.js"></script>
+<script src="/urgent66.js" defer></script>
+<script src="/page-translate.js" defer></script>
+<script src="/assets/reader-helper.js" defer></script>
+<script src="/assets/local-qr.js" defer></script>
+<script src="/assets/voice-dictate.js" defer></script>
+<script src="/assets/my-list-drawer.js" defer></script>
+<script src="../../assets/shell.js" defer></script>
+<!-- /BRH SHELL BOTTOM -->
+
+<script src="/ask-in-search.js" defer></script><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
+<script id="r24-ux-js">(function(){function q(i){return document.getElementById(i)}function sum(){var s=document.querySelector(".fl-combo .fl-sum");if(!s)return;var p=[];["town","day","tod"].forEach(function(i){var e=q(i);if(e&&e.value)p.push(e.options[e.selectedIndex].text)});var ph=q("phone");if(ph&&ph.checked)p.push("Has a phone");var so=q("sort");if(so&&so.value&&so.value!=="rel")p.push(so.options[so.selectedIndex].text);s.textContent=p.length?"\u00b7 "+p.join(" \u00b7 "):"\u00b7 Any town, day and time \u00b7 Best match"}function go(){var c=document.querySelector(".fl-combo");if(c){c.addEventListener("change",sum);var ch=q("chips");if(ch&&window.MutationObserver)new MutationObserver(sum).observe(ch,{childList:true});sum();setTimeout(sum,600)}if(document.querySelector("form#sform,form.sline")&&document.querySelector("form.sh-search"))document.body.classList.add("r24-one-bar")}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script></body>
+</html>
