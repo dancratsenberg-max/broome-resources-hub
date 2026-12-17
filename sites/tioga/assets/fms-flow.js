@@ -236,78 +236,134 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
   });
 })();
 
-/* ---- Dec 17 (Dan): "Narrow it down" — pick about you, then Search; everything ties together ---- */
+/* ---- Dec 17 (Dan): "Narrow it down" = the locked Nov 18 refine list (Pen Pals: LOCKED — Nov 18 refine options).
+   Pick about you, then Search. Picks move matching situations and guides to the top; benefits are a signal,
+   never a gate. Only age hides anything (situations only for another age group). ---- */
 (function(){
   var $=function(s,r){return (r||document).querySelector(s)};
+  // option: [value, label, effect]  effect: b = groups to boost, x = groups to hide, k = title words to boost, g = guides, ex = exclusive pick
   var Q=[
-    {k:'age',label:'Age',opts:[['u18','Under 18'],['18-24','18–24'],['25-59','25–59'],['60','60 or older']]},
-    {k:'vet',label:'Veteran or military family',opts:[['y','Yes'],['n','No']]},
-    {k:'dis',label:'Disability (you or someone you care for)',opts:[['y','Yes'],['n','No']]},
-    {k:'kids',label:'Kids under 18 at home',opts:[['y','Yes'],['n','No']]},
-    {k:'preg',label:'Pregnant, or a baby or toddler at home',opts:[['y','Yes'],['n','No']]},
-    {k:'new',label:'New to the U.S.',opts:[['y','Yes'],['n','No']]},
-    {k:'home',label:'Coming home from jail or prison',opts:[['y','Yes'],['n','No']]},
-    {k:'lgbt',label:'LGBTQ+',opts:[['y','Yes'],['n','No']]}];
-  var A={};
+   {k:'age',l:'Age',one:1,o:[
+     ['u13','Under 13',{b:['young-people'],x:['older-adults'],g:['youth-programs','school-problems','summer-meals','special-education']}],
+     ['13-17','13–17',{b:['young-people'],x:['older-adults'],g:['teen-job','teen-nowhere','youth-programs','learner-permit','lgbtq-youth']}],
+     ['18-24','18–24',{b:['young-people'],x:['older-adults'],g:['young-adult-on-own','college-help','student-housing','ged-hse','work-today']}],
+     ['25-59','25–59',{x:['older-adults','young-people']}],
+     ['60','60 and older',{b:['older-adults'],x:['young-people'],g:['senior-meals','senior-housing','medicare-help','home-care','medicare-savings','older-worker']}]]},
+   {k:'inc',l:'Income',one:1,o:[
+     ['none','No income',{k:['no money','no income','emergency','free'],g:['no-money-today','emergency-cash','snap-help','dss-help','free-things']}],
+     ['pov','At or below the poverty line',{k:['low income','low-income','free','afford'],g:['snap-help','dss-help','heat','taxes-help','free-phone','home-internet']}]]},
+   {k:'ben',l:'Benefits you get now',o:[
+     ['ssi','SSI',{k:['ssi'],g:['ssi-ssdi','rep-payee','benefits-cut','benefits-appeal']}],
+     ['ssdi','SSDI',{k:['ssdi','disability benefit'],g:['ssi-ssdi','part-time-benefits','work-disability','benefits-cut']}],
+     ['snap','SNAP / food assistance',{k:['snap','ebt','food stamp'],g:['snap-help','snap-cut','ebt-lost-stolen']}],
+     ['cash','Cash assistance (TANF or Safety Net)',{k:['cash assistance','safety net','dss'],g:['dss-help','emergency-cash','benefits-appeal']}],
+     ['heap','HEAP / utility help',{k:['heap','heat','utility'],g:['heat','utility-shutoff']}],
+     ['hous','Housing assistance',{k:['section 8','voucher','public housing'],g:['section-8','housing','repairs-landlord']}],
+     ['ui','Unemployment',{k:['unemployment'],g:['file-unemployment','ui-claim-stuck','work-search','insurance-after-job']}],
+     ['pns','Other / prefer not to say',{ex:1}]]},
+   {k:'ins',l:'Health insurance',o:[
+     ['none','No health insurance',{ex:1,k:['uninsured','no insurance','health insurance','free clinic'],g:['insurance','insurance-after-job','find-doctor','medical-bill']}],
+     ['mcaid','Medicaid',{k:['medicaid'],g:['medicaid-lost','medical-ride','insurance-appeal']}],
+     ['mcare','Medicare',{k:['medicare'],g:['medicare-help','medicare-savings']}],
+     ['oth','Other coverage',{k:['insurance'],g:['insurance-appeal','medical-bill']}]]},
+   {k:'cit',l:'Citizenship / immigration',one:1,o:[
+     ['us','U.S. citizen or national',{}],
+     ['gc','Green card holder',{b:['new-to-the-us'],g:['immigration-help','english-classes','foreign-degree']}],
+     ['ref','Refugee or granted asylum',{b:['new-to-the-us'],k:['refugee','asylum'],g:['immigration-help','english-classes','school-enroll','foreign-degree']}],
+     ['oth','Other immigration status',{b:['new-to-the-us'],k:['immigra'],g:['immigration-help','care-no-id','bank-no-id','food-no-id']}],
+     ['any','Looking regardless of status',{k:['no id','without id','undocument'],g:['care-no-id','food-no-id','bank-no-id','immigration-help']}]]},
+   {k:'hh',l:'Household',o:[
+     ['single','Single',{}],['part','Partnered / married',{}],
+     ['par','Parent or guardian',{k:['child','kids','parent'],g:['childcare','parenting','school-supplies','child-support','prek-headstart']}],
+     ['care','Caring for another adult',{k:['caregiver','caring for'],g:['caregiver','home-care','mental-illness-caregiver','memory-dementia','family-leave']}]]},
+   {k:'vet',l:'Veteran connection',o:[
+     ['vet','Veteran',{b:['veterans'],g:['veterans','va-claims','va-health','veteran-housing','veteran-work','discharge-upgrade']}],
+     ['srv','Currently serving',{b:['veterans'],k:['military','service member'],g:['military-family','military-money','va-health']}],
+     ['fam','Military / veteran family member',{b:['veterans'],k:['military famil','spouse'],g:['military-family','military-money','va-claims']}]]},
+   {k:'dis',l:'Disability / accessibility',o:[
+     ['phys','Physical / mobility',{b:['disabilities'],k:['wheelchair','mobility','accessib'],g:['equipment','paratransit-accessible','disability-parking','home-repair-owner']}],
+     ['blind','Blind / low vision',{b:['disabilities'],k:['blind','low vision'],g:['vision','glasses-dentures-hearing']}],
+     ['deaf','Deaf / hard of hearing',{b:['disabilities'],k:['deaf','hard of hearing'],g:['deaf','glasses-dentures-hearing']}],
+     ['idd','Learning / intellectual / developmental',{b:['disabilities'],k:['developmental','autism','learning','opwdd'],g:['opwdd','special-education','early-intervention']}],
+     ['mh','Mental health-related',{b:['disabilities'],k:['mental health','mental illness'],g:['counseling','psychiatric-rights','ptsd-trauma','mental-illness-caregiver']}],
+     ['recov','Substance use disorder / in recovery',{b:['disabilities'],k:['recovery','sober','addiction','substance'],g:['recovery-at-work','accommodation','treatment-privacy','sober-living','start-mat','talk-to-peer','ada-rights']}],
+     ['chron','Chronic illness',{b:['disabilities'],k:['chronic','illness'],g:['chronic-conditions','cancer-help','medicines-manage']}],
+     ['gen','Other / general',{b:['disabilities'],g:['disability','independent-living','ada-rights','accommodation']}]]},
+   {k:'rec',l:'Substance use and recovery',o:[
+     ['use','Help with alcohol / drug use',{k:['alcohol','drug','drinking'],g:['alcohol','mental-health-and-substance']}],
+     ['tx','Treatment options',{k:['treatment','detox','rehab'],g:['start-mat','mental-health-and-substance','treatment-privacy']}],
+     ['peer','Recovery and peer support',{k:['recovery','peer','sober'],g:['talk-to-peer','meeting-tonight','sober-living','recovery-at-work','sober-fun']}],
+     ['od','Overdose prevention / safer use',{k:['overdose','naloxone','narcan'],g:['naloxone-harm-reduction']}],
+     ['fam','Support for family / loved ones',{k:['loved one','family member'],g:['loved-one-using']}]]},
+   {k:'preg',l:'Pregnancy / babies / young children',o:[
+     ['preg','Pregnant',{k:['pregnan','prenatal'],g:['pregnancy','pregnancy-options','newborn-postpartum']}],
+     ['baby','Recently had a baby',{k:['newborn','baby','postpartum','formula'],g:['newborn-postpartum','formula-today','baby-supplies','car-seat']}],
+     ['tod','Caring for a toddler / young child',{k:['toddler','young child','preschool'],g:['prek-headstart','early-intervention','childcare','baby-supplies']}]]}];
+  var QK={}; Q.forEach(function(q){QK[q.k]=q;});
+  var A={}; try{A=JSON.parse(localStorage.getItem('fms-rf2')||'{}')||{};}catch(e){A={};}
+  function save(){try{localStorage.setItem('fms-rf2',JSON.stringify(A));}catch(e){}}
+  function picked(k){return A[k]||[];}
+  function opt(k,v){var r=null; QK[k].o.forEach(function(o){if(o[0]===v)r=o;}); return r;}
+  function paint(d){[].forEach.call(d.querySelectorAll('.fms-q'),function(q){var k=q.getAttribute('data-k');
+      [].forEach.call(q.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(picked(k).indexOf(x.getAttribute('data-v'))>=0));});});
+    var n=0; Object.keys(A).forEach(function(k){n+=picked(k).length;}); var c=d.querySelector('.fms-n'); if(c) c.textContent=n?(n+' picked'):'';}
   function build(){
     var picks=$('.fms-picks'); if(!picks||$('.fms-refine')) return !!$('.fms-refine');
     var d=document.createElement('details'); d.className='fms-refine brhg-glass';
-    d.innerHTML='<summary><b>Narrow it down</b> <span>about you · optional · skip anything</span></summary>'+
-      '<div class="fms-qs">'+Q.map(function(q){return '<div class="fms-q" data-k="'+q.k+'"><span>'+q.label+'</span><div>'+
-        q.opts.map(function(o){return '<button type="button" class="brhg-pill" data-v="'+o[0]+'" aria-pressed="false">'+o[1]+'</button>';}).join('')+'</div></div>';}).join('')+'</div>'+
-      '<p class="fms-qnote">Answers stay on this device. "No" hides situations that are only for that group. Skip anything you don\'t want to answer.</p>';
+    d.innerHTML='<summary><b>Narrow it down</b> <span>about you · optional · skip anything</span> <span class="fms-n"></span></summary>'+
+      '<div class="fms-qs">'+Q.map(function(q){return '<div class="fms-q" data-k="'+q.k+'"><span>'+q.l+' <em>'+(q.one?'pick one':'pick any')+'</em></span><div>'+
+        q.o.map(function(o){return '<button type="button" class="brhg-pill" data-v="'+o[0]+'" aria-pressed="false">'+o[1]+'</button>';}).join('')+'</div></div>';}).join('')+'</div>'+
+      '<p class="fms-qnote">Answers stay on this device. Your picks move the closest matches to the top; nothing is hidden except situations only for another age group. Benefits never rule anything out. Skip anything you don\'t want to answer.</p>';
     picks.parentNode.insertBefore(d,picks.nextSibling);
-    d.addEventListener('click',function(e){var b=e.target.closest('.fms-q button'); if(!b) return; var q=b.closest('.fms-q'), k=q.getAttribute('data-k'), v=b.getAttribute('data-v');
-      A[k]=A[k]===v?undefined:v; [].forEach.call(q.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(A[k]===x.getAttribute('data-v')));}); markDirty();});
-    // the Search button: applies typed words + life area + help for + these answers
+    d.addEventListener('click',function(e){var b=e.target.closest('.fms-q button'); if(!b) return; var k=b.closest('.fms-q').getAttribute('data-k'), v=b.getAttribute('data-v'), q=QK[k], cur=picked(k).slice(), on=cur.indexOf(v)>=0;
+      if(q.one) cur=on?[]:[v];
+      else if(on) cur.splice(cur.indexOf(v),1);
+      else if(opt(k,v)[2].ex) cur=[v];
+      else cur=cur.filter(function(x){return !opt(k,x)[2].ex;}).concat(v);
+      if(cur.length) A[k]=cur; else delete A[k]; save(); paint(d); markDirty();});
     var go=document.createElement('div'); go.className='fms-go';
     go.innerHTML='<button type="button" class="brhg-pill brhg-pill--gold fms-go-btn">Search with my picks</button><button type="button" class="brhg-pill fms-clear">Clear</button><span class="fms-sum" role="status" aria-live="polite"></span>';
     d.parentNode.insertBefore(go,d.nextSibling);
     go.querySelector('.fms-go-btn').addEventListener('click',run);
-    go.querySelector('.fms-clear').addEventListener('click',function(){A={}; [].forEach.call(d.querySelectorAll('.fms-q button'),function(x){x.setAttribute('aria-pressed','false');});
-      [].forEach.call(document.querySelectorAll('.fms-pick select'),function(s){if(s.value!==''&&s.options[0].value===''){s.value='';s.dispatchEvent(new Event('change',{bubbles:true}));}});
+    go.querySelector('.fms-clear').addEventListener('click',function(){A={}; save(); paint(d);
       var f=document.querySelector('.fms-pick select'); if(f&&f.selectedIndex!==0){f.selectedIndex=0;f.dispatchEvent(new Event('change',{bubbles:true}));}
       var inp=$('#sit-search-input'); if(inp){inp.value='';inp.dispatchEvent(new Event('input',{bubbles:true}));}
-      if(window.FMS) FMS.refine({}); go.querySelector('.fms-sum').textContent='';});
+      if(window.FMS) FMS.refine({}); go.querySelector('.fms-sum').textContent=''; var gb=$('.fms-go-btn'); if(gb) gb.classList.remove('fms-dirty');});
+    paint(d); if(Object.keys(A).length){d.open=true; markDirty();}
     return true;
   }
   function markDirty(){var b=$('.fms-go-btn'); if(b) b.classList.add('fms-dirty');}
   function plan(){
-    var ex=[],boost=[],exf=[];
-    if(A.age==='u18'||A.age==='18-24'){boost.push('young-people');ex.push('older-adults');}
-    if(A.age==='25-59'){ex.push('older-adults','young-people');}
-    if(A.age==='60'){boost.push('older-adults');ex.push('young-people');}
-    var G={vet:'veterans',dis:'disabilities',new:'new-to-the-us',home:'coming-home',lgbt:'lgbtq'};
-    Object.keys(G).forEach(function(k){if(A[k]==='y')boost.push(G[k]); if(A[k]==='n')ex.push(G[k]);});
-    if(A.kids==='n'&&A.age!=='u18') exf.push('Kids, Teens & Parenting');
-    if(A.preg==='n') exf.push('Pregnancy, Babies & Toddlers');
-    return {ex:ex,boost:boost,exfNames:exf};
+    var p={ex:[],boost:[],kw:[],g:[],exfNames:[]};
+    function add(a,v){if(v&&a.indexOf(v)<0)a.push(v);}
+    ['ben','ins','dis','rec','vet','cit','preg','hh','inc','age'].map(function(k){return QK[k];}).forEach(function(q){picked(q.k).forEach(function(v){var e=(opt(q.k,v)||[0,0,{}])[2];
+      (e.b||[]).forEach(function(x){add(p.boost,x);}); (e.x||[]).forEach(function(x){add(p.ex,x);});
+      (e.k||[]).forEach(function(x){add(p.kw,x);}); (e.g||[]).forEach(function(x){add(p.g,x);});});});
+    p.ex=p.ex.filter(function(x){return p.boost.indexOf(x)<0;});
+    return p;
   }
-  function words(){var out=[]; var age={u18:'under 18','18-24':'18–24','25-59':'25–59','60':'60+'}[A.age]; if(age) out.push(age);
-    var L={vet:'veteran',dis:'disability',kids:'kids at home',preg:'pregnancy or baby',new:'new to the U.S.',home:'coming home',lgbt:'LGBTQ+'};
-    Object.keys(L).forEach(function(k){if(A[k]==='y')out.push(L[k]); if(A[k]==='n')out.push('not '+L[k]);}); return out;}
+  function words(){var out=[]; Q.forEach(function(q){picked(q.k).forEach(function(v){var o=opt(q.k,v); if(o&&!o[2].ex||(o&&q.k==='ins')) out.push(o[1]);});}); return out;}
   function run(){
     if(!window.FMS) return; var p=plan(); FMS.refine(p);
     var b=$('.fms-go-btn'); if(b) b.classList.remove('fms-dirty');
     var inp=$('#sit-search-input'); if(inp&&inp.value) inp.dispatchEvent(new Event('input',{bubbles:true}));
     var parts=[]; var sels=document.querySelectorAll('.fms-pick select');
-    [].forEach.call(sels,function(s){if(s.value!==''&&!(s.value==='-1')) parts.push(s.options[s.selectedIndex].textContent.trim());});
+    [].forEach.call(sels,function(s){if(s.value!==''&&s.value!=='-1') parts.push(s.options[s.selectedIndex].textContent.trim());});
     if(inp&&inp.value.trim()) parts.unshift('"'+inp.value.trim()+'"');
     parts=parts.concat(words());
     var sum=$('.fms-sum'); if(sum) sum.textContent=parts.length?'Showing matches for: '+parts.join(' · '):'Showing everything';
     guides(p);
     setTimeout(function(){var t=$('.fms-guides:not([hidden])')||$('#count'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});},120);
   }
-  // cross-matched guides: the groups you said yes to, inside the life area you picked
+  // guides: "Help for" group first, then what you picked, crossed with the life area if one is chosen
   var IDX=null, AREA={food:['food'],shelter:['shelter','housing'],safety:['safety'],health:['health'],recovery:['recovery'],money:['money'],legal:['legal'],kids:['kids','family'],pregnancy:['pregnancy'],work:['work','jobs'],disability:['disability'],older:['older'],veterans:['veterans'],transportation:['transportation'],repairs:['repairs'],household:['household'],phones:['phones'],community:['community'],grief:['grief'],pets:['pets']};
   var GROUP={'veterans':['veterans','va-claims','va-health','veteran-housing','veteran-work','military-family','military-money','discharge-upgrade'],
     'older-adults':['senior-meals','senior-housing','medicare-help','home-care','memory-dementia','falls-alert','older-worker','nursing-home-care','medicare-savings','property-tax'],
     'disabilities':['disability','independent-living','equipment','opwdd','deaf','vision','work-disability','accommodation','paratransit-accessible','disability-parking','ssi-ssdi'],
     'new-to-the-us':['immigration-help','english-classes','foreign-degree','school-enroll','bank-no-id','care-no-id'],
     'lgbtq':['lgbtq-adults','lgbtq-youth','trans-health','trans-at-work','name-change','discrimination'],
-    'young-people':['young-adult-on-own','teen-nowhere','teen-job','youth-programs','student-housing','college-help','learner-permit'],
+    'young-people':['young-adult-on-own','teen-job','youth-programs','student-housing','college-help','learner-permit'],
     'coming-home':['release-nowhere','job-with-record','record-sealing','loved-one-jail','warrant','leaving-treatment']};
-  var EXTRA={kids:['childcare','school-problems','school-supplies','youth-programs','summer-meals','child-support','custody','prek-headstart'],preg:['pregnancy','newborn-postpartum','formula-today','baby-supplies','car-seat','early-intervention']};
   fetch('/situations/guide/index.html').then(function(r){if(!r.ok) throw 0; return r.text();}).then(function(h){
     var doc=new DOMParser().parseFromString(h,'text/html'); IDX={t:{},sec:{}};
     [].forEach.call(doc.querySelectorAll('main section'),function(s){var hd=s.querySelector('h2'); var k=hd?hd.textContent.toLowerCase().split(/[^a-z]+/)[0]:'';
@@ -315,10 +371,9 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
   }).catch(function(){});
   function guides(p){
     var box=$('.fms-guides'); if(!box||!IDX) return;
-    var want=[]; p.boost.forEach(function(g){(GROUP[g]||[]).forEach(function(s){if(want.indexOf(s)<0)want.push(s);});});
-    if(A.kids==='y') EXTRA.kids.forEach(function(s){if(want.indexOf(s)<0)want.push(s);});
-    if(A.preg==='y') EXTRA.preg.forEach(function(s){if(want.indexOf(s)<0)want.push(s);});
-    var door=document.querySelectorAll('.fms-pick select')[1]; if(door&&door.value&&GROUP[door.value]) GROUP[door.value].forEach(function(s){if(want.indexOf(s)<0)want.unshift(s);});
+    var want=[]; function add(s){if(want.indexOf(s)<0)want.push(s);}
+    var door=document.querySelectorAll('.fms-pick select')[1]; if(door&&door.value&&GROUP[door.value]) GROUP[door.value].forEach(add);
+    p.g.forEach(add); p.boost.forEach(function(g){(GROUP[g]||[]).forEach(add);});
     var area=document.querySelector('.fms-pick select'), areaName=area&&area.value!==''&&area.value!=='-1'?area.options[area.selectedIndex].textContent.trim():'';
     var inArea={}; if(areaName){(AREA[areaName.toLowerCase().split(/[^a-z]+/)[0]]||[]).forEach(function(k){Object.keys(IDX.sec[k]||{}).forEach(function(s){inArea[s]=1;});});
       var kw=areaName.toLowerCase().replace(/&/g,' ').split(/[^a-z]+/).filter(function(w){return w.length>3&&['help','care','costs','your','with','other','life'].indexOf(w)<0;}).map(function(w){return w.replace(/(ing|es|s)$/,'');});
@@ -330,10 +385,9 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     var head=both.length?(areaName?'Guides for you in '+areaName:'Guides that fit what you picked'):'Guides in '+areaName;
     box.hidden=false;
     box.innerHTML='<div class="fms-guides-head"><b>'+head.replace(/[<>]/g,'')+'</b><a href="/situations/guide/index.html">All guides ›</a></div><div class="fms-guides-row">'+
-      list.slice(0,14).map(function(s){return '<a class="fms-gchip" href="/situations/guide/'+s+'.html">'+IDX.t[s].replace(/[<>&]/g,'')+'</a>';}).join('')+'</div>'+
-      '<p class="fms-next">The situations below are narrowed to your picks too. Tap <b>＋ Add to my plan</b> on the ones that fit.</p>';
+      list.slice(0,16).map(function(s){return '<a class="fms-gchip" href="/situations/guide/'+s+'.html">'+IDX.t[s].replace(/[<>&]/g,'')+'</a>';}).join('')+'</div>'+
+      '<p class="fms-next">The situations below put your closest matches first. Tap <b>＋ Add to my plan</b> on the ones that fit.</p>';
   }
   if(!build()){var mo=new MutationObserver(function(){if(build()) mo.disconnect();}); mo.observe(document.body,{childList:true,subtree:true});}
-  // pressing Enter in the "What's going on?" box runs the same search
   document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target&&e.target.id==='sit-search-input'){e.preventDefault(); run();}});
 })();
