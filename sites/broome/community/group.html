@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group · Broome Resources Hub</title>
+<meta name="description" content="Group: free local listings and next steps in Broome County, NY, from the Broome Resources Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub-glass.css">
+<link rel="stylesheet" href="community.css">
+<link rel="stylesheet" href="space.css"><link rel="canonical" href="https://resourcehubs.org/community/group.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css" data-r61><link rel="stylesheet" href="/assets/hub-glass.css"><link rel="stylesheet" href="/assets/shell.css">
+<style id="cm-dec16">
+/* Dec 16 Sarge: live group pages use the Hub's normal top; the page's own mini-bar and big stock picture are gone; bright river band */
+header.top>.bar{display:none!important}
+header.top{max-width:1240px;margin:8px auto 12px;padding:22px clamp(14px,2.4vw,28px)!important;border-radius:24px;color:#fff;
+ background:linear-gradient(rgba(1,42,170,.16),rgba(1,42,170,.45) 60%,rgba(1,42,170,.86)),url('/images/scenic-river.webp') center 38%/cover!important}
+header.top h1{margin:4px 0 6px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+body{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}header.top{margin:6px 8px 10px}}
+</style>
+</head><body class="brhg-backdrop">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Broome Resources Hub</b><small>Local help, all in one place · Broome County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="../my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <a class="brhg-pill sh-support" href="/support.html">❤ Support the Hub</a>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="../tools/index.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+<header class="top"><div class="bar"><a href="/index.html">← Home</a> <a href="groups.html" style="text-decoration:none"><b>Broome Resources Hub</b></a><div class="row"><span id="acct"></span><button class="brhg-pill brhg-pill--crimson" id="qx">Quick Exit</button></div></div>
+<h1 id="gname">Group</h1>
+<p id="gsub"></p></header>
+<main class="wrap">
+<div id="main"></div><div id="msg"></div>
+</main>
+<script src="community.js"></script>
+<script>
+{
+const qs=new URLSearchParams(location.search),slug=qs.get('g'),invite=qs.get('invite');
+const P='/groups/'+encodeURIComponent(slug);
+async function load(){let r;try{r=await api('GET',P)}catch(e){$('#gname').textContent='Group not found';$('#main').innerHTML=`<p>${esc(e.message)}. <a href="groups.html">See all groups</a></p>`;return}
+ const g=r.group,you=r.you,run=you&&you.state==='active'&&(you.role==='organizer'||you.role==='moderator');
+ document.body.classList.add(g.kind==='business'?'g-biz':'g-res');$('#gname').textContent=g.name;$('#gsub').textContent=`${g.area} · ${g.members} ${g.members===1?'member':'members'}`;document.title=g.name+' · Broome Resources Hub';
+ let h=`<p><a class="brhg-pill" href="groups.html">All community groups</a></p><div class="card brhg-panel">${g.sector?`<p><span class="chip">${esc(g.sector)}</span></p>`:''}<div class="sp-cover" data-cover="${esc(g.cover||'river')}"><span>${esc(g.name)}</span></div><p>${esc(g.purpose)}</p>${g.about?`<p>${esc(g.about)}</p>`:''}${g.meets?`<p class="meta"><b>Meets:</b> ${esc(g.meets)}</p>`:''}${(()=>{const L=g.links||[];if(!L.length)return'';const by={};L.forEach(l=>{const k=l.section||'Quick links';(by[k]=by[k]||[]).push(l)});return '<div class="qlinks">'+Object.keys(by).map(k=>`<h3 class="qlh">${esc(k)}</h3><div class="qlrow">${by[k].map(l=>`<a class="brhg-pill sm" href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${esc(l.label)} ↗</a>`).join(' ')}</div>`).join('')+'</div>'})()}${g.website?`<p class="meta">Website: <a href="${esc(g.website)}" rel="noopener nofollow">${esc(g.website.replace(/^https?:\/\//,'').replace(/\/$/,''))}</a></p>`:''}${g.who_for?`<p class="meta">For: ${esc(g.who_for)}</p>`:''}<p class="meta">How to ask to join: ${esc(g.contact)}</p><div class="row" id="act"></div></div>`;
+ h+=`<div class="card brhg-panel"><h2>News</h2>${r.news.map(n=>`<p><b>${esc(n.headline)}</b><br><span class="muted">Posted ${when(n.posted)} · comes down ${when(n.comes_down)}</span>${n.details?'<br>'+esc(n.details):''}</p>`).join('')||'<p class="muted">No news right now.</p>'}</div>`;
+ if(run){h+=`<div class="card brhg-panel"><h2>Waiting to join</h2>${r.join_requests.map(j=>`<div class="row"><b>${esc(j.username)}</b><button class="brhg-pill" data-a="approve" data-u="${esc(j.username)}">Let in</button><button class="brhg-pill" data-a="decline" data-u="${esc(j.username)}">Decline</button></div>`).join('')||'<p class="muted">Nobody is waiting.</p>'}</div>
+  <div class="card brhg-panel"><h2>Members</h2>${r.members.map(m=>`<div class="row"><b>${esc(m.username)}</b> <span class="muted">${esc(m.role)}</span>${m.role==='member'?`<button class="brhg-pill" data-a="make_moderator" data-u="${esc(m.username)}">Make moderator</button><button class="brhg-pill" data-a="remove" data-u="${esc(m.username)}">Remove</button>`:''}</div>`).join('')}</div>
+  <div class="card brhg-panel"><h2>Invite link</h2><p class="muted">Links stop working after 7 days or 25 uses. You can turn one off any time.</p><div class="row"><button class="brhg-pill" id="mkinv">Make an invite link</button><button class="brhg-pill" id="rvinv" hidden>Turn this link off</button></div><p id="inv"></p></div>
+  <div class="card brhg-panel"><h2>Share news with the community</h2><p class="muted">The Hub checks it first. Keep member names and private details out.</p><form id="nf"><label>The update, in one line<input name="headline" required minlength="5" maxlength="140"></label><label>Details (optional)<textarea name="details" maxlength="600"></textarea></label><button class="brhg-pill brhg-pill--gold">Send for review</button></form></div>`}
+ $('#main').innerHTML=h;
+ const act=$('#act');
+ if(!ME)act.innerHTML=`<a class="brhg-pill" style="color:#fff" href="account.html?next=${encodeURIComponent(location.pathname+location.search)}">Sign in to join</a>`;
+ else if(!you)act.innerHTML=g.visibility==='public'?'<button class="brhg-pill brhg-pill--gold" id="join">Ask to join</button>':'<p class="muted">This group joins by invitation. Ask the organizer.</p>';
+ else act.innerHTML=`<span class="muted">${you.state==='requested'?'You asked to join. The organizer will let you in.':({organizer:'You run this group.',moderator:'You help moderate this group.',member:'You are a member.'})[you.role]}</span>${you.state==='active'?`<a class="brhg-pill brhg-pill--gold" href="space.html?g=${encodeURIComponent(slug)}">Open the group space</a>`:''}<button class="brhg-pill" id="leave">Leave</button>`;
+ act.innerHTML+=` <button class="brhg-pill" id="rep">Report this group</button>`;
+ const on=(id,fn)=>{const el=$('#'+id);if(el)el.onclick=async()=>{try{await fn();}catch(e){say($('#msg'),e.message)}}};
+ on('join',async()=>{await api('POST',P+'/join');load()});
+ on('leave',async()=>{await api('POST',P+'/leave');load()});
+ on('rep',async()=>{const box=$('#msg');box.innerHTML=`<div class="card brhg-panel"><form id="rf"><label>What's wrong?<input name="reason" required minlength="3"></label><button class="brhg-pill brhg-pill--gold">Send report</button></form></div>`;$('#rf').onsubmit=async e=>{e.preventDefault();try{const r=await api('POST','/reports',{group:slug,...formData(e.target)});say(box,r.message,1)}catch(err){say(box,err.message)}}});
+ document.querySelectorAll('[data-a]').forEach(b=>b.onclick=async()=>{try{await api('POST',P+'/members',{action:b.dataset.a,username:b.dataset.u});load()}catch(e){say($('#msg'),e.message)}});
+ let tok;on('mkinv',async()=>{const r=await api('POST',P+'/invites',{});tok=r.token;const link=location.origin+'group.html?g='+encodeURIComponent(slug)+'&invite='+encodeURIComponent(tok);$('#inv').innerHTML=`<input readonly value="${esc(link)}" style="width:100%" onclick="this.select()">`;$('#rvinv').hidden=false});
+ on('rvinv',async()=>{await api('POST',P+'/invites/revoke',{token:tok});$('#inv').textContent='That link no longer works.';$('#rvinv').hidden=true});
+ const nf=$('#nf');if(nf)nf.onsubmit=async e=>{e.preventDefault();try{const r=await api('POST','/submissions',{kind:'group_news',group:slug,payload:formData(e.target)});e.target.reset();say($('#msg'),r.message,1)}catch(err){say($('#msg'),err.message)}}}
+whoami().then(async()=>{if(invite&&ME){try{await api('POST','/invites/'+encodeURIComponent(invite)+'/accept');history.replaceState(null,'','?g='+encodeURIComponent(slug))}catch(e){say($('#msg'),e.message)}}
+ else if(invite&&!ME){$('#msg').innerHTML=`<div class="card brhg-panel"><p>You've been invited. <a class="brhg-pill" style="color:#fff" href="account.html?v=new&next=${encodeURIComponent(location.pathname+location.search)}">Create an account or sign in to accept</a></p></div>`}
+ load()});
+}
+</script>
+<script src="/ask-in-search.js" defer></script><script src="/assets/shell.js" defer></script>
+</body></html>

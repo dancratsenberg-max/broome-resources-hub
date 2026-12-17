@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Group space · Broome Resources Hub</title>
+<meta name="description" content="Group space: free local listings and next steps in Broome County, NY, from the Broome Resources Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub-glass.css">
+<link rel="stylesheet" href="community.css">
+<link rel="stylesheet" href="space.css"><link rel="canonical" href="https://resourcehubs.org/community/space.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css" data-r61><link rel="stylesheet" href="/assets/hub-glass.css"><link rel="stylesheet" href="/assets/shell.css">
+<style id="cm-dec16">
+/* Dec 16 Sarge: live group pages use the Hub's normal top; the page's own mini-bar and big stock picture are gone; bright river band */
+header.top>.bar{display:none!important}
+header.top{max-width:1240px;margin:8px auto 12px;padding:22px clamp(14px,2.4vw,28px)!important;border-radius:24px;color:#fff;
+ background:linear-gradient(rgba(1,42,170,.16),rgba(1,42,170,.45) 60%,rgba(1,42,170,.86)),url('/images/scenic-river.webp') center 38%/cover!important}
+header.top h1{margin:4px 0 6px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+body{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}header.top{margin:6px 8px 10px}}
+</style>
+</head><body class="brhg-backdrop">
+<header class="top sp-top" id="cover"><div class="bar"><a href="/index.html">← Home</a> <a href="groups.html" style="text-decoration:none"><b>Broome Resources Hub</b></a><div class="row"><span id="acct"></span><button class="brhg-pill brhg-pill--crimson" id="qx">Quick Exit</button></div></div>
+<p class="sp-kicker">Members only · private group space</p><h1 id="gname">Group space</h1>
+<p id="gsub"></p></header>
+<main class="wrap">
+<nav class="sp-tabs" role="tablist" aria-label="Group space">
+ <button class="brhg-pill" role="tab" data-t="talk" aria-selected="true">Talk</button>
+ <button class="brhg-pill" role="tab" data-t="rooms" aria-selected="false">Partner rooms</button>
+ <button class="brhg-pill" role="tab" data-t="page" aria-selected="false">Our page</button>
+ <button class="brhg-pill" role="tab" data-t="people" aria-selected="false">People &amp; invites</button>
+ <button class="brhg-pill" role="tab" data-t="hand" aria-selected="false" hidden id="handTab">Hand over</button>
+</nav>
+<div id="msg"></div><div id="main"></div>
+</main>
+<script src="community.js"></script>
+<script>
+{
+const qs=new URLSearchParams(location.search),slug=qs.get('g'),P='/groups/'+encodeURIComponent(slug);
+const GROUP=location.pathname.includes('/business/')?'business':'community';
+let S=null,tab=qs.get('tab')||'talk',room=null;
+const runs=()=>S&&(S.you.role==='organizer'||S.you.role==='moderator'), org=()=>S&&S.you.role==='organizer';
+const COVER_NAMES={river:'River',garden:'Garden',downtown:'Downtown',hills:'Hills',carousel:'Carousel',market:'Market',library:'Library',workshop:'Workshop'};
+const ago=s=>{const m=Math.round((Date.now()-new Date(s))/6e4);return m<1?'just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':when(s)};
+const go=async(fn)=>{try{await fn()}catch(e){say($('#msg'),e.message)}};
+async function load(){
+ try{S=await api('GET',P+'/space')}catch(e){$('#gname').textContent=e.status===401?'Please sign in':'You can\'t open this space';
+  $('#main').innerHTML=`<div class="card brhg-panel"><p>${esc(e.message)}.</p><p class="row">${e.status===401?`<a class="brhg-pill brhg-pill--gold" href="account.html?next=${encodeURIComponent(location.pathname+location.search)}">Sign in</a>`:''}<a class="brhg-pill" href="group.html?g=${encodeURIComponent(slug)}">See the group's public page</a></p></div>`;document.querySelector('.sp-tabs').hidden=true;return}
+ const g=S.group;document.body.classList.add(g.kind==='business'?'g-biz':'g-res');
+ $('#cover').dataset.cover=g.cover;$('#gname').textContent=g.name;$('#gsub').textContent=`${g.area} · ${S.members.length} ${S.members.length===1?'member':'members'} · you are ${S.you.role==='member'?'a member':'a'+(S.you.role==='organizer'?'n organizer':' moderator')}`;
+ document.title=g.name+' · group space';
+ $('#handTab').hidden=!(org()&&g.hub_held);
+ paint();
+}
+function paint(){
+ document.querySelectorAll('.sp-tabs [role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));
+ ({talk,rooms,page,people,hand})[tab]();
+}
+document.querySelectorAll('.sp-tabs [role=tab]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;room=null;$('#msg').innerHTML='';paint()});
+
+function postHtml(p,inRoom){
+ const tools=p.removed?'':`<div class="sp-tools">${!inRoom?`<button class="brhg-pill sm" data-reply="${p.id}">Reply</button>`:''}${!inRoom&&runs()?`<button class="brhg-pill sm" data-pin="${p.id}">${p.pinned?'Unpin':'Pin'}</button>`:''}${(p.by===S.you.username&&(!inRoom||p.group===S.group.name))||(runs()&&(!inRoom||p.group===S.group.name))?`<button class="brhg-pill sm" data-rm="${p.id}">Remove</button>`:''}<button class="brhg-pill sm" data-rep="${p.id}">Report</button></div>`;
+ const parent=p.reply_to&&S.posts.find(x=>x.id===p.reply_to);
+ return `<article class="sp-post${p.pinned?' pinned':''}"><span class="av" aria-hidden="true">${esc((p.by||'?').slice(0,2).toUpperCase())}</span><div><div class="meta"><b>${esc(p.by)}</b>${inRoom?` · <span class="chip">${esc(p.group)}</span>`:''} · ${ago(p.posted)}${p.pinned?' · <b>Pinned</b>':''}</div>${parent?`<p class="sp-quote">Replying to ${esc(parent.by)}: ${esc((parent.body||'').slice(0,80))}</p>`:''}<p>${p.removed?'<i class="muted">This message was removed.</i>':esc(p.body)}</p>${tools}</div></article>`;
+}
+function wirePosts(inRoom){
+ document.querySelectorAll('[data-reply]').forEach(b=>b.onclick=()=>{const f=$('#pf');f.dataset.reply=b.dataset.reply;$('#replying').hidden=false;$('#replying span').textContent=S.posts.find(x=>x.id==b.dataset.reply).by;f.body.focus()});
+ document.querySelectorAll('[data-pin]').forEach(b=>b.onclick=()=>go(async()=>{await api('POST',P+'/space/posts/'+b.dataset.pin+'/pin');await load()}));
+ document.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>go(async()=>{await api('POST',P+'/space/posts/'+b.dataset.rm+'/remove');inRoom?openRoom(room):await load()}));
+ document.querySelectorAll('[data-rep]').forEach(b=>b.onclick=()=>{const box=b.closest('div');box.insertAdjacentHTML('afterend',`<form class="sp-rep"><label>What's wrong? A Hub reviewer will look.<input name="reason" required minlength="3"></label><button class="brhg-pill brhg-pill--gold">Send report</button></form>`);const f=box.nextElementSibling;b.disabled=true;f.onsubmit=e=>{e.preventDefault();go(async()=>{const r=await api('POST',P+'/space/posts/'+b.dataset.rep+'/report',formData(f));f.remove();say($('#msg'),r.message,1)})}});
+}
+function talk(){
+ const pinned=S.posts.filter(p=>p.pinned),rest=S.posts.filter(p=>!p.pinned).reverse();
+ $('#main').innerHTML=`<div class="card brhg-panel"><h2>Talk with your group</h2><p class="muted">Only members of ${esc(S.group.name)} can see this. Be kind, and keep home addresses and private details out.</p>
+ <form id="pf"><p id="replying" class="sp-quote" hidden>Replying to <span></span> <button type="button" class="brhg-pill sm" id="noreply">Cancel</button></p><label>Your message<textarea name="body" required maxlength="2000" placeholder="Share a plan, ask a question, welcome someone…"></textarea></label><button class="brhg-pill brhg-pill--gold">Post to the group</button></form></div>
+ ${pinned.length?`<div class="card brhg-panel"><h2>Pinned</h2>${pinned.map(p=>postHtml(p)).join('')}</div>`:''}
+ <div class="card brhg-panel"><h2>Messages</h2>${rest.map(p=>postHtml(p)).join('')||'<p class="muted">No messages yet. Say hello.</p>'}</div>`;
+ const f=$('#pf');$('#noreply').onclick=()=>{delete f.dataset.reply;$('#replying').hidden=true};
+ f.onsubmit=e=>{e.preventDefault();go(async()=>{await api('POST',P+'/space/posts',{body:f.body.value,reply_to:f.dataset.reply?Number(f.dataset.reply):undefined});await load()})};
+ wirePosts(false);
+}
+async function rooms(){
+ if(room)return openRoom(room);
+ const act=S.rooms.filter(r=>r.state==='active'),inv=S.rooms.filter(r=>r.state==='invited');
+ let all=[];if(runs()){try{all=(await api('GET','/groups')).groups.filter(x=>x.slug!==slug)}catch{}}
+ $('#main').innerHTML=`<div class="card brhg-panel"><h2>Partner rooms</h2><p class="muted">Shared rooms where your group talks with other groups: coalitions, associations, partners on a project. Every member of each group in the room can read and post. A group joins only when its organizer says yes.</p></div>
+ ${inv.length?`<div class="card brhg-panel sp-invite"><h2>Invitations for your group</h2>${inv.map(r=>`<div class="row"><div><b>${esc(r.name)}</b><br><span class="muted">From ${esc(r.started_by)}. In it now: ${esc(r.groups||'')}</span></div><button class="brhg-pill brhg-pill--gold" data-acc="${r.id}">Join this room</button><button class="brhg-pill" data-no="${r.id}">No thanks</button></div>`).join('')}</div>`:''}
+ <div class="card brhg-panel">${act.map(r=>`<button class="sp-room brhg-glass" data-open="${r.id}"><b>${esc(r.name)}</b><span class="muted">${esc(r.groups||'')}</span></button>`).join('')||'<p class="muted">Your group isn\'t in any partner rooms yet.</p>'}</div>
+ ${runs()?`<div class="card brhg-panel"><h2>Start a partner room</h2><form id="rf"><label>Room name<input name="name" required minlength="3" maxlength="80" placeholder="Winter food drive, Southside coalition…"></label><fieldset class="sp-pick"><legend>Invite groups</legend>${all.map(x=>`<label><input type="checkbox" name="inv" value="${esc(x.slug)}"> ${esc(x.name)} <span class="muted">${esc(x.area)}</span></label>`).join('')||'<p class="muted">No other listed groups yet.</p>'}</fieldset><button class="brhg-pill brhg-pill--gold">Start the room</button></form></div>`:''}`;
+ document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openRoom(b.dataset.open));
+ document.querySelectorAll('[data-acc]').forEach(b=>b.onclick=()=>go(async()=>{await api('POST',P+'/rooms/'+b.dataset.acc+'/accept');await load()}));
+ document.querySelectorAll('[data-no]').forEach(b=>b.onclick=()=>go(async()=>{await api('POST',P+'/rooms/'+b.dataset.no+'/leave');await load()}));
+ const rf=$('#rf');if(rf)rf.onsubmit=e=>{e.preventDefault();go(async()=>{const inv=[...rf.querySelectorAll('[name=inv]:checked')].map(x=>x.value);const r=await api('POST',P+'/rooms',{name:rf.name.value,invite:inv});await load();openRoom(r.id)})};
+}
+async function openRoom(id){
+ room=id;tab='rooms';document.querySelectorAll('.sp-tabs [role=tab]').forEach(b=>b.setAttribute('aria-selected',b.dataset.t==='rooms'));
+ const r=await api('GET',P+'/rooms/'+id);
+ const others=runs()?(await api('GET','/groups')).groups.filter(x=>!r.groups.some(y=>y.slug===x.slug)):[];
+ $('#main').innerHTML=`<p><button class="brhg-pill" id="back">All partner rooms</button></p><div class="card brhg-panel sp-roomhead"><h2>${esc(r.room.name)}</h2><p class="row">${r.groups.map(x=>`<span class="chip">${esc(x.name)}${x.state==='invited'?' (invited)':''}</span>`).join(' ')}</p>
+ <form id="pf"><label>Message to every group in this room<textarea name="body" required maxlength="2000"></textarea></label><button class="brhg-pill brhg-pill--gold">Post as ${esc(S.group.name)}</button></form></div>
+ <div class="card brhg-panel">${r.posts.slice().reverse().map(p=>postHtml(p,true)).join('')||'<p class="muted">No messages yet.</p>'}</div>
+ ${runs()?`<div class="card brhg-panel">${others.length?`<h2>Bring in another group</h2><form id="if" class="row"><select name="group" class="brhg-pill">${others.map(x=>`<option value="${esc(x.slug)}">${esc(x.name)}</option>`).join('')}</select><button class="brhg-pill">Invite</button></form>`:""}<p class="row"><button class="brhg-pill" id="leaveRoom">Take our group out of this room</button></p></div>`:''}`;
+ $('#back').onclick=()=>{room=null;rooms()};
+ $('#pf').onsubmit=e=>{e.preventDefault();go(async()=>{await api('POST',P+'/rooms/'+id+'/posts',{body:e.target.body.value});openRoom(id)})};
+ const f=$('#if');if(f)f.onsubmit=e=>{e.preventDefault();go(async()=>{await api('POST',P+'/rooms/'+id+'/invite',{group:f.group.value});openRoom(id)})};
+ const lr=$('#leaveRoom');if(lr)lr.onclick=()=>go(async()=>{await api('POST',P+'/rooms/'+id+'/leave');room=null;await load();tab='rooms';paint()});
+ wirePosts(true);
+}
+function page(){
+ const g=S.group,links=g.links.concat([{label:'',url:'',section:''},{label:'',url:'',section:''},{label:'',url:'',section:''}]).slice(0,24);
+ const preview=`<div class="card brhg-panel sp-preview"><div class="sp-cover" data-cover="${esc(g.cover)}"><span>${esc(g.name)}</span></div><p>${esc(g.purpose)}</p>${g.about?`<p>${esc(g.about)}</p>`:''}${g.meets?`<p class="meta"><b>Meets:</b> ${esc(g.meets)}</p>`:''}${(()=>{const L=g.links||[];if(!L.length)return'';const by={};L.forEach(l=>{const k=l.section||'Quick links';(by[k]=by[k]||[]).push(l)});return '<div class="qlinks">'+Object.keys(by).map(k=>`<h3 class="qlh">${esc(k)}</h3><div class="qlrow">${by[k].map(l=>`<a class="brhg-pill sm" href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${esc(l.label)} ↗</a>`).join(' ')}</div>`).join('')+'</div>'})()}<p class="meta">How to ask to join: ${esc(g.contact)}</p><p><a class="brhg-pill" href="group.html?g=${encodeURIComponent(slug)}">Open the public page</a></p></div>`;
+ if(!org()){$('#main').innerHTML=`<div class="card brhg-panel"><h2>Our public page</h2><p class="muted">This is what everyone sees. Organizers can change it.</p></div>`+preview;return}
+ $('#main').innerHTML=`<div class="card brhg-panel"><h2>Set up your group's page</h2><p class="muted">Changes go up right away. The Hub can still take a page down if it's reported.</p>
+ <form id="gf"><fieldset class="sp-covers"><legend>Cover picture</legend>${S.covers.map(c=>`<label class="sp-cv" data-cover="${c}"><input type="radio" name="cover" value="${c}" ${c===g.cover?'checked':''}><span>${COVER_NAMES[c]||c}</span></label>`).join('')}</fieldset>
+ <label>What the group is for<textarea name="purpose" required minlength="10" maxlength="600">${esc(g.purpose)}</textarea></label>
+ <label>About us (optional)<textarea name="about" maxlength="2000" placeholder="Your story, who belongs, what you've done together">${esc(g.about)}</textarea></label>
+ <label>When and where you meet (no home addresses)<input name="meets" maxlength="200" value="${esc(g.meets)}" placeholder="Second Tuesday, 6 PM, Broome County Library"></label>
+ <label>How to ask to join<input name="contact" required value="${esc(g.contact)}"></label>
+ <label>Who can find the group<select name="visibility"><option value="public" ${g.visibility==='public'?'selected':''}>Anyone can find it and ask to join</option><option value="listed" ${g.visibility==='listed'?'selected':''}>Listed, but members are invited</option><option value="unlisted" ${g.visibility==='unlisted'?'selected':''}>Invite only (not listed)</option></select></label>
+ <fieldset><legend>Quick links (up to 24): the websites your group uses all the time, your chat, a sign-up form. Give links a shelf name to group them.</legend>${links.map((l,i)=>`<div class="row"><input name="ls${i}" placeholder="Shelf (optional)" value="${esc(l.section||'')}" style="flex:1"><input name="ll${i}" placeholder="Name" value="${esc(l.label)}" style="flex:1"><input name="lu${i}" placeholder="web address" value="${esc(l.url)}" style="flex:2"></div>`).join('')}</fieldset>
+ <button class="brhg-pill brhg-pill--gold">Save the page</button></form></div><h2 class="sp-h">How it looks</h2>`+preview;
+ const f=$('#gf');f.querySelectorAll('[name=cover]').forEach(r=>r.onchange=()=>{});
+ f.onsubmit=e=>{e.preventDefault();const d=formData(f);const ls=Array.from({length:24},(_,i)=>({label:d['ll'+i],url:d['lu'+i],section:d['ls'+i]||''})).filter(l=>l&&l.url);
+  go(async()=>{await api('POST',P+'/page',{cover:d.cover,purpose:d.purpose,about:d.about,meets:d.meets,contact:d.contact,visibility:d.visibility,links:ls});await load();say($('#msg'),'Saved. Your page is updated.',1)})};
+}
+async function people(){
+ let pub={};if(runs()){try{pub=await api('GET',P)}catch{}}
+ $('#main').innerHTML=`<div class="card brhg-panel"><h2>Members</h2>${S.members.map(m=>`<div class="row sp-person"><span class="av" aria-hidden="true">${esc(m.username.slice(0,2).toUpperCase())}</span><b>${esc(m.username)}</b><span class="muted">${esc(m.role)}</span>${org()&&m.username!==S.you.username?`${m.role==='member'?`<button class="brhg-pill sm" data-a="make_moderator" data-u="${esc(m.username)}">Make helper</button><button class="brhg-pill sm" data-a="make_organizer" data-u="${esc(m.username)}">Make organizer</button><button class="brhg-pill sm" data-a="remove" data-u="${esc(m.username)}">Remove</button>`:m.role==='moderator'?`<button class="brhg-pill sm" data-a="make_organizer" data-u="${esc(m.username)}">Make organizer</button><button class="brhg-pill sm" data-a="make_member" data-u="${esc(m.username)}">Make member</button>`:''}`:''}</div>`).join('')}</div>
+ ${runs()?`<div class="card brhg-panel"><h2>Waiting to join</h2>${(pub.join_requests||[]).map(j=>`<div class="row"><b>${esc(j.username)}</b><button class="brhg-pill sm" data-a="approve" data-u="${esc(j.username)}">Let in</button><button class="brhg-pill sm" data-a="decline" data-u="${esc(j.username)}">Decline</button></div>`).join('')||'<p class="muted">Nobody is waiting.</p>'}</div>
+ <div class="card brhg-panel"><h2>Invite people in</h2><p class="muted">Send this link by text or email. It works for 7 days or 25 people, and you can turn it off any time.</p><div class="row"><button class="brhg-pill brhg-pill--gold" id="mkinv">Make an invite link</button><button class="brhg-pill" id="rvinv" hidden>Turn this link off</button></div><p id="inv"></p></div>`:'<p class="muted">Want to bring someone in? Ask an organizer for an invite link.</p>'}`;
+ document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>go(async()=>{await api('POST',P+'/members',{action:b.dataset.a,username:b.dataset.u});await load()}));
+ let tok;const mk=$('#mkinv');if(mk)mk.onclick=()=>go(async()=>{const r=await api('POST',P+'/invites',{});tok=r.token;const link=new URL('group.html?g='+encodeURIComponent(slug)+'&invite='+encodeURIComponent(tok),location.href).href;$('#inv').innerHTML=`<input readonly value="${esc(link)}" style="width:100%" onclick="this.select()">`;$('#rvinv').hidden=false});
+ const rv=$('#rvinv');if(rv)rv.onclick=()=>go(async()=>{await api('POST',P+'/invites/revoke',{token:tok});$('#inv').textContent='That link no longer works.';rv.hidden=true});
+}
+function hand(){
+ $('#main').innerHTML=`<div class="card brhg-panel"><h2>Hand this group to its leaders</h2><p>The Hub set this group up. When its leader is ready, make a handover link and send it to them. When they open it with their own account, they become the organizer and run everything: the page, members, invites and partner rooms.</p>
+ <form id="hf"><label style="display:flex;gap:8px;align-items:center;color:inherit"><input type="checkbox" name="hub_stays"> Keep the Hub on as a helper (moderator) after the handover</label><button class="brhg-pill brhg-pill--gold">Make a handover link</button></form><p id="hl"></p><p class="muted">The link works once, for 14 days. The Hub's reviewers can still pause a group if it's reported, either way.</p></div>`;
+ $('#hf').onsubmit=e=>{e.preventDefault();go(async()=>{const r=await api('POST',P+'/handover',{hub_stays:e.target.hub_stays.checked});const link=new URL('handover.html?t='+encodeURIComponent(r.token),location.href).href;$('#hl').innerHTML=`<input readonly value="${esc(link)}" style="width:100%" onclick="this.select()"><br><span class="muted">Send this to the group's leader.</span>`})};
+}
+whoami().then(load);
+}
+</script>
+
+<script src="/ask-in-search.js" defer></script><script src="/assets/shell.js" defer></script>
+</body></html>
