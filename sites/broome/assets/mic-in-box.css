@@ -1,0 +1,12 @@
+/* mic-in-box.css (Sarge, Dec 16): one microphone inside the search box; the shell's separate Speak hidden on topic and folder pages; no "This category / Whole hub" picker */
+.vask-wrap.has-mib{position:relative;display:block}
+.vask-wrap.has-mib input{padding-right:132px!important}
+.mib{position:absolute!important;right:84px;top:50%;transform:translateY(-50%);width:40px;height:40px;min-height:0!important;padding:0!important;display:grid;place-items:center;border-radius:999px!important;border:0!important;background:transparent!important;color:#fff3dc!important;box-shadow:none!important;cursor:pointer}
+.mib:hover,.mib:focus-visible{background:rgba(255,255,255,.14)!important}
+.mib.rec{background:#8a1f2a!important;color:#fff!important}
+.mib span{display:none}
+.mib-wrap:not(:has(.vask)) .mib{right:8px}
+.mib-wrap:not(:has(.vask)) input{padding-right:56px!important}
+body:has(#q) #speakBtn,body[data-page="sub"] #speakBtn{display:none!important}
+#scope{display:none!important}
+.sbox{grid-template-columns:minmax(0,1fr)!important}

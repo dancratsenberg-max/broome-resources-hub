@@ -41,11 +41,11 @@ def convert(p, top, foot):
     cards = len(re.findall(r'<details class="lrow"', h))
     timed = len(re.findall(r'<details class="lrow"[^>]*data-schedule="\[\{', h))
     tplain = re.sub(r'<[^>]+>', '', title).strip()
-    band = (f'<section class="su-band wrap" aria-label="{html.escape(tplain)}">{crumbs}'
+    band = (f'<section class="su-band wrap" aria-label="{html.escape(html.unescape(tplain))}">{crumbs}'
             f'<div class="su-head"><h1>{title}</h1><div class="su-stats"><span><b>{cards}</b> listings</span>'
             f'<span><b>{timed}</b> with known hours</span></div></div>'
             f'<form class="su-find" role="search" onsubmit="return false"><input class="brhg-input" type="search" id="su-q" '
-            f'placeholder="Find in {html.escape(tplain)}" aria-label="Find in this folder" autocomplete="off">'
+            f'placeholder="Find in {html.escape(html.unescape(tplain))}" aria-label="Find in this folder" autocomplete="off">'
             f'<a class="brhg-pill brhg-pill--gold" href="/ask/">✨ Ask</a></form><p class="su-count" id="su-count" aria-live="polite"></p></section>\n')
     h = h[:hs] + top + '\n' + band + h[ms:]
     # old heading inside main is now in the band

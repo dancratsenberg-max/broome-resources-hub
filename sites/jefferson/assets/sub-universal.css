@@ -45,3 +45,8 @@ body[data-page="sub"] main.brh5-workspace:has(.brh5-content > .empty) > .brh-sli
 /* Dec 16 Sarge: phones: fewer header rows on folder pages (same tuck as the phone home screen). My stuff and the tour stay on desktop and in All tools. */
 @media (max-width:700px){body[data-page="sub"] #stuffBtn,body[data-page="sub"] #sh-tour-btn{display:none!important}}
 .brh-urgent-listing-pin .brh-pin-more{opacity:.85;font-size:.92em}
+
+/* Dec 16 Sarge (Dan): the same bright river as the topic pages, and the scam card at the top of the right panel */
+.su-band{background:linear-gradient(rgba(1,42,170,.16),rgba(1,42,170,.45) 60%,rgba(1,42,170,.86)),url('/images/scenic-river.webp') center 38%/cover!important;padding-top:26px!important;padding-bottom:14px!important;min-height:190px}
+.tt-scam{display:block;margin:0 0 12px;padding:12px 14px;border-radius:16px;border:1px solid rgba(232,196,106,.7);background:rgba(10,24,60,.72);color:#fff7e6!important;text-decoration:none}
+.tt-scam:hover{border-color:#f1d6a2}.tt-scam b{display:block;color:#e8c46a;font-size:1rem;margin-bottom:3px}.tt-scam span{font-size:.88rem;opacity:.92;line-height:1.35}
