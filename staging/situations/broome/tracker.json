@@ -900,7 +900,8 @@
   "title": "I need food and have no ID or address",
   "html": "food-no-id.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0006"
+  "queue_id": "S0006",
+  "also": []
  },
  "senior-meals": {
   "title": "I'm an older adult and need free meals",
@@ -1334,7 +1335,6 @@
    "S0607",
    "S0608",
    "S1653",
-   "S2738",
    "S2804",
    "S4051",
    "S4052",
@@ -1660,13 +1660,15 @@
   "title": "I have no money at all today",
   "html": "no-money-today.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0934"
+  "queue_id": "S0934",
+  "also": []
  },
  "unpaid-wages": {
   "title": "I did the work and wasn't paid",
   "html": "unpaid-wages.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0179"
+  "queue_id": "S0179",
+  "also": []
  },
  "job-with-record": {
   "title": "I need a job and have a record",
@@ -2062,19 +2064,22 @@
   "title": "I need a security guard license",
   "html": "security-guard.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1074"
+  "queue_id": "S1074",
+  "also": []
  },
  "food-handler": {
   "title": "I need a food handler or ServSafe certificate",
   "html": "food-handler.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1073"
+  "queue_id": "S1073",
+  "also": []
  },
  "forklift-osha": {
   "title": "I need a forklift, OSHA or safety card",
   "html": "forklift-osha.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1072"
+  "queue_id": "S1072",
+  "also": []
  },
  "veteran-work": {
   "title": "I'm a veteran and need civilian work",
@@ -3857,9 +3862,7 @@
    "S4907",
    "S4908",
    "S4788",
-   "S2740",
    "S3890",
-   "S3894",
    "N0022"
   ]
  },
@@ -3981,7 +3984,6 @@
    "S0778",
    "S1416",
    "S1419",
-   "S1469",
    "S2350",
    "S2397",
    "S2398",
@@ -3992,7 +3994,6 @@
    "S2403",
    "S2404",
    "S2405",
-   "S2406",
    "S2407",
    "S2408",
    "S2409",
@@ -4713,8 +4714,7 @@
    "S4185",
    "S4748",
    "S1978",
-   "S3558",
-   "S3892"
+   "S3558"
   ]
  },
  "emergency-prep": {
@@ -4810,7 +4810,6 @@
    "S2735",
    "S2736",
    "S2737",
-   "S2739",
    "S2741",
    "S3825",
    "S3827",
@@ -6433,8 +6432,7 @@
    "S2085",
    "S2086",
    "S0442",
-   "S0443",
-   "S3896"
+   "S0443"
   ]
  },
  "end-of-life": {
@@ -7445,6 +7443,21 @@
    "S0078",
    "S4186",
    "S4187"
+  ]
+ },
+ "community-violence": {
+  "title": "There's been a shooting or fighting near me, or I'm worried about gangs or retaliation",
+  "html": "community-violence.html",
+  "checked": "Dec 17, 2026",
+  "also": [
+   "S2738",
+   "S2739",
+   "S2740",
+   "S3892",
+   "S3894",
+   "S3896",
+   "S1469",
+   "S2406"
   ]
  }
 }
