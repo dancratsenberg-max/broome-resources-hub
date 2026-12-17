@@ -61714,7 +61714,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"groceries-and-food-stores--convenience-stores"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -61736,7 +61736,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-11434",
@@ -118355,7 +118359,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"wholesale-distribution-and-logistics--wholesale-supplies"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -118378,7 +118382,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2007-10-12 (DOS ID 3579634; listed as “SANRAI INTERNATIONAL, LLC”)."
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-12718",
@@ -151278,7 +151286,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"professional-and-business-services--accountants"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -151292,7 +151300,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 2005-12-16 (DOS ID 3293901; listed as “PRE-HOSPITAL BILLING SOLUTIONS, INC.”)."
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-1351",
@@ -304107,7 +304119,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "restaurants-and-dining--restaurants"
-]
+],
+"pulled": "Food-inspection row for Carlisle Hills (listed as P-2977). Dec 17 Sarge."
 },
 {
 "id": "P-17201",
@@ -307371,13 +307384,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"pets-and-animals--emergency-vets"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "checked_url": "https://www.vet.cornell.edu/hospitals/janet-l-swanson-wildlife-hospital",
 "fill_note": "detail read from the org's own site",
-"overview": "This page is for the Janet L. Swanson Wildlife Hospital."
+"overview": "This page is for the Janet L. Swanson Wildlife Hospital.",
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-17260",
@@ -307949,14 +307966,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"pets-and-animals--emergency-vets"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "website_parent": "https://www.vet.cornell.edu/hospitals/equine-hospital",
 "checked_url": "https://www.vet.cornell.edu/hospitals/nemo-farm-animal-hospital",
 "town_source": "read from the listing address (Dec 14)",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-17270",
@@ -335535,7 +335556,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Environmental-permit row; Homestead Village is listed as P-7974. Dec 17 Sarge."
 },
 {
 "id": "P-17833",
@@ -335569,7 +335591,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Environmental-permit row; Homestead Village is listed as P-7974. Dec 17 Sarge."
 },
 {
 "id": "P-17834",
@@ -349757,7 +349780,8 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-17093 UHS Binghamton General (same address). Dec 17 Sarge."
 },
 {
 "id": "P-18207",
@@ -365134,7 +365158,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--rental-applications-and-waiting-lists"
+"outdoor-adventure--kayaking"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -365151,7 +365175,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2024-02-06 (DOS ID 7248181; listed as “TAKE ADVENTURES EVERYDAY, LLC”)."
 ]
-}
+},
+"moved_from": [
+"housing--rental-applications-and-waiting-lists"
+],
+"refresh_card": true
 },
 {
 "id": "P-18590",
@@ -432427,7 +432455,8 @@
 "housing--affordable-housing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "South Jefferson Housing DFC is in Jefferson County. Dec 17 Sarge."
 },
 {
 "id": "P-20515",
@@ -435225,7 +435254,8 @@
 "housing--affordable-housing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Clayton Housing DFC is in Jefferson County. Dec 17 Sarge."
 },
 {
 "id": "P-20594",
@@ -466136,7 +466166,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--rental-applications-and-waiting-lists"
+"event-venues-and-services--event-halls"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -466152,7 +466182,11 @@
 "facts": [
 "Holds a NYS Department of Health food service permit (food service establishment); last inspected 2026-09-15."
 ]
-}
+},
+"moved_from": [
+"housing--rental-applications-and-waiting-lists"
+],
+"refresh_card": true
 },
 {
 "id": "P-21476",
@@ -491082,7 +491116,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--affordable-housing"
+"home-property-and-trades--general-contractors"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -491101,7 +491135,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"moved_from": [
+"housing--affordable-housing"
+],
+"refresh_card": true
 },
 {
 "id": "P-21941",
@@ -503575,7 +503613,8 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the organization's own page",
 "website_was": "http://www.lourdes.com",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of P-382 Guthrie Lourdes Hospital (same address). Dec 17 Sarge."
 },
 {
 "id": "P-22198",
@@ -584621,7 +584660,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--surgeons-and-anesthesia"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -584629,7 +584668,10 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "website_dead": "https://www.samburskyaesthetics.com/dr-geremie-palombaro/?utm_source=Google&utm_medium=GBP&utm_id=Provider",
 "refresh_card": true,
-"town_was": "Village Of Johnson City"
+"town_was": "Village Of Johnson City",
+"moved_from": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "P-24325",
@@ -584785,7 +584827,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--surgeons-and-anesthesia"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -584818,7 +584860,10 @@
 ]
 },
 "town_was": "Village Of Johnson City",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "P-2433",
@@ -585193,11 +585238,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://www.nyuhs.org/choose-a-provider/kenneth-t-wong-md"
+"website_was": "https://www.nyuhs.org/choose-a-provider/kenneth-t-wong-md",
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-24337",
@@ -585479,7 +585528,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--surgeons-and-anesthesia"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -585513,7 +585562,10 @@
 ]
 },
 "town_was": "Village Of Johnson City",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "P-24342",
@@ -585543,7 +585595,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--surgeons-and-anesthesia"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -585576,7 +585628,10 @@
 ]
 },
 "town_was": "Village Of Johnson City",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "P-24343",
@@ -591366,13 +591421,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "P-24493",
@@ -591438,7 +591496,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -591446,7 +591504,10 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "website_dead": "https://healthcare.ascension.org/doctors/1568789469/hemal-shah-binghamton-ny",
 "refresh_card": true,
-"town_was": "City Of Binghamton"
+"town_was": "City Of Binghamton",
+"moved_from": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "P-24495",
@@ -592063,7 +592124,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -592071,7 +592132,10 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "website_dead": "https://healthcare.ascension.org/doctors/1629228549/ratnakishore-pallapothu-binghamton-ny",
 "refresh_card": true,
-"town_was": "City Of Binghamton"
+"town_was": "City Of Binghamton",
+"moved_from": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "P-24506",
@@ -660908,7 +660972,8 @@
 "placed_by": "",
 "website_parent": "https://www.wesoldieron.org/",
 "overview": "Soldier On’s page describes its Housing Services.",
-"checked_url": "https://www.wesoldieron.org/expanding-panels-services/housing-services"
+"checked_url": "https://www.wesoldieron.org/expanding-panels-services/housing-services",
+"pulled": "Pittsfield, MA program, not Broome. Dec 17 Sarge."
 },
 {
 "id": "P-26242",
@@ -687734,7 +687799,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-26923",
@@ -689553,7 +689619,8 @@
 "date_checked": "",
 "placed_by": "",
 "website_was": "http://www.adirondackhealth.org/mercy-living-center/",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-26971",
@@ -692423,7 +692490,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the organization's own page",
 "refresh_card": true,
-"website_was": "https://www.upstate.edu/community/patients-families/your-hospital-stay/case-management.php"
+"website_was": "https://www.upstate.edu/community/patients-families/your-hospital-stay/case-management.php",
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-27041",
@@ -694978,7 +695046,8 @@
 "website_check": "could not check from our checker 2026-12-14 (ERR ServerDisconnectedError)",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the organization's own site",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-27102",
@@ -696261,7 +696330,8 @@
 ],
 "checked_url": "https://www.albanymed.org/glensfalls/about-glens-falls-hospital/community-services-glens-falls-hospital/amandas-house-glens-falls-hospital/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-27133",
@@ -696295,7 +696365,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-27134",
@@ -697527,7 +697598,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-27165",
@@ -699296,7 +699368,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-27211",
@@ -699343,7 +699416,8 @@
 "Pressure relief"
 ],
 "checked_url": "https://www.albanymed.org/location/wound-healing-center-glens-falls-hospital/",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out-of-area program (not in or near Broome County). Dec 17 Sarge."
 },
 {
 "id": "P-27213",
@@ -705719,14 +705793,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--rental-applications-and-waiting-lists"
+"event-venues-and-services--party-rentals"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "The link leads to a Facebook login page for the Midtown Tent Facebook page.",
 "checked_url": "https://www.facebook.com/login/?next=https://www.facebook.com/midtowntent",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"moved_from": [
+"housing--rental-applications-and-waiting-lists"
+],
+"refresh_card": true
 },
 {
 "id": "P-2857",
@@ -742663,10 +742741,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--rental-applications-and-waiting-lists"
+"shopping-and-retail--books-and-music-stores"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"moved_from": [
+"housing--rental-applications-and-waiting-lists"
+],
+"refresh_card": true
 },
 {
 "id": "P-4478",
@@ -745890,11 +745972,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--rental-applications-and-waiting-lists"
+"pets-and-animals--veterinary-clinics"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"housing--rental-applications-and-waiting-lists"
+],
+"refresh_card": true
 },
 {
 "id": "P-4536",
@@ -861402,7 +861488,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--rental-applications-and-waiting-lists"
+"home-property-and-trades--truck-rental"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -861421,7 +861507,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"housing--rental-applications-and-waiting-lists"
+],
+"refresh_card": true
 },
 {
 "id": "P-7369",
@@ -955772,7 +955862,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"professional-and-business-services--accountants"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -955786,7 +955876,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 2005-12-16 (DOS ID 3293901; listed as “PRE-HOSPITAL BILLING SOLUTIONS, INC.”)."
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-987",
@@ -992405,13 +992499,17 @@
 "category": "Healthcare",
 "source": "https://www.nyuhs.org/news-search/remember-be-mindful-during-summertime-activities-prevent-injuries",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.nyuhs.org/news-search/remember-be-mindful-during-summertime-activities-prevent-injuries",
 "date_checked": "",
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 33200",
-"added": "2026-12-14"
+"added": "2026-12-14",
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28090",
@@ -998196,7 +998294,7 @@
 "category": "Healthcare",
 "source": "https://www.nyuhs.org/choose-a-provider/vinita-kukkar-md",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.nyuhs.org/choose-a-provider/vinita-kukkar-md",
 "date_checked": "2026-12-14",
@@ -998223,7 +998321,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28274",
@@ -1001393,7 +1001495,7 @@
 "category": "Healthcare",
 "source": "https://www.nyuhs.org/choose-a-provider/rafshan-amin-md",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.nyuhs.org/choose-a-provider/rafshan-amin-md",
 "date_checked": "2026-12-14",
@@ -1001420,7 +1001522,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28372",
@@ -1001542,7 +1001648,7 @@
 "category": "Healthcare",
 "source": "https://www.nyuhs.org/choose-a-provider/owais-gul-md",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.nyuhs.org/choose-a-provider/owais-gul-md",
 "date_checked": "2026-12-14",
@@ -1001569,7 +1001675,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28376",
@@ -1001662,7 +1001772,7 @@
 "category": "Healthcare",
 "source": "https://www.nyuhs.org/choose-a-provider/tooba-ali-md",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.nyuhs.org/choose-a-provider/tooba-ali-md",
 "date_checked": "2026-12-14",
@@ -1001689,7 +1001799,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28379",
@@ -1001706,7 +1001820,7 @@
 "category": "Healthcare",
 "source": "https://www.nyuhs.org/choose-a-provider/nadia-chaudhary-md",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.nyuhs.org/choose-a-provider/nadia-chaudhary-md",
 "date_checked": "2026-12-14",
@@ -1001733,7 +1001847,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28380",
@@ -1002202,7 +1002320,7 @@
 "category": "Healthcare",
 "source": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "date_checked": "",
@@ -1002223,7 +1002341,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28394",
@@ -1002558,7 +1002680,7 @@
 "category": "Healthcare",
 "source": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "date_checked": "2026-12-14",
@@ -1002579,7 +1002701,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28404",
@@ -1002701,7 +1002827,7 @@
 "category": "Healthcare",
 "source": "https://omh.ny.gov/omhweb/facilities/bipc/",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://omh.ny.gov/omhweb/facilities/bipc/",
 "date_checked": "2026-12-14",
@@ -1002728,7 +1002854,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28408",
@@ -1002789,13 +1002919,17 @@
 "category": "Healthcare",
 "source": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "date_checked": "",
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 38953",
-"added": "2026-12-14"
+"added": "2026-12-14",
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28410",
@@ -1002812,7 +1002946,7 @@
 "category": "Healthcare",
 "source": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "date_checked": "",
@@ -1002833,7 +1002967,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28411",
@@ -1002873,7 +1003011,7 @@
 "category": "Healthcare",
 "source": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "date_checked": "2026-12-14",
@@ -1002900,7 +1003038,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28413",
@@ -1004622,7 +1004764,7 @@
 "category": "Healthcare",
 "source": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
 "date_checked": "2026-12-14",
@@ -1004643,7 +1004785,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28462",
@@ -1004742,7 +1004888,7 @@
 "category": "Healthcare",
 "source": "https://www.nyuhs.org/location-search/uhs-binghamton-general-hospital",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.nyuhs.org/location-search/uhs-binghamton-general-hospital",
 "date_checked": "",
@@ -1004763,7 +1004909,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28465",
@@ -1007391,7 +1007541,7 @@
 "category": "Healthcare",
 "source": "https://www.nyuhs.org/choose-a-provider/sagarkumar-patel-np",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
 "checked_url": "https://www.nyuhs.org/choose-a-provider/sagarkumar-patel-np",
 "date_checked": "2026-12-14",
@@ -1007418,7 +1007568,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"healthcare--hospitals"
+],
+"refresh_card": true
 },
 {
 "id": "P-28540",
