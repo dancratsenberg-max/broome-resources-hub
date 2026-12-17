@@ -43,7 +43,7 @@ def convert(p, top, foot):
     tplain = re.sub(r'<[^>]+>', '', title).strip()
     band = (f'<section class="su-band wrap" aria-label="{html.escape(html.unescape(tplain))}">{crumbs}'
             f'<div class="su-head"><h1>{title}</h1><div class="su-stats"><span><b>{cards}</b> listings</span>'
-            f'<span><b>{timed}</b> with known hours</span></div></div>'
+            (f'<span><b>{timed}</b> with known hours</span>' if timed else '')+'</div></div>'
             f'<form class="su-find" role="search" onsubmit="return false"><input class="brhg-input" type="search" id="su-q" '
             f'placeholder="Find in {html.escape(html.unescape(tplain))}" aria-label="Find in this folder" autocomplete="off">'
             f'<a class="brhg-pill brhg-pill--gold" href="/ask/">✨ Ask</a></form><p class="su-count" id="su-count" aria-live="polite"></p></section>\n')

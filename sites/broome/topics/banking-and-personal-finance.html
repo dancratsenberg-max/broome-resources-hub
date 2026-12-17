@@ -373,7 +373,7 @@ function results(){
 function hl(s){const T=terms(st.q).flat().filter(t=>t.length>1);let o=esc(s);if(!T.length)return o;const re=new RegExp('('+T.map(t=>esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');return o.replace(re,'<mark>$1</mark>')}
 
 function renderAll(){renderStats();renderShelves();renderChips();renderView();store.set('brh-tpl',{view:st.view})}
-function renderStats(){const r=results();$('#stats').innerHTML=`<div><b>${r.length}</b>${st.q||st.town||st.day||st.tod||st.local||st.phone||st.shelf?'match now':'listings'}</div><div><b>${SHELVES.filter(s=>s.items.length&&s.no!=='19.99'&&s.slug!=='unsorted').length}</b>topics</div><div><b>${ALL.filter(i=>i.sch&&i.sch.length).length}</b>with known hours</div>`}
+function renderStats(){const r=results();$('#stats').innerHTML=`<div><b>${r.length}</b>${st.q||st.town||st.day||st.tod||st.local||st.phone||st.shelf?'match now':'listings'}</div><div><b>${SHELVES.filter(s=>s.items.length&&s.no!=='19.99'&&s.slug!=='unsorted').length}</b>topics</div>${(()=>{const k=ALL.filter(i=>i.sch&&i.sch.length).length;return k?`<div><b>${k}</b>with known hours</div>`:''})()}`}
 
 function renderShelves(){
  const T=terms(st.q);
