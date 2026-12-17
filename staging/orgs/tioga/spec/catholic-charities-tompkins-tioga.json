@@ -15,14 +15,18 @@
   "TI-2599",
   "TI-3028",
   "TI-4463",
-  "TI-2069"
+  "TI-2069",
+  "TI-0639",
+  "TI-2982",
+  "TI-3650",
+  "TI-4149"
  ],
  "related_ids": [
   "TI-0639",
   "TI-2391",
   "TI-4332"
  ],
- "lead": "Catholic Charities of Tompkins/Tioga runs the **Tioga Outreach Center in Nichols**, with a food pantry, clothing closet, emergency financial help, employment help, SNAP help and Wheels to Work. It also runs youth and developmental disability programs in Tioga County.[s1][s2]",
+ "lead": "Catholic Charities of Tompkins/Tioga runs the **Tioga Outreach Center in Nichols**, with a food pantry, clothing closet, emergency financial help, employment help, SNAP help and Wheels to Work. It also runs youth and developmental disability programs in Tioga County.[s1][s2][s3]",
  "infobox": [
   [
    "Type",
@@ -33,8 +37,16 @@
    "932 W. River Rd, Nichols, NY 13812"
   ],
   [
+   "Mailing address",
+   "PO Box 69, Nichols, NY 13812"
+  ],
+  [
    "Phone",
    "(607) 414-1023"
+  ],
+  [
+   "Office hours",
+   "Tue–Fri 9am–12:15pm and 1–3:15pm. Mon closed to the public except emergencies and appointments. Closed Sat and Sun."
   ],
   [
    "Website",
@@ -44,7 +56,7 @@
  "programs": [
   {
    "name": "Food pantry and clothing closet",
-   "text": "At the Tioga Outreach Center.[s2]",
+   "text": "At the Tioga Outreach Center.[s3]",
    "ids": [
     "TI-4112",
     "TI-4124"
@@ -60,17 +72,18 @@
   },
   {
    "name": "Employment help and Wheels to Work",
-   "text": "Job help and help getting a car to get to work.[s2]",
+   "text": "Job help and help getting a car to get to work.[s3]",
    "ids": [
     "TI-2018"
    ]
   },
   {
    "name": "Youth Engagement Services",
-   "text": "Mentoring for youth ages 9 to 17 in Tioga and Tompkins counties, and school programs.[s3]",
+   "text": "Mentoring for youth ages 9 to 17 in Tioga and Tompkins counties, and school programs.[s4]",
    "ids": [
     "TI-4463",
-    "TI-2069"
+    "TI-2069",
+    "TI-4149"
    ]
   },
   {
@@ -89,6 +102,14 @@
     "TI-2024",
     "TI-3028"
    ]
+  },
+  {
+   "name": "SNAP help and Community Kitchen",
+   "text": "The Nichols office lists nutrition outreach and SNAP help, and a Community Kitchen and food rescue program.[s1]",
+   "ids": [
+    "TI-3650",
+    "TI-2982"
+   ]
   }
  ],
  "locations": [
@@ -96,16 +117,24 @@
    "name": "Tioga Outreach Center",
    "address": "932 W. River Rd, Nichols, NY 13812",
    "phone": "(607) 414-1023",
-   "id": "TI-2556"
+   "id": "TI-2556",
+   "hours": "Tue–Fri 9am–12:15pm and 1–3:15pm. Monday closed to the public but open for emergencies and appointments. Closed Sat and Sun.[s1]"
   }
  ],
  "help": [
-  "Call (607) 414-1023.[s2]"
+  "Call (607) 414-1023 during office hours.[s1]",
+  "On Mondays the office is closed to the public, but open for emergencies and by appointment.[s1]"
  ],
  "call_ahead": [
-  "The Nichols office moved from 139 Roki Blvd to 932 West River Road.[s4] Some county pages and listings still show the old address. Pantry hours aren't published on the sources we could read, so call before you go."
+  "The Nichols office moved from 139 Roki Blvd to 932 West River Road.[s5] Hub listings TI-0639 and TI-2982 still show the old Roki Blvd address, and some other pages do too. The Catholic Charities site does not give food pantry hours separately and does not say who qualifies or what anything costs, so call before you go.[s1]"
  ],
  "sources": [
+  {
+   "t": "Catholic Charities of Tompkins/Tioga — home page (Tioga County, Nichols office)",
+   "url": "http://www.catholiccharitiestt.org/",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
   {
    "t": "NYS Navigator — Catholic Charities of Tompkins/Tioga",
    "url": "https://www.nysnavigator.org/family-resources/resource-map/catholic-charities-of-tompkins-tioga",
