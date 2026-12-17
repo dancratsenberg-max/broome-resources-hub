@@ -87,7 +87,7 @@ for county in ['broome','tioga','jefferson']:
         m=re.search(r'<h1[^>]*>(.*?)</h1>',t,re.S); 
         if not m: continue
         title=_h.unescape(re.sub(r'<[^>]+>','',m.group(1))).strip()
-        aka=re.search(r'Also known as ([^;<]+)',t); aka=_h.unescape(aka.group(1)).strip() if aka else ''
+        aka=re.search(r'[Aa]lso known as ([^;.)]+)',re.sub(r'<[^>]+>','',t)); aka=_h.unescape(aka.group(1)).strip() if aka else ''
         orgs.append(['/org/'+os.path.basename(f).replace('.html',''),title,aka])
         for w in re.findall(r'[a-z]+',(title+' '+aka).lower()):
             if len(w)>2 and w not in vocab: vocab.append(w); freq[w]=freq.get(w,0)+50
