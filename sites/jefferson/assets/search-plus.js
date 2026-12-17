@@ -37,7 +37,7 @@ var C=[
  {re:/\b(glasses|eye ?glasses|eye exam|eyes|vision)\b/,say:'eye care and glasses',t:['vision','eye care','optometrist','eyeglasses','glasses'],shelf:/vision|dental|health/},
  {re:/\b(sick|fever|flu|cough|doctor|clinic|urgent care|checkup|physical)\b/,say:'doctors and clinics',t:['urgent care','clinic','primary care','health center','doctor'],shelf:/health/},
  {re:/\b(pills?|prescriptions?|meds|medicine|pharmacy|insulin)\b/,say:'pharmacies and help paying for medicine',t:['pharmacy','prescription','prescriptions','medication'],shelf:/medication|pharmac|health/},
- {re:/\b(no heat|furnace|heating|cold house|heat bill|oil|propane|kerosene)\b/,say:'heating help',t:['heap','heating assistance','heating','energy assistance','fuel'],shelf:/utility|heating|energy/},
+ {re:/\b(no heat|heat (is |was |got )?(already |just )?(off|out|shut off|cut off)|furnace|boiler|heating|cold house|heat bill|oil|propane|kerosene)\b/,say:'staying warm and getting the heat back on',t:['warming center','warming','heating assistance','heating','energy assistance','fuel','heap'],shelf:/warming|utility|heating|energy/},
  {re:/\b(lights|electric|power) (off|bill|shut)|shut ?off notice|nyseg\b/,say:'help with utility bills',t:['utility assistance','heap','energy assistance','shutoff','utility'],shelf:/utility|heating|bills/},
  {re:/\b(evict(ed|ion)?|kicked out|landlord|rent)\b/,say:'rent help and tenant rights',t:['rental assistance','rent','eviction','tenant','housing'],shelf:/housing|rent|legal/},
  {re:/\b(homeless|sleep tonight|nowhere to (sleep|stay|go)|shelter|place to stay)\b/,say:'shelters and housing help',t:['shelter','emergency shelter','housing','code blue','warming center'],shelf:/shelter|housing/},

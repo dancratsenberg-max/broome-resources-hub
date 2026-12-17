@@ -31,6 +31,10 @@
       (w.days || []).forEach(function (x) {
         if (x.d !== NOW.dow) return;
         var s = toMin(x.start), e = toMin(x.end), st = 'later';
+        // Dec 16 Sarge (Maxine audit): drop impossible slots (66:00, end before start); an all-day 00:00-23:59 slot is a
+        // placeholder, not proof a place is open, so it shows as "Call for times".
+        if ((s != null && (s < 0 || s >= 1440)) || (e != null && (e > 1440 || (s != null && e <= s)))) return;
+        if (s === 0 && e != null && e >= 1439) { s = null; e = null; }
         if (s != null && e != null) st = NOW.min >= e ? 'done' : (NOW.min >= s ? 'now' : 'later');
         else if (s == null) st = 'unknown';
         out.push({ w: w, x: x, st: st, s: s == null ? 9999 : s });
@@ -38,7 +42,8 @@
     });
     var rank = { now: 0, later: 1, unknown: 2, done: 3 };
     out.sort(function (a, b) { return rank[a.st] - rank[b.st] || a.s - b.s; });
-    return out;
+    var seen = {};
+    return out.filter(function (r) { if (seen[r.w.id]) return false; seen[r.w.id] = 1; return true; });
   }
   function badge(st) {
     return st === 'now' ? '<span class="tb-badge tb-now">Open now</span>' : st === 'later' ? '<span class="tb-badge">Later today</span>' :
@@ -75,6 +80,7 @@
     var evToday = (D.events || []).filter(function (e) { return e.cat !== 'Food & meals' && e.date <= NOW.iso && (e.end_date || e.date) >= NOW.iso; });
     var openNow = food.filter(function (r) { return r.st === 'now'; }).length;
     var h = '<p class="tb-date">' + esc(dayName(NOW.iso)) + ' · ' + (openNow ? openNow + ' food place' + (openNow > 1 ? 's' : '') + ' open right now' : 'Times below are for today') + '</p>';
+    if (!openNow) h += '<p class="tb-211">No food place with listed hours is open right now. <a href="tel:211">Call 211</a> and ask what may be open tonight.</p>';
     h += '<nav class="tb-jump" aria-label="On this page"><a href="#tb-food">Food &amp; meals today</a><a href="#tb-soon">Free meals coming up</a><a href="#tb-basics">Clothing &amp; basics</a><a href="#tb-events">Happening today</a></nav>';
     h += section('tb-food', 'Food &amp; meals open today', 'Pantries, community meals and food boxes with hours for today, from each place\'s own listing.',
       placeList(food), 'Nothing with listed hours today. Try <a href="/topics/food-assistance.html">Food Assistance</a> or <a href="/topics/community-meals.html">Community Meals</a> and call ahead.');

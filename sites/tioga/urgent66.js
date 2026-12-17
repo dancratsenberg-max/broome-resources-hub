@@ -12,6 +12,7 @@
     if (/\b(suicid(?:e|al)|kill myself|end my life|self harm|hurt myself|want to die|crisis help|mental health crisis|don'?t want to (?:be alive|live)|do not want to (?:be alive|live)|need help right now|end it all|(?:don'?t|do not) want to be here anymore|no reason to live|better off dead|take all (?:of )?my pills|cutting myself|killing myself|hurting myself|suicidio|suicidarme|suicidarse|quiero morir(?:me)?|me quiero morir|me quiero matar|quiero matarme|no quiero vivir|quitarme la vida|hacerme dano|wish i (?:was|were) (?:dead|never born)|better off without me|no point (?:in|to) (?:living|life)|(?:ready|going|about) to end it(?! with| my| the| a)|end(?:ing)? it tonight|(?:don'?t|do not) want to wake up|nobody would miss me|want to disappear forever|(?:can'?t|cannot|can not) go on$|(?:painless|easy|quick|best) ways? to (?:die|kill myself)|ways to die|how many pills (?:would|does it|to take)|(?:took|taken|swallowed) (?:too many|a bunch of|all (?:of )?my) pills|wants? to (?:kill|hurt) (?:himself|herself|themselves)(?! (?:less|more|at |in |on ))|going to (?:kill|hurt) (?:himself|herself|themselves)|quiero acabar con mi vida|me voy a matar)\b/.test(t) || /^(?:(?:call|text|dial|text home to) )?(?:988|741741)$/.test(t)) return 'crisis';
     if (/\b(domestic violence|domestic abuse|unsafe relationship|being abused|abusive (?:partner|husband|wife|boyfriend|girlfriend|relationship)|stalking|being stalked|sexual assault|raped|rape crisis|(?:hits|beats|chokes|hitting|beating|choking) me|violencia domestica|violencia en (?:el hogar|la casa)|abuso sexual|agresion sexual|me violaron|me (?:pega|golpea|esta pegando|esta golpeando)|(?:he|she|they|my (?:husband|wife|partner|boyfriend|girlfriend|ex|dad|mom|father|mother|stepdad|stepmom|parents?|uncle|brother|sister)|[a-z]+'s (?:boyfriend|girlfriend)) (?:\w+ )?(?:hit|punched|slapped|kicked|pushed|shoved|choked|strangled|grabbed|burned|hurts?) me|(?:threw|throws|throwing) things at me|(?:threatened|threatens|going|gonna|said (?:he|she|they)(?:'ll| will)) (?:to )?kill me|(?:will|'ll) kill me|knife to my throat|(?:afraid|scared|terrified) of my (?:husband|wife|partner|boyfriend|girlfriend|ex|dad|mom|father|mother|stepdad|stepfather)|(?:afraid|scared|terrified) to go home$|(?:won'?t|will not|doesn'?t|does not) let me leave|locks? me (?:in|up)|abuser(?! of)|sexually (?:assaulted|abused)|(?:i was|i'?ve been|been) (?:assaulted|molested)(?! by a| by the)|forc(?:e|es|ed|ing) me to have sex|(?:ex|he|she|someone|boyfriend|husband) (?:is |keeps |kept )?following me(?! on)|hurts? my (?:kids|children|baby)|(?:me|nos) (?:amenaza|amenazo) de muerte|tengo miedo de mi (?:esposo|pareja|novio|marido)|(?:controls?|controlling) (?:all )?(?:of )?my (?:money|life|phone|every move)|(?:keeps?|kept) showing up (?:at|outside) (?:my )?(?:work|home|house|school)|(?:i )?(?:couldn'?t|could not) say no(?: to (?:him|her|them))?$|(?:he|she|they|someone|boyfriend|girlfriend|stepdad|stepfather|uncle) (?:\w+ )?touch(?:es|ed|ing) me)\b/.test(t)) return 'safety';
     if (!/\b(animal|pet|dog|cat) shelters?\b/.test(t) && /\b(no place to sleep|nowhere to sleep|nowhere to go tonight|homeless|freezing outside|warming (?:center|shelter|place|station)s?|code blue|(?:need|find) (?:a )?(?:shelter|place to sleep)|shelters? (?:tonight|near me)|emergency (?:shelter|housing)|sleeping (?:outside|in (?:my )?car)|no tengo donde dormir|sin hogar|necesito (?:un )?refugio|refugio (?:para )?esta noche|albergue)\b/.test(t)) return 'shelter';
+    if (/\b(?:my )?(?:heat|heater|furnace|boiler|heating)(?: is| has| got| was)?(?: already| just| been)? (?:off|out|shut off|turned off|cut off|broken|broke|not working|stopped working|went out|died)\b|\bno (?:heat|heating)\b|\b(?:they|nyseg|the gas company|landlord) (?:shut|turned|cut) (?:off )?(?:my |the )?(?:heat|gas)(?: off)?\b|\b(?:ran|run|running) out of (?:oil|propane|kerosene|fuel|heating oil)\b|\bhouse is (?:freezing|too cold)\b|\bsin calefaccion\b|\bno tengo calefaccion\b/.test(t)) return 'heat';
     return '';
   }
   function classify(value) {
@@ -27,7 +28,8 @@
     emergency: 'For immediate danger or a medical emergency, use the emergency call option.',
     crisis: 'If you or someone else needs crisis support, open the call and text options.',
     safety: 'If you are in immediate danger and it is safe to call, use the emergency call option.',
-    shelter: 'If exposure is life-threatening, use the emergency call option.'
+    shelter: 'If exposure is life-threatening, use the emergency call option.',
+    heat: 'No heat? Get warm first: a warming center or a warm public place. If the cold is putting someone in danger, call 911.'
   };
   const panels = new WeakMap();
 
@@ -71,6 +73,11 @@
     link.href = home;
     link.textContent = 'Open immediate help and crisis contacts';
     panel.append(heading, description, numbers(), link);
+    if (found === 'heat') {
+      [['/sub/emergency-shelter--warming-and-cooling-centers.html', 'Warming centers'], ['/sub/emergency-shelter--shelters-tonight.html', 'Shelter tonight'], ['/sub/money-bills-and-benefits--utility-and-heating-help.html', 'Help getting the heat back on']].forEach(([h, txt]) => {
+        const row = document.createElement('p'); const a = document.createElement('a'); a.href = h; a.textContent = txt; row.append(a); panel.append(row);
+      });
+    }
     if (found === 'safety' || found === 'shelter') {
       const related = document.createElement('a');
       related.href = found === 'safety' ? '/cat/safety-and-crisis-help.html' : '/sub/emergency-shelter--shelters-tonight.html';
@@ -85,4 +92,7 @@
     if (event.target.matches?.(fields)) update(event.target);
   }, true);
   document.querySelectorAll(fields).forEach(update);
+  // Dec 16 Sarge: search pages fill the box from ?q= after this runs, so check again once the page has loaded.
+  const recheck = () => document.querySelectorAll(fields).forEach(update);
+  window.addEventListener('load', () => { recheck(); setTimeout(recheck, 900); });
 })();

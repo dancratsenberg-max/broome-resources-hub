@@ -85,7 +85,7 @@
     if (!a) return;
     var anchor = anchorOf(field), p = panelsAfter(anchor, field);
     var tier = a.tier;
-    if (tier === 'none' && a.deployedKind === 'shelter') {
+    if (tier === 'none' && (a.deployedKind === 'shelter' || a.deployedKind === 'heat')) {
       // the live shelter panel stays exactly as urgent66 drew it
       if (p.own) p.own.remove();
       if (p.live) { p.live.hidden = false; p.live.removeAttribute('data-tier'); oneSpot(p.live); }
