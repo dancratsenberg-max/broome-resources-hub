@@ -36,6 +36,7 @@ Broome County, NY. Free, plain-language directory of local help and everyday pla
 - 2026-12-17 · [Organization pages](https://resourcehubs.org/org/index.html): Some organizations now have one page with every program they run, how to reach them and where they are. Search their name or short name.
 - 2026-12-17 · [Cleaner pages](https://resourcehubs.org/): One Find My Situation card on the homepage, topic pages that show a topic in the middle when you tap it, and every listing page in the Hub's blue look.
 - 2026-12-17 · [This guide](https://resourcehubs.org/ai-guide/): A page that explains how to use the Hub, for people and for their own AI, with what's new since your QR code.
+- 2026-12-17 · [Recovery and mental health in search](https://resourcehubs.org/search.html): Search understands words like Narcan, Suboxone, relapse, NA meeting, my son is using, hearing voices, PTSD, psych ward and quit vaping, and sends you to the right guide. Places that help with recovery or mental health are tagged more carefully, so massage, physical therapy and towing 'recovery' no longer show up.
 
 ## Categories and topics
 ### [Addiction & Recovery](https://resourcehubs.org/cat/addiction-and-recovery.html)

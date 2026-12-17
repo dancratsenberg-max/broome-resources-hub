@@ -41,6 +41,9 @@ for county in ['broome','tioga','jefferson']:
         lab,urg,g,q=MAP[key]
         gl=[[s,titles.get(s,'')] for s in g if s in have]
         sits.append({'k':key,'label':lab,'urgent':urg,'guides':gl,'q':q,'ph':sorted(set(fr['ph']))})
+    # Dec 17: Sarge's recovery + mental health situations (tools/search/sarge_phrases.json)
+    for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'sarge_phrases.json'))):
+        sits.append({'k':'sg:'+x['label'],'label':x['label'],'urgent':x['urgent'],'guides':[[g,titles.get(g,'')] for g in x['guides'] if g in have],'q':x['q'],'ph':sorted(set(x['ph']))})
     # Dec 17: everyday situations (Maxine + Annabelle): one search match per shelf, linked to its shelf page
     evp=f'{root}/data/everyday-situations.json'
     if os.path.exists(evp):

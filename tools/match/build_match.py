@@ -11,8 +11,8 @@ TAGS = [
  ('disab',    r'disabilit|disabled|accessib|wheelchair|independent living|\bada\b|special needs|opwdd|developmental'),
  ('deaf',     r'\bdeaf|hard of hearing|\basl\b|hearing'),
  ('blind',    r'\bblind|low vision|visually impaired|vision'),
- ('recov',    r'recovery|addiction|substance|\bsud\b|sober|alcohol|opioid|suboxone|methadone|\bmat\b|narcan|naloxone|harm reduction|alcoholics anonymous|narcotics anonymous|12[- ]step'),
- ('mh',       r'mental health|mental illness|therap|psychiatr|psycholog|behavioral health|peer support|anxiety|depress|trauma|counseling (center|services) for'),
+ ('recov',    r'addiction|substance|\bsud\b|sober|alcoholi|alcohol (use|abuse|and (other )?drug|and substance|treatment|crisis)|drug (use|abuse|treatment)|opioid|opiate|suboxone|buprenorphine|methadone|vivitrol|naltrexone|\bmat\b|\bmoud\b|narcan|naloxone|harm reduction|syringe|needle exchange|fentanyl test|detox|withdrawal management|\brehab\b|\boasas\b|alcoholics anonymous|narcotics anonymous|12[- ]step|smart recovery|lifering|al[- ]anon|nar[- ]anon|celebrate recovery|gamblers anonymous|problem gambling|stop[- ]dwi|(in|addiction|peer|wellness and|substance use|personal) recovery|recovery (center|community|coach|house|housing|residence|meeting|support|program|services|oriented|group)'),
+ ('mh',       r'mental health|mental illness|psychiatr|psycholog|psychotherap|behavioral health|talk therapy|family therapy|couples therapy|marriage and family|play therapy|cognitive behavioral|\bcbt\b|\bdbt\b|\bemdr\b|\bptsd\b|bipolar|schizo|psychosis|suicid|anxiety|depress|trauma[- ](informed|therapy|counsel|support|focused)|crisis (line|residence|respite|stabiliz|counsel|team)|\bcpep\b|\bnami\b|\blcsw\b|\blmhc\b|mental health counsel|grief counsel|warm ?line|peer support|counseling (center|services) for|therapist'),
  ('preg',     r'pregnan|prenatal|maternity|birth|doula|\bwic\b|breastfeed'),
  ('baby',     r'\bbaby|babies|infant|toddler|newborn|diaper|formula|early (head )?start|car seat|\bwic\b'),
  ('family',   r'famil|parent|child care|childcare|daycare|day care|head start'),
@@ -33,6 +33,11 @@ TAGS = [
  ('lang',     r'interpret|translat|bilingual|spanish[- ]speaking|habla|en español|\besl\b|\basl\b|sign language|language access|language line|limited english|english (class|as a second)'),
 ]
 RX = [(t, re.compile(p, re.I)) for t, p in TAGS]
+# listings filed under these shelves serve that need even when their own words don't say so
+CATMH = re.compile(r'\b(counseling|psychiatry|mental health|youth mental health|crisis lines|family therapy|grief & trauma)\b', re.I)
+CATREC = re.compile(r'^(AA|NA)$|\b(outpatient treatment|inpatient treatment|medication-assisted|harm reduction|syringe services|recovery housing|recovery community|addiction|al-anon|detox|overdose prevention|online meetings)\b', re.I)
+# places whose own trade uses 'therapy' or 'recovery' in another sense (massage, towing): no recovery or mental health tag from words alone
+NOTMH = re.compile(r'physical therap|massage|occupational therap|speech therap|chiropract|towing|trucking|computer|data recovery|disaster|salon|\bgym\b|yoga|infusion|respiratory therap|nutrition therap', re.I)
 def phone(p):
     d = re.sub(r'\D', '', p or '')
     if len(d) == 11 and d[0] == '1': d = d[1:]
@@ -56,7 +61,10 @@ for c in ['broome', 'tioga', 'jefferson']:
         text = ' '.join(str(x.get(k) or '') for k in ('name', 'what', 'who', 'description', 'category', 'sub', 'cost', 'apply'))
         bits = 0
         for i, (t, rx) in enumerate(RX):
-            if rx.search(text): bits |= 1 << i
+            if rx.search(text) and not (t in ('recov', 'mh') and NOTMH.search(' '.join(str(x.get(k) or '') for k in ('category', 'sub', 'lane', 'name')))): bits |= 1 << i
+        _cs = ' '.join(str(x.get(k) or '') for k in ('category', 'sub', 'lane'))
+        if CATMH.search(_cs) and not re.search(r'housing|credit|debt|financial|ob/?gyn|tax', str(x.get('name') or ''), re.I): bits |= 1 << [k for k, _ in TAGS].index('mh')
+        if CATREC.search(_cs): bits |= 1 << [k for k, _ in TAGS].index('recov')
         for t in CREW.get(x['id'], {}): bits |= 1 << [k for k, _ in TAGS].index(t)
         what = re.sub(r'\s+', ' ', str(x.get('what') or x.get('description') or '')).strip()[:110]
         items.append([x['id'], x['name'], x.get('town') or '', phone(x.get('phone')), li.get(slug, -1), x.get('sub') or x.get('category') or '', bits, what])
@@ -95,6 +103,7 @@ for c in ['broome', 'tioga', 'jefferson']:
         h = {}
         for t, rx in RX:
             if t in ('free',): continue
+            if t in ('recov', 'mh') and NOTMH.search(' '.join(str(x.get(k) or '') for k in ('category', 'sub', 'lane', 'name'))): continue
             s = snippet(text, rx)
             if s: h[t] = s
         h.update(CREW.get(x['id'], {}))

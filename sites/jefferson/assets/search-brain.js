@@ -7,7 +7,7 @@
   if(window.__brhBrain) return; window.__brhBrain=1;
   var B=null, loading=null;
   function load(){ if(B) return Promise.resolve(B); if(loading) return loading;
-    loading=fetch('/data/search-brain.json?v=20261217w').then(function(r){return r.json();}).then(function(d){
+    loading=fetch('/data/search-brain.json?v=20261217x').then(function(r){return r.json();}).then(function(d){
       d.vset={}; d.fq={}; d.vocab.forEach(function(w,i){d.vset[w]=1; d.fq[w]=(d.freq||[])[i]||1;}); d.dom={}; (d.domain||[]).forEach(function(w){d.dom[w]=1;}); d.tmap=d.tmap||{};
       d.byLen={}; d.vocab.forEach(function(w){(d.byLen[w.length]=d.byLen[w.length]||[]).push(w);});
       d.sits.forEach(function(s){s.phs=s.ph.map(function(p){return {p:p,t:toks(p)};}); s.lt=toks(s.label);});
@@ -23,6 +23,7 @@
     return loading; }
   var STOP={i:1,a:1,an:1,the:1,and:1,or:1,to:1,of:1,in:1,on:1,for:1,my:1,me:1,is:1,it:1,im:1,with:1,at:1,from:1,be:1,am:1,was:1,do:1,so:1,but:1,just:1,can:1,how:1,what:1,where:1,who:1,we:1,our:1,us:1,this:1,that:1,get:1,got:1,have:1,has:1,need:1,want:1,help:1,please:1,near:1,some:1,any:1};
   function norm(s){return (s||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();}
+  var WEAK={tonight:1,today:1,now:1,right:1,asap:1,tomorrow:1,week:1,weekend:1,place:1,places:1,somewhere:1,local:1,area:1,free:1,cheap:1,good:1,best:1,new:1,find:1,go:1,going:1,open:1,around:1,here:1,there:1,thing:1,things:1,stuff:1,time:1,day:1,night:1};
   function toks(s){return norm(s).split(' ').filter(function(w){return w&&!STOP[w];});}
   function stem(w){return w.length>4?w.replace(/(ings|ing|ies|ed|es|s)$/,''):w;}
   function ed(a,b,max){ // Levenshtein with early exit
@@ -37,14 +38,15 @@
   function orgHits(q){ var qt=norm(q).split(' ').filter(function(w){return w.length>1;}); if(!qt.length||!B||!B.orgs) return [];
     return B.orgs.filter(function(o){var ws=norm(o[1]+' '+o[2]).split(' '); return qt.every(function(w){return ws.some(function(x){return x.indexOf(w)===0;});});}); }
   function match(q){ // best situations for a query
-    var qn=norm(q), qt=toks(q).map(stem); if(!qt.length) return [];
+    var qn=norm(q), qt=toks(q).map(stem); if(!qt.length) return []; var strong=qt.filter(function(w){return !WEAK[w];});
     return B.sits.map(function(s){ var best=0;
       s.phs.forEach(function(p){ if(p.p===qn){best=Math.max(best,10);return;} if(qn.length>5&&(p.p.indexOf(qn)>=0)){best=Math.max(best,6+qn.length/40);return;}
-        var pt=p.t.map(stem), hit=qt.filter(function(w){return pt.indexOf(w)>=0;}).length; if(hit){var sc=hit/Math.max(qt.length,1)*4+hit/Math.max(pt.length,1)*2; if(sc>best)best=sc;} });
+        var pt=p.t.map(stem), hw=qt.filter(function(w){return pt.indexOf(w)>=0;}), hit=hw.length; if(hit&&strong.length&&!hw.some(function(w){return !WEAK[w];})) hit=0; if(hit){var sc=hit/Math.max(qt.length,1)*4+hit/Math.max(pt.length,1)*2; if(sc>best)best=sc;} });
       if(best>0){var lt=s.lt.map(stem); best+=qt.filter(function(w){return lt.indexOf(w)>=0;}).length*1.5;}
       return [best,s]; }).filter(function(x){return x[0]>=2.2;}).sort(function(a,b){return b[0]-a[0];}).filter(function(x,i,arr){return x[0]>=arr[0][0]*0.62;}).map(function(x){return x[1];}); }
   function guideHits(q){ var qt=toks(q).map(stem); if(!qt.length||!B.gt.length) return [];
-    return B.gt.map(function(g){var gt=g.tk.map(stem),n=qt.filter(function(w){return gt.some(function(x){return x===w||(w.length>3&&x.indexOf(w)===0);});}).length; return [n/qt.length,g];})
+    var strong=qt.filter(function(w){return !WEAK[w];});
+    return B.gt.map(function(g){var gt=g.tk.map(stem),hw=qt.filter(function(w){return gt.some(function(x){return x===w||(w.length>3&&x.indexOf(w)===0);});}); if(strong.length&&!hw.some(function(w){return !WEAK[w];})) return [0,g]; var n=qt.filter(function(w){return gt.some(function(x){return x===w||(w.length>3&&x.indexOf(w)===0);});}).length; return [n/qt.length,g];})
       .filter(function(x){return x[0]>=0.6;}).sort(function(a,b){return b[0]-a[0];}).slice(0,4).map(function(x){return x[1];}); }
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function sitHref(s){ if(s.u) return s.u; return s.guides.length?'/situations/guide/'+s.guides[0][0]+'.html':'/search.html?q='+encodeURIComponent(s.q); }
