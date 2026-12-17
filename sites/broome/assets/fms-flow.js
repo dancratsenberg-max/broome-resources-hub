@@ -106,3 +106,51 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     var inp=$('#sit-search-input'); if(inp) inp.addEventListener('input',function(){paint(inp.value);});
   }).catch(function(){});
 })();
+
+/* ---- Dec 17 (Dan): urgent cards lead straight into the step-by-step guides ---- */
+(function(){
+  var MAP={
+    medical:['er-or-urgent-care','medicine-out','dental-emergency','outdoor-weather-injuries'],
+    safe:['order-of-protection','sexual-assault','tech-stalking','crime-victim-costs'],
+    sleep:['sleeping-outside','sleeping-in-car','couch-surfing','shelter-denied','shelter-together','teen-nowhere'],
+    heat:['heat','utility-shutoff','hazards','outage-equipment'],
+    money:['no-money-today','emergency-cash','lost-wallet-id','ebt-lost-stolen'],
+    food:['food','hungry-night-weekend','food-no-id','formula-today'],
+    somewhere:['day-warm-place','print-wifi-today','hygiene-shower-laundry'],
+    mind:['crisis','talk-to-peer','meeting-tonight','relapsed','naloxone-harm-reduction']};
+  var SHORT={'er-or-urgent-care':'ER or urgent care?','medicine-out':'Out of medicine','dental-emergency':'Toothache or dental emergency','outdoor-weather-injuries':'Frostbite, hypothermia, heat illness',
+    'order-of-protection':'Getting an order of protection','sexual-assault':'After a sexual assault','tech-stalking':'Being tracked or stalked','crime-victim-costs':'Crime victim costs',
+    'sleeping-outside':'Sleeping outside tonight','sleeping-in-car':'Sleeping in my car','couch-surfing':'About to lose my spot','shelter-denied':'DSS denied emergency housing','shelter-together':'Shelter for partner, pet or teen son','teen-nowhere':'Teen or young adult, nowhere to stay',
+    'heat':"Can't pay heat or utilities",'utility-shutoff':'Shutoff notice or service off','hazards':'Gas smell, CO, downed wires, flood','outage-equipment':'Oxygen or CPAP in an outage',
+    'no-money-today':'No money at all today','emergency-cash':'Emergency cash from DSS','lost-wallet-id':'Lost wallet or ID','ebt-lost-stolen':'EBT card lost or stolen',
+    'food':'Need food','hungry-night-weekend':'Hungry at night or on a weekend','food-no-id':'Food with no ID or address','formula-today':'Baby formula today',
+    'day-warm-place':'A warm place for the day','print-wifi-today':'Print, charge or get online','hygiene-shower-laundry':'Shower, laundry, hygiene',
+    'crisis':'In crisis right now','talk-to-peer':'Talk to a peer','meeting-tonight':'A recovery meeting tonight','relapsed':'I relapsed','naloxone-harm-reduction':'Naloxone and test strips'};
+  var have=null;
+  function dress(){
+    var box=document.getElementById('hrn-tiles'); if(!box||!box.children.length||!have) return false;
+    if(box.querySelector('.urg-now')) return true;
+    [].forEach.call(box.querySelectorAll('.tile'),function(t){
+      var btn=t.querySelector('button[data-tile]'); if(!btn) return;
+      var list=(MAP[btn.getAttribute('data-tile')]||[]).filter(function(s){return have[s];}); if(!list.length) return;
+      var row=t.querySelector('.row'), first=list[0];
+      var top=document.createElement('a'); top.className='urg-now'; top.href='/situations/guide/'+first+'.html';
+      top.innerHTML='<small>Do this now</small><b>'+SHORT[first]+' ›</b>';
+      var more=document.createElement('div'); more.className='urg-more';
+      more.innerHTML=list.slice(1).map(function(s){return '<a href="/situations/guide/'+s+'.html">'+SHORT[s]+'</a>';}).join('');
+      t.insertBefore(top,row); t.insertBefore(more,row);
+      // places links stay, smaller; "Matching situations" becomes a quiet link
+      row.classList.add('urg-places');
+      [].forEach.call(row.querySelectorAll('a'),function(a){ if(a.getAttribute('href')&&a.getAttribute('href').indexOf('/search.html')===0) a.remove(); });
+      var pl=row.querySelector('a'); if(pl) pl.textContent='See places: '+pl.textContent;
+      btn.textContent='All situations like this'; btn.classList.add('urg-all');
+    });
+    return true;
+  }
+  // which guides exist on this Hub (Broome has them; Tioga and Jefferson keep the old cards until theirs are built)
+  fetch('/situations/guide/index.html').then(function(r){if(!r.ok) throw 0; return r.text();}).then(function(h){
+    have={}; (h.match(/guide\/([a-z0-9-]+)\.html/g)||[]).forEach(function(m){have[m.replace(/^guide\//,'').replace('.html','')]=1;});
+    (h.match(/href="([a-z0-9-]+)\.html"/g)||[]).forEach(function(m){have[m.replace(/^href="/,'').replace('.html"','')]=1;});
+    if(!dress()){var b=document.getElementById('hrn-tiles'); if(b){var mo=new MutationObserver(function(){if(dress()) mo.disconnect();}); mo.observe(b,{childList:true});}}
+  }).catch(function(){});
+})();
