@@ -20,7 +20,8 @@ var TILE_LINKS={
  food:[['Emergency food','/sub/food-assistance--emergency-food.html']],
  somewhere:[['Warming and cooling places','/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html'],['Libraries and drop-in places','/search.html?q=library']],
  mind:[['Talk to someone now','#CRISIS'],['Recovery help today','{R}/topics/addiction-and-recovery.html']]};
-var D,C,view={f:-1,door:'',tile:'',q:''},shown=60,ready=[];
+var D,C,view={f:-1,door:'',tile:'',q:''},shown=60,ready=[];var G={};/* Dec 17 Sarge: situation id -> full step-by-step guide page (data/situation-guides-broome.json) */
+function gl(id){return G[id]?'<p><a class="brhg-pill brhg-pill--gold" href="/'+esc(G[id])+'">Open the full guide</a></p>':''}
 function crisisLink(u){return u==='#CRISIS'?R+'/index.html#crisis-help':u.replace('{R}',R)}
 function save(id,btn){if(window.BRHMyList){if(BRHMyList.add(id))btn.textContent='★ Saved'}else if(window.BRH_SHELL)BRH_SHELL.note('Saving works on the Hub itself. This preview cannot save.')}
 function opt(o){var tel=o.p?'<a class="brhg-pill" href="tel:'+esc(brhTel67(o.p))+'">Call '+esc(o.p)+'</a>':'';
@@ -71,8 +72,8 @@ function tiles(){var h=D.tiles.map(function(t){return '<div class="tile"><b>'+es
  h+='<div class="tile"><b>Something else urgent</b><small>Not listed here? Say it in your own words.</small><div class="row"><a href="'+R+'/ask/index.html">Ask the Hub</a><a href="'+R+'/index.html#crisis-help">Talk to someone now</a></div></div>';
  $('#hrn-tiles').innerHTML=h}
 function apply(){shown=60;render()}
-Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-broome.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null})])
-.then(function(a){D=a[0];C=a[2];ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
+Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-broome.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null}),fetch(R+'/data/situation-guides-broome.json').then(function(r){return r.json()}).catch(function(){return {}})])
+.then(function(a){D=a[0];C=a[2];G=a[3]||{};ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
  tiles();
  $('#doors').innerHTML=D.doors.map(function(d){return '<button type="button" class="brhg-pill" data-door="'+d.slug+'" aria-pressed="false">'+esc(d.name)+'</button>'}).join('');
  $('#folders').innerHTML='<button type="button" class="brhg-pill" data-f="-1" aria-pressed="true">All</button>'+D.folders.map(function(f,i){return '<button type="button" class="brhg-pill" data-f="'+i+'" aria-pressed="false">'+esc(f.name)+'</button>'}).join('');

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I&#x27;m a parent and need support, a class or a group — Broome draft</title>
+<meta name="claude:search" content="A draft situation page for a county resource hub, laid out like an encyclopedia article: summary, at-a-glance side box, numbered steps, places to contact, and numbered sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#1b1d21,#e8e9ec);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#d6d9de,#2f333a);--band:light-dark(#eef2f7,#1c2128);--hub:light-dark(#1f4fa3,#8db4ff);--warn:light-dark(#9a2b12,#ff9b7a);--warnbg:light-dark(#fdf1ec,#2a1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:var(--hub)}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.draft{background:var(--warnbg);color:var(--warn);font-size:14px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.draft div{max-width:1180px;margin:auto}
+.top{border-bottom:1px solid var(--rule);padding:12px 16px}
+.top div{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.top b{color:var(--hub);font-family:"Source Serif 4",serif;font-size:18px}
+</style><style>
+.wrap{max-width:1180px;margin:auto;padding:0 16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:16px;align-self:start;padding-top:28px;font-size:14px}
+nav.toc p{margin:0 0 8px;font-weight:600}
+nav.toc a{display:block;padding:5px 0;color:var(--soft);text-decoration:none;border-left:2px solid var(--rule);padding-left:10px}
+nav.toc a:hover{color:var(--hub);border-color:var(--hub)}
+main{padding:24px 0 64px}
+h1{font-size:clamp(30px,4.6vw,44px);margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+aside.box{float:right;width:310px;margin:0 0 18px 28px;border:1px solid var(--rule);background:var(--bg);font-size:14.5px}
+aside.box h3{margin:0;padding:10px 12px;background:var(--hub);color:#fff;font-size:18px;text-align:center}
+aside.box dl{margin:0}
+aside.box dt{background:var(--band);padding:6px 12px;font-weight:600;font-size:13px}
+aside.box dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--rule)}
+.lead{font-size:18px}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}nav.toc{display:none}aside.box{float:none;width:auto;margin:0 0 20px}}
+</style><style>
+.first{clear:both;border:2px solid var(--hub);border-radius:6px;padding:14px 18px;margin:26px 0}
+.first h2{margin:0 0 6px;font-size:22px}
+.first p{margin:0}
+</style><style>
+.which{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 4px}
+.which div{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--band)}
+.which b{display:block;margin-bottom:4px}
+.which p{margin:0;font-size:14.5px}
+</style><style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px;border-left:2px solid var(--rule);margin-left:16px}
+ol.steps li:last-child{border-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-17px;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--hub);color:#fff;display:grid;place-items:center;font-weight:600}
+ol.steps h3{margin:0 0 4px;font-size:19px}
+ol.steps p{margin:0 0 6px}
+h2{font-size:26px;margin:36px 0 12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+</style><style>
+dl.words{display:grid;grid-template-columns:minmax(140px,190px) minmax(0,1fr);gap:0;border-top:1px solid var(--rule);margin:8px 0}
+dl.words dt,dl.words dd{margin:0;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+dl.words dt{font-weight:600}
+@media(max-width:600px){dl.words{grid-template-columns:minmax(0,1fr)}dl.words dt{border:0;padding-bottom:0}}
+</style><style>
+.bars{display:grid;gap:8px;margin:10px 0 6px;max-width:620px}
+.bars div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.bars span{display:block;background:var(--band);border-radius:4px;position:relative;height:30px}
+.bars i{position:absolute;inset:0 auto 0 0;background:var(--hub);border-radius:4px;opacity:.9}
+.bars em{position:absolute;left:10px;top:4px;font-style:normal;color:#fff;font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+</style><style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--bg)}
+.card h3{font-family:Inter,sans-serif;font-size:15.5px;margin:0 0 4px}
+.card p{margin:0;font-size:14px;color:var(--soft)}
+.card .ph{color:var(--ink);font-weight:600;margin-top:6px}
+.card .src{font-size:12.5px;margin-top:6px}
+.group{font-weight:600;margin:20px 0 8px;font-size:15px}
+</style><style>
+ol.src{font-size:13.5px;color:var(--soft);padding-left:22px}
+ol.src li{margin-bottom:5px}
+.review{margin-top:40px;border:1px dashed var(--warn);border-radius:6px;padding:14px 18px;background:var(--warnbg);font-size:14.5px}
+.review h2{border:0;margin:0 0 8px;font-size:20px;color:var(--warn)}
+.review ul{margin:0;padding-left:20px}
+</style>
+<div class="draft"><div><b>Draft for Dan's look.</b> Not on the live site. Facts checked Dec 16, 2026 against the sources at the bottom. Built and verified by Sarge; the crew looks it over for anything missed. <a href="index.html">All draft pages</a></div></div>
+<div class="top"><div><b>Broome Resources Hub</b><span>Situations › Kids &amp; Parenting › I&#x27;m a parent and need support, a class or a group</span></div></div>
+<div class="wrap"><nav class="toc" aria-label="Contents"><p>Contents</p><a href="#first">Do this first</a><a href="#which">Which one sounds like you?</a><a href="#steps">Step by step</a><a href="#words">Words you&#x27;ll hear</a><a href="#qualify">Who may qualify</a><a href="#bring">What to bring</a><a href="#where">Where to go</a><a href="#related">Related situations</a><a href="#sources">Sources</a></nav><main>
+<h1>I&#x27;m a parent and need support, a class or a group</h1><p class="sub">Broome County · for parents, grandparents and other caregivers</p>
+<aside class="box" aria-label="At a glance"><h3>At a glance</h3><dl><dt>Parenting classes</dt><dd>Cornell Cooperative Extension: 607-760-2812<sup><a href="#s1">1</a></sup></dd><dt>Drop-in family center</dt><dd>Parents as Leaders (PAL) Family Resource Center: 607-771-6334<sup><a href="#s2">2</a></sup></dd><dt>New baby at home</dt><dd>PACT / Healthy Families home visits are free<sup><a href="#s3">3</a></sup></dd><dt>Raising a relative&#x27;s child</dt><dd>Family Enrichment Network Kinship Care: 607-723-8313<sup><a href="#s4">4</a></sup></dd><dt>Last checked</dt><dd>Dec 16, 2026</dd></dl></aside>
+<p class="lead">Every parent needs help sometimes. Broome County has free parenting classes, family centers, home visits and groups for dads, grandparents, and foster and adoptive families.<sup><a href="#s2">2</a></sup></p>
+<section class="first" id="first"><h2>Do this first</h2><p><b>Call one place below and say what's going on.</b> You don't have to be in trouble to ask for help, and most of these programs are free.<sup><a href="#s3">3</a></sup></p></section>
+<h2 id="which">Which one sounds like you?</h2><div class="which"><div><b>I want a class (or the court or DSS asked me to take one)</b><p>See step 1.<sup><a href="#s1">1</a></sup></p></div><div><b>I&#x27;m worn out and want people to talk to</b><p>See step 2.<sup><a href="#s2">2</a></sup></p></div><div><b>I have a baby or toddler</b><p>See step 3.<sup><a href="#s3">3</a></sup></p></div><div><b>I&#x27;m a dad, grandparent, foster or adoptive parent</b><p>See step 4.<sup><a href="#s4">4</a></sup></p></div></div>
+<h2 id="steps">Step by step</h2><ol class="steps"><li><h3>Classes</h3><p>Cornell Cooperative Extension of Broome County teaches strength-based parenting classes, including Conscious Discipline, and can hold them for groups, individuals or on Zoom.<sup><a href="#s1">1</a></sup> The PAL Family Resource Center also runs parenting classes; call to sign up for the next one.<sup><a href="#s5">5</a></sup> If a court or caseworker asked you to take a class, ask them which ones they accept before you sign up.</p></li><li><h3>Support and a place to go</h3><p>PAL offers a free clothing closet, free meals, parent education and supervised visitation.<sup><a href="#s2">2</a></sup> It also has playgroups, family events and case management.<sup><a href="#s6">6</a></sup> If you're close to losing it right now, use the Get help now button at the top of this page.</p></li><li><h3>Babies and young children</h3><p>Healthy Families Broome–PACT offers free, voluntary home visits to support families.<sup><a href="#s3">3</a></sup> Lourdes PACT works with families from pregnancy to age five.<sup><a href="#s2">2</a></sup> Binghamton City School District's PACT program supports families from pregnancy through early childhood.<sup><a href="#s7">7</a></sup></p></li><li><h3>Dads, kin, foster and adoptive families</h3><p>Guided by Dad is a free fatherhood program through the Family Enrichment Network, with a meal provided.<sup><a href="#s8">8</a></sup> FEN's Kinship Care program supports grandparents and other relatives raising children.<sup><a href="#s4">4</a></sup> The NYS Kinship Navigator helps kinship caregivers anywhere in the state with money, legal and other questions.<sup><a href="#s9">9</a></sup> AGAPE offers support groups, counseling, peer mentoring and parenting skills for adoptive and guardianship families.<sup><a href="#s2">2</a></sup></p></li></ol>
+<h2 id="words">Words you'll hear</h2><dl class="words"><dt>PACT</dt><dd>Parents and Children Together, a home-visiting program.<sup><a href="#s3">3</a></sup></dd><dt>Kinship care</dt><dd>When a relative or family friend raises a child.<sup><a href="#s4">4</a></sup></dd></dl>
+<h2 id="qualify">Who may qualify</h2><p>Most programs here are free and open to any parent or caregiver in Broome County.<sup><a href="#s3">3</a></sup> Home visiting may have age limits for the child; ask when you call.</p>
+<h2 id="bring">What to bring</h2><ul><li>Nothing is required to call. For court-ordered classes, bring the paperwork that says what's required.</li></ul>
+<h2 id="where">Where to go</h2><p>These are Broome County listings on the Hub. Tap one for hours, address and directions.</p>
+<p class="group">Classes and centers</p><div class="cards"><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-1402">Parenting Education — Cornell Cooperative Extension of Broome County</a></h3><p>Parenting classes using strength-based curriculums such as Conscious Discipline, offered to groups or individuals in person or by Zoom. Office open Monday to Friday, 8:30 AM to 4:30 PM, 840 Upper Front St, Binghamton.</p><p class="ph">(607) 760-2812</p><p class="src">Checked 2026-12-17 · P-1402</p></div><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-18632">Mothers &amp; Babies Perinatal Network Parents As Leaders PAL Family Resource Center</a></h3><p>Parenting classes, playgroups, family and group events, referrals, and case management.</p><p class="ph">607-772-0517 / 607-771-6334</p><p class="src">Checked 2026-12-14 · P-18632</p></div></div>
+<p class="group">Home visits</p><div class="cards"><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-23031">Healthy Families Broome Pregnancy &amp; New Parents/Home Visiting</a></h3><p>Healthy Families Broome-PACT (Parents and Children Together). We offer free, voluntary, home-based services to support families! You can enroll anytime, during pregnancy until your baby is 3 months old. Services are available until your child turns 5 years old. Healthy Families Broome provides information and support on prenatal care, parenting, bonding and attachment, child brain development, child growth, and much more! We can also help connect you to valuable community resources and services. You may be eligible for this free program! Complete the Healthy Families Broome-PACT Interest Form to be contacted by a staff member, learn more about Healthy Families Broome, and discover how we can support your family. Broome County Health Department.</p><p class="ph">(607) 778-2851</p><p class="src">From our listing · P-23031</p></div><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-9394">Lourdes PACT (Parents and Children Together)</a></h3><p>Free home visits for families from pregnancy until the child turns 5. Run by Guthrie Lourdes.</p><p class="ph">570-867-4201 or 570-867-4195</p><p class="src">Checked 2026-12-17 · P-9394</p></div><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-2074">Binghamton City School District PACT (Parents and Children Together)</a></h3><p>The SCHOOL DISTRICT&#x27;s PACT program — family education and support around child development and parenting, from expecting families through their child&#x27;s kindergarten completion. This is a separate program from the Guthrie Healthy Families PACT — two different programs share the PACT name; do not merge them.</p><p class="ph">607-762-8144</p><p class="src">From our listing · P-2074</p></div></div>
+<p class="group">Dads and kin</p><div class="cards"><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-118">Guided by Dad</a></h3><p>A free fatherhood program run through the Family Enrichment Network. A meal is provided.</p><p class="ph">(607) 723-8313</p><p class="src">Checked 2026-12-14 · P-118</p></div><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-140">Kinship Care Program — Family Enrichment Network</a></h3><p>M-F 7:30-4:30</p><p class="ph">(607) 723-8313</p><p class="src">Checked 2026-12-14 · P-140</p></div><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-920">NYS Kinship Navigator</a></h3><p>Help for kinship caregivers — relatives raising children who aren&#x27;t their own — in all 62 New York counties: information on financial assistance, legal information and referrals, and county resource pages, including Broome County.</p><p class="ph">877-454-6463</p><p class="src">Checked 2026-12-14 · P-920</p></div><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-1018">AGAPE — Adoptive and Foster Family Coalition of NY (AFFCNY)</a></h3><p>Free post-adoption and post-guardianship support for families in Broome and other counties: information, support groups and help connecting to services. The coalition also runs a free statewide helpline, open around the clock, for foster, adoptive and kinship families.</p><p class="ph">888-804-3575 (AFFCNY HelpLine)</p><p class="src">Checked 2026-12-17 · P-1018</p></div></div>
+<p class="group">Families under stress</p><div class="cards"><div class="card"><h3><a href="https://broome.resourcehubs.org/place/P-1285">Families First — Broome County Department of Social Services</a></h3><p>Short-term, intensive, family-focused, strengths-based in-home support for families at risk of having a child placed outside the home, and for children transitioning back home after an out-of-home placement: concrete services plus psycho-educational/therapeutic services, in the home and in natural community environments, with staff available 24/7 via an emergency on-call system and referrals/linkages to other supports as needed. Families First also offers Strength-Based Parenting and Anger Management for Parents classes that parents can join without receiving in-home services (pre-registration required; child care not available).</p><p class="ph">(607) 778-3080</p><p class="src">Checked 2026-12-17 · P-1285</p></div></div>
+<h2 id="related">Related situations</h2><ul><li><a href="pregnancy.html">Pregnancy</a></li><li><a href="cps.html">CPS is involved</a></li><li><a href="guardianship.html">Raising a relative&#x27;s child (guardianship)</a></li><li><a href="childcare.html">Need child care</a></li></ul>
+<h2 id="sources">Sources</h2><ol class="src"><li id="s1">Cornell Cooperative Extension Broome County, Family &amp; Parenting (Conscious Discipline; groups, individuals, Zoom; 607-760-2812). ccebroomecounty.com. Checked Dec 16, 2026.</li><li id="s2">Broome County Family Violence Prevention Council, Family Resources 2022 (PAL 607-771-6334; Lourdes PACT; AGAPE). broomecountyny.gov. Checked Dec 16, 2026.</li><li id="s3">Hub listing P-23031, Healthy Families Broome–PACT home visiting.</li><li id="s4">Hub listing P-140, Kinship Care Program — Family Enrichment Network, checked Dec 14, 2026.</li><li id="s5">NYS Navigator, Mothers and Babies PAL Family Resource Center (parenting classes; call to register). nysnavigator.org. Checked Dec 16, 2026.</li><li id="s6">Hub listing P-18632, PAL Family Resource Center, checked Dec 14, 2026.</li><li id="s7">Hub listing P-2074, Binghamton City School District PACT.</li><li id="s8">Hub listing P-118, Guided by Dad, checked Dec 14, 2026.</li><li id="s9">Hub listing P-920, NYS Kinship Navigator.</li></ol>
+<section class="review"><h2>For Dan and the crew (not part of the public page)</h2><ul><li><b>Records absorbed:</b> Healthy Families Broome phone conflict: Hub P-23031 607-778-2851 vs county 2022 list 607-778-3909.</li><li><b>Duplicates folded:</b> PACT Parents and Children Together P-427 (607-766-1620) unidentified; left off.</li><li><b>Misfiled records found:</b> Lourdes ImPACT P-26381 vs Lourdes PACT P-9394 — same program? check.</li><li><b>Missing listings:</b> Court-accepted class list not found.</li><li><b>Still open (not confirmed yet):</b> County resource list is from 2022; recheck phones.</li></ul></section>
+</main></div></body></html>
