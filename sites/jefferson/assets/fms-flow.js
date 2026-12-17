@@ -360,7 +360,7 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     parts=parts.concat(words());
     var sum=$('.fms-sum'); if(sum) sum.textContent=parts.length?'Showing matches for: '+parts.join(' · '):'Showing everything';
     guides(p);
-    setTimeout(function(){var t=$('.fms-guides:not([hidden])')||$('#count'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});},120);
+    p.A=A; if(window.FMS_PLACES){ window.FMS_PLACES(p); } else setTimeout(function(){var t=$('.fms-guides:not([hidden])')||$('#count'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});},120);
   }
   // guides: "Help for" group first, then what you picked, crossed with the life area if one is chosen
   var IDX=null, AREA={food:['food'],shelter:['shelter','housing'],safety:['safety'],health:['health'],recovery:['recovery'],money:['money'],legal:['legal'],kids:['kids','family'],pregnancy:['pregnancy'],work:['work','jobs'],disability:['disability'],older:['older'],veterans:['veterans'],transportation:['transportation'],repairs:['repairs'],household:['household'],phones:['phones'],community:['community'],grief:['grief'],pets:['pets']};
