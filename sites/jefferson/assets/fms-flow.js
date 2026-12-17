@@ -154,3 +154,36 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     if(!dress()){var b=document.getElementById('hrn-tiles'); if(b){var mo=new MutationObserver(function(){if(dress()) mo.disconnect();}); mo.observe(b,{childList:true});}}
   }).catch(function(){});
 })();
+
+/* ---- Dec 17 (Dan): picking a life area shows that area's guides and takes you to them ---- */
+(function(){
+  var AREA={food:['food'],shelter:['shelter','housing'],safety:['safety'],health:['health'],recovery:['recovery'],money:['money'],legal:['legal'],
+    kids:['kids','family'],pregnancy:['pregnancy'],work:['work','jobs'],disability:['disability'],older:['older'],veterans:['veterans'],
+    transportation:['transportation'],repairs:['repairs'],household:['household'],phones:['phones'],community:['community'],grief:['grief'],pets:['pets']};
+  var secs=null;
+  function key(n){return (n||'').toLowerCase().replace(/&amp;/g,'&').split(/[^a-z]+/)[0];}
+  fetch('/situations/guide/index.html').then(function(r){if(!r.ok) throw 0; return r.text();}).then(function(h){
+    var doc=new DOMParser().parseFromString(h,'text/html'); secs={};
+    [].forEach.call(doc.querySelectorAll('main section'),function(s){var hd=s.querySelector('h2'); if(!hd) return; var k=key(hd.textContent);
+      (secs[k]=secs[k]||[]); [].forEach.call(s.querySelectorAll('a[href]'),function(a){var slug=a.getAttribute('href').split('/').pop().replace('.html',''); if(!secs[k].some(function(x){return x.s===slug})) secs[k].push({s:slug,t:a.textContent.trim()});});});
+  }).catch(function(){});
+  document.addEventListener('change',function(e){
+    var sel=e.target; if(!sel.closest||!sel.closest('.fms-pick')) return;
+    var isArea=sel.closest('.fms-pick')===document.querySelector('.fms-pick'); 
+    setTimeout(function(){
+      var name=sel.options[sel.selectedIndex].textContent.trim(), box=document.querySelector('.fms-guides');
+      if(isArea && box && secs && sel.value!==''){
+        var ks=AREA[key(name)]||[key(name)], list=[]; ks.forEach(function(k){(secs[k]||[]).forEach(function(g){if(!list.some(function(x){return x.s===g.s}))list.push(g);});});
+        if(list.length){
+          box.hidden=false;
+          box.innerHTML='<div class="fms-guides-head"><b>'+name.replace(/[<>]/g,'')+': '+list.length+' step-by-step guide'+(list.length===1?'':'s')+'</b><a href="/situations/guide/index.html">All guides ›</a></div>'+
+            '<div class="fms-guides-row">'+list.map(function(g){return '<a class="fms-gchip" href="/situations/guide/'+g.s+'.html">'+g.t.replace(/[<>&]/g,'')+'</a>';}).join('')+'</div>'+
+            '<p class="fms-next">Start with a guide above, or scroll down for every situation in this area. Tap <b>＋ Add to my plan</b> on the ones that fit you.</p>';
+        }
+      }
+      if(isArea && sel.value===''){var inp=document.getElementById('sit-search-input'); if(inp) inp.dispatchEvent(new Event('input'));}
+      var target=(box&&!box.hidden)?box:document.getElementById('count');
+      if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+    },50);
+  });
+})();
