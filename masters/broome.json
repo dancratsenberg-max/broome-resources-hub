@@ -689145,7 +689145,8 @@
 "overview": "The Office of the New York State Comptroller has a page about unclaimed funds.",
 "checked_url": "https://www.osc.ny.gov/unclaimed-funds",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-311 (NY unclaimed funds; folded into one record)"
 },
 {
 "id": "P-27081",
@@ -712811,7 +712812,7 @@
 "county": "Broome",
 "town": null,
 "address": "",
-"phone": "",
+"phone": "1-800-221-9311",
 "source": "https://www.osc.state.ny.us/unclaimed-funds",
 "description": "Search New York State unclaimed property — money the state holds for its owners.",
 "hours": "",
@@ -712832,9 +712833,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"money-bills-and-benefits--financial-counseling",
 "money-bills-and-benefits--unclaimed-property"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "The New York State Comptroller’s page provides information about unclaimed funds.",
 "checked_url": "https://www.osc.ny.gov/unclaimed-funds",
@@ -873312,7 +873314,7 @@
 "sub": "Tax credits",
 "delivery": null,
 "title": "Enhanced STAR (School Tax Relief)",
-"what": "Enhanced STAR — School Tax Relief A school-tax benefit for eligible older homeowners. Separate from your RP-467 senior property-tax exemption. County-published state contact: 518-457-2036. Verify current tax-year rules with the state",
+"what": "School tax relief for homeowners. Enhanced STAR is for owners 65+ under the income limit ($110,750 or less for the 2026-27 school year). Starting in 2026, Basic STAR exemption holders are upgraded automatically when they turn 65; questions go to the STAR hotline.",
 "who": "Homeowners whose home is their primary residence; the benefit depends on eligibility.",
 "website": "https://www.tax.ny.gov/pit/property/star/",
 "email": "",
@@ -873326,7 +873328,7 @@
 "shelves": [
 "money-bills-and-benefits--tax-credits"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "The New York State STAR program provides property tax benefits to eligible homeowners. Homeowners register with the Tax Department, which issues a STAR credit each year they remain eligible; the amount is Basic or Enhanced STAR, depending on eligibility.",
 "services": [
@@ -873336,8 +873338,9 @@
 "Switch to the STAR credit",
 "View property tax registration status"
 ],
-"checked_url": "https://www.tax.ny.gov/pit/property/star/",
-"fill_note": "detail read from the org's own site"
+"checked_url": "https://www.tax.ny.gov/pit/property/star/types.htm",
+"fill_note": "detail read from the org's own site",
+"what_was": "Enhanced STAR — School Tax Relief A school-tax benefit for eligible older homeowners. Separate from your RP-467 senior property-tax exemption. County-published state contact: 518-457-2036. Verify current tax-year rules with the state"
 },
 {
 "id": "P-7783",
@@ -949997,7 +950000,8 @@
 "In-person help completing an income worksheet"
 ],
 "checked_url": "https://www.tax.ny.gov/star/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-7782 (STAR program; folded into one record)"
 },
 {
 "id": "P-9861",
@@ -956336,7 +956340,8 @@
 "banking-and-personal-finance--tax-services"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-21200 (Broome County Real Property Tax Services; folded into one record)"
 },
 {
 "id": "P-27251",
