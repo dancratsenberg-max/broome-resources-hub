@@ -57,3 +57,14 @@ body{background-color:#01279a!important;
 /* Dec 17 Sarge (Dan): a real Home button in the top bar of org pages (the Hub name was a plain link) */
 .hubbar:not(:has(.hb-home)) a.home{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402!important;border-radius:999px;padding:5px 14px;text-decoration:none;font-weight:800}
 .hubbar:not(:has(.hb-home)) a.home::before{content:"\2302  Home \00b7 ";white-space:pre}
+
+/* Dec 17 (Dan): Places that fit you on guide pages (same refined search as Find My Situation) */
+.gp{margin:28px 0;padding:20px 22px;border-radius:20px;background:rgba(255,255,255,.07);border:1px solid rgba(242,201,107,.55)}
+.gp h2{margin:0 0 4px}.fp-small{color:#dbe4ff;font-size:15px;margin:4px 0 12px}.fp-small a{color:#f2c96b}
+.fp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.fp-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.fp-card h3{margin:0;font-size:16.5px;line-height:1.25}.fp-card h3 a{color:#fff;text-decoration:none}
+.fp-meta{margin:0;color:#c9d6ff;font-size:13.5px}.fp-what{margin:2px 0;font-size:14px}
+.fp-why{margin:4px 0;display:flex;flex-wrap:wrap;gap:6px}.fp-why span{font-size:12.5px;background:rgba(242,201,107,.16);border:1px solid rgba(242,201,107,.5);border-radius:999px;padding:2px 9px}
+.fp-act{margin:6px 0 0;display:flex;gap:8px;flex-wrap:wrap}.fp-act a{display:inline-flex;align-items:center;min-height:34px;padding:4px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none;font-size:14px}
+.fp-act a.brhg-pill--gold{background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402;border:0;font-weight:700}

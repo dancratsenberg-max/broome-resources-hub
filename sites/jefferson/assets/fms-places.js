@@ -28,12 +28,18 @@ function load(){ if(IDX) return Promise.resolve(IDX); if(loading) return loading
 function box(){ var b=$('#fms-places'); if(b) return b; var f=$('#find'); if(!f) return null;
   b=document.createElement('section'); b.id='fms-places'; b.className='brhg-glass'; b.hidden=true; f.parentNode.insertBefore(b,f.nextSibling); return b; }
 function words(q){return String(q||'').toLowerCase().replace(/[^a-z0-9\s'-]/g,' ').split(/\s+/).filter(function(w){return w.length>2&&!STOP[w]}).map(function(w){return w.replace(/(ies)$/,'y').replace(/(s)$/,'')})}
-function compute(p){
-  var A=p.A||{}, sels=document.querySelectorAll('.fms-pick select'), area=sels[0], door=sels[1];
+function fromPage(p){
+  var sels=document.querySelectorAll('.fms-pick select'), area=sels[0], door=sels[1];
   var D=window.FMS&&FMS.data&&FMS.data(), lanes=null, areaName='';
-  if(area&&area.value!==''&&area.value!=='-1'&&D&&D.folders[+area.value]){var f=D.folders[+area.value];areaName=f.name;lanes={};(f.topics||[]).forEach(function(s){var i=IDX.lanes.indexOf(s);if(i>=0)lanes[i]=1});}
+  if(area&&area.value!==''&&area.value!=='-1'&&D&&D.folders[+area.value]){var f=D.folders[+area.value];areaName=f.name;lanes=f.topics||[];}
   var need=door&&door.value&&door.value!=='-1'&&DOOR[door.value]?DOOR[door.value]:null;
-  var inp=$('#sit-search-input'), qw=words(inp&&inp.value);
+  var inp=$('#sit-search-input');
+  return {A:p.A||{},lanes:lanes,areaName:areaName,need:need,q:inp&&inp.value};
+}
+function compute(o){
+  var A=o.A||{}, areaName=o.areaName||'', lanes=null;
+  if(o.lanes){lanes={};o.lanes.forEach(function(s){var i=IDX.lanes.indexOf(s);if(i>=0)lanes[i]=1});}
+  var need=o.need||null, qw=words(o.q); var sw=words(o.soft);
   var W={}; Object.keys(A).forEach(function(k){(A[k]||[]).forEach(function(v){var m=(PICK[k]||{})[v]||{};Object.keys(m).forEach(function(t){W[t]=Math.max(W[t]||0,m[t])})})});
   var wt=Object.keys(W).map(function(t){return [IDX.ti[t],W[t],t]}).filter(function(x){return x[0]!=null});
   var needBit=need!=null?(1<<IDX.ti[need]):0;
@@ -44,6 +50,7 @@ function compute(p){
     if(needBit&&!(it[6]&needBit)) return;
     var s=0,why=[];
     if(qw.length){var t=(it[1]+' '+it[5]+' '+it[7]).toLowerCase(),h=0;qw.forEach(function(w){if(t.indexOf(w)>=0)h++});if(!h)return;s+=h*3;}
+    if(sw.length){var t2=(it[1]+' '+it[5]+' '+it[7]).toLowerCase();sw.forEach(function(w){if(t2.indexOf(w)>=0)s+=2});}
     wt.forEach(function(x){if(it[6]&(1<<x[0])){s+=x[1];why.push(x[2])}});
     if(!qw.length&&!lanes&&!needBit&&!why.length) return;
     if(wt.length&&!why.length&&!qw.length) s-=0.5;
@@ -73,6 +80,7 @@ document.addEventListener('click',function(e){
   if(e.target.closest&&e.target.closest('.fp-jump')){e.preventDefault();var t=$('#count')||$('#list');if(t)t.scrollIntoView({behavior:'smooth',block:'start'});return}
   if(e.target.closest&&e.target.closest('.fms-clear')){last=null;var b=$('#fms-places');if(b)b.hidden=true}
 });
+window.HubMatch={load:load,rank:function(o){return IDX?compute(o):null},card:card,LABEL:LABEL};
 window.FMS_PLACES=function(p){ var b=box(); if(b){b.hidden=false;b.innerHTML='<p class="fp-small">Finding places that fit…</p>'}
-  return load().then(function(){ if(!IDX){if(b)b.hidden=true;return} shown=30; last=compute(p); render(); var t=$('#fms-places'); if(t&&!t.hidden) t.scrollIntoView({behavior:'smooth',block:'start'}); }); };
+  return load().then(function(){ if(!IDX){if(b)b.hidden=true;return} shown=30; last=compute(fromPage(p)); render(); var t=$('#fms-places'); if(t&&!t.hidden) t.scrollIntoView({behavior:'smooth',block:'start'}); }); };
 })();

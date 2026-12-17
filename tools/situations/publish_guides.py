@@ -70,6 +70,8 @@ def convert(t, slug, held):
     t = tidy_src(t)  # public cards: no internal ids, plain dates (main-thread Sarge, Dec 17)
     if 'guide-hub.css' not in t:
         t = t.replace('</body>', HUBLOOK + '\n</body>', 1)
+    if 'guide-places.js' not in t:  # Places that fit you (main-thread Sarge, Dec 17)
+        t = t.replace('</body>', '<script defer src="/assets/fms-places.js?v=20261217ab"></script><script defer src="/assets/guide-places.js?v=20261217ab"></script></body>', 1)
     return t
 
 
