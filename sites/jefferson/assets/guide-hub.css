@@ -50,3 +50,6 @@ body{background-color:#01279a!important;
  background-size:100% 100%,100% 340px!important;background-position:top left,center top!important;background-repeat:no-repeat!important;background-attachment:scroll!important;
  filter:none}
 .crumbline,main h1{text-shadow:0 2px 10px rgba(0,10,40,.75)}
+
+/* Dec 17 Sarge (Dan): the Contents box stuck while scrolling and the text ran behind it on org pages; it only sticks when it has its own side column */
+:not(.wrap)>nav.toc{position:static!important}
