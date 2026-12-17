@@ -9,6 +9,7 @@
   "html": "work.html",
   "checked": "Dec 16, 2026",
   "also": [
+   "N0038",
    "S0180",
    "S0181",
    "S1043",
@@ -17,7 +18,15 @@
    "S1058",
    "S1068",
    "S1076",
-   "S1089"
+   "S1089",
+   "S3190",
+   "S3192",
+   "S3195",
+   "S3196",
+   "S3202",
+   "S3203",
+   "S4314",
+   "S4322"
   ]
  },
  "veterans": {
@@ -37,7 +46,10 @@
   "also": [
    "S1051",
    "S1077",
-   "S1078"
+   "S1078",
+   "S3205",
+   "S3206",
+   "S5243"
   ]
  },
  "legal": {
@@ -62,7 +74,9 @@
   "checked": "Dec 16, 2026",
   "also": [
    "S1042",
-   "S1046"
+   "S1046",
+   "S3198",
+   "S4318"
   ]
  },
  "snap-cut": {
@@ -366,7 +380,14 @@
   "queue_id": "S0169",
   "also": [
    "S1049",
-   "S1059"
+   "S1059",
+   "S1618",
+   "S3200",
+   "S4294",
+   "S4743",
+   "S4744",
+   "S4745",
+   "S4746"
   ]
  },
  "interview-clothes": {
@@ -375,7 +396,8 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S0170",
   "also": [
-   "S1060"
+   "S1060",
+   "S4316"
   ]
  },
  "fired-laid-off": {
@@ -384,7 +406,10 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S0178",
   "also": [
-   "S1093"
+   "S1093",
+   "S3180",
+   "S4321",
+   "S4765"
   ]
  },
  "work-today": {
@@ -397,7 +422,8 @@
    "S1045",
    "S1061",
    "S1062",
-   "S1063"
+   "S1063",
+   "S4950"
   ]
  },
  "ride-to-work": {
@@ -406,20 +432,32 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S1037",
   "also": [
-   "S1044"
+   "S1044",
+   "S3209",
+   "S4317",
+   "S4323"
   ]
  },
  "hurt-on-job": {
   "title": "I got hurt on the job",
   "html": "hurt-on-job.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0175"
+  "queue_id": "S0175",
+  "also": [
+   "S3178",
+   "S3179",
+   "S4308"
+  ]
  },
  "job-gear": {
   "title": "I start a job tomorrow and need clothes, boots or tools",
   "html": "job-gear.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1036"
+  "queue_id": "S1036",
+  "also": [
+   "S3207",
+   "S3208"
+  ]
  },
  "car-broke-down": {
   "title": "I need to get to work but my car broke down",
@@ -434,14 +472,21 @@
   "queue_id": "S0172",
   "also": [
    "S1069",
-   "S1071"
+   "S1071",
+   "S3188",
+   "S3189",
+   "S4304"
   ]
  },
  "cdl-license": {
   "title": "I want to get a CDL or trade license",
   "html": "cdl-license.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0171"
+  "queue_id": "S0171",
+  "also": [
+   "N0039",
+   "S3187"
+  ]
  },
  "hours-cut": {
   "title": "My hours got cut and I can't make rent this month",
@@ -471,7 +516,12 @@
   "title": "I need time off for a health problem or new baby",
   "html": "family-leave.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1084"
+  "queue_id": "S1084",
+  "also": [
+   "S3176",
+   "S3177",
+   "S5044"
+  ]
  },
  "sick-leave": {
   "title": "I need paid sick leave and my boss says no",
@@ -481,7 +531,14 @@
  },
  "wage-rights": {
   "also": [
-   "S1083"
+   "S1083",
+   "S3171",
+   "S3172",
+   "S3173",
+   "S3174",
+   "S4305",
+   "S4320",
+   "S4946"
   ],
   "title": "I'm not getting breaks, overtime or minimum wage",
   "html": "wage-rights.html",
@@ -504,7 +561,15 @@
   "title": "I need an accommodation for a disability or pregnancy",
   "html": "accommodation.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1086"
+  "queue_id": "S1086",
+  "also": [
+   "S4297",
+   "S5212",
+   "S5237",
+   "S5238",
+   "S5239",
+   "S5241"
+  ]
  },
  "ui-claim-stuck": {
   "title": "My unemployment claim is stuck or on hold",
@@ -522,7 +587,10 @@
   "title": "My boss is treating me unfairly and I don't know my rights",
   "html": "unfair-boss.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1079"
+  "queue_id": "S1079",
+  "also": [
+   "S3181"
+  ]
  },
  "misclassified": {
   "title": "I was misclassified as a contractor",
@@ -530,7 +598,8 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S1092",
   "also": [
-   "S1105"
+   "S1105",
+   "S3175"
   ]
  },
  "recovery-at-work": {
@@ -539,20 +608,29 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S1087",
   "also": [
-   "S1050"
+   "S1050",
+   "S4295",
+   "S4309"
   ]
  },
  "domestic-farm-rights": {
   "title": "I'm a home care, farm or domestic worker and don't know my rights",
   "html": "domestic-farm-rights.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1091"
+  "queue_id": "S1091",
+  "also": [
+   "S1655",
+   "S4327"
+  ]
  },
  "union": {
   "title": "I need to join or talk to a union",
   "html": "union.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1090"
+  "queue_id": "S1090",
+  "also": [
+   "S3184"
+  ]
  },
  "burnout": {
   "title": "I'm burned out and thinking about quitting",
@@ -567,7 +645,13 @@
   "also": [
    "S1054",
    "S1066",
-   "S1067"
+   "S1067",
+   "S1491",
+   "S1492",
+   "S4328",
+   "S4719",
+   "S4803",
+   "S4976"
   ],
   "title": "I need my GED or high school equivalency",
   "html": "ged-hse.html",
@@ -596,31 +680,55 @@
   "title": "I'm a veteran and need civilian work",
   "html": "veteran-work.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1056"
+  "queue_id": "S1056",
+  "also": [
+   "S4296",
+   "S5176",
+   "S5177"
+  ]
  },
  "teen-job": {
   "title": "I need a job as a teenager",
   "html": "teen-job.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1053"
+  "queue_id": "S1053",
+  "also": [
+   "S1588",
+   "S3213",
+   "S3214",
+   "S4292",
+   "S4793"
+  ]
  },
  "older-worker": {
   "title": "I need a job as an older worker",
   "html": "older-worker.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1052"
+  "queue_id": "S1052",
+  "also": [
+   "S3204",
+   "S4311"
+  ]
  },
  "foreign-degree": {
   "title": "I'm a refugee or immigrant and my degree or license doesn't count here",
   "html": "foreign-degree.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1055"
+  "queue_id": "S1055",
+  "also": [
+   "S1641",
+   "S3211",
+   "S4957"
+  ]
  },
  "part-time-benefits": {
   "title": "I need a part-time job that won't cut my benefits",
   "html": "part-time-benefits.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1047"
+  "queue_id": "S1047",
+  "also": [
+   "S3199"
+  ]
  },
  "start-business": {
   "also": [
@@ -628,7 +736,12 @@
    "S1100",
    "S1102",
    "S1106",
-   "S1109"
+   "S1109",
+   "S3230",
+   "S3231",
+   "S4747",
+   "S4956",
+   "S5240"
   ],
   "title": "I want to start a small business and don't know the first step",
   "html": "start-business.html",
@@ -648,13 +761,28 @@
   "title": "I need a certificate in health care",
   "html": "health-care-certificate.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1070"
+  "queue_id": "S1070",
+  "also": [
+   "S3185",
+   "S3186"
+  ]
  },
  "back-to-college": {
   "title": "I need to go back to college as an adult",
   "html": "back-to-college.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1075"
+  "queue_id": "S1075",
+  "also": [
+   "S1493",
+   "S1494",
+   "S1497",
+   "S1505",
+   "S3220",
+   "S3221",
+   "S3222",
+   "S3224",
+   "S3226"
+  ]
  },
  "sell-homemade-food": {
   "title": "I want to sell food I make at home",
@@ -662,7 +790,10 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S1104",
   "also": [
-   "S1103"
+   "S1103",
+   "S3227",
+   "S3228",
+   "S5018"
   ]
  },
  "home-child-care-business": {
@@ -675,7 +806,10 @@
   "title": "I need a small loan or microloan for my business",
   "html": "business-microloan.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1101"
+  "queue_id": "S1101",
+  "also": [
+   "S3229"
+  ]
  },
  "mwbe-veteran-business": {
   "title": "I'm a woman, minority or veteran business owner looking for programs",
