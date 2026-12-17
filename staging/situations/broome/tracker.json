@@ -2,7 +2,14 @@
  "heat": {
   "title": "Can't pay heat or utilities",
   "html": "heat.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S0162",
+   "S0944",
+   "S0945",
+   "S0946",
+   "S0953"
+  ]
  },
  "work": {
   "title": "Find work, training and job search help",
@@ -34,11 +41,19 @@
   "checked": "Dec 16, 2026",
   "also": [
    "S0268",
+   "S0983",
    "S1390",
    "S1486",
    "S2441",
+   "S3160",
    "S4965",
-   "S5135"
+   "S5117",
+   "S5119",
+   "S5125",
+   "S5135",
+   "S5191",
+   "S5192",
+   "S5194"
   ]
  },
  "alcohol": {
@@ -113,12 +128,16 @@
   "checked": "Dec 16, 2026",
   "also": [
    "S0908",
+   "S0955",
+   "S1027",
    "S1051",
    "S1077",
    "S1078",
    "S2344",
+   "S3098",
    "S3205",
    "S3206",
+   "S5224",
    "S5243",
    "S5275"
   ]
@@ -175,6 +194,7 @@
   "checked": "Dec 16, 2026",
   "also": [
    "S0135",
+   "S0954",
    "S1042",
    "S1046",
    "S1345",
@@ -207,7 +227,13 @@
   "title": "My SNAP got cut, delayed or sanctioned",
   "html": "snap-cut.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0002"
+  "queue_id": "S0002",
+  "also": [
+   "S3074",
+   "S3075",
+   "S3076",
+   "S3077"
+  ]
  },
  "abuser": {
   "title": "Safety from an abuser",
@@ -227,6 +253,7 @@
    "S0717",
    "S0721",
    "S0745",
+   "S0951",
    "S1592",
    "S2827",
    "S4551",
@@ -241,6 +268,7 @@
   "also": [
    "S0705",
    "S0706",
+   "S0952",
    "S1422",
    "S2396",
    "S4030"
@@ -423,7 +451,10 @@
  },
  "food": {
   "title": "Need food",
-  "html": "food.html"
+  "html": "food.html",
+  "also": [
+   "S0949"
+  ]
  },
  "housing": {
   "title": "About to lose my housing",
@@ -486,8 +517,14 @@
    "S1477",
    "S1608",
    "S1609",
+   "S1613",
+   "S1619",
    "S1621",
    "S2443",
+   "S4714",
+   "S4723",
+   "S4724",
+   "S4725",
    "S4760",
    "S4763"
   ]
@@ -777,7 +814,11 @@
   "title": "My EBT card was lost or stolen",
   "html": "ebt-lost-stolen.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0938"
+  "queue_id": "S0938",
+  "also": [
+   "S0937",
+   "S0981"
+  ]
  },
  "lost-wallet-id": {
   "title": "I lost my wallet or ID",
@@ -785,14 +826,34 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S0163",
   "also": [
-   "S0176"
+   "S0168",
+   "S0176",
+   "S0973",
+   "S0975",
+   "S0976",
+   "S0979",
+   "S0980",
+   "S3156",
+   "S3157",
+   "S3159",
+   "S4548",
+   "S4913",
+   "S4914"
   ]
  },
  "benefits-cut": {
   "title": "My benefits were cut and I don't know why",
   "html": "benefits-cut.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0164"
+  "queue_id": "S0164",
+  "also": [
+   "S0939",
+   "S0956",
+   "S0959",
+   "S0960",
+   "S4284",
+   "S4288"
+  ]
  },
  "scammed": {
   "title": "Someone scammed me",
@@ -801,6 +862,24 @@
   "queue_id": "S0156",
   "also": [
    "S0852",
+   "S0997",
+   "S1021",
+   "S1022",
+   "S1023",
+   "S3110",
+   "S3125",
+   "S3126",
+   "S3127",
+   "S3128",
+   "S3129",
+   "S3130",
+   "S3131",
+   "S3132",
+   "S3133",
+   "S3135",
+   "S4265",
+   "S4752",
+   "S4795",
    "S5417"
   ]
  },
@@ -808,25 +887,62 @@
   "title": "I need emergency cash assistance from DSS",
   "html": "emergency-cash.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0935"
+  "queue_id": "S0935",
+  "also": [
+   "S0936",
+   "S0942",
+   "S0943",
+   "S1033",
+   "S3085",
+   "S4285",
+   "S4286",
+   "S4544"
+  ]
  },
  "mail-homeless": {
   "title": "I need a place to get my mail or checks while homeless",
   "html": "mail-homeless.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0167"
+  "queue_id": "S0167",
+  "also": [
+   "S0977",
+   "S0978",
+   "S1244",
+   "S3155"
+  ]
  },
  "payday-loan": {
   "title": "I'm stuck in payday loan trouble",
   "html": "payday-loan.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0155"
+  "queue_id": "S0155",
+  "also": [
+   "S1016",
+   "S1017",
+   "S1019",
+   "S1020",
+   "S3141",
+   "S3142",
+   "S3143"
+  ]
  },
  "bank-no-id": {
   "title": "I need a bank account and don't have ID",
   "html": "bank-no-id.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0154"
+  "queue_id": "S0154",
+  "also": [
+   "S1000",
+   "S1001",
+   "S1002",
+   "S1646",
+   "S3116",
+   "S3117",
+   "S3121",
+   "S3122",
+   "S4263",
+   "S4549"
+  ]
  },
  "cash-check": {
   "title": "I need to cash a check and have no bank account",
@@ -834,14 +950,27 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S0165",
   "also": [
-   "S1039"
+   "S1039",
+   "S3114",
+   "S3115",
+   "S3118",
+   "S3120"
   ]
  },
  "rep-payee": {
   "title": "I need a representative payee",
   "html": "rep-payee.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0157"
+  "queue_id": "S0157",
+  "also": [
+   "S1024",
+   "S1025",
+   "S1026",
+   "S3101",
+   "S3102",
+   "S4259",
+   "S5164"
+  ]
  },
  "medicare-savings": {
   "title": "I want to apply for the Medicare Savings Program",
@@ -853,7 +982,11 @@
   "title": "I need to file for unemployment",
   "html": "file-unemployment.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0174"
+  "queue_id": "S0174",
+  "also": [
+   "S3111",
+   "S3112"
+  ]
  },
  "no-money-today": {
   "title": "I have no money at all today",
@@ -930,6 +1063,7 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S1037",
   "also": [
+   "S0947",
    "S1044",
    "S1115",
    "S1164",
@@ -1090,14 +1224,21 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S1094",
   "also": [
-   "S0897"
+   "S0897",
+   "S3106",
+   "S3107",
+   "S3108",
+   "S3109"
   ]
  },
  "work-search": {
   "title": "I have to do work search for unemployment and don't know how",
   "html": "work-search.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1095"
+  "queue_id": "S1095",
+  "also": [
+   "S3113"
+  ]
  },
  "unfair-boss": {
   "title": "My boss is treating me unfairly and I don't know my rights",
@@ -1163,6 +1304,7 @@
  },
  "ged-hse": {
   "also": [
+   "S0984",
    "S1054",
    "S1066",
    "S1067",
@@ -1285,7 +1427,9 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S0177",
   "also": [
-   "S1108"
+   "S0998",
+   "S1108",
+   "S3150"
   ]
  },
  "health-care-certificate": {
@@ -1691,7 +1835,15 @@
   "queue_id": "S0145",
   "also": [
    "S0145",
-   "S0820"
+   "S0820",
+   "S1562",
+   "S4518",
+   "S4519",
+   "S4520",
+   "S5032",
+   "S5052",
+   "S5055",
+   "S5058"
   ]
  },
  "small-claims": {
@@ -1729,7 +1881,8 @@
    "S0146",
    "S0797",
    "S0798",
-   "S0799"
+   "S0799",
+   "S1032"
   ]
  },
  "warrant": {
@@ -1750,7 +1903,10 @@
    "S0899",
    "S0900",
    "S0901",
-   "S0902"
+   "S0902",
+   "S0962",
+   "S3083",
+   "S3084"
   ]
  },
  "discrimination": {
@@ -1782,7 +1938,10 @@
    "S0848",
    "S0849",
    "S0850",
-   "S0851"
+   "S0851",
+   "S1015",
+   "S5299",
+   "S5300"
   ]
  },
  "record-sealing": {
@@ -1791,7 +1950,8 @@
   "checked": "Dec 16, 2026",
   "also": [
    "S0872",
-   "S0873"
+   "S0873",
+   "S1631"
   ]
  },
  "estate-after-death": {
@@ -1800,7 +1960,9 @@
   "checked": "Dec 16, 2026",
   "also": [
    "S0919",
-   "S0920"
+   "S0920",
+   "S0986",
+   "S1028"
   ]
  },
  "planning-documents": {
@@ -1813,7 +1975,8 @@
    "S0915",
    "S0916",
    "S0917",
-   "S0918"
+   "S0918",
+   "S5303"
   ]
  },
  "guardianship": {
@@ -1847,7 +2010,16 @@
    "S0891",
    "S0892",
    "S0893",
+   "S0968",
+   "S0982",
+   "S0996",
+   "S1635",
+   "S1636",
    "S1654",
+   "S4269",
+   "S4937",
+   "S4938",
+   "S4939",
    "S4962"
   ]
  },
@@ -1864,6 +2036,7 @@
    "S0729",
    "S0730",
    "S0732",
+   "S1015",
    "S2838",
    "S2839",
    "S2840",
@@ -2529,6 +2702,7 @@
    "S1487",
    "S2442",
    "S2444",
+   "S3104",
    "S5385",
    "S5421"
   ]
@@ -2538,9 +2712,13 @@
   "html": "money-for-kids.html",
   "checked": "Dec 16, 2026",
   "also": [
+   "S0995",
    "S2352",
    "S2354",
-   "S2427"
+   "S2427",
+   "S3151",
+   "S3152",
+   "S4264"
   ]
  },
  "library-homework": {
