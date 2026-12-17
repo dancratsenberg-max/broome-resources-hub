@@ -477032,7 +477032,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--civil-rights"
+"clubs-and-shared-interests--social-clubs"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -477054,7 +477054,10 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"legal-help-and-rights--civil-rights"
+]
 },
 {
 "id": "P-21647",
@@ -483621,7 +483624,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--employers"
+"employment-and-careers--union-training"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -483648,7 +483651,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"moved_from": [
+"employment-and-careers--employers"
+],
+"refresh_card": true
 },
 {
 "id": "P-21767",
@@ -485315,7 +485322,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--employers"
+"employment-and-careers--union-training"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -485336,7 +485343,10 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"employment-and-careers--employers"
+]
 },
 {
 "id": "P-21796",
@@ -490220,7 +490230,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--civil-rights"
+"clubs-and-shared-interests--fraternal-organizations"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -490242,7 +490252,10 @@
 },
 "town_was": "JOHNSON CITY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"legal-help-and-rights--civil-rights"
+]
 },
 {
 "id": "P-21886",
@@ -493554,7 +493567,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--civil-rights"
+"clubs-and-shared-interests--social-clubs"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -493575,7 +493588,10 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"legal-help-and-rights--civil-rights"
+]
 },
 {
 "id": "P-21944",
@@ -620397,13 +620413,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--employers"
+"clubs-and-shared-interests--fishing-clubs"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Town Of Sanford",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"employment-and-careers--employers"
+]
 },
 {
 "id": "P-252",
@@ -624221,13 +624240,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--employers"
+"clubs-and-shared-interests--cultural-groups"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Village Of Endicott",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"employment-and-careers--employers"
+]
 },
 {
 "id": "P-25306",
@@ -698150,11 +698172,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--disability-rights"
+"healthcare--cardiology"
 ],
 "date_checked": "",
 "placed_by": "",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"moved_from": [
+"legal-help-and-rights--disability-rights"
+],
+"refresh_card": true
 },
 {
 "id": "P-27110",
@@ -919798,7 +919824,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--record-sealing"
+"home-property-and-trades--cleaning"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -919811,7 +919837,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2021-01-04 (DOS ID 5907365; listed as “HOPKINS CLEANING SERVICE, LLC”)."
 ]
-}
+},
+"moved_from": [
+"legal-help-and-rights--record-sealing"
+],
+"refresh_card": true
 },
 {
 "id": "P-8654",
@@ -921565,7 +921595,8 @@
 "disability-and-accessibility--supported-employment"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Audit text, not a listing. Dec 17 Sarge."
 },
 {
 "id": "P-872",
@@ -921879,10 +921910,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--court-forms"
+"shopping-and-retail--jewelry"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"moved_from": [
+"legal-help-and-rights--court-forms"
+],
+"refresh_card": true
 },
 {
 "id": "P-8746",
@@ -929671,7 +929706,6 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--court-forms",
 "restaurants-and-dining--restaurants"
 ],
 "date_checked": "2026-12-14",
@@ -929688,7 +929722,11 @@
 ]
 },
 "refresh_card": true,
-"website_dead": "http://chickenchicksllc.com/"
+"website_dead": "http://chickenchicksllc.com/",
+"moved_from": [
+"legal-help-and-rights--court-forms",
+"restaurants-and-dining--restaurants"
+]
 },
 {
 "id": "P-916",
@@ -929905,7 +929943,8 @@
 ]
 },
 "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Unidentified LLC with no details, filed on Court forms by keyword. Dec 17 Sarge."
 },
 {
 "id": "P-9168",
@@ -929935,7 +929974,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--court-forms"
+"end-of-life-and-remembrance--cremation"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -929959,7 +929998,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2026-04-17 (DOS ID 7889576; listed as “CLARITY CREMATION LLC”)."
 ]
-}
+},
+"moved_from": [
+"legal-help-and-rights--court-forms"
+],
+"refresh_card": true
 },
 {
 "id": "P-9169",
@@ -951265,7 +951308,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--court-forms"
+"legal-help-and-rights--notaries"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -951275,7 +951318,11 @@
 ],
 "checked_url": "https://locations.theupsstore.com/ny/binghamton/1235-upper-front-st/notary",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"legal-help-and-rights--court-forms"
+],
+"refresh_card": true
 },
 {
 "id": "P-9699",
@@ -951305,10 +951352,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--court-forms"
+"legal-help-and-rights--notaries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"moved_from": [
+"legal-help-and-rights--court-forms"
+],
+"refresh_card": true
 },
 {
 "id": "P-970",
