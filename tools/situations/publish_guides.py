@@ -85,8 +85,8 @@ def main(county):
         crumb = re.search(r'<p class="crumbline">(.*?)</p>', t)
         area = crumb.group(1).split('›')[1].strip() if crumb and '›' in crumb.group(1) else 'Other'
         done.append((area, title, fn))
-        for sid in (tracker.get(slug, {}).get('also') or []):
-            ids.setdefault(sid, f'situations/guide/{fn}')
+        for sid in ([tracker.get(slug, {}).get('queue_id')] + (tracker.get(slug, {}).get('also') or [])):
+            if sid: ids.setdefault(sid, f'situations/guide/{fn}')
     # A-Z index grouped by life area
     groups = {}
     for area, title, fn in done:

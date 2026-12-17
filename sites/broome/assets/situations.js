@@ -20,7 +20,7 @@ var TILE_LINKS={
  food:[['Emergency food','/sub/food-assistance--emergency-food.html']],
  somewhere:[['Warming and cooling places','/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html'],['Libraries and drop-in places','/search.html?q=library']],
  mind:[['Talk to someone now','#CRISIS'],['Recovery help today','{R}/topics/addiction-and-recovery.html']]};
-var D,C,view={f:-1,door:'',tile:'',q:''},shown=60,ready=[];var G={};/* Dec 17 Sarge: situation id -> full step-by-step guide page (data/situation-guides-broome.json) */
+var D,C,view={f:-1,door:'',tile:'',q:''},shown=60,ready=[];var G={},TID={};/* Dec 17 Sarge: situation id -> full step-by-step guide page (data/situation-guides-broome.json) */
 function gl(id){return G[id]?'<p><a class="brhg-pill brhg-pill--gold" href="/'+esc(G[id])+'">Open the full guide</a></p>':''}
 function crisisLink(u){return u==='#CRISIS'?R+'/index.html#crisis-help':u.replace('{R}',R)}
 function save(id,btn){if(window.BRHMyList){if(BRHMyList.add(id))btn.textContent='★ Saved'}else if(window.BRH_SHELL)BRH_SHELL.note('Saving works on the Hub itself. This preview cannot save.')}
@@ -30,13 +30,13 @@ function opt(o){var tel=o.p?'<a class="brhg-pill" href="tel:'+esc(brhTel67(o.p))
 function wall(){return '<div class="wall"><b>If this doesn\'t work:</b> <a href="'+R+'/ask/index.html">ask in your own words</a>, <a href="'+R+'/specials/peer-advocates/index.html">find a person who can help</a>, or <a href="'+R+'/situations/plan.html">see your plan</a>.</div>'}
 function pickBtn(k,t){return '<button type="button" class="brhg-pill pickb" data-pick="'+esc(k)+'" data-pick-t="'+esc(t)+'" aria-pressed="false">＋ Add to my plan</button>'}
 function readyCard(s){return '<details class="sit brhg-glass"><summary><b>'+esc(s.t)+'</b>'+pickBtn('r:'+s.t,s.t)+'<small>'+esc(D.folders[s.fi]?D.folders[s.fi].name:s.topic)+' · Ready with local places</small></summary><div class="body">'+
- (s.help?'<p>'+esc(s.help)+'</p>':'')+s.options.map(function(o,k){return opt(k?o:Object.assign({first:1},o))}).join('')+(s.guide?'<p><a class="brhg-pill brhg-pill--gold" href="/'+esc(s.guide)+'">Open the full guide</a></p>':'')+wall()+'</div></details>'}
+ (s.help?'<p>'+esc(s.help)+'</p>':'')+s.options.map(function(o,k){return opt(k?o:Object.assign({first:1},o))}).join('')+((s.guide=s.guide||G[TID[s.t.toLowerCase()]])?'<p><a class="brhg-pill brhg-pill--gold" href="/'+esc(s.guide)+'">Open the full guide</a></p>':'')+wall()+'</div></details>'}
 function topicName(slug){var c=C&&C.categories.filter(function(x){return x.slug===slug})[0];return c?c.name:slug.replace(/-/g,' ')}
 function leadCard(it){var f=D.folders[it[2]],gap=it[5];
  return '<details class="sit brhg-glass lead-only"><summary><b>'+esc(it[1])+'</b>'+pickBtn('l:'+it[0],it[1])+'<small>'+esc(f.name)+(gap?' · No place found yet':'')+'</small></summary><div class="body">'+
  (gap?'<p>We looked and have not found a place for this in Broome County yet. If you know one, <a style="color:var(--brhg-gold)" href="'+R+'/situations/tell-us.html">tell us</a>.</p>':'<div class="places" data-sid="'+esc(it[0])+'"></div><p>More places for this are in these topics:</p>')+
  '<div class="where">'+f.topics.map(function(t){return '<a class="brhg-pill" href="'+R+'/topics/'+t+'.html">'+esc(topicName(t))+'</a>'}).join('')+
- '<a class="brhg-pill" href="/search.html?q='+encodeURIComponent(it[1])+'">Search the Hub for this</a><a class="brhg-pill brhg-pill--gold" href="'+R+'/ask/index.html?q='+encodeURIComponent(it[1])+'">Ask the Hub</a></div>'+wall()+'</div></details>'}
+ '<a class="brhg-pill" href="/search.html?q='+encodeURIComponent(it[1])+'">Search the Hub for this</a><a class="brhg-pill brhg-pill--gold" href="'+R+'/ask/index.html?q='+encodeURIComponent(it[1])+'">Ask the Hub</a></div>'+gl(it[0])+wall()+'</div></details>'}
 /* Own-words search (Dan, Dec 7): people type how they talk. Any word counts, common ways of saying things are
    widened (kids -> child, rent -> housing...), and the best matches come first. */
 var STOP={i:1,im:1,a:1,an:1,the:1,and:1,or:1,to:1,of:1,in:1,on:1,for:1,my:1,me:1,is:1,are:1,it:1,with:1,at:1,from:1,need:1,want:1,help:1,get:1,got:1,have:1,has:1,cant:1,dont:1,can:1,do:1,so:1,but:1,just:1,some:1,how:1,what:1,where:1,who:1,we:1,our:1,us:1,be:1,am:1,was:1,will:1,not:1,no:1,please:1,going:1,gonna:1,about:1,this:1,that:1,they:1,them:1,he:1,she:1,her:1,his:1,you:1,your:1};
@@ -73,7 +73,7 @@ function tiles(){var h=D.tiles.map(function(t){return '<div class="tile"><b>'+es
  $('#hrn-tiles').innerHTML=h}
 function apply(){shown=60;render()}
 Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-broome.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null}),fetch(R+'/data/situation-guides-broome.json').then(function(r){return r.json()}).catch(function(){return {}})])
-.then(function(a){D=a[0];C=a[2];G=a[3]||{};ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
+.then(function(a){D=a[0];C=a[2];G=a[3]||{};D.items.forEach(function(it){TID[it[1].toLowerCase()]=it[0]});ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
  tiles();
  $('#doors').innerHTML=D.doors.map(function(d){return '<button type="button" class="brhg-pill" data-door="'+d.slug+'" aria-pressed="false">'+esc(d.name)+'</button>'}).join('');
  $('#folders').innerHTML='<button type="button" class="brhg-pill" data-f="-1" aria-pressed="true">All</button>'+D.folders.map(function(f,i){return '<button type="button" class="brhg-pill" data-f="'+i+'" aria-pressed="false">'+esc(f.name)+'</button>'}).join('');
