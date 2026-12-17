@@ -18,3 +18,15 @@ for r in M:
         r.setdefault('moved_from', sh); r['shelves'] = [YS]; r['refresh_card'] = True; n['sports'] += 1
 json.dump(M, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print(n)
+
+# Dec 17 morning: cards named only by a street address with no business name (pest-control rows that read like home
+# addresses, a 'Doctors office.' row at 33 Mitchell Ave). Pulled; buildings that are themselves the place
+# ('50 Front Street' apartments, '200 Court Street') stay.
+M = json.load(open(p, encoding='utf-8')); k = 0
+ADDR = re.compile(r'\d+[A-Za-z]?\s+[A-Za-z .]+\s(Avenue|Ave|Street|St|Road|Rd|Drive|Dr|Place|Pl|Boulevard|Blvd|Lane|Ln|Court|Ct)\.?')
+for r in M:
+    if r.get('pulled') or not ADDR.fullmatch(r['name'].strip()): continue
+    if (r.get('description') or '').startswith(('Pest & wildlife control', 'Doctors office')):
+        r['pulled'] = 'Named only by a street address, no business name (may be a home address). Dec 17 Sarge.'; k += 1
+json.dump(M, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+print({'address_named_pulled': k})
