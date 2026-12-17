@@ -57,3 +57,6 @@
 @media (max-width:700px){.ph-big2-grid{grid-template-columns:1fr}}
 body[data-page="home"] #specs>.brhg-tile:last-child:nth-child(3n+2){grid-column:span 2;aspect-ratio:auto}
 .ph-big2{width:auto!important;margin:22px 0 10px!important}
+
+/* Dec 17 Sarge: in the 2-column layout the last Start-here tile no longer stretches and leaves a hole (Dan: Tioga homepage looked rough) */
+@media (max-width:900px){body[data-page="home"] #specs>.brhg-tile:last-child{grid-column:auto!important}body[data-page="home"] #specs>.brhg-tile:last-child:nth-child(odd){grid-column:1/-1!important}}
