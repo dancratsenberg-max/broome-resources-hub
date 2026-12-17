@@ -1,4 +1,4 @@
-// Broome Resources Hub: community backend (Cloudflare Worker + D1).
+// Resource Hubs (Broome, Tioga, Jefferson): community backend (Cloudflare Worker + D1).
 // Sign-in (username + password, no email, one-time recovery code), the review queue,
 // and community groups. LIVE on Pages from Dec 16, 2026 (Sarge, Dan's go): functions/api/{groups,me,invites,handover,public,review,admin,reports,submissions} route here.
 //
@@ -53,7 +53,12 @@ function text(v, name, { min = 1, max = 500, optional = false } = {}) {
   return t;
 }
 function noHomeAddress(v, name) { if (ADDRESS.test(v)) throw new HttpError(400, `${name} looks like a street address. Use a phone, email or link instead.`); return v; }
-const TOWNS = ['Binghamton', 'Johnson City', 'Endicott', 'Vestal', 'Conklin', 'Kirkwood', 'Whitney Point', 'Deposit', 'Windsor', 'Chenango Bridge', 'Port Dickinson', 'Whole county', 'Online only', 'Remote / from home'];
+// Dec 17 Sarge: one backend for all three Hubs. Each Hub's groups and posts carry its county (column 'county').
+const TOWNS_BY = {
+  tioga: ['Owego', 'Waverly', 'Candor', 'Newark Valley', 'Spencer', 'Apalachin', 'Nichols', 'Barton', 'Berkshire', 'Richford', 'Tioga Center', 'Whole county', 'Online only', 'Remote / from home'],
+  jefferson: ['Watertown', 'Carthage', 'Clayton', 'Alexandria Bay', 'Sackets Harbor', 'Adams', 'Dexter', 'Cape Vincent', 'Evans Mills', 'Fort Drum', 'Theresa', 'Black River', 'Brownville', 'Chaumont', 'Philadelphia', 'Antwerp', 'Whole county', 'Online only', 'Remote / from home'],
+};
+let TOWNS = TOWNS_BY.broome = ['Binghamton', 'Johnson City', 'Endicott', 'Vestal', 'Conklin', 'Kirkwood', 'Whitney Point', 'Deposit', 'Windsor', 'Chenango Bridge', 'Port Dickinson', 'Whole county', 'Online only', 'Remote / from home'];
 const SECTORS = ['Retail & shops', 'Food & restaurants', 'Trades & contractors', 'Health & care', 'Professional services', 'Nonprofit & agency leaders', 'Farms & food producers', 'Arts & creative', 'Tech', 'Hiring & workforce', 'Other'];
 function link(v) { if (!v) return ''; const t = text(v, 'Website', { max: 200 }); let u; try { u = new URL(/^https?:\/\//i.test(t) ? t : 'https://' + t); } catch { throw new HttpError(400, 'Website must be a web address'); } if (u.protocol !== 'https:' && u.protocol !== 'http:') throw new HttpError(400, 'Website must be a web address'); return u.href; }
 const oneOf = (v, list, name) => { if (!list.includes(v)) throw new HttpError(400, `${name} must be one of: ${list.join(', ')}`); return v; };
@@ -191,16 +196,16 @@ on('POST', '/api/submissions', async ({ req, env, body, user }) => {
     groupId = g.id;
   }
   const days = Math.max(1, Math.min(60, Number(body.days) || Number(env.POST_DAYS || 30)));
-  const r = await env.DB.prepare('INSERT INTO submissions (kind, user_id, group_id, payload, created_at, expires_at) VALUES (?, ?, ?, ?, ?, ?)').bind(kind, user ? user.id : null, groupId, JSON.stringify(payload), iso(now()), iso(addDays(now(), days))).run();
+  const r = await env.DB.prepare('INSERT INTO submissions (kind, user_id, group_id, payload, created_at, expires_at, county) VALUES (?, ?, ?, ?, ?, ?, ?)').bind(kind, user ? user.id : null, groupId, JSON.stringify(payload), iso(now()), iso(addDays(now(), days)), env.COUNTY).run();
   return json({ id: r.meta.last_row_id, status: 'pending', message: 'Thanks. The Hub checks every post before it goes up, usually within a day.' }, 201);
 });
 on('GET', '/api/public/:kind', async ({ env, params, url }) => {
   const kind = oneOf(params.kind, sys(env).kinds.filter(k => k !== 'group_request'), 'kind');
   const town = url.searchParams.get('town');
   const rows = (await env.DB.prepare(`SELECT s.id, s.payload, s.created_at, s.expires_at, g.slug AS group_slug, g.name AS group_name FROM submissions s LEFT JOIN groups g ON g.id = s.group_id
-    WHERE s.kind = ? AND s.status = 'approved' AND s.expires_at > ?
+    WHERE s.kind = ? AND s.status = 'approved' AND s.expires_at > ? AND s.county = ?
     AND (SELECT COUNT(*) FROM reports r WHERE r.submission_id = s.id AND r.resolved = 0) < 3
-    ORDER BY s.created_at DESC LIMIT 200`).bind(kind, iso(now())).all()).results;
+    ORDER BY s.created_at DESC LIMIT 200`).bind(kind, iso(now()), env.COUNTY).all()).results;
   const items = rows.map(r => ({ id: r.id, posted: r.created_at, comes_down: r.expires_at, group: r.group_slug ? { slug: r.group_slug, name: r.group_name } : undefined, ...JSON.parse(r.payload) }))
     .filter(i => !town || i.town === town);
   return json({ items });
@@ -242,7 +247,7 @@ on('POST', '/api/review/:id', async ({ env, user, params, body }) => {
     const p = JSON.parse(s.payload);
     let slug = slugify(p.name), n = 1;
     while (await env.DB.prepare('SELECT 1 FROM groups WHERE slug = ?').bind(slug).first()) slug = slugify(p.name) + '-' + (++n);
-    const g = await env.DB.prepare('INSERT INTO groups (slug, kind, sector, website, name, purpose, who_for, area, visibility, contact, created_at, from_submission) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)').bind(slug, p.kind || 'resident', p.sector || null, p.website || null, p.name, p.purpose, p.who_for || null, p.area, p.visibility, p.contact, iso(now()), s.id).run();
+    const g = await env.DB.prepare('INSERT INTO groups (slug, kind, sector, website, name, purpose, who_for, area, visibility, contact, created_at, from_submission, county) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)').bind(slug, p.kind || 'resident', p.sector || null, p.website || null, p.name, p.purpose, p.who_for || null, p.area, p.visibility, p.contact, iso(now()), s.id, s.county || 'broome').run();
     if (s.user_id) await env.DB.prepare("INSERT INTO memberships (group_id, user_id, role, state, created_at) VALUES (?, ?, 'organizer', 'active', ?)").bind(g.meta.last_row_id, s.user_id, iso(now())).run();
     group = { slug };
   }
@@ -267,7 +272,7 @@ on('POST', '/api/review/reports/:id/resolve', async ({ env, user, params, body }
 const groupCard = g => ({ slug: g.slug, kind: g.kind, sector: g.sector || undefined, website: g.website || undefined, name: g.name, purpose: g.purpose, who_for: g.who_for, area: g.area, visibility: g.visibility, contact: g.contact, members: g.members ?? undefined });
 on('GET', '/api/groups', async ({ env, url }) => {
   const q = (url.searchParams.get('q') || '').toLowerCase(), area = url.searchParams.get('area'), kind = url.searchParams.get('kind'), sector = url.searchParams.get('sector');
-  const rows = (await env.DB.prepare("SELECT g.*, (SELECT COUNT(*) FROM memberships m WHERE m.group_id = g.id AND m.state = 'active') AS members FROM groups g WHERE g.status = 'active' AND g.visibility IN ('public','listed') ORDER BY g.name").all()).results;
+  const rows = (await env.DB.prepare("SELECT g.*, (SELECT COUNT(*) FROM memberships m WHERE m.group_id = g.id AND m.state = 'active') AS members FROM groups g WHERE g.status = 'active' AND g.visibility IN ('public','listed') AND g.county = ? ORDER BY g.name").bind(env.COUNTY).all()).results;
   return json({ sectors: SECTORS, groups: rows.filter(g => (!area || g.area === area) && (!kind || g.kind === kind) && (!sector || g.sector === sector) && (!q || (g.name + ' ' + g.purpose + ' ' + (g.who_for || '')).toLowerCase().includes(q))).map(groupCard) });
 });
 async function loadGroup(env, slug, user) {
@@ -285,7 +290,7 @@ on('POST', '/api/groups', async ({ req, env, user, body }) => {
   const p = KINDS.group_request({ ...body, organizer: body.organizer || user.username, _business: sys(env).business });
   let slug = slugify(p.name), n = 1;
   while (await env.DB.prepare('SELECT 1 FROM groups WHERE slug = ?').bind(slug).first()) slug = slugify(p.name) + '-' + (++n);
-  const g = await env.DB.prepare('INSERT INTO groups (slug, kind, sector, website, name, purpose, who_for, area, visibility, contact, created_at, hub_held) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0)').bind(slug, p.kind, p.sector || null, p.website || null, p.name, p.purpose, p.who_for || null, p.area, p.visibility, p.contact, iso(now())).run();
+  const g = await env.DB.prepare('INSERT INTO groups (slug, kind, sector, website, name, purpose, who_for, area, visibility, contact, created_at, hub_held, county) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0, ?)').bind(slug, p.kind, p.sector || null, p.website || null, p.name, p.purpose, p.who_for || null, p.area, p.visibility, p.contact, iso(now()), env.COUNTY).run();
   await env.DB.prepare("INSERT INTO memberships (group_id, user_id, role, state, created_at) VALUES (?, ?, 'organizer', 'active', ?)").bind(g.meta.last_row_id, user.id, iso(now())).run();
   await audit(env, user.id, 'group:create', { slug });
   if (env.NOTIFY_HOOK) { try { await fetch(env.NOTIFY_HOOK, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ county: env.COUNTY || 'broome', kind: 'group_request', id: 'group ' + slug, title: p.name + ' (started, live now)', text: 'A new group was started on the Hub and is live now.\nName: ' + p.name + '\nFor: ' + p.purpose + '\nArea: ' + p.area + '\nWho can find it: ' + p.visibility + '\nOrganizer account: ' + user.username + '\nPage: /community/group.html?g=' + slug, reply_email: '' }) }); } catch {} }
@@ -527,10 +532,10 @@ on('POST', '/api/groups/:slug/rooms/:id/posts', async ({ env, params, user, body
 const admin = u => { need(u); if (u.role !== 'admin') throw new HttpError(403, 'Hub admins only'); return u; };
 on('POST', '/api/admin/groups', async ({ env, user, body }) => {
   admin(user);
-  const p = KINDS.group_request({ ...body, organizer: body.organizer || 'Broome Resources Hub', adult: true, _business: sys(env).business });
+  const p = KINDS.group_request({ ...body, organizer: body.organizer || HUBNAME[env.COUNTY], adult: true, _business: sys(env).business });
   let slug = slugify(p.name), n = 1;
   while (await env.DB.prepare('SELECT 1 FROM groups WHERE slug = ?').bind(slug).first()) slug = slugify(p.name) + '-' + (++n);
-  const g = await env.DB.prepare('INSERT INTO groups (slug, kind, sector, website, name, purpose, who_for, area, visibility, contact, created_at, hub_held) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)').bind(slug, p.kind, p.sector || null, p.website || null, p.name, p.purpose, p.who_for || null, p.area, p.visibility, p.contact, iso(now())).run();
+  const g = await env.DB.prepare('INSERT INTO groups (slug, kind, sector, website, name, purpose, who_for, area, visibility, contact, created_at, hub_held, county) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?)').bind(slug, p.kind, p.sector || null, p.website || null, p.name, p.purpose, p.who_for || null, p.area, p.visibility, p.contact, iso(now()), env.COUNTY).run();
   await env.DB.prepare("INSERT INTO memberships (group_id, user_id, role, state, created_at) VALUES (?, ?, 'organizer', 'active', ?)").bind(g.meta.last_row_id, user.id, iso(now())).run();
   await audit(env, user.id, 'admin:create_group', { slug });
   return json({ group: { slug } }, 201);
@@ -573,8 +578,17 @@ on('POST', '/api/handover/:token/accept', async ({ env, params, user }) => {
 // ---------- Pages adapter (Sarge, Dec 16, 2026) ----------
 // Same dispatch as the Worker entry, for Pages Functions. Handlers return the session cookie in x-set-cookie;
 // here it becomes a real Set-Cookie header. The D1 binding is COMMUNITY (falls back to DB).
+export function countyOf(req, env0) {
+  const c = String(env0.COUNTY || '').toLowerCase();
+  if (TOWNS_BY[c]) return c;
+  const h = new URL(req.url).hostname;
+  return /(^|\.)tioga[.-]/.test(h) ? 'tioga' : /(^|\.)jefferson[.-]/.test(h) ? 'jefferson' : 'broome';
+}
+const HUBNAME = { broome: 'Broome Resources Hub', tioga: 'Tioga Resources Hub', jefferson: 'Jefferson Resources Hub' };
 export async function handleCommunity(req, env0) {
-  const env = { ...env0, DB: env0.COMMUNITY || env0.DB };
+  const county = countyOf(req, env0);
+  TOWNS = TOWNS_BY[county];
+  const env = { ...env0, DB: env0.COMMUNITY || env0.DB, COUNTY: county };
   if (!env.DB) return json({ error: 'Groups are not switched on yet' }, 503);
   const url = new URL(req.url);
   const path = url.pathname;

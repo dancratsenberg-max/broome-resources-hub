@@ -1,0 +1,273 @@
+/* =====================================================================
+   hub-glass.css — Tioga Resources Hub shared visual system
+   Scott's locked visual spec (settled with Dan, Dec 6, 2026).
+   Zero dependencies, mobile-first, CSS variables + classes only.
+   Used by the category template and the specials. Link it once:
+     <link rel="stylesheet" href="/assets/hub-glass.css">
+
+   WHAT IT GIVES YOU
+     body.brhg-backdrop   page backdrop: homepage royal-blue gradient,
+                          marble veining, bronze-gold crackle web and a
+                          second, ice-blue crackle web on top
+     .brhg-glass          darker frosted-blue glass surface (panels)
+     .brhg-panel          lighter-weight glass for reading areas
+     .brhg-pill           full-oval glass control (buttons, links,
+                          selects, summaries, inputs) with specular rim
+     .brhg-pill--crimson  smoked crimson glass. ONLY Quick Exit and
+                          Immediate help / the first-step lane.
+     .brhg-pill--gold     gold accent pill (selected / primary)
+     .brhg-pill--icon     round icon-only pill
+     .brhg-input          oval glass text field (search bars)
+     .brhg-tile           shiny picture tile (tools, helpful tools,
+                          explore-the-features); put <img>, .brhg-shade
+                          and .brhg-label inside
+     .brhg-thumb          round picture chip that sits inside a pill
+     .brhg-on-backdrop    keeps small text readable on the crackle
+
+   RULES (from the spec)
+     - Our blue only, in different depths. No purple, teal or slate.
+     - Controls are DARKER frosted glass, never white/light glass.
+     - Every tappable control is a full oval (border-radius 9999px).
+     - Crimson is reserved for urgent help. Nothing else uses it.
+     - This file does not touch brh_mylist, resource IDs or crisis
+       links. It only adds classes; it changes no markup or behavior.
+
+   LIVE-SITE SWITCH
+     The gold crackle defaults to a built-in SVG. On the live site set
+       :root { --brhg-crackle-gold: url("data:image/svg%2Bxml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.022' numOctaves='4' seed='21' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.66  0 0 0 0 0.55  0 0 0 0 0.44  1 0 0 0 0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 0 0 0 0 0 0 0 0 0 0 0.08 0.3 0.08 0 0 0 0 0 0 0 0 0 0 0'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); --brhg-crackle-gold-size: 660px 660px; }
+     to use Dan's photo crackle instead (the Batch 4 web).
+   ===================================================================== */
+
+:root {
+  /* ---- our blue, by depth (from brh-royal-base.css) ---- */
+  --brhg-royal-panel: #0038bb;
+  --brhg-royal-deep: #012aaa;
+  --brhg-royal-shadow: #0034bc;
+  --brhg-royal-night: #01207f;
+  --brhg-azure-hi: #007eca;
+  --brhg-azure-mid: #0174c7;
+  /* frosted ice: the same blues, lifted and frosted (not teal, not slate) */
+  --brhg-ice-1: #e3f1fd;
+  --brhg-ice-2: #b9dcf8;
+  --brhg-ice-3: #7fbef0;
+  --brhg-ice-4: #3f95dc;
+
+  /* ---- ink ---- */
+  --brhg-cream: #fff3dc;
+  --brhg-cream-soft: #e9e1cf;
+  --brhg-gold: #f1d6a2;
+  --brhg-gold-ink: #102746;
+  --brhg-crackle-a: #9c846c;
+  --brhg-crackle-b: #a88d70;
+
+  /* ---- glass ---- */
+  --brhg-glass: linear-gradient(160deg, rgba(0, 56, 187, 0.94) 0%, rgba(1, 42, 170, 0.97) 100%);
+  --brhg-glass-panel: linear-gradient(160deg, rgba(0, 52, 176, 0.66) 0%, rgba(1, 36, 150, 0.76) 100%);
+  --brhg-glass-deep: linear-gradient(160deg, rgba(1, 36, 150, 0.96) 0%, rgba(1, 28, 118, 0.98) 100%);
+  --brhg-sheen: linear-gradient(172deg, rgba(255, 255, 255, 0.30) 0%, rgba(255, 255, 255, 0.10) 38%, rgba(255, 255, 255, 0) 52%);
+  --brhg-border: 1px solid rgba(185, 220, 248, 0.32);
+  --brhg-border-hover: 1px solid var(--brhg-gold);
+  --brhg-rim: inset 0 1px 0 rgba(255, 255, 255, 0.42), inset 0 -1px 0 rgba(0, 18, 80, 0.45), inset 0 0 0 1px rgba(127, 190, 240, 0.10);
+  --brhg-lift: 0 4px 14px rgba(2, 14, 52, 0.34);
+  --brhg-shadow: 0 12px 35px rgba(2, 14, 52, 0.40);
+  --brhg-blur: blur(12px) saturate(135%);
+
+  /* ---- smoked crimson (urgent help only; from brh-royal-base.css) ---- */
+  --brhg-crimson:
+    linear-gradient(115deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.05) 34%, rgba(255, 255, 255, 0) 48%),
+    linear-gradient(150deg, rgba(168, 24, 52, 0.86) 0%, rgba(122, 14, 36, 0.90) 55%, rgba(94, 10, 28, 0.92) 100%);
+  --brhg-crimson-border: 1px solid rgba(255, 178, 188, 0.55);
+  --brhg-crimson-rim: 0 10px 26px rgba(60, 4, 16, 0.35), inset 0 1px 0 rgba(255, 220, 224, 0.45), inset 0 -12px 24px rgba(60, 4, 16, 0.18);
+
+  /* ---- shape ---- */
+  --brhg-pill: 9999px;
+  --brhg-radius: 20px;
+  --brhg-tile-radius: 16px;
+  --brhg-tap: 44px;
+
+  /* ---- backdrop layers ---- */
+  --brhg-crackle-gold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.022' numOctaves='4' seed='21' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.66  0 0 0 0 0.55  0 0 0 0 0.44  1 0 0 0 0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 0 0 0 0 0 0 0 0 0 0 0.19 0.55 0.19 0 0 0 0 0 0 0 0 0 0 0'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --brhg-crackle-gold-size: 320px 320px;
+  --brhg-crackle-ice: url("data:image/svg%2Bxml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='460' viewBox='0 0 460 460'%3E%3Cfilter id='i' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.016' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.74  0 0 0 0 0.87  0 0 0 0 0.99  1 0 0 0 0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 0 0 0 0 0 0 0 0 0 0 0.04 0.16 0.04 0 0 0 0 0 0 0 0 0 0 0'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23i)'/%3E%3C/svg%3E");
+  --brhg-crackle-ice-size: 460px 460px;
+  --brhg-marble: url("data:image/svg%2Bxml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cfilter id='m' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0022 0.009' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.8  0 0 0 0 0.9  0 0 0 0 1.0  1 0 0 0 0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0.16 0.05 0 0 0 0 0 0 0 0 0 0 0 0 0 0'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23m)'/%3E%3C/svg%3E");
+  --brhg-marble-size: 900px 600px;
+}
+
+/* =========================== BACKDROP ============================== */
+/* Layer order, top to bottom: gold crackle, ice crackle, marble veining,
+   azure glows, royal gradient. Painted as background layers (not
+   ::before) so they always reach the screen (see Batch 4 note). */
+body.brhg-backdrop {
+  margin: 0;
+  color: var(--brhg-cream);
+  background-color: var(--brhg-royal-deep);
+  background-image:
+    var(--brhg-crackle-gold),
+    var(--brhg-crackle-ice),
+    var(--brhg-marble),
+    radial-gradient(circle at 18% 12%, rgba(0, 126, 202, 0.36) 0%, transparent 48%),
+    radial-gradient(circle at 82% 24%, rgba(1, 116, 199, 0.28) 0%, transparent 52%),
+    linear-gradient(165deg, var(--brhg-royal-panel) 0%, var(--brhg-royal-deep) 52%, var(--brhg-royal-shadow) 100%);
+  background-size: var(--brhg-crackle-gold-size), var(--brhg-crackle-ice-size), var(--brhg-marble-size), auto, auto, auto;
+  background-attachment: scroll;
+}
+@media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+  body.brhg-backdrop { background-attachment: fixed; }
+}
+
+/* ============================ SURFACES ============================= */
+.brhg-glass,
+.brhg-panel {
+  color: var(--brhg-cream);
+  border: var(--brhg-border);
+  border-radius: var(--brhg-radius);
+  box-shadow: var(--brhg-shadow), var(--brhg-rim);
+  -webkit-backdrop-filter: var(--brhg-blur);
+  backdrop-filter: var(--brhg-blur);
+}
+.brhg-glass { background: var(--brhg-sheen), var(--brhg-glass); }
+.brhg-panel { background: var(--brhg-glass-panel); box-shadow: var(--brhg-lift), var(--brhg-rim); }
+
+/* ============================= PILLS =============================== */
+.brhg-pill {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--brhg-tap);
+  padding: 8px 18px;
+  border-radius: var(--brhg-pill);
+  border: var(--brhg-border);
+  background: var(--brhg-sheen), var(--brhg-glass);
+  color: var(--brhg-cream);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: var(--brhg-lift), var(--brhg-rim);
+  -webkit-backdrop-filter: var(--brhg-blur);
+  backdrop-filter: var(--brhg-blur);
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+.brhg-pill:hover { border: var(--brhg-border-hover); }
+.brhg-pill:active { transform: translateY(1px); }
+.brhg-pill:focus-visible { outline: 3px solid var(--brhg-gold); outline-offset: 2px; }
+.brhg-pill[aria-pressed="true"],
+.brhg-pill[aria-selected="true"],
+.brhg-pill[aria-expanded="true"],
+.brhg-pill--gold {
+  background: linear-gradient(172deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0) 55%), var(--brhg-gold);
+  color: var(--brhg-gold-ink);
+  border: 1px solid var(--brhg-gold);
+}
+.brhg-pill svg { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.brhg-pill--icon { width: var(--brhg-tap); padding: 0; }
+.brhg-pill--crimson {
+  background: var(--brhg-crimson);
+  border: var(--brhg-crimson-border);
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(60, 4, 16, 0.45);
+  box-shadow: var(--brhg-crimson-rim);
+  -webkit-backdrop-filter: blur(7px) saturate(140%);
+  backdrop-filter: blur(7px) saturate(140%);
+}
+.brhg-pill--crimson:hover { border: 1px solid #ffd0d6; }
+select.brhg-pill {
+  padding-right: 38px;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23f1d6a2' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"),
+    var(--brhg-sheen), var(--brhg-glass);
+  background-repeat: no-repeat;
+  background-position: right 16px center, 0 0, 0 0;
+}
+select.brhg-pill option { color: #102746; background: #ffffff; }
+label.brhg-pill input[type="checkbox"] { width: 18px; height: 18px; margin: 0; accent-color: var(--brhg-gold); }
+
+/* ============================= INPUT =============================== */
+.brhg-input {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 52px;
+  padding: 0 22px;
+  border-radius: var(--brhg-pill);
+  border: var(--brhg-border);
+  background: var(--brhg-sheen), var(--brhg-glass-deep);
+  color: var(--brhg-cream);
+  font: inherit;
+  font-size: 17px;
+  box-shadow: var(--brhg-lift), var(--brhg-rim);
+  -webkit-backdrop-filter: var(--brhg-blur);
+  backdrop-filter: var(--brhg-blur);
+}
+.brhg-input::placeholder { color: rgba(233, 225, 207, 0.78); }
+.brhg-input:focus { outline: 3px solid var(--brhg-gold); outline-offset: 2px; }
+
+/* ===================== PICTURE TILES & THUMBS ====================== */
+.brhg-tile {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  min-height: 100px;
+  border-radius: var(--brhg-tile-radius);
+  border: 1.5px solid rgba(0, 126, 202, 0.62);
+  background: linear-gradient(155deg, var(--brhg-royal-panel), var(--brhg-royal-deep));
+  color: var(--brhg-cream);
+  text-decoration: none;
+  box-shadow: 0 10px 22px rgba(1, 42, 170, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.brhg-tile > img,
+.brhg-tile > svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.brhg-tile::after { /* the shine */
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.06) 30%, rgba(255, 255, 255, 0) 46%);
+}
+.brhg-shade { position: absolute; inset: 0; background: linear-gradient(to top, rgba(1, 42, 170, 0.90) 0%, rgba(0, 52, 188, 0.38) 55%, rgba(0, 126, 202, 0.08) 100%); }
+.brhg-label { position: absolute; left: 12px; right: 12px; bottom: 10px; z-index: 1; font-weight: 700; font-size: 15.5px; line-height: 1.2; text-shadow: 0 1px 4px rgba(0, 0, 0, 0.78); }
+.brhg-label small { display: block; margin-top: 2px; color: var(--brhg-gold); font-weight: 400; font-size: 12.5px; }
+.brhg-tile:hover,
+.brhg-tile:focus-visible { transform: translateY(-2px); border-color: rgba(255, 243, 220, 0.82); box-shadow: 0 14px 28px rgba(1, 42, 170, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.36); }
+.brhg-tile:focus-visible { outline: 3px solid var(--brhg-gold); outline-offset: 3px; }
+.brhg-thumb {
+  position: relative;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1.5px solid rgba(241, 214, 162, 0.75);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 2px 6px rgba(2, 14, 52, 0.4);
+}
+.brhg-thumb > img,
+.brhg-thumb > svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* ============================ HEADINGS ============================= */
+.brhg-h { color: var(--brhg-cream); text-shadow: 0 2px 10px rgba(1, 20, 80, 0.55); }
+.brhg-muted { color: var(--brhg-ice-2); }
+.brhg-gold-text { color: var(--brhg-gold); }
+/* small text sitting straight on the backdrop (no panel behind it) */
+.brhg-on-backdrop { text-shadow: 0 1px 3px rgba(1, 20, 80, 0.95), 0 0 12px rgba(1, 20, 80, 0.6); }
+
+/* ======================= SAFETY & FALLBACKS ======================== */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .brhg-glass, .brhg-pill, .brhg-input { background: var(--brhg-glass-deep); }
+  .brhg-panel { background: rgba(1, 36, 150, 0.92); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .brhg-pill, .brhg-tile { transition: none; }
+  .brhg-tile:hover, .brhg-pill:active { transform: none; }
+}
+@media (forced-colors: active) {
+  .brhg-pill, .brhg-input, .brhg-glass, .brhg-panel, .brhg-tile { border: 1px solid CanvasText; }
+}

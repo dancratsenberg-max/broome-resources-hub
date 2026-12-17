@@ -66,7 +66,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
   if (rl && rl.hits > PER_HOUR) return json({ ok: false, error: 'Too many sends from here. Please try again in an hour.' }, 429);
   const payload = JSON.stringify({ v: 1, county, form: String(d.form || '').slice(0, 80), page: String(d.page || '').slice(0, 200), email, fields: clean });
   const exp = new Date(now.getTime() + 90 * 864e5).toISOString();
-  const r = await env.DB.prepare("INSERT INTO submissions (kind, status, payload, created_at, expires_at) VALUES (?1, 'pending', ?2, ?3, ?4)").bind(kind, payload, now.toISOString(), exp).run();
+  const r = await env.DB.prepare("INSERT INTO submissions (kind, status, payload, created_at, expires_at, county) VALUES (?1, 'pending', ?2, ?3, ?4, ?5)").bind(kind, payload, now.toISOString(), exp, county).run();
   const id = r.meta && r.meta.last_row_id;
   await env.DB.prepare('INSERT INTO audit_log (at, user_id, action, detail) VALUES (?1, NULL, ?2, ?3)').bind(now.toISOString(), 'hub_send', kind + ' ' + county + ' #' + id).run();
   // Dec 16 Sarge: email the county's Hub inbox (Zapier 'Hub forms to email' workflow). Set NOTIFY_HOOK as an encrypted

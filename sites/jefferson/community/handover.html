@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Take over your group · Jefferson Resources Hub</title>
+<meta name="description" content="Take over your group: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub-glass.css">
+<link rel="stylesheet" href="community.css">
+<link rel="stylesheet" href="space.css"><link rel="canonical" href="https://resourcehubs.org/community/handover.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css?v=20261217u" data-r61><link rel="stylesheet" href="/assets/hub-glass.css"><link rel="stylesheet" href="/assets/shell.css">
+<style id="cm-dec16">
+/* Dec 16 Sarge: live group pages use the Hub's normal top; the page's own mini-bar and big stock picture are gone; bright river band */
+header.top>.bar{display:none!important}
+header.top{max-width:1240px;margin:8px auto 12px;padding:22px clamp(14px,2.4vw,28px)!important;border-radius:24px;color:#fff;
+ background:linear-gradient(rgba(1,42,170,.16),rgba(1,42,170,.45) 60%,rgba(1,42,170,.86)),url('/images/scenic-river.webp') center 38%/cover!important}
+header.top h1{margin:4px 0 6px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+body{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}header.top{margin:6px 8px 10px}}
+</style>
+</head><body class="brhg-backdrop">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Jefferson Resources Hub</b><small>Local help, all in one place · Jefferson County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="../my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <a class="brhg-pill sh-support" href="/support.html">❤ Support the Hub</a>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="../tools/index.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+<header class="top"><div class="bar"><a href="/index.html">← Home</a> <a href="groups.html" style="text-decoration:none"><b>Jefferson Resources Hub</b></a><div class="row"><span id="acct"></span><button class="brhg-pill brhg-pill--crimson" id="qx">Quick Exit</button></div></div>
+<h1>Take over your group</h1>
+<p>The Hub set up your group's space. This link makes you its organizer.</p></header>
+<main class="wrap"><div id="main"></div><div id="msg"></div></main>
+<script src="community.js"></script>
+<script>
+{
+const t=new URLSearchParams(location.search).get('t')||'';
+async function load(){let h;try{h=await api('GET','/handover/'+encodeURIComponent(t))}catch(e){$('#main').innerHTML=`<div class="card brhg-panel"><p>${esc(e.message)}</p></div>`;return}
+ const g=h.group;
+ $('#main').innerHTML=`<div class="card brhg-panel"><h2>${esc(g.name)}</h2><p>${esc(g.purpose)}</p>
+ <p>When you say yes, you become this group's organizer. You'll run its page, let members in, make invite links and join partner rooms with other groups. ${h.hub_stays?'The Hub stays on as a helper, and you can remove it any time.':'The Hub steps out, so the group is fully yours.'}</p>
+ <p class="muted">The Hub's reviewers can still pause any group that's reported, to keep everyone safe.</p>
+ <div class="row" id="act"></div></div>`;
+ $('#act').innerHTML=ME?`<button class="brhg-pill brhg-pill--gold" id="yes">Yes, I'll run ${esc(g.name)}</button>`:`<a class="brhg-pill brhg-pill--gold" href="account.html?v=new&next=${encodeURIComponent(location.pathname+location.search)}">Create an account or sign in first</a>`;
+ const y=$('#yes');if(y)y.onclick=async()=>{try{const r=await api('POST','/handover/'+encodeURIComponent(t)+'/accept');location.href='space.html?g='+encodeURIComponent(r.group.slug)+'&tab=page'}catch(e){say($('#msg'),e.message)}};
+}
+whoami().then(load);
+}
+</script>
+<script src="/ask-in-search.js" defer></script><script src="/assets/shell.js" defer></script>
+</body></html>

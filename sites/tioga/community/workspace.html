@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My groups workspace · Tioga Resources Hub</title>
+<meta name="description" content="Your community groups in one place: talk with your group, quick links, people and invites.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/community/hub-glass.css">
+<style>
+/* Group workspace (Sarge, Dec 16, 2026; Dan: "something like the My List page for the community page ... where you can work right from it").
+   Same feel as My List: a top bar, your groups down the left, the group's talk in the middle, quick links and people on the right. */
+:root{--ws-bg:#061a4d;--ws-panel:rgba(10,30,90,.72);--ws-line:rgba(255,255,255,.16);--ws-gold:#f1d6a2;--ws-gold2:#e8c46a;--ws-text:#fff7e6}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:radial-gradient(1200px 600px at 70% 110%,#1d4fd0 0,transparent 60%),linear-gradient(#041340,#071f63);color:var(--ws-text);font:16px/1.45 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--ws-gold)}
+.ws-top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;background:rgba(3,14,48,.92);border-bottom:1px solid var(--ws-line);backdrop-filter:blur(10px)}
+.ws-top b.t{font-size:1.15rem;margin-right:6px}
+.ws-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--ws-line);background:rgba(16,40,110,.8);color:var(--ws-text);text-decoration:none;font:600 14px/1 inherit;cursor:pointer}
+.ws-pill.gold{background:var(--ws-gold);color:#0d2138;border-color:var(--ws-gold)}
+.ws-pill.red{background:#8a1f2a;border-color:#b23a46}
+.ws-sp{flex:1}
+.ws{display:grid;grid-template-columns:260px minmax(0,1fr) 340px;gap:14px;padding:14px;max-width:1500px;margin:0 auto}
+.win{background:var(--ws-panel);border:1px solid var(--ws-line);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.35);overflow:hidden}
+.win>h2{display:flex;align-items:center;gap:8px;margin:0;padding:12px 16px;font-size:1rem;border-bottom:1px solid var(--ws-line);background:rgba(255,255,255,.04)}
+.win .bd{padding:14px 16px}
+.dock .g{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;margin:0 0 8px;border-radius:14px;border:1px solid var(--ws-line);background:rgba(16,40,110,.65);color:var(--ws-text);text-align:left;cursor:pointer;font:inherit}
+.dock .g[aria-pressed=true]{background:var(--ws-gold);color:#0d2138;border-color:var(--ws-gold)}
+.dock .av{flex:0 0 36px;height:36px;border-radius:10px;display:grid;place-items:center;font-weight:800;background:rgba(255,255,255,.14)}
+.dock .g[aria-pressed=true] .av{background:rgba(13,33,56,.14)}
+.dock .g small{display:block;opacity:.8;font-size:.8rem}
+.dock .more{display:block;text-align:center;margin-top:6px}
+.talk textarea{width:100%;min-height:84px;padding:10px 12px;border-radius:12px;border:1px solid #6d86c9;background:#0d2370;color:#fff;font:inherit;resize:vertical}
+.talk .row{display:flex;gap:8px;align-items:center;margin:8px 0 14px;flex-wrap:wrap}
+.post{padding:12px 14px;border:1px solid var(--ws-line);border-radius:14px;margin:0 0 10px;background:rgba(255,255,255,.04)}
+.post.pin{border-color:var(--ws-gold2)}
+.post .who{font-size:.85rem;opacity:.85;margin-bottom:4px}
+.post .who b{color:var(--ws-gold2)}
+.post p{margin:0;white-space:pre-wrap;word-break:break-word}
+.post .acts{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.post .acts button{font-size:12px;padding:5px 10px}
+.ql h3{font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ws-gold2);margin:12px 0 6px}
+.ql h3:first-child{margin-top:0}
+.ql .links{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ql .links a{display:block;padding:9px 10px;border-radius:12px;border:1px solid var(--ws-line);background:rgba(16,40,110,.65);color:var(--ws-text);text-decoration:none;font-size:.9rem;line-height:1.2}
+.ql .links a:hover{border-color:var(--ws-gold)}
+.people li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid var(--ws-line)}
+.people ul{list-style:none;margin:0;padding:0}
+.people .role{opacity:.8;font-size:.85rem}
+.muted{opacity:.8}
+.msg{min-height:1.4em;margin:6px 0}
+.ok{color:#9fe3a8}.err{color:#ffb4b4}
+.empty{padding:30px 16px;text-align:center}
+.side>.win{margin-bottom:14px}
+.meets{margin:0 0 8px}
+@media (max-width:1100px){.ws{grid-template-columns:220px minmax(0,1fr)}.side{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:14px}.side>.win{margin:0}}
+@media (max-width:760px){.ws{grid-template-columns:1fr;padding:10px}.side{grid-template-columns:1fr}.dock .list{display:flex;gap:8px;overflow-x:auto}.dock .g{flex:0 0 auto;width:auto;margin:0}.ws-top .hide-sm{display:none}}
+html.ws-embed .ws-top{display:none}html.ws-embed body{background:transparent}html.ws-embed .ws{padding:0;grid-template-columns:200px minmax(0,1fr) 280px}
+@media (max-width:1100px){html.ws-embed .ws{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="ws-top">
+ <b class="t">My groups</b>
+ <a class="ws-pill hide-sm" href="/index.html">⌂ Hub</a>
+ <a class="ws-pill" href="/community/groups.html">Find a group</a>
+ <a class="ws-pill gold" href="/community/groups.html#start">+ Start a group</a>
+ <span class="ws-sp"></span>
+ <span id="acct"></span>
+ <a class="ws-pill hide-sm" href="/my-list/">☆ My List</a>
+ <button class="ws-pill red" id="qx" type="button">✕ Quick Exit</button>
+</header>
+<main class="ws" id="ws">
+ <aside class="win dock" aria-label="Your groups"><h2>Your groups</h2><div class="bd"><div class="list" id="glist"><p class="muted">Loading…</p></div><a class="more" href="/community/groups.html">Find more groups</a></div></aside>
+ <section class="win talk" aria-label="Talk"><h2 id="tH">Talk</h2><div class="bd" id="talk"></div></section>
+ <aside class="side">
+  <section class="win ql" aria-label="Quick links"><h2>Quick links</h2><div class="bd" id="ql"></div></section>
+  <section class="win people" aria-label="People"><h2>People</h2><div class="bd" id="ppl"></div></section>
+  <section class="win" aria-label="Group tools"><h2>Group tools</h2><div class="bd" id="tools"></div></section>
+ </aside>
+</main>
+<script src="/community/community.js"></script>
+<script>
+{
+const qs=new URLSearchParams(location.search);
+if(qs.get('embed')==='1'){document.documentElement.classList.add('ws-embed');const bs=document.createElement('base');bs.target='_top';document.head.appendChild(bs)}
+let groups=[],cur=qs.get('g')||'',S=null,G=null;
+const initials=n=>n.split(/\s+/).filter(w=>/^[A-Za-z]/.test(w)).slice(0,2).map(w=>w[0].toUpperCase()).join('');
+const fmt=s=>new Date(s).toLocaleString(undefined,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+function signedOut(){
+ $('#ws').innerHTML=`<section class="win" style="grid-column:1/-1"><h2>Your group workspace</h2><div class="bd empty"><p>Sign in to see your groups, talk with them, and keep your quick links handy.</p><p><a class="ws-pill gold" href="/community/account.html?next=/community/workspace.html">Sign in or make an account</a> <a class="ws-pill" href="/community/groups.html">Browse groups</a></p></div></section>`;
+}
+function dock(){
+ const active=groups.filter(g=>g.state==='active');
+ $('#glist').innerHTML=active.length?active.map(g=>`<button class="g" type="button" data-s="${esc(g.slug)}" aria-pressed="${g.slug===cur}"><span class="av" aria-hidden="true">${esc(initials(g.name))}</span><span>${esc(g.name)}<small>${esc(g.role)}</small></span></button>`).join('')+groups.filter(g=>g.state!=='active').map(g=>`<p class="muted" style="font-size:.85rem">Waiting to join: ${esc(g.name)}</p>`).join('')
+  :`<p class="muted">You're not in a group yet.</p><p><a class="ws-pill gold" href="/community/groups.html#start">Start one</a></p><p><a class="ws-pill" href="/community/groups.html">Find one</a></p>`;
+ document.querySelectorAll('#glist .g').forEach(b=>b.onclick=()=>{cur=b.dataset.s;history.replaceState(null,'','?g='+encodeURIComponent(cur)+(qs.get('embed')==='1'?'&embed=1':''));dock();open()});
+}
+async function open(){
+ if(!cur){$('#talk').innerHTML='<p class="empty muted">Pick a group on the left.</p>';$('#ql').innerHTML='';$('#ppl').innerHTML='';$('#tools').innerHTML='';return}
+ const P='/groups/'+encodeURIComponent(cur);
+ try{[S,G]=await Promise.all([api('GET',P+'/space'),api('GET',P)])}catch(e){$('#talk').innerHTML=`<p class="err">${esc(e.message)}</p>`;return}
+ const run=S.you.role==='organizer'||S.you.role==='moderator';
+ $('#tH').textContent='Talk · '+S.group.name;
+ $('#talk').innerHTML=`<form id="pf"><label class="muted" for="pb">Post to ${esc(S.group.name)} (members only)</label><textarea id="pb" maxlength="2000" required placeholder="Share an update, ask a question, post a change in hours…"></textarea><div class="row"><button class="ws-pill gold">Post</button><a class="ws-pill" href="/community/space.html?g=${encodeURIComponent(cur)}">Open the full group space</a><a class="ws-pill" href="/community/group.html?g=${encodeURIComponent(cur)}">Public page</a></div><p class="msg" id="pm" role="status"></p></form><div id="posts"></div>`;
+ drawPosts(run);
+ $('#pf').onsubmit=async e=>{e.preventDefault();const t=$('#pb').value.trim();if(!t)return;try{await api('POST',P+'/space/posts',{body:t});$('#pb').value='';await refresh()}catch(err){$('#pm').innerHTML=`<span class="err">${esc(err.message)}</span>`}};
+ // quick links, grouped by shelf
+ const L=S.group.links||[];const by={};L.forEach(l=>{const k=l.section||'Quick links';(by[k]=by[k]||[]).push(l)});
+ $('#ql').innerHTML=(L.length?Object.keys(by).map(k=>`<h3>${esc(k)}</h3><div class="links">${by[k].map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener nofollow">${esc(l.label)} ↗</a>`).join('')}</div>`).join(''):'<p class="muted">No quick links yet.</p>')+(S.you.role==='organizer'?`<p style="margin-top:12px"><a class="ws-pill" href="/community/space.html?g=${encodeURIComponent(cur)}#page">Edit links</a></p>`:'');
+ // people, plus join requests for organizers
+ const waiting=(G.join_requests||[]);
+ $('#ppl').innerHTML=(S.group.meets?`<p class="meets"><b>Meets:</b> ${esc(S.group.meets)}</p>`:'')+
+  (run&&waiting.length?`<p><b>Waiting to join (${waiting.length})</b></p><ul>${waiting.map(w=>`<li><span>${esc(w.username)}</span><span><button class="ws-pill" data-ok="${esc(w.username)}">Let in</button></span></li>`).join('')}</ul>`:'')+
+  `<p class="muted" style="margin:8px 0 4px">${S.members.length} ${S.members.length===1?'member':'members'}</p><ul>${S.members.map(m=>`<li><span>${esc(m.username)}</span><span class="role">${esc(m.role)}</span></li>`).join('')}</ul>`;
+ document.querySelectorAll('#ppl [data-ok]').forEach(b=>b.onclick=async()=>{b.disabled=true;try{await api('POST',P+'/members',{username:b.dataset.ok,action:'approve'});await refresh()}catch(e){b.disabled=false;alert(e.message)}});
+ $('#tools').innerHTML=`<div class="links ql" style="display:grid;grid-template-columns:1fr 1fr;gap:6px">${[
+  run?['Invite people','/community/space.html?g='+encodeURIComponent(cur)+'#people']:null,
+  ['Partner rooms','/community/space.html?g='+encodeURIComponent(cur)+'#rooms'],
+  ['Meeting agenda','/specials/community-groups/'],
+  ['Find a free room','/sub/public-facilities-and-utilities--community-meeting-rooms.html'],
+  ['My calendar','/apps/tools/personal-calendar.html'],
+  ['Make a flyer','/specials/community-groups/']].filter(Boolean).map(t=>`<a href="${t[1]}" style="display:block;padding:9px 10px;border-radius:12px;border:1px solid var(--ws-line);background:rgba(16,40,110,.65);color:var(--ws-text);text-decoration:none;font-size:.9rem">${esc(t[0])}</a>`).join('')}</div>`;
+}
+function drawPosts(run){
+ const P='/groups/'+encodeURIComponent(cur);
+ $('#posts').innerHTML=S.posts.length?S.posts.map(p=>`<article class="post${p.pinned?' pin':''}"><div class="who">${p.pinned?'📌 ':''}<b>${esc(p.by||'Hub')}</b> · ${esc(fmt(p.posted))}</div><p>${esc(p.body)}</p><div class="acts">${run?`<button class="ws-pill" data-pin="${p.id}">${p.pinned?'Unpin':'Pin'}</button><button class="ws-pill" data-rm="${p.id}">Remove</button>`:''}<button class="ws-pill" data-rep="${p.id}">Report</button></div></article>`).join(''):'<p class="muted empty">No messages yet. Say hello.</p>';
+ document.querySelectorAll('#posts [data-pin]').forEach(b=>b.onclick=async()=>{await api('POST',P+'/space/posts/'+b.dataset.pin+'/pin',{});refresh()});
+ document.querySelectorAll('#posts [data-rm]').forEach(b=>b.onclick=async()=>{if(!confirm('Remove this post?'))return;await api('POST',P+'/space/posts/'+b.dataset.rm+'/remove',{});refresh()});
+ document.querySelectorAll('#posts [data-rep]').forEach(b=>b.onclick=async()=>{const r=prompt('What is wrong with this post?');if(!r)return;try{await api('POST',P+'/space/posts/'+b.dataset.rep+'/report',{reason:r});alert('Thanks. The group\'s organizers and the Hub will look.')}catch(e){alert(e.message)}});
+}
+async function refresh(){await open()}
+whoami().then(async me=>{
+ if(!me){signedOut();return}
+ const r=await api('GET','/me/groups');groups=r.groups||[];
+ if(!cur){const a=groups.find(g=>g.state==='active');cur=a?a.slug:''}
+ dock();open();
+ setInterval(()=>{if(cur&&document.visibilityState==='visible'&&!$('#pb').value)open()},60000);
+});
+}
+</script>
+</body>
+</html>

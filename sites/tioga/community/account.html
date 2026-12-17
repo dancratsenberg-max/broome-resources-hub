@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your account · Tioga Resources Hub</title>
+<meta name="description" content="Your account: free local listings and next steps in Tioga County, NY, from the Tioga Resources Hub.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub-glass.css">
+<link rel="stylesheet" href="community.css"><link rel="canonical" href="https://resourcehubs.org/community/account.html">
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css?v=20261217u" data-r61><link rel="stylesheet" href="/assets/hub-glass.css"><link rel="stylesheet" href="/assets/shell.css">
+<style id="cm-dec16">
+/* Dec 16 Sarge: live group pages use the Hub's normal top; the page's own mini-bar and big stock picture are gone; bright river band */
+header.top>.bar{display:none!important}
+header.top{max-width:1240px;margin:8px auto 12px;padding:22px clamp(14px,2.4vw,28px)!important;border-radius:24px;color:#fff;
+ background:linear-gradient(rgba(1,42,170,.16),rgba(1,42,170,.45) 60%,rgba(1,42,170,.86)),url('/images/scenic-river.webp') center 38%/cover!important}
+header.top h1{margin:4px 0 6px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+body{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}header.top{margin:6px 8px 10px}}
+</style>
+</head><body class="brhg-backdrop">
+<!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
+<a class="sh-skip" href="#main">Skip to main content</a>
+<div class="brh-shell" id="brh-shell">
+ 
+ <div class="sh-bar">
+  <a class="sh-brand" href="../index.html"><img src="/images/logo.webp" alt="" width="40" height="40" onerror="this.remove()"><span><b>Tioga Resources Hub</b><small>Local help, all in one place · Tioga County, NY</small></span></a>
+  <form class="sh-search" id="home-search-form" action="/search.html" method="get" role="search">
+   <input class="brhg-input" type="search" name="q" id="hq" placeholder="What do you need? Try food, rent, a ride…" aria-label="Search the Hub" autocomplete="off">
+   <button class="brhg-pill brhg-pill--gold" type="submit">Search</button>
+  </form>
+  <div class="sh-btns">
+   <button type="button" class="brhg-pill" id="speakBtn" aria-label="Voice search">🎤 Speak</button>
+   <button type="button" class="brhg-pill" id="accessBtn" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility and language options">♿ Access</button>
+   <label class="brhg-pill sh-lang"><span aria-hidden="true">🌐</span><select id="bh-lang" aria-label="Choose your language"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pt">Português</option><option value="pl">Polski</option><option value="uk">Українська</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="ht">Kreyòl Ayisyen</option><option value="zh-CN">中文 (简体)</option><option value="ko">한국어</option><option value="ja">日本語</option></select></label>
+   <a class="brhg-pill" href="../ask/index.html">✨ Ask the Hub</a>
+   <button type="button" class="brhg-pill" id="toolsBtn" aria-expanded="false" aria-controls="toolsPanel">▦ All tools</button>
+   <a class="brhg-pill" href="../my-list/index.html" id="sh-mylist">☆ My List <span class="sh-count" id="sh-count"></span></a>
+   <button type="button" class="brhg-pill" id="stuffBtn" aria-expanded="false" aria-controls="stuffPanel">⤓ My stuff</button>
+   <a class="brhg-pill sh-support" href="/support.html">❤ Support the Hub</a>
+   <button type="button" class="brhg-pill brhg-pill--crimson" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
+  </div>
+ </div>
+ <div class="sh-panel brhg-glass" id="accessPanel" hidden>
+  <label><input type="checkbox" id="bigText"> Bigger text</label><label><input type="checkbox" id="smallText"> Smaller text</label><label><input type="checkbox" id="hiContrast"> Plainer colors (black &amp; white)</label><label><input type="checkbox" id="nightView"> Night view</label><label><input type="checkbox" id="calmMotion"> Calm motion</label>
+  <button type="button" class="brhg-pill" id="readBtn">🔊 Read this page aloud</button>
+ </div>
+ <div class="sh-panel brhg-glass" id="stuffPanel" hidden>
+  <p><b>Your things stay on this device.</b> Nobody needs to sign in to use the Hub.</p>
+  <button type="button" class="brhg-pill brhg-pill--gold" id="dlStuff">⤓ Download my stuff</button>
+  <label class="brhg-pill">⤒ Restore from a file <input type="file" id="restoreStuff" accept=".json,application/json" hidden></label>
+  <button type="button" class="brhg-pill" id="printStuff">🖨 Print my list</button>
+  <button type="button" class="brhg-pill" id="forgetStuff">Forget this device</button>
+  <p class="sh-small" id="stuffMsg" role="status" aria-live="polite"></p>
+  <p class="sh-small">Optional Hub account (keeps your list on any device): <a href="/account/">sign in or create one</a>. </p>
+ </div>
+ <div class="sh-panel sh-tools brhg-glass" id="toolsPanel" hidden><div id="toolsCols">Loading tools…</div><p class="sh-small"><a href="../tools/index.html">Open the full tools page</a></p></div>
+ <p class="sh-es">¿Español? Llame al 211 — ayuda gratis en su idioma. · <a href="/translator.html">Translator / Traductor</a> · <a href="/tools/ayuda.html">Ayuda en español</a></p>
+</div>
+<!-- /BRH SHELL TOP -->
+<header class="top"><div class="bar"><a href="/index.html">← Home</a> <a href="groups.html" style="text-decoration:none"><b>Tioga Resources Hub</b></a><div class="row"><span id="acct"></span><button class="brhg-pill brhg-pill--crimson" id="qx">Quick Exit</button></div></div>
+<h1>Community Groups account</h1>
+<p>Username and password only. The Hub never asks for your email.</p></header>
+<main class="wrap">
+<div class="tabs" role="group"><button class="brhg-pill" data-v="in" aria-pressed="true">Sign in</button><button class="brhg-pill" data-v="new" aria-pressed="false">Create an account</button><button class="brhg-pill" data-v="lost" aria-pressed="false">I forgot my password</button></div>
+<div class="card brhg-panel" id="box"></div><div id="msg"></div>
+<div class="card brhg-panel" id="mine" hidden><h2>My groups and posts</h2><div id="mineL"></div></div>
+</main>
+<script src="community.js"></script>
+<script>
+{
+const F={in:`<form id="f"><label>Username<input name="username" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password" required></label><button class="brhg-pill brhg-pill--gold">Sign in</button></form>`,
+ new:`<form id="f"><label>Pick a username (3 to 30 letters or numbers)<input name="username" autocomplete="username" required minlength="3" maxlength="30"></label><label>Password (at least 10 characters)<input name="password" type="password" autocomplete="new-password" required minlength="10"></label><p class="muted">No email needed. You'll get a recovery code instead. Keep it somewhere safe.</p><button class="brhg-pill brhg-pill--gold">Create my account</button></form>`,
+ lost:`<form id="f"><label>Username<input name="username" required></label><label>Recovery code<input name="recovery_code" required placeholder="ABCD-EFGH-JKLM-NPQR"></label><label>New password (at least 10 characters)<input name="new_password" type="password" required minlength="10"></label><button class="brhg-pill brhg-pill--gold">Reset my password</button></form>`};
+const PATH={in:'/auth/login',new:'/auth/signup',lost:'/auth/recover'};
+let v=new URLSearchParams(location.search).get('v')||'in';
+function show(){document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('#box').innerHTML=F[v];$('#msg').innerHTML='';
+ $('#f').onsubmit=async e=>{e.preventDefault();try{const r=await api('POST',PATH[v],formData(e.target));ME=r.user;paintAccount();
+  if(r.recovery_code){$('#box').innerHTML=`<h2>Write this down now</h2><p>This is your recovery code. It's the only way back in if you forget your password, and it won't be shown again.</p><div class="code">${esc(r.recovery_code)}</div><p class="muted">Write it on paper or take a picture of it. Don't share it with anyone. The Hub will never ask you for it.</p><button class="brhg-pill brhg-pill--gold" id="done">I wrote it down</button>`;$('#done').onclick=()=>{const n=new URLSearchParams(location.search).get('next');location.href=n&&n.startsWith('/')?n:'account.html'}}
+  else{const n=new URLSearchParams(location.search).get('next');if(n&&n.startsWith('/'))location.href=n;else mine()}}catch(err){say($('#msg'),err.message)}}}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{v=b.dataset.v;show()});
+async function mine(){const r=await api('GET','/me/groups');$('#mine').hidden=false;$('#box').innerHTML=`<p>You're signed in as <b>${esc(ME.username)}</b>.</p>${ME.role!=='member'?'<p class="row"><a class="brhg-pill" style="color:#fff" href="review.html">Open the review queue</a>'+(ME.role==='admin'?'<a class="brhg-pill" style="color:#fff" href="hub-setup.html">Set up a group for someone</a>':'')+'</p>':''}`;document.querySelector('.tabs').hidden=true;
+ $('#mineL').innerHTML=(r.groups.map(g=>`<p><a href="group.html?g=${encodeURIComponent(g.slug)}"><b>${esc(g.name)}</b></a> <span class="muted">${esc(g.role)}${g.state==='requested'?', waiting for the organizer':''}</span>${g.state==='active'?` <a class="brhg-pill sm" href="space.html?g=${encodeURIComponent(g.slug)}">Group space</a>`:''}</p>`).join('')||'<p class="muted">No groups yet. <a href="groups.html">Find a group</a></p>')+(r.posts.length?'<h3>My posts</h3>'+r.posts.map(p=>`<p>${esc(p.payload.title||p.payload.name||p.payload.headline)} <span class="muted">${esc(p.status)}</span></p>`).join(''):'')}
+whoami().then(u=>u?mine():show());
+}
+</script>
+<script src="/ask-in-search.js" defer></script><script src="/assets/shell.js" defer></script>
+</body></html>
