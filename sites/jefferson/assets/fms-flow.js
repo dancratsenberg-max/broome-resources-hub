@@ -28,6 +28,16 @@
   // links to #urgent-needs (homepage tile, "Urgent needs" link in the page) open the panel
   document.addEventListener('click',function(e){var a=e.target.closest('a[href$="#urgent-needs"]'); if(!a||dlg.contains(a)) return;
     var u=new URL(a.href,location.href); if(u.pathname!==location.pathname) return; e.preventDefault(); open();});
+
+  // Dan, Dec 17: clicking a situation box that has a guide opens the guide itself (the Wikipedia-style page).
+  // "Add to my plan" still works; boxes without a guide still open their pop-up.
+  document.addEventListener('click',function(e){
+    var sum=e.target.closest('details.sit > summary'); if(!sum) return;
+    if(e.target.closest('button, .pickb')) return;
+    var g=sum.querySelector('a.sit-guide'); if(!g) return;
+    if(e.target.closest('a.sit-guide')) return; // the link handles itself
+    e.preventDefault(); location.href=g.href;
+  },true);
   function hash(){ if(location.hash==='#urgent-needs') open(); }
   window.addEventListener('hashchange',hash); hash();
 })();
