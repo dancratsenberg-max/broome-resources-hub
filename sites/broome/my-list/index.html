@@ -268,7 +268,7 @@ details.hlp p{margin:0 0 12px;color:var(--soft)}
    (forecast, Musts left, Urgent, Quick Exit) and its own Back to the Hub. The Hub's page top and the floating
    Sign in / Support bar were drawn over it, so they are hidden here. */
 #brh-shell,.sh-skip,#brh-acctbar,.brh-acctbar,#sh-foot{display:none!important}
-body{padding-top:0!important}
+body{padding-top:0!important} #topbar{position:relative;z-index:60} #ml-back{font-weight:700}
 </style>
 </head>
 <body data-wall="arc" data-accent="hub">
@@ -369,6 +369,7 @@ body{padding-top:0!important}
 
  <header id="topbar">
   <span class="who">My List</span>
+  <a class="pill" id="ml-back" href="/">← Back to the Hub</a>
   <a class="pill" href="https://forecast.weather.gov/MapClick.php?lat=42.0987&lon=-75.918" target="_blank" rel="noopener"><svg class="i"><use href="#i-cloud"/></svg>Binghamton forecast</a>
   <span class="pill" id="pMust"></span>
   <span class="pill hide-m" id="pNext"></span>
