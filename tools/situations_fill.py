@@ -7,6 +7,8 @@ Crisis lines (911/988/741741) are never added here; they stay in the homepage cr
 Idempotent: the block sits in <div class="sit-hub" data-sit-hub> and is rebuilt on each run.
 Usage: python3 tools/situations_fill.py [broome tioga jefferson]"""
 import html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from situations_map2 import MAP2
 
 MAP = {
     'A safe place to sleep tonight': ['emergency-shelter--shelters-tonight', 'emergency-shelter--seasonal-and-overflow-shelters', 'emergency-shelter--street-outreach'],
@@ -42,6 +44,8 @@ MAP = {
 CRISIS = {'911', '988', '741741'}
 PHONE = re.compile(r'\(?([2-9]\d{2})\)?[-. ]?([2-9]\d{2})[-. ](\d{4})')
 OUT_OF_AREA = re.compile(r'\b(Buffalo|Rochester|Albany|Syracuse|New York, NY|Manhattan|Brooklyn|Statewide|National)\b', re.I)
+OTHER = {'broome': re.compile(r'\b(Candor|Owego|Waverly|Spencer|Nichols|Apalachin|Newark Valley|Tioga Center|Barton|Berkshire|Richford|Watertown|Carthage)\b', re.I),
+         'tioga': re.compile(r'\b(Watertown|Carthage|Clayton)\b', re.I), 'jefferson': re.compile(r'\b(Binghamton|Owego|Endicott|Vestal)\b', re.I)}
 NO_CONTACT = re.compile(r'<p[^>]*>\s*No direct contact is listed on this card\.?\s*</p>|No direct contact is listed on this card\.?')
 OLD_BLOCK = re.compile(r'<div class="sit-hub" data-sit-hub>.*?</div><!--/sit-hub-->', re.S)
 
@@ -60,22 +64,25 @@ def main(c):
     def card(m):
         nonlocal filled, folders_linked
         k = OLD_BLOCK.sub('', m.group(0))
-        if '<div class="card">' in k: return k
         title = html.unescape(re.search(r'data-title="([^"]*)"', k).group(1))
-        shelves = [s for s in MAP.get(title, []) if os.path.exists(f'sites/{c}/sub/{s}.html') and by.get(s)]
+        has = '<div class="card">' in k
+        named = {re.sub(r'\W+', ' ', html.unescape(n).lower()).strip() for n in re.findall(r'<div class="card"><b>(.*?)</b>', k)}
+        shelves = [s for s in ((MAP2.get(title) or MAP.get(title, [])) if has else MAP.get(title, [])) if os.path.exists(f'sites/{c}/sub/{s}.html') and by.get(s)]
         if not shelves: return k
+        cap = 2 if has else 3
         picks, seen = [], set()
         for s in shelves:
             pool = sorted(by[s], key=lambda r: (not r.get('hours'), not r.get('what'), r.get('name', '').lower()))
             for r in pool:
                 ph = PHONE.search(str(r.get('phone') or ''))
                 if not ph or r['id'] in seen: continue
+                if re.sub(r'\W+', ' ', r['name'].lower()).strip() in named: continue
                 if ''.join(ph.groups()) in CRISIS: continue
-                if not (r.get('town') or r.get('address')) or OUT_OF_AREA.search(f"{r.get('town','')} {r.get('address','')}"): continue
+                if not (r.get('town') or r.get('address')) or OUT_OF_AREA.search(f"{r.get('town','')} {r.get('address','')}") or OTHER[c].search(f"{r.get('town') or ''} {r.get('address') or ''} {r.get('name') or ''}"): continue
                 picks.append((r, ph, s)); seen.add(r['id'])
                 if len([x for x in picks if s in (x[0].get('shelves') or [])]) >= 2: break
-            if len(picks) >= 3: break
-        picks = picks[:3]
+            if len(picks) >= cap: break
+        picks = picks[:cap]
         rows = []
         for r, ph, home in picks:
             a, b, d = ph.groups()
@@ -85,7 +92,8 @@ def main(c):
                         + (f'<p>{html.escape(short(r.get("what") or r.get("description")))}</p>' if (r.get('what') or r.get('description')) else '')
                         + f'<p><a href="tel:+1{a}{b}{d}">{a}-{b}-{d}</a> · <a href="/sub/{home}.html#r-{html.escape(r["id"])}">Full listing</a></p></div>')
         links = ' · '.join(f'<a href="/sub/{s}.html">{html.escape(s.split("--")[1].replace("-", " ").capitalize())} ({len(by[s])})</a>' for s in shelves)
-        block = ('<div class="sit-hub" data-sit-hub><h4>Places on the Hub for this</h4>' + ''.join(rows)
+        head = "If that doesn't work: more on the Hub" if has else 'Places on the Hub for this'
+        block = (f'<div class="sit-hub" data-sit-hub><h4>{head}</h4>' + ''.join(rows)
                  + f'<p class="sit-hub-folders">See every listing: {links}</p>'
                  + '<p class="sit-hub-note">Call ahead: hours and space change.</p></div><!--/sit-hub-->')
         filled += 1; folders_linked += len(shelves)
