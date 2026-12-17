@@ -25,6 +25,7 @@ dl{display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:4px 12px;margi
 dt{opacity:.8}dd{margin:0;white-space:pre-wrap;word-break:break-word}
 .st{min-height:1.4em}
 a{color:#f1d6a2}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 </style>
 </head>
 <body>
@@ -61,8 +62,21 @@ a{color:#f1d6a2}
    return '<article class="item"><h2>'+esc(title)+'</h2><p class="meta">#'+esc(x.id)+' · '+esc(NAMES[x.kind]||x.kind)+' · '+esc((p.county||'').replace(/^./,function(c){return c.toUpperCase()}))+' · '+esc(when.toLocaleString())+(p.page?' · from '+esc(p.page):'')+'</p><dl>'+
     Object.keys(fl).map(function(k){return'<dt>'+esc(k)+'</dt><dd>'+esc(fl[k])+'</dd>'}).join('')+
     (p.email?'<dt>Reply to</dt><dd><a href="mailto:'+esc(p.email)+'?subject='+encodeURIComponent('About your note to the Hub: '+title)+'">'+esc(p.email)+'</a> (private, never shown)</dd>':'')+
-    '</dl></article>';
+    '</dl><div class="acts">'+(x.kind==='group_request'?'<button type="button" data-a="approve" data-id="'+esc(x.id)+'">Approve: put the group card on the site</button>':'')+
+    '<button type="button" class="ghost" data-a="close" data-id="'+esc(x.id)+'">Done</button><button type="button" class="ghost" data-a="decline" data-id="'+esc(x.id)+'">Decline</button></div></article>';
   }).join(''):(items.length?'<p>Nothing of that kind.</p>':'');
+  document.querySelectorAll('.acts button').forEach(function(b){b.onclick=function(){act(b.dataset.a,b.dataset.id,b)}});
+ }
+ async function act(a,id,b){
+  var words={approve:'Approve and publish this group card?',close:'Mark this done? It leaves the inbox.',decline:'Decline this? It leaves the inbox.'};
+  if(!confirm(words[a]))return;
+  b.disabled=true;
+  try{
+   var r=await fetch('/api/hub-send',{method:'POST',headers:{authorization:'Bearer '+getCode(),'content-type':'application/json'},body:JSON.stringify({id:id,action:a})});
+   var j=await r.json().catch(function(){return{}});
+   if(r.ok&&j.ok){items=items.filter(function(x){return String(x.id)!==String(id)});$('#st').textContent=a==='approve'?'Approved. The group card is on the Community Groups page now.':'Done. '+items.length+' left.';draw()}
+   else{b.disabled=false;$('#st').textContent=j.error||('That did not work ('+r.status+').')}
+  }catch(e){b.disabled=false;$('#st').textContent='Could not reach the server.'}
  }
  async function load(code){
   $('#st').textContent='Opening…';
