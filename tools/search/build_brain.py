@@ -78,6 +78,19 @@ for county in ['broome','tioga','jefferson']:
                 if best and ed(w,best)<=3 and best!=w: tmap[w]=best
     domain=sorted({w for fr in frank for p in fr['ph'] if p not in fr.get('typo',[]) for w in W.findall(p) if len(w)>=3})
     freq={w:voc[w] for w in vocab}
-    out={'v':2,'sits':sits,'vocab':vocab,'freq':[freq[w] for w in vocab],'domain':domain,'tmap':tmap,'guides':[[s,t] for s,t in sorted(titles.items())]}
+    # organization pages (Wiki Sarge's /org/ pages): title + "also known as" names
+    orgs=[]
+    import glob as _g, html as _h
+    for f in sorted(_g.glob(f'{root}/org/*.html')):
+        if f.endswith('index.html'): continue
+        t=open(f,encoding='utf-8').read()
+        m=re.search(r'<h1[^>]*>(.*?)</h1>',t,re.S); 
+        if not m: continue
+        title=_h.unescape(re.sub(r'<[^>]+>','',m.group(1))).strip()
+        aka=re.search(r'Also known as ([^;<]+)',t); aka=_h.unescape(aka.group(1)).strip() if aka else ''
+        orgs.append(['/org/'+os.path.basename(f).replace('.html',''),title,aka])
+        for w in re.findall(r'[a-z]+',(title+' '+aka).lower()):
+            if len(w)>2 and w not in vocab: vocab.append(w); freq[w]=freq.get(w,0)+50
+    out={'v':2,'orgs':orgs,'sits':sits,'vocab':vocab,'freq':[freq[w] for w in vocab],'domain':domain,'tmap':tmap,'guides':[[s,t] for s,t in sorted(titles.items())]}
     json.dump(out,open(f'{root}/data/search-brain.json','w'),ensure_ascii=False,separators=(',',':'))
     print(county,'sits',len(sits),'phrases',sum(len(s['ph']) for s in sits),'vocab',len(vocab),'guides',len(titles),'KB',os.path.getsize(f'{root}/data/search-brain.json')//1024)

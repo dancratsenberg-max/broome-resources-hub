@@ -7,7 +7,7 @@
   if(window.__brhBrain) return; window.__brhBrain=1;
   var B=null, loading=null;
   function load(){ if(B) return Promise.resolve(B); if(loading) return loading;
-    loading=fetch('/data/search-brain.json').then(function(r){return r.json();}).then(function(d){
+    loading=fetch('/data/search-brain.json?v=20261217c').then(function(r){return r.json();}).then(function(d){
       d.vset={}; d.fq={}; d.vocab.forEach(function(w,i){d.vset[w]=1; d.fq[w]=(d.freq||[])[i]||1;}); d.dom={}; (d.domain||[]).forEach(function(w){d.dom[w]=1;}); d.tmap=d.tmap||{};
       d.byLen={}; d.vocab.forEach(function(w){(d.byLen[w.length]=d.byLen[w.length]||[]).push(w);});
       d.sits.forEach(function(s){s.phs=s.ph.map(function(p){return {p:p,t:toks(p)};}); s.lt=toks(s.label);});
@@ -27,6 +27,8 @@
       var sc=(max+1-d)*100+(B.dom[v]?60:0)+Math.min(40,Math.log(1+(B.fq[v]||1))*8); if(sc>bs){bs=sc;best=v;} });}
     return best; }
   function fix(q){ var words=norm(q).split(' '), out=words.map(fixWord); return out.join(' '); }
+  function orgHits(q){ var qt=norm(q).split(' ').filter(function(w){return w.length>1;}); if(!qt.length||!B||!B.orgs) return [];
+    return B.orgs.filter(function(o){var ws=norm(o[1]+' '+o[2]).split(' '); return qt.every(function(w){return ws.some(function(x){return x.indexOf(w)===0;});});}); }
   function match(q){ // best situations for a query
     var qn=norm(q), qt=toks(q).map(stem); if(!qt.length) return [];
     return B.sits.map(function(s){ var best=0;
@@ -61,6 +63,7 @@
     var sel=-1,t;
     function render(){ var q=inp.value; if(norm(q).length<2||!B){box.hidden=true;return;}
       var fq=fix(q), ms=match(fq).slice(0,4), gs=guideHits(fq).filter(function(g){return !ms.some(function(s){return s.guides.some(function(x){return x[0]===g.s;});});}).slice(0,3), h='';
+      var os=orgHits(q); if(!os.length) os=orgHits(fq); if(os.length){h+='<div class="bb-h">Organization</div>'+os.slice(0,3).map(function(o){return '<a href="'+o[0]+'">'+esc(o[1])+'<small>Everything they offer, in one place'+(o[2]?' · also called '+esc(o[2]):'')+'</small></a>';}).join('');}
       if(fq!==norm(q)) h+='<div class="bb-h">Did you mean</div><a href="/search.html?q='+encodeURIComponent(fq)+'">'+esc(fq)+'</a>';
       if(ms.length){h+='<div class="bb-h">Best matches</div>'+ms.map(function(s){return '<a class="'+(s.urgent?'bb-urg':'')+'" href="'+sitHref(s)+'">'+esc(s.label)+'<small>'+(s.guides.length?'Step-by-step guide: '+esc(s.guides[0][1]):'Places that help')+'</small></a>';}).join('');}
       if(gs.length){h+='<div class="bb-h">Guides</div>'+gs.map(function(g){return '<a href="/situations/guide/'+g.s+'.html">'+esc(g.t)+'</a>';}).join('');}
@@ -83,10 +86,11 @@
     var p=new URLSearchParams(location.search), q=p.get('q')||'', was=p.get('was');
     if(q) load().then(function(){ if(!B) return;
       var fq=fix(q);
-      if(fq!==norm(q)&&!was&&p.get('fix')!=='0'){ location.replace('/search.html?q='+encodeURIComponent(fq)+'&was='+encodeURIComponent(q)); return; }
+      if(fq!==norm(q)&&!was&&!orgHits(q).length&&p.get('fix')!=='0'){ location.replace('/search.html?q='+encodeURIComponent(fq)+'&was='+encodeURIComponent(q)); return; }
       var ms=match(q), out=document.getElementById('results'), anchor=out&&out.parentNode?out:null; if(!anchor) return;
       var wrap=document.createElement('div');
       if(was) wrap.innerHTML+='<p class="bb-fix">Showing results for <b>'+esc(q)+'</b>. <a href="/search.html?q='+encodeURIComponent(was)+'&fix=0">Search for “'+esc(was)+'” instead</a></p>';
+      var os=orgHits(q); if(os.length) wrap.innerHTML+='<section class="bb-best" aria-label="Organization"><h2>'+esc(os[0][1])+'</h2><p>Every program they run, how to reach them, and where they are.</p><div class="bb-row"><a class="bb-first" href="'+os[0][0]+'">Open the '+esc(os[0][2]||os[0][1])+' page ›</a></div></section>';
       if(ms.length){ var s=ms[0];
         wrap.innerHTML+='<section class="bb-best" aria-label="Best match"><h2>'+esc(s.label)+'</h2>'+
           (s.urgent?'<a class="bb-urgent" href="/situations/#urgent-needs">Need help right now? Urgent needs: where to turn ›</a>':'')+
