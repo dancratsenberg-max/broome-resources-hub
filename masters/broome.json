@@ -901,7 +901,7 @@
 "sub": "Paratransit",
 "delivery": null,
 "title": "BC Lift and BC Country (paratransit)",
-"what": "Demand-response curb-to-curb transportation: BC Lift = ADA paratransit for people with disabilities who cannot use the regular bus (application + eligibility certification required); BC Country serves rural Broome County by reservation. Riders 60+ with an OFA ID card ride at a $2.50 voluntary contribution (9 AM–4 PM) vs the $3.50 standard fare — the senior figure is consistent across both OFA sources read. The fare is $3 per one-way trip; book or cancel BC Lift rides at 607-275-5155 and BC Country rides at 607-275-5142 (press 2 to cancel). If a booked ride is late or canceled, call the same line right away.",
+"what": "Demand-response curb-to-curb transportation: BC Lift = ADA paratransit for people with disabilities who cannot use the regular bus (application + eligibility certification required); BC Country serves rural Broome County by reservation. Riders 60+ with an OFA ID card ride at a $2.50 voluntary contribution (9 AM–4 PM) vs the $3.50 standard fare — the senior figure is consistent across both OFA sources read. The fare is $3 per one-way trip; book or cancel BC Lift rides at 607-275-5155 and BC Country rides at 607-275-5142 (press 2 to cancel). If a booked ride is late or canceled, call the same line right away. BC Lift rides are $3.00; book or cancel at least one business day ahead at 607-275-5155. If a booked ride arrives without room for your wheelchair, call that line right away.",
 "who": "People with disabilities (BC Lift) and rural residents (BC Country) in Broome County.",
 "website": "https://www.gobroomecounty.com/transit",
 "email": "",
@@ -922,7 +922,8 @@
 "verification": "Reservation/cancellation lines checked against broomecountyny.gov/transit/bc-lift-ada-reserve and /bc-country-phone-system on Dec 15, 2026.",
 "overview": "This is Broome County’s Public Transportation page. The provided text does not describe specific services.",
 "checked_url": "https://www.gobroomecounty.com/transit/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"what_was": "Demand-response curb-to-curb transportation: BC Lift = ADA paratransit for people with disabilities who cannot use the regular bus (application + eligibility certification required); BC Country serves rural Broome County by reservation. Riders 60+ with an OFA ID card ride at a $2.50 voluntary contribution (9 AM–4 PM) vs the $3.50 standard fare — the senior figure is consistent across both OFA sources read. The fare is $3 per one-way trip; book or cancel BC Lift rides at 607-275-5155 and BC Country rides at 607-275-5142 (press 2 to cancel). If a booked ride is late or canceled, call the same line right away."
 },
 {
 "id": "P-021",
@@ -227740,7 +227741,7 @@
 "county": "Broome",
 "town": "",
 "address": "Statewide booking by phone; rides by local transportation companies",
-"phone": "866-932-7740; 844-666-6270",
+"phone": "866-932-7740",
 "source": "https://www.medanswering.com",
 "description": "The company NYS uses to book Medicaid non-emergency medical transportation. Book in advance — the standard is 72 hours (three days) before the appointment; have the appointment address and time ready.",
 "hours": "",
@@ -227749,7 +227750,7 @@
 "sub": "Medical rides",
 "delivery": null,
 "title": "MAS — Medical Answering Services (Medicaid medical rides)",
-"what": "The company NYS uses to book Medicaid non-emergency medical transportation. Book in advance — the standard is 72 hours (three days) before the appointment; have the appointment address and time ready.",
+"what": "The company New York Medicaid uses to book free non-emergency rides to Medicaid-covered medical care. Broome County line: 866-932-7740 (Mon-Fri 7am-6pm), or book online any time at medanswering.com. Call at least 72 hours ahead for routine appointments; urgent trips (sick visits, urgent care, hospital discharge, dialysis) can be booked the same day. Drivers should never ask you for payment for a Medicaid-approved trip.",
 "who": "Medicaid members in New York State who need rides to covered medical appointments.",
 "website": "https://www.medanswering.com",
 "email": "",
@@ -227763,11 +227764,13 @@
 "shelves": [
 "transportation-and-getting-around--medical-rides"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "MAS describes itself as a provider in non-emergency medical transportation (NEMT). The supplied site text does not give details about its Medicaid medical ride program.",
-"checked_url": "https://wp2.medanswering.com/",
-"fill_note": "detail read from the org's own site"
+"checked_url": "https://www.health.ny.gov/health_care/medicaid/members/medtrans_overview.htm",
+"fill_note": "detail read from the org's own site",
+"phone_was": "866-932-7740; 844-666-6270",
+"what_was": "The company NYS uses to book Medicaid non-emergency medical transportation. Book in advance — the standard is 72 hours (three days) before the appointment; have the appointment address and time ready."
 },
 {
 "id": "P-1540",
@@ -517299,7 +517302,8 @@
 "Ticketing"
 ],
 "checked_url": "https://www.greyhound.com/bus/binghamton-ny/binghamton",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-3098 (Greyhound Binghamton station; folded into one record)"
 },
 {
 "id": "P-22665",
@@ -620692,7 +620696,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "phone_was": "607-763-4464",
 "refresh_card": true,
-"verification": "broomecountyny.gov/transit/bc-lift-ada-reserve (checked Dec 15, 2026; Maxine filing)."
+"verification": "broomecountyny.gov/transit/bc-lift-ada-reserve (checked Dec 15, 2026; Maxine filing).",
+"pulled": "Duplicate of P-020 (BC Lift paratransit; folded into one record)"
 },
 {
 "id": "P-25425",
@@ -643559,6 +643564,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"healthcare--oncology",
 "transportation-and-getting-around--medical-rides"
 ],
 "date_checked": "2026-12-14",
@@ -683887,7 +683893,8 @@
 "Free rides to treatment"
 ],
 "checked_url": "https://www.cancer.org/support-programs-and-services/road-to-recovery.html",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-25952 (American Cancer Society Road to Recovery; folded into one record)"
 },
 {
 "id": "P-26959",
@@ -685431,7 +685438,8 @@
 "Free rides to cancer treatment"
 ],
 "checked_url": "https://www.cancer.org/support-programs-and-services/road-to-recovery.html?gad_source=1&gad_campaignid=23029063632&gclid=EAIaIQobChMIlpHFguKOlgMVijQIBR1vti2KEAAYASABEgJONPD_BwE",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-25952 (American Cancer Society Road to Recovery; folded into one record)"
 },
 {
 "id": "P-26998",
@@ -712182,6 +712190,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"shopping-and-retail--discount-stores",
 "transportation-and-getting-around--intercity-buses"
 ],
 "date_checked": "2026-12-14",
