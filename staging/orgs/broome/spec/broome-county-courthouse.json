@@ -7,7 +7,10 @@
   "P-1247",
   "P-5236",
   "P-24588",
-  "P-22681"
+  "P-22681",
+  "P-9703",
+  "P-9702",
+  "P-20449"
  ],
  "related_ids": [
   "P-22832",
@@ -49,7 +52,11 @@
   {
    "name": "Court Help Center",
    "text": "Free help for people without lawyers, for example how to start or file a case. It is in the law library on the 1st floor.[s3][s4]",
-   "phone": "607-240-5954"
+   "phone": "607-240-5954",
+   "ids": [
+    "P-9702",
+    "P-20449"
+   ]
   },
   {
    "name": "Supreme Court",
@@ -68,11 +75,12 @@
   },
   {
    "name": "Supreme Court Law Library",
-   "text": "A public law library on the 1st floor. You can also ask a law librarian by chat, text or email.[s5]",
+   "text": "A public law library in Room 107 on the 1st floor, open Monday to Friday 8:30 a.m. to 4:30 p.m. except state and federal holidays. Phone 607-240-5786. You can also ask a law librarian by chat, text or email.[s5][s6]",
    "phone": "607-240-5786",
    "ids": [
     "P-5236",
-    "P-24588"
+    "P-24588",
+    "P-9703"
    ]
   }
  ],
@@ -80,7 +88,7 @@
   {
    "name": "Broome County Courthouse",
    "address": "92 Court St, Binghamton, NY 13901",
-   "phone": "Supreme Court clerk 607-240-5800; Help Center 607-240-5954"
+   "phone": "Supreme Court clerk 607-240-5800; Help Center 607-240-5954; Law Library 607-240-5786"
   }
  ],
  "help": [
@@ -137,6 +145,12 @@
   {
    "t": "NY Courts — Binghamton Supreme Court Law Library",
    "url": "https://www.nycourts.gov/courts/6th-judicial-district/broome-county-law-library",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "NY Courts — Broome County Law Library (hours and phone)",
+   "url": "https://nycourts.gov/library/6jd/broome/index.shtml",
    "kind": "org",
    "checked": "Dec 17, 2026"
   }
