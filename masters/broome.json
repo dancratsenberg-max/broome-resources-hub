@@ -231163,7 +231163,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "overview": "The Agency is Broome County Economic Development.",
 "checked_url": "https://www.theagency-ny.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-2443 (The Agency, Broome County IDA/LDC; folded into one record)"
 },
 {
 "id": "P-15486",
@@ -362620,7 +362621,8 @@
 "government-and-public-services--county-offices"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-22676 (Broome County Planning & Economic Development; folded into one record)"
 },
 {
 "id": "P-18526",
@@ -584610,7 +584612,7 @@
 "county": "Broome",
 "town": "Binghamton",
 "address": "Five South College Dr, Suite 201, Binghamton, NY 13905",
-"phone": "6075849000",
+"phone": "607-584-9000",
 "source": "",
 "description": "Broome County's lead economic-development agency (Industrial Development Agency + Local Development Corporation): low-interest business loan funds (STEED, BR+E and BDF funds), tax incentives, bonds and site-selection help for businesses expanding or locating in Broome County.",
 "hours": "Not published — call ahead",
@@ -584631,10 +584633,12 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"government-and-public-services--government-and-public-services",
 "professional-and-business-services--professional-and-business-services"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-16",
+"placed_by": "",
+"phone_was": "6075849000"
 },
 {
 "id": "P-24430",
@@ -678620,7 +678624,7 @@
 "sub": "City offices",
 "delivery": null,
 "title": "Binghamton Local Development Corporation (BLDC)",
-"what": "Low-interest microenterprise, facade and revolving fund loans for property acquisition, start-up and expansion. Equal Opportunity Lender. Meetings at City Hall (Mayor's conference room, 4th floor).",
+"what": "City of Binghamton's local development corporation. Microenterprise Loan Program for small and start-up businesses: loans under $25,000, 5-year term, fixed rate of prime plus 0.5%, for fixed assets, working capital and inventory; also a quicker mini-microenterprise loan, facade and revolving fund loans. For businesses in the City of Binghamton. Equal Opportunity Lender.",
 "who": "",
 "website": "https://binghamton-ny.gov",
 "email": "",
@@ -678634,7 +678638,7 @@
 "shelves": [
 "government-and-public-services--city-offices"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -678648,7 +678652,9 @@
 ]
 },
 "website_status": "read in a browser Dec 15, 2026; the phone number is in the City's own contact directory",
-"refresh_card": true
+"refresh_card": true,
+"what_was": "Low-interest microenterprise, facade and revolving fund loans for property acquisition, start-up and expansion. Equal Opportunity Lender. Meetings at City Hall (Mayor's conference room, 4th floor).",
+"checked_url": "https://binghamton-ny.gov/government/departments/economic-recovery-development/resources-for-start-ups-and-established-businesses"
 },
 {
 "id": "P-26820",
@@ -769048,7 +769054,8 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://broomecountyny.gov/planning/contact/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-22676 (Broome County Planning & Economic Development; folded into one record)"
 },
 {
 "id": "P-5244",
@@ -1008773,5 +1008780,25 @@
 "checked_url": "https://hs.ocfs.ny.gov/dcfs/Profile/Index/877387",
 "date_checked": "2026-12-16",
 "fill_note": "Added Dec 16 (fill-in rule). Phone from the OCFS program profile of a Binghamton center listing its regional office."
+},
+{
+"category": null,
+"lane": null,
+"sub": null,
+"shelves": [
+"government-and-public-services--city-offices"
+],
+"county": null,
+"id": "P-28764",
+"name": "Alternatives Federal Credit Union — Business Lending (Ithaca; serves the Southern Tier)",
+"title": null,
+"phone": "607-216-3432",
+"address": "125 North Fulton Street, Ithaca, NY 14850",
+"town": null,
+"what": "Community development credit union listed in Empire State Development's Alternative Lenders Directory for the Southern Tier, offering business loans from $500 to $600,000. An option for small and start-up businesses that a bank may turn down.",
+"source": null,
+"checked_url": "https://esd.ny.gov/lender-directory?page=0",
+"date_checked": "2026-12-16",
+"fill_note": "Added Dec 16 (fill-in rule): microloan lender serving the Southern Tier, from the ESD Alternative Lenders Directory."
 }
 ]
