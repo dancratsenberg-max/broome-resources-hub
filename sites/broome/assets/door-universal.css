@@ -1,0 +1,11 @@
+/* Dec 16 Sarge: Find My Situation in the same look as the rest of the Hub (shell top, glass backdrop, one font). */
+body[data-page="situations"]{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+body[data-page="situations"] h1,body[data-page="situations"] h2,body[data-page="situations"] h3,body[data-page="situations"] h4,
+body[data-page="situations"] p,body[data-page="situations"] li,body[data-page="situations"] a,body[data-page="situations"] button,
+body[data-page="situations"] summary,body[data-page="situations"] input,body[data-page="situations"] select{font-family:inherit!important}
+body[data-page="situations"] header.compact,body[data-page="situations"] form.searchbar,body[data-page="situations"] .tbsum-row,
+body[data-page="situations"] details.toolsbar,body[data-page="situations"] nav.brh78-nav{display:none!important}
+body[data-page="situations"] main.sit-main{max-width:1480px;margin:0 auto;padding:8px clamp(12px,2.4vw,28px) 24px;background:transparent}
+body[data-page="situations"] main.sit-main h1{color:#fff7e6;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+@media (max-width:700px){body[data-page="situations"] #stuffBtn,body[data-page="situations"] #sh-tour-btn{display:none!important}}
+body[data-page="situations"] #bh-lang{background:transparent!important;color:inherit!important;border:0!important;padding:4px 2px!important;font-size:15px!important;font-weight:700}
