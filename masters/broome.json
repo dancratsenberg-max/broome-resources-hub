@@ -398572,7 +398572,8 @@
 "placed_by": "",
 "overview": "NNY Diaper Pantry is identified on its website as a diaper pantry in Watertown, New York.",
 "checked_url": "https://nnybp.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Northern New York Baby Pantry serves Jefferson County, not Broome; it is listed on the Jefferson Hub (JE-4605). Dec 16 Sarge."
 },
 {
 "id": "P-19548",
@@ -415569,10 +415570,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--clothing-closets"
+"shopping-and-retail--thrift-stores"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"moved_from": [
+"everyday-essentials--clothing-closets"
+],
+"refresh_card": true
 },
 {
 "id": "P-20052",
@@ -508727,7 +508732,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--hygiene-supplies"
+"wholesale-distribution-and-logistics--trucking-and-freight"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -508746,7 +508751,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"moved_from": [
+"everyday-essentials--hygiene-supplies"
+],
+"refresh_card": true
 },
 {
 "id": "P-22343",
@@ -637025,13 +637034,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--clothing-closets"
+"safety-and-crisis-help--disaster-relief"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the Red Cross chapter page",
-"refresh_card": true
+"refresh_card": true,
+"moved_from": [
+"everyday-essentials--clothing-closets"
+]
 },
 {
 "id": "P-25694",
@@ -642936,11 +642948,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--clothing-closets"
+"shopping-and-retail--thrift-stores"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"everyday-essentials--clothing-closets"
+],
+"refresh_card": true
 },
 {
 "id": "P-25828",
@@ -648094,11 +648110,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--clothing-closets"
+"shopping-and-retail--thrift-stores"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"moved_from": [
+"everyday-essentials--clothing-closets"
+],
+"refresh_card": true
 },
 {
 "id": "P-25946",

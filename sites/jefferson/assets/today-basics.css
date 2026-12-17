@@ -23,3 +23,5 @@
 .tb-note{color:var(--brhg-cream,#f5ecd7);opacity:.9;font-size:.95rem}
 @media (max-width:600px){.tb-sec{padding:14px 12px 6px;border-radius:18px}.tb-list{grid-template-columns:1fr}}
 .tb-closed{margin:10px 0}.tb-closed summary{cursor:pointer;font-weight:700;color:var(--brhg-cream,#f5ecd7);padding:6px 0}.tb-list:empty{display:none}
+/* Dec 16 Sarge: phones: same header tuck as folder pages, so the food list starts sooner. */
+@media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}}
