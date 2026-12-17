@@ -42,7 +42,13 @@ for county in ['broome','tioga','jefferson']:
         gl=[[s,titles.get(s,'')] for s in g if s in have]
         sits.append({'k':key,'label':lab,'urgent':urg,'guides':gl,'q':q,'ph':sorted(set(fr['ph']))})
     # Dec 17: Sarge's recovery + mental health situations (tools/search/sarge_phrases.json)
-    for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'sarge_phrases.json'))):
+    _H=os.path.dirname(os.path.abspath(__file__)); _extra={}
+    for _f in ('sarge_phrases.json','frank_more.json'):  # Frank's later lists merge into Sarge's situations by label
+        if not os.path.exists(os.path.join(_H,_f)): continue
+        for x in json.load(open(os.path.join(_H,_f))):
+            if x['label'] in _extra: _extra[x['label']]['ph']=sorted(set(_extra[x['label']]['ph']+x['ph'])); continue
+            _extra[x['label']]=dict(x)
+    for x in _extra.values():
         sits.append({'k':'sg:'+x['label'],'label':x['label'],'urgent':x['urgent'],'guides':[[g,titles.get(g,'')] for g in x['guides'] if g in have],'q':x['q'],'ph':sorted(set(x['ph']))})
     # Dec 17: everyday situations (Maxine + Annabelle): one search match per shelf, linked to its shelf page
     evp=f'{root}/data/everyday-situations.json'
