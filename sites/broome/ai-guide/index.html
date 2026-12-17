@@ -42,4 +42,5 @@ button.copy{margin-top:8px;border:0;border-radius:999px;padding:9px 18px;font-we
   document.getElementById('wn-note').textContent=n.length?(n.length+' change'+(n.length>1?'s':'')+' since your code ('+d+') are highlighted. Older ones are below them.'):'Nothing new since your code ('+d+'). Here is the latest.';
   n.forEach(function(li){li.classList.add('new')});}
  document.getElementById('copy').onclick=function(){var t=document.getElementById('prompt');t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand('copy')}this.textContent='Copied';};})();
-</script></body></html>
+</script><p><a href="guides.txt">Plain list of every guide (slug, title, link)</a></p>
+</body></html>
