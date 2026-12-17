@@ -81,7 +81,25 @@ body.sit-lock{overflow:hidden}
 </style>
 <style id="ray-art">.ray-art{display:block;width:100%;max-width:960px;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin:.6rem 0 1rem}</style>
 <link rel="canonical" href="https://jefferson.resourcehubs.org/situations/">
-<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css" data-r61></head>
+<script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><link rel="stylesheet" href="/assets/canvas-r61.css" data-r61><style id="fms-flow-css">/* Dec 17 Sarge: Find My Situation flow (urgent first, fewer boxes, guide links) */
+.ray-art{max-height:220px;object-fit:cover;width:100%}
+.fms-urgent-bar{margin:14px 0 6px}
+.fms-urgent-btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;max-width:640px;text-align:left;padding:14px 20px;border-radius:18px;border:1px solid rgba(255,255,255,.35);background:linear-gradient(135deg,#a3123a,#6d0a28);color:#fff;box-shadow:0 10px 30px rgba(60,0,20,.45);cursor:pointer}
+.fms-urgent-btn b{font-size:20px;line-height:1.2}.fms-urgent-btn span{font-size:14px;opacity:.92}
+.fms-urgent-btn:hover{filter:brightness(1.08)}
+.fms-scrim{position:fixed;inset:0;z-index:940;background:rgba(0,10,50,.66);display:flex;align-items:flex-start;justify-content:center;padding:4vh 12px;overflow:auto}
+.fms-scrim[hidden]{display:none}
+.fms-dialog{position:relative;width:min(1100px,100%)}
+.fms-dialog .hrn{margin:0;background:linear-gradient(160deg,#8e1035,#55081f)!important;backdrop-filter:none!important;box-shadow:0 24px 70px rgba(30,0,10,.6)}
+.fms-x{position:absolute;top:12px;right:14px;z-index:2}.fms-dialog .hrn h2{padding-right:120px}
+body.fms-lock{overflow:hidden}
+#list{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.sit summary{gap:6px}
+.sit-guide{display:inline-block;font-size:13px;font-weight:700;color:var(--brhg-gold);text-decoration:none;margin:2px 10px 2px 0}
+.sit-guide:hover{text-decoration:underline}
+@media (max-width:560px){.fms-urgent-btn b{font-size:18px}.fms-scrim{padding:10px 6px}}
+</style>
+</head>
 <body class="brhg-backdrop" data-page="situations">
 <!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
 <a class="sh-skip" href="#main">Skip to main content</a>
@@ -204,7 +222,7 @@ body.sit-lock{overflow:hidden}
 
 <script src="../assets/picks.js"></script>
 <script src="../assets/places.js"></script>
-<script src="../assets/situations.js"></script>
+<script src="../assets/situations.js?v=20261217h"></script>
 <script src="../assets/fms-flow.js"></script>
 <script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
 </body>

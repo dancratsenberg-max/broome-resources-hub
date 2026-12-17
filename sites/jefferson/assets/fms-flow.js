@@ -1,48 +1,33 @@
-/* fms-flow.js: Find My Situation as one stepped flow (Dan approved, Dec 7).
-   Find: one "What's going on?" box + life areas. A one-line "Is this happening today?" check: only a yes brings
-   "Urgent needs: where to turn" up first; otherwise it waits lower on the page (always one tap away).
-   The answer lives for this visit only (sessionStorage brh_fms_today), so the plan page can put it first too.
-   Picks stay in BRHPicks (localStorage), so going back and forth never loses them. */
-(function(){'use strict';
-var $=function(s){return document.querySelector(s)},box=$('#today-q'),urg=$('#urgent-needs'),home=$('#your-plan');if(!box||!urg)return;
-var KEY='brh_fms_today';
-function get(){try{return sessionStorage.getItem(KEY)||''}catch(e){return ''}}
-function set(v){try{sessionStorage.setItem(KEY,v)}catch(e){}}
-function apply(v,move){box.querySelectorAll('[data-today]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.today===v))});
- var link=box.querySelector('.today-link');
- if(v==='yes'){box.after(urg);if(link)link.hidden=true;if(move){urg.focus();urg.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}}
- else{if(home)home.before(urg);if(link)link.hidden=false}}
-box.addEventListener('click',function(e){var b=e.target.closest('[data-today]');if(!b)return;set(b.dataset.today);apply(b.dataset.today,true)});
-apply(get(),false);
-/* a life-area tap shows its situations right away */
-var f=$('#folders'),c=$('#count');if(f&&c)f.addEventListener('click',function(e){if(e.target.closest('[data-f]'))setTimeout(function(){c.scrollIntoView({block:'start',behavior:'smooth'})},60)});
-})();
-
-/* Dan Dec 13: situation card opens as a floating popup over the grid (backdrop, close, Esc),
-   instead of expanding inline into a huge column that shoves the page around. */
-(function(){'use strict';
-var list=document.getElementById('list');if(!list)return;
-var bd=document.createElement('div');bd.id='sit-backdrop';bd.hidden=true;bd.setAttribute('aria-hidden','true');document.body.appendChild(bd);
-var cur=null;
-function close(refocus){if(!cur)return;var d=cur;cur=null;d.open=false;bd.hidden=true;document.body.classList.remove('sit-lock');
- if(refocus){var s=d.querySelector('summary');if(s)s.focus()}}
-function open(d){document.querySelectorAll('.sit[open]').forEach(function(x){if(x!==d)x.open=false});
- cur=d;bd.hidden=false;document.body.classList.add('sit-lock');
- var body=d.querySelector('.body'),sum=d.querySelector('summary');if(!body||!sum)return;
- var old=body.querySelector('.sit-pop-head');if(old)old.remove();
- var head=document.createElement('div');head.className='sit-pop-head';
- var t=document.createElement('b');t.textContent=(sum.querySelector('b')||{}).textContent||'Situation';head.appendChild(t);
- var row=document.createElement('span');row.className='row';
- var pb=sum.querySelector('[data-pick]');
- if(pb){var p=document.createElement('button');p.type='button';p.className='brhg-pill';p.dataset.pick=pb.dataset.pick;p.dataset.pickT=pb.dataset.pickT;
-  p.setAttribute('aria-pressed',pb.getAttribute('aria-pressed')||'false');p.textContent=pb.textContent;row.appendChild(p)}
- var x=document.createElement('button');x.type='button';x.className='brhg-pill sit-pop-close';x.textContent='✕ Close';
- x.setAttribute('aria-label','Close this situation');row.appendChild(x);head.appendChild(row);
- body.insertBefore(head,body.firstChild);body.scrollTop=0;x.focus()}
-document.addEventListener('toggle',function(e){var d=e.target;
- if(!d.classList||!d.classList.contains('sit'))return;
- if(d.open)open(d);else if(cur===d)close(false)},true);
-bd.addEventListener('click',function(){close(true)});
-document.addEventListener('click',function(e){if(e.target.closest('.sit-pop-close'))close(true)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&cur)close(true)});
+/* Find My Situation flow (Dan, Dec 17): urgent needs first as a red button that opens over the page,
+   then fewer situation boxes, then the plan. The urgent section stays in the page for anyone without scripts. */
+(function(){
+  var sec=document.getElementById('urgent-needs'); if(!sec) return;
+  var find=document.getElementById('find');
+  // 1. red button near the top
+  var bar=document.createElement('div'); bar.className='fms-urgent-bar';
+  bar.innerHTML='<button type="button" class="fms-urgent-btn" aria-haspopup="dialog" aria-controls="urgent-needs">'+
+    '<b>Urgent needs: where to turn</b><span>A bed tonight, heat, food, money, safety, medical</span></button>';
+  var art=document.querySelector('.ray-art'), anchor=art||find; if(anchor) anchor.parentNode.insertBefore(bar,anchor);
+  // 2. the urgent section becomes a panel over the page
+  var scrim=document.createElement('div'); scrim.className='fms-scrim'; scrim.hidden=true;
+  var dlg=document.createElement('div'); dlg.className='fms-dialog'; dlg.setAttribute('role','dialog'); dlg.setAttribute('aria-modal','true'); dlg.setAttribute('aria-labelledby','fs-h');
+  var x=document.createElement('button'); x.type='button'; x.className='brhg-pill fms-x'; x.textContent='✕ Close'; x.setAttribute('aria-label','Close urgent needs');
+  sec.parentNode.insertBefore(scrim,sec); dlg.appendChild(x); dlg.appendChild(sec); scrim.appendChild(dlg);
+  var last=null;
+  function open(){last=document.activeElement; scrim.hidden=false; document.body.classList.add('fms-lock'); x.focus();}
+  function close(back){scrim.hidden=true; document.body.classList.remove('fms-lock');
+    if(location.hash==='#urgent-needs') history.replaceState(null,'',location.pathname+location.search);
+    if(back!==false && last && last.focus) last.focus();}
+  bar.querySelector('button').addEventListener('click',open);
+  x.addEventListener('click',function(){close()});
+  scrim.addEventListener('click',function(e){if(e.target===scrim) close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!scrim.hidden) close();});
+  // "Matching situations" buttons filter the list: close the panel and show the list
+  sec.addEventListener('click',function(e){var b=e.target.closest('button[data-tile]'); if(!b) return;
+    setTimeout(function(){close(false); var l=document.getElementById('list'); if(l) l.scrollIntoView({block:'start'});},0);});
+  // links to #urgent-needs (homepage tile, "Urgent needs" link in the page) open the panel
+  document.addEventListener('click',function(e){var a=e.target.closest('a[href$="#urgent-needs"]'); if(!a||dlg.contains(a)) return;
+    var u=new URL(a.href,location.href); if(u.pathname!==location.pathname) return; e.preventDefault(); open();});
+  function hash(){ if(location.hash==='#urgent-needs') open(); }
+  window.addEventListener('hashchange',hash); hash();
 })();

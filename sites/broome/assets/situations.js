@@ -20,7 +20,7 @@ var TILE_LINKS={
  food:[['Emergency food','/sub/food-assistance--emergency-food.html']],
  somewhere:[['Warming and cooling places','/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html'],['Libraries and drop-in places','/search.html?q=library']],
  mind:[['Talk to someone now','#CRISIS'],['Recovery help today','{R}/topics/addiction-and-recovery.html']]};
-var D,C,view={f:-1,door:'',tile:'',q:''},shown=60,ready=[];var G={},TID={};/* Dec 17 Sarge: situation id -> full step-by-step guide page (data/situation-guides-broome.json) */
+var D,C,view={f:-1,door:'',tile:'',q:''},shown=12,ready=[];var G={},TID={};/* Dec 17 Sarge: situation id -> full step-by-step guide page (data/situation-guides-broome.json) */
 function gl(id){return G[id]?'<p><a class="brhg-pill brhg-pill--gold" href="/'+esc(G[id])+'">Open the full guide</a></p>':''}
 function crisisLink(u){return u==='#CRISIS'?R+'/index.html#crisis-help':u.replace('{R}',R)}
 function save(id,btn){if(window.BRHMyList){if(BRHMyList.add(id))btn.textContent='★ Saved'}else if(window.BRH_SHELL)BRH_SHELL.note('Saving works on the Hub itself. This preview cannot save.')}
@@ -29,11 +29,12 @@ function opt(o){var tel=o.p?'<a class="brhg-pill" href="tel:'+esc(brhTel67(o.p))
  '<div class="row">'+tel+(o.w?'<a class="brhg-pill" href="'+esc(o.w)+'" target="_blank" rel="noopener">Website</a>':'')+(o.id?'<button type="button" class="brhg-pill" data-save="'+esc(o.id)+'">'+(window.BRHMyList&&BRHMyList.isSaved(o.id)?'★ Saved':'☆ Save to My List')+'</button>':'')+'</div></div>'}
 function wall(){return '<div class="wall"><b>If this doesn\'t work:</b> <a href="'+R+'/ask/index.html">ask in your own words</a>, <a href="'+R+'/specials/peer-advocates/index.html">find a person who can help</a>, or <a href="'+R+'/situations/plan.html">see your plan</a>.</div>'}
 function pickBtn(k,t){return '<button type="button" class="brhg-pill pickb" data-pick="'+esc(k)+'" data-pick-t="'+esc(t)+'" aria-pressed="false">＋ Add to my plan</button>'}
-function readyCard(s){return '<details class="sit brhg-glass"><summary><b>'+esc(s.t)+'</b>'+pickBtn('r:'+s.t,s.t)+'<small>'+esc(D.folders[s.fi]?D.folders[s.fi].name:s.topic)+' · Ready with local places</small></summary><div class="body">'+
+function gsum(g){return g?'<a class="sit-guide" href="/'+esc(g)+'" onclick="event.stopPropagation()">Read the guide ›</a>':''}
+function readyCard(s){s.guide=s.guide||(typeof G!=='undefined'&&typeof TID!=='undefined'?G[TID[s.t.toLowerCase()]]:'');return '<details class="sit brhg-glass"><summary><b>'+esc(s.t)+'</b>'+gsum(s.guide)+pickBtn('r:'+s.t,s.t)+'<small>'+esc(D.folders[s.fi]?D.folders[s.fi].name:s.topic)+' · Ready with local places</small></summary><div class="body">'+
  (s.help?'<p>'+esc(s.help)+'</p>':'')+s.options.map(function(o,k){return opt(k?o:Object.assign({first:1},o))}).join('')+((s.guide=s.guide||G[TID[s.t.toLowerCase()]])?'<p><a class="brhg-pill brhg-pill--gold" href="/'+esc(s.guide)+'">Open the full guide</a></p>':'')+wall()+'</div></details>'}
 function topicName(slug){var c=C&&C.categories.filter(function(x){return x.slug===slug})[0];return c?c.name:slug.replace(/-/g,' ')}
 function leadCard(it){var f=D.folders[it[2]],gap=it[5];
- return '<details class="sit brhg-glass lead-only"><summary><b>'+esc(it[1])+'</b>'+pickBtn('l:'+it[0],it[1])+'<small>'+esc(f.name)+(gap?' · No place found yet':'')+'</small></summary><div class="body">'+
+ return '<details class="sit brhg-glass lead-only"><summary><b>'+esc(it[1])+'</b>'+gsum(typeof G!=='undefined'?G[it[0]]:'')+pickBtn('l:'+it[0],it[1])+'<small>'+esc(f.name)+(gap?' · No place found yet':'')+'</small></summary><div class="body">'+
  (gap?'<p>We looked and have not found a place for this in Broome County yet. If you know one, <a style="color:var(--brhg-gold)" href="'+R+'/situations/tell-us.html">tell us</a>.</p>':'<div class="places" data-sid="'+esc(it[0])+'"></div><p>More places for this are in these topics:</p>')+
  '<div class="where">'+f.topics.map(function(t){return '<a class="brhg-pill" href="'+R+'/topics/'+t+'.html">'+esc(topicName(t))+'</a>'}).join('')+
  '<a class="brhg-pill" href="/search.html?q='+encodeURIComponent(it[1])+'">Search the Hub for this</a><a class="brhg-pill brhg-pill--gold" href="'+R+'/ask/index.html?q='+encodeURIComponent(it[1])+'">Ask the Hub</a></div>'+gl(it[0])+wall()+'</div></details>'}
@@ -71,7 +72,7 @@ function tiles(){var h=D.tiles.map(function(t){return '<div class="tile"><b>'+es
   (TILE_LINKS[t.slug]||[]).map(function(l){return '<a href="'+esc(crisisLink(l[1]))+'">'+esc(l[0])+'</a>'}).join('')+'<button type="button" data-tile="'+t.slug+'">Matching situations</button></div></div>'}).join('');
  h+='<div class="tile"><b>Something else urgent</b><small>Not listed here? Say it in your own words.</small><div class="row"><a href="'+R+'/ask/index.html">Ask the Hub</a><a href="'+R+'/index.html#crisis-help">Talk to someone now</a></div></div>';
  $('#hrn-tiles').innerHTML=h}
-function apply(){shown=60;render()}
+function apply(){shown=(view.q||view.f>=0||view.door||view.tile)?24:12;render()}
 Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-broome.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null}),fetch(R+'/data/situation-guides-broome.json').then(function(r){return r.json()}).catch(function(){return {}})])
 .then(function(a){D=a[0];C=a[2];G=a[3]||{};D.items.forEach(function(it){TID[it[1].toLowerCase()]=it[0]});ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
  tiles();
@@ -91,7 +92,7 @@ $('#hrn-tiles').addEventListener('click',function(e){var b=e.target.closest('[da
  $('#count').textContent+=' · showing: '+b.closest('.tile').querySelector('b').textContent;$('#count').scrollIntoView({behavior:'smooth'})});
 var t;$('#sit-search-input').addEventListener('input',function(e){clearTimeout(t);t=setTimeout(function(){view.q=e.target.value.trim().toLowerCase();setQ(view.q);view.tile='';
  var c=window.BRH_SHELL&&BRH_SHELL.classify&&BRH_SHELL.classify(view.q);apply();if(c==='crisis'||c==='emergency'){$('#list').insertAdjacentHTML('afterbegin','<a class="brhg-pill brhg-pill--crimson" style="grid-column:1/-1;justify-self:start;text-decoration:none" href="'+R+'/index.html#crisis-help">Talk to someone now (crisis lines on the homepage): people to call or text, any time</a>')}},200)});
-$('#more').addEventListener('click',function(){var k=shown;shown+=60;render();var c=$('#list').children[k];if(c){c.scrollIntoView({block:'start'});var s=c.querySelector('summary');if(s)s.focus()}});
+$('#more').addEventListener('click',function(){var k=shown;shown+=24;render();var c=$('#list').children[k];if(c){c.scrollIntoView({block:'start'});var s=c.querySelector('summary');if(s)s.focus()}});
 $('#list').addEventListener('click',function(e){var b=e.target.closest('[data-save]');if(b)save(b.dataset.save,b)});
 /* places for a situation, loaded when its card is opened (data/sit-places, strong matches only) */
 document.addEventListener('toggle',function(e){var d=e.target;if(!d.open||!window.BRHPlaces)return;var box=d.querySelector('.places[data-sid]');if(!box||box.dataset.done)return;box.dataset.done=1;
