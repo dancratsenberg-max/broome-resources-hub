@@ -55,6 +55,44 @@ for c in ['broome', 'tioga', 'jefferson']:
         what = re.sub(r'\s+', ' ', str(x.get('what') or x.get('description') or '')).strip()[:110]
         items.append([x['id'], x['name'], x.get('town') or '', phone(x.get('phone')), li.get(slug, -1), x.get('sub') or x.get('category') or '', bits, what])
     out = {'tags': [t for t, _ in TAGS], 'lanes': lanes, 'items': items}
+    json.dump({t: pat for t, pat in TAGS}, open(os.path.join(ROOT, 'sites', c, 'data/match-tags.json'), 'w'), ensure_ascii=False)
     p = os.path.join(ROOT, 'sites', c, 'data/match-index.json')
     json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(c, len(items), 'listings', os.path.getsize(p) // 1024, 'KB')
+
+# ---- Dec 17 (Dan): "How this place can help" — per place, the line in its own description that shows each need.
+# Sharded like /place/d/ (shard = id digits // 100) so a place page loads one small file: /place/h/<shard>.json
+def shard(i):
+    d = re.sub(r'\D', '', str(i))
+    return str(int(d) // 100) if d else 'x'
+def snippet(text, rx):
+    for sent in re.split(r'(?<=[.!?])\s+|\s+·\s+|\n+', text):
+        m = rx.search(sent)
+        if m and len(sent) > 12:
+            s = sent.strip()
+            if len(s) > 170:
+                a = max(0, m.start() - 70)
+                if a: a = s.find(' ', a) + 1 or a
+                b = min(len(s), a + 160); b = s.rfind(' ', a, b) if b < len(s) and s.rfind(' ', a, b) > m.end() else b
+                s = ('…' if a else '') + s[a:b].strip() + ('…' if b < len(s) else '')
+            return s
+    return None
+for c in ['broome', 'tioga', 'jefferson']:
+    L = json.load(open(os.path.join(ROOT, 'sites', c, 'data', c, 'listings.json')))
+    L = L if isinstance(L, list) else L.get('listings', [])
+    out = {}
+    for x in L:
+        if not x.get('id'): continue
+        text = ' · '.join(str(x.get(k) or '') for k in ('what', 'who', 'description', 'cost', 'apply') if x.get(k))
+        if x.get('what') and x.get('description') and x['what'] == x['description']:
+            text = ' · '.join(str(x.get(k) or '') for k in ('what', 'who', 'cost', 'apply') if x.get(k))
+        h = {}
+        for t, rx in RX:
+            if t in ('free',): continue
+            s = snippet(text, rx)
+            if s: h[t] = s
+        if h: out.setdefault(shard(x['id']), {})[x['id']] = h
+    d = os.path.join(ROOT, 'sites', c, 'place', 'h'); os.makedirs(d, exist_ok=True)
+    for k, v in out.items():
+        json.dump(v, open(os.path.join(d, k + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    print(c, 'helps for', sum(len(v) for v in out.values()), 'places in', len(out), 'files')

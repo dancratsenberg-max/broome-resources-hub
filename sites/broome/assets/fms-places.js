@@ -72,12 +72,14 @@ function compute(o){
   out.sort(function(a,b){return b[0]-a[0]||a[1][1].localeCompare(b[1][1])});
   return {list:out,areaName:areaName,need:need,qw:qw,wt:wt};
 }
+var FROM=/\/situations\/guide\//.test(location.pathname)?'guide':'fms';
+function plink(it,why){return '/place/'+encodeURIComponent(it[0])+'?from='+FROM+(why.length?'&why='+why.slice(0,4).join(','):'')}
 function card(r){var it=r[1],why=r[2].filter(function(x,i,a){return a.indexOf(x)===i});
-  return '<article class="fp-card"><h3><a href="/place/'+encodeURIComponent(it[0])+'">'+esc(it[1])+'</a></h3>'+
+  return '<article class="fp-card"><h3><a href="'+plink(it,why)+'">'+esc(it[1])+'</a></h3>'+
    '<p class="fp-meta">'+esc([it[5],it[2]].filter(Boolean).join(' · '))+'</p>'+
    (it[7]?'<p class="fp-what">'+esc(it[7])+'</p>':'')+
    (why.length?'<p class="fp-why">'+why.slice(0,4).map(function(t){return '<span>'+esc(LABEL[t]||t)+'</span>'}).join('')+'</p>':'')+
-   '<p class="fp-act">'+(it[3]?'<a class="brhg-pill" href="tel:'+it[3].replace(/-/g,'')+'">Call '+esc(it[3])+'</a>':'')+'<a class="brhg-pill brhg-pill--gold" href="/place/'+encodeURIComponent(it[0])+'">Open ›</a></p></article>'}
+   '<p class="fp-act">'+(it[3]?'<a class="brhg-pill" href="tel:'+it[3].replace(/-/g,'')+'">Call '+esc(it[3])+'</a>':'')+'<a class="brhg-pill brhg-pill--gold" href="'+plink(it,why)+'">Open ›</a></p></article>'}
 function render(){var b=box();if(!b||!last)return;var R=last;
   if(R.none){b.hidden=true;return}
   var n=R.list.length;
@@ -92,6 +94,20 @@ document.addEventListener('click',function(e){
   if(e.target.closest&&e.target.closest('.fms-clear')){last=null;var b=$('#fms-places');if(b)b.hidden=true}
 });
 window.HubMatch={load:load,rank:function(o){return IDX?compute(o):null},card:card,LABEL:LABEL};
+function state(){var sels=document.querySelectorAll('.fms-pick select'),inp=$('#sit-search-input');return {area:sels[0]?sels[0].value:'',door:sels[1]?sels[1].value:'',q:inp?inp.value:'',t:Date.now(),y:0}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('#fms-places .fp-card a');if(!a)return;try{var st=state();st.y=window.scrollY;sessionStorage.setItem('fms-back',JSON.stringify(st))}catch(_){}} ,true);
+function restore(n){var st=null;try{st=JSON.parse(sessionStorage.getItem('fms-back')||'null')}catch(_){}
+  if(!st&&location.hash!=='#results')return; if(st&&Date.now()-st.t>2*3600*1000){sessionStorage.removeItem('fms-back');return}
+  var sels=document.querySelectorAll('.fms-pick select'),go=$('.fms-go-btn');
+  if(!go||sels.length<2||!(window.FMS&&FMS.data&&FMS.data())){if((n||0)<60)setTimeout(function(){restore((n||0)+1)},200);return}
+  sessionStorage.removeItem('fms-back');
+  if(st){if(st.area!=null&&sels[0].value!==st.area){sels[0].value=st.area;sels[0].dispatchEvent(new Event('change',{bubbles:true}))}
+    if(st.door!=null&&sels[1].value!==st.door){sels[1].value=st.door;sels[1].dispatchEvent(new Event('change',{bubbles:true}))}
+    var inp=$('#sit-search-input');if(inp&&st.q){inp.value=st.q;inp.dispatchEvent(new Event('input',{bubbles:true}))}}
+  setTimeout(function(){go.click()},250);
+}
+if(!/\/situations\/guide\//.test(location.pathname)){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){restore(0)});else restore(0);
+  window.addEventListener('pageshow',function(e){if(e.persisted){try{sessionStorage.removeItem('fms-back')}catch(_){}}});}
 window.FMS_PLACES=function(p){ var b=box(); if(b){b.hidden=false;b.innerHTML='<p class="fp-small">Finding places that fit…</p>'}
   return load().then(function(){ if(!IDX){if(b)b.hidden=true;return} shown=30; last=compute(fromPage(p)); render(); var t=$('#fms-places'); if(t&&!t.hidden) t.scrollIntoView({behavior:'smooth',block:'start'}); }); };
 })();
