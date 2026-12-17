@@ -46,10 +46,14 @@ h2{margin-top:34px}
 .hubbar a.hb-home{background:rgba(242,201,107,.18);border:1px solid rgba(242,201,107,.6);border-radius:999px;padding:4px 12px}
 /* Dec 17 (Dan): the bright river across the top of every guide page */
 body{background-color:#01279a!important;
- background-image:linear-gradient(180deg,rgba(1,39,154,0) 0px,rgba(1,39,154,.15) 150px,rgba(1,39,154,.8) 250px,#01279a 330px,#011c74 100%),url("/images/scenic-river.webp")!important;
- background-size:100% 100%,100% 340px!important;background-position:top left,center top!important;background-repeat:no-repeat!important;background-attachment:scroll!important;
+ background-image:linear-gradient(180deg,rgba(1,39,154,0) 0px,rgba(1,39,154,.1) 220px,rgba(1,39,154,.75) 340px,#01279a 420px,#011c74 100%),url("/images/scenic-river.webp")!important;
+ background-size:100% 100%,max(100%,900px) auto!important;background-position:top left,center 44px!important;background-repeat:no-repeat!important;background-attachment:scroll!important;
  filter:none}
 .crumbline,main h1{text-shadow:0 2px 10px rgba(0,10,40,.75)}
 
 /* Dec 17 Sarge (Dan): the Contents box stuck while scrolling and the text ran behind it on org pages; it only sticks when it has its own side column */
 :not(.wrap)>nav.toc{position:static!important}
+
+/* Dec 17 Sarge (Dan): a real Home button in the top bar of org pages (the Hub name was a plain link) */
+.hubbar:not(:has(.hb-home)) a.home{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402!important;border-radius:999px;padding:5px 14px;text-decoration:none;font-weight:800}
+.hubbar:not(:has(.hb-home)) a.home::before{content:"\2302  Home \00b7 ";white-space:pre}
