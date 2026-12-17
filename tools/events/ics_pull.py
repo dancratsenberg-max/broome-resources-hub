@@ -43,7 +43,8 @@ def parse(text, feed, county):
         desc = html.unescape(re.sub(r'<[^>]+>', ' ', unesc(f.get('DESCRIPTION', ('', ''))[1])))
         desc = re.sub(r'\s+', ' ', desc).strip()
         if len(desc) > 160: desc = desc[:157].rsplit(' ', 1)[0] + '…'
-        loc = re.sub(r'\s+', ' ', unesc(f.get('LOCATION', ('', ''))[1])).strip() or feed['where']
+        loc = re.sub(r'\s+', ' ', unesc(f.get('LOCATION', ('', ''))[1])).strip(' ,')
+        if len(re.sub(r'\b(NY|New York|USA|United States)\b|[\d,\s]', '', loc)) < 4: loc = feed['where']  # a bare "NY" says nothing
         url = f.get('URL', ('', ''))[1].strip() or feed['url'].split('?')[0]
         uid = f.get('UID', ('', title + d))[1]
         rec = {'id': 'event-' + hashlib.sha1(f'{county}|{uid}|{d}'.encode()).hexdigest()[:24], 'title': title, 'date': d,
