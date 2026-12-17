@@ -193,7 +193,18 @@ body[data-page="home"] .sh-search{display:none}
 </style>
 <link rel="canonical" href="https://jefferson.resourcehubs.org/">
 <script src="https://js.sentry-cdn.com/49cd887b6bd9211855f45a8350363b26.min.js" crossorigin="anonymous"></script><script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","zs35dh06pa");</script><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Jefferson Resources Hub", "url": "https://jefferson.resourcehubs.org/", "potentialAction": {"@type": "SearchAction", "target": "https://jefferson.resourcehubs.org/search.html?q={q}", "query-input": "required name=q"}}, {"@type": "Organization", "name": "Jefferson Resources Hub", "url": "https://jefferson.resourcehubs.org/", "areaServed": {"@type": "AdministrativeArea", "name": "Jefferson County, New York"}, "description": "Free directory of local help in Jefferson County, NY: food, housing, health, jobs, crisis help and more."}]}</script>
-<style id="r24-ux">.fl-combo{display:inline-block;max-width:100%}.fl-combo>summary{list-style:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:8px}.fl-combo>summary::-webkit-details-marker{display:none}.fl-combo>summary::after{content:"\25BE";font-size:.9em}.fl-combo[open]>summary::after{content:"\25B4"}.fl-combo .fl-sum{font-weight:400;opacity:.9}.fl-combo .fl-in{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}body.r24-one-bar form.sh-search{display:none!important}</style><link rel="stylesheet" href="/assets/canvas-r61.css?v=20261217n" data-r61></head>
+<style id="r24-ux">.fl-combo{display:inline-block;max-width:100%}.fl-combo>summary{list-style:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:8px}.fl-combo>summary::-webkit-details-marker{display:none}.fl-combo>summary::after{content:"\25BE";font-size:.9em}.fl-combo[open]>summary::after{content:"\25B4"}.fl-combo .fl-sum{font-weight:400;opacity:.9}.fl-combo .fl-in{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:center}body.r24-one-bar form.sh-search{display:none!important}</style><link rel="stylesheet" href="/assets/canvas-r61.css?v=20261217n" data-r61><style id="fms-one-css">
+/* Dec 17 (Dan): one Find My Situation card instead of three boxes; urgent help, situations and My plan all live inside */
+body[data-page="home"] .start>.door.fms-one{position:relative!important;top:auto!important;display:block;align-self:stretch;min-height:440px;padding:0!important;border-radius:22px!important;overflow:hidden;border:1px solid rgba(242,201,107,.75)!important;box-shadow:0 14px 40px rgba(0,8,50,.35)!important;text-decoration:none;color:#fff;background:#0a2a8a!important}
+.fms-one .fo-pic{position:absolute;inset:0;background:url(/images/tiles/guide-find-my-situation-v2.jpg) center 30%/cover no-repeat;transition:transform .5s ease}
+.fms-one:hover .fo-pic,.fms-one:focus-visible .fo-pic{transform:scale(1.04)}
+.fms-one::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(1,20,80,0) 30%,rgba(1,20,80,.55) 55%,rgba(1,20,80,.92) 100%)}
+.fms-one .fo-txt{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:24px;display:flex;flex-direction:column;gap:8px}
+.fms-one .fo-txt b{font-size:clamp(30px,3.2vw,40px);line-height:1.02;font-weight:800;letter-spacing:-.02em;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.fms-one .fo-txt small{font-size:16px;line-height:1.35;color:#eef2ff;max-width:34ch;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.fms-one .fo-txt em{font-style:normal;align-self:flex-start;margin-top:6px;background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402;font-weight:800;border-radius:999px;padding:9px 20px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+@media (max-width:900px){body[data-page="home"] .start>.door.fms-one{min-height:320px}}
+</style></head>
 <body class="brhg-backdrop" data-page="home" data-tour="home"><div id="brh-acctbar" style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px max(2.4vw,12px);background:#01195e;border-bottom:1px solid rgba(185,220,248,.35);font:14px/1.4 system-ui,sans-serif;position:relative;z-index:60"><span></span><span><a href="/account/" style="display:inline-flex;align-items:center;box-sizing:border-box;background:#f1d6a2;color:#102746;font-weight:800;text-decoration:none;border-radius:9999px;padding:9px 20px;min-height:40px;line-height:1">Sign in</a> <a href="/support.html" style="display:inline-flex;align-items:center;box-sizing:border-box;background:rgba(16,39,70,.65);color:#fff3dc;font-weight:700;text-decoration:none;border-radius:9999px;padding:9px 20px;min-height:40px;line-height:1;border:1px solid rgba(255,255,255,.28)">&#10084; Support the Hub</a></span></div>
 <!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
 <a class="sh-skip" href="#main">Skip to main content</a>
@@ -258,18 +269,12 @@ body[data-page="home"] .sh-search{display:none}
 
 <section aria-labelledby="sh">
   <h2 id="sh" class="brhg-h">Start here</h2>
-  <p class="sub brhg-on-backdrop">Tell us what is happening and we point you to places that may help. Urgent needs are the red button.</p>
+  <p class="sub brhg-on-backdrop">Tell us what is happening and we point you to places that may help. Urgent help is inside Find My Situation.</p>
   <div class="start">
-   <div class="door" id="door-situations">
-    <div class="ph" aria-hidden="true"></div>
-    <h3>Find My Situation</h3>
-    <p>Find your situation, see where to turn, and put it all in one plan.</p>
-    <div class="paths">
-     <a class="path urg" href="/situations/index.html#urgent-needs"><i style="background-image:url(/images/tiles/help-right-now.jpg)"></i><span><b>Urgent needs: where to turn</b><small>A bed tonight, heat, food, money, safety, medical</small></span></a>
-     <a class="path" href="/situations/index.html"><i style="background-image:url(/images/tiles/101-situations.jpg)"></i><span><b>All situations</b><small>Everyday situations in 20 life areas</small></span></a>
-     <a class="path" href="/situations/plan.html"><i style="background-image:url(/images/r18/sit--build-your-own.webp)"></i><span><b>My plan</b><small>Everything you picked, in one plan</small></span></a>
-    </div>
-   </div>
+   <a class="door fms-one" id="door-situations" href="/situations/index.html">
+    <span class="fo-pic" aria-hidden="true"></span>
+    <span class="fo-txt"><b>Find My Situation</b><small>Urgent help, everyday situations and your own plan, all in one place.</small><em>Start here ›</em></span>
+   </a>
    <div class="specs" id="specs"></div>
   </div>
 
