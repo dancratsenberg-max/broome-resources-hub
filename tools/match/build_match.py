@@ -29,6 +29,8 @@ TAGS = [
  ('reentry',  r'reentry|re-entry|incarcerat|parole|probation|record seal|justice|jail|prison'),
  ('free',     r'\bfree\b|no cost|no charge|sliding|low[- ]cost|donation'),
  ('legal',    r'legal|lawyer|attorney|court|rights'),
+ ('ride',     r'transport|\bride|rides\b|\bbus\b|transit|paratransit|\bvan\b|shuttle|getthere|medical answering|mobility manag'),
+ ('lang',     r'interpret|translat|bilingual|spanish[- ]speaking|habla|en español|\besl\b|\basl\b|sign language|language access|language line|limited english|english (class|as a second)'),
 ]
 RX = [(t, re.compile(p, re.I)) for t, p in TAGS]
 def phone(p):

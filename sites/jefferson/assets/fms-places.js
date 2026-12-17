@@ -7,7 +7,7 @@
 var $=function(s,r){return (r||document).querySelector(s)};
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 var IDX=null,loading=null,shown=30,last=null;
-var LABEL={vet:'Veterans',senior:'Older adults',youth:'Kids and youth',disab:'Disability',deaf:'Deaf / hard of hearing',blind:'Blind / low vision',recov:'Recovery',mh:'Mental health',preg:'Pregnancy',baby:'Babies',family:'Families',medicaid:'Medicaid / no insurance',medicare:'Medicare',snap:'Food help',ssi:'SSI / SSDI',heap:'Heat and utilities',housing:'Housing',work:'Jobs',cash:'DSS / cash help',immig:'New to the U.S.',lgbtq:'LGBTQ+',reentry:'Coming home',free:'Free or low cost',legal:'Legal help'};
+var LABEL={vet:'Veterans',senior:'Older adults',youth:'Kids and youth',disab:'Disability',deaf:'Deaf / hard of hearing',blind:'Blind / low vision',recov:'Recovery',mh:'Mental health',preg:'Pregnancy',baby:'Babies',family:'Families',medicaid:'Medicaid / no insurance',medicare:'Medicare',snap:'Food help',ssi:'SSI / SSDI',heap:'Heat and utilities',housing:'Housing',work:'Jobs',cash:'DSS / cash help',immig:'New to the U.S.',lgbtq:'LGBTQ+',reentry:'Coming home',free:'Free or low cost',legal:'Legal help',ride:'Rides and transportation',lang:'Language help'};
 var DOOR={'veterans':'vet','older-adults':'senior','disabilities':'disab','new-to-the-us':'immig','lgbtq':'lgbtq','young-people':'youth','coming-home':'reentry'};
 /* about-you pick -> tags it should pull toward (weights) */
 var PICK={
@@ -20,11 +20,19 @@ var PICK={
  vet:{vet:{vet:3},srv:{vet:3},fam:{vet:2,family:1}},
  dis:{phys:{disab:2},blind:{blind:3,disab:1},deaf:{deaf:3,disab:1},idd:{disab:2},mh:{mh:2},recov:{recov:3},chron:{disab:1},gen:{disab:2}},
  rec:{use:{recov:3},tx:{recov:3},peer:{recov:3,mh:1},od:{recov:3},fam:{recov:2,family:1}},
- preg:{preg:{preg:3},baby:{baby:3},tod:{baby:2,family:1}}
+ preg:{preg:{preg:3},baby:{baby:3},tod:{baby:2,family:1}},
+ ride:{bus:{ride:2},need:{ride:3},acc:{ride:3,disab:1},med:{ride:3,medicaid:1}},
+ lang:{es:{lang:3},oth:{lang:2,immig:1},interp:{lang:3},asl:{lang:2,deaf:3}}
 };
 var STOP={i:1,a:1,an:1,the:1,and:1,or:1,to:1,of:1,in:1,on:1,for:1,my:1,me:1,is:1,it:1,need:1,want:1,help:1,get:1,with:1,at:1,from:1,some:1,im:1,can:1,cant:1,dont:1,where:1,how:1,find:1};
 function load(){ if(IDX) return Promise.resolve(IDX); if(loading) return loading;
-  loading=fetch('/data/match-index.json?v=20261217aa').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){IDX=j;IDX.ti={};j.tags.forEach(function(t,i){IDX.ti[t]=i});return j}).catch(function(){loading=null;return null}); return loading; }
+  loading=fetch('/data/match-index.json?v=20261217ac').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){IDX=j;IDX.ti={};j.tags.forEach(function(t,i){IDX.ti[t]=i});
+   /* rarer tags count more (an interpreter match means more than a 'free' match) */
+   var N=j.items.length,df=j.tags.map(function(){return 0});j.items.forEach(function(it){for(var i=0;i<df.length;i++)if(it[6]&(1<<i))df[i]++});
+   IDX.idf=df.map(function(d){return Math.max(0.6,Math.min(2.2,Math.log((N+1)/(d+1))/2))});
+   /* leisure and business topics rank below services unless you chose a life area or typed something */
+   var LZ=/arts|restaurant|dining|shopping|retail|entertainment|fun|sport|outdoor|adventure|travel|attraction|club|worship|faith|manufactur|professional|business|automotive|agricultur|farm|trades|property|media|park|grocer/;
+   IDX.leis=j.lanes.map(function(l){return LZ.test(l)});return j}).catch(function(){loading=null;return null}); return loading; }
 function box(){ var b=$('#fms-places'); if(b) return b; var f=$('#find'); if(!f) return null;
   b=document.createElement('section'); b.id='fms-places'; b.className='brhg-glass'; b.hidden=true; f.parentNode.insertBefore(b,f.nextSibling); return b; }
 function words(q){return String(q||'').toLowerCase().replace(/[^a-z0-9\s'-]/g,' ').split(/\s+/).filter(function(w){return w.length>2&&!STOP[w]}).map(function(w){return w.replace(/(ies)$/,'y').replace(/(s)$/,'')})}
@@ -51,7 +59,10 @@ function compute(o){
     var s=0,why=[];
     if(qw.length){var t=(it[1]+' '+it[5]+' '+it[7]).toLowerCase(),h=0;qw.forEach(function(w){if(t.indexOf(w)>=0)h++});if(!h)return;s+=h*3;}
     if(sw.length){var t2=(it[1]+' '+it[5]+' '+it[7]).toLowerCase();sw.forEach(function(w){if(t2.indexOf(w)>=0)s+=2});}
-    wt.forEach(function(x){if(it[6]&(1<<x[0])){s+=x[1];why.push(x[2])}});
+    var nt=0,bb=it[6];while(bb){nt+=bb&1;bb>>>=1}var spread=nt>6?Math.sqrt(6/nt):1; /* places that mention everything count less */
+    var hitT=0;wt.forEach(function(x){if(it[6]&(1<<x[0])){s+=x[1]*IDX.idf[x[0]]*spread;why.push(x[2]);hitT++}});
+    if(hitT>1) s+=hitT*0.8;
+    if(!lanes&&!qw.length&&IDX.leis[it[4]]) s-=4;
     if(!qw.length&&!lanes&&!needBit&&!why.length) return;
     if(wt.length&&!why.length&&!qw.length) s-=0.5;
     if(it[3]) s+=0.3;

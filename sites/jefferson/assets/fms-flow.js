@@ -298,7 +298,19 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
    {k:'preg',l:'Pregnancy / babies / young children',o:[
      ['preg','Pregnant',{k:['pregnan','prenatal'],g:['pregnancy','pregnancy-options','newborn-postpartum']}],
      ['baby','Recently had a baby',{k:['newborn','baby','postpartum','formula'],g:['newborn-postpartum','formula-today','baby-supplies','car-seat']}],
-     ['tod','Caring for a toddler / young child',{k:['toddler','young child','preschool'],g:['prek-headstart','early-intervention','childcare','baby-supplies']}]]}];
+     ['tod','Caring for a toddler / young child',{k:['toddler','young child','preschool'],g:['prek-headstart','early-intervention','childcare','baby-supplies']}]]},
+   {k:'ride',l:'Getting around',o:[
+     ['car','I have a car',{}],
+     ['bus','I take the bus',{k:['bus','transit'],g:['bus']}],
+     ['need','I need a ride',{k:['ride','transport','van'],g:['need-a-ride-now','ride-to-work','bus']}],
+     ['acc','I need an accessible ride',{b:['disabilities'],k:['paratransit','accessible','wheelchair'],g:['paratransit-accessible','medical-ride']}],
+     ['med','I need rides to medical appointments',{k:['medical transport','medicaid transportation','ride'],g:['medical-ride']}]]},
+   {k:'lang',l:'Language',o:[
+     ['en','English is fine',{}],
+     ['es','Spanish / Español',{k:['spanish','español','bilingual'],g:['english-classes']}],
+     ['oth','Another language',{k:['interpret','translat','language'],g:['english-classes','immigration-help']}],
+     ['interp','I need an interpreter',{k:['interpret','translat'],g:['english-classes']}],
+     ['asl','Sign language (ASL)',{b:['disabilities'],k:['asl','deaf','sign language'],g:['deaf']}]]}];
   var QK={}; Q.forEach(function(q){QK[q.k]=q;});
   fetch('/data/situation-labels.json?v=20261217w').then(function(r){return r.ok?r.json():{};}).then(function(j){window.FMS_LAB=j;}).catch(function(){});
   var A={}; try{A=JSON.parse(localStorage.getItem('fms-rf2')||'{}')||{};}catch(e){A={};}
@@ -306,14 +318,15 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
   function picked(k){return A[k]||[];}
   function opt(k,v){var r=null; QK[k].o.forEach(function(o){if(o[0]===v)r=o;}); return r;}
   function paint(d){[].forEach.call(d.querySelectorAll('.fms-q'),function(q){var k=q.getAttribute('data-k');
-      [].forEach.call(q.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(picked(k).indexOf(x.getAttribute('data-v'))>=0));});});
+      [].forEach.call(q.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(picked(k).indexOf(x.getAttribute('data-v'))>=0));});
+      var v=q.querySelector('.fq-v'); if(v){var t=picked(k).map(function(x){var o=opt(k,x);return o?o[1]:x;}); v.textContent=t.length?t.join(', '):'any'; q.classList.toggle('has',!!t.length);}});
     var n=0; Object.keys(A).forEach(function(k){n+=picked(k).length;}); var c=d.querySelector('.fms-n'); if(c) c.textContent=n?(n+' picked'):'';}
   function build(){
     var picks=$('.fms-picks'); if(!picks||$('.fms-refine')) return !!$('.fms-refine');
     var d=document.createElement('details'); d.className='fms-refine brhg-glass';
     d.innerHTML='<summary><b>Narrow it down</b> <span>about you · optional · skip anything</span> <span class="fms-n"></span></summary>'+
-      '<div class="fms-qs">'+Q.map(function(q){return '<div class="fms-q" data-k="'+q.k+'"><span>'+q.l+' <em>'+(q.one?'pick one':'pick any')+'</em></span><div>'+
-        q.o.map(function(o){return '<button type="button" class="brhg-pill" data-v="'+o[0]+'" aria-pressed="false">'+o[1]+'</button>';}).join('')+'</div></div>';}).join('')+'</div>'+
+      '<div class="fms-qs">'+Q.map(function(q){return '<details class="fms-q" data-k="'+q.k+'"><summary><b>'+q.l+'</b> <span class="fq-v"></span></summary><div><em>'+(q.one?'Pick one':'Pick any that fit')+'</em>'+
+        q.o.map(function(o){return '<button type="button" class="brhg-pill" data-v="'+o[0]+'" aria-pressed="false">'+o[1]+'</button>';}).join('')+'</div></details>';}).join('')+'</div>'+
       '<p class="fms-qnote">Answers stay on this device. Your picks move the closest matches to the top; nothing is hidden except situations only for another age group. Benefits never rule anything out. Skip anything you don\'t want to answer.</p>';
     picks.parentNode.insertBefore(d,picks.nextSibling);
     d.addEventListener('click',function(e){var b=e.target.closest('.fms-q button'); if(!b) return; var k=b.closest('.fms-q').getAttribute('data-k'), v=b.getAttribute('data-v'), q=QK[k], cur=picked(k).slice(), on=cur.indexOf(v)>=0;
@@ -321,7 +334,8 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
       else if(on) cur.splice(cur.indexOf(v),1);
       else if(opt(k,v)[2].ex) cur=[v];
       else cur=cur.filter(function(x){return !opt(k,x)[2].ex;}).concat(v);
-      if(cur.length) A[k]=cur; else delete A[k]; save(); paint(d); markDirty();});
+      if(cur.length) A[k]=cur; else delete A[k]; save(); paint(d); markDirty(); if(q.one&&cur.length){var dq=b.closest('details.fms-q'); if(dq) dq.open=false;}});
+    d.addEventListener('toggle',function(e){var t=e.target; if(t.matches&&t.matches('details.fms-q')&&t.open){[].forEach.call(d.querySelectorAll('details.fms-q[open]'),function(o){if(o!==t)o.open=false;});}},true);
     var go=document.createElement('div'); go.className='fms-go';
     go.innerHTML='<button type="button" class="brhg-pill brhg-pill--gold fms-go-btn">Search with my picks</button><button type="button" class="brhg-pill fms-clear">Clear</button><span class="fms-sum" role="status" aria-live="polite"></span>';
     d.parentNode.insertBefore(go,d.nextSibling);
@@ -410,8 +424,9 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     var h=document.getElementById('find-h'); if(h){h.textContent='Narrow it down';}
     if(h&&!s.querySelector('.fms-head-sub')){var p=document.createElement('p');p.className='fms-head-sub';p.textContent='Say what is going on, pick a life area or who it\u2019s for, and tell us a little about you. Everything is optional.';h.parentNode.insertBefore(p,h.nextSibling);}
     var lbl=s.querySelector('p.lbl'); if(lbl) lbl.hidden=true;
-    var sum=r.querySelector('summary'); if(sum){var b=sum.querySelector('b'); if(b) b.textContent='About you'; var sp=sum.querySelector('span:not(.fms-n)'); if(sp) sp.textContent='age, income, insurance, benefits, veteran, disability, recovery, family \u00b7 optional';}
-    if(t){ t.classList.remove('brhg-glass'); s.insertBefore(t,g); }
+    var sum=r.querySelector('summary'); if(sum){var b=sum.querySelector('b'); if(b) b.textContent='About you'; var sp=sum.querySelector('span:not(.fms-n)'); if(sp) sp.textContent='tap any to answer \u00b7 all optional';}
+    if(t){ t.classList.remove('brhg-glass'); var sub=s.querySelector('.fms-head-sub'); s.insertBefore(t,sub?sub.nextSibling:s.firstChild); }
+    r.open=true;
     return true;
   }
   if(!go()){var n=0,iv=setInterval(function(){if(go()||++n>40)clearInterval(iv);},150);}

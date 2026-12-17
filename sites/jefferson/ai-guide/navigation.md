@@ -22,6 +22,7 @@ Jefferson County, NY. Free, plain-language directory of local help and everyday 
 - [Something wrong? Tell us](https://jefferson.resourcehubs.org/tools/contact.html): Every listing has "Report a wrong listing". A real person reads it.
 
 ## What's new
+- 2026-12-17 · [Narrow it down: tidier, plus rides and language](https://jefferson.resourcehubs.org/situations/index.html#refine): Each question is now its own small dropdown, "Is this happening today?" sits at the top, and there are two new questions: Getting around (bus, need a ride, accessible ride, rides to medical) and Language (Spanish, another language, interpreter, sign language).
 - 2026-12-17 · [Guides show places that fit you](https://jefferson.resourcehubs.org/situations/guide/index.html): Every step-by-step guide now ends with places for that need, ranked for what you told us in Narrow it down. Call or open each one.
 - 2026-12-17 · [Search with my picks shows real places](https://jefferson.resourcehubs.org/situations/index.html#refine): On Find My Situation, pick a life area, who it's for and a little about you, then tap Search with my picks. You get the places that fit, closest matches first, with why each one matched and a button to call or open it.
 - 2026-12-17 · [Smarter search bar](https://jefferson.resourcehubs.org/search.html): Type it the way you'd say it. The search box fixes spelling, suggests the best match, step-by-step guides and organization pages as you type.

@@ -171,6 +171,20 @@ html .fms-refine .fms-q .brhg-pill.brhg-pill.brhg-pill[aria-pressed="true"]{back
 .fp-meta{margin:0;color:#c9d6ff;font-size:13.5px}.fp-what{margin:2px 0;font-size:14px;color:#eef2ff}
 .fp-why{margin:4px 0;display:flex;flex-wrap:wrap;gap:6px}.fp-why span{font-size:12.5px;background:rgba(242,201,107,.16);border:1px solid rgba(242,201,107,.5);border-radius:999px;padding:2px 9px}
 .fp-act{margin:6px 0 0;display:flex;gap:8px;flex-wrap:wrap}.fp-act .brhg-pill{min-height:36px;font-size:14px}
+</style><style id="fms-q2-css">
+/* Dec 17 (Dan): each About-you question is its own small dropdown */
+.fms-refine .fms-qs{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))!important;gap:8px!important;align-items:start}
+.fms-refine details.fms-q{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:0;margin:0}
+.fms-refine details.fms-q>summary{list-style:none;cursor:pointer;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.fms-refine details.fms-q>summary::-webkit-details-marker{display:none}
+.fms-refine details.fms-q>summary::after{content:"▾";opacity:.7}
+.fms-refine details.fms-q[open]>summary::after{content:"▴"}
+.fms-refine details.fms-q .fq-v{font-size:13px;color:#cfd9ff;text-align:right;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fms-refine details.fms-q.has{border-color:rgba(242,201,107,.8);background:rgba(242,201,107,.12)}
+.fms-refine details.fms-q.has .fq-v{color:#f2c96b;font-weight:600}
+.fms-refine details.fms-q>div{padding:4px 12px 12px;display:flex;flex-wrap:wrap;gap:6px}
+.fms-refine details.fms-q>div em{flex-basis:100%;font-style:normal;font-size:12.5px;color:#cfd9ff}
+#find.fms-head .today{padding:0 0 12px!important;margin:0 0 4px!important}
 </style></head>
 <body class="brhg-backdrop" data-page="situations">
 <!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->
@@ -295,7 +309,7 @@ html .fms-refine .fms-q .brhg-pill.brhg-pill.brhg-pill[aria-pressed="true"]{back
 <script src="../assets/picks.js"></script>
 <script src="../assets/places.js"></script>
 <script src="../assets/situations.js?v=20261217aa"></script>
-<script defer src="/assets/fms-places.js?v=20261217ab"></script><script src="../assets/fms-flow.js?v=20261217aa"></script>
+<script defer src="/assets/fms-places.js?v=20261217ac"></script><script src="../assets/fms-flow.js?v=20261217ac"></script>
 <script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
 </body>
 </html>
