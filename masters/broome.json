@@ -70118,6 +70118,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"healthcare--primary-care",
+"mental-health--counseling",
 "rehabilitation-and-daily-care--home-health"
 ],
 "date_checked": "2026-12-14",
@@ -299080,7 +299082,8 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://caregivershomecare.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-7430 (CareGivers Home Care; folded into one record)"
 },
 {
 "id": "P-17115",
@@ -319368,7 +319371,8 @@
 "moved_from": [
 "healthcare--primary-care"
 ],
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": "Duplicate of P-27253 (Broome West Senior Center; folded into one record)"
 },
 {
 "id": "P-17465",
@@ -426624,7 +426628,8 @@
 "seniors--respite"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-477 (Social Saturdays; folded into one record)"
 },
 {
 "id": "P-20379",
@@ -549524,7 +549529,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://www.nyuhs.org/care-treatmen"
+"website_was": "https://www.nyuhs.org/care-treatmen",
+"pulled": "Duplicate of P-25697 (UHS Home Care; folded into one record)"
 },
 {
 "id": "P-23545",
@@ -549646,7 +549652,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://www.guthrie.org/locations/h"
+"website_was": "https://www.guthrie.org/locations/h",
+"pulled": "Duplicate of P-1163 (Guthrie Home Care; folded into one record)"
 },
 {
 "id": "P-23548",
@@ -565947,7 +565954,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the old Ascension page no longer exists (404 in a browser); Lourdes is now Guthrie Lourdes Hospital, so the link now points to its Guthrie page (checked Dec 15, 2026)",
 "website_was": "https://healthcare.ascension.org/locations/new-york/nybin/vestal-lourdes-at-home",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of P-1163 (Guthrie Home Care; folded into one record)"
 },
 {
 "id": "P-23943",
@@ -632503,6 +632511,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"healthcare--primary-care",
 "rehabilitation-and-daily-care--home-health"
 ],
 "date_checked": "2026-12-14",
@@ -634694,7 +634703,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-853 (Interim HealthCare; folded into one record)"
 },
 {
 "id": "P-25748",
@@ -638567,7 +638577,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-853 (Interim HealthCare; folded into one record)"
 },
 {
 "id": "P-25834",
@@ -648053,7 +648064,8 @@
 "Enrollment assistance by phone"
 ],
 "checked_url": "https://www.nymedicaidchoice.com/en",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-5137 (NYIA/CFEEC; folded into one record)"
 },
 {
 "id": "P-26054",
@@ -651217,7 +651229,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-27277 (EISEP; folded into one record)"
 },
 {
 "id": "P-26125",
@@ -656625,7 +656638,8 @@
 ],
 "checked_url": "https://www.atcinhomecare.org/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-7490 (Around the Clock; folded into one record)"
 },
 {
 "id": "P-26256",
@@ -658204,7 +658218,8 @@
 ],
 "checked_url": "https://www.atcinhomecare.org/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-7490 (Around the Clock; folded into one record)"
 },
 {
 "id": "P-26298",
@@ -664493,7 +664508,8 @@
 "Assessment scheduling"
 ],
 "checked_url": "https://nymedicaidchoice.com/en",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-5137 (NYIA (Maximus); folded into one record)"
 },
 {
 "id": "P-26453",
@@ -690886,7 +690902,8 @@
 "rehabilitation-and-daily-care--home-health"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-5137 (NYIA/CFEEC; folded into one record)"
 },
 {
 "id": "P-27123",
@@ -764805,7 +764822,11 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--disability-and-accessibility"
+"disability-and-accessibility--disability-and-accessibility",
+"education-and-learning--ged-preparation",
+"healthcare--healthcare",
+"medication-and-coverage--insurance-enrollment",
+"rehabilitation-and-daily-care--home-health"
 ],
 "date_checked": "",
 "placed_by": ""
@@ -861234,6 +861255,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"rehabilitation-and-daily-care--hospice",
+"seniors--caregiver-support",
 "seniors--daily-chores"
 ],
 "date_checked": "2026-12-14",
@@ -873025,7 +873048,8 @@
 ],
 "checked_url": "https://gobroomecounty.com/senior/caregiver/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-1263 (Alzheimer's Caregiver Respite; folded into one record)"
 },
 {
 "id": "P-7776",
@@ -906139,7 +906163,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"rehabilitation-and-daily-care--home-health"
+"rehabilitation-and-daily-care--home-health",
+"rehabilitation-and-daily-care--personal-care-aides"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -913127,7 +913152,8 @@
 "healthcare--healthcare"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-5137 (NYIA; folded into one record)"
 },
 {
 "id": "P-8716",
@@ -956497,6 +956523,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"restaurants-and-dining--restaurants",
 "seniors--senior-centers"
 ],
 "date_checked": "2026-12-14",
@@ -994361,7 +994388,8 @@
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "VERIFIED-WITH-CORRECTIONS by Candidate Checks (own-site check), sheet row 37896",
 "added": "2026-12-14",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": "Duplicate of P-1163 (Guthrie Home Care; folded into one record)"
 },
 {
 "id": "P-28325",
