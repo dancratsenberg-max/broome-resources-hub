@@ -1,0 +1,36 @@
+name: Events feeds (Tioga + Jefferson library calendars, 5:15 AM)
+# Reads the public iCal feeds in tools/events/feeds.json into each county's events calendar.
+# Hand-entered events stay; feed events are refreshed (today through 60 days). A failed feed keeps yesterday's events.
+on:
+  schedule:
+    - cron: "15 10 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: events-feeds
+  cancel-in-progress: false
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Read feeds
+        run: python3 tools/events/ics_pull.py
+      - name: Check, commit, deploy changed counties
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          CH=""
+          for c in tioga jefferson; do
+            if [ -n "$(git status --porcelain sites/$c/data)" ]; then python3 tools/deploy_guard.py sites/$c && CH="$CH $c"; fi
+          done
+          [ -z "$CH" ] && { echo "No changes."; exit 0; }
+          git config user.name "Events feeds"; git config user.email "sarge@resourcehubs.org"
+          git add sites/tioga/data sites/jefferson/data
+          git commit -qm "Events feeds: library calendars refreshed ($CH)"
+          git pull -q --rebase origin main && git push -q origin HEAD:main
+          for c in $CH; do gh workflow run deploy.yml -f county=$c -f target=production; sleep 5; done
