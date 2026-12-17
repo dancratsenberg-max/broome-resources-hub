@@ -65,7 +65,19 @@
  "shelter": {
   "title": "A safe place to sleep tonight",
   "html": "shelter.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S0252",
+   "S0253",
+   "S0258",
+   "S0261",
+   "S0267",
+   "S0269",
+   "S0270",
+   "S1663",
+   "S2451",
+   "S2452"
+  ]
  },
  "childcare": {
   "title": "Need childcare",
@@ -87,7 +99,10 @@
  "abuser": {
   "title": "Safety from an abuser",
   "html": "abuser.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S0264"
+  ]
  },
  "insurance": {
   "title": "No health insurance",
@@ -145,31 +160,63 @@
   "title": "I need somewhere warm to be during the day, with a restroom",
   "html": "day-warm-place.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0013"
+  "queue_id": "S0013",
+  "also": [
+   "S0014",
+   "S0257",
+   "S1221",
+   "S1222",
+   "S1224",
+   "S1225",
+   "S1234",
+   "S1246",
+   "S1247",
+   "S1249",
+   "S1660",
+   "S1661",
+   "S1662"
+  ]
  },
  "sleeping-in-car": {
   "title": "I'm sleeping in my car",
   "html": "sleeping-in-car.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0015"
+  "queue_id": "S0015",
+  "also": [
+   "S0347",
+   "S0348"
+  ]
  },
  "release-nowhere": {
   "title": "I'm leaving jail or the hospital with nowhere to go",
   "html": "release-nowhere.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0018"
+  "queue_id": "S0018",
+  "also": [
+   "S0274",
+   "S0275",
+   "S0276",
+   "S1608"
+  ]
  },
  "couch-surfing": {
   "title": "I'm couch-surfing and about to lose my spot",
   "html": "couch-surfing.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0016"
+  "queue_id": "S0016",
+  "also": [
+   "S0346"
+  ]
  },
  "shelter-together": {
   "title": "I need a shelter that takes my partner, my pet or my teenage son",
   "html": "shelter-together.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0017"
+  "queue_id": "S0017",
+  "also": [
+   "S2461",
+   "S2462"
+  ]
  },
  "hiv-hep-test": {
   "title": "I want a hepatitis or HIV test",
@@ -280,7 +327,11 @@
   "title": "I'm trying to stay in recovery while homeless",
   "html": "recovery-homeless.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0097"
+  "queue_id": "S0097",
+  "also": [
+   "S0273",
+   "S0319"
+  ]
  },
  "ebt-lost-stolen": {
   "title": "My EBT card was lost or stolen",
