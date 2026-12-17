@@ -22,6 +22,7 @@ Jefferson County, NY. Free, plain-language directory of local help and everyday 
 - [Something wrong? Tell us](https://jefferson.resourcehubs.org/tools/contact.html): Every listing has "Report a wrong listing". A real person reads it.
 
 ## What's new
+- 2026-12-17 · [Search with my picks shows real places](https://jefferson.resourcehubs.org/situations/index.html#refine): On Find My Situation, pick a life area, who it's for and a little about you, then tap Search with my picks. You get the places that fit, closest matches first, with why each one matched and a button to call or open it.
 - 2026-12-17 · [Smarter search bar](https://jefferson.resourcehubs.org/search.html): Type it the way you'd say it. The search box fixes spelling, suggests the best match, step-by-step guides and organization pages as you type.
 - 2026-12-17 · [Narrow it down](https://jefferson.resourcehubs.org/situations/index.html#refine): On Find My Situation, tell us a little about you (age, income, insurance, benefits, veteran, disability, recovery, family). Everything is optional and stays on your device. Your picks move the closest matches to the top.
 - 2026-12-17 · [Recovery counts as a disability choice](https://jefferson.resourcehubs.org/situations/index.html#refine): "Substance use disorder / in recovery" is now its own disability choice, and brings up rights at work, accommodations, treatment privacy and sober housing.
