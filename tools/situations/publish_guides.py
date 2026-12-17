@@ -34,7 +34,18 @@ def bar(crumb):
 
 
 HUBLOOK = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">'
-           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217a">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
+           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217b">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
+
+
+M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+def tidy_src(t):
+    def f(m):
+        s=m.group(1)
+        s=re.sub(r'\s*·\s*[A-Z]{1,3}-[0-9A-Z]+\s*$','',s)          # drop internal listing ids
+        s=re.sub(r'(\d{4})-(\d{2})-(\d{2})',lambda d:f"{M[int(d.group(2))-1]} {int(d.group(3))}, {d.group(1)}",s)
+        s=s.replace('From our listing','From our listings').replace('From our records','From our listings')
+        return '<p class="src">'+s+'</p>'
+    return re.sub(r'<p class="src">([^<]*)</p>',f,t)
 
 
 def convert(t, slug, held):
@@ -55,6 +66,7 @@ def convert(t, slug, held):
     for h in held:  # unlink held pages: drop list items, keep plain text elsewhere
         t = re.sub(rf'<li><a href="{h}\.html">.*?</a></li>', '', t)
         t = re.sub(rf'<a href="{h}\.html(#[^"]*)?">(.*?)</a>', r'\2', t)
+    t = tidy_src(t)  # public cards: no internal ids, plain dates (main-thread Sarge, Dec 17)
     if 'guide-hub.css' not in t:
         t = t.replace('</body>', HUBLOOK + '\n</body>', 1)
     return t

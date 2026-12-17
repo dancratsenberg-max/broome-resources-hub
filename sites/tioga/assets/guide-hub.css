@@ -34,3 +34,12 @@ sup a{color:#f2c96b}
 ol.steps li::before{color:#1a1402!important;font-weight:800}
 ol.steps li{border-color:rgba(242,201,107,.45)!important}
 dl.words dt{color:#fff}
+/* Tighter "Where to go" cards (Dan, Dec 17): short previews; the full listing is one tap away on the place page */
+.cards{align-items:start;gap:12px!important}
+.card{padding:12px 14px!important}
+.card h3{font-size:16px!important;line-height:1.25;margin:0 0 6px!important}
+.card p{margin:0 0 6px!important;font-size:14px;line-height:1.45}
+.card p:not(.ph):not(.src){display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .src{font-size:12px!important;margin:0!important;opacity:.85}
+.group{margin:18px 0 8px!important}
+h2{margin-top:34px}
