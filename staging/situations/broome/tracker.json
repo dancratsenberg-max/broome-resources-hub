@@ -14,8 +14,10 @@
    "S1043",
    "S1048",
    "S1057",
+   "S1058",
    "S1068",
-   "S1076"
+   "S1076",
+   "S1089"
   ]
  },
  "veterans": {
@@ -460,7 +462,10 @@
   "title": "I need health insurance after losing my job",
   "html": "insurance-after-job.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1096"
+  "queue_id": "S1096",
+  "also": [
+   "S1064"
+  ]
  },
  "family-leave": {
   "title": "I need time off for a health problem or new baby",
@@ -617,7 +622,8 @@
  "start-business": {
   "also": [
    "S0182",
-   "S1100"
+   "S1100",
+   "S1102"
   ],
   "title": "I want to start a small business and don't know the first step",
   "html": "start-business.html",
@@ -628,12 +634,21 @@
   "title": "I'm self-employed and need help with taxes",
   "html": "self-employed-taxes.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0177"
+  "queue_id": "S0177",
+  "also": [
+   "S1108"
+  ]
  },
  "health-care-certificate": {
   "title": "I need a certificate in health care",
   "html": "health-care-certificate.html",
   "checked": "Dec 16, 2026",
   "queue_id": "S1070"
+ },
+ "back-to-college": {
+  "title": "I need to go back to college as an adult",
+  "html": "back-to-college.html",
+  "checked": "Dec 16, 2026",
+  "queue_id": "S1075"
  }
 }
