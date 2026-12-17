@@ -187,3 +187,51 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     },50);
   });
 })();
+
+/* ---- Dec 17 (Dan): "Help for" and "Is this happening today?" do something you can see ---- */
+(function(){
+  var DOORS={'veterans':['veterans','va-claims','va-health','veteran-housing','veteran-work','military-family','military-money','discharge-upgrade'],
+    'older-adults':['senior-meals','senior-housing','medicare-help','home-care','memory-dementia','falls-alert','older-worker','nursing-home-care'],
+    'disabilities':['disability','independent-living','equipment','opwdd','deaf','vision','work-disability','accommodation'],
+    'new-to-the-us':['immigration-help','english-classes','foreign-degree','school-enroll','bank-no-id','care-no-id'],
+    'lgbtq':['lgbtq-adults','lgbtq-youth','trans-health','trans-at-work','name-change','discrimination'],
+    'young-people':['young-adult-on-own','teen-nowhere','teen-job','youth-programs','student-housing','college-help'],
+    'coming-home':['release-nowhere','job-with-record','record-sealing','loved-one-jail','warrant','leaving-treatment']};
+  var have=null;
+  fetch('/situations/guide/index.html').then(function(r){if(!r.ok) throw 0; return r.text();}).then(function(h){
+    have={}; var doc=new DOMParser().parseFromString(h,'text/html');
+    [].forEach.call(doc.querySelectorAll('main a[href]'),function(a){have[a.getAttribute('href').split('/').pop().replace('.html','')]=a.textContent.trim();});
+  }).catch(function(){});
+  function show(head,slugs,next){
+    var box=document.querySelector('.fms-guides'); if(!box||!have) return false;
+    var list=slugs.filter(function(s){return have[s];}); if(!list.length) return false;
+    box.hidden=false;
+    box.innerHTML='<div class="fms-guides-head"><b>'+head+'</b><a href="/situations/guide/index.html">All guides ›</a></div><div class="fms-guides-row">'+
+      list.map(function(s){return '<a class="fms-gchip" href="/situations/guide/'+s+'.html">'+have[s].replace(/[<>&]/g,'')+'</a>';}).join('')+'</div><p class="fms-next">'+next+'</p>';
+    return box;
+  }
+  // Help for (doors)
+  document.addEventListener('change',function(e){
+    var pick=e.target.closest&&e.target.closest('.fms-pick'); if(!pick||pick===document.querySelector('.fms-pick')) return;
+    var sel=e.target, slug=sel.value, name=sel.options[sel.selectedIndex].textContent.trim();
+    setTimeout(function(){
+      var box=null;
+      if(slug&&DOORS[slug]) box=show('Step-by-step guides for '+name.replace(/[<>]/g,''),DOORS[slug],'These guides are made for '+name.replace(/[<>]/g,'')+'. The situations below are now only the ones that fit too. Tap <b>＋ Add to my plan</b> on any that fit you.');
+      if(!slug){var inp=document.getElementById('sit-search-input'); if(inp) inp.dispatchEvent(new Event('input'));}
+      var t=box||document.getElementById('count'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+    },50);
+  });
+  // Is this happening today?
+  document.addEventListener('click',function(e){
+    var b=e.target.closest&&e.target.closest('#today-q [data-today]'); if(!b) return;
+    [].forEach.call(document.querySelectorAll('#today-q [data-today]'),function(x){x.setAttribute('aria-pressed',String(x===b));});
+    var note=document.getElementById('today-note'); if(!note){note=document.createElement('p'); note.id='today-note'; note.className='fms-next'; document.getElementById('today-q').appendChild(note);}
+    if(b.getAttribute('data-today')==='yes'){
+      note.innerHTML='Start with urgent help. It\'s open now; close it any time to come back here.';
+      var u=document.querySelector('.fms-urgent-btn'); if(u) u.click();
+    } else {
+      note.innerHTML='Good, you have a little time. Pick a life area or type what\'s going on, open the guides, and tap <b>＋ Add to my plan</b> on everything that fits. Your plan sorts it all for you.';
+      var t=document.querySelector('.fms-guides:not([hidden])')||document.getElementById('count'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  });
+})();
