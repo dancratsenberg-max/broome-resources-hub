@@ -51,18 +51,20 @@ function score(t){t=t.replace(/[^a-z0-9 ]+/g,' ');var n=0;QW.forEach(function(se
 function need(){return QW.length<=1?1:QW.length}
 function words(t){return score(t)>=need()}
 function render(){
- var r1=ready.filter(function(s){if(view.f>=0&&s.fi!==view.f)return false;if(view.door||view.tile)return false;return !view.q||words((s.t+' '+s.k+' '+s.options.map(function(o){return o.n}).join(' ')).toLowerCase())});
+ var R_=view.rf||{ex:[],boost:[],exf:[]};/* FMS_REFINE (Dan, Dec 17): narrow-it-down answers */
+ var r1=ready.filter(function(s){if(view.f>=0&&s.fi!==view.f)return false;if(view.door||view.tile)return false;if(R_.exf.indexOf(s.fi)>=0)return false;return !view.q||words((s.t+' '+s.k+' '+s.options.map(function(o){return o.n}).join(' ')).toLowerCase())});
  var titles={};r1.forEach(function(s){titles[s.t.toLowerCase()]=1});
  var r2=D.items.filter(function(it){if(titles[it[1].toLowerCase()])return false;if(view.f>=0&&it[2]!==view.f)return false;
-  if(view.door&&(it[3]||[]).indexOf(view.door)<0)return false;if(view.tile&&(it[4]||[]).indexOf(view.tile)<0)return false;
+  if(view.door&&(it[3]||[]).indexOf(view.door)<0)return false;var tg=it[3]||[];if(tg.length&&tg.every(function(x){return R_.ex.indexOf(x)>=0}))return false;if(R_.exf.indexOf(it[2])>=0)return false;if(view.tile&&(it[4]||[]).indexOf(view.tile)<0)return false;
   return !view.q||words(it[1].toLowerCase())});
+ if(R_.boost.length){var bo=function(it){return (it[3]||[]).some(function(x){return R_.boost.indexOf(x)>=0})?0:1};r2=r2.map(function(it,i){return [bo(it),i,it]}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1]}).map(function(x){return x[2]})}
  if(view.q){var sc=function(t){return score(t.toLowerCase())};
   var s1=r1.map(function(s){return [sc(s.t+' '+s.k),s]}),s2=r2.map(function(it){return [sc(it[1]),it]});
   var best=Math.max.apply(null,[0].concat(s1.map(function(x){return x[0]}),s2.map(function(x){return x[0]}))),cut=Math.max(need(),Math.ceil(best*0.75));
   var by=function(a,b){return b[0]-a[0]};r1=s1.filter(function(x){return x[0]>=cut}).sort(by).map(function(x){return x[1]});r2=s2.filter(function(x){return x[0]>=cut}).sort(by).map(function(x){return x[1]})}
  var n=r1.length+r2.length,filt=view.q||view.f>=0||view.door||view.tile;
  $('#count').textContent=n.toLocaleString()+' situation'+(n===1?'':'s')+(filt?' match':'')+(r1.length?' · '+r1.length+' ready with local places':'')+(n>shown?' · showing the first '+shown:'');
- var html=r1.slice(0,shown).map(readyCard).concat(r2.slice(0,Math.max(0,shown-r1.length)).map(leadCard)).join('');
+ var html;if(R_.boost.length){var bx=function(it){return (it[3]||[]).some(function(x){return R_.boost.indexOf(x)>=0})},r2b=r2.filter(bx),r2r=r2.filter(function(it){return !bx(it)});var all=r2b.map(function(it){return [0,it]}).concat(r1.map(function(x){return [1,x]}),r2r.map(function(it){return [0,it]})).slice(0,shown);html=all.map(function(x){return x[0]?readyCard(x[1]):leadCard(x[1])}).join('')}else html=r1.slice(0,shown).map(readyCard).concat(r2.slice(0,Math.max(0,shown-r1.length)).map(leadCard)).join('');
  $('#list').innerHTML=n?html:'<p class="brhg-on-backdrop">No situation matches yet. Try fewer words, <a href="'+R+'/ask/index.html" style="color:var(--brhg-gold)">ask the Hub in your own words</a>, or <a href="'+R+'/situations/tell-us.html" style="color:var(--brhg-gold)">tell us your situation</a>, so we can add it.</p>';
  $('#more').hidden=n<=shown;
  if(window.BRHPicks)BRHPicks.paint();
@@ -72,6 +74,7 @@ function tiles(){var h=D.tiles.map(function(t){return '<div class="tile"><b>'+es
   (TILE_LINKS[t.slug]||[]).map(function(l){return '<a href="'+esc(crisisLink(l[1]))+'">'+esc(l[0])+'</a>'}).join('')+'<button type="button" data-tile="'+t.slug+'">Matching situations</button></div></div>'}).join('');
  h+='<div class="tile"><b>Something else urgent</b><small>Not listed here? Say it in your own words.</small><div class="row"><a href="'+R+'/ask/index.html">Ask the Hub</a><a href="'+R+'/index.html#crisis-help">Talk to someone now</a></div></div>';
  $('#hrn-tiles').innerHTML=h}
+window.FMS={refine:function(o){var exf=(o.exfNames||[]).map(function(n){return D.folders.map(function(f){return f.name}).indexOf(n)}).filter(function(i){return i>=0});view.rf={ex:o.ex||[],boost:o.boost||[],exf:exf};apply()},view:function(){return view},folders:function(){return D?D.folders.map(function(f){return f.name}):[]}};
 function apply(){shown=(view.q||view.f>=0||view.door||view.tile)?24:12;render()}
 Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-jefferson.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null})])
 .then(function(a){D=a[0];C=a[2];ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});

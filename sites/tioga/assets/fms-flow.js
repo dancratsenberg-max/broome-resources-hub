@@ -67,7 +67,7 @@
         var b=s.value===''?(attr==='data-door'?box.querySelector('button[aria-pressed="true"]'):box.querySelector('button['+attr+'="-1"]')):box.querySelector('button['+attr+'="'+s.value+'"]');
         if(b) b.click(); });
       // keep the dropdown in step when something else picks an area (urgent panel, links)
-      new MutationObserver(function(){var p=box.querySelector('button[aria-pressed="true"]'); var v=p?p.getAttribute(attr):''; if(attr==='data-f'&&v==='-1')v=''; if(s.value!==v) s.value=v||'';}).observe(box,{attributes:true,subtree:true,attributeFilter:['aria-pressed']});
+      new MutationObserver(function(){var p=box.querySelector('button[aria-pressed="true"]'); var v=p?p.getAttribute(attr):''; if(s.value!==v) s.value=v||'';}).observe(box,{attributes:true,subtree:true,attributeFilter:['aria-pressed']});
       w.appendChild(s); row.appendChild(w); return s;
     }
     sel('Life area',fo,'data-f',null);
@@ -172,7 +172,7 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     var isArea=sel.closest('.fms-pick')===document.querySelector('.fms-pick'); 
     setTimeout(function(){
       var name=sel.options[sel.selectedIndex].textContent.trim(), box=document.querySelector('.fms-guides');
-      if(isArea && box && secs && sel.value!==''){
+      if(isArea && box && secs && sel.value!==''&&sel.value!=='-1'){
         var ks=AREA[key(name)]||[key(name)], list=[]; ks.forEach(function(k){(secs[k]||[]).forEach(function(g){if(!list.some(function(x){return x.s===g.s}))list.push(g);});});
         if(list.length){
           box.hidden=false;
@@ -181,7 +181,7 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
             '<p class="fms-next">Start with a guide above, or scroll down for every situation in this area. Tap <b>＋ Add to my plan</b> on the ones that fit you.</p>';
         }
       }
-      if(isArea && sel.value===''){var inp=document.getElementById('sit-search-input'); if(inp) inp.dispatchEvent(new Event('input'));}
+      if(isArea && (sel.value===''||sel.value==='-1')){var inp=document.getElementById('sit-search-input'); if(inp) inp.dispatchEvent(new Event('input'));}
       var target=(box&&!box.hidden)?box:document.getElementById('count');
       if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
     },50);
@@ -234,4 +234,106 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
       var t=document.querySelector('.fms-guides:not([hidden])')||document.getElementById('count'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
     }
   });
+})();
+
+/* ---- Dec 17 (Dan): "Narrow it down" — pick about you, then Search; everything ties together ---- */
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var Q=[
+    {k:'age',label:'Age',opts:[['u18','Under 18'],['18-24','18–24'],['25-59','25–59'],['60','60 or older']]},
+    {k:'vet',label:'Veteran or military family',opts:[['y','Yes'],['n','No']]},
+    {k:'dis',label:'Disability (you or someone you care for)',opts:[['y','Yes'],['n','No']]},
+    {k:'kids',label:'Kids under 18 at home',opts:[['y','Yes'],['n','No']]},
+    {k:'preg',label:'Pregnant, or a baby or toddler at home',opts:[['y','Yes'],['n','No']]},
+    {k:'new',label:'New to the U.S.',opts:[['y','Yes'],['n','No']]},
+    {k:'home',label:'Coming home from jail or prison',opts:[['y','Yes'],['n','No']]},
+    {k:'lgbt',label:'LGBTQ+',opts:[['y','Yes'],['n','No']]}];
+  var A={};
+  function build(){
+    var picks=$('.fms-picks'); if(!picks||$('.fms-refine')) return !!$('.fms-refine');
+    var d=document.createElement('details'); d.className='fms-refine brhg-glass';
+    d.innerHTML='<summary><b>Narrow it down</b> <span>about you · optional · skip anything</span></summary>'+
+      '<div class="fms-qs">'+Q.map(function(q){return '<div class="fms-q" data-k="'+q.k+'"><span>'+q.label+'</span><div>'+
+        q.opts.map(function(o){return '<button type="button" class="brhg-pill" data-v="'+o[0]+'" aria-pressed="false">'+o[1]+'</button>';}).join('')+'</div></div>';}).join('')+'</div>'+
+      '<p class="fms-qnote">Answers stay on this device. "No" hides situations that are only for that group. Skip anything you don\'t want to answer.</p>';
+    picks.parentNode.insertBefore(d,picks.nextSibling);
+    d.addEventListener('click',function(e){var b=e.target.closest('.fms-q button'); if(!b) return; var q=b.closest('.fms-q'), k=q.getAttribute('data-k'), v=b.getAttribute('data-v');
+      A[k]=A[k]===v?undefined:v; [].forEach.call(q.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(A[k]===x.getAttribute('data-v')));}); markDirty();});
+    // the Search button: applies typed words + life area + help for + these answers
+    var go=document.createElement('div'); go.className='fms-go';
+    go.innerHTML='<button type="button" class="brhg-pill brhg-pill--gold fms-go-btn">Search with my picks</button><button type="button" class="brhg-pill fms-clear">Clear</button><span class="fms-sum" role="status" aria-live="polite"></span>';
+    d.parentNode.insertBefore(go,d.nextSibling);
+    go.querySelector('.fms-go-btn').addEventListener('click',run);
+    go.querySelector('.fms-clear').addEventListener('click',function(){A={}; [].forEach.call(d.querySelectorAll('.fms-q button'),function(x){x.setAttribute('aria-pressed','false');});
+      [].forEach.call(document.querySelectorAll('.fms-pick select'),function(s){if(s.value!==''&&s.options[0].value===''){s.value='';s.dispatchEvent(new Event('change',{bubbles:true}));}});
+      var f=document.querySelector('.fms-pick select'); if(f&&f.selectedIndex!==0){f.selectedIndex=0;f.dispatchEvent(new Event('change',{bubbles:true}));}
+      var inp=$('#sit-search-input'); if(inp){inp.value='';inp.dispatchEvent(new Event('input',{bubbles:true}));}
+      if(window.FMS) FMS.refine({}); go.querySelector('.fms-sum').textContent='';});
+    return true;
+  }
+  function markDirty(){var b=$('.fms-go-btn'); if(b) b.classList.add('fms-dirty');}
+  function plan(){
+    var ex=[],boost=[],exf=[];
+    if(A.age==='u18'||A.age==='18-24'){boost.push('young-people');ex.push('older-adults');}
+    if(A.age==='25-59'){ex.push('older-adults','young-people');}
+    if(A.age==='60'){boost.push('older-adults');ex.push('young-people');}
+    var G={vet:'veterans',dis:'disabilities',new:'new-to-the-us',home:'coming-home',lgbt:'lgbtq'};
+    Object.keys(G).forEach(function(k){if(A[k]==='y')boost.push(G[k]); if(A[k]==='n')ex.push(G[k]);});
+    if(A.kids==='n'&&A.age!=='u18') exf.push('Kids, Teens & Parenting');
+    if(A.preg==='n') exf.push('Pregnancy, Babies & Toddlers');
+    return {ex:ex,boost:boost,exfNames:exf};
+  }
+  function words(){var out=[]; var age={u18:'under 18','18-24':'18–24','25-59':'25–59','60':'60+'}[A.age]; if(age) out.push(age);
+    var L={vet:'veteran',dis:'disability',kids:'kids at home',preg:'pregnancy or baby',new:'new to the U.S.',home:'coming home',lgbt:'LGBTQ+'};
+    Object.keys(L).forEach(function(k){if(A[k]==='y')out.push(L[k]); if(A[k]==='n')out.push('not '+L[k]);}); return out;}
+  function run(){
+    if(!window.FMS) return; var p=plan(); FMS.refine(p);
+    var b=$('.fms-go-btn'); if(b) b.classList.remove('fms-dirty');
+    var inp=$('#sit-search-input'); if(inp&&inp.value) inp.dispatchEvent(new Event('input',{bubbles:true}));
+    var parts=[]; var sels=document.querySelectorAll('.fms-pick select');
+    [].forEach.call(sels,function(s){if(s.value!==''&&!(s.value==='-1')) parts.push(s.options[s.selectedIndex].textContent.trim());});
+    if(inp&&inp.value.trim()) parts.unshift('"'+inp.value.trim()+'"');
+    parts=parts.concat(words());
+    var sum=$('.fms-sum'); if(sum) sum.textContent=parts.length?'Showing matches for: '+parts.join(' · '):'Showing everything';
+    guides(p);
+    setTimeout(function(){var t=$('.fms-guides:not([hidden])')||$('#count'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});},120);
+  }
+  // cross-matched guides: the groups you said yes to, inside the life area you picked
+  var IDX=null, AREA={food:['food'],shelter:['shelter','housing'],safety:['safety'],health:['health'],recovery:['recovery'],money:['money'],legal:['legal'],kids:['kids','family'],pregnancy:['pregnancy'],work:['work','jobs'],disability:['disability'],older:['older'],veterans:['veterans'],transportation:['transportation'],repairs:['repairs'],household:['household'],phones:['phones'],community:['community'],grief:['grief'],pets:['pets']};
+  var GROUP={'veterans':['veterans','va-claims','va-health','veteran-housing','veteran-work','military-family','military-money','discharge-upgrade'],
+    'older-adults':['senior-meals','senior-housing','medicare-help','home-care','memory-dementia','falls-alert','older-worker','nursing-home-care','medicare-savings','property-tax'],
+    'disabilities':['disability','independent-living','equipment','opwdd','deaf','vision','work-disability','accommodation','paratransit-accessible','disability-parking','ssi-ssdi'],
+    'new-to-the-us':['immigration-help','english-classes','foreign-degree','school-enroll','bank-no-id','care-no-id'],
+    'lgbtq':['lgbtq-adults','lgbtq-youth','trans-health','trans-at-work','name-change','discrimination'],
+    'young-people':['young-adult-on-own','teen-nowhere','teen-job','youth-programs','student-housing','college-help','learner-permit'],
+    'coming-home':['release-nowhere','job-with-record','record-sealing','loved-one-jail','warrant','leaving-treatment']};
+  var EXTRA={kids:['childcare','school-problems','school-supplies','youth-programs','summer-meals','child-support','custody','prek-headstart'],preg:['pregnancy','newborn-postpartum','formula-today','baby-supplies','car-seat','early-intervention']};
+  fetch('/situations/guide/index.html').then(function(r){if(!r.ok) throw 0; return r.text();}).then(function(h){
+    var doc=new DOMParser().parseFromString(h,'text/html'); IDX={t:{},sec:{}};
+    [].forEach.call(doc.querySelectorAll('main section'),function(s){var hd=s.querySelector('h2'); var k=hd?hd.textContent.toLowerCase().split(/[^a-z]+/)[0]:'';
+      [].forEach.call(s.querySelectorAll('a[href]'),function(a){var sl=a.getAttribute('href').split('/').pop().replace('.html',''); IDX.t[sl]=a.textContent.trim(); (IDX.sec[k]=IDX.sec[k]||{})[sl]=1;});});
+  }).catch(function(){});
+  function guides(p){
+    var box=$('.fms-guides'); if(!box||!IDX) return;
+    var want=[]; p.boost.forEach(function(g){(GROUP[g]||[]).forEach(function(s){if(want.indexOf(s)<0)want.push(s);});});
+    if(A.kids==='y') EXTRA.kids.forEach(function(s){if(want.indexOf(s)<0)want.push(s);});
+    if(A.preg==='y') EXTRA.preg.forEach(function(s){if(want.indexOf(s)<0)want.push(s);});
+    var door=document.querySelectorAll('.fms-pick select')[1]; if(door&&door.value&&GROUP[door.value]) GROUP[door.value].forEach(function(s){if(want.indexOf(s)<0)want.unshift(s);});
+    var area=document.querySelector('.fms-pick select'), areaName=area&&area.value!==''&&area.value!=='-1'?area.options[area.selectedIndex].textContent.trim():'';
+    var inArea={}; if(areaName){(AREA[areaName.toLowerCase().split(/[^a-z]+/)[0]]||[]).forEach(function(k){Object.keys(IDX.sec[k]||{}).forEach(function(s){inArea[s]=1;});});
+      var kw=areaName.toLowerCase().replace(/&/g,' ').split(/[^a-z]+/).filter(function(w){return w.length>3&&['help','care','costs','your','with','other','life'].indexOf(w)<0;}).map(function(w){return w.replace(/(ing|es|s)$/,'');});
+      Object.keys(IDX.t).forEach(function(sl){var t=(IDX.t[sl]+' '+sl).toLowerCase(); if(kw.some(function(w){return t.indexOf(w)>=0;})) inArea[sl]=1;});}
+    want=want.filter(function(s){return IDX.t[s];});
+    var both=areaName?want.filter(function(s){return inArea[s];}):want;
+    var list=both.length?both:(areaName?Object.keys(inArea).slice(0,12):want);
+    if(!list.length) return;
+    var head=both.length?(areaName?'Guides for you in '+areaName:'Guides that fit what you picked'):'Guides in '+areaName;
+    box.hidden=false;
+    box.innerHTML='<div class="fms-guides-head"><b>'+head.replace(/[<>]/g,'')+'</b><a href="/situations/guide/index.html">All guides ›</a></div><div class="fms-guides-row">'+
+      list.slice(0,14).map(function(s){return '<a class="fms-gchip" href="/situations/guide/'+s+'.html">'+IDX.t[s].replace(/[<>&]/g,'')+'</a>';}).join('')+'</div>'+
+      '<p class="fms-next">The situations below are narrowed to your picks too. Tap <b>＋ Add to my plan</b> on the ones that fit.</p>';
+  }
+  if(!build()){var mo=new MutationObserver(function(){if(build()) mo.disconnect();}); mo.observe(document.body,{childList:true,subtree:true});}
+  // pressing Enter in the "What's going on?" box runs the same search
+  document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target&&e.target.id==='sit-search-input'){e.preventDefault(); run();}});
 })();
