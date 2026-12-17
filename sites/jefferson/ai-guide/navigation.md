@@ -35,6 +35,8 @@ Jefferson County, NY. Free, plain-language directory of local help and everyday 
 - 2026-12-17 · [Cleaner pages](https://jefferson.resourcehubs.org/): One Find My Situation card on the homepage, topic pages that show a topic in the middle when you tap it, and every listing page in the Hub's blue look.
 - 2026-12-17 · [This guide](https://jefferson.resourcehubs.org/ai-guide/): A page that explains how to use the Hub, for people and for their own AI, with what's new since your QR code.
 - 2026-12-17 · [Recovery and mental health in search](https://jefferson.resourcehubs.org/search.html): Search understands words like Narcan, Suboxone, relapse, NA meeting, my son is using, hearing voices, PTSD, psych ward and quit vaping, and sends you to the right guide. Places that help with recovery or mental health are tagged more carefully, so massage, physical therapy and towing 'recovery' no longer show up.
+- 2026-12-17 · [Food & Basics Today: pick a day and town](https://jefferson.resourcehubs.org/today/): Pick today, tomorrow or any day this week, and your town. Many more pantries and meals now show their times, read straight from each place's own hours, and every other food place is listed with a call-first note.
+- 2026-12-17 · [Cleaner help pages and real pictures](https://jefferson.resourcehubs.org/door/holidays.html): Shelter, holiday and other help pages have the Hub look, and about 340 folder pictures that were blank placeholders now show real pictures.
 
 ## Categories and topics
 ### [Addiction & Recovery](https://jefferson.resourcehubs.org/cat/addiction-and-recovery.html)

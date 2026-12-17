@@ -1,0 +1,98 @@
+#!/usr/bin/env python3
+"""Turn a place's own hours text into weekly times, only when it is plain (Sarge, Dec 17).
+"Tue and Thu 3-4 PM; Wed 6-7 PM" -> [{day:2,start:15:00,end:16:00}, ...]. day: 0=Sun..6=Sat.
+Skips anything that is not every week (1st/3rd/last, monthly, summer only, holidays, by appointment, variable,
+closed) and any time without AM/PM we can't be sure of. Returns [] when nothing is certain. Never guesses."""
+import re
+D = {'sun': 0, 'mon': 1, 'tue': 2, 'wed': 3, 'thu': 4, 'fri': 5, 'sat': 6}
+DAYW = r'(sun|mon|tue|wed|thu|fri|sat)[a-z]*\.?'
+DAYN = r'(?:sun|mon|tue|wed|thu|fri|sat)[a-z]*\.?'
+SKIPSEG = re.compile(r'\b(1st|2nd|3rd|4th|5th|first|second|third|fourth|last|every other|month|monthly|seniors? only|closed|appointment|variable|varies|call for|see description|per food bank|summer|school year|holiday|thanksgiving|christmas|by request)\b', re.I)
+SKIPALL = re.compile(r'volunteer|summer only|thanksgiving|christmas|\b20\d\d\b|not open during|seasonal', re.I)
+T = r'(\d{1,2})(?::(\d{2}))?\s*(a\.?m?\.?|p\.?m?\.?|n(?:oon)?\b)?'
+RANGE = re.compile(T + r'\s*(?:-|–|—|to)\s*' + T, re.I)
+def _ap(s):
+    if not s: return None
+    s = s.lower().replace('.', '')
+    return 'n' if s.startswith('n') else s[0]
+def _min(h, m, ap):
+    h = int(h); m = int(m or 0)
+    if h > 12 or m > 59: return None
+    if ap == 'n': return 12 * 60 + m if h == 12 else None
+    if ap == 'a': return (0 if h == 12 else h) * 60 + m
+    if ap == 'p': return (12 if h == 12 else h + 12) * 60 + m
+    return None
+def _times(seg):
+    out = []
+    for m in RANGE.finditer(seg):
+        h1, m1, a1, h2, m2, a2 = m.groups(); a1, a2 = _ap(a1), _ap(a2)
+        if not a2: continue
+        e = _min(h2, m2, a2)
+        if e is None: continue
+        if a1: s = _min(h1, m1, a1)
+        else:
+            s = _min(h1, m1, 'p' if a2 in ('p',) else 'a')
+            if a2 == 'p' and (s is None or s >= e): s = _min(h1, m1, 'a')
+            if a2 == 'n': s = _min(h1, m1, 'a')
+        if s is None or s >= e: continue
+        out.append(('%02d:%02d' % divmod(s, 60), '%02d:%02d' % divmod(e, 60)))
+    return out
+def _days(seg):
+    seg = re.sub(r'\b(through|thru|to)\b', '-', seg, flags=re.I)
+    ds = []
+    for m in re.finditer(DAYW + r'(?:\s*(?:-|–)\s*' + DAYW + r')?', seg, re.I):
+        a = D[m.group(1).lower()]
+        if m.group(2):
+            b = D[m.group(2).lower()]; i = a
+            while True:
+                ds.append(i)
+                if i == b: break
+                i = (i + 1) % 7
+        else: ds.append(a)
+    return ds
+def parse(text):
+    t = str(text or '').strip()
+    if not t or SKIPALL.search(t): return []
+    if re.search(r'24\s*/\s*7|24 hours', t, re.I): return [{'day': d, 'start': '00:00', 'end': '23:59'} for d in range(7)]
+    t = re.sub(r'(\d)\s*noon', r'\1pm', t, flags=re.I).replace('12n', '12pm')
+    t = re.sub(r'(-|–|—|\bto)\s*noon\b', r'\1 12pm', t, flags=re.I)
+    out = []
+    for piece in re.split(r';|\n|\.\s+(?=[A-Z])', t):
+        # clauses: commas, or a new day word right after a time ("...6 p.m. TUE 12 p.m...")
+        cl = re.split(r',|\s+&\s+(?=\d)|(?<=m)\s+(?=' + DAYN + r'\b)|(?<=m\.)\s+(?=' + DAYN + r'\b)', piece, flags=re.I)
+        keep = ' , '.join(c for c in cl if c and c.strip() and not SKIPSEG.search(c))
+        # walk day groups and time ranges in order; pair each run of days with the run of times next to it
+        toks = []
+        for m in re.finditer(DAYW + r'(?:\s*(?:-|–|through|thru|to)\s*' + DAYW + r')?|' + RANGE.pattern, keep, re.I):
+            g = m.group(0)
+            if re.match(DAYW, g, re.I) and not re.match(r'\d', g): toks.append(('d', _days(g)))
+            else:
+                tt = _times(g)
+                if tt: toks.append(('t', tt))
+        days, times = [], []
+        def flush():
+            for d in days:
+                for s_, e_ in times: out.append({'day': d, 'start': s_, 'end': e_})
+        for kind, v in toks:
+            if kind == 'd':
+                if days and times: flush(); days, times = [], []
+                elif times and not days: pass
+                days = days + v
+            else:
+                if days and times and prev == 'd': pass
+                times = times + v
+            prev = kind
+        if days and times: flush()
+    seen = set(); res = []
+    for x in out:
+        k = (x['day'], x['start'], x['end'])
+        if k not in seen: seen.add(k); res.append(x)
+    return sorted(res, key=lambda x: (x['day'], x['start']))
+if __name__ == '__main__':
+    import json, sys
+    for c in sys.argv[1:] or ['tioga']:
+        for r in json.load(open(f'masters/{c}.json')):
+            if r.get('schedule') or not r.get('hours') or r.get('pulled'): continue
+            if not any(s.startswith(('food-assistance--', 'community-meals--', 'everyday-essentials--')) for s in r.get('shelves') or []): continue
+            p = parse(r['hours'])
+            print(r['id'], str(r['hours'])[:90], '=>', ' '.join('%s %s-%s' % ('SMTWTFS'[x['day']], x['start'], x['end']) for x in p) or '-')

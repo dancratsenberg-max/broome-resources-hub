@@ -25,3 +25,11 @@
 .tb-closed{margin:10px 0}.tb-closed summary{cursor:pointer;font-weight:700;color:var(--brhg-cream,#f5ecd7);padding:6px 0}.tb-list:empty{display:none}
 /* Dec 16 Sarge: phones: same header tuck as folder pages, so the food list starts sooner. */
 @media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}}
+/* Dec 17 Sarge (Dan): pick a day + town, and every food place even without hours */
+.tb-pick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.tb-pick button{font:inherit;font-weight:700;color:#fff;background:rgba(8,20,58,.72);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 16px;cursor:pointer}
+.tb-pick button[aria-pressed="true"]{background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402;border-color:transparent}
+.tb-town{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:700;margin:0 0 12px;background:rgba(8,20,58,.72);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:6px 12px}
+.tb-town select{font:inherit;border-radius:10px;padding:4px 8px}
+.tb-moreplaces summary{color:var(--brhg-gold,#e8c46a)}
+.tb-htxt{font-size:.88rem;opacity:.8}

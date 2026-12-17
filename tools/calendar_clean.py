@@ -14,7 +14,9 @@ county master, so the calendar only shows real free food, meals and basics:
 Events from the feeds are kept as they are, minus ones that ended before today.
 Nothing is guessed: times come only from the master's structured schedule or the
 existing row. Run: python3 tools/calendar_clean.py [broome tioga jefferson]"""
-import json, re, sys, datetime
+import json, re, sys, datetime, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from hours_parse import parse as parse_hours
 TODAY = datetime.date.today().isoformat()
 HELP = ('food-assistance--', 'community-meals--', 'everyday-essentials--', 'holiday-and-seasonal-help--holiday-meals',
         'holiday-and-seasonal-help--seasonal-food-distributions', 'meetings-and-support-groups--')
@@ -95,13 +97,24 @@ def clean(c):
         if r and on(r, BASICS) and not on(r, ('food-assistance--', 'community-meals--')): w['cat'] = 'Clothing & basics'
         seen.add(w['id']); keep.append(w)
     added = 0
+    nohours = []
     for r in M.values():
-        if r['id'] in seen or r.get('pulled') or not r.get('schedule'): continue
+        if r['id'] in seen or r.get('pulled'): continue
+        if not r.get('schedule'):
+            ph = parse_hours(r.get('hours'))
+            if ph: r = dict(r, schedule=ph, _from_hours=True)
+        if not r.get('schedule'):
+            nm = r.get('name') or ''
+            if not (ONEOFF.search(nm) or NOTFOOD.search(nm)) and (on(r, BASICS) or (on(r, FOODADD) and FOODWORD.search(nm + ' ' + (r.get('what') or '')))):
+                nohours.append({'id': r['id'], 'name': nm, 'cat': 'Clothing & basics' if on(r, BASICS) else 'Food & meals', 'town': r.get('town') or '',
+                                'phone': r.get('phone') or '', 'page': page_of(r), 'hours': str(r.get('hours') or '')[:140]})
+            continue
         nm = r.get('name') or ''
         if ONEOFF.search(nm) or NOTFOOD.search(nm): continue
         if on(r, BASICS): keep.append(row_from(r, 'Clothing & basics'))
         elif on(r, FOODADD) and FOODWORD.search(nm + ' ' + (r.get('what') or '')): keep.append(row_from(r, 'Food & meals'))
         else: continue
+        if r.get('_from_hours'): keep[-1]['hoursText'] = str(r.get('hours'))[:160]
         seen.add(r['id']); added += 1
     for i, d, t, title in HOLIDAY.get(c, []):
         r = M.get(i)
@@ -113,12 +126,13 @@ def clean(c):
     ev += [e for e in newev if e['id'] not in have]
     ev.sort(key=lambda e: (e.get('date', ''), e.get('start', '')))
     D['events'], D['weekly'] = ev, keep
+    D['nohours'] = sorted(nohours, key=lambda x: (x['cat'], x['town'], x['name']))
     D['built'] = datetime.date.today().strftime('%b %d %Y')
     D['note'] = ('Events come from the county event feeds the Hub already checks. Weekly food, meal and basics times come from '
                  "each place's own listing in the county master. We never guess a date or time; if one is missing it says so.")
     json.dump(D, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return {'county': c, 'weekly': len(keep), 'dropped': len(dropped), 'added_from_master': added,
-            'events': len(ev), 'new_dated_events': len(newev)}, dropped
+            'events': len(ev), 'new_dated_events': len(newev), 'no_hours': len(nohours)}, dropped
 
 if __name__ == '__main__':
     for c in sys.argv[1:] or ['broome', 'tioga', 'jefferson']:

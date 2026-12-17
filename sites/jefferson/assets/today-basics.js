@@ -24,18 +24,23 @@
   function span(a, b) { var x = clock(a), y = clock(b); if (x && y && !(a === '00:00' && b === '23:59')) return x + ' to ' + y; if (a === '00:00' && b === '23:59') return 'All day'; return x ? 'From ' + x : 'Hours not listed'; }
   function dayName(iso) { return new Date(iso + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric' }); }
 
+  var SEL_OFF = 0, TOWN = '';
+  function selDow() { return (NOW.dow + SEL_OFF) % 7; }
+  function townOk(t) { return !TOWN || String(t || '').toLowerCase().indexOf(TOWN.toLowerCase()) >= 0; }
   function todayRows(D, cat) {
     var out = [];
     (D.weekly || []).forEach(function (w) {
-      if (w.cat !== cat) return;
+      if (w.cat !== cat || !townOk(w.town || w.addr)) return;
       (w.days || []).forEach(function (x) {
-        if (x.d !== NOW.dow) return;
+        if (x.d !== selDow()) return;
         var s = toMin(x.start), e = toMin(x.end), st = 'later';
         // Dec 16 Sarge (Maxine audit): drop impossible slots (66:00, end before start); an all-day 00:00-23:59 slot is a
         // placeholder, not proof a place is open, so it shows as "Call for times".
         if ((s != null && (s < 0 || s >= 1440)) || (e != null && (e > 1440 || (s != null && e <= s)))) return;
-        if (s === 0 && e != null && e >= 1439) { s = null; e = null; }
-        if (s != null && e != null) st = NOW.min >= e ? 'done' : (NOW.min >= s ? 'now' : 'later');
+        var allday = s === 0 && e != null && e >= 1439;
+        if (allday && /24\s*\/\s*7|24 hours/i.test(w.hoursText || '')) { out.push({ w: w, x: x, st: 'now', s: -1 }); return; }
+        if (allday) { s = null; e = null; }
+        if (s != null && e != null) st = SEL_OFF ? 'later' : (NOW.min >= e ? 'done' : (NOW.min >= s ? 'now' : 'later'));
         else if (s == null) st = 'unknown';
         out.push({ w: w, x: x, st: st, s: s == null ? 9999 : s });
       });
@@ -43,10 +48,11 @@
     var rank = { now: 0, later: 1, unknown: 2, done: 3 };
     out.sort(function (a, b) { return rank[a.st] - rank[b.st] || a.s - b.s; });
     var seen = {};
-    return out.filter(function (r) { if (seen[r.w.id]) return false; seen[r.w.id] = 1; return true; });
+    // same meal filed twice (same street address, same start): show it once
+    return out.filter(function (r) { var k2 = String(r.w.addr || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 7) + '|' + r.x.start; if (seen[r.w.id] || (r.w.addr && seen[k2])) return false; seen[r.w.id] = 1; if (r.w.addr) seen[k2] = 1; return true; });
   }
   function badge(st) {
-    return st === 'now' ? '<span class="tb-badge tb-now">Open now</span>' : st === 'later' ? '<span class="tb-badge">Later today</span>' :
+    return st === 'now' ? '<span class="tb-badge tb-now">Open now</span>' : st === 'later' ? '<span class="tb-badge">' + (SEL_OFF ? esc(dayName(addDays(NOW.iso, SEL_OFF)).split(',')[0]) : 'Later today') + '</span>' :
       st === 'done' ? '<span class="tb-badge tb-done">Done for today</span>' : '<span class="tb-badge">Call for times</span>';
   }
   function placeCard(r) {
@@ -56,6 +62,17 @@
       '<span class="tb-acts">' + (t ? '<a href="tel:' + t + '">Call ' + esc(w.phone.split(/[;,]/)[0]) + '</a>' : '') +
       (w.page ? '<a href="/' + esc(w.page) + '">See the listing</a>' : '') +
       '<a href="/place/' + esc(w.id) + '">Full page</a></span></li>';
+  }
+  function noHoursCard(n) {
+    var t = tel(n.phone);
+    return '<li class="tb-item"><div class="tb-top"><span class="tb-badge">Call for hours</span></div><b class="tb-name">' + esc(n.name) + '</b>' +
+      (n.town ? '<span class="tb-loc">' + esc(n.town) + '</span>' : '') + (n.hours ? '<span class="tb-loc tb-htxt">Their listing says: ' + esc(n.hours) + '</span>' : '') +
+      '<span class="tb-acts">' + (t ? '<a href="tel:' + t + '">Call ' + esc(n.phone.split(/[;,]/)[0]) + '</a>' : '') + (n.page ? '<a href="/' + esc(n.page) + '">See the listing</a>' : '') +
+      '<a href="/place/' + esc(n.id) + '">Full page</a></span></li>';
+  }
+  function moreBox(D, cat, label) {
+    var m = (D.nohours || []).filter(function (n) { return n.cat === cat && townOk(n.town); });
+    return m.length ? '<details class="tb-closed tb-moreplaces"><summary>' + label + ' (' + m.length + '): hours not listed, call first</summary><ul class="tb-list">' + m.map(noHoursCard).join('') + '</ul></details>' : '';
   }
   function eventCard(e) {
     var when = (e.date === NOW.iso ? 'Today' : e.date === addDays(NOW.iso, 1) ? 'Tomorrow' : '') ;
@@ -74,16 +91,27 @@
     return '<section class="tb-sec" id="' + id + '"><h2>' + title + '</h2>' + (sub ? '<p class="tb-sub">' + sub + '</p>' : '') +
       (items.length ? '<ul class="tb-list">' + items.join('') + '</ul>' : '<p class="tb-empty">' + empty + '</p>') + '</section>';
   }
+  var LAST;
   function render(D, free) {
+    LAST = [D, free];
+    var dayIso = addDays(NOW.iso, SEL_OFF), dayLbl = SEL_OFF ? esc(dayName(dayIso)) : 'today';
     var food = todayRows(D, 'Food & meals'), basics = todayRows(D, 'Clothing & basics');
     var soon = (D.events || []).filter(function (e) { return e.cat === 'Food & meals' && e.date >= NOW.iso && e.date <= addDays(NOW.iso, 14); });
     var evToday = (D.events || []).filter(function (e) { return e.cat !== 'Food & meals' && e.date <= NOW.iso && (e.end_date || e.date) >= NOW.iso; });
     var openNow = food.filter(function (r) { return r.st === 'now'; }).length;
-    var h = '<p class="tb-date">' + esc(dayName(NOW.iso)) + ' · ' + (openNow ? openNow + ' food place' + (openNow > 1 ? 's' : '') + ' open right now' : 'Times below are for today') + '</p>';
-    if (!openNow) h += '<p class="tb-211">No food place with listed hours is open right now. <a href="tel:211">Call 211</a> and ask what may be open tonight.</p>';
-    h += '<nav class="tb-jump" aria-label="On this page"><a href="#tb-food">Food &amp; meals today</a><a href="#tb-soon">Free meals coming up</a><a href="#tb-basics">Clothing &amp; basics</a><a href="#tb-events">Happening today</a></nav>';
-    h += section('tb-food', 'Food &amp; meals open today', 'Pantries, community meals and food boxes with hours for today, from each place\'s own listing.',
+    var laterN = food.filter(function (r) { return r.st === 'later'; }).length;
+    var towns = {}; (D.weekly || []).concat(D.nohours || []).forEach(function (w) { var t = String(w.town || '').replace(/\s*\d{5}(-\d{4})?$/, '').replace(/,?\s*(NY|PA)$/i, '').trim(); if (t && t.length < 30) towns[t] = 1; });
+    var h = '<div class="tb-pick" role="group" aria-label="Pick a day">' + [0, 1, 2, 3, 4, 5, 6].map(function (i) {
+      var lbl = i === 0 ? 'Today' : i === 1 ? 'Tomorrow' : dayName(addDays(NOW.iso, i)).split(',')[0];
+      return '<button type="button" data-off="' + i + '" aria-pressed="' + (i === SEL_OFF) + '">' + lbl + '</button>'; }).join('') + '</div>';
+    var tl = Object.keys(towns).sort();
+    if (tl.length > 1) h += '<label class="tb-town">Town: <select id="tb-town"><option value="">All towns</option>' + tl.map(function (t) { return '<option' + (t === TOWN ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join('') + '</select></label>';
+    h += '<p class="tb-date">' + esc(dayName(dayIso)) + ' · ' + (SEL_OFF ? food.length + ' food place' + (food.length === 1 ? '' : 's') + ' with hours that day' : openNow ? openNow + ' food place' + (openNow > 1 ? 's' : '') + ' open right now' : laterN ? 'Nothing open this minute; ' + laterN + ' open later today' : 'Times below are for today') + '</p>';
+    if (!SEL_OFF && !openNow && !laterN) h += '<p class="tb-211">No food place with listed hours is open the rest of today. <a href="tel:211">Call 211</a> and ask what may be open tonight, or pick tomorrow above.</p>';
+    h += '<nav class="tb-jump" aria-label="On this page"><a href="#tb-food">Food &amp; meals</a><a href="#tb-soon">Free meals coming up</a><a href="#tb-basics">Clothing &amp; basics</a><a href="#tb-events">Happening today</a></nav>';
+    h += section('tb-food', 'Food &amp; meals open ' + dayLbl, 'Pantries, community meals and food boxes with hours for ' + dayLbl + ', from each place\'s own listing.',
       placeList(food), 'Nothing with listed hours today. Try <a href="/topics/food-assistance.html">Food Assistance</a> or <a href="/topics/community-meals.html">Community Meals</a> and call ahead.');
+    h = h.replace(/<\/section>$/, moreBox(D, 'Food & meals', 'More food places') + '</section>');
     h += section('tb-soon', 'Free meals coming up', 'Church suppers, holiday meals and other free food on a set date in the next two weeks.',
       soon.map(eventCard), 'No dated free meals listed for the next two weeks yet.');
     if (free && free.length) {
@@ -93,13 +121,16 @@
             (f.where ? '<span class="tb-loc">' + esc(f.where) + '</span>' : '') + (f.url ? '<span class="tb-acts"><a href="' + esc(f.url) + '" target="_blank" rel="noopener">See the post</a></span>' : '') + '</li>';
         }), '');
     }
-    h += section('tb-basics', 'Clothing, showers &amp; basics open today', 'Clothing closets, hygiene pantries, showers and laundry help with hours today.',
+    h += section('tb-basics', 'Clothing, showers &amp; basics open ' + dayLbl, 'Clothing closets, hygiene pantries, showers and laundry help with hours ' + dayLbl + '.',
       placeList(basics), 'Nothing with listed hours today. See <a href="/topics/everyday-essentials.html">Everyday Essentials</a>.');
+    h = h.replace(/<\/section>$/, moreBox(D, 'Clothing & basics', 'More clothing and basics places') + '</section>');
     h += section('tb-events', 'Happening today in the county', 'Events from the county feeds the Hub checks.',
       evToday.slice(0, 10).map(eventCard), 'No county events listed for today.');
     h += '<div class="tb-more"><a class="brhg-pill" href="/calendar/?f=food">Pick another day</a><a class="brhg-pill" href="/door/holidays.html">Holiday help</a>' + (root.getAttribute('data-stretch') ? '<a class="brhg-pill" href="' + esc(root.getAttribute('data-stretch')) + '">Stretch Your Dollar</a>' : '') + '<a class="brhg-pill" href="/tools/contact.html">Something wrong? Tell us</a></div>';
     h += '<p class="tb-note">Times come from each place\'s own listing. Places change: call before you go. We never guess a time; if one is missing it says so.</p>';
     root.innerHTML = h;
+    [].forEach.call(root.querySelectorAll('.tb-pick button'), function (b) { b.onclick = function () { SEL_OFF = +b.getAttribute('data-off'); render.apply(null, LAST); var f = document.getElementById('tb-food'); if (f) f.scrollIntoView({ block: 'nearest' }); }; });
+    var ts = document.getElementById('tb-town'); if (ts) ts.onchange = function () { TOWN = ts.value; render.apply(null, LAST); };
   }
   Promise.all([
     fetch('/data/community-calendar.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }),
