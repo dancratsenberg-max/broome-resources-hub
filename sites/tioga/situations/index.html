@@ -98,6 +98,29 @@ body.fms-lock{overflow:hidden}
 .sit-guide{display:inline-block;font-size:13px;font-weight:700;color:var(--brhg-gold);text-decoration:none;margin:2px 10px 2px 0}
 .sit-guide:hover{text-decoration:underline}
 @media (max-width:560px){.fms-urgent-btn b{font-size:18px}.fms-scrim{padding:10px 6px}}
+
+/* Dec 17 TLC: river band, dropdowns, guide finder */
+.fms-band{position:relative;border-radius:24px;overflow:hidden;padding:22px 26px 20px;margin:8px 0 14px;color:#fff;
+ background:linear-gradient(180deg,rgba(1,42,170,.25),rgba(1,42,170,.55) 55%,rgba(1,32,140,.92)),url("/images/scenic-river.webp") center 40%/cover;
+ box-shadow:0 18px 50px rgba(0,8,50,.45);border:1px solid rgba(255,255,255,.18)}
+.fms-band h1{margin:6px 0 8px;text-shadow:0 2px 16px rgba(0,10,60,.55)}
+.fms-band p{text-shadow:0 1px 8px rgba(0,10,60,.6)}
+.fms-band .lead{max-width:760px}
+.fms-band .fms-urgent-bar{margin:12px 0 0}
+body.fms-has-picks #folders,body.fms-has-picks #doors,body.fms-has-picks #doors+.pick-hint~nothing{display:none}
+body.fms-has-picks #find .lbl,body.fms-has-picks #doors{display:none}
+body.fms-has-picks section[aria-label="All situations"] > .lbl:first-child{display:none}
+.fms-picks{display:flex;flex-wrap:wrap;gap:10px 16px;margin:10px 0 12px}
+.fms-pick{display:flex;flex-direction:column;gap:4px;min-width:240px;flex:1 1 240px;max-width:420px;color:#fff;font-weight:700;font-size:14px}
+.fms-pick select{padding:10px 14px;border-radius:14px;font-size:16px;appearance:auto;background:rgba(0,20,90,.55);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.fms-pick option{color:#0b1d5c;background:#fff}
+.fms-guides{padding:14px 16px;border-radius:18px;margin:6px 0 14px}
+.fms-guides-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px;color:#fff}
+.fms-guides-head b{font-size:17px}.fms-guides-head a{color:var(--brhg-gold);font-weight:700;font-size:14px;text-decoration:none}
+.fms-guides-row{display:flex;flex-wrap:wrap;gap:8px}
+.fms-gchip{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(242,201,107,.14);border:1px solid rgba(242,201,107,.55);color:#fff;font-weight:600;font-size:14px;text-decoration:none;line-height:1.3}
+.fms-gchip:hover{background:rgba(242,201,107,.3)}
+@media (max-width:560px){.fms-guides-row{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}.fms-gchip{flex:0 0 auto;max-width:78vw;white-space:normal;scroll-snap-align:start}.fms-band{padding:16px 16px 16px;border-radius:18px}.fms-gchip{font-size:13px;padding:7px 12px}}
 </style>
 </head>
 <body class="brhg-backdrop" data-page="situations">
@@ -223,7 +246,7 @@ body.fms-lock{overflow:hidden}
 <script src="../assets/picks.js"></script>
 <script src="../assets/places.js"></script>
 <script src="../assets/situations.js?v=20261217h"></script>
-<script src="../assets/fms-flow.js?v=20261217c"></script>
+<script src="../assets/fms-flow.js?v=20261217e"></script>
 <script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js"></script>
 </body>
 </html>

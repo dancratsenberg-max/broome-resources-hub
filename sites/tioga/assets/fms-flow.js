@@ -41,3 +41,68 @@
   function hash(){ if(location.hash==='#urgent-needs') open(); }
   window.addEventListener('hashchange',hash); hash();
 })();
+
+/* ---- Dec 17 TLC (Dan): river band on top, area dropdowns, guide finder ---- */
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)};
+  // 1. River band: title, intro and the urgent button sit on the Hub's river picture, like the topic pages.
+  var h1=$('main h1')||$('h1.brhg-h'), art=$('.ray-art');
+  if(h1&&!$('.fms-band')){
+    var band=document.createElement('div'); band.className='fms-band';
+    var first=h1.previousElementSibling&&h1.previousElementSibling.classList.contains('crumb')?h1.previousElementSibling:h1;
+    first.parentNode.insertBefore(band,first);
+    var el=first; while(el && el!==art && !(el.matches&&el.matches('nav.rls-steps,section#find'))){var nx=el.nextElementSibling; band.appendChild(el); el=nx;}
+    if(art) art.style.display='none';
+  }
+  // 2. Life areas and doors become two dropdowns, not a wall of buttons.
+  function dropdowns(){
+    var fo=$('#folders'), dr=$('#doors'); if(!fo||!fo.children.length||$('.fms-picks')) return false;
+    var row=document.createElement('div'); row.className='fms-picks';
+    function sel(label,box,attr,allText){
+      var w=document.createElement('label'); w.className='fms-pick'; w.innerHTML='<span>'+label+'</span>';
+      var s=document.createElement('select'); s.className='brhg-input';
+      if(allText){var o=document.createElement('option'); o.value='';o.textContent=allText; s.appendChild(o);}
+      [].forEach.call(box.querySelectorAll('button['+attr+']'),function(b){var o=document.createElement('option'); o.value=b.getAttribute(attr); o.textContent=b.textContent.trim(); s.appendChild(o);});
+      s.addEventListener('change',function(){
+        var b=s.value===''?(attr==='data-door'?box.querySelector('button[aria-pressed="true"]'):box.querySelector('button['+attr+'="-1"]')):box.querySelector('button['+attr+'="'+s.value+'"]');
+        if(b) b.click(); });
+      // keep the dropdown in step when something else picks an area (urgent panel, links)
+      new MutationObserver(function(){var p=box.querySelector('button[aria-pressed="true"]'); var v=p?p.getAttribute(attr):''; if(attr==='data-f'&&v==='-1')v=''; if(s.value!==v) s.value=v||'';}).observe(box,{attributes:true,subtree:true,attributeFilter:['aria-pressed']});
+      w.appendChild(s); row.appendChild(w); return s;
+    }
+    sel('Life area',fo,'data-f',null);
+    if(dr&&dr.children.length) sel('Help for',dr,'data-door','Everyone');
+    fo.parentNode.insertBefore(row,fo);
+    document.body.classList.add('fms-has-picks');
+    return true;
+  }
+  if(!dropdowns()){var mo=new MutationObserver(function(){if(dropdowns()) mo.disconnect();}); var f=$('#folders'); if(f) mo.observe(f,{childList:true}); var d=$('#doors'); if(d) mo.observe(d,{childList:true});}
+  // 3. Guide finder: popular guides by default; guides that match as people type. Only where guides exist.
+  var POP=['heat','food','eviction','utility-shutoff','no-money-today','counseling','alcohol','insurance','find-doctor','medicine-out','childcare','work'];
+  fetch('/situations/guide/index.html').then(function(r){if(!r.ok) throw 0; return r.text();}).then(function(h){
+    var doc=new DOMParser().parseFromString(h,'text/html'), G=[];
+    [].forEach.call(doc.querySelectorAll('main a[href]'),function(a){var hr=a.getAttribute('href'); if(/guide\/|^[a-z0-9-]+\.html$/.test(hr)&&!/index\.html$/.test(hr)){var slug=hr.split('/').pop().replace('.html',''); G.push({s:slug,t:a.textContent.trim(),h:'/situations/guide/'+slug+'.html'});}});
+    if(!G.length) return;
+    var box=document.createElement('div'); box.className='fms-guides brhg-glass';
+    var anchor=$('.pick-hint')||$('#count'); if(!anchor) return; anchor.parentNode.insertBefore(box,anchor);
+    var by={}; G.forEach(function(g){by[g.s]=g;});
+    var STOP={i:1,a:1,an:1,the:1,and:1,or:1,to:1,of:1,in:1,on:1,for:1,my:1,me:1,is:1,it:1,need:1,help:1,with:1,get:1,cant:1,dont:1,im:1,do:1,want:1,got:1,off:1,out:1,just:1,from:1,have:1,has:1,all:1,some:1,about:1,what:1,how:1,where:1,can:1,will:1,our:1,your:1,you:1,they:1,this:1,that:1,now:1,today:1};
+    function toks(s){return (s.toLowerCase().replace(/[^a-z0-9 ]/g,' ').match(/[a-z0-9]+/g)||[]).filter(function(w){return w.length>2&&!STOP[w];});}
+    var SYN={rent:['housing','eviction','evict','rent'],evicted:['eviction'],landlord:['eviction','repairs','landlord'],lights:['utility','shutoff','electric'],electric:['utility','shutoff'],power:['utility','outage'],gas:['utility','heat'],furnace:['heat'],cold:['heat','warm'],hungry:['food','hungry'],groceries:['food','snap'],job:['work','job'],jobs:['work'],fired:['fired','work'],laid:['laid','work'],kids:['child','childcare'],daycare:['childcare'],sick:['doctor','care'],meds:['medicine'],pills:['medicine'],drinking:['alcohol'],drugs:['alcohol','drug'],sad:['counseling'],depressed:['counseling'],anxiety:['anxiety'],homeless:['shelter','sleeping','homeless'],shelter:['shelter','sleeping'],lawyer:['legal'],court:['court','legal'],phone:['phone'],ride:['ride'],car:['car']};
+function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
+    function paint(q){
+      var list,head;
+      if(q&&q.trim().length>2){
+        var qt=[];toks(q).forEach(function(w){qt.push(stem(w));(SYN[w]||[]).forEach(function(x){qt.push(stem(x));});}); if(!qt.length){list=[];}
+        else list=G.map(function(g){var tt=toks(g.t).map(stem),ss=g.s.split('-').map(stem),n=0; qt.forEach(function(w){if(ss.indexOf(w)>=0)n+=2; if(tt.some(function(x){return x===w||(w.length>3&&x.indexOf(w)===0)}))n++;}); return [n,g];}).filter(function(x){return x[0]>0;}).sort(function(a,b){return b[0]-a[0];}).slice(0,6).map(function(x){return x[1];});
+        head='Step-by-step guides that match';
+      } else { list=POP.map(function(s){return by[s];}).filter(Boolean); head='Popular step-by-step guides'; }
+      if(!list.length){box.hidden=true; return;} box.hidden=false;
+      box.innerHTML='<div class="fms-guides-head"><b>'+head+'</b><a href="/situations/guide/index.html">All '+G.length+' guides ›</a></div><div class="fms-guides-row">'+
+        list.map(function(g){return '<a class="fms-gchip" href="'+g.h+'">'+g.t.replace(/[<>&]/g,'')+'</a>';}).join('')+'</div>';
+    }
+    paint('');
+    var old=document.querySelector('a[href$="situations/guide/index.html"].brhg-pill--gold'); if(old&&old.parentNode.tagName==='P'&&!box.contains(old)) old.parentNode.style.display='none';
+    var inp=$('#sit-search-input'); if(inp) inp.addEventListener('input',function(){paint(inp.value);});
+  }).catch(function(){});
+})();
