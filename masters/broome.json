@@ -761286,7 +761286,7 @@
 "county": "Broome",
 "town": "Binghamton",
 "address": "92 Court Street, Binghamton, NY 13901 (judges' chambers mailing: Supreme Court Chambers, Broome County Courthouse, P. O. Box 1766, Binghamton, NY 13902)",
-"phone": "607-240-5800; 607-240-5940",
+"phone": "607-240-5800",
 "source": "https://www.nycourts.gov/courts/6th-judicial-district/broome-supreme-court",
 "description": "New York State Supreme Court for Broome County (trial-level court of general jurisdiction; judges' chambers listed on the court's own page).",
 "hours": "Mon–",
@@ -761309,11 +761309,14 @@
 "shelves": [
 "government-and-public-services--courts"
 ],
-"date_checked": "",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the court's own page",
-"refresh_card": true
+"refresh_card": true,
+"phone_was": "607-240-5800; 607-240-5940",
+"checked_url": "https://nycourts.gov/courts/6jd/Broome/supreme.shtml",
+"fill_note": "Dec 17 (Sarge): 607-240-5940 is the fax; removed."
 },
 {
 "id": "P-5058",
@@ -914914,7 +914917,7 @@
 "placed_by": "",
 "overview": "The National Human Trafficking Hotline is identified as a hotline on its website. The provided page text does not describe its services or how to contact it.",
 "checked_url": "https://humantraffickinghotline.org/en",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site | Dec 17 (Sarge) FLAG: phone field \"ext. 23373\" looks wrong (text line is a shortcode). Verify against humantraffickinghotline.org."
 },
 {
 "id": "P-882",
@@ -921919,7 +921922,8 @@
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientOSError)",
 "website_status": "the agency's page was read in a browser Dec 15, 2026",
-"refresh_card": true
+"refresh_card": true,
+"fill_note": "Dec 17 (Sarge) FLAG: phone is the national hotline, not an OTDA number. Verify; OTDA contact is bria.contact@otda.ny.gov."
 },
 {
 "id": "P-9180",
