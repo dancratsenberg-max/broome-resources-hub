@@ -1,0 +1,23 @@
+/* Hub look for the Wikipedia-style place pages (Dan, Dec 17): same royal blue, gold and glass as the guides and org pages.
+   Loaded after the page's own styles; it only re-colors, the layout stays the same. */
+.wk{color:#f4f7ff;font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif}
+.wk-page{background:rgba(4,20,80,.55)!important;border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 14px 40px rgba(0,8,50,.35)!important;border-radius:22px!important}
+.wk h1,.wk h2,.wk h3{font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif!important;color:#fff;font-weight:800;letter-spacing:-.01em}
+.wk h1{border-bottom-color:rgba(255,255,255,.22)!important;text-shadow:0 2px 18px rgba(0,10,60,.45)}
+.wk a{color:#f2c96b}
+.wk .crumb,.wk .kind{color:#c9d6ff!important}
+.wk-rail{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.22)!important;border-radius:16px!important}
+.wk-rail b{color:#fff}
+.wk-box{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.22)!important;border-radius:18px!important;box-shadow:0 14px 40px rgba(0,8,50,.3)}
+.wk-box h2{background:linear-gradient(135deg,#f2c96b,#d9a43c)!important;color:#1a1402!important;font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif!important}
+.wk-box .band{background:rgba(255,255,255,.1)!important;color:#fff}
+.wk-box dt{color:#fff}.wk-box dd{color:#e6ecff}
+.wk details{border-top-color:rgba(255,255,255,.2)!important}
+.wk summary{font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif!important;color:#fff;font-weight:700}
+.wk .thin{background:rgba(242,201,107,.14)!important;border-left-color:#f2c96b!important;color:#fff}
+.wk .nav{border-color:rgba(255,255,255,.22)!important;border-radius:14px!important;overflow:hidden}
+.wk .nav summary{background:rgba(255,255,255,.1)!important}
+.wk .tags a,.wk .tags span{border-color:rgba(242,201,107,.55)!important;background:rgba(242,201,107,.1);color:#fff}
+.wk .call{background:linear-gradient(135deg,#f2c96b,#d9a43c)!important;color:#1a1402!important}
+.wk ol.refs{color:#c9d6ff}
+.wk table,.wk th,.wk td{border-color:rgba(255,255,255,.2)!important;color:#f4f7ff}
