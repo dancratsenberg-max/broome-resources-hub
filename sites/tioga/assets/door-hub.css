@@ -22,3 +22,10 @@ main#brh52-main .tile{border-radius:18px!important;overflow:hidden;border:1px so
 main#brh52-main .tile .lbl{font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif!important;font-weight:800}
 main#brh52-main .browseall{color:#dfe6ff}main#brh52-main .browseall a{margin-left:10px}
 footer{color:#dfe6ff}
+/* holiday-help (Sarge, Dec 17) */
+.hh-box{margin:22px 0 6px}.hh-box h2{color:#f2c96b!important}.hh-box h3{color:#fff;margin:18px 0 8px;font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif}
+.hh-sub{color:#dfe6ff}.hh-sub a,.hh-empty a{color:#f2c96b}.hh-empty{color:#dfe6ff;opacity:.9}
+.hh-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.hh-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:4px;color:#fff}
+.hh-loc{opacity:.85;font-size:.92rem}.hh-w{font-size:.92rem;line-height:1.4}.hh-acts{display:flex;gap:12px;flex-wrap:wrap}.hh-acts a{color:#f2c96b;font-weight:700}
+.hh-past summary{cursor:pointer;color:#dfe6ff;margin:8px 0;font-weight:700}.hh-past .hh-item{opacity:.7}
