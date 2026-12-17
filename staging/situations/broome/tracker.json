@@ -131,12 +131,25 @@
  "insurance": {
   "title": "No health insurance",
   "html": "insurance.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S0717",
+   "S0721",
+   "S0745",
+   "S1592",
+   "S2827",
+   "S4551",
+   "S4992"
+  ]
  },
  "pregnancy": {
   "title": "Pregnant and need care",
   "html": "pregnancy.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S0705",
+   "S0706"
+  ]
  },
  "summer-meals": {
   "title": "My kids need meals over the summer",
@@ -248,29 +261,58 @@
   "title": "I want a hepatitis or HIV test",
   "html": "hiv-hep-test.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0072"
+  "queue_id": "S0072",
+  "also": [
+   "S0674",
+   "S0676",
+   "S1578",
+   "S2857"
+  ]
  },
  "dental-emergency": {
   "title": "I have a toothache or dental emergency",
   "html": "dental-emergency.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0073"
+  "queue_id": "S0073",
+  "also": [
+   "S0628",
+   "S2846"
+  ]
  },
  "flu-covid-vaccine": {
   "title": "I need a flu, COVID or RSV vaccine",
   "html": "flu-covid-vaccine.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S0071",
+   "S0653",
+   "S0654",
+   "S3973"
+  ]
  },
  "er-or-urgent-care": {
   "title": "I don't know whether to go to the ER or urgent care",
   "html": "er-or-urgent-care.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0070"
+  "queue_id": "S0070",
+  "also": [
+   "S0618",
+   "S0619",
+   "S0622",
+   "S3959",
+   "S3960"
+  ]
  },
  "medical-records": {
   "title": "I need my medical records",
   "html": "medical-records.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S0074",
+   "S0760",
+   "S2869",
+   "S4003"
+  ]
  },
  "crime-victim-costs": {
   "title": "I was a crime victim and need help with the costs",
@@ -281,7 +323,17 @@
  "care-no-id": {
   "title": "I need medical care but don't have ID or insurance",
   "html": "care-no-id.html",
-  "checked": "Dec 16, 2026"
+  "checked": "Dec 16, 2026",
+  "also": [
+   "S0069",
+   "S0621",
+   "S0641",
+   "S0642",
+   "S0643",
+   "S0644",
+   "S1245",
+   "S2803"
+  ]
  },
  "someone-missing": {
   "title": "Someone I know is missing",
@@ -599,7 +651,11 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S1096",
   "also": [
-   "S1064"
+   "S0718",
+   "S1064",
+   "S2832",
+   "S3984",
+   "S3988"
   ]
  },
  "family-leave": {
@@ -958,12 +1014,17 @@
   "also": [
    "S0061",
    "S0066",
+   "S0645",
+   "S0748",
+   "S0753",
    "S1111",
    "S1112",
    "S1113",
    "S1134",
    "S1137",
    "S1138",
+   "S2782",
+   "S2783",
    "S3241",
    "S3242",
    "S3244",
@@ -1325,6 +1386,8 @@
   "html": "planning-documents.html",
   "checked": "Dec 16, 2026",
   "also": [
+   "S0762",
+   "S0763",
    "S0915",
    "S0916",
    "S0917",
