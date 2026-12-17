@@ -33,6 +33,10 @@ def bar(crumb):
             f'<p class="crumbline">{crumb}</p>')
 
 
+HUBLOOK = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">'
+           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217a">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
+
+
 def convert(t, slug, held):
     t = re.sub(r'<div class="draft">.*?</div></div>', '', t, count=1, flags=re.S)
     t = t.replace(' · <a href="index.html">All draft pages</a>', '').replace(' (see the STIC organization page draft)', '')
@@ -51,6 +55,8 @@ def convert(t, slug, held):
     for h in held:  # unlink held pages: drop list items, keep plain text elsewhere
         t = re.sub(rf'<li><a href="{h}\.html">.*?</a></li>', '', t)
         t = re.sub(rf'<a href="{h}\.html(#[^"]*)?">(.*?)</a>', r'\2', t)
+    if 'guide-hub.css' not in t:
+        t = t.replace('</body>', HUBLOOK + '\n</body>', 1)
     return t
 
 
@@ -106,7 +112,7 @@ def main(county):
             '</head><body>' + bar('Situations › All guides') +
             '<main><h1>Situation guides</h1><p>Plain-language guides for real-life situations in Broome County: '
             'what to do first, step by step, who may qualify, what to bring, and where to go. '
-            'Every guide lists its sources at the bottom.</p><div class="cols">' + ''.join(body) + '</div></main></body></html>')
+            'Every guide lists its sources at the bottom.</p><div class="cols">' + ''.join(body) + '</div></main>' + HUBLOOK + '</body></html>')
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
     json.dump(ids, open(f'sites/{county}/data/situation-guides-{county}.json', 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))

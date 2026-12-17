@@ -1,0 +1,36 @@
+/* Hub look for the Wikipedia-style guide pages (Dan, Dec 17): royal blue, gold, glass cards, Schibsted Grotesk.
+   Loaded after each page's own styles, so it only re-colors; the page layout stays the same. */
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;
+ --bg:#012a9e;--ink:#f4f7ff;--soft:#c9d6ff;--rule:rgba(255,255,255,.18);--band:rgba(255,255,255,.08);
+ --hub:#f2c96b;--warn:#ffd6c7;--warnbg:rgba(163,18,58,.35)}
+html{background:#0a2a8f}
+body{background:radial-gradient(1200px 600px at 15% -10%,rgba(80,140,255,.45),transparent 60%),linear-gradient(180deg,#0a35b8 0%,#01279a 40%,#011c74 100%) fixed;color:var(--ink);
+ font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Schibsted Grotesk",Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.01em;color:#fff}
+h1{text-shadow:0 2px 18px rgba(0,10,60,.45)}
+a{color:#f2c96b}
+.hubbar{background:rgba(0,12,70,.55)!important;backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.15);font-family:"Schibsted Grotesk",Inter,sans-serif!important}
+.hubbar a{color:#f2c96b!important}.hubbar .home{color:#fff!important;font-weight:800}
+.crumbline{color:var(--soft)!important}
+main{color:var(--ink)}
+.sub{color:var(--soft)}
+aside.box{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:18px;overflow:hidden;backdrop-filter:blur(8px);box-shadow:0 14px 40px rgba(0,8,50,.35)}
+aside.box h3{background:linear-gradient(135deg,#f2c96b,#d9a43c)!important;color:#1a1402!important}
+aside.box dt{background:rgba(255,255,255,.07)!important;color:#fff}
+aside.box dd{border-color:rgba(255,255,255,.14)!important}
+.first{border:0!important;border-radius:18px!important;background:linear-gradient(135deg,rgba(242,201,107,.22),rgba(242,201,107,.08));box-shadow:inset 0 0 0 2px rgba(242,201,107,.7)}
+.which div,.card{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:16px;backdrop-filter:blur(6px)}
+.card h3 a{color:#fff;text-decoration:none}.card h3 a:hover{color:#f2c96b;text-decoration:underline}
+.card .ph{color:#f2c96b;font-weight:700}
+.card .src,.src{color:var(--soft)}
+nav.toc a{color:var(--soft)!important;border-color:rgba(255,255,255,.2)!important}
+nav.toc a:hover{color:#f2c96b!important;border-color:#f2c96b!important}
+nav.toc p{color:#fff}
+.group{color:#f2c96b;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+ol.src li,ol.src{color:var(--soft)}
+sup a{color:#f2c96b}
+.callahead,.call-ahead{background:rgba(163,18,58,.3)!important;border:1px solid rgba(255,180,180,.4)!important;border-radius:16px}
+::selection{background:#f2c96b;color:#1a1402}
+ol.steps li::before{color:#1a1402!important;font-weight:800}
+ol.steps li{border-color:rgba(242,201,107,.45)!important}
+dl.words dt{color:#fff}
