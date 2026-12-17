@@ -359480,7 +359480,8 @@
 "placed_by": "",
 "website_parent": "https://sunybroome.edu/dos/supplemental-support-services/",
 "checked_url": "https://sunybroome.edu/dos/suny-broome-hornet-hope-center/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-256 (SUNY Broome Hornet Hope Center; folded into one record)"
 },
 {
 "id": "P-18433",
@@ -921677,7 +921678,7 @@
 "county": "Broome",
 "town": null,
 "address": "",
-"phone": "607-778-1100",
+"phone": "",
 "source": "https://sunybroome.edu",
 "description": "Support for unhoused and housing-insecure students: a designated homeless liaison who helps students connect to housing and community resources, plus on-campus showers in the Student Center locker rooms and the Natural Science Building (NS-230). The page also lists the DSS Emergency Housing Hotline, 607-778-1100.",
 "hours": "",
@@ -921686,7 +921687,7 @@
 "sub": "Shelters tonight",
 "delivery": null,
 "title": "SUNY Broome — Homeless Liaison / Unhoused & Housing Insecurity support",
-"what": "Support for unhoused and housing-insecure students: a designated homeless liaison who helps students connect to housing and community resources, plus on-campus showers in the Student Center locker rooms and the Natural Science Building (NS-230). The page also lists the DSS Emergency Housing Hotline, 607-778-1100.",
+"what": "SUNY Broome's Homelessness Liaison meets with students who are unhoused or housing insecure and helps them meet basic needs. Contact by email (brewerlm@sunybroome.edu). Campus showers are available in the Student Center and Natural Science Building. For a housing emergency, call DSS at 607-778-1100.",
 "who": "SUNY Broome students experiencing homelessness or housing insecurity.",
 "website": "https://sunybroome.edu/dos/unhoused-housing-insecurity/",
 "email": "brewerlm@sunybroome.edu",
@@ -921700,11 +921701,14 @@
 "shelves": [
 "emergency-shelter--shelters-tonight"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "website_parent": "https://sunybroome.edu",
 "overview": "SUNY Broome has a page about unhoused students and housing insecurity.",
-"checked_url": "https://sunybroome.edu/dos/unhoused-housing-insecurity/"
+"checked_url": "https://sunybroome.edu/dos/supplemental-support-services/",
+"phone_was": "607-778-1100",
+"what_was": "Support for unhoused and housing-insecure students: a designated homeless liaison who helps students connect to housing and community resources, plus on-campus showers in the Student Center locker rooms and the Natural Science Building (NS-230). The page also lists the DSS Emergency Housing Hotline, 607-778-1100.",
+"fill_note": "Dec 17 (Sarge): phone field held the DSS number; moved into description."
 },
 {
 "id": "P-9170",
@@ -1010110,5 +1010114,27 @@
 "date_checked": "2026-12-16",
 "fill_note": "Added Dec 17 (Sarge): missed in Hub; Broome County housing page refers residents to CNY Fair Housing. Phone not yet verified.",
 "website": "https://cnyfairhousing.org"
+},
+{
+"category": null,
+"lane": null,
+"sub": null,
+"shelves": [
+"emergency-shelter--shelters-tonight"
+],
+"county": null,
+"id": "P-28812",
+"name": "Binghamton University Homeless Liaison (EOP Director)",
+"title": null,
+"phone": "607-777-2361",
+"address": "4400 Vestal Parkway East, Binghamton, NY 13902",
+"town": null,
+"what": "Point of contact for Binghamton University students who are homeless or housing insecure; can connect students to the Student Emergency Fund, food pantry and other supports.",
+"source": null,
+"checked_url": "https://system.suny.edu/university-life/homeless-liaisons/",
+"date_checked": "2026-12-16",
+"fill_note": "Added Dec 17 (Sarge): missed in Hub.",
+"email": "klegette@binghamton.edu",
+"website": "https://www.binghamton.edu/dean-of-students/support/"
 }
 ]
