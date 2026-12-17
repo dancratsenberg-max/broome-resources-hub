@@ -24,6 +24,13 @@ FIELDS_EXTRA = ['internal_note', 'shelves', 'date_checked', 'placed_by', 'overvi
 
 GENERIC_WHAT = re.compile(r'^(Park( and picnic area)?|Listing from|Listed under|Business listed|Retail|Restaurant|Food service establishment|Health clinic|Apartment complex|Mobile home park)\b|^[^.]{0,70}\.?$', re.I)
 
+
+def _slot_ok(y):
+    try:
+        h1, m1 = map(int, y['start'].split(':')); h2, m2 = map(int, y['end'].split(':'))
+        return 0 <= h1 <= 23 and 0 <= h2 <= 24 and m1 <= 59 and m2 <= 59 and y['end'] > y['start'] and 0 <= int(y['day']) <= 6
+    except Exception: return False
+
 def public(r):
     """What the public sees: no dead website links, no street for home day-cares."""
     x = dict(r)
@@ -382,12 +389,18 @@ def build(c):
             if r is not None and 'schedule' in r and x.get('schedule') != r['schedule']:
                 x['schedule'] = r['schedule']; ch += 1
             if r is not None and r.get('hours') and x.get('hours') not in (None, r['hours']): x['hours'] = r['hours']
+            if isinstance(x.get('schedule'), list):  # Dec 16 Sarge: never publish impossible times (50:00, end before start)
+                _k = [y for y in x['schedule'] if _slot_ok(y)]
+                if len(_k) != len(x['schedule']): x['schedule'] = _k; ch += 1
             F2.append(x)
         if ch: json.dump(F2, open(fp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         out['schedule_feed_changes'] = ch
     out['shelf_cards'] = place_cards(c, M)
     out['gone_cards'] = strip_gone_cards(c, M)
     out['full_page_links'] = full_page_links(c)
+    try:  # Dec 16 Sarge: tap-to-call stays on after every rebuild (idea C-6)
+        sys.path.insert(0, 'tools/sweeps'); import tap_phones_dec16 as _tp; _tp.main(c, False)
+    except Exception as _e: out['tap_phones_error'] = str(_e)
     out['place'] = place_data(c, M)
     out['static_cards'] = patch_static(c, M)
     out['search_added'] = search_add(c, M)

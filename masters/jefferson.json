@@ -93612,18 +93612,8 @@
 "schedule": [
 {
 "day": 5,
-"start": "05:00",
-"end": "95:00"
-},
-{
-"day": 5,
 "start": "12:30",
 "end": "17:30"
-},
-{
-"day": 5,
-"start": "15:00",
-"end": "78:00"
 }
 ],
 "lane": "Rehabilitation & Daily Care",
@@ -93651,7 +93641,25 @@
 "Acupuncture"
 ],
 "checked_url": "https://adamfrenchlac.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"schedule_was": [
+{
+"day": 5,
+"start": "05:00",
+"end": "95:00"
+},
+{
+"day": 5,
+"start": "12:30",
+"end": "17:30"
+},
+{
+"day": 5,
+"start": "15:00",
+"end": "78:00"
+}
+],
+"refresh_card": true
 },
 {
 "id": "JE-2037",
@@ -129604,6 +129612,53 @@
 "schedule": [
 {
 "day": 1,
+"start": "08:00",
+"end": "15:30"
+},
+{
+"day": 2,
+"start": "08:00",
+"end": "15:30"
+},
+{
+"day": 3,
+"start": "08:00",
+"end": "15:30"
+},
+{
+"day": 4,
+"start": "08:00",
+"end": "15:30"
+},
+{
+"day": 5,
+"start": "08:00",
+"end": "15:30"
+}
+],
+"lane": "Veterans",
+"sub": "",
+"delivery": null,
+"title": "Northern New York Veterans Outreach Center",
+"what": "The listed site belongs to the Utica Center for Development, Inc. (a 501(c)(3) not-for-profit), which operates the Watertown veterans office: 'Watertown Office, 165 Mechanic St, Watertown NY 13601, 315-681-6294' (other offices: Utica, 726 Washington St, (315) 765-0975; Rome; Oneonta). Mission: 'The Utica Center for Development was organized to render quality professional development and assistance to the community in a vast array of fields. To utilize assets given, to improve the quality of life for the residents within our service area. To fulfill any unmet needs within the following populations: Low-income families and individuals, the homeless, the elderly, the disabled, Veterans, people suffering from addictions, people living with HIV/AIDS, the terminal ill, and disadvantaged children.' Its veteran services: 'Peer to Peer Mentoring — Provides veterans with confidential one-on-one and small-group peer counseling for mental health and community support. Supportive Services for Veterans & Families (SSVF) — Helps veterans and families experiencing homelessness or at risk of homelessness secure stable housing. Veteran Benefits Assistance — Guidance and support for veterans navigating the complexities of Department of Veterans Affairs (DVA) benefits. Veteran Resources — A vetted directory of trusted programs and organizations providing additional support for veterans.' 'We Meet You Where You're At — Our services are designed to listen first and guide based on your unique needs, ensuring you receive the right support at the right time.'",
+"who": "Veterans and their families, and 'low-income families and individuals, the homeless, the elderly, the disabled, people suffering from addictions, people living with HIV/AIDS, the terminal ill, and disadvantaged children'",
+"website": "http://www.ucdevelopment.org/",
+"email": "",
+"apply": "",
+"cost": "",
+"cross": "",
+"cal": "",
+"connectorType": "",
+"fillsGapFor": "",
+"fallbackFor": "",
+"shelves": [
+"veterans--veterans"
+],
+"date_checked": "",
+"placed_by": "",
+"schedule_was": [
+{
+"day": 1,
 "start": "01:00",
 "end": "46:00"
 },
@@ -129653,26 +129708,7 @@
 "end": "15:30"
 }
 ],
-"lane": "Veterans",
-"sub": "",
-"delivery": null,
-"title": "Northern New York Veterans Outreach Center",
-"what": "The listed site belongs to the Utica Center for Development, Inc. (a 501(c)(3) not-for-profit), which operates the Watertown veterans office: 'Watertown Office, 165 Mechanic St, Watertown NY 13601, 315-681-6294' (other offices: Utica, 726 Washington St, (315) 765-0975; Rome; Oneonta). Mission: 'The Utica Center for Development was organized to render quality professional development and assistance to the community in a vast array of fields. To utilize assets given, to improve the quality of life for the residents within our service area. To fulfill any unmet needs within the following populations: Low-income families and individuals, the homeless, the elderly, the disabled, Veterans, people suffering from addictions, people living with HIV/AIDS, the terminal ill, and disadvantaged children.' Its veteran services: 'Peer to Peer Mentoring — Provides veterans with confidential one-on-one and small-group peer counseling for mental health and community support. Supportive Services for Veterans & Families (SSVF) — Helps veterans and families experiencing homelessness or at risk of homelessness secure stable housing. Veteran Benefits Assistance — Guidance and support for veterans navigating the complexities of Department of Veterans Affairs (DVA) benefits. Veteran Resources — A vetted directory of trusted programs and organizations providing additional support for veterans.' 'We Meet You Where You're At — Our services are designed to listen first and guide based on your unique needs, ensuring you receive the right support at the right time.'",
-"who": "Veterans and their families, and 'low-income families and individuals, the homeless, the elderly, the disabled, people suffering from addictions, people living with HIV/AIDS, the terminal ill, and disadvantaged children'",
-"website": "http://www.ucdevelopment.org/",
-"email": "",
-"apply": "",
-"cost": "",
-"cross": "",
-"cal": "",
-"connectorType": "",
-"fillsGapFor": "",
-"fallbackFor": "",
-"shelves": [
-"veterans--veterans"
-],
-"date_checked": "",
-"placed_by": ""
+"refresh_card": true
 },
 {
 "id": "JE-2900",
@@ -191240,6 +191276,56 @@
 "end": "17:00"
 },
 {
+"day": 2,
+"start": "08:00",
+"end": "17:00"
+},
+{
+"day": 3,
+"start": "08:00",
+"end": "17:00"
+},
+{
+"day": 4,
+"start": "08:00",
+"end": "17:00"
+},
+{
+"day": 5,
+"start": "08:00",
+"end": "17:00"
+}
+],
+"lane": "Transportation & Getting Around",
+"sub": "Public buses & bus stops",
+"delivery": null,
+"title": "JCPT Connect (Jefferson County Public Transit)",
+"what": "On-demand public transportation: JCPT Connect is a free first-mile/last-mile connector service that picks Jefferson County residents up at home and takes them to and from the nearest Jefferson County Public Transit bus stop; all rides fully accessible; call at least two business days in advance, Monday-Friday 8 AM-5 PM; operated by Jefferson County Public Transit (The Arc Jefferson-St. Lawrence) in partnership with the Volunteer Transportation Center; general JCPT information 315-779-4287.",
+"who": "",
+"website": "https://jeffcopublictransit.com/jcpt-connect",
+"email": "info@jeffcopublictransit.com",
+"apply": "",
+"cost": "",
+"cross": "",
+"cal": "",
+"connectorType": "",
+"fillsGapFor": "",
+"fallbackFor": "",
+"shelves": [
+"transportation-and-getting-around--public-buses-and-bus-stops"
+],
+"date_checked": "2026-12-14",
+"placed_by": "",
+"overview": "JCPT Connect is a contact page for Jefferson County Public Transit.",
+"checked_url": "https://jeffcopublictransit.com/jcpt-connect",
+"fill_note": "detail read from the org's own site",
+"schedule_was": [
+{
+"day": 1,
+"start": "08:00",
+"end": "17:00"
+},
+{
 "day": 1,
 "start": "09:00",
 "end": "42:00"
@@ -191310,29 +191396,7 @@
 "end": "77:00"
 }
 ],
-"lane": "Transportation & Getting Around",
-"sub": "Public buses & bus stops",
-"delivery": null,
-"title": "JCPT Connect (Jefferson County Public Transit)",
-"what": "On-demand public transportation: JCPT Connect is a free first-mile/last-mile connector service that picks Jefferson County residents up at home and takes them to and from the nearest Jefferson County Public Transit bus stop; all rides fully accessible; call at least two business days in advance, Monday-Friday 8 AM-5 PM; operated by Jefferson County Public Transit (The Arc Jefferson-St. Lawrence) in partnership with the Volunteer Transportation Center; general JCPT information 315-779-4287.",
-"who": "",
-"website": "https://jeffcopublictransit.com/jcpt-connect",
-"email": "info@jeffcopublictransit.com",
-"apply": "",
-"cost": "",
-"cross": "",
-"cal": "",
-"connectorType": "",
-"fillsGapFor": "",
-"fallbackFor": "",
-"shelves": [
-"transportation-and-getting-around--public-buses-and-bus-stops"
-],
-"date_checked": "2026-12-14",
-"placed_by": "",
-"overview": "JCPT Connect is a contact page for Jefferson County Public Transit.",
-"checked_url": "https://jeffcopublictransit.com/jcpt-connect",
-"fill_note": "detail read from the org's own site"
+"refresh_card": true
 },
 {
 "id": "JE-4595",
@@ -193912,6 +193976,56 @@
 "schedule": [
 {
 "day": 1,
+"start": "09:00",
+"end": "17:00"
+},
+{
+"day": 2,
+"start": "09:00",
+"end": "17:00"
+},
+{
+"day": 3,
+"start": "09:00",
+"end": "17:00"
+},
+{
+"day": 4,
+"start": "09:00",
+"end": "17:00"
+},
+{
+"day": 5,
+"start": "09:00",
+"end": "17:00"
+}
+],
+"lane": "Veterans",
+"sub": "",
+"delivery": null,
+"title": "Fort Drum Inspector General",
+"what": "Problem resolution / advocacy: The Fort Drum Inspector General is an impartial, confidential resource for Soldiers, family members, civilians and retirees when the chain of command cannot solve an issue - assisting with fraud, waste and abuse, mismanagement and misconduct, injustice and impropriety, and violations of law or policy. Hours: Mon-Fri 9:00 AM-5:00 PM; walk-ins welcome. (The 2MBCT guide contact list also prints 315-772-5492 for the Inspector General.)",
+"who": "Soldiers, civilians, and family members",
+"website": "https://home.army.mil/drum/index.php/contact/inspector-general",
+"email": "",
+"apply": "",
+"cost": "",
+"cross": "",
+"cal": "",
+"connectorType": "",
+"fillsGapFor": "",
+"fallbackFor": "",
+"shelves": [
+"veterans--veterans"
+],
+"date_checked": "2026-12-14",
+"placed_by": "",
+"overview": "This is the Inspector General page for Fort Drum. The provided site text does not describe its services.",
+"checked_url": "https://home.army.mil/drum/index.php/contact/inspector-general",
+"fill_note": "detail read from the org's own site",
+"schedule_was": [
+{
+"day": 1,
 "start": "02:00",
 "end": "54:00"
 },
@@ -193986,29 +194100,7 @@
 "end": "77:00"
 }
 ],
-"lane": "Veterans",
-"sub": "",
-"delivery": null,
-"title": "Fort Drum Inspector General",
-"what": "Problem resolution / advocacy: The Fort Drum Inspector General is an impartial, confidential resource for Soldiers, family members, civilians and retirees when the chain of command cannot solve an issue - assisting with fraud, waste and abuse, mismanagement and misconduct, injustice and impropriety, and violations of law or policy. Hours: Mon-Fri 9:00 AM-5:00 PM; walk-ins welcome. (The 2MBCT guide contact list also prints 315-772-5492 for the Inspector General.)",
-"who": "Soldiers, civilians, and family members",
-"website": "https://home.army.mil/drum/index.php/contact/inspector-general",
-"email": "",
-"apply": "",
-"cost": "",
-"cross": "",
-"cal": "",
-"connectorType": "",
-"fillsGapFor": "",
-"fallbackFor": "",
-"shelves": [
-"veterans--veterans"
-],
-"date_checked": "2026-12-14",
-"placed_by": "",
-"overview": "This is the Inspector General page for Fort Drum. The provided site text does not describe its services.",
-"checked_url": "https://home.army.mil/drum/index.php/contact/inspector-general",
-"fill_note": "detail read from the org's own site"
+"refresh_card": true
 },
 {
 "id": "JE-4668",

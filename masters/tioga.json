@@ -68971,16 +68971,6 @@
 "schedule": [
 {
 "day": 3,
-"start": "07:00",
-"end": "73:00"
-},
-{
-"day": 3,
-"start": "09:00",
-"end": "76:00"
-},
-{
-"day": 3,
 "start": "13:00",
 "end": "16:00"
 }
@@ -69011,7 +69001,25 @@
 "HSE/GED preparation"
 ],
 "checked_url": "https://www.gstboces.org/page/adult-education",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"schedule_was": [
+{
+"day": 3,
+"start": "07:00",
+"end": "73:00"
+},
+{
+"day": 3,
+"start": "09:00",
+"end": "76:00"
+},
+{
+"day": 3,
+"start": "13:00",
+"end": "16:00"
+}
+],
+"refresh_card": true
 },
 {
 "id": "TI-1871",
@@ -69027,18 +69035,8 @@
 "schedule": [
 {
 "day": 3,
-"start": "07:00",
-"end": "73:00"
-},
-{
-"day": 3,
 "start": "09:00",
 "end": "12:00"
-},
-{
-"day": 3,
-"start": "09:00",
-"end": "76:00"
 }
 ],
 "lane": "Education & Learning",
@@ -69070,7 +69068,24 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"schedule_was": [
+{
+"day": 3,
+"start": "07:00",
+"end": "73:00"
+},
+{
+"day": 3,
+"start": "09:00",
+"end": "12:00"
+},
+{
+"day": 3,
+"start": "09:00",
+"end": "76:00"
+}
+]
 },
 {
 "id": "TI-1872",
@@ -69084,16 +69099,6 @@
 "description": "High school equivalency classes: free adult HSE/GED preparation classes run by GST (Greater Southern Tier) BOCES at the Spencer-Van Etten High School Library in Spencer, Tuesdays 4:00-7:00 pm during the school year per the Tioga County Career Center. Call GST BOCES Adult Education at 607-739-7684 to register.",
 "hours": "",
 "schedule": [
-{
-"day": 2,
-"start": "07:00",
-"end": "73:00"
-},
-{
-"day": 2,
-"start": "09:00",
-"end": "76:00"
-},
 {
 "day": 2,
 "start": "16:00",
@@ -69127,7 +69132,25 @@
 "HSE/GED preparation"
 ],
 "checked_url": "https://www.gstboces.org/page/adult-education",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"schedule_was": [
+{
+"day": 2,
+"start": "07:00",
+"end": "73:00"
+},
+{
+"day": 2,
+"start": "09:00",
+"end": "76:00"
+},
+{
+"day": 2,
+"start": "16:00",
+"end": "19:00"
+}
+],
+"refresh_card": true
 },
 {
 "id": "TI-1873",
@@ -77114,23 +77137,7 @@
 "source": "https://rehab.org/",
 "description": "Peer support: warm line offering peer self-help, referrals and nonjudgmental listeners (not a crisis hotline); hours 4:00pm-9:00pm Saturday and Sunday. Toll-free 1-844-976-5463.",
 "hours": "",
-"schedule": [
-{
-"day": 0,
-"start": "01:00",
-"end": "84:00"
-},
-{
-"day": 0,
-"start": "04:00",
-"end": "97:00"
-},
-{
-"day": 0,
-"start": "06:00",
-"end": "54:00"
-}
-],
+"schedule": [],
 "lane": "Mental Health",
 "sub": "Peer support",
 "delivery": null,
@@ -77154,7 +77161,25 @@
 "website_parent": "https://rehab.org/",
 "overview": "Rehabilitation Support Services has a page specifically titled Warm Line.",
 "checked_url": "https://rehab.org/service/warm-line/",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"schedule_was": [
+{
+"day": 0,
+"start": "01:00",
+"end": "84:00"
+},
+{
+"day": 0,
+"start": "04:00",
+"end": "97:00"
+},
+{
+"day": 0,
+"start": "06:00",
+"end": "54:00"
+}
+],
+"refresh_card": true
 },
 {
 "id": "TI-2097",
@@ -78777,6 +78802,78 @@
 "schedule": [
 {
 "day": 1,
+"start": "08:00",
+"end": "20:00"
+},
+{
+"day": 1,
+"start": "08:30",
+"end": "16:30"
+},
+{
+"day": 2,
+"start": "08:00",
+"end": "20:00"
+},
+{
+"day": 2,
+"start": "08:30",
+"end": "16:30"
+},
+{
+"day": 3,
+"start": "08:00",
+"end": "20:00"
+},
+{
+"day": 3,
+"start": "08:30",
+"end": "16:30"
+},
+{
+"day": 4,
+"start": "08:00",
+"end": "20:00"
+},
+{
+"day": 4,
+"start": "08:30",
+"end": "16:30"
+},
+{
+"day": 5,
+"start": "08:00",
+"end": "20:00"
+},
+{
+"day": 5,
+"start": "08:30",
+"end": "16:30"
+}
+],
+"lane": "Legal Help & Rights",
+"sub": "Family law",
+"delivery": null,
+"title": "Tioga County DSS Child Support Enforcement Unit",
+"what": "Tioga County Department of Social Services Child Support Enforcement Unit (CSEU), mandated under Title IV-D of the Social Security Act to ensure legally responsible persons contribute toward the support of their children. Responsibilities as published on the county's Social Services page: locating absent parents and putative fathers; establishing paternity for children born out of wedlock; establishing a fair and equitable order of support; collecting, accounting for, and disbursing child support payments; enforcing support orders when the legally liable parent becomes delinquent; establishing and enforcing medical support obligations; and periodically reviewing and adjusting child support orders. The CSEU office is located at 20 Court Street in Owego and is open Monday-Friday 8:30 AM to 4:30 PM, excluding holidays. Client help line 1-888-208-4485 (the county page publishes no separate unit phone or email).",
+"who": "",
+"website": "https://www.tiogacountyny.com/departments/social-services/",
+"email": "",
+"apply": "",
+"cost": "",
+"cross": "",
+"cal": "",
+"connectorType": "",
+"fillsGapFor": "",
+"fallbackFor": "",
+"shelves": [
+"legal-help-and-rights--family-law"
+],
+"date_checked": "",
+"placed_by": "",
+"schedule_was": [
+{
+"day": 1,
 "start": "01:00",
 "end": "88:00"
 },
@@ -78876,26 +78973,7 @@
 "end": "16:30"
 }
 ],
-"lane": "Legal Help & Rights",
-"sub": "Family law",
-"delivery": null,
-"title": "Tioga County DSS Child Support Enforcement Unit",
-"what": "Tioga County Department of Social Services Child Support Enforcement Unit (CSEU), mandated under Title IV-D of the Social Security Act to ensure legally responsible persons contribute toward the support of their children. Responsibilities as published on the county's Social Services page: locating absent parents and putative fathers; establishing paternity for children born out of wedlock; establishing a fair and equitable order of support; collecting, accounting for, and disbursing child support payments; enforcing support orders when the legally liable parent becomes delinquent; establishing and enforcing medical support obligations; and periodically reviewing and adjusting child support orders. The CSEU office is located at 20 Court Street in Owego and is open Monday-Friday 8:30 AM to 4:30 PM, excluding holidays. Client help line 1-888-208-4485 (the county page publishes no separate unit phone or email).",
-"who": "",
-"website": "https://www.tiogacountyny.com/departments/social-services/",
-"email": "",
-"apply": "",
-"cost": "",
-"cross": "",
-"cal": "",
-"connectorType": "",
-"fillsGapFor": "",
-"fallbackFor": "",
-"shelves": [
-"legal-help-and-rights--family-law"
-],
-"date_checked": "",
-"placed_by": ""
+"refresh_card": true
 },
 {
 "id": "TI-2141",

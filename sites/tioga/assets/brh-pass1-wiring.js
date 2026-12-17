@@ -234,14 +234,18 @@ var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real n
         const openToday = feed.filter(
           (e) => folderIds.has(e.id) && Array.isArray(e.schedule) && e.schedule.some((s) => s.day === today)
         );
-        if (openToday.length) {
-          const pick =
-            openToday.find((e) => e.schedule.some((s) => s.day === today && s.start <= nowHHMM && nowHHMM <= s.end)) ||
-            openToday[0];
+        // Dec 16 Sarge: say "open now" only when it is; skip places already closed for the day; give the count; food folders link to Food & Basics Today.
+        const allDay = (s) => s.start <= "00:01" && s.end >= "23:58"; // placeholder all-day spans are not real hours
+        const isNow = (e) => e.schedule.some((s) => s.day === today && !allDay(s) && s.start <= nowHHMM && nowHHMM <= s.end);
+        const isLater = (e) => e.schedule.some((s) => s.day === today && s.start > nowHHMM);
+        const stillToday = openToday.filter((e) => isNow(e) || isLater(e));
+        if (stillToday.length) {
+          const pick = stillToday.find(isNow) || stillToday.slice().sort((a, b) => (Math.min(...a.schedule.filter((s) => s.day === today && s.start > nowHHMM).map((s) => +s.start.replace(":", "")))) - (Math.min(...b.schedule.filter((s) => s.day === today && s.start > nowHHMM).map((s) => +s.start.replace(":", "")))))[0];
+          const nowCount = stillToday.filter(isNow).length;
           const pin = document.createElement("div");
           pin.className = "brh-urgent-listing-pin";
           const strong = document.createElement("strong");
-          strong.textContent = "Open today: ";
+          strong.textContent = isNow(pick) ? "Open now: " : "Opens later today: ";
           pin.appendChild(strong);
           pin.appendChild(document.createTextNode(pick.name || ""));
           if (pick.town) pin.appendChild(document.createTextNode(` · ${pick.town}`));
@@ -251,6 +255,17 @@ var brhTel=window.brhTel=window.brhTel||function(s){/*r88: dial the first real n
             a.href = `tel:${brhTel(pick.phone)}`;
             a.textContent = pick.phone;
             pin.appendChild(a);
+          }
+          const more = document.createElement("span");
+          more.className = "brh-pin-more";
+          more.textContent = ` (${nowCount} open now, ${stillToday.length} still open today in this folder, by posted hours. Call ahead.)`;
+          pin.appendChild(more);
+          if (/^\/(sub|cat)\/(food-assistance|community-meals|everyday-essentials)/.test(location.pathname)) {
+            pin.appendChild(document.createTextNode(" "));
+            const t = document.createElement("a");
+            t.href = "/today/";
+            t.textContent = "All food & basics open today →";
+            pin.appendChild(t);
           }
           if (barEl) barEl.after(pin);
           else main.prepend(pin);
