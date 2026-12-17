@@ -208,6 +208,6 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 document.getElementById('where-list').innerHTML=groups.map(([g,items])=>`<p class="group">${esc(g)}</p><div class="cards">${items.map(([id,n,d,ph,src])=>`<div class="card"><h3><a href="${base}${id}">${esc(n)}</a></h3><p>${esc(d)}</p>${ph?`<p class="ph">${esc(ph)}</p>`:''}<p class="src">${esc(src)} · ${id}</p></div>`).join('')}</div>`).join('');
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/guide-hub.css?v=20261217ac">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/guide-hub.css?v=20261217ad">
 <script defer src="/assets/fms-places.js?v=20261217ad"></script><script defer src="/assets/guide-places.js?v=20261217ab"></script><script defer src="/assets/guide-fallbacks.js?v=20261217a"></script></body>
 </html>

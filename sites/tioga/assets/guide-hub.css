@@ -78,3 +78,9 @@ body{background-color:#01279a!important;
 .gf-item summary{cursor:pointer;font-weight:700}.gf-item p{margin:8px 0 2px;line-height:1.45}
 .gf-dont{margin:0;padding-left:20px;columns:2;column-gap:28px}.gf-dont li{margin:0 0 6px;break-inside:avoid}.gf-dont a{color:#f2c96b}
 @media (max-width:640px){.gf-dont{columns:1}}
+
+/* Dec 17 Otis (Dan): readability of the at-a-glance box (guide pages) and the infobox (org pages).
+   Solid surface so nothing shows through it; one column at 900px and narrower, same as the infobox; long labels wrap inside their cell. */
+aside.box,aside.ibox{background:rgba(6,30,125,.94)!important;backdrop-filter:none!important}
+@media(max-width:900px){aside.box{float:none!important;width:auto!important;margin:0 0 20px!important}}
+aside.ibox th{overflow-wrap:anywhere;width:43%}

@@ -37,7 +37,7 @@ ol.src li{margin-bottom:6px}.src .k{color:var(--soft);font-size:.9em}
 .chips a{display:inline-block;margin:4px 6px 4px 0;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;text-decoration:none}
 .checked{color:var(--soft);font-size:.92rem;margin-top:2em}
 </style>'''
-HUBCSS = ('<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217o"><style>.ibox{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:18px;backdrop-filter:blur(8px);box-shadow:0 14px 40px rgba(0,8,50,.35)}.ibox th{color:var(--soft)}.ibox table{width:100%;table-layout:fixed}.ibox th{width:34%}.ibox td{overflow-wrap:anywhere}@media(max-width:900px){.ibox{position:static!important}}.toc,.loc,.prog{border-color:var(--rule)}.call{background:var(--warnbg);color:var(--ink)}.chips a{color:var(--hub)}</style>')
+HUBCSS = ('<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217ad"><style>.ibox{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:18px;backdrop-filter:blur(8px);box-shadow:0 14px 40px rgba(0,8,50,.35)}.ibox th{color:var(--soft)}.ibox table{width:100%;table-layout:fixed}.ibox th{width:34%}.ibox td{overflow-wrap:anywhere}@media(max-width:900px){.ibox{position:static!important}}.toc,.loc,.prog{border-color:var(--rule)}.call{background:var(--warnbg);color:var(--ink)}.chips a{color:var(--hub)}</style>')
 HUBBAR = ('<nav class="hubbar" aria-label="Site"><a class="home" href="/index.html">' + CN + ' Resources Hub</a>'
           '<a href="/situations/index.html">Find My Situation</a><a href="/org/index.html">Organization pages</a>'
           '<a href="/search.html">Search</a></nav>')
