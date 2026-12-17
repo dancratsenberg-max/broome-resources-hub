@@ -132,7 +132,7 @@ def render(sp, slug=None):
             + STYLES + EXTRA + HUBCSS + '</head><body>' + HUBBAR +
             f'<p class="crumbline">Organizations › {e(sp.get("area", "Help and services"))} › {e(sp["name"])}</p>'
             f'<main class="org"><article><h1>{e(sp["name"])}</h1>'
-            + (f'<p class="aka">Also known as {e(sp["aka"])}</p>' if sp.get('aka') else '')
+            + (f'<p class="aka">Also known as {e("; ".join(sp["aka"]) if isinstance(sp["aka"], list) else sp["aka"])}</p>' if sp.get('aka') else '')
             + f'<p class="lead">{rich(sp["lead"])}</p>{tocb}{"".join(secs)}'
             f'<p class="checked">Last checked {e(sp["checked"])}. Something wrong? <a href="/situations/tell-us.html">Tell us</a>.</p></article>'
             f'<aside class="ibox"><h3>{e(sp["name"])}</h3><table>{ib}</table></aside></main></body></html>')
