@@ -267,7 +267,7 @@ html.a-plain .sr92-face *,html.a-night .sr92-face *,html.a-plain .sr92-route,htm
 html.a-plain .card.brhg-panel,html.a-night .card.brhg-panel,html.a-plain .rail.brhg-glass,html.a-night .rail.brhg-glass,html.a-plain .stats,html.a-night .stats,html.a-plain .crumb a,html.a-night .crumb a,html.a-plain .sh-es,html.a-night .sh-es,html.a-plain .opt,html.a-night .opt{background:inherit;color:inherit}
 @media(forced-colors:active){.sr92-strip,.sr92-calls a,.sr92-tel{forced-color-adjust:auto;border:2px solid CanvasText}}
 </style>
-<link rel="stylesheet" href="/assets/canvas-r61.css?v=20261217n" data-r61><style id="tt-dec16">.tt-scam{display:block;margin:0 0 12px;padding:12px 14px;border-radius:16px;border:1px solid rgba(232,196,106,.7);background:rgba(10,24,60,.72);color:#fff7e6;text-decoration:none}.tt-scam:hover{border-color:#f1d6a2}.tt-scam b{display:block;color:#e8c46a;font-size:1rem;margin-bottom:3px}.tt-scam span{font-size:.88rem;opacity:.92;line-height:1.35}@media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}}</style>
+<link rel="stylesheet" href="/assets/canvas-r61.css?v=20261217u" data-r61><style id="tt-dec16">.tt-scam{display:block;margin:0 0 12px;padding:12px 14px;border-radius:16px;border:1px solid rgba(232,196,106,.7);background:rgba(10,24,60,.72);color:#fff7e6;text-decoration:none}.tt-scam:hover{border-color:#f1d6a2}.tt-scam b{display:block;color:#e8c46a;font-size:1rem;margin-bottom:3px}.tt-scam span{font-size:.88rem;opacity:.92;line-height:1.35}@media (max-width:700px){#stuffBtn,#sh-tour-btn{display:none!important}}</style>
 <link rel="stylesheet" href="/assets/mic-in-box.css?v=20261216h">
 </head>
 <body class="brhg-backdrop" data-page="topic">
@@ -530,7 +530,7 @@ function results(){
  return r.map(x=>x.it)}
 function hl(s){const T=terms(st.q).flat().filter(t=>t.length>1);let o=esc(s);if(!T.length)return o;const re=new RegExp('('+T.map(t=>esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','gi');return o.replace(re,'<mark>$1</mark>')}
 
-function renderAll(){renderStats();renderShelves();renderChips();renderView();store.set('brh-tpl',{view:st.view})}
+function renderAll(){var _sh=st.shelf&&SHELVES.find(s=>s.no===st.shelf),_q=document.getElementById('q');if(_q){_q.dataset.ph0=_q.dataset.ph0||_q.placeholder;_q.placeholder=_sh?'Search '+_sh.label:_q.dataset.ph0}renderStats();renderShelves();renderChips();renderView();store.set('brh-tpl',{view:st.view})}
 function renderStats(){const r=results();$('#stats').innerHTML=`<div><b>${r.length}</b>${st.q||st.town||st.day||st.tod||st.local||st.phone||st.shelf?'match now':'listings'}</div><div><b>${SR92.topicCount(SHELVES)}</b>topics</div>${(()=>{const k=ALL.filter(i=>i.sch&&i.sch.length).length;return k?`<div><b>${k}</b>with known hours</div>`:''})()}`}
 
 function renderShelves(){
@@ -671,7 +671,7 @@ function bind(){
  $('#shelves').addEventListener('click',e=>{const sh=e.target.closest('.shelf');if(!sh)return;const no=sh.dataset.no;
   if(e.target.closest('.sbody .vl button')){const id=e.target.closest('button').dataset.id;st.shelf=no;st.openId=id;st.view='list';const r=results();const i=r.findIndex(x=>x.id===id);st.shown=Math.max(20,i+1);renderAll();const c=document.querySelector(`.card[data-id="${CSS.escape(id)}"]`);c&&c.scrollIntoView({block:'nearest'});return}
   if(e.target.classList.contains('show')){st.shelf=no;st.view='list';st.shown=20;renderAll();return}
-  if(e.target.closest('.shelf>button')){openShelves.has(no)?openShelves.delete(no):openShelves.add(no);sh.classList.toggle('open');sh.querySelector('button').setAttribute('aria-expanded',sh.classList.contains('open'));fillList(sh)}});
+  if(e.target.closest('.shelf>button')){/* Dec 17 Dan: a topic shows its listings in the middle; the top search bar searches it */st.shelf=st.shelf===no?'':no;st.view='list';st.shown=20;openShelves.clear();renderAll();var v=document.getElementById('view');if(v){var r=v.getBoundingClientRect();if(r.top<0||r.top>innerHeight*0.6)v.scrollIntoView({behavior:'smooth',block:'start'})}}});
  $('#shelves').addEventListener('input',e=>{const sh=e.target.closest('.shelf');inShelf[sh.dataset.no]=e.target.value;fillList(sh)});
  $('#view').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.id==='more'){st.shown+=20;renderView();return}

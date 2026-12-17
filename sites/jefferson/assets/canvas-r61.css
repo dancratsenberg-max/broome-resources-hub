@@ -129,3 +129,6 @@ body[data-page="home"] header.top>.pic::after{display:none}
 
 /* Dec 17 Sarge: listing names (bold) were navy on the dark listing rows on ~880 sub pages per Hub; they now match the row text */
 details.lrow>summary b,details.lrow>summary::after{color:inherit!important}
+
+/* Dec 17 Sarge (Dan): topic rail buttons now show the topic in the middle, so no accordion arrow */
+.shelf>button.topic>i{display:none!important}
