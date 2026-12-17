@@ -70,7 +70,7 @@ h1{font-size:clamp(30px,4vw,46px);line-height:1.05;margin:10px 0 6px;letter-spac
 #sit-backdrop{position:fixed;inset:0;z-index:900;background:rgba(0,10,50,.62);backdrop-filter:blur(2px)}
 #sit-backdrop[hidden]{display:none}
 body.sit-lock{overflow:hidden}
-.sit[open]{outline:2px solid var(--brhg-gold);outline-offset:2px}
+.sit[open]{outline:2px solid var(--brhg-gold);outline-offset:2px;position:relative;z-index:901;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transform:none!important;filter:none!important;contain:none!important} .sit[open] .body{background:rgba(1,32,127,.98)!important} /* Dec 17 Sarge: glass blur on the card trapped the pop-up inside it, under the dark backdrop */
 .sit[open] .body{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(680px,calc(100vw - 32px));max-height:min(86vh,920px);overflow:auto;z-index:901;padding:18px 22px 20px;border-radius:24px;background:var(--brhg-glass-deep);border:var(--brhg-border);box-shadow:0 24px 70px rgba(0,8,40,.65)}
 .sit-pop-head{position:sticky;top:-18px;display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:14px 0 10px;margin:-4px 0 6px;background:linear-gradient(180deg,rgba(1,32,127,.98) 78%,rgba(1,32,127,0));z-index:2}
 .sit-pop-head b{font-size:20px;line-height:1.2}
