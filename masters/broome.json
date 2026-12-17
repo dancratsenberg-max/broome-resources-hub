@@ -592590,6 +592590,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"government-and-public-services--county-offices",
 "government-and-public-services--town-and-village-offices"
 ],
 "date_checked": "Dec 15, 2026",
@@ -593008,6 +593009,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"government-and-public-services--county-offices",
 "government-and-public-services--town-and-village-offices"
 ],
 "date_checked": "",
@@ -603763,7 +603765,8 @@
 "overview": "The Town of Fenton website provides information about town departments and services, including the Town Clerk.",
 "checked_url": "https://www.townoffentonny.gov/",
 "fill_note": "detail read from the org's own site",
-"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified"
+"town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
+"pulled": "Duplicate of P-2465 (Town of Fenton Town Clerk; folded into one record)"
 },
 {
 "id": "P-24944",
@@ -610395,7 +610398,8 @@
 "Genealogical services",
 "Registrar of Vital Records and tax collection"
 ],
-"checked_url": "https://towncolesville.digitaltowpathny.gov:10004/content/Departments/View/1"
+"checked_url": "https://towncolesville.digitaltowpathny.gov:10004/content/Departments/View/1",
+"pulled": "Duplicate of P-2464 (Town of Colesville Town Clerk; folded into one record)"
 },
 {
 "id": "P-25125",
@@ -757783,7 +757787,7 @@
 "sub": "Independent living",
 "delivery": null,
 "title": "Handicapped Parking Permits and License Plates (Broome County)",
-"what": "Handicapped accessible parking permits are issued by the clerk's office of the municipality in which the disabled individual resides; vehicle license plates for handicapped accessible parking are issued by local Department of Motor Vehicles offices, only for vehicles registered in the name of the person with the disability. Contact: no local office listed — contact your local town or city clerk's office / local DMV.",
+"what": "Disability parking permits are free and are issued by the city, town or village clerk where you live, not by DMV. Fill out Part 1 of DMV form MV-664.1 and have a doctor, physician assistant or nurse practitioner complete the medical part, then take it to your clerk. The Broome County Clerk's parking permits page lists every town and city clerk's phone (City of Binghamton 607-772-7005). For disability license plates, bring proof of disability to a DMV office.",
 "who": "Disabled individuals.",
 "website": "https://gobroomecounty.com",
 "email": "",
@@ -757797,8 +757801,10 @@
 "shelves": [
 "disability-and-accessibility--independent-living"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-16",
+"placed_by": "",
+"what_was": "Handicapped accessible parking permits are issued by the clerk's office of the municipality in which the disabled individual resides; vehicle license plates for handicapped accessible parking are issued by local Department of Motor Vehicles offices, only for vehicles registered in the name of the person with the disability. Contact: no local office listed — contact your local town or city clerk's office / local DMV.",
+"checked_url": "https://broomecountyny.gov/clerk/parkingpermits"
 },
 {
 "id": "P-4941",
