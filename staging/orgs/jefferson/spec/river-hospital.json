@@ -6,7 +6,9 @@
   "JE-4107",
   "JE-9376",
   "JE-9377",
-  "JE-9744"
+  "JE-9744",
+  "JE-4104",
+  "JE-8205"
  ],
  "lead": "River Hospital in Alexandria Bay offers **emergency services, inpatient care, and outpatient testing**, plus a **Family Health Center** for primary care and **Convenient Care** for same-day visits.[s1]",
  "infobox": [
@@ -41,21 +43,24 @@
   },
   {
    "name": "Convenient Care",
-   "text": "Same-day appointments for problems that are not emergencies. Call 315-482-1125.[s1]",
+   "text": "Same-day appointments for problems that are not emergencies. Call 315-482-1125.[s1] A Fort Drum TRICARE list shows Monday to Friday 8 a.m. to 6 p.m. and Saturday 9 a.m. to 3 p.m.[s4]",
    "ids": [
     "JE-9376"
    ]
   },
   {
    "name": "Family Health Center",
-   "text": "Primary care for the whole family.[s1]",
-   "ids": []
+   "text": "Primary care for the whole family.[s1] The Hub lists it as River Community Clinic at 6 Fuller St. Business line 315-482-2094.[s2]",
+   "ids": [
+    "JE-4104"
+   ]
   },
   {
    "name": "Behavioral health",
-   "text": "A Community Wellness Program and post-traumatic stress services.[s1]",
+   "text": "A Community Wellness Program and post-traumatic stress services.[s1] The state lists River Community Wellness, 3 Fuller St, as part of River Hospital.[s3]",
    "ids": [
-    "JE-9744"
+    "JE-9744",
+    "JE-8205"
    ]
   },
   {
@@ -70,13 +75,25 @@
    "address": "4 Fuller St, Alexandria Bay, NY 13607",
    "phone": "315-482-2511",
    "id": "JE-4107"
+  },
+  {
+   "name": "River Community Clinic (Family Health Center)",
+   "address": "6 Fuller St, Alexandria Bay, NY 13607",
+   "phone": "315-482-2094",
+   "id": "JE-4104"
+  },
+  {
+   "name": "River Community Wellness",
+   "address": "3 Fuller St, Alexandria Bay, NY 13607",
+   "id": "JE-8205"
   }
  ],
  "help": [
   "Call 315-482-2511.[s1]"
  ],
  "call_ahead": [
-  "River Hospital's site does not list hours for Convenient Care; call ahead."
+  "River Hospital's site does not list hours for Convenient Care; call ahead.",
+  "Convenient Care hours above come from a TRICARE list, not River Hospital's own site. Call 315-482-1125 to confirm. Phone numbers for the clinic at 6 Fuller St come from 211 listings and a public directory; call the main number 315-482-2511 if a number does not connect."
  ],
  "sources": [
   {
@@ -84,6 +101,29 @@
    "url": "https://www.riverhospital.org/",
    "kind": "org",
    "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "211 CNY — River Family Health Center",
+   "url": "https://www.211cny.com/resource/river-family-health-center/",
+   "kind": "public",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "OpenGovNY — River Hospital, NYS Health Facilities Information System",
+   "url": "https://opengovny.com/health-facility/377",
+   "kind": "public",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "TRICARE (Fort Drum) — urgent and emergency care list",
+   "url": "https://guthrie.tricare.mil/Health-Services/Urgent-Emergency-Care",
+   "kind": "public",
+   "checked": "Dec 17, 2026"
   }
+ ],
+ "aka": [
+  "River Community Clinic",
+  "River Family Health Center",
+  "River Community Wellness"
  ]
 }
