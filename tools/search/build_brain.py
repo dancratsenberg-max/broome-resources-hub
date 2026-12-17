@@ -41,6 +41,14 @@ for county in ['broome','tioga','jefferson']:
         lab,urg,g,q=MAP[key]
         gl=[[s,titles.get(s,'')] for s in g if s in have]
         sits.append({'k':key,'label':lab,'urgent':urg,'guides':gl,'q':q,'ph':sorted(set(fr['ph']))})
+    # Dec 17: everyday situations (Maxine + Annabelle): one search match per shelf, linked to its shelf page
+    evp=f'{root}/data/everyday-situations.json'
+    if os.path.exists(evp):
+        byshelf=collections.OrderedDict()
+        for eid,t,u,shelf,catn in json.load(open(evp))['items']:
+            byshelf.setdefault(u,{'shelf':shelf,'cat':catn,'ph':[]})['ph'].append(t.lower().rstrip('?.!'))
+        for u,v in byshelf.items():
+            sits.append({'k':'ev:'+u,'label':v['shelf'],'urgent':False,'guides':[],'q':v['shelf'],'u':u,'ev':v['cat'],'ph':sorted(set(v['ph']+[v['shelf'].lower()]))})
     voc=collections.Counter()
     typo_words=set()
     for fr in frank:

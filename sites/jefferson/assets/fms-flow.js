@@ -300,7 +300,7 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
      ['baby','Recently had a baby',{k:['newborn','baby','postpartum','formula'],g:['newborn-postpartum','formula-today','baby-supplies','car-seat']}],
      ['tod','Caring for a toddler / young child',{k:['toddler','young child','preschool'],g:['prek-headstart','early-intervention','childcare','baby-supplies']}]]}];
   var QK={}; Q.forEach(function(q){QK[q.k]=q;});
-  fetch('/data/situation-labels.json?v=20261217s').then(function(r){return r.ok?r.json():{};}).then(function(j){window.FMS_LAB=j;}).catch(function(){});
+  fetch('/data/situation-labels.json?v=20261217w').then(function(r){return r.ok?r.json():{};}).then(function(j){window.FMS_LAB=j;}).catch(function(){});
   var A={}; try{A=JSON.parse(localStorage.getItem('fms-rf2')||'{}')||{};}catch(e){A={};}
   function save(){try{localStorage.setItem('fms-rf2',JSON.stringify(A)); localStorage.setItem('fms-rf2-out',JSON.stringify({w:words(),g:plan().g}));}catch(e){}}
   function picked(k){return A[k]||[];}
@@ -344,7 +344,8 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     p.ex=p.ex.filter(function(x){return p.boost.indexOf(x)<0;});
     // Maxine + Annabelle's labels (data/situation-labels.json): match picks on what each situation is really about
     var L={ben:function(v){return v==='pns'?[]:['ben:'+v];},ins:function(v){return ['ins:'+v];},inc:function(){return ['inc:low'];},
-      cit:function(v){return v==='any'?['cit:any']:(v==='us'?[]:(v==='oth'?['cit:need','cit:any']:['cit:need']));},hh:function(v){return ['hh:'+v];}};
+      cit:function(v){return v==='any'?['cit:any']:(v==='us'?[]:(v==='oth'?['cit:need','cit:any']:['cit:need']));},hh:function(v){return ['hh:'+v];},
+      age:function(v){return ['age:'+v];},vet:function(v){return ['vet:'+v];},dis:function(v){return ['dis:'+v];},rec:function(v){return ['rec:'+v];},preg:function(v){return ['preg:'+v];}};
     p.lab=[]; Object.keys(L).forEach(function(k){picked(k).forEach(function(v){L[k](v).forEach(function(x){add(p.lab,x);});});});
     return p;
   }

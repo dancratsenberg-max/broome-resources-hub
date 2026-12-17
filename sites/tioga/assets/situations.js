@@ -35,7 +35,7 @@ function readyCard(s){s.guide=s.guide||(typeof G!=='undefined'&&typeof TID!=='un
 function topicName(slug){var c=C&&C.categories.filter(function(x){return x.slug===slug})[0];return c?c.name:slug.replace(/-/g,' ')}
 function leadCard(it){var f=D.folders[it[2]],gap=it[5];
  return '<details class="sit brhg-glass lead-only"><summary><b>'+esc(it[1])+'</b>'+gsum(typeof G!=='undefined'?G[it[0]]:'')+pickBtn('l:'+it[0],it[1])+'<small>'+esc(f.name)+(gap?' · No place found yet':'')+'</small></summary><div class="body">'+
- (gap?'<p>We looked and have not found a place for this in Tioga County yet. If you know one, <a style="color:var(--brhg-gold)" href="'+R+'/situations/tell-us.html">tell us</a>.</p>':'<div class="places" data-sid="'+esc(it[0])+'"></div><p>More places for this are in these topics:</p>')+
+ (it[6]?'<p>Places for this are on the Hub:</p><p><a class="brhg-pill brhg-pill--gold" href="'+esc(it[6])+'">See '+esc(it[7]||'places')+' ›</a></p>':gap?'<p>We looked and have not found a place for this in Tioga County yet. If you know one, <a style="color:var(--brhg-gold)" href="'+R+'/situations/tell-us.html">tell us</a>.</p>':'<div class="places" data-sid="'+esc(it[0])+'"></div><p>More places for this are in these topics:</p>')+
  '<div class="where">'+f.topics.map(function(t){return '<a class="brhg-pill" href="'+BRH_TP(t)+'">'+esc(topicName(t))+'</a>'}).join('')+
  '<a class="brhg-pill" href="/search.html?q='+encodeURIComponent(it[1])+'">Search the Hub for this</a><a class="brhg-pill brhg-pill--gold" href="'+R+'/ask/index.html?q='+encodeURIComponent(it[1])+'">Ask the Hub</a></div>'+wall()+'</div></details>'}
 /* Own-words search (Dan, Dec 7): people type how they talk. Any word counts, common ways of saying things are
@@ -55,7 +55,7 @@ function render(){
  var r1=ready.filter(function(s){if(view.f>=0&&s.fi!==view.f)return false;if(view.door||view.tile)return false;if(R_.exf.indexOf(s.fi)>=0)return false;return !view.q||words((s.t+' '+s.k+' '+s.options.map(function(o){return o.n}).join(' ')).toLowerCase())});
  var titles={};r1.forEach(function(s){titles[s.t.toLowerCase()]=1});
  var r2=D.items.filter(function(it){if(titles[it[1].toLowerCase()])return false;if(view.f>=0&&it[2]!==view.f)return false;
-  if(view.door&&(it[3]||[]).indexOf(view.door)<0)return false;var tg=it[3]||[];if(tg.length&&tg.every(function(x){return R_.ex.indexOf(x)>=0}))return false;if(R_.exf.indexOf(it[2])>=0)return false;if(view.tile&&(it[4]||[]).indexOf(view.tile)<0)return false;
+  if(view.door&&(it[3]||[]).indexOf(view.door)<0)return false;var tg=it[3]||[];var SAFE_=(window.FMS_LAB||{})._safe||[];if(SAFE_.indexOf(it[0])<0&&tg.length&&tg.every(function(x){return R_.ex.indexOf(x)>=0}))return false;if(R_.exf.indexOf(it[2])>=0)return false;if(view.tile&&(it[4]||[]).indexOf(view.tile)<0)return false;
   return !view.q||words(it[1].toLowerCase())});
  var KW_=R_.kw||[],LB_=R_.lab||[],LM_=window.FMS_LAB||{};if(R_.boost.length||KW_.length||LB_.length){var bo=function(it){var t=" "+it[1].toLowerCase(),lt=LM_[it[0]]||[],n=KW_.filter(function(w){return t.indexOf(w)>=0}).length+((it[3]||[]).some(function(x){return R_.boost.indexOf(x)>=0})?1:0)+2*LB_.filter(function(x){return lt.indexOf(x)>=0}).length;return -n};r2=r2.map(function(it,i){return [bo(it),i,it]}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1]}).map(function(x){return x[2]})}
  if(view.q){var sc=function(t){return score(t.toLowerCase())};
@@ -76,8 +76,10 @@ function tiles(){var h=D.tiles.map(function(t){return '<div class="tile"><b>'+es
  $('#hrn-tiles').innerHTML=h}
 window.FMS={refine:function(o){var exf=(o.exfNames||[]).map(function(n){return D.folders.map(function(f){return f.name}).indexOf(n)}).filter(function(i){return i>=0});view.rf={ex:o.ex||[],boost:o.boost||[],exf:exf,kw:o.kw||[],lab:o.lab||[]};apply()},view:function(){return view},folders:function(){return D?D.folders.map(function(f){return f.name}):[]}};
 function apply(){shown=(view.q||view.f>=0||view.door||view.tile)?24:12;render()}
-Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-tioga.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null})])
-.then(function(a){D=a[0];C=a[2];ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
+Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-tioga.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null}),fetch(R+'/data/everyday-situations.json?v=20261217w').then(function(r){return r.ok?r.json():null}).catch(function(){return null})])
+.then(function(a){D=a[0];C=a[2];
+ /* Dec 17 (Dan): every listing is a situation. Maxine + Annabelle's everyday situations go into Everyday Life, each linked to its shelf of places */
+ (function(EV){if(EV&&EV.items){var efi=-1;D.folders.forEach(function(f,i){if(f.name===EV.f)efi=i});if(efi>=0){EV.items.forEach(function(x){D.items.push([x[0],x[1],efi,[],[],0,x[2],x[3]])});D.folders[efi].count=(D.folders[efi].count||0)+EV.items.length}}})(a[a.length-1]);ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
  tiles();
  $('#doors').innerHTML=D.doors.map(function(d){return '<button type="button" class="brhg-pill" data-door="'+d.slug+'" aria-pressed="false">'+esc(d.name)+'</button>'}).join('');
  $('#folders').innerHTML='<button type="button" class="brhg-pill" data-f="-1" aria-pressed="true">All</button>'+D.folders.map(function(f,i){return '<button type="button" class="brhg-pill" data-f="'+i+'" aria-pressed="false">'+esc(f.name)+'</button>'}).join('');
