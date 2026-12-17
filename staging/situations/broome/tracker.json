@@ -10,6 +10,8 @@
   "checked": "Dec 16, 2026",
   "also": [
    "S1043",
+   "S1048",
+   "S1057",
    "S1068",
    "S1076"
   ]
@@ -354,14 +356,18 @@
   "checked": "Dec 16, 2026",
   "queue_id": "S0169",
   "also": [
-   "S1049"
+   "S1049",
+   "S1059"
   ]
  },
  "interview-clothes": {
   "title": "I need interview clothes or resume help",
   "html": "interview-clothes.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S0170"
+  "queue_id": "S0170",
+  "also": [
+   "S1060"
+  ]
  },
  "fired-laid-off": {
   "title": "I was fired or laid off today",
@@ -508,7 +514,10 @@
   "title": "I need to tell my boss I'm in recovery or treatment",
   "html": "recovery-at-work.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1087"
+  "queue_id": "S1087",
+  "also": [
+   "S1050"
+  ]
  },
  "domestic-farm-rights": {
   "title": "I'm a home care, farm or domestic worker and don't know my rights",
@@ -561,5 +570,11 @@
   "html": "veteran-work.html",
   "checked": "Dec 16, 2026",
   "queue_id": "S1056"
+ },
+ "teen-job": {
+  "title": "I need a job as a teenager",
+  "html": "teen-job.html",
+  "checked": "Dec 16, 2026",
+  "queue_id": "S1053"
  }
 }
