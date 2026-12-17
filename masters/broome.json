@@ -230753,7 +230753,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-164 (Metro Interfaith housing counseling; folded into one record)"
 },
 {
 "id": "P-15472",
@@ -268689,7 +268690,7 @@
 "sub": "Rental applications & waiting lists",
 "delivery": null,
 "title": "Metro Interfaith Services — Housing Counseling Program",
-"what": "Metro Interfaith provides a Housing Counseling Program through which a person can receive professional, confidential counseling for their housing needs; services include home buying education, reverse mortgage purchases, credit counseling, budget and money management, and apartment relocation.",
+"what": "HUD-approved housing counseling: first-time homebuyer, default and foreclosure, budget and credit, rental counseling and relocation, and reverse mortgage information. Counseling line 607-723-0582; main office 607-772-6766.",
 "who": "",
 "website": "https://metrointerfaith.org/housing/metro-interfaith-services/",
 "email": "",
@@ -268701,9 +268702,11 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--rental-applications-and-waiting-lists"
+"housing--housing-navigation",
+"housing--rental-applications-and-waiting-lists",
+"mental-health--counseling"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "website_parent": "https://metrointerfaith.org/",
 "overview": "The page is titled “Metro Interfaith Services” and is on the Metro Interfaith Housing Management and Counseling website.",
@@ -268718,7 +268721,8 @@
 "Licensed by the NYS Department of Health as a enriched housing program; operator: Metro Interfaith Housing Management Corporation."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"what_was": "Metro Interfaith provides a Housing Counseling Program through which a person can receive professional, confidential counseling for their housing needs; services include home buying education, reverse mortgage purchases, credit counseling, budget and money management, and apartment relocation."
 },
 {
 "id": "P-1640",
@@ -474228,7 +474232,8 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": "Duplicate of P-836 (Broome County Habitat for Humanity; folded into one record)"
 },
 {
 "id": "P-21659",
@@ -621225,7 +621230,8 @@
 "Licensed by the NYS Department of Health as a enriched housing program; operator: Metro Interfaith Housing Management Corporation."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-164 (Metro Interfaith housing counseling; folded into one record)"
 },
 {
 "id": "P-25434",
@@ -657659,7 +657665,7 @@
 "sub": "Handyman services",
 "delivery": null,
 "title": "Quaranta Housing",
-"what": "Program types: Home Maintenance and Minor Repair Services",
+"what": "Quaranta Housing Services: home maintenance and minor repair services, and first-time homebuyer assistance in Broome and Chenango counties (partner of the Binghamton Homeownership Academy).",
 "who": "Opportunities for Chenango",
 "website": "",
 "email": "",
@@ -657673,12 +657679,14 @@
 "shelves": [
 "home-property-and-trades--handyman-services"
 ],
-"date_checked": "",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.quarantahousing.org",
-"refresh_card": true
+"refresh_card": true,
+"what_was": "Program types: Home Maintenance and Minor Repair Services",
+"fill_note": "Dec 16 (Sarge): homebuyer role per City of Binghamton Academy page; assistance amount not verified."
 },
 {
 "id": "P-26285",
@@ -866220,9 +866228,9 @@
 "sub": "Rental applications & waiting lists",
 "delivery": null,
 "title": "Binghamton Homeownership Academy",
-"what": "Listed on the Broome County Housing Resources page under \"Buying In Broome? — First Time Homebuyers Programs,\" alongside the Town of Union First Time Home Buyer Program and the Greater Opportunities First Time Home Buyer Program. No further description is given on the county page.",
+"what": "Free first-time homebuyer education classes. Partners include the City of Binghamton, First Ward Action Council, Metro Interfaith, Opportunities for Broome, Quaranta Housing Services, Broome County Habitat for Humanity and Community Potential. The City of Binghamton's first-time homebuyer program (deferred loans for down payment and closing costs, for homes in the city) requires this course.",
 "who": "First time homebuyers (program listed under First Time Homebuyers Programs on the source page)",
-"website": "https://broomecountyny.gov/planning/housingresources",
+"website": "https://binghamton-ny.gov/government/departments/hud-administration-housing/housing-division",
 "email": "",
 "apply": "Not listed on source website",
 "cost": "Not listed on source website",
@@ -866234,8 +866242,10 @@
 "shelves": [
 "housing--rental-applications-and-waiting-lists"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-16",
+"placed_by": "",
+"what_was": "Listed on the Broome County Housing Resources page under \"Buying In Broome? — First Time Homebuyers Programs,\" alongside the Town of Union First Time Home Buyer Program and the Greater Opportunities First Time Home Buyer Program. No further description is given on the county page.",
+"checked_url": "https://binghamton-ny.gov/government/departments/hud-administration-housing/housing-division"
 },
 {
 "id": "P-7610",
@@ -897496,6 +897506,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"housing--affordable-housing",
 "housing--weatherization"
 ],
 "date_checked": "2026-12-14",
