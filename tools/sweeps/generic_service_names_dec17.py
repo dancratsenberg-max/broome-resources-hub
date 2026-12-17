@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dec 17, 2026 (Sarge): Disability folders had cards named only for a service type, with no organization:
+"""Dec 17, 2026 (Sarge): Disability (then Seniors, Mental health, Healthcare, Employment, Rehab, Navigators, Legal) folders had cards named only for a service type, with no organization:
 'Advocacy' (seven of them: Washington DC, Charleston SC, Oneonta...), 'Community Habilitation', 'IRA (1-8 Beds)',
 'Support Broker', 'Fiscal Intermediary'. Idempotent.
 - Address far from the county (ZIP outside the local ranges) -> pulled (national/out-of-area program with no name).
@@ -26,7 +26,7 @@ for c in ['broome', 'tioga', 'jefferson']:
     for r in M:
         nm = (r.get('name') or '').strip()
         if r.get('pulled') or not GENERIC.match(nm): continue
-        if not any(s.startswith('disability-and-accessibility--') for s in r.get('shelves') or []): continue
+        if not any(s.startswith(('disability-and-accessibility--','seniors--','mental-health--','healthcare--','employment-and-careers--','rehabilitation-and-daily-care--','peer-advocates-care-managers-and-navigators--','legal-help-and-rights--')) for s in r.get('shelves') or []): continue
         zs = re.findall(r'\b(\d{5})(?:-\d{4})?\b', r.get('address') or '')
         if zs and not re.match(LOCAL[c], zs[-1]):
             r['pulled'] = f'Service row with no organization name, address outside the county (ZIP {zs[-1]}). Dec 17 Sarge.'; n['pulled'] += 1; continue
