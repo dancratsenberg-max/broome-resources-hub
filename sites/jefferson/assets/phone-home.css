@@ -38,3 +38,22 @@
   body[data-page="home"] .start>.door{position:sticky;top:12px;align-self:start;min-height:0}
   body[data-page="home"] #specs>.brhg-tile:last-child:nth-child(3n+1){grid-column:1/-1;aspect-ratio:auto;min-height:150px}
 }
+
+/* Dec 16 Sarge (Dan): quick-look cards carry real pictures, same pictures as the tiles */
+.ph-card{position:relative;overflow:hidden;isolation:isolate}
+.ph-pic{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center}
+.ph-has-pic::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,12,40,.15) 0%,rgba(4,12,40,.55) 45%,rgba(4,12,40,.9) 100%)}
+.ph-has-pic .ph-ic{display:none}
+.ph-has-pic b,.ph-has-pic small{text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.ph-has-pic{justify-content:flex-end!important}
+@media (min-width:701px){.ph-card{min-height:128px!important}}
+@media (max-width:700px){.ph-card{min-height:112px!important;min-width:140px!important}}
+/* Seniors & Veterans as two big picture cards */
+.ph-big2{width:min(1240px,calc(100% - 2*max(2.4vw,16px)));margin:22px auto 10px}
+.ph-big2 h2{margin:0 0 10px}
+.ph-big2-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ph-big2-grid .brhg-tile{aspect-ratio:16/8;min-height:180px}
+.ph-big2-grid .brhg-label{font-size:1.35rem}
+@media (max-width:700px){.ph-big2-grid{grid-template-columns:1fr}}
+body[data-page="home"] #specs>.brhg-tile:last-child:nth-child(3n+2){grid-column:span 2;aspect-ratio:auto}
+.ph-big2{width:auto!important;margin:22px 0 10px!important}

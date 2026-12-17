@@ -17,7 +17,7 @@
   var md = m * 100 + d;
   var inWinter = md >= 1101 || md <= 331, inHoliday = md >= 1115 || md <= 106;
 
-  var cards = [{ k: 'wx', icon: '⛅', t: 'Weather', s: '', u: '/weather.html' }];
+  var cards = [{ k: 'wx', icon: '⛅', t: 'Weather', s: '', u: '/weather.html', img: C.wx_img || '' }];
   (C.cards || []).forEach(function (c) {
     if (c.season === 'winter' && !inWinter) return;
     if (c.season === 'holiday' && !inHoliday) return;
@@ -27,8 +27,8 @@
   row.className = 'ph-cards';
   row.setAttribute('aria-label', 'Quick looks');
   row.innerHTML = cards.map(function (c) {
-    return '<a class="ph-card' + (c.season ? ' ph-season' : '') + '" href="' + esc(c.u) + '"' + (c.k ? ' data-k="' + esc(c.k) + '"' : '') + '>' +
-      '<span class="ph-ic" aria-hidden="true">' + esc(c.icon) + '</span><b>' + esc(c.t) + '</b>' + (c.s ? '<small>' + esc(c.s) + '</small>' : '<small></small>') + '</a>';
+    return '<a class="ph-card' + (c.img ? ' ph-has-pic' : '') + (c.season ? ' ph-season' : '') + '" href="' + esc(c.u) + '"' + (c.k ? ' data-k="' + esc(c.k) + '"' : '') + '>' +
+      (c.img ? '<span class="ph-pic" aria-hidden="true" style="background-image:url(\'' + esc(c.img) + '\')"></span>' : '') + '<span class="ph-ic" aria-hidden="true">' + esc(c.icon) + '</span><b>' + esc(c.t) + '</b>' + (c.s ? '<small>' + esc(c.s) + '</small>' : '<small></small>') + '</a>';
   }).join('');
   // Dan's order: search, then the card row, then the big picture
   var pic = document.querySelector('header.top'), alt = document.querySelector('.crisiswrap');

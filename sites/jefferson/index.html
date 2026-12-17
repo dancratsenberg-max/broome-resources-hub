@@ -283,11 +283,13 @@ body[data-page="home"] .sh-search{display:none}
 
   <nav class="jump" id="jump" aria-label="Jump to a group"></nav>
   <div id="groups"></div>
-<nav class="brhg-glass" style="margin:12px auto;max-width:1100px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 16px;border-radius:18px" aria-label="Older adults and veterans" id="people-doors">
-   <b>Seniors &amp; Veterans</b>
-   <a class="brhg-pill" href="./topics/seniors.html"><span class="brhg-thumb"><img src="/images/tiles/tile-seniors-older-adults-v1.jpg" alt=""></span>Older Adults &amp; Seniors</a>
-   <a class="brhg-pill" href="./topics/veterans.html"><span class="brhg-thumb"><img src="/images/tiles/tile-veterans-help-v1.jpg" alt=""></span>Veterans &amp; Military Families</a>
-  </nav>
+<section id="people-doors" class="ph-big2" aria-label="Seniors and Veterans">
+   <h2 class="brhg-h">Seniors &amp; Veterans</h2>
+   <div class="ph-big2-grid">
+    <a class="brhg-tile wide" href="./topics/seniors.html"><img src="/images/tiles/tile-seniors-older-adults-v1.jpg" alt="" loading="lazy"><span class="brhg-shade"></span><span class="brhg-label">Older Adults &amp; Seniors<small>Meals, rides, benefits, home help, caregiver relief and senior centers in Jefferson County</small></span></a>
+    <a class="brhg-tile wide" href="./topics/veterans.html"><img src="/images/tiles/tile-veterans-help-v1.jpg" alt="" loading="lazy"><span class="brhg-shade"></span><span class="brhg-label">Veterans &amp; Military Families<small>VA care and rides, claims, housing, jobs and family support in Jefferson County</small></span></a>
+   </div>
+  </section>
   <div class="partner brhg-panel" id="g-partners">
    <h2 class="brhg-h">For partners and local business</h2>
    <p class="sub" style="margin:0">Agencies, helpers and business owners: list with the Hub, find each other, and find suppliers and services.</p>
@@ -333,15 +335,10 @@ const tile=(t,i,big)=>{
  return `<a class="brhg-tile ${big?'wide':''}" href="${L}${t.u||'topics/'+t.s+'.html'}">${img}<span class="brhg-shade"></span>${b}<span class="brhg-label">${esc(t.n)}${t.d?`<small>${esc(t.d)}</small>`:''}</span></a>`;
 };
 const specs=[
- {n:'Food & Basics Today',d:'Free meals, pantries, clothing and basics open today, all in one spot',u:'today/index.html',img:'food-and-community-meals'},
- {n:'Peer Advocates & Navigators',d:'Find a person who can help',u:'topics/peer-advocates-care-managers-and-navigators.html',img:'peer-advocates',ch:'Kept'},
- {n:'Volunteering',d:'Give a hand, or ask for one',u:'specials/volunteering/index.html',img:'events-holiday',ch:'Split out'},
  {n:'Community Groups',d:'Find, run or start a group',u:'topics/community-organizations-leaders-and-groups.html',img:'community-groups',ch:'Split out'},
  {n:'Community Calendar',d:'Pick a day: events, food and meal times, your own list',u:'calendar/index.html',img:'events-calendar',ch:'New'},
  {n:'Upcoming events',d:'What is happening, day by day',u:'events-calendar.html',img:'r17-upcoming'},
  {n:'Community & Live Events',d:'What is on, county today, radio, news and sports',u:'events-calendar.html',img:'r18-community-live-events',ch:'Merged'},
- {n:'Holiday help',d:'Meals, gifts, warm places and more this season',u:'door/holidays.html',img:'events-holiday'},
- {n:'Stretch Your Dollar',d:'Free stuff, discounts and making money go further',u:'cat/stretch-your-dollar.html',img:'r18-stretch-your-dollar',ch:'New'},
  {n:'My List & Workspace',d:'Saved places, notes and plans',u:'tools/my-list.html',img:'my-list',ch:'Kept'}
 ];
 document.getElementById('specs').innerHTML=specs.map((t,i)=>tile(t,i,t.big)).join('');
@@ -385,8 +382,8 @@ document.getElementById('jump').innerHTML=groups.map(g=>`<a class="brhg-pill" hr
 <script src="/assets/community-calendar.js" defer></script>
 <script src="/assets/seasonal.js" defer></script>
 <script id="r24-ux-js">(function(){function q(i){return document.getElementById(i)}function sum(){var s=document.querySelector(".fl-combo .fl-sum");if(!s)return;var p=[];["town","day","tod"].forEach(function(i){var e=q(i);if(e&&e.value)p.push(e.options[e.selectedIndex].text)});var ph=q("phone");if(ph&&ph.checked)p.push("Has a phone");var so=q("sort");if(so&&so.value&&so.value!=="rel")p.push(so.options[so.selectedIndex].text);s.textContent=p.length?"\u00b7 "+p.join(" \u00b7 "):"\u00b7 Any town, day and time \u00b7 Best match"}function go(){var c=document.querySelector(".fl-combo");if(c){c.addEventListener("change",sum);var ch=q("chips");if(ch&&window.MutationObserver)new MutationObserver(sum).observe(ch,{childList:true});sum();setTimeout(sum,600)}if(document.querySelector("form#sform,form.sline")&&document.querySelector("form.sh-search"))document.body.classList.add("r24-one-bar")}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><script id="hero-mic">(function(){function go(){var w=document.querySelector("form.sline .vask-wrap");if(!w)return false;if(w.querySelector(".vmic"))return true;var b=document.createElement("button");b.type="button";b.className="vmic";b.textContent="\uD83C\uDF99";b.setAttribute("aria-label","Speak your search");b.title="Speak your search";b.addEventListener("click",function(e){e.preventDefault();var s=document.getElementById("speakBtn");if(s)s.click()});var a=w.querySelector(".vask");w.insertBefore(b,a);return true}var n=0;(function t(){if(go()||++n>40)return;setTimeout(t,150)})()})();</script>
-<link rel="stylesheet" href="/assets/phone-home.css?v=20261216c">
-<script>window.BRH_PHONE={"county": "Jefferson", "cards": [{"icon": "🍲", "t": "Food & Basics Today", "s": "Meals and pantries open now", "u": "/today/"}, {"icon": "📰", "t": "Yesterday's News", "s": "Every morning at 6:30", "u": "/news/"}, {"icon": "🛏️", "t": "Shelter & warming", "s": "A warm place tonight", "u": "/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html", "season": "winter"}, {"icon": "🎁", "t": "Holiday help", "s": "Meals, gifts, warm places", "u": "/door/holidays.html", "season": "holiday"}, {"icon": "🤝", "t": "Peer Advocates", "s": "A person who can help", "u": "/topics/peer-advocates-care-managers-and-navigators.html"}, {"icon": "🙌", "t": "Volunteering", "s": "Give a hand, or ask", "u": "/specials/volunteering/index.html"}, {"icon": "🛡️", "t": "Scam Alerts", "s": "Fake toll texts, shutoff calls", "u": "/scams/"}]};</script>
-<script src="/assets/phone-home.js?v=20261216c" defer></script>
+<link rel="stylesheet" href="/assets/phone-home.css?v=20261216g">
+<script>window.BRH_PHONE={"county": "Jefferson", "cards": [{"icon": "🍲", "t": "Food & Basics Today", "s": "Meals and pantries open now", "u": "/today/", "img": "/images/tiles/food-and-community-meals.jpg"}, {"icon": "📰", "t": "Yesterday's News", "s": "Every morning at 6:30", "u": "/news/", "img": "/images/tiles/community-information-and-media.jpg"}, {"icon": "🛏️", "t": "Shelter & warming", "s": "A warm place tonight", "u": "/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html", "season": "winter", "img": "/images/tiles/emergency-shelter.jpg"}, {"icon": "🎁", "t": "Holiday help", "s": "Meals, gifts, warm places", "u": "/door/holidays.html", "season": "holiday", "img": "/images/tiles/holidays.jpg"}, {"icon": "💵", "t": "Stretch Your Dollar", "s": "Free stuff and discounts", "u": "/cat/stretch-your-dollar.html", "img": "/images/r18/Jefferson-Home-Stretch-Your-Dollar.webp"}, {"icon": "🤝", "t": "Peer Advocates", "s": "A person who can help", "u": "/topics/peer-advocates-care-managers-and-navigators.html", "img": "/images/tiles/peer-advocates-care-managers-and-navigators.jpg"}, {"icon": "🙌", "t": "Volunteering", "s": "Give a hand, or ask", "u": "/specials/volunteering/index.html", "img": "/images/tiles/volunteering-and-giving.jpg"}, {"icon": "🛡️", "t": "Scam Alerts", "s": "Fake toll texts, shutoff calls", "u": "/scams/", "img": "/images/tiles/money-bills-and-benefits.jpg"}], "wx_img": "/images/winter-frost-bench-v1.jpg"};</script>
+<script src="/assets/phone-home.js?v=20261216g" defer></script>
 </body>
 </html>
