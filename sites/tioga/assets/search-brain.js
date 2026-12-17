@@ -12,7 +12,14 @@
       d.byLen={}; d.vocab.forEach(function(w){(d.byLen[w.length]=d.byLen[w.length]||[]).push(w);});
       d.sits.forEach(function(s){s.phs=s.ph.map(function(p){return {p:p,t:toks(p)};}); s.lt=toks(s.label);});
       d.gt=(d.guides||[]).map(function(g){return {s:g[0],t:g[1],tk:toks(g[1])};});
-      B=d; return d;}).catch(function(){loading=null; return null;});
+      d.orgs=d.orgs||[]; B=d;
+      // new organization pages (Wiki Sarge's /org/) show up in search as soon as they're on the org index, no rebuild needed
+      return fetch('/org/index.html',{cache:'no-cache'}).then(function(r){if(!r.ok) throw 0; return r.text();}).then(function(h){
+        var doc=new DOMParser().parseFromString(h,'text/html'), have={}; d.orgs.forEach(function(o){have[o[0]]=1;});
+        [].forEach.call(doc.querySelectorAll('a[href$=".html"]'),function(a){var hr=a.getAttribute('href'); if(/^(https?:|\/\/)/.test(hr)||/index\.html$/.test(hr)) return;
+          var u='/org/'+hr.split('/').pop().replace('.html',''), t=a.textContent.trim(); if(t&&!have[u]){have[u]=1; d.orgs.push([u,t,'']); toks(t).forEach(function(w){if(!d.vset[w]){d.vset[w]=1;d.fq[w]=50;}});}});
+        return d;}).catch(function(){return d;});
+      }).catch(function(){loading=null; return null;});
     return loading; }
   var STOP={i:1,a:1,an:1,the:1,and:1,or:1,to:1,of:1,in:1,on:1,for:1,my:1,me:1,is:1,it:1,im:1,with:1,at:1,from:1,be:1,am:1,was:1,do:1,so:1,but:1,just:1,can:1,how:1,what:1,where:1,who:1,we:1,our:1,us:1,this:1,that:1,get:1,got:1,have:1,has:1,need:1,want:1,help:1,please:1,near:1,some:1,any:1};
   function norm(s){return (s||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();}
