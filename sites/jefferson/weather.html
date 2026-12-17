@@ -67,7 +67,7 @@ if(lowT<=-15) act='Dangerous cold: with a wind chill this low, frostbite can set
 else if(lowT<=0) act='Dangerously cold tonight. Cover bare skin, limit time outside, and check on neighbors.';
 else if(lowT<=20) act='Very cold tonight. Dress in layers and keep your skin covered.';
 else if(lowT<=32) act='Below freezing tonight. Watch for ice on steps and roads.';
-if(act) act+=' Need a warm place? <a href="/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html">Shelter &amp; warming</a>';
+if(act) act+=' Need a warm place? <a href="/warm/">Warm places by the hour</a> · <a href="/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html">Shelter &amp; warming</a>';
 document.getElementById('wx-act').innerHTML=act?'<p class="wx-act">'+act+'</p>':'';
 
  var now=new Date(), h='';

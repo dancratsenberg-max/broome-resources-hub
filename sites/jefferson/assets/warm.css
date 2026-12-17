@@ -1,0 +1,15 @@
+/* warm.css (Sarge, Dec 17) */
+#wm-root{max-width:1000px;color:#fff}
+.wm-pick{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}.wm-pick label{font-weight:700;background:rgba(8,20,58,.72);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:6px 12px}
+.wm-pick select{font:inherit;border-radius:10px;padding:4px 8px;margin-left:6px}
+.wm-strip{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px}
+.wm-strip button{flex:0 0 auto;font:inherit;color:#fff;background:rgba(8,20,58,.72);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:6px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;min-width:64px}
+.wm-strip button b{font-size:.9rem}.wm-strip button span{font-size:.8rem;opacity:.85}.wm-strip button.none{opacity:.55}
+.wm-strip button.on{background:linear-gradient(135deg,#f2c96b,#d9a43c);color:#1a1402;border-color:transparent}
+.wm-sec{background:rgba(8,20,58,.66);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:16px 18px 10px;margin:0 0 16px}
+.wm-sec h2{margin:0 0 8px;color:#f2c96b;font-size:1.3rem}.wm-sub{margin:0 0 10px;opacity:.85}
+.wm-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.wm-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.wm-k{font-size:.8rem;font-weight:800;color:#f2c96b;text-transform:uppercase;letter-spacing:.04em}.wm-loc{opacity:.85;font-size:.93rem}.wm-time{font-size:.93rem}
+.wm-acts{display:flex;gap:12px}.wm-acts a,.wm-empty a,.wm-note a{color:#f2c96b;font-weight:700}
+.wm-grp summary{cursor:pointer;font-weight:700;margin:8px 0}.wm-note{color:#f5ecd7;font-size:.95rem}.wm-empty{opacity:.95}
