@@ -9,7 +9,7 @@ import re, sys
 sys.path.insert(0, 'tools'); from sub_universal import shell_parts
 MARK = 'data-universal="1"'
 HEAD_ADD = ('<link rel="stylesheet" href="../assets/hub-glass.css">\n<link rel="stylesheet" href="../assets/shell.css">\n'
-            '<link rel="stylesheet" href="/assets/door-universal.css?v=20261216e">\n')
+            '<link rel="stylesheet" href="/assets/door-universal.css?v=20261216f">\n')
 def convert(p, top):
     h = open(p, encoding='utf-8').read()
     if MARK in h: return 'skip'
