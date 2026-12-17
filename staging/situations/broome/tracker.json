@@ -34,6 +34,7 @@
   "checked": "Dec 16, 2026",
   "also": [
    "S1051",
+   "S1077",
    "S1078"
   ]
  },
@@ -450,7 +451,10 @@
   "title": "My employer closed or laid everyone off",
   "html": "employer-closed.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1041"
+  "queue_id": "S1041",
+  "also": [
+   "S1097"
+  ]
  },
  "insurance-after-job": {
   "title": "I need health insurance after losing my job",
@@ -546,7 +550,10 @@
   "title": "I'm burned out and thinking about quitting",
   "html": "burnout.html",
   "checked": "Dec 16, 2026",
-  "queue_id": "S1088"
+  "queue_id": "S1088",
+  "also": [
+   "S1098"
+  ]
  },
  "ged-hse": {
   "also": [
@@ -606,5 +613,15 @@
   "html": "part-time-benefits.html",
   "checked": "Dec 16, 2026",
   "queue_id": "S1047"
+ },
+ "start-business": {
+  "also": [
+   "S0182",
+   "S1100"
+  ],
+  "title": "I want to start a small business and don't know the first step",
+  "html": "start-business.html",
+  "checked": "Dec 16, 2026",
+  "queue_id": "S1099"
  }
 }
