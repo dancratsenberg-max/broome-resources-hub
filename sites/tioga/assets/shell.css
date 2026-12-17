@@ -68,3 +68,13 @@ html.a-plain .brhg-pill--crimson{background:#8b0000!important;color:#fff!importa
 .topic .brhg-thumb{width:48px;height:48px}.topic .brhg-thumb .brhg-shade{display:none}.pic img{filter:saturate(1.18) contrast(1.08) brightness(1.06)}
 .rail.right .tool .brhg-shade{background:linear-gradient(to top,rgba(1,28,90,.72) 0%,rgba(1,42,170,.18) 48%,rgba(0,126,202,0) 78%)}
 .rail.right .tool::after{background:linear-gradient(160deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 42%)}
+
+/* Dec 17 Sarge (phone tidy for the Zoom): on phones the header buttons stay in one row you can swipe sideways,
+   instead of wrapping into 2-3 rows that push the page down. */
+@media (max-width:600px){
+ .sh-btns{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px;gap:6px}
+ .sh-btns::-webkit-scrollbar{display:none}
+ .sh-btns>*{flex:0 0 auto}
+ .sh-btns .brhg-pill{min-height:38px;padding:6px 12px;font-size:14px}
+ .sh-btns .brhg-pill--crimson{order:-1}  /* Quick Exit always the first button you see */
+}

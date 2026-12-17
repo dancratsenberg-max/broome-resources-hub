@@ -53,3 +53,6 @@ body[data-page="sub"] main.brh5-workspace:has(.brh5-content > .empty) > .brh-sli
 
 /* Dec 16 Sarge: a card hidden by the page pager also hides its action row (no more stacks of loose Call/Directions buttons) */
 details.lrow[hidden] + .cp-row{display:none!important}
+
+/* Dec 17 Sarge: the gold Ask button next to the folder search no longer wraps onto two lines on phones */
+.su-band a.brhg-pill--gold,.su-band .brhg-pill--gold,.vask{white-space:nowrap}
