@@ -64853,7 +64853,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--affordable-housing"
+"emergency-shelter--shelters-tonight",
+"housing--affordable-housing",
+"housing--transitional-housing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -172598,7 +172600,8 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
-"org_id": "P-041"
+"org_id": "P-041",
+"pulled": "Duplicate of P-718 (Broome County Tiny Homes for Veterans; folded into one record)"
 },
 {
 "id": "P-14030",
@@ -358979,7 +358982,8 @@
 "seniors--senior-housing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-718 (Broome County Tiny Homes for Veterans; folded into one record)"
 },
 {
 "id": "P-18423",
@@ -363427,7 +363431,8 @@
 "veterans--veteran-housing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-718 (Broome County Tiny Homes for Veterans; folded into one record)"
 },
 {
 "id": "P-18541",
@@ -363532,7 +363537,8 @@
 "veterans--veteran-housing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "Duplicate of P-718 (Broome County Tiny Homes for Veterans; folded into one record)"
 },
 {
 "id": "P-18543",
@@ -550723,7 +550729,8 @@
 "Family support"
 ],
 "checked_url": "https://www.greaterops.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "Duplicate of P-115 (Greater Opportunities Shelter Plus Care; folded into one record)"
 },
 {
 "id": "P-23574",
@@ -646682,7 +646689,8 @@
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "town_source": "read from the listing address (Dec 14)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"pulled": "Duplicate of P-115 (Greater Opportunities Shelter Plus Care; folded into one record)"
 },
 {
 "id": "P-26022",
@@ -669420,7 +669428,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-031 (Broome County Adult SPOA; folded into one record)"
 },
 {
 "id": "P-26579",
@@ -669454,7 +669463,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of P-26453 (Broome County Children & Youth SPOA; folded into one record)"
 },
 {
 "id": "P-2658",
@@ -670006,7 +670016,8 @@
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ServerDisconnectedError)",
 "town_source": "read from the listing address (Dec 14)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"pulled": "Duplicate of P-26453 (Broome County Children & Youth SPOA; folded into one record)"
 },
 {
 "id": "P-26592",
@@ -848800,15 +848811,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"seniors--senior-housing",
 "veterans--veteran-housing"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-16",
 "placed_by": "",
 "overview": "Broome County is accepting applications for its Tiny Homes for Veterans program. The page provides information about applying.",
 "services": [
 "Tiny homes for veterans"
 ],
-"checked_url": "https://broomecountyny.gov/application/",
+"checked_url": "https://broomecountyny.gov/tinyhomesforveterans/application",
 "fill_note": "detail read from the org's own site",
 "town_source": "read from the listing address (Dec 14)"
 },
