@@ -27,6 +27,8 @@ for c in sys.argv[1:] or ['broome', 'tioga', 'jefferson']:
             if s in subs: by.setdefault(s, []).append(r)
     out = os.path.join(ROOT, 'sites', c, 'data/refine'); os.makedirs(out, exist_ok=True)
     n_sub = n_chip = 0
+    for s in subs - set(by):  # Dec 17 Sarge: an empty folder still gets a file, so tools can tell 'nothing here' from 'data missing'
+        json.dump({'f': [], 'p': {}, 'd': {}}, open(os.path.join(out, s + '.json'), 'w', encoding='utf-8'), separators=(',', ':'))
     for s, rs in by.items():
         facets, p, d = [], {}, {}
         gm = [g for g in GROUPS if g[0].search(s)]
