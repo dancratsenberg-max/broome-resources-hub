@@ -37,7 +37,7 @@ def bar(crumb):
 
 
 HUBLOOK = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">'
-           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217ad">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
+           '<link rel="stylesheet" href="/assets/guide-hub.css?v=20261217af">')  # Dan, Dec 17: guides match the Hub's colors (main-thread Sarge)
 
 
 M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']

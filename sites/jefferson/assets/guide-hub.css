@@ -84,3 +84,8 @@ body{background-color:#01279a!important;
 aside.box,aside.ibox{background:rgba(6,30,125,.94)!important;backdrop-filter:none!important}
 @media(max-width:900px){aside.box{float:none!important;width:auto!important;margin:0 0 20px!important}}
 aside.ibox th{overflow-wrap:anywhere;width:43%}
+
+/* Dec 17 Sarge (Dan): the words start below the river picture, not on top of it, and the line under the title reads clearly */
+.wrap{margin-top:170px!important}
+@media (max-width:700px){.wrap{margin-top:110px!important}}
+.sub{text-shadow:0 1px 6px rgba(0,10,40,.9)}
