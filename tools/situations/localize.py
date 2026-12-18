@@ -15,14 +15,14 @@ import json, os, re, sys, glob, csv
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SRC = os.path.join(ROOT, 'staging/situations/broome/spec')
 MIN_KEEP = 0.6
-HOLD = {'abuser', 'shelter', 'teen-dating'}  # Dan's DV hotline call is pending (same as Broome)
+HOLD = set()  # Dec 17 Dan: DV guides released; hotline numbers allowed in them
 NAME = {'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 LOCAL = re.compile(r"Broome|Binghamton|Johnson City|Endicott|Endwell|Vestal|Whitney Point|Deposit|Windsor|Conklin|Kirkwood|Chenango|Port Dickinson|Harpursville|Lisle|Maine, NY|"
                    r"\b607[-) .]*[2-9]\d\d[-. ]\d{4}|\(607\)|\bUHS\b|Lourdes|Guthrie|SUNY Broome|Binghamton University|\bBU\b|CHOW|VINES|ACHIEVE|\bSTIC\b|Southern Tier Independence|"
                    r"Family Enrichment|Catholic Charities|Mental Health Association|\bMHAST\b|Urban League|Rural Health Network|Crime Victims Assistance Center|\bCVAC\b|"
                    r"BC Transit|Greater Binghamton|First Ward|Metro Interfaith|Fairview|NoMa|Food Bank of the Southern Tier|NYSEG|Legal Aid Society of Mid-New York|LASMNY|"
                    r"Main Street|Court Street|Reynolds Road|Hawley Street|Front Street|Exchange Street|Washington Street|Chenango Street|Robinson Street|Clinton Street|"
-                   r"Addiction Center|\bACBC\b|New Horizons|Opportunities for Broome|Tioga Opportunities|Broome-Tioga|Southern Tier AIDS|\bSTAP\b|Truth Pharm|Prevention Point|"
+                   r"\bRISE\b|SOS Shelter|Addiction Center|\bACBC\b|New Horizons|Opportunities for Broome|Tioga Opportunities|Broome-Tioga|Southern Tier AIDS|\bSTAP\b|Truth Pharm|Prevention Point|"
                    r"Arnot|Spanish Speaking|Salvation Army|YWCA|YMCA|Boys and Girls Club|Rescue Mission|Volunteers of America|Children's Home|Family and Children's|Lourdes|"
                    r"Hub's listings|on the Hub|this Hub", re.I)
 ROLES = [  # (pattern on the left-out Broome sentence, role labels in Frank's sheet, in order of preference)
@@ -39,7 +39,8 @@ ROLES = [  # (pattern on the left-out Broome sentence, role labels in Frank's sh
  (r'\bWIC\b', ['3 WIC']),
  (r'Legal Aid|LASMNY|legal help|lawyer', ['4 Civil legal aid']),
  (r'Public Defender', ['4 Public defender']),
- (r'STIC|Independence Center|independent living', ['5 Independent living center']),
+ (r'\bSTIC\b|Independence Center|independent living', ['5 Independent living center']),
+ (r'RISE|domestic violence|\bDV\b|abuser|safe house', ['22 Domestic violence program (office line)', '6 Crime victims / sexual assault']),
  (r'Crime Victims|CVAC|victim advoca|sexual assault', ['6 Crime victims / sexual assault']),
  (r'Mental Health (Department|Clinic|Dep)|Department of Mental Health|mental health clinic|New Horizons|Lourdes Mental', ['7 County mental health', '7 County mental health / Community Services', '7 Main outpatient mental health clinics']),
  (r'methadone|buprenorphine|Suboxone|\bMAT\b|opioid treatment', ['8 MAT start (methadone / buprenorphine)', '8 Outpatient addiction treatment']),
@@ -82,7 +83,7 @@ def facts(c):
         label = phone[:m.start()].strip(' :;,')
         nm = re.split(r'(?<=[a-z\)])\.\s', name)[0].strip()
         if re.match(r'no |none|there is no', nm, re.I): nm = label or ''
-        nm = re.sub(r'\s*\((?:[^()]*\b(?:not|run by|formerly|the county|listed)\b[^()]*)\)', '', nm).strip()
+        nm = re.sub(r'\s*\((?:[^()]*\b(?:not|run by|formerly|the county|listed|role|same office)\b[^()]*)\)', '', nm).strip()
         if not nm: continue
         # Sally Dec 17: no name cut off mid-phrase. What follows ';' or ': ' is a note shown after the name.
         parts = re.split(r';\s*|:\s+', nm, maxsplit=1); nm = parts[0].strip()
@@ -111,6 +112,10 @@ def phones_of(c):
         for m in PHONE.finditer(str(r.get('phone') or '')): out.add(digits(m.group(0)))
     return out
 BROOME_PH = None; COUNTY_PH = {}
+# Toll-free lines of regional groups that don't serve that county (Dec 17): Legal Aid of Mid-NY isn't Tioga's (LawNY is);
+# 2-1-1 Susquehanna River Region isn't Jefferson's (211 CNY is); NYSEG isn't Jefferson's main utility.
+NOT_HERE = {'tioga': {'8777776152'}, 'jefferson': {'8009012180', '8005721111', '8005721131', '8005721121', '8883151755'}}
+NOT_HERE_WORDS = {'jefferson': re.compile(r'NYSEG|Susquehanna River Region'), 'tioga': re.compile(r'Legal Aid Society of Mid-New York|LASMNY')}
 def local_phone(c, txt):
     """A phone number that only Broome's listings carry (not this county's) points to a Broome-only service."""
     global BROOME_PH
@@ -118,6 +123,8 @@ def local_phone(c, txt):
     if c not in COUNTY_PH: COUNTY_PH[c] = phones_of(c)
     for m in PHONE.finditer(txt):
         d = digits(m.group(0))
+        if d in NOT_HERE.get(c, ()): return True
+        if d[:3] in ('800', '833', '844', '855', '866', '877', '888'): continue  # toll-free lines are mostly statewide/national
         if d and d in BROOME_PH and d not in COUNTY_PH[c]: return True
     return False
 class G:
@@ -128,7 +135,7 @@ class G:
         keep = []
         for sent in split(html):
             s.total += len(plain(sent))
-            if LOCAL.search(plain(sent)) or local_phone(s.c, plain(sent)):
+            if LOCAL.search(plain(sent)) or local_phone(s.c, plain(sent)) or (s.c in NOT_HERE_WORDS and NOT_HERE_WORDS[s.c].search(plain(sent))):
                 for rx, roles in ROLES:
                     if re.search(rx, plain(sent), re.I) and roles not in s.roles: s.roles.append(roles); break
                 continue
@@ -140,7 +147,7 @@ def localize(c, slug, F):
     q = dict(p)
     q['sub'] = re.sub(r'Broome(?: and Tioga)? (?:County|counties)', f'{N} County', p['sub'])
     if LOCAL.search(re.sub(r'Broome-Tioga', '', q['sub'])): q['sub'] = f'{N} County, New York' + (' · ' + q['sub'].split(' · ', 1)[1] if ' · ' in q['sub'] and not LOCAL.search(q['sub'].split(' · ', 1)[1]) else '')
-    q['box'] = [[a, g.text(b)] for a, b in p['box']]; q['box'] = [x for x in q['box'] if x[1].strip() and not LOCAL.search(x[0]) and not local_phone(c, plain(x[1]))]
+    q['box'] = [[a, g.text(b)] for a, b in p['box']]; q['box'] = [x for x in q['box'] if x[1].strip() and not LOCAL.search(x[0]) and not local_phone(c, plain(x[1])) and not (c in NOT_HERE_WORDS and NOT_HERE_WORDS[c].search(x[0] + ' ' + plain(x[1])))]
     q['lead'] = [x for x in (g.text(t) for t in p['lead']) if x]
     q['first'] = g.text(p['first'])
     q['which'] = [[a, g.text(b)] for a, b in p.get('which') or []]; q['which'] = [x for x in q['which'] if x[1] and not LOCAL.search(x[0])]
@@ -161,6 +168,13 @@ def localize(c, slug, F):
     # steps that lost their whole body point to the offices box
     first_office = offices[0]['name'] if offices else ''
     q['steps'] = [x for x in q['steps'] if x[1] and not LOCAL.search(x[0])]  # a step whose whole body was local goes; the offices box covers it
+    if slug == 'abuser':  # Dec 17 Dan: DV guides lead with the hotline. The state line is statewide; source 3 in the Broome guide (OPDV).
+        q['first'] = ('<b>If you\'re in danger right now, go to the Safety page.</b> If you can talk safely, call the New York State Domestic and Sexual Violence Hotline at 1-800-942-6906 '
+                      '(text 844-997-2121). It\'s free, confidential and open 24/7.<sup><a href="#s3">3</a></sup>')
+        g.cites.add(3)
+        if not any(h.startswith('Find a safe place') for h, _ in q['steps']):
+            i = next((k for k, (h, _) in enumerate(p['steps']) if h.startswith('Find a safe place')), 1)
+            q['steps'].insert(min(i, len(q['steps'])), ['Find a safe place to stay', 'Call the state hotline at 1-800-942-6906. It can connect you with the nearest domestic violence program and a safe place to stay. Shelter locations are kept confidential.<sup><a href="#s3">3</a></sup>'])
     if not q['first'] and first_office: q['first'] = f'<b>Start with {first_office}.</b> Phone, address and hours are in "Your {N} County offices for this" below.'
     # sources: keep the ones still cited, then add each office's page; renumber
     old = p['sources']; keep = sorted(x for x in g.cites if 1 <= x <= len(old) and not LOCAL.search(old[x - 1]))
@@ -185,7 +199,7 @@ def localize(c, slug, F):
     q['related'] = p['related']
     q['county'] = c
     share = g.kept / g.total if g.total else 0
-    why = '' if share >= MIN_KEEP and q['first'] and q['steps'] and q['lead'] else f'kept {share:.0%} of the text' + ('' if q['first'] else '; lost "Do this first"') + ('' if q['lead'] else '; lost the summary')
+    why = '' if share >= (0.5 if slug == 'abuser' else MIN_KEEP) and q['first'] and q['steps'] and q['lead'] else f'kept {share:.0%} of the text' + ('' if q['first'] else '; lost "Do this first"') + ('' if q['lead'] else '; lost the summary')
     return q, share, why, [f['role'] for f in offices]
 if __name__ == '__main__' and not (len(sys.argv) > 1 and sys.argv[1] == 'render'):
     for c in sys.argv[1:] or ['tioga', 'jefferson']:

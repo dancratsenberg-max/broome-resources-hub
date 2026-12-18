@@ -13,7 +13,7 @@
 """
 import html, json, os, re, sys
 
-HOLD = {'abuser', 'shelter', 'teen-dating'}   # DV hotline numbers: waiting on Dan (Dec 17)
+HOLD = set()   # Dec 17 ~8:48 PM Dan: DV guides may print hotline numbers (the state hotline and each county's DV program); released
 NAME = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 COUNTY = 'broome'  # set in main(); Dec 17 Sarge: one publisher for all three counties
 BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-4256|725-8196')
