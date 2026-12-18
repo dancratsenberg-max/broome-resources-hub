@@ -13,11 +13,16 @@ concurrency:
 jobs:
   read:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
+      - name: Install Crawl4AI if a list asks for it
+        run: |
+          if grep -qiE '^#\s*engine:\s*crawl4ai' staging/read/*.txt 2>/dev/null; then
+            pip install -q crawl4ai && crawl4ai-setup > /dev/null
+          fi
       - name: Read the lists
         env: { JINA_API_KEY: "${{ secrets.JINA_API_KEY }}" }
         run: python3 tools/read/jina_read.py

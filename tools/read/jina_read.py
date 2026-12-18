@@ -4,7 +4,9 @@ How the crew uses it: add a list file staging/read/<job-name>.txt (one web addre
 and push it. The "Read pages" workflow reads each address and saves the text to staging/read/out/<job-name>/<n>-<site>.md,
 plus an index.md saying what worked and what failed. Addresses already saved are skipped, so a list can grow over time.
 The key is NEVER in a file: it comes from the JINA_API_KEY secret. Without it the job still works, just slower
-(20 pages a minute instead of 500)."""
+(20 pages a minute instead of 500).
+For pages Jina can't read (heavy JavaScript sites), put a line "# engine: crawl4ai" in the list: the job then reads
+that list with Crawl4AI (open source, real browser, installed in the job, no key and no credits)."""
 import os, re, sys, time, json, urllib.request, urllib.error, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 KEY = os.environ.get('JINA_API_KEY', '').strip()
@@ -16,10 +18,25 @@ def slug(u):
 def read(url):
     req = urllib.request.Request('https://r.jina.ai/' + url, headers={'Accept': 'text/plain', 'User-Agent': 'ResourceHubs-reader/1.0', **({'Authorization': 'Bearer ' + KEY} if KEY else {})})
     with urllib.request.urlopen(req, timeout=90) as r: return r.read().decode('utf-8', 'replace')
+_C4 = None
+def read_c4(url):
+    """Crawl4AI, open source, run inside the GitHub job: real browser, no key, no credits."""
+    global _C4
+    import asyncio
+    from crawl4ai import AsyncWebCrawler
+    async def go():
+        async with AsyncWebCrawler() as c:
+            r = await c.arun(url=url)
+            if not r.success: raise RuntimeError(r.error_message or 'crawl failed')
+            md = r.markdown
+            return getattr(md, 'raw_markdown', None) or str(md)
+    return asyncio.run(go())
 def run(listfile, budget):
     job = os.path.splitext(os.path.basename(listfile))[0]
     out = os.path.join(ROOT, 'staging/read/out', job); os.makedirs(out, exist_ok=True)
-    urls = [l.strip() for l in open(listfile) if l.strip() and not l.strip().startswith('#')]
+    lines = open(listfile).read().splitlines()
+    engine = 'crawl4ai' if any(re.match(r'#\s*engine:\s*crawl4ai', l, re.I) for l in lines) else 'jina'
+    urls = [l.strip() for l in lines if l.strip() and not l.strip().startswith('#')]
     urls = [u if re.match(r'https?://', u) else 'https://' + u for u in urls]
     idx_path = os.path.join(out, 'index.json'); idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {}
     done = 0
@@ -27,14 +44,14 @@ def run(listfile, budget):
         if idx.get(u, {}).get('ok') or budget <= 0: continue
         name = f'{i:03d}-{slug(u)}.md'
         try:
-            txt = read(u); dead = re.search(r'Target URL returned error (4\d\d|5\d\d)', txt[:600]); ok = len(txt.strip()) > 50 and not dead
-            if ok: open(os.path.join(out, name), 'w', encoding='utf-8').write(f'<!-- read {dt.date.today()} from {u} via Jina Reader -->\n' + txt)
+            txt = read_c4(u) if engine == 'crawl4ai' else read(u); dead = re.search(r'Target URL returned error (4\d\d|5\d\d)', txt[:600]); ok = len(txt.strip()) > 50 and not dead
+            if ok: open(os.path.join(out, name), 'w', encoding='utf-8').write(f'<!-- read {dt.date.today()} from {u} via {"Crawl4AI" if engine == "crawl4ai" else "Jina Reader"} -->\n' + txt)
             idx[u] = {'ok': ok, 'file': name if ok else '', 'chars': len(txt), 'when': dt.datetime.utcnow().isoformat(timespec='seconds') + 'Z', 'note': '' if ok else ('page gone: ' + dead.group(0)[-9:] if dead else 'empty page')}
         except urllib.error.HTTPError as e:
             idx[u] = {'ok': False, 'note': f'HTTP {e.code}', 'when': dt.datetime.utcnow().isoformat(timespec='seconds') + 'Z'}
         except Exception as e:
             idx[u] = {'ok': False, 'note': str(e)[:120], 'when': dt.datetime.utcnow().isoformat(timespec='seconds') + 'Z'}
-        done += 1; budget -= 1; time.sleep(PAUSE)
+        done += 1; budget -= 1; time.sleep(PAUSE if engine == 'jina' else 0.5)
     json.dump(idx, open(idx_path, 'w'), indent=1)
     good = sum(1 for u in urls if idx.get(u, {}).get('ok')); bad = [u for u in urls if u in idx and not idx[u]['ok']]
     with open(os.path.join(out, 'index.md'), 'w') as f:
