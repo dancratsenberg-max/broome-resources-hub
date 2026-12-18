@@ -84,10 +84,17 @@ def facts(c):
         if re.match(r'no |none|there is no', nm, re.I): nm = label or ''
         nm = re.sub(r'\s*\((?:[^()]*\b(?:not|run by|formerly|the county|listed)\b[^()]*)\)', '', nm).strip()
         if not nm: continue
+        # Sally Dec 17: no name cut off mid-phrase. What follows ';' or ': ' is a note shown after the name.
+        parts = re.split(r';\s*|:\s+', nm, maxsplit=1); nm = parts[0].strip()
+        note = parts[1].strip() if len(parts) > 1 and not re.match(r'(?i)yes\b|no\b', parts[1].strip()) else ''
+        if 'eviction' in role.lower() and not note: note = 'evictions are heard in the town or village court where the home is'
+        hrs = '' if re.match(r'(not found|same as)', hours, re.I) else hours.split(';')[0]
+        mo = re.match(r'(?i)main office\s+(?:in\s+)?([A-Z][a-z]+)\s+(.*)', hrs)
+        if mo and mo.group(1).lower() not in addr.lower(): hrs = f'{mo.group(1)} main office hours: {mo.group(2)}'  # Sally Dec 17: never pass main-office hours off as a satellite's
         ad = re.sub(r'^(county page|official|state page)[^:]*:\s*', '', addr, flags=re.I).split(';')[0].split(' (')[0].strip()
-        out[role] = {'role': role, 'name': nm[:80], 'phone': m.group(0),
+        out[role] = {'role': role, 'name': nm[:100], 'note': note[:120], 'phone': m.group(0),
                      'addr': '' if re.match(r'(not found|same as|see )', addr, re.I) else ad[:90],
-                     'hours': '' if re.match(r'(not found|same as)', hours, re.I) else hours.split(';')[0][:70],
+                     'hours': hrs[:90],
                      'url': (url.split() or [''])[0], 'date': date}
     return out
 SENT = re.compile(r'(?<=[.!?])((?:<sup>.*?</sup>)*)\s+(?=[A-Z<"“(])')
@@ -171,7 +178,7 @@ def localize(c, slug, F):
         return x
     q = walk(q); q['sources'] = new
     if offices:
-        rows = ''.join(f"<li><b>{f['name']}</b>: {f['phone']}" + (f", {f['addr']}" if f['addr'] else '') + (f". {f['hours']}" if f['hours'] else '') + f"<sup><a href=\"#s{f['src']}\">{f['src']}</a></sup></li>" for f in offices)
+        rows = ''.join(f"<li><b>{f['name']}</b>" + (f" ({f['note']})" if f.get('note') else '') + f": {f['phone']}" + (f", {f['addr']}" if f['addr'] else '') + (f". {f['hours']}" if f['hours'] else '') + f"<sup><a href=\"#s{f['src']}\">{f['src']}</a></sup></li>" for f in offices)
         q['extra'] = [{'id': 'offices', 'h': f'Your {N} County offices for this', 'html': f'<p>Call first: hours and who qualifies can change.</p><ul>{rows}</ul>'}] + q['extra']
         q['box'] = q['box'] + [[offices[0]['name'], offices[0]['phone'] + f'<sup><a href="#s{offices[0]["src"]}">{offices[0]["src"]}</a></sup>']]
     q['where'] = []

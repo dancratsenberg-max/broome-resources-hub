@@ -14,6 +14,8 @@
 import html, json, os, re, sys
 
 HOLD = {'abuser', 'shelter', 'teen-dating'}   # DV hotline numbers: waiting on Dan (Dec 17)
+NAME = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
+COUNTY = 'broome'  # set in main(); Dec 17 Sarge: one publisher for all three counties
 BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-4256|725-8196')
 CREW = re.compile(r"Draft for Dan|All draft pages|page draft|crew note|for the desk|\b(?:Sarge|Maxine|Sally|Juno|Vinny|Otis)\b|\bPENDING\b|Not on the live site")
 
@@ -26,7 +28,7 @@ BAR_CSS = ('<style>.hubbar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:
 
 def bar(crumb):
     return (BAR_CSS + '<nav class="hubbar" aria-label="Site">'
-            '<a class="home" href="/index.html">Broome Resources Hub</a>'
+            f'<a class="home" href="/index.html">{NAME[COUNTY]} Resources Hub</a>'
             '<a class="hb-home" href="/index.html">⌂ Home</a>'
             '<a href="/situations/index.html">Find My Situation</a>'
             '<a href="/situations/guide/index.html">All situation guides</a>'
@@ -58,12 +60,12 @@ def convert(t, slug, held):
         t = t[:m.start()] + bar(crumb) + t[m.end():]
     t = re.sub(r'<section class="review">.*?</section>', '', t, flags=re.S)
     t = re.sub(r'<meta name="claude:search"[^>]*>\n?', '', t)
-    t = re.sub(r'(<title>[^<]*?)\s*—\s*Broome draft(</title>)', r'\1 · Broome Resources Hub\2', t)
+    t = re.sub(r'(<title>[^<]*?)\s*—\s*(?:Broome|Tioga|Jefferson) draft(</title>)', r'\1 · ' + NAME[COUNTY] + r' Resources Hub\2', t)
     sub = re.search(r'<p class="sub">(.*?)</p>', t, re.S)
     if sub and '<meta name="description"' not in t:
         desc = html.escape(re.sub(r'<[^>]+>', '', html.unescape(sub.group(1))).strip(), quote=True)
         t = t.replace('</title>', f'</title>\n<meta name="description" content="{desc}">', 1)
-    t = t.replace('https://broome.resourcehubs.org/', '/')
+    t = re.sub(r'https://(?:broome|tioga|jefferson)\.resourcehubs\.org/', '/', t)
     for h in held:  # unlink held pages: drop list items, keep plain text elsewhere
         t = re.sub(rf'<li><a href="{h}\.html">.*?</a></li>', '', t)
         t = re.sub(rf'<a href="{h}\.html(#[^"]*)?">(.*?)</a>', r'\2', t)
@@ -83,10 +85,17 @@ def visible(t):
 
 
 def main(county):
+    global COUNTY, HOLD
+    COUNTY = county
+    if county != 'broome':  # T/J: only guides localize.py marked READY (and Sally's check passed); the rest stay unlinked
+        import csv
+        q = list(csv.DictReader(open(f'staging/situations/{county}/queue.csv')))
+        HOLD = HOLD | {r['slug'] for r in q if r['status'] != 'READY'}
     src = f'staging/situations/{county}/html'
     out = f'sites/{county}/situations/guide'
     os.makedirs(out, exist_ok=True)
-    tracker = json.load(open(f'staging/situations/{county}/tracker.json', encoding='utf-8'))
+    tp = f'staging/situations/{county}/tracker.json'
+    tracker = json.load(open(tp if os.path.exists(tp) else 'staging/situations/broome/tracker.json', encoding='utf-8'))  # same slugs in every county
     done, refused, ids = [], [], {}
     for fn in sorted(os.listdir(src)):
         if not fn.endswith('.html') or fn == 'index.html':
@@ -120,14 +129,14 @@ def main(county):
         body.append(f'<section><h2>{html.escape(area)}</h2><ul>{items}</ul></section>')
     page = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<title>Situation guides · Broome Resources Hub</title>'
-            '<meta name="description" content="Step-by-step guides for real-life situations in Broome County, NY: who to call, what to bring, where to go.">'
+            f'<title>Situation guides · {NAME[COUNTY]} Resources Hub</title>'
+            f'<meta name="description" content="Step-by-step guides for real-life situations in {NAME[COUNTY]} County, NY: who to call, what to bring, where to go.">'
             '<style>body{margin:0;font:16.5px/1.6 Inter,system-ui,sans-serif;color:#1b1d21;background:#fff}'
             'main{max-width:1100px;margin:0 auto;padding:8px 18px 40px}h1{font-family:Georgia,serif}'
             'section{break-inside:avoid}ul{padding-left:18px}li{margin:3px 0}a{color:#1f4fa3}'
             '.cols{columns:3 280px;column-gap:28px}@media (prefers-color-scheme:dark){body{background:#121417;color:#e8e9ec}a{color:#8db4ff}}</style>'
             '</head><body>' + bar('Situations › All guides') +
-            '<main><h1>Situation guides</h1><p>Plain-language guides for real-life situations in Broome County: '
+            f'<main><h1>Situation guides</h1><p>Plain-language guides for real-life situations in {NAME[COUNTY]} County: '
             'what to do first, step by step, who may qualify, what to bring, and where to go. '
             'Every guide lists its sources at the bottom.</p><div class="cols">' + ''.join(body) + '</div></main>' + HUBLOOK + '</body></html>')
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
