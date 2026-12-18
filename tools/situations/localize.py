@@ -40,7 +40,7 @@ ROLES = [  # (pattern on the left-out Broome sentence, role labels in Frank's sh
  (r'Legal Aid|LASMNY|legal help|lawyer', ['4 Civil legal aid']),
  (r'Public Defender', ['4 Public defender']),
  (r'\bSTIC\b|Independence Center|independent living', ['5 Independent living center']),
- (r'RISE|domestic violence|\bDV\b|abuser|safe house', ['22 Domestic violence program (office line)', '6 Crime victims / sexual assault']),
+ (r'(?-i:\bRISE\b)|domestic violence|\bDV\b|abuser|safe house', ['22 Domestic violence program (office line)', '6 Crime victims / sexual assault']),
  (r'Crime Victims|CVAC|victim advoca|sexual assault', ['6 Crime victims / sexual assault']),
  (r'Mental Health (Department|Clinic|Dep)|Department of Mental Health|mental health clinic|New Horizons|Lourdes Mental', ['7 County mental health', '7 County mental health / Community Services', '7 Main outpatient mental health clinics']),
  (r'methadone|buprenorphine|Suboxone|\bMAT\b|opioid treatment', ['8 MAT start (methadone / buprenorphine)', '8 Outpatient addiction treatment']),
@@ -127,15 +127,39 @@ def local_phone(c, txt):
         if d[:3] in ('800', '833', '844', '855', '866', '877', '888'): continue  # toll-free lines are mostly statewide/national
         if d and d in BROOME_PH and d not in COUNTY_PH[c]: return True
     return False
+
+# Dec 17 Sally round 2: steps and first lines that lost their only phone or their whole body when Broome places were taken out.
+# Numbers: OVS 1-800-247-8035 (ovs.ny.gov, Runt Dec 17); state hotline 1-800-942-6906 / text 844-997-2121 (opdv.ny.gov);
+# love is respect 1-866-331-9474 / LOVEIS to 22522 (Sally checked vs the Broome card); NAED 866-662-1235 M-F 9-7 ET (Broome source 3).
+EXTRA_STEPS = {
+ 'abuser': [('Heal and rebuild', 'The New York State Office of Victim Services can help pay some costs caused by the abuse, like counseling and medical bills. '
+            'You can apply on your own or with a victim advocate: call 1-800-247-8035 or go to <a href="https://ovs.ny.gov/node/2561">ovs.ny.gov</a>. '
+            'Your county\'s domestic violence and crime victim programs offer free counseling. They are listed under "Your county offices for this" below.')],
+}
+FIRST_OVERRIDE = {
+ 'teen-dating': '<b>Reach out to love is respect:</b> call 1-866-331-9474 or text LOVEIS to 22522, or chat at <a href="https://www.loveisrespect.org">loveisrespect.org</a>. '
+                'It\'s free and confidential, and it\'s for teens, friends and parents too.<sup><a href="#s1">1</a></sup>',
+ 'eating-disorder': '<b>Call the National Alliance for Eating Disorders helpline at 866-662-1235</b> (Monday to Friday, 9 AM to 7 PM Eastern). '
+                    'Licensed therapists answer and can help you find treatment.<sup><a href="#s3">3</a></sup>',
+ 'sexual-assault': '<b>If you\'re hurt or in danger now, use the Get help now button.</b> Otherwise, you can call the New York State Domestic and Sexual Violence Hotline at '
+                   '1-800-942-6906 (text 844-997-2121). It\'s free, confidential and open 24/7 (<a href="https://opdv.ny.gov/">opdv.ny.gov</a>). '
+                   'You can get a forensic exam at any hospital emergency department at no cost.<sup><a href="#s1">1</a></sup>',
+}
+DANGLE = re.compile(r'^(?:It|Its|It\'s|They|Their|Them|This (?:program|group|office|center|agency|service)|The (?:program|group|office|center|agency|service|line|shelter)|He|She)\b')
 class G:
     def __init__(s, c=''): s.c = c; s.kept = s.total = 0; s.roles = []; s.cites = set()
     def text(s, html):
         """Keep the sentences that name nothing local; collect the roles of the ones left out."""
         if not html: return html
-        keep = []
+        keep = []; dropped_prev = False
         for sent in split(html):
             s.total += len(plain(sent))
+            # Dec 17 Sally P1: a sentence that only points back at a dropped one ("It offers...") goes with it
+            if dropped_prev and DANGLE.match(plain(sent).strip()):
+                continue
+            dropped_prev = False
             if LOCAL.search(plain(sent)) or local_phone(s.c, plain(sent)) or (s.c in NOT_HERE_WORDS and NOT_HERE_WORDS[s.c].search(plain(sent))):
+                dropped_prev = True
                 for rx, roles in ROLES:
                     if re.search(rx, plain(sent), re.I) and roles not in s.roles: s.roles.append(roles); break
                 continue
@@ -171,7 +195,10 @@ def localize(c, slug, F):
         if f and f not in offices: offices.append(f)
     # steps that lost their whole body point to the offices box
     first_office = offices[0]['name'] if offices else ''
+    _old_heads = [h for h, _ in q['steps']]
     q['steps'] = [x for x in q['steps'] if x[1] and not LOCAL.search(x[0])]  # a step whose whole body was local goes; the offices box covers it
+    for h, body in EXTRA_STEPS.get(slug, []):  # Dec 17 Sally P2: steps whose Broome body was all local, rebuilt from statewide sources
+        if h not in [x[0] for x in q['steps']] and h in _old_heads: q['steps'].append([h, body]); g.cites.update(int(x) for x in re.findall(r'href="#s(\d+)"', body))
     if slug == 'abuser':  # Dec 17 Dan: DV guides lead with the hotline. The state line is statewide; source 3 in the Broome guide (OPDV).
         q['first'] = ('<b>If you\'re in danger right now, go to the Safety page.</b> If you can talk safely, call the New York State Domestic and Sexual Violence Hotline at 1-800-942-6906 '
                       '(text 844-997-2121). It\'s free, confidential and open 24/7.<sup><a href="#s3">3</a></sup>')
@@ -179,6 +206,15 @@ def localize(c, slug, F):
         if not any(h.startswith('Find a safe place') for h, _ in q['steps']):
             i = next((k for k, (h, _) in enumerate(p['steps']) if h.startswith('Find a safe place')), 1)
             q['steps'].insert(min(i, len(q['steps'])), ['Find a safe place to stay', 'Call the state hotline at 1-800-942-6906. It can connect you with the nearest domestic violence program and a safe place to stay. Shelter locations are kept confidential.<sup><a href="#s3">3</a></sup>'])
+    # Dec 17 Sally: menu lines point at step numbers; renumber them to the steps that are left, or send them to the offices list
+    newpos = {i + 1: next((k + 1 for k, (h, _) in enumerate(q['steps']) if h == oh), None) for i, oh in enumerate(_old_heads)}
+    def _repoint(t):
+        def one(m):
+            n = newpos.get(int(m.group(1)))
+            return f'See step {n}.' if n else f'See "Your {N} County offices for this" below.'
+        return re.sub(r'See step (\d+)\.', one, t)
+    q['which'] = [[a, re.sub(r'<sup>.*?</sup>', '', _repoint(b))] for a, b in q['which']]
+    if slug in FIRST_OVERRIDE: q['first'] = FIRST_OVERRIDE[slug]; g.cites.update(int(x) for x in re.findall(r'href="#s(\d+)"', q['first']))
     if not q['first'] and first_office: q['first'] = f'<b>Start with {first_office}.</b> Phone, address and hours are in "Your {N} County offices for this" below.'
     # sources: keep the ones still cited, then add each office's page; renumber
     old = p['sources']; keep = sorted(x for x in g.cites if 1 <= x <= len(old) and not LOCAL.search(old[x - 1]))
@@ -187,6 +223,7 @@ def localize(c, slug, F):
         new.append(f"{f['name']}: official page {f['url']}. Read {f['date'] or 'Dec 17, 2026'} (Frank; county office facts sheet)."); f['src'] = len(new)
     def fix(s):
         if not isinstance(s, str): return s
+        s = s.replace('https://broome.resourcehubs.org/', f'https://{c}.resourcehubs.org/')
         s = re.sub(r'<sup><a href="#s(\d+)">\d+</a></sup>', lambda m: f'<sup><a href="#s{renum[int(m.group(1))]}">{renum[int(m.group(1))]}</a></sup>' if int(m.group(1)) in renum else '', s)
         return s
     def walk(x):
