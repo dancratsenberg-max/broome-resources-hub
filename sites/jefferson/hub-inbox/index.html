@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Hub inbox · Resource Hubs</title>
+<!-- forms also email the county inbox (NOTIFY_HOOK, Dec 16) -->
+<style>
+:root{color-scheme:dark}
+body{margin:0;font:16px/1.45 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;background:#071a52;color:#fff7e6}
+.wrap{max-width:980px;margin:0 auto;padding:22px 16px 60px}
+h1{margin:0 0 4px;font-size:1.7rem}
+.sub{opacity:.85;margin:0 0 18px}
+form{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+input{flex:1;min-width:220px;padding:10px 12px;border-radius:12px;border:1px solid #6d86c9;background:#0d2370;color:#fff;font:inherit}
+button{padding:10px 16px;border-radius:999px;border:0;background:#f1d6a2;color:#0d2138;font:700 15px system-ui,sans-serif;cursor:pointer}
+button.ghost{background:transparent;color:#f1d6a2;border:1px solid #f1d6a2}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.filters button{background:#122b7a;color:#fff;border:1px solid #3f5cb3;font-weight:600}
+.filters button[aria-pressed=true]{background:#f1d6a2;color:#0d2138}
+.item{border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:14px 16px;margin:0 0 12px;background:rgba(10,30,100,.6)}
+.item h2{margin:0 0 4px;font-size:1.1rem;color:#e8c46a}
+.meta{font-size:.9rem;opacity:.8;margin:0 0 8px}
+dl{display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:4px 12px;margin:0}
+dt{opacity:.8}dd{margin:0;white-space:pre-wrap;word-break:break-word}
+.st{min-height:1.4em}
+a{color:#f1d6a2}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <h1>Hub inbox</h1>
+ <p class="sub">Everything people sent through the Hub forms on all three Hubs (Start a group, group news, volunteer asks, neighbor asks), waiting for a person to look at it. Opens for a signed-in Hub admin or reviewer, or with the Hub's review code.</p>
+ <form id="f" autocomplete="off">
+  <input id="code" type="password" placeholder="Review code" aria-label="Review code" autocomplete="current-password">
+  <button type="submit">Open inbox</button>
+  <button type="button" class="ghost" id="forget">Forget code on this device</button>
+ </form>
+ <p class="st" id="st" role="status" aria-live="polite"></p>
+ <div class="filters" id="filters" hidden></div>
+ <div id="list"></div>
+</main>
+<script>
+(function(){
+ var $=function(s){return document.querySelector(s)};
+ var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+ var NAMES={group_request:'Start a group',group_news:'Group news',volunteer_request:'Volunteer request',neighbor_ask:'Neighbor ask'};
+ var items=[],kind='all';
+ function getCode(){try{return sessionStorage.getItem('hub-inbox-code')||''}catch(e){return''}}
+ function setCode(v){try{v?sessionStorage.setItem('hub-inbox-code',v):sessionStorage.removeItem('hub-inbox-code')}catch(e){}}
+ function draw(){
+  var shown=items.filter(function(x){return kind==='all'||x.kind===kind});
+  var kinds={};items.forEach(function(x){kinds[x.kind]=(kinds[x.kind]||0)+1});
+  var f=$('#filters');f.hidden=!items.length;
+  f.innerHTML=[['all','Everything ('+items.length+')']].concat(Object.keys(kinds).map(function(k){return[k,(NAMES[k]||k)+' ('+kinds[k]+')']})).map(function(b){return'<button type="button" data-k="'+esc(b[0])+'" aria-pressed="'+(kind===b[0])+'">'+esc(b[1])+'</button>'}).join('');
+  f.querySelectorAll('button').forEach(function(b){b.onclick=function(){kind=b.dataset.k;draw()}});
+  $('#list').innerHTML=shown.length?shown.map(function(x){
+   var p=x.payload||{},fl=p.fields||{};
+   var title=fl['Group name']||fl['Your group']||fl['The update, in one line']||NAMES[x.kind]||x.kind;
+   var when=new Date(x.created_at);
+   return '<article class="item"><h2>'+esc(title)+'</h2><p class="meta">#'+esc(x.id)+' · '+esc(NAMES[x.kind]||x.kind)+' · '+esc((p.county||'').replace(/^./,function(c){return c.toUpperCase()}))+' · '+esc(when.toLocaleString())+(p.page?' · from '+esc(p.page):'')+'</p><dl>'+
+    Object.keys(fl).map(function(k){return'<dt>'+esc(k)+'</dt><dd>'+esc(fl[k])+'</dd>'}).join('')+
+    (p.email?'<dt>Reply to</dt><dd><a href="mailto:'+esc(p.email)+'?subject='+encodeURIComponent('About your note to the Hub: '+title)+'">'+esc(p.email)+'</a> (private, never shown)</dd>':'')+
+    '</dl><div class="acts">'+(x.kind==='group_request'?'<button type="button" data-a="approve" data-id="'+esc(x.id)+'">Approve: put the group card on the site</button>':'')+
+    '<button type="button" class="ghost" data-a="close" data-id="'+esc(x.id)+'">Done</button><button type="button" class="ghost" data-a="decline" data-id="'+esc(x.id)+'">Decline</button></div></article>';
+  }).join(''):(items.length?'<p>Nothing of that kind.</p>':'');
+  document.querySelectorAll('.acts button').forEach(function(b){b.onclick=function(){act(b.dataset.a,b.dataset.id,b)}});
+ }
+ async function act(a,id,b){
+  var words={approve:'Approve and publish this group card?',close:'Mark this done? It leaves the inbox.',decline:'Decline this? It leaves the inbox.'};
+  if(!confirm(words[a]))return;
+  b.disabled=true;
+  try{
+   var hd={'content-type':'application/json'};if(getCode())hd.authorization='Bearer '+getCode();var r=await fetch('/api/hub-send'+(getCode()?'':'?review=1'),{method:'POST',headers:hd,credentials:'same-origin',body:JSON.stringify({id:id,action:a})});
+   var j=await r.json().catch(function(){return{}});
+   if(r.ok&&j.ok){items=items.filter(function(x){return String(x.id)!==String(id)});$('#st').textContent=a==='approve'?'Approved. The group card is on the Community Groups page now.':'Done. '+items.length+' left.';draw()}
+   else{b.disabled=false;$('#st').textContent=j.error||('That did not work ('+r.status+').')}
+  }catch(e){b.disabled=false;$('#st').textContent='Could not reach the server.'}
+ }
+ async function load(code){
+  $('#st').textContent='Opening…';
+  try{
+   var r=await fetch('/api/hub-send',{headers:code?{authorization:'Bearer '+code}:{},credentials:'same-origin',cache:'no-store'});
+   var j=await r.json().catch(function(){return{}});
+   if(!r.ok||!j.ok){if(!code){$('#st').textContent='Sign in with your Hub account (admin or reviewer), or enter the review code.';return}$('#st').textContent=r.status===403?'That review code did not work.':'Could not open the inbox ('+r.status+').';setCode('');return}
+   if(code)setCode(code);else $('#f').hidden=true;items=j.items||[];
+   $('#st').textContent=items.length?items.length+' waiting. Newest first.':'Nothing waiting right now.';
+   draw();
+  }catch(e){$('#st').textContent='Could not reach the inbox. Check the connection and try again.'}
+ }
+ $('#f').onsubmit=function(e){e.preventDefault();var v=$('#code').value.trim();if(v)load(v)};
+ $('#forget').onclick=function(){setCode('');items=[];draw();$('#code').value='';$('#st').textContent='Forgotten on this device.'};
+ var c=getCode();load(c||'');
+})();
+</script>
+</body>
+</html>
