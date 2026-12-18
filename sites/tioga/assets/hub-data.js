@@ -11,7 +11,7 @@ var TOWNS=['Binghamton','Johnson City','Endicott','Vestal','Conklin','Kirkwood',
 var ROOT=(document.documentElement.dataset.root||'..').replace(/\/$/,'');      // path from this page to the new tree's root
 var LIVE=(document.documentElement.dataset.live||'');                        // '' on the Hub itself (same origin)
 function txt(h){var d=document.createElement('div');d.innerHTML=h;return (d.textContent||'').trim();}
-function town(t,a,d){t=(t||'').trim().replace(/\.$/,'');var T=t.replace(/\b\w/g,function(c){return c.toUpperCase()});if(TOWNS.indexOf(T)>=0)return T;var s=((a||'')+' '+(d||'')).toLowerCase();for(var i=0;i<TOWNS.length;i++)if(s.indexOf(TOWNS[i].toLowerCase())>=0)return TOWNS[i];return 'Statewide / other';}
+function town(t,a,d){t=(t||'').trim().replace(/\.$/,'');var T=t.replace(/\b\w/g,function(c){return c.toUpperCase()});if(TOWNS.indexOf(T)>=0)return T;if(T&&!/^(statewide|other|online|national|n\/a)/i.test(T))return T;/* Dec 18 Sarge (Maxine audit): keep the card's own town; the list above only knew Broome towns, so Nichols, Watertown and the rest fell into Statewide and vanished under the county-only filter */var s=((a||'')+' '+(d||'')).toLowerCase();for(var i=0;i<TOWNS.length;i++)if(s.indexOf(TOWNS[i].toLowerCase())>=0)return TOWNS[i];return 'Statewide / other';}
 function cards(html){
   var doc=new DOMParser().parseFromString(html,'text/html'),out=[];
   doc.querySelectorAll('details.lrow').forEach(function(c){
