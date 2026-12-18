@@ -1,0 +1,30 @@
+name: Read pages (Jina Reader)
+# Crew drops staging/read/<job>.txt (one web address per line); this saves each page's text to staging/read/out/<job>/.
+on:
+  push:
+    branches: [main]
+    paths: ["staging/read/*.txt"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: read-pages
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Read the lists
+        env: { JINA_API_KEY: "${{ secrets.JINA_API_KEY }}" }
+        run: python3 tools/read/jina_read.py
+      - name: Save the text
+        run: |
+          git add staging/read/out
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "Read pages"; git config user.email "sarge@resourcehubs.org"
+          git commit -qm "Read pages: saved page text (staging/read/out)"
+          git pull -q --rebase origin main && git push -q origin HEAD:main
