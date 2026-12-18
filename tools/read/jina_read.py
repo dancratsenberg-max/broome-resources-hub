@@ -27,9 +27,9 @@ def run(listfile, budget):
         if idx.get(u, {}).get('ok') or budget <= 0: continue
         name = f'{i:03d}-{slug(u)}.md'
         try:
-            txt = read(u); ok = len(txt.strip()) > 50
+            txt = read(u); dead = re.search(r'Target URL returned error (4\d\d|5\d\d)', txt[:600]); ok = len(txt.strip()) > 50 and not dead
             if ok: open(os.path.join(out, name), 'w', encoding='utf-8').write(f'<!-- read {dt.date.today()} from {u} via Jina Reader -->\n' + txt)
-            idx[u] = {'ok': ok, 'file': name if ok else '', 'chars': len(txt), 'when': dt.datetime.utcnow().isoformat(timespec='seconds') + 'Z', 'note': '' if ok else 'empty page'}
+            idx[u] = {'ok': ok, 'file': name if ok else '', 'chars': len(txt), 'when': dt.datetime.utcnow().isoformat(timespec='seconds') + 'Z', 'note': '' if ok else ('page gone: ' + dead.group(0)[-9:] if dead else 'empty page')}
         except urllib.error.HTTPError as e:
             idx[u] = {'ok': False, 'note': f'HTTP {e.code}', 'when': dt.datetime.utcnow().isoformat(timespec='seconds') + 'Z'}
         except Exception as e:
