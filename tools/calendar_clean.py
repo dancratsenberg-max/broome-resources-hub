@@ -16,7 +16,7 @@ Nothing is guessed: times come only from the master's structured schedule or the
 existing row. Run: python3 tools/calendar_clean.py [broome tioga jefferson]"""
 import json, re, sys, datetime, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from hours_parse import parse as parse_hours
+from hours_parse import parse as parse_hours, parse_monthly
 TODAY = datetime.date.today().isoformat()
 HELP = ('food-assistance--', 'community-meals--', 'everyday-essentials--', 'holiday-and-seasonal-help--holiday-meals',
         'holiday-and-seasonal-help--seasonal-food-distributions', 'meetings-and-support-groups--')
@@ -95,6 +95,9 @@ def clean(c):
                                   'loc': ', '.join(x for x in [w.get('addr'), w.get('town')] if x), 'url': w.get('source', '')})
             continue
         if r and on(r, BASICS) and not on(r, ('food-assistance--', 'community-meals--')): w['cat'] = 'Clothing & basics'
+        if r and not r.get('schedule') and not parse_hours(r.get('hours')) and parse_monthly(r.get('hours')):
+            # an old row said "every Tuesday" for a 1st-Tuesday pantry: the place's own text wins (Dec 17 Sarge)
+            w = dict(w, days=[], mdays=[{'n': x['n'], 'd': x['day'], 'start': x['start'], 'end': x['end']} for x in parse_monthly(r.get('hours'))], hoursText=str(r.get('hours'))[:160])
         seen.add(w['id']); keep.append(w)
     added = 0
     nohours = []
@@ -103,6 +106,15 @@ def clean(c):
         if not r.get('schedule'):
             ph = parse_hours(r.get('hours'))
             if ph: r = dict(r, schedule=ph, _from_hours=True)
+        monthly = [] if r.get('schedule') else parse_monthly(r.get('hours'))
+        if monthly:  # Dec 17 Sarge (Dan: rural church pantries run once or twice a month)
+            nm = r.get('name') or ''
+            if not (ONEOFF.search(nm) or NOTFOOD.search(nm)) and (on(r, BASICS) or (on(r, FOODADD) and FOODWORD.search(nm + ' ' + (r.get('what') or '')))):
+                row = row_from(dict(r, schedule=[]), 'Clothing & basics' if on(r, BASICS) and not on(r, ('food-assistance--', 'community-meals--')) else 'Food & meals')
+                row['mdays'] = [{'n': x['n'], 'd': x['day'], 'start': x['start'], 'end': x['end']} for x in monthly]
+                row['hoursText'] = str(r.get('hours'))[:160]
+                keep.append(row); seen.add(r['id']); added += 1
+                continue
         if not r.get('schedule'):
             nm = r.get('name') or ''
             if not (ONEOFF.search(nm) or NOTFOOD.search(nm)) and (on(r, BASICS) or (on(r, FOODADD) and FOODWORD.search(nm + ' ' + (r.get('what') or '')))):

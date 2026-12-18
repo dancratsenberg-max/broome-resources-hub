@@ -105,3 +105,37 @@ if __name__ == '__main__':
             if not any(s.startswith(('food-assistance--', 'community-meals--', 'everyday-essentials--')) for s in r.get('shelves') or []): continue
             p = parse(r['hours'])
             print(r['id'], str(r['hours'])[:90], '=>', ' '.join('%s %s-%s' % ('SMTWTFS'[x['day']], x['start'], x['end']) for x in p) or '-')
+
+# ---- Monthly days (Dec 17 Sarge; Dan: rural church pantries run once or twice a month) ----
+NTH = {'1st': 1, 'first': 1, '2nd': 2, 'second': 2, '3rd': 3, 'third': 3, '4th': 4, 'fourth': 4, 'last': -1}
+MONTHS = re.compile(r'\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b(?!\s*(?:each|every))', re.I)
+def parse_monthly(text):
+    """'3rd Wednesday of each month, 4-6PM' -> [{'n':3,'day':3,'start':'16:00','end':'18:00'}]. Same caution as parse():
+    nothing seasonal, no year, no 'except', and the time must have AM/PM. Returns [] when unsure."""
+    t = str(text or '').strip()
+    if not t or re.search(r'volunteer|summer|season|\b20\d\d\b|except|varies|variable|call for (?:dates|schedule)', t, re.I): return []
+    if MONTHS.search(re.sub(r'\bmonth(ly)?\b', '', t, flags=re.I)): return []   # "January - October: ..." is seasonal
+    out = []
+    for piece in re.split(r';|\n|\.\s+(?=[A-Z])', t):
+        m = re.search(r'\b((?:1st|2nd|3rd|4th|first|second|third|fourth|last)(?:\s*(?:,|and|&)\s*(?:1st|2nd|3rd|4th|first|second|third|fourth|last))*)\s+(' + DAYN + r')(?:\s+of\s+(?:each|every|the)\s+month|\s+monthly|\s+each\s+month)?', piece, re.I)
+        if not m: continue
+        ns = [NTH[x.lower()] for x in re.findall(r'1st|2nd|3rd|4th|first|second|third|fourth|last', m.group(1), re.I)]
+        day = D[m.group(2)[:3].lower()]
+        rest = re.sub(r'(\d)\s*noon', r'\1pm', piece[m.end():], flags=re.I)
+        rest = re.sub(r'(-|–|—|\bto)\s*noon\b', r'\1 12pm', rest, flags=re.I)
+        tt = [x for g in RANGE.finditer(rest) for x in _times(g.group(0))]
+        if not tt: continue
+        for n in ns:
+            for s_, e_ in tt: out.append({'n': n, 'day': day, 'start': s_, 'end': e_})
+    return out
+def monthly_dates(rule, start, days=60):
+    """Dates (datetime.date) in the next `days` days that match {'n','day'} (0=Sun)."""
+    import datetime as _dt
+    res = []
+    for i in range(days):
+        d = start + _dt.timedelta(days=i)
+        if (d.weekday() + 1) % 7 != rule['day']: continue
+        nth = (d.day - 1) // 7 + 1
+        last = (d + _dt.timedelta(days=7)).month != d.month
+        if rule['n'] == nth or (rule['n'] == -1 and last): res.append(d)
+    return res

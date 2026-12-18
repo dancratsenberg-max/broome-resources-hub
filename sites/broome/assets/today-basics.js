@@ -31,7 +31,9 @@
     var out = [];
     (D.weekly || []).forEach(function (w) {
       if (w.cat !== cat || !townOk(w.town || w.addr)) return;
-      (w.days || []).forEach(function (x) {
+      // Dec 17 Sarge: monthly slots ("3rd Wednesday") count only on that date; n = -1 means the last one in the month
+      var iso = addDays(NOW.iso, SEL_OFF), dom = +iso.slice(8, 10), nth = Math.floor((dom - 1) / 7) + 1, isLast = addDays(iso, 7).slice(5, 7) !== iso.slice(5, 7);
+      (w.days || []).concat((w.mdays || []).filter(function (x) { return x.n === nth || (x.n === -1 && isLast); })).forEach(function (x) {
         if (x.d !== selDow()) return;
         var s = toMin(x.start), e = toMin(x.end), st = 'later';
         // Dec 16 Sarge (Maxine audit): drop impossible slots (66:00, end before start); an all-day 00:00-23:59 slot is a
