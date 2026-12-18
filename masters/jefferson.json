@@ -40258,25 +40258,27 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "not on the Office for the Aging meal-site list (its only Legion site is in Alexandria Bay); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10087",
-"name": "Community meal at 26816 Ny 342",
-"category": "Food pantries",
+"name": "Senior Community Meal — Calcium Community Church",
+"category": "Senior congregate meals",
 "county": "Jefferson",
 "town": "Calcium",
-"address": "26816 Ny 342, Calcium, NY 13616",
-"phone": "",
-"source": "",
-"description": "Program types: Soup Kitchens",
-"hours": "",
+"address": "26816 State Route 342, Calcium, NY 13616",
+"phone": "(315) 771-3616",
+"source": "https://www.jeffersoncountyny.gov/nutrition-program",
+"description": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
+"hours": "Tue 11:00 AM-1:00 PM",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Community Meals",
+"sub": "Senior congregate meals",
 "delivery": null,
-"title": "Community Meal/Soup Kitchen",
-"what": "Program types: Soup Kitchens",
+"title": "Senior Community Meal — Calcium Community Church",
+"what": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
 "who": "Calcium Community Church",
 "website": "",
 "email": "",
@@ -40288,31 +40290,43 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-pantries"
+"community-meals--senior-congregate-meals",
+"seniors--senior-meals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"title_was": "Community Meal/Soup Kitchen",
+"address_was": "26816 Ny 342, Calcium, NY 13616",
+"shelves_was": [
+"food-assistance--food-pantries"
+],
+"lane_was": "Food Assistance",
+"sub_was": "Food pantries",
+"category_was": "Food pantries",
+"description_was": "Program types: Soup Kitchens",
+"what_was": "Program types: Soup Kitchens",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10088",
-"name": "Community meal at Centennial Apartments",
-"category": "Food pantries",
+"name": "Senior Community Meal — Centennial Apartments",
+"category": "Senior congregate meals",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1010 Washington Street, Watertown, NY 13601",
-"phone": "",
-"source": "",
-"description": "Program types: Soup Kitchens",
-"hours": "",
+"phone": "(315) 785-3191",
+"source": "https://www.jeffersoncountyny.gov/nutrition-program",
+"description": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
+"hours": "Wed, Fri 11:00 AM-1:00 PM",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Community Meals",
+"sub": "Senior congregate meals",
 "delivery": null,
-"title": "Community Meal/Soup Kitchen",
-"what": "Program types: Soup Kitchens",
+"title": "Senior Community Meal — Centennial Apartments",
+"what": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
 "who": "Centennial Apartments",
 "website": "",
 "email": "",
@@ -40324,31 +40338,42 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-pantries"
+"community-meals--senior-congregate-meals",
+"seniors--senior-meals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"title_was": "Community Meal/Soup Kitchen",
+"shelves_was": [
+"food-assistance--food-pantries"
+],
+"lane_was": "Food Assistance",
+"sub_was": "Food pantries",
+"category_was": "Food pantries",
+"description_was": "Program types: Soup Kitchens",
+"what_was": "Program types: Soup Kitchens",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10089",
-"name": "Community meal at Lyme Community Center Farmers Market",
-"category": "Food pantries",
+"name": "Senior Community Meal — The Copley House (Chaumont)",
+"category": "Senior congregate meals",
 "county": "Jefferson",
 "town": "Chaumont",
 "address": "12030 Ny-12e, Chaumont, NY 13622",
-"phone": "",
-"source": "",
-"description": "Program types: Soup Kitchens",
+"phone": "(315) 405-5074",
+"source": "https://www.jeffersoncountyny.gov/nutrition-program",
+"description": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
 "hours": "",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Community Meals",
+"sub": "Senior congregate meals",
 "delivery": null,
-"title": "Community Meal/Soup Kitchen",
-"what": "Program types: Soup Kitchens",
+"title": "Senior Community Meal — The Copley House (Chaumont)",
+"what": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
 "who": "Copley House",
 "website": "",
 "email": "",
@@ -40360,13 +40385,25 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-pantries"
+"community-meals--senior-congregate-meals",
+"seniors--senior-meals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"title_was": "Community Meal/Soup Kitchen",
+"hours_note": "Two Mondays a month, 11:00 AM-1:00 PM. Call to reserve and ask which Mondays.",
+"shelves_was": [
+"food-assistance--food-pantries"
+],
+"lane_was": "Food Assistance",
+"sub_was": "Food pantries",
+"category_was": "Food pantries",
+"description_was": "Program types: Soup Kitchens",
+"what_was": "Program types: Soup Kitchens",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-1009",
@@ -40413,21 +40450,21 @@
 },
 {
 "id": "JE-10090",
-"name": "Community meal at Town Of Alexandria Recreation Center",
-"category": "Food pantries",
+"name": "Senior Community Meal — Gordon Courts (Alexandria Bay)",
+"category": "Senior congregate meals",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "39 Bolton Ave, ALEXANDRIA BAY, NY 13607",
-"phone": "",
-"source": "",
-"description": "Program types: Soup Kitchens",
-"hours": "",
+"phone": "(315) 785-3191",
+"source": "https://www.jeffersoncountyny.gov/nutrition-program",
+"description": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
+"hours": "Mon, Wed, Fri 11:00 AM-1:00 PM",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Community Meals",
+"sub": "Senior congregate meals",
 "delivery": null,
-"title": "Community Meal/Soup Kitchen",
-"what": "Program types: Soup Kitchens",
+"title": "Senior Community Meal — Gordon Courts (Alexandria Bay)",
+"what": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
 "who": "Gordon Courts",
 "website": "",
 "email": "",
@@ -40439,31 +40476,42 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-pantries"
+"community-meals--senior-congregate-meals",
+"seniors--senior-meals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"title_was": "Community Meal/Soup Kitchen",
+"shelves_was": [
+"food-assistance--food-pantries"
+],
+"lane_was": "Food Assistance",
+"sub_was": "Food pantries",
+"category_was": "Food pantries",
+"description_was": "Program types: Soup Kitchens",
+"what_was": "Program types: Soup Kitchens",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10091",
-"name": "Community meal at East Hills Apartments",
-"category": "Food pantries",
+"name": "Senior Community Meal — Midtown Towers (Watertown)",
+"category": "Senior congregate meals",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "142 Mechanic Street, WATERTOWN, NY 13601",
-"phone": "",
-"source": "",
-"description": "Program types: Soup Kitchens",
-"hours": "",
+"phone": "(315) 785-3191",
+"source": "https://www.jeffersoncountyny.gov/nutrition-program",
+"description": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
+"hours": "Mon, Thu 11:00 AM-1:00 PM",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Community Meals",
+"sub": "Senior congregate meals",
 "delivery": null,
-"title": "Community Meal/Soup Kitchen",
-"what": "Program types: Soup Kitchens",
+"title": "Senior Community Meal — Midtown Towers (Watertown)",
+"what": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
 "who": "MIDTOWN TOWERS NUTRITION SITE",
 "website": "",
 "email": "",
@@ -40475,31 +40523,42 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-pantries"
+"community-meals--senior-congregate-meals",
+"seniors--senior-meals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"title_was": "Community Meal/Soup Kitchen",
+"shelves_was": [
+"food-assistance--food-pantries"
+],
+"lane_was": "Food Assistance",
+"sub_was": "Food pantries",
+"category_was": "Food pantries",
+"description_was": "Program types: Soup Kitchens",
+"what_was": "Program types: Soup Kitchens",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10092",
-"name": "Community meal at Paynter Senior Citizens Center",
-"category": "Food pantries",
+"name": "Senior Community Meal — Paynter Center (Clayton)",
+"category": "Senior congregate meals",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "914 Strawberry Lane, CLAYTON, NY 13624",
-"phone": "",
-"source": "",
-"description": "Program types: Soup Kitchens",
-"hours": "",
+"phone": "(315) 686-3553",
+"source": "https://www.jeffersoncountyny.gov/nutrition-program",
+"description": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
+"hours": "Tue, Thu 11:00 AM-1:00 PM",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Community Meals",
+"sub": "Senior congregate meals",
 "delivery": null,
-"title": "Community Meal/Soup Kitchen",
-"what": "Program types: Soup Kitchens",
+"title": "Senior Community Meal — Paynter Center (Clayton)",
+"what": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
 "who": "PAYNTER CENTER NUTRITION SITE",
 "website": "",
 "email": "",
@@ -40511,31 +40570,42 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-pantries"
+"community-meals--senior-congregate-meals",
+"seniors--senior-meals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"title_was": "Community Meal/Soup Kitchen",
+"shelves_was": [
+"food-assistance--food-pantries"
+],
+"lane_was": "Food Assistance",
+"sub_was": "Food pantries",
+"category_was": "Food pantries",
+"description_was": "Program types: Soup Kitchens",
+"what_was": "Program types: Soup Kitchens",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10093",
-"name": "Community meal at Skyline Apartments",
-"category": "Food pantries",
+"name": "Senior Community Meal — Skyline Apartments",
+"category": "Senior congregate meals",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "454 Mill Street, Watertown, NY 13601",
-"phone": "",
-"source": "",
-"description": "Program types: Soup Kitchens",
-"hours": "",
+"phone": "(315) 785-3191",
+"source": "https://www.jeffersoncountyny.gov/nutrition-program",
+"description": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
+"hours": "Tue, Thu 11:00 AM-1:00 PM",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Community Meals",
+"sub": "Senior congregate meals",
 "delivery": null,
-"title": "Community Meal/Soup Kitchen",
-"what": "Program types: Soup Kitchens",
+"title": "Senior Community Meal — Skyline Apartments",
+"what": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
 "who": "Skyline Apartments",
 "website": "",
 "email": "",
@@ -40547,13 +40617,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-pantries"
+"community-meals--senior-congregate-meals",
+"seniors--senior-meals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"title_was": "Community Meal/Soup Kitchen",
+"shelves_was": [
+"food-assistance--food-pantries"
+],
+"lane_was": "Food Assistance",
+"sub_was": "Food pantries",
+"category_was": "Food pantries",
+"description_was": "Program types: Soup Kitchens",
+"what_was": "Program types: Soup Kitchens",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10094",
@@ -40589,7 +40670,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Community Meal/Soup Kitchen",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "United Way of NNY is not an Office for the Aging meal site; Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10095",
@@ -87124,10 +87207,10 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "119 S Hamilton St, Watertown, NY 13601-3530",
-"phone": "+13157776643",
-"source": "https://communitymealsatemmanuel.weebly.com/",
+"phone": "315-777-6643",
+"source": "https://www.emmanuelchurchucc.org/",
 "description": "Community Meals @ Emmanuel, a community meal program at 119 S. Hamilton St., Watertown, where everyone is welcome; the program depends on the support of partners and volunteers.",
-"hours": "Dinner served Monday-Friday 5:00 pm to 7:00 pm; pantry available Monday, Wednesday, and Friday 4:30 pm to 7:00 pm",
+"hours": "Mon-Fri 5:00-7:00 PM",
 "schedule": null,
 "lane": "Community Meals",
 "sub": "Community dinners",
@@ -87157,7 +87240,12 @@
 "Take-out if food is available at the end of the night"
 ],
 "checked_url": "https://communitymealsatemmanuel.weebly.com/meals.html",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"hours_was": "Dinner served Monday-Friday 5:00 pm to 7:00 pm; pantry available Monday, Wednesday, and Friday 4:30 pm to 7:00 pm",
+"hours_note": "Dine-in only. Doors open 4:30-7:30 PM.",
+"source_was": "https://communitymealsatemmanuel.weebly.com/",
+"phone_was": "+13157776643",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-1880",
@@ -129716,8 +129804,8 @@
 "category": "Veterans",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "165 Mechanic St, Watertown, NY 13601-2677",
-"phone": "+13157650975",
+"address": "165 East Mechanic St, Suite A, Watertown, NY 13601",
+"phone": "315-765-0975 ext. 602",
 "source": "http://www.ucdevelopment.org/",
 "description": "The listed site belongs to the Utica Center for Development, Inc. (a 501(c)(3) not-for-profit), which operates the Watertown veterans office: 'Watertown Office, 165 Mechanic St, Watertown NY 13601, 315-681-6294' (other offices: Utica, 726 Washington St, (315) 765-0975; Rome; Oneonta). Mission: 'The Utica Center for Development was organized to render quality professional development and assistance to the community in a vast array of fields. To utilize assets given, to improve the quality of life for the residents within our service area. To fulfill any unmet needs within the following populati",
 "hours": "Monday-Friday: 8 AM-3:30 PM; Saturday - Sunday: CLOSED; 'Closed all major Holidays' (hours as listed for the Utica office; emergency line (315) 601-4662)",
@@ -129820,7 +129908,11 @@
 "end": "15:30"
 }
 ],
-"refresh_card": true
+"refresh_card": true,
+"hours_note": "Food pantry open to the public. Call for pantry hours.",
+"address_was": "165 Mechanic St, Watertown, NY 13601-2677",
+"phone_was": "+13157650975",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-2900",
@@ -144887,7 +144979,9 @@
 "Holiday programs"
 ],
 "checked_url": "https://www.capcjc.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"hours_note": "Food pantry by appointment: call 315-782-4900 ext. 221. Five-day supply; online ordering available.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-3280",
@@ -160676,7 +160770,9 @@
 "placed_by": "",
 "overview": "The page is for Feed Our Vets. The provided text does not describe its work or services.",
 "checked_url": "https://feedourvets.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "duplicate of JE-4639 (Feed Our Vets Watertown); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-3732",
@@ -165253,7 +165349,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_source": "Web search Dec 15, 2026: Town of Orleans official site (lists the Food Pantry) — official page, not yet read for a full description",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "alias of JE-4642 (Gwen's Food Pantry is the Town of Orleans food pantry); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-3843",
@@ -193058,7 +193156,7 @@
 "phone": "315-493-1341",
 "source": "http://www.carthagevem.org/food-pantry.html",
 "description": "Food pantry: VEM (Village Ecumenical Ministries) food pantry in Carthage; check the website for updated hours.",
-"hours": "Sep 1-Jun 30: Mon 10am-2pm, Tue Closed, Wed 3pm-7pm, Thu 3pm-5pm, Fri 10am-2pm, 4th Sat 10am-Noon; Jul 1-Aug 31: Mon 9am-1pm, Tue Closed, Wed 3pm-7pm, Thu 3pm-5pm, Fri 9am-1pm, 4th Sat 10am-Noon",
+"hours": "",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
@@ -193086,7 +193184,10 @@
 "Food pantry",
 "Accepts fresh produce donations"
 ],
-"checked_url": "http://carthagevem.org/food-pantry.html"
+"checked_url": "http://carthagevem.org/food-pantry.html",
+"hours_was": "Sep 1-Jun 30: Mon 10am-2pm, Tue Closed, Wed 3pm-7pm, Thu 3pm-5pm, Fri 10am-2pm, 4th Sat 10am-Noon; Jul 1-Aug 31: Mon 9am-1pm, Tue Closed, Wed 3pm-7pm, Thu 3pm-5pm, Fri 9am-1pm, 4th Sat 10am-Noon",
+"hours_note": "Call 315-493-1341 for pantry hours. For people with a food emergency in Wilna, Champion and the Carthage school area.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4639",
@@ -193096,16 +193197,16 @@
 "town": "Watertown",
 "address": "Bruce Wright Memorial Conference Center, 1291 Faichney Drive, Watertown, NY 13601",
 "phone": "315-767-8970",
-"source": "https://feedourvets.org",
+"source": "https://feedourvets.squarespace.com/watetown",
 "description": "Veterans food pantry: Feed Our Vets operates a Veteran's Food Pantry every 3rd Saturday of the month, 9:00 AM-12:00 PM. Open to veterans, active duty, surviving family members, members of the Reserves and National Guard, and their spouses; bring proof of military service (military ID, DD214, Certificate of Service, dependent ID or VA ID). Point of contact: John Maniscalco, 315-489-1567.",
-"hours": "",
+"hours": "3rd Saturday 9:00 AM-12:00 PM",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
 "delivery": null,
 "title": "Feed Our Vets - Veteran's Food Pantry (Watertown)",
 "what": "Veterans food pantry: Feed Our Vets operates a Veteran's Food Pantry every 3rd Saturday of the month, 9:00 AM-12:00 PM. Open to veterans, active duty, surviving family members, members of the Reserves and National Guard, and their spouses; bring proof of military service (military ID, DD214, Certificate of Service, dependent ID or VA ID). Point of contact: John Maniscalco, 315-489-1567.",
-"who": "",
+"who": "Veterans, active duty, Guard and Reserve, and surviving family",
 "website": "https://feedourvets.org",
 "email": "",
 "apply": "",
@@ -193121,7 +193222,10 @@
 "date_checked": "2026-12-15",
 "placed_by": "",
 "checked_url": "https://feedourvets.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"hours_note": "In August it moves to the 4th Saturday. Proof of service required.",
+"source_was": "https://feedourvets.org",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4641",
@@ -193131,9 +193235,9 @@
 "town": "Adams",
 "address": "2 E. Church Street, Adams",
 "phone": "315-232-2621",
-"source": "https://rohdecenter.org/",
+"source": "https://rohdecenter.org",
 "description": "Food pantry: Rohde Community Center food pantry hours Mon, Thu, Fri 9:30 AM-12:45 PM and Tue 11:00 AM-6:45 PM.",
-"hours": "Monday 9:30 am to 12:45 pm; Tuesday 11:00 am to 2:30 pm and 3:00 pm to 6:45 pm; Thursday 9:30 am to 12:45 pm; Friday 9:30 am to 12:45 pm",
+"hours": "Mon 9:30 AM-12:45 PM; Tue 11:00 AM-2:30 PM; Tue 3:00-6:45 PM; Thu, Fri 9:30 AM-12:45 PM",
 "schedule": [
 {
 "day": 1,
@@ -193161,7 +193265,7 @@
 "delivery": null,
 "title": "Rohde Community Center - Food Pantry (Adams)",
 "what": "Food pantry: Rohde Community Center food pantry hours Mon, Thu, Fri 9:30 AM-12:45 PM and Tue 11:00 AM-6:45 PM.",
-"who": "",
+"who": "Nine south-county towns (Belleville-Henderson, Sackets Harbor and South Jefferson districts) who meet income guidelines or get SNAP, WIC, Medicaid, TANF or SSI",
 "website": "https://rohdecenter.org/",
 "email": "",
 "apply": "",
@@ -193178,7 +193282,10 @@
 "placed_by": "",
 "overview": "Rohde Center is an organization focused on ending hunger.",
 "checked_url": "https://rohdecenter.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"hours_was": "Monday 9:30 am to 12:45 pm; Tuesday 11:00 am to 2:30 pm and 3:00 pm to 6:45 pm; Thursday 9:30 am to 12:45 pm; Friday 9:30 am to 12:45 pm",
+"source_was": "https://rohdecenter.org/",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4642",
@@ -193190,7 +193297,7 @@
 "phone": "315-658-4796",
 "source": "https://www.stmarysclayton.org/index.php/community-outreach",
 "description": "Food pantry: Gwen's Food Pantry open Saturdays 9:00 AM-12:00 PM; call for other times.",
-"hours": "Saturdays 9:00 AM–12:00 PM",
+"hours": "Sat 9:00 AM-12:00 PM",
 "schedule": [
 {
 "day": 6,
@@ -193217,7 +193324,10 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"hours_was": "Saturdays 9:00 AM–12:00 PM",
+"hours_note": "Another day by appointment. Behind St. John's Church, LaFargeville.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4643",
@@ -193225,8 +193335,8 @@
 "category": "Food pantries",
 "county": "Jefferson",
 "town": "Cape Vincent",
-"address": "159 Esselstyne Street, Cape Vincent, NY 13618",
-"phone": "(315) 775-4774",
+"address": "159 Esselstyne St, Cape Vincent, NY 13618",
+"phone": "315-654-2438",
 "source": "",
 "description": "Food pantry - listed in the Jefferson County Office for the Aging Guide to Services; call to verify hours of operation.",
 "hours": "",
@@ -193250,7 +193360,11 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"hours_note": "Call for an appointment. Phone orders Mon and Wed; pickup Tue and Thu.",
+"phone_was": "(315) 775-4774",
+"address_was": "159 Esselstyne Street, Cape Vincent, NY 13618",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4645",
@@ -193258,11 +193372,11 @@
 "category": "Food pantries",
 "county": "Jefferson",
 "town": "Evans Mills",
-"address": "8408 South Main Street, Evans Mills",
-"phone": "315-629-4678",
-"source": "",
+"address": "8422 S. Main St (behind the church), Evans Mills, NY 13637",
+"phone": "315-629-4458",
+"source": "https://rivercatholics.org/food-pantry",
 "description": "Food pantry: St. Mary's Church food pantry open Saturdays 10:00 AM-12:00 PM.",
-"hours": "",
+"hours": "Sat 10:00 AM-12:00 PM",
 "schedule": [
 {
 "day": 6,
@@ -193275,7 +193389,7 @@
 "delivery": null,
 "title": "St. Mary's Church Food Pantry (Evans Mills)",
 "what": "Food pantry: St. Mary's Church food pantry open Saturdays 10:00 AM-12:00 PM.",
-"who": "",
+"who": "Residents of the Indian River School District",
 "website": "",
 "email": "",
 "apply": "",
@@ -193289,7 +193403,10 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"address_was": "8408 South Main Street, Evans Mills",
+"phone_was": "315-629-4678",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4646",
@@ -193333,7 +193450,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"hours_note": "This pantry may have closed in August 2026. Call or message the church before you go.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4647",
@@ -193341,7 +193460,7 @@
 "category": "Food pantries",
 "county": "Jefferson",
 "town": "Theresa",
-"address": "110 Antwerp Road, Theresa, NY 13691",
+"address": "110 Antwerp Rd (Grace Community Church), Theresa, NY",
 "phone": "(315) 771-2974",
 "source": "",
 "description": "Food pantry - listed in the Jefferson County Office for the Aging Guide to Services; call to verify hours of operation.",
@@ -193366,7 +193485,10 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"address_was": "110 Antwerp Road, Theresa, NY 13691",
+"hours_note": "Hours differ between sources (Tuesdays 9-11 AM, or 3rd Thursday and 3rd Saturday 9 AM-noon). Call before you go.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4648",
@@ -193375,7 +193497,7 @@
 "county": "Jefferson",
 "town": "Redwood",
 "address": "43668 Lake Street, Redwood",
-"phone": "315-482-2931",
+"phone": "315-482-2006",
 "source": "",
 "description": "Food pantry: St. Paul's food pantry open Wednesdays 1:30-3:00 PM and by appointment.",
 "hours": "",
@@ -193405,26 +193527,29 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"hours_note": "Wednesdays 2:30-4:00 PM per the Food Bank list; call ahead to confirm.",
+"phone_was": "315-482-2931",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4649",
-"name": "Dexter Methodist Church Food Pantry",
+"name": "Town of Brownville Food Pantry (Dexter United Methodist Church)",
 "category": "Food pantries",
 "county": "Jefferson",
 "town": "Dexter",
-"address": "210 West Kirby Street, Dexter",
+"address": "210 West Kirby St, Dexter, NY 13634",
 "phone": "315-788-5238",
-"source": "https://www.villageofdexterny.com/food-pantry.html",
+"source": "https://villageofdexterny.gov",
 "description": "Food pantry: Dexter Methodist Church food pantry; check the Village of Dexter website for hours.",
-"hours": "January - October: Second Wednesday each month 2:00-3:00 PM; Third & Fourth Wednesday each month 6:00 PM-7:00 PM; November - December: First Wednesday each month 2:00-3:00 PM; Second & Third Wednesday each month 6:00 PM-7:00 PM",
+"hours": "",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
 "delivery": null,
-"title": "Dexter Methodist Church Food Pantry",
+"title": "Town of Brownville Food Pantry (Dexter United Methodist Church)",
 "what": "Food pantry: Dexter Methodist Church food pantry; check the Village of Dexter website for hours.",
-"who": "Food Pantry Coordinators: Barb Compeau; Barbara Tyler",
+"who": "Town of Brownville (Brownville, Glen Park, Dexter) and Pillar Point",
 "website": "",
 "email": "",
 "apply": "",
@@ -193441,7 +193566,15 @@
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "https://www.villageofdexterny.com/food-pantry.html",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "Dexter Methodist Church Food Pantry",
+"title_was": "Dexter Methodist Church Food Pantry",
+"address_was": "210 West Kirby Street, Dexter",
+"hours_was": "January - October: Second Wednesday each month 2:00-3:00 PM; Third & Fourth Wednesday each month 6:00 PM-7:00 PM; November - December: First Wednesday each month 2:00-3:00 PM; Second & Third Wednesday each month 6:00 PM-7:00 PM",
+"hours_note": "Jan-Oct: 2nd Wed 2-3 PM; 3rd and 4th Wed 6-7 PM. Nov-Dec: 1st Wed 2-3 PM; 2nd and 3rd Wed 6-7 PM. Closed if General Brown schools close for weather. Bring photo ID and two proofs of address.",
+"who_was": "Food Pantry Coordinators: Barb Compeau; Barbara Tyler",
+"source_was": "https://www.villageofdexterny.com/food-pantry.html",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4650",
@@ -193500,7 +193633,9 @@
 "community-meals--community-dinners"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "duplicate of JE-1879 (Community Meals at Emmanuel); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4651",
@@ -196844,7 +196979,7 @@
 "phone": "315-786-2288",
 "source": "https://sunyjefferson.edu/student-life/health-wellness/basic-needs.php",
 "description": "Campus food pantry: non-perishable food items and basic hygiene items for Jefferson Community College students (poster: open to students, faculty and staff), Mon-Thu 8am-5pm and Fri 8am-4pm, evenings/weekends by appointment; staff also connect users with local agencies for family food assistance. Email foodpantry@sunyjefferson.edu for appointments or questions.",
-"hours": "Business hours 8:00 AM - 5:00 PM or by appointment",
+"hours": "Mon-Thu 8:00 AM-5:00 PM; Fri 8:00 AM-4:00 PM",
 "schedule": [
 {
 "day": 1,
@@ -196900,7 +197035,10 @@
 "Connections to local food assistance"
 ],
 "checked_url": "https://sunyjefferson.edu/student-life/health-wellness/basic-needs.php",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"hours_was": "Business hours 8:00 AM - 5:00 PM or by appointment",
+"hours_note": "Or by appointment: foodpantry@sunyjefferson.edu. Current students, faculty and staff.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4746",
@@ -196972,7 +197110,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "duplicate of JE-4648 (St. Paul's Food Pantry, Redwood); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4754",
@@ -196981,10 +197121,10 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "247 Factory Street, Watertown, NY 13601",
-"phone": "(315) 782-8840",
-"source": "https://watertownurbanmission.com/wum/food-pantry/",
+"phone": "(315) 782-8440",
+"source": "https://www.watertownurbanmission.org/programs",
 "description": "Food pantry - listed in the Jefferson County Office for the Aging Guide to Services; call to verify hours of operation. Programs: Food Distribution; Vivery/AccessFood locationId 22909; lat 43.976123, lng -75.9051",
-"hours": "Monday - Thursday: 9:30AM-3:00PM; Friday: 9:30AM-12:00PM",
+"hours": "Mon-Thu 9:30 AM-3:00 PM; Fri 9:30 AM-12:00 PM",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
@@ -197024,7 +197164,11 @@
 ]
 },
 "website_dead": "https://watertownurbanmission.com/wum/food-pantry/",
-"refresh_card": true
+"refresh_card": true,
+"hours_was": "Monday - Thursday: 9:30AM-3:00PM; Friday: 9:30AM-12:00PM",
+"source_was": "https://watertownurbanmission.com/wum/food-pantry/",
+"phone_was": "(315) 782-8840",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-4755",
@@ -229975,16 +230119,16 @@
 "town": "Black River",
 "address": "28060 Leray St, Black River, NY 13612",
 "phone": "(315) 783-5136",
-"source": "https://covenantchurchny.com/",
+"source": "https://covenantchurchny.com",
 "description": "Programs: Food Distribution; Features: Parking Available|3a570b9f-3bcc-4bed-a42a-455d28a0b3f7.svg, Wheelchair Accessible|78488d5b-7ea6-4786-8303-2ebda7e29a89.svg; Vivery/AccessFood locationId 23973; lat 44.018368, lng -75.8085633",
-"hours": "Every two weeks, generally in the early afternoon; exact dates rotate.",
+"hours": "2nd and 4th Saturday 12:30-2:30 PM",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
 "delivery": null,
 "title": "Covenant Church Food Pantry",
 "what": "Programs: Food Distribution; Features: Parking Available|3a570b9f-3bcc-4bed-a42a-455d28a0b3f7.svg, Wheelchair Accessible|78488d5b-7ea6-4786-8303-2ebda7e29a89.svg; Vivery/AccessFood locationId 23973; lat 44.018368, lng -75.8085633",
-"who": "Anyone who needs help feeding their household; no church membership, income, or town requirement is stated.",
+"who": "All welcome. No sign-up, no membership.",
 "website": "https://covenantchurchny.com/ministries/food-pantry/",
 "email": "brandism@gmail.com",
 "apply": "Come during pantry hours for a brief computerized sign-in; volunteers can help. Check church events or call or text for the next date.",
@@ -230007,7 +230151,11 @@
 "Volunteer opportunities",
 "Food donations"
 ],
-"checked_url": "https://covenantchurchny.com/ministries/food-pantry/"
+"checked_url": "https://covenantchurchny.com/ministries/food-pantry/",
+"hours_was": "Every two weeks, generally in the early afternoon; exact dates rotate.",
+"who_was": "Anyone who needs help feeding their household; no church membership, income, or town requirement is stated.",
+"source_was": "https://covenantchurchny.com/",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-5527",
@@ -230181,7 +230329,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "duplicate of JE-4648 (St. Paul's Food Pantry, Redwood); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-5536",
@@ -245093,7 +245243,9 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": "duplicate of JE-4643 (Cape Vincent Food Pantry); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-5829",
@@ -254709,20 +254861,20 @@
 {
 "id": "JE-6063",
 "name": "INDIAN RIVER BACKPACK PROGRAM INC",
-"category": "School & summer meals",
+"category": "School and summer meals",
 "county": "Jefferson",
 "town": "Philadelphia",
 "address": "32735 COUNTY ROUTE 29, Philadelphia, NY 13673",
-"phone": "",
-"source": "",
-"description": "Charitable Organization (Food Service, Free Food Distribution Programs)",
+"phone": "315-642-0405",
+"source": "https://iris.ircsd.org/en-US/backpack-food-program-a7232221",
+"description": "Free child-friendly food sent home quietly on weekends and school breaks for Indian River district students who need it. Enroll with the online form on the district page or call your child's school.",
 "hours": "",
 "schedule": null,
 "lane": "Food Assistance",
-"sub": "School & summer meals",
+"sub": "School and summer meals",
 "delivery": null,
 "title": "INDIAN RIVER BACKPACK PROGRAM INC",
-"what": "Charitable Organization (Food Service, Free Food Distribution Programs)",
+"what": "Free child-friendly food sent home quietly on weekends and school breaks for Indian River district students who need it. Enroll with the online form on the district page or call your child's school.",
 "who": "",
 "website": "",
 "email": "",
@@ -254753,7 +254905,12 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"sub_was": "School & summer meals",
+"category_was": "School & summer meals",
+"description_was": "Charitable Organization (Food Service, Free Food Distribution Programs)",
+"what_was": "Charitable Organization (Food Service, Free Food Distribution Programs)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-6064",
@@ -257285,8 +257442,8 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "133 PRATT ST, Watertown, NY 13601",
-"phone": "",
-"source": "",
+"phone": "(315) 782-8440 ext. 231",
+"source": "https://www.watertownurbanmission.org/programs",
 "description": "Charitable Organization (Meals on Wheels)",
 "hours": "",
 "schedule": null,
@@ -257309,7 +257466,9 @@
 "food-assistance--home-delivered-meals"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"hours_note": "Delivers 5 days a week to homebound seniors in Watertown; call for days.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-6129",
@@ -329592,9 +329751,9 @@
 "category": "Food pantries",
 "county": "Jefferson",
 "town": "Chaumont",
-"address": "Chaumont Presbyterian Church, Chaumont, NY 13622",
+"address": "Chaumont Presbyterian Church parking lot, Church St, Chaumont, NY 13622",
 "phone": "315-649-2424",
-"source": "",
+"source": "https://lymecommunityfoundation.org",
 "description": "Food pantry serving Lyme residents, behind Chaumont Presbyterian Church. The pantry's Christmas food giveaway with gifts for children is reported for Saturday, December 12, 2026 — sign up by phone before December 5 (reported by the Lyme Light; call to confirm).",
 "hours": "",
 "schedule": null,
@@ -329617,7 +329776,10 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"address_was": "Chaumont Presbyterian Church, Chaumont, NY 13622",
+"hours_note": "Call on Wednesday (leave a message) to order; pick up Thursday by appointment. Once a month for Lyme residents.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8007",
@@ -329891,7 +330053,7 @@
 "county": "Jefferson",
 "town": "Clayton",
 "address": "521 James St, Clayton, NY 13624",
-"phone": "(315) 767-1220",
+"phone": "315-767-1220",
 "source": "https://stmarysclayton.org/community-outreach",
 "description": "Food pantry run by the Clayton Council of Churches, in the lower level of St Mary’s parish center in Clayton. Enter from Mary Street. Appointment only — call ahead to schedule.",
 "hours": "Tue 10:00-11:30 AM; Thu 1:00-2:30 PM; Sat 11:00 AM-12:30 PM",
@@ -329927,8 +330089,11 @@
 ]
 },
 "hours_was": "By appointment only",
-"hours_note": "Also Tuesday 6:00-7:30 PM by appointment (315-767-1220).",
-"hours_source": "https://stmarysclayton.org/community-outreach (Clayton Council of Churches page), read Dec 17, 2026"
+"hours_note": "Tue 6:00-7:30 PM by appointment only: (315) 783-2541. Bring proof of address. Serves Clayton and Depauville.",
+"hours_source": "https://stmarysclayton.org/community-outreach (Clayton Council of Churches page), read Dec 17, 2026",
+"hours_note_was": "Also Tuesday 6:00-7:30 PM by appointment (315-767-1220).",
+"phone_was": "(315) 767-1220",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8017",
@@ -333990,7 +334155,7 @@
 "phone": "(315) 782-4470",
 "source": "https://easternusa.salvationarmy.org/empire/watertown/home/",
 "description": "Food pantry - listed in the Jefferson County Office for the Aging Guide to Services; call to verify hours of operation.",
-"hours": "Food Pantry – Monday, Tuesday, Wednesday, Friday, 9:00 a.m. to 2:30 p.m.",
+"hours": "Mon, Tue, Wed, Fri 9:00 AM-2:30 PM",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
@@ -334019,7 +334184,10 @@
 "Fresh food giveaway"
 ],
 "checked_url": "https://easternusa.salvationarmy.org/empire/watertown/home/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"hours_was": "Food Pantry – Monday, Tuesday, Wednesday, Friday, 9:00 a.m. to 2:30 p.m.",
+"hours_note": "Paused Dec 18, 21 and 22, 2026 for the Christmas distribution.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8210",
@@ -349000,9 +349168,9 @@
 "town": "Alexandria Bay",
 "address": "42601 State Rt 12   Box 494, Alexandria Bay",
 "phone": "315-285-5018",
-"source": "https://alexandriathriftstore.org",
+"source": "https://alexandriathriftstore.org/food-pantry",
 "description": "Programs: Food Distribution; Vivery/AccessFood locationId 25940; lat 44.2849388, lng -75.9852664",
-"hours": "Thursdays 10:00 a.m. – 2:00 p.m.",
+"hours": "Thu 10:00 AM-2:00 PM",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
@@ -349030,7 +349198,11 @@
 "Clothing and household items at little or no cost"
 ],
 "checked_url": "https://www.alexandriathriftstore.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"hours_was": "Thursdays 10:00 a.m. – 2:00 p.m.",
+"source_was": "https://alexandriathriftstore.org",
+"hours_note": "Drive-up. For Town of Alexandria families.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8607",
@@ -350030,7 +350202,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "volunteer job posting, not a place to get food help; Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8647",
@@ -350409,7 +350583,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "volunteer job posting, not a place to get food help; Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8658",
@@ -350478,7 +350654,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "volunteer job posting, not a place to get food help; Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8660",
@@ -350511,7 +350689,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "volunteer job posting, not a place to get food help; Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8661",
@@ -350544,7 +350724,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "volunteer job posting, not a place to get food help; Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8662",
@@ -355880,7 +356062,9 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "duplicate of JE-4754 (Watertown Urban Mission food pantry); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-8825",
@@ -364991,7 +365175,9 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": "Lowville Food Pantry is in Lewis County, not Jefferson; Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-9073",
@@ -370555,9 +370741,9 @@
 "town": "Watertown",
 "address": "119 South Hamilton Street, Watertown, NY 13601",
 "phone": "315-816-7345",
-"source": "https://www.emmanuelchurchucc.org",
+"source": "https://www.emmanuelchurchucc.org/",
 "description": "Food pantries service",
-"hours": "Community Meal; Monday - Friday (including holidays) 5 PM- 7 PM Food Pantry; Monday, Wednesday Friday, 4 PM - 7 PM Warming/Cooling center; Monday - Friday (including holidays), 3 PM- 8 PM",
+"hours": "Mon, Wed, Fri 4:30-7:00 PM",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
@@ -370581,7 +370767,11 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Food Pantries",
-"refresh_card": true
+"refresh_card": true,
+"hours_was": "Community Meal; Monday - Friday (including holidays) 5 PM- 7 PM Food Pantry; Monday, Wednesday Friday, 4 PM - 7 PM Warming/Cooling center; Monday - Friday (including holidays), 3 PM- 8 PM",
+"hours_note": "Up to 7 items per visit, food and hygiene. The church's website says 4:00 PM; the program's flyer says 4:30 PM.",
+"source_was": "https://www.emmanuelchurchucc.org",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-9212",
@@ -370754,16 +370944,16 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "723 State Street, Watertown, NY 13601",
-"phone": "315-782-4470",
-"source": "http://empire.salvationarmy.org/EmpireNY/watertown",
-"description": "Salvation Army of Watertown Soup Kitchen: soup kitchens service",
-"hours": "Soup Kitchen: Monday - Friday, 11:30 AM - 1 PM Thanksgiving Meal: Thanksgiving day; call for hours",
+"phone": "(315) 782-4470",
+"source": "https://easternusa.salvationarmy.org/empire/watertown/home/",
+"description": "Free hot lunch on weekdays at the Salvation Army in Watertown.",
+"hours": "Mon-Fri 11:30 AM-1:00 PM",
 "schedule": null,
 "lane": "Community Meals",
 "sub": "Soup kitchens",
 "delivery": null,
 "title": "Salvation Army of Watertown Soup Kitchen",
-"what": "Salvation Army of Watertown Soup Kitchen: soup kitchens service",
+"what": "Free hot lunch on weekdays at the Salvation Army in Watertown.",
 "who": "Salvation Army of Watertown",
 "website": "",
 "email": "",
@@ -370782,7 +370972,13 @@
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "town_source": "read from the listing address (Dec 14)",
 "website_dead": "http://empire.salvationarmy.org/EmpireNY/watertown",
-"refresh_card": true
+"refresh_card": true,
+"hours_was": "Soup Kitchen: Monday - Friday, 11:30 AM - 1 PM Thanksgiving Meal: Thanksgiving day; call for hours",
+"source_was": "http://empire.salvationarmy.org/EmpireNY/watertown",
+"phone_was": "315-782-4470",
+"description_was": "Salvation Army of Watertown Soup Kitchen: soup kitchens service",
+"what_was": "Salvation Army of Watertown Soup Kitchen: soup kitchens service",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-9217",
@@ -380112,7 +380308,7 @@
 "phone": "315-785-3191",
 "source": "https://www.jeffersoncountyny.gov/departments/Officefortheaging/nutrition-program",
 "description": "Senior Nutrition and Dining In Program: congregate meals/nutrition sites service for older adults",
-"hours": "Administrative hours: Monday - Friday, 8:30 AM - 5 PM Meal days and times vary by location; call for details",
+"hours": "",
 "schedule": null,
 "lane": "Community Meals",
 "sub": "Senior congregate meals",
@@ -380143,7 +380339,10 @@
 "Educational programs",
 "Home-delivered meals"
 ],
-"checked_url": "https://www.jeffersoncountyny.gov/departments/Officefortheaging/nutrition-program"
+"checked_url": "https://www.jeffersoncountyny.gov/departments/Officefortheaging/nutrition-program",
+"hours_was": "Administrative hours: Monday - Friday, 8:30 AM - 5 PM Meal days and times vary by location; call for details",
+"hours_note": "Office hours Mon-Fri 8:30 AM-5:00 PM. Meal days differ by site; see the Senior Community Meal listings or call (315) 785-3191.",
+"entry_note": "Office hours are not meal times"
 },
 {
 "id": "JE-9470",
@@ -386013,7 +386212,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "duplicate of JE-4645 (St. Mary's Food Pantry, Evans Mills); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-9675",
@@ -386255,7 +386456,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "hours_was": "By appointment only",
 "hours_note": "Also Tuesday 6:00-7:30 PM by appointment (315-767-1220).",
-"hours_source": "https://stmarysclayton.org/community-outreach (Clayton Council of Churches page), read Dec 17, 2026"
+"hours_source": "https://stmarysclayton.org/community-outreach (Clayton Council of Churches page), read Dec 17, 2026",
+"pulled": "duplicate of JE-8015 (Clayton Council of Churches Food Pantry)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-9682",
@@ -392039,11 +392242,11 @@
 "category": "Food pantries",
 "county": "Jefferson",
 "town": "Copenhagen",
-"address": "9790 State Route 12, Copenhagen, NY 13626",
-"phone": "(315) 376-8202 (Main)",
+"address": "River of Life Fellowship Church, 9871 Number Three Rd, Copenhagen, NY 13626",
+"phone": "680-222-5183",
 "source": "http://www.lewiscountyopportunities.com/food-pantry-network",
 "description": "Program types: Food Pantries",
-"hours": "Open: 3rd Wednesday of each month, 4-6PM",
+"hours": "3rd Wednesday 3:30-5:00 PM",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
@@ -392065,7 +392268,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "9790 State Route 12, Copenhagen, NY 13626",
+"hours_was": "Open: 3rd Wednesday of each month, 4-6PM",
+"phone_was": "(315) 376-8202 (Main)",
+"hours_note": "Moved from St. Mary's Church in Aug 2024. First visit each year needs an intake form.",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-9854",
@@ -393448,7 +393656,9 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 2016-02-26 (DOS ID 4903178; listed as “ANTWERP FOOD PANTRY, INC.”)."
 ]
-}
+},
+"pulled": "duplicate of JE-10471 (Antwerp Food Pantry); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-9888",
@@ -398026,7 +398236,9 @@
 "Household items"
 ],
 "checked_url": "https://www.alexandriathriftstore.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "duplicate of JE-8606 (Alexandria Bay Community Food Pantry) with hours its own site does not give; Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10470",
@@ -398103,7 +398315,7 @@
 "category": "Food pantries",
 "county": "Jefferson",
 "town": "Antwerp",
-"address": "52 Main St, Antwerp, NY 13608",
+"address": "52 Main St, Antwerp, NY",
 "phone": "315-783-7527",
 "source": "",
 "description": "Charitable Organization (Food Banks, Food Pantries)",
@@ -398144,7 +398356,9 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"address_was": "52 Main St, Antwerp, NY 13608",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10472",
@@ -399167,7 +399381,9 @@
 "placed_by": "",
 "overview": "Rohde Center is a food pantry in Adams. Its website describes its focus with the phrase “Ending Hunger Starts Here.”",
 "checked_url": "https://rohdecenter.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "duplicate of JE-4641 (Rohde Center Food Pantry); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10495",
@@ -400695,7 +400911,9 @@
 "fill_note": "detail read from the org's own site",
 "refresh_card": true,
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"internal_note": "Hours checked Dec 16, 2026 on communitymealsatemmanuel.weebly.com (hours start Nov 1, 2026)."
+"internal_note": "Hours checked Dec 16, 2026 on communitymealsatemmanuel.weebly.com (hours start Nov 1, 2026).",
+"pulled": "duplicate of JE-1879 (Community Meals at Emmanuel); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10528",
@@ -401674,7 +401892,9 @@
 "food-assistance--food-pantries"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "duplicate of JE-4642 (Gwen's Food Pantry); Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10550",
@@ -403514,21 +403734,21 @@
 },
 {
 "id": "JE-10591",
-"name": "Salvation Army of Watertown",
-"category": "Community dinners",
+"name": "Salvation Army of Watertown — Fresh Food Giveaway",
+"category": "Food pantries",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "723 State Street, Watertown, NY 13601",
-"phone": "",
-"source": "https://www.salvationarmyusa.org/usa-eastern-territory/empire-state/",
-"description": "Programs: Food Distribution, Hot/Cold Meal Program; Languages: English; Vivery/AccessFood locationId 22988; lat 43.972179, lng -75.898677",
-"hours": "Soup kitchen Mon-Sat 11:30am-1pm",
+"phone": "(315) 782-4470",
+"source": "https://easternusa.salvationarmy.org/empire/watertown/home/",
+"description": "Free fresh food giveaway every Thursday at the Salvation Army, 723 State St.",
+"hours": "Thu 11:30 AM-1:00 PM",
 "schedule": [],
-"lane": "Community Meals",
-"sub": "Community dinners",
+"lane": "Food Assistance",
+"sub": "Food pantries",
 "delivery": null,
-"title": "Salvation Army of Watertown",
-"what": "Programs: Food Distribution, Hot/Cold Meal Program; Languages: English; Vivery/AccessFood locationId 22988; lat 43.972179, lng -75.898677",
+"title": "Salvation Army of Watertown — Fresh Food Giveaway",
+"what": "Free fresh food giveaway every Thursday at the Salvation Army, 723 State St.",
 "who": "",
 "website": "https://www.salvationarmyusa.org/usa-eastern-territory/empire-state/",
 "email": "",
@@ -403540,10 +403760,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-meals--community-dinners"
+"food-assistance--food-pantries",
+"holiday-and-seasonal-help--seasonal-food-distributions"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"name_was": "Salvation Army of Watertown",
+"title_was": "Salvation Army of Watertown",
+"hours_was": "Soup kitchen Mon-Sat 11:30am-1pm",
+"source_was": "https://www.salvationarmyusa.org/usa-eastern-territory/empire-state/",
+"shelves_was": [
+"community-meals--community-dinners"
+],
+"lane_was": "Community Meals",
+"sub_was": "Community dinners",
+"category_was": "Community dinners",
+"description_was": "Programs: Food Distribution, Hot/Cold Meal Program; Languages: English; Vivery/AccessFood locationId 22988; lat 43.972179, lng -75.898677",
+"what_was": "Programs: Food Distribution, Hot/Cold Meal Program; Languages: English; Vivery/AccessFood locationId 22988; lat 43.972179, lng -75.898677",
+"entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 },
 {
 "id": "JE-10592",
@@ -419311,5 +419545,766 @@
 "date_checked": "",
 "placed_by": "",
 "copied_from": "P-20758"
+},
+{
+"id": "JE-11301",
+"name": "Watertown Urban Mission — Friday Food Drop",
+"title": "Watertown Urban Mission — Friday Food Drop",
+"category": "Food pantries",
+"county": "Jefferson",
+"town": "Watertown",
+"address": "247 Factory St, Watertown, NY 13601",
+"phone": "(315) 782-8440",
+"source": "https://www.watertownurbanmission.org/programs",
+"website": "https://www.watertownurbanmission.org/programs",
+"description": "Free food handed out every Friday afternoon in the Urban Mission CARE Center, open to all, with the Food Bank of Central New York.",
+"what": "Free food handed out every Friday afternoon in the Urban Mission CARE Center, open to all, with the Food Bank of Central New York.",
+"who": "Anyone",
+"hours": "Fri 1:00-3:00 PM",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Food pantries",
+"shelves": [
+"food-assistance--food-pantries"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11302",
+"name": "Watertown Urban Mission — Food Sense",
+"title": "Watertown Urban Mission — Food Sense",
+"category": "Grocery shopping assistance",
+"county": "Jefferson",
+"town": "Watertown",
+"address": "247 Factory St, Watertown, NY 13601",
+"phone": "(315) 782-8440",
+"source": "https://www.watertownurbanmission.org/programs",
+"website": "https://www.watertownurbanmission.org/programs",
+"description": "A monthly box of 12 to 15 staple foods for $20.50. No limit and no qualifications. Order at the pantry or by phone.",
+"what": "A monthly box of 12 to 15 staple foods for $20.50. No limit and no qualifications. Order at the pantry or by phone.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Grocery shopping assistance",
+"shelves": [
+"food-assistance--grocery-shopping-assistance"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11303",
+"name": "Senior Community Meal — Alexandria Bay American Legion",
+"title": "Senior Community Meal — Alexandria Bay American Legion",
+"category": "Senior congregate meals",
+"county": "Jefferson",
+"town": "Alexandria Bay",
+"address": "9 Rock St, Alexandria Bay, NY 13607",
+"phone": "(315) 785-3191",
+"source": "https://www.jeffersoncountyny.gov/nutrition-program",
+"website": "https://www.jeffersoncountyny.gov/nutrition-program",
+"description": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
+"what": "Jefferson County Office for the Aging noontime meal for people 60 and older. Call the day before to reserve. Suggested contribution $3.50; no one is turned away for not being able to give.",
+"who": "Age 60 and older",
+"hours": "Wed 11:00 AM-1:00 PM",
+"schedule": null,
+"lane": "Community Meals",
+"sub": "Senior congregate meals",
+"shelves": [
+"community-meals--senior-congregate-meals",
+"seniors--senior-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11304",
+"name": "CAPC Mobile Food Pantry — Evans Mills",
+"title": "CAPC Mobile Food Pantry — Evans Mills",
+"category": "Mobile food pantries",
+"county": "Jefferson",
+"town": "Evans Mills",
+"address": "8135 Schell Ave, Evans Mills, NY",
+"phone": "315-782-4900 ext. 221",
+"source": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+"website": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+"description": "Community Action Planning Council mobile food pantry. Order a week ahead if you can; walk-ins get an emergency box. When the 1st Monday is a holiday, it moves to the 4th Monday.",
+"what": "Community Action Planning Council mobile food pantry. Order a week ahead if you can; walk-ins get an emergency box. When the 1st Monday is a holiday, it moves to the 4th Monday.",
+"who": "Jefferson County residents who meet income guidelines",
+"hours": "1st Monday 9:30-10:30 AM",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Mobile food pantries",
+"shelves": [
+"food-assistance--mobile-food-pantries"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"hours_note": "Some lists show a shorter window. Call to confirm.",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11305",
+"name": "CAPC Mobile Food Pantry — Black River",
+"title": "CAPC Mobile Food Pantry — Black River",
+"category": "Mobile food pantries",
+"county": "Jefferson",
+"town": "Black River",
+"address": "Gazebo at W. Dexter St & Public Square, Black River, NY",
+"phone": "315-782-4900 ext. 221",
+"source": "https://blackriverny.gov",
+"website": "https://blackriverny.gov",
+"description": "Community Action Planning Council mobile food pantry. Order a week ahead if you can; walk-ins get an emergency box. When the 1st Monday is a holiday, it moves to the 4th Monday.",
+"what": "Community Action Planning Council mobile food pantry. Order a week ahead if you can; walk-ins get an emergency box. When the 1st Monday is a holiday, it moves to the 4th Monday.",
+"who": "Jefferson County residents who meet income guidelines",
+"hours": "1st Monday 11:30 AM-12:30 PM",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Mobile food pantries",
+"shelves": [
+"food-assistance--mobile-food-pantries"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"hours_note": "Some lists show a different window. Call to confirm.",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11306",
+"name": "CAPC Mobile Food Pantry — Redwood",
+"title": "CAPC Mobile Food Pantry — Redwood",
+"category": "Mobile food pantries",
+"county": "Jefferson",
+"town": "Redwood",
+"address": "Redwood Fire Dept, 43676 Stine Rd, Redwood, NY",
+"phone": "315-782-4900 ext. 222",
+"source": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+"website": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+"description": "Community Action Planning Council mobile food pantry. Order a week ahead if you can; walk-ins get an emergency box.",
+"what": "Community Action Planning Council mobile food pantry. Order a week ahead if you can; walk-ins get an emergency box.",
+"who": "Jefferson County residents who meet income guidelines",
+"hours": "2nd Monday 9:45-10:45 AM",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Mobile food pantries",
+"shelves": [
+"food-assistance--mobile-food-pantries"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"hours_note": "Some lists show a shorter window. Call to confirm.",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11307",
+"name": "CAPC Mobile Food Pantry — Depauville",
+"title": "CAPC Mobile Food Pantry — Depauville",
+"category": "Mobile food pantries",
+"county": "Jefferson",
+"town": "Depauville",
+"address": "15231 School St, Depauville, NY",
+"phone": "315-782-4900 ext. 222",
+"source": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+"website": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+"description": "Community Action Planning Council mobile food pantry. Order a week ahead if you can; walk-ins get an emergency box.",
+"what": "Community Action Planning Council mobile food pantry. Order a week ahead if you can; walk-ins get an emergency box.",
+"who": "Jefferson County residents who meet income guidelines",
+"hours": "2nd Monday 11:30 AM-12:30 PM",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Mobile food pantries",
+"shelves": [
+"food-assistance--mobile-food-pantries"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"hours_note": "Some lists show a shorter window. Call to confirm.",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11308",
+"name": "St. Andrew's Food Pantry",
+"title": "St. Andrew's Food Pantry",
+"category": "Food pantries",
+"county": "Jefferson",
+"town": "Sackets Harbor",
+"address": "Parish Center, Woolsey St & E. Main St, Sackets Harbor, NY 13685",
+"phone": "315-646-2169",
+"source": "",
+"website": "",
+"description": "Food and hygiene products for people in the Sackets Harbor area. Emergency help by appointment.",
+"what": "Food and hygiene products for people in the Sackets Harbor area. Emergency help by appointment.",
+"who": "Sackets Harbor area residents",
+"hours": "Thu 11:00 AM-1:00 PM",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Food pantries",
+"shelves": [
+"food-assistance--food-pantries"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11309",
+"name": "Hammond Food Pantry",
+"title": "Hammond Food Pantry",
+"category": "Food pantries",
+"county": "Jefferson",
+"town": "Hammond",
+"address": "Hammond Fire Hall, Lake St, Hammond, NY 13646",
+"phone": "(315) 324-5517",
+"source": "https://visithammondny.com/organizations.html",
+"website": "https://visithammondny.com/organizations.html",
+"description": "Monthly food pantry for Brier Hill, Hammond, Macomb, Morristown and Rossie. Emergency food: (315) 775-3557.",
+"what": "Monthly food pantry for Brier Hill, Hammond, Macomb, Morristown and Rossie. Emergency food: (315) 775-3557.",
+"who": "Income-qualified residents of Brier Hill, Hammond, Macomb, Morristown and Rossie",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Food pantries",
+"shelves": [
+"food-assistance--food-pantries"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"hours_note": "Monthly on a Thursday, usually the 4th; morning hours (9:00-11:00 or 9:30-11:30 AM). Call to confirm.",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11310",
+"name": "Hammond Area Food Sense",
+"title": "Hammond Area Food Sense",
+"category": "Grocery shopping assistance",
+"county": "Jefferson",
+"town": "Hammond",
+"address": "300 Lake St (Fire Hall), Hammond, NY",
+"phone": "315-528-9067",
+"source": "https://foodsense.foodbankcny.org/PickupLocations",
+"website": "https://foodsense.foodbankcny.org/PickupLocations",
+"description": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Next pickup January 28, 2027 at 1:00 PM; order by January 18.",
+"what": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Next pickup January 28, 2027 at 1:00 PM; order by January 18.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Grocery shopping assistance",
+"shelves": [
+"food-assistance--grocery-shopping-assistance"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11311",
+"name": "Morristown Schools Food Pantry",
+"title": "Morristown Schools Food Pantry",
+"category": "Food pantries",
+"county": "Jefferson",
+"town": "Morristown",
+"address": "Morristown Jr.-Sr. High School, Morristown, NY",
+"phone": "",
+"source": "https://www.facebook.com/MorristownYellowJackets",
+"website": "https://www.facebook.com/MorristownYellowJackets",
+"description": "School food pantry for Morristown Elementary and Jr.-Sr. High students and families, with the Morristown American Legion Auxiliary. Contact the school for times.",
+"what": "School food pantry for Morristown Elementary and Jr.-Sr. High students and families, with the Morristown American Legion Auxiliary. Contact the school for times.",
+"who": "Morristown school students and families",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Food pantries",
+"shelves": [
+"food-assistance--food-pantries",
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11312",
+"name": "Blessing Box — United Methodist Church, Alexandria Bay",
+"title": "Blessing Box — United Methodist Church, Alexandria Bay",
+"category": "Emergency food",
+"county": "Jefferson",
+"town": "Alexandria Bay",
+"address": "1 Rock St, Alexandria Bay, NY 13607",
+"phone": "",
+"source": "https://communitybetterment.org/umc-blessing-box.html",
+"website": "https://communitybetterment.org/umc-blessing-box.html",
+"description": "Walk-up box with non-perishable food and hygiene items, plus hats and mittens in winter. Take what you need.",
+"what": "Walk-up box with non-perishable food and hygiene items, plus hats and mittens in winter. Take what you need.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Emergency food",
+"shelves": [
+"food-assistance--emergency-food"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11313",
+"name": "Little Free Pantry \"Blessings Box\" — Carthage",
+"title": "Little Free Pantry \"Blessings Box\" — Carthage",
+"category": "Emergency food",
+"county": "Jefferson",
+"town": "Carthage",
+"address": "427 N. Washington St, Carthage, NY 13619",
+"phone": "315-955-9889",
+"source": "https://www.facebook.com/profile.php?id=61569909571978",
+"website": "https://www.facebook.com/profile.php?id=61569909571978",
+"description": "Walk-up little free pantry run by Food Not Bombs Jefferson-Lewis and the Buddhists of NNY. Take what you need, leave what you can.",
+"what": "Walk-up little free pantry run by Food Not Bombs Jefferson-Lewis and the Buddhists of NNY. Take what you need, leave what you can.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Emergency food",
+"shelves": [
+"food-assistance--emergency-food"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11314",
+"name": "Sackets Free Little Pantry (Hay Memorial Library)",
+"title": "Sackets Free Little Pantry (Hay Memorial Library)",
+"category": "Emergency food",
+"county": "Jefferson",
+"town": "Sackets Harbor",
+"address": "105 South Broad St, Sackets Harbor, NY 13685",
+"phone": "315-646-2228",
+"source": "https://www.instagram.com/p/DWuH0xJCWwA",
+"website": "https://www.instagram.com/p/DWuH0xJCWwA",
+"description": "Outdoor cabinet by the library book drop with non-perishable food and personal care items, next to the Sackets Closet.",
+"what": "Outdoor cabinet by the library book drop with non-perishable food and personal care items, next to the Sackets Closet.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Emergency food",
+"shelves": [
+"food-assistance--emergency-food"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11315",
+"name": "Comfort Food & Conversation — St. John's Episcopal Church",
+"title": "Comfort Food & Conversation — St. John's Episcopal Church",
+"category": "Community dinners",
+"county": "Jefferson",
+"town": "Cape Vincent",
+"address": "352 S Market St, Cape Vincent, NY 13618",
+"phone": "(315) 285-5526",
+"source": "https://www.facebook.com/EpiscopalRiverParishes",
+"website": "https://www.facebook.com/EpiscopalRiverParishes",
+"description": "Free community meal every other month on the first Wednesday, from 4:00 PM until the food is gone. Donations accepted.",
+"what": "Free community meal every other month on the first Wednesday, from 4:00 PM until the food is gone. Donations accepted.",
+"who": "All welcome",
+"hours": "Every other month, first Wednesday, 4:00 PM until gone",
+"schedule": null,
+"lane": "Community Meals",
+"sub": "Community dinners",
+"shelves": [
+"community-meals--community-dinners",
+"community-meals--faith-community-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11316",
+"name": "Covenant Church Free Community Spaghetti Dinner",
+"title": "Covenant Church Free Community Spaghetti Dinner",
+"category": "Holiday meals",
+"county": "Jefferson",
+"town": "Black River",
+"address": "28060 Leray St, Black River, NY 13612",
+"phone": "",
+"source": "https://covenantchurchny.com/community-spaghetti-dinner.html",
+"website": "https://covenantchurchny.com/community-spaghetti-dinner.html",
+"description": "Free dine-in spaghetti dinner on Mondays this fall and winter. Not a fundraiser. Last dinners: December 21 and 28, 2026.",
+"what": "Free dine-in spaghetti dinner on Mondays this fall and winter. Not a fundraiser. Last dinners: December 21 and 28, 2026.",
+"who": "Everyone",
+"hours": "Mondays 6:00-7:30 PM, Oct 19 - Dec 28, 2026 only",
+"schedule": null,
+"lane": "Holiday & Seasonal Help",
+"sub": "Holiday meals",
+"shelves": [
+"holiday-and-seasonal-help--holiday-meals",
+"community-meals--community-dinners"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"internal_note": "Dated: pull after Dec 28, 2026",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11317",
+"name": "West Carthage Fire Department Christmas Dinner",
+"title": "West Carthage Fire Department Christmas Dinner",
+"category": "Holiday meals",
+"county": "Jefferson",
+"town": "West Carthage",
+"address": "West Carthage Fire Hall, 61 High St, Carthage, NY",
+"phone": "",
+"source": "",
+"website": "",
+"description": "Free community Christmas dinner, Saturday, December 19, 2026, noon to 3 PM. Santa at 1 PM. No deliveries.",
+"what": "Free community Christmas dinner, Saturday, December 19, 2026, noon to 3 PM. Santa at 1 PM. No deliveries.",
+"who": "Everyone",
+"hours": "Saturday, December 19, 2026, 12:00-3:00 PM",
+"schedule": null,
+"lane": "Holiday & Seasonal Help",
+"sub": "Holiday meals",
+"shelves": [
+"holiday-and-seasonal-help--holiday-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"internal_note": "Dated: pull after Dec 19, 2026",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11318",
+"name": "Food Sense — Christ Episcopal Church, Clayton",
+"title": "Food Sense — Christ Episcopal Church, Clayton",
+"category": "Grocery shopping assistance",
+"county": "Jefferson",
+"town": "Clayton",
+"address": "235 John St, Clayton, NY 13624",
+"phone": "315-686-3703",
+"source": "https://foodsense.foodbankcny.org/PickupLocations",
+"website": "https://foodsense.foodbankcny.org/PickupLocations",
+"description": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Pickup 2:30-4:00 PM on pickup day; next pickup January 28, 2027.",
+"what": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Pickup 2:30-4:00 PM on pickup day; next pickup January 28, 2027.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Grocery shopping assistance",
+"shelves": [
+"food-assistance--grocery-shopping-assistance"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11319",
+"name": "Food Sense — Riverview Senior Apartments, Clayton",
+"title": "Food Sense — Riverview Senior Apartments, Clayton",
+"category": "Grocery shopping assistance",
+"county": "Jefferson",
+"town": "Clayton",
+"address": "912 Strawberry Lane, Clayton, NY 13624",
+"phone": "315-686-3703",
+"source": "https://foodsense.foodbankcny.org/PickupLocations",
+"website": "https://foodsense.foodbankcny.org/PickupLocations",
+"description": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Pickup 2:45-3:15 PM on pickup day; next pickup January 28, 2027.",
+"what": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Pickup 2:45-3:15 PM on pickup day; next pickup January 28, 2027.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Grocery shopping assistance",
+"shelves": [
+"food-assistance--grocery-shopping-assistance"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11320",
+"name": "Food Sense — Church of St. Lawrence, Alexandria Bay",
+"title": "Food Sense — Church of St. Lawrence, Alexandria Bay",
+"category": "Grocery shopping assistance",
+"county": "Jefferson",
+"town": "Alexandria Bay",
+"address": "7 Fuller St, Alexandria Bay, NY 13607",
+"phone": "315-686-3703",
+"source": "https://foodsense.foodbankcny.org/PickupLocations",
+"website": "https://foodsense.foodbankcny.org/PickupLocations",
+"description": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Pickup 3:30-4:00 PM on pickup day; next pickup January 28, 2027.",
+"what": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Pickup 3:30-4:00 PM on pickup day; next pickup January 28, 2027.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Grocery shopping assistance",
+"shelves": [
+"food-assistance--grocery-shopping-assistance"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11321",
+"name": "Food Sense — St. John's Episcopal Church, Cape Vincent",
+"title": "Food Sense — St. John's Episcopal Church, Cape Vincent",
+"category": "Grocery shopping assistance",
+"county": "Jefferson",
+"town": "Cape Vincent",
+"address": "352 South Market St, Cape Vincent, NY 13618",
+"phone": "315-686-3703",
+"source": "https://foodsense.foodbankcny.org/PickupLocations",
+"website": "https://foodsense.foodbankcny.org/PickupLocations",
+"description": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Pickup 3:30-4:00 PM on pickup day; next pickup January 28, 2027.",
+"what": "Food Bank of Central New York Food Sense pickup site: a monthly box of staple foods at a low price, open to anyone. Pickup 3:30-4:00 PM on pickup day; next pickup January 28, 2027.",
+"who": "Anyone",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "Grocery shopping assistance",
+"shelves": [
+"food-assistance--grocery-shopping-assistance"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11322",
+"name": "Alexandria Central Backpack Program",
+"title": "Alexandria Central Backpack Program",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "Alexandria Bay",
+"address": "Alexandria Central School, Alexandria Bay, NY",
+"phone": "",
+"source": "https://www.parentsquare.com/feeds/64404826",
+"website": "https://www.parentsquare.com/feeds/64404826",
+"description": "Free weekend take-home meals sent home weekly in backpacks for Alexandria CSD students in need. Contact the school.",
+"what": "Free weekend take-home meals sent home weekly in backpacks for Alexandria CSD students in need. Contact the school.",
+"who": "Alexandria CSD students and families",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11323",
+"name": "Carthage CSD Backpack Program (\"Comet Cares\")",
+"title": "Carthage CSD Backpack Program (\"Comet Cares\")",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "Carthage",
+"address": "Carthage Central School District, Carthage, NY",
+"phone": "315-493-5113",
+"source": "https://www.facebook.com/CarthageCSD",
+"website": "https://www.facebook.com/CarthageCSD",
+"description": "Weekend food for Carthage CSD students and families. Contact the district to ask how to enroll.",
+"what": "Weekend food for Carthage CSD students and families. Contact the district to ask how to enroll.",
+"who": "Carthage CSD students and families",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11324",
+"name": "South Jeff Backpack Program",
+"title": "South Jeff Backpack Program",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "Adams Center",
+"address": "PO Box 49, Adams Center, NY 13606",
+"phone": "",
+"source": "https://www.spartanpride.org/43259_3",
+"website": "https://www.spartanpride.org/43259_3",
+"description": "Weekend food bags sent home on the school bus or picked up at the school greeter desk for South Jefferson district families. Parents apply each school year with forms from the school nurse or guidance office. Email sjbackpack@yahoo.com.",
+"what": "Weekend food bags sent home on the school bus or picked up at the school greeter desk for South Jefferson district families. Parents apply each school year with forms from the school nurse or guidance office. Email sjbackpack@yahoo.com.",
+"who": "South Jefferson CSD families (Adams, Adams Center, Rodman, Lorraine, Ellisburg, Henderson, Worth)",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11325",
+"name": "Belleville Henderson Backpack Program",
+"title": "Belleville Henderson Backpack Program",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "Belleville",
+"address": "Belleville Henderson Central School, 8372 County Route 75, Adams, NY 13605",
+"phone": "315-846-5323",
+"source": "",
+"website": "",
+"description": "Weekend food sent home on the bus or picked up by parents; backpack returned each Monday. Contact the school nurse.",
+"what": "Weekend food sent home on the bus or picked up by parents; backpack returned each Monday. Contact the school nurse.",
+"who": "Belleville Henderson students",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11326",
+"name": "General Brown Backpack Program",
+"title": "General Brown Backpack Program",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "Dexter",
+"address": "Dexter Elementary, 415 E. Grove St, Dexter, NY",
+"phone": "315-779-2300",
+"source": "https://villageofdexterny.gov",
+"website": "https://villageofdexterny.gov",
+"description": "Weekend meals for General Brown elementary students in need, run by the elementary PTO. Contact the district.",
+"what": "Weekend meals for General Brown elementary students in need, run by the elementary PTO. Contact the district.",
+"who": "General Brown elementary students (Dexter, Brownville, Glen Park)",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11327",
+"name": "Sackets Harbor CSD Backpack Club",
+"title": "Sackets Harbor CSD Backpack Club",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "Sackets Harbor",
+"address": "Sackets Harbor Central School, Sackets Harbor, NY",
+"phone": "",
+"source": "",
+"website": "",
+"description": "Backpacks of food and supplies for outside school hours. Contact ahaycock@sacketspatriots.org.",
+"what": "Backpacks of food and supplies for outside school hours. Contact ahaycock@sacketspatriots.org.",
+"who": "Sackets Harbor CSD students and families",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11328",
+"name": "LaFargeville CSD Backpack Program",
+"title": "LaFargeville CSD Backpack Program",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "LaFargeville",
+"address": "LaFargeville Central School, PO Box 138, LaFargeville, NY 13656",
+"phone": "315-658-2241 ext. 124",
+"source": "",
+"website": "",
+"description": "Weekend food for children on free or reduced meals or otherwise in need. Pick up Fridays before 3 PM or sent home on the bus.",
+"what": "Weekend food for children on free or reduced meals or otherwise in need. Pick up Fridays before 3 PM or sent home on the bus.",
+"who": "LaFargeville CSD children in need",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11329",
+"name": "Copenhagen Central School Backpack Program",
+"title": "Copenhagen Central School Backpack Program",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "Copenhagen",
+"address": "Copenhagen Central School, 3020 Mechanic St, Copenhagen, NY 13626",
+"phone": "(315) 688-4411",
+"source": "https://www.ccsknights.org/backpackprogram",
+"website": "https://www.ccsknights.org/backpackprogram",
+"description": "Every Friday during the school year, a bag of non-perishable food goes home with the student. Confidential. All Copenhagen Central families qualify. Not in summer.",
+"what": "Every Friday during the school year, a bag of non-perishable food goes home with the student. Confidential. All Copenhagen Central families qualify. Not in summer.",
+"who": "All Copenhagen Central School families",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+},
+{
+"id": "JE-11330",
+"name": "Watertown CSD Food4Families",
+"title": "Watertown CSD Food4Families",
+"category": "School and summer meals",
+"county": "Jefferson",
+"town": "Watertown",
+"address": "Watertown City School District, Watertown, NY",
+"phone": "315-785-3700",
+"source": "https://www.watertowncsd.org/families/food4families",
+"website": "https://www.watertowncsd.org/families/food4families",
+"description": "Every Friday during the school year, a bag of food goes home with each enrolled student, at all 8 Watertown city schools.",
+"what": "Every Friday during the school year, a bag of food goes home with each enrolled student, at all 8 Watertown city schools.",
+"who": "Watertown CSD students and families",
+"hours": "",
+"schedule": null,
+"lane": "Food Assistance",
+"sub": "School and summer meals",
+"shelves": [
+"food-assistance--school-and-summer-meals"
+],
+"added": "2026-12-17",
+"date_checked": "2026-12-17",
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
 }
 ]

@@ -23,7 +23,10 @@ HELP = ('food-assistance--', 'community-meals--', 'everyday-essentials--', 'holi
 BASICS = ('everyday-essentials--clothing-closets', 'everyday-essentials--showers', 'everyday-essentials--free-laundry',
           'everyday-essentials--hygiene-supplies', 'everyday-essentials--shoes', 'everyday-essentials--diapers-and-baby-supplies')
 FOODADD = ('food-assistance--food-pantries', 'food-assistance--community-fridges', 'food-assistance--home-delivered-meals',
-           'community-meals--community-dinners', 'community-meals--faith-community-meals', 'food-assistance--school-and-summer-meals')
+           'community-meals--community-dinners', 'community-meals--faith-community-meals', 'food-assistance--school-and-summer-meals',
+           # Dec 17 Sarge: soup kitchens, senior meal sites and mobile pantries were never added (Jefferson Today looked empty)
+           'community-meals--soup-kitchens', 'community-meals--senior-congregate-meals', 'seniors--senior-meals',
+           'food-assistance--mobile-food-pantries', 'holiday-and-seasonal-help--seasonal-food-distributions')
 FOODWORD = re.compile(r'food|pantr|meal|supper|dinner|breakfast|lunch|kitchen|cupboard|blessing box|chow|fridge|soup|sandwich|feast|bread|manna|table|bowl|grab-n-go|kiosk|nutrition|potluck|loaves', re.I)
 NOTFOOD = re.compile(r'hotline|recovery center|addiction center|teachs|warehouse —|juicery|grill|barbecue|food cart|prepared meals', re.I)
 ONEOFF = re.compile(r'thanksgiving|christmas|wigilia|holiday (meal|dinner|luncheon)|\b(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.? (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* \d{1,2}', re.I)
@@ -95,6 +98,13 @@ def clean(c):
                                   'loc': ', '.join(x for x in [w.get('addr'), w.get('town')] if x), 'url': w.get('source', '')})
             continue
         if r and on(r, BASICS) and not on(r, ('food-assistance--', 'community-meals--')): w['cat'] = 'Clothing & basics'
+        # Dec 17 Sarge: when the crew corrected a place's hours in the master, the master wins over the old row
+        if r and 'hours_was' in r and not r.get('schedule'):
+            ph = parse_hours(r.get('hours'))
+            if ph:
+                w = dict(w, days=[{'d': x['day'], 'start': x.get('start', ''), 'end': x.get('end', '')} for x in ph], hoursText=str(r.get('hours'))[:160])
+            elif not parse_monthly(r.get('hours')):
+                dropped.append((w['id'], w['name'][:60], 'hours corrected in master: no confirmed times')); continue
         if r and not r.get('schedule') and not parse_hours(r.get('hours')) and parse_monthly(r.get('hours')):
             # an old row said "every Tuesday" for a 1st-Tuesday pantry: the place's own text wins (Dec 17 Sarge)
             w = dict(w, days=[], mdays=[{'n': x['n'], 'd': x['day'], 'start': x['start'], 'end': x['end']} for x in parse_monthly(r.get('hours'))], hoursText=str(r.get('hours'))[:160])

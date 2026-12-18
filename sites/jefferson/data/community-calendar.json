@@ -155,12 +155,23 @@
    "free": true,
    "days": [
     {
-     "d": 3,
+     "d": 2,
      "start": "10:00",
-     "end": "16:00"
+     "end": "11:30"
+    },
+    {
+     "d": 4,
+     "start": "13:00",
+     "end": "14:30"
+    },
+    {
+     "d": 6,
+     "start": "11:00",
+     "end": "12:30"
     }
    ],
-   "page": "sub/food-assistance--food-pantries.html"
+   "page": "sub/food-assistance--food-pantries.html",
+   "hoursText": "Tue 10:00-11:30 AM; Thu 1:00-2:30 PM; Sat 11:00 AM-12:30 PM"
   },
   {
    "id": "JE-4645",
@@ -222,44 +233,6 @@
    "page": "sub/food-assistance--food-pantries.html"
   },
   {
-   "id": "JE-4650",
-   "name": "Emmanuel Church Community Meal (Watertown)",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "addr": "",
-   "phone": "(315) 408-5414",
-   "source": "",
-   "free": true,
-   "days": [
-    {
-     "d": 1,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 2,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 3,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 4,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 5,
-     "start": "17:00",
-     "end": "19:00"
-    }
-   ],
-   "page": "sub/community-meals--community-dinners.html"
-  },
-  {
    "id": "JE-4744",
    "name": "Jefferson Community College Food Pantry",
    "cat": "Food & meals",
@@ -296,44 +269,6 @@
     }
    ],
    "page": "sub/food-assistance--food-pantries.html"
-  },
-  {
-   "id": "JE-10527",
-   "name": "Community Meals @ Emmanuel",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "addr": "119 S. Hamilton St.",
-   "phone": "(315) 777-6643",
-   "source": "https://communitymealsatemmanuel.weebly.com/",
-   "free": true,
-   "days": [
-    {
-     "d": 1,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 2,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 3,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 4,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 5,
-     "start": "17:00",
-     "end": "19:00"
-    }
-   ],
-   "page": "sub/community-meals--community-dinners.html"
   },
   {
    "id": "JE-2814",
@@ -413,11 +348,6 @@
    "days": [
     {
      "d": 1,
-     "start": "16:30",
-     "end": "19:00"
-    },
-    {
-     "d": 1,
      "start": "17:00",
      "end": "19:00"
     },
@@ -428,22 +358,12 @@
     },
     {
      "d": 3,
-     "start": "16:30",
-     "end": "19:00"
-    },
-    {
-     "d": 3,
      "start": "17:00",
      "end": "19:00"
     },
     {
      "d": 4,
      "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 5,
-     "start": "16:30",
      "end": "19:00"
     },
     {
@@ -453,51 +373,7 @@
     }
    ],
    "page": "sub/community-meals--community-dinners.html",
-   "hoursText": "Dinner served Monday-Friday 5:00 pm to 7:00 pm; pantry available Monday, Wednesday, and Friday 4:30 pm to 7:00 pm"
-  },
-  {
-   "id": "JE-4638",
-   "name": "VEM Food Pantry (Carthage)",
-   "cat": "Food & meals",
-   "town": "Carthage",
-   "addr": "495 S. Washington Street, Carthage",
-   "phone": "315-493-1341",
-   "source": "http://carthagevem.org/food-pantry.html",
-   "free": true,
-   "days": [
-    {
-     "d": 1,
-     "start": "09:00",
-     "end": "13:00"
-    },
-    {
-     "d": 1,
-     "start": "10:00",
-     "end": "14:00"
-    },
-    {
-     "d": 3,
-     "start": "15:00",
-     "end": "19:00"
-    },
-    {
-     "d": 4,
-     "start": "15:00",
-     "end": "17:00"
-    },
-    {
-     "d": 5,
-     "start": "09:00",
-     "end": "13:00"
-    },
-    {
-     "d": 5,
-     "start": "10:00",
-     "end": "14:00"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Sep 1-Jun 30: Mon 10am-2pm, Tue Closed, Wed 3pm-7pm, Thu 3pm-5pm, Fri 10am-2pm, 4th Sat 10am-Noon; Jul 1-Aug 31: Mon 9am-1pm, Tue Closed, Wed 3pm-7pm, Thu 3pm-5"
+   "hoursText": "Mon-Fri 5:00-7:00 PM"
   },
   {
    "id": "JE-4653",
@@ -604,31 +480,7 @@
     }
    ],
    "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Monday - Thursday: 9:30AM-3:00PM; Friday: 9:30AM-12:00PM"
-  },
-  {
-   "id": "JE-5826",
-   "name": "CAPE VINCENT COMMUNITY FOOD PANTRY INC",
-   "cat": "Food & meals",
-   "town": "Cape Vincent",
-   "addr": "159 S ESSELSTYNE ST, Cape Vincent, NY 13618",
-   "phone": "",
-   "source": "https://www.cvfp.org/",
-   "free": true,
-   "days": [
-    {
-     "d": 1,
-     "start": "10:00",
-     "end": "13:45"
-    },
-    {
-     "d": 3,
-     "start": "10:00",
-     "end": "13:45"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Call-in Days are Mondays and Wednesday from 10am - 1:45pm; Distribution Days are Tuesdays and Thursdays beginning at 10:00am; Pickup Hours Tuesday & Thursday 10"
+   "hoursText": "Mon-Thu 9:30 AM-3:00 PM; Fri 9:30 AM-12:00 PM"
   },
   {
    "id": "JE-8209",
@@ -662,7 +514,7 @@
     }
    ],
    "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Food Pantry – Monday, Tuesday, Wednesday, Friday, 9:00 a.m. to 2:30 p.m."
+   "hoursText": "Mon, Tue, Wed, Fri 9:00 AM-2:30 PM"
   },
   {
    "id": "JE-8606",
@@ -681,85 +533,7 @@
     }
    ],
    "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Thursdays 10:00 a.m. – 2:00 p.m."
-  },
-  {
-   "id": "JE-8657",
-   "name": "Food Pantry Volunteer (Watertown Urban Mission)",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "addr": "247 Factory Street, Watertown",
-   "phone": "(315) 782-8440",
-   "source": "https://www.watertownurbanmission.org/",
-   "free": true,
-   "days": [
-    {
-     "d": 1,
-     "start": "08:30",
-     "end": "16:30"
-    },
-    {
-     "d": 2,
-     "start": "08:30",
-     "end": "16:30"
-    },
-    {
-     "d": 3,
-     "start": "08:30",
-     "end": "16:30"
-    },
-    {
-     "d": 4,
-     "start": "08:30",
-     "end": "16:30"
-    },
-    {
-     "d": 5,
-     "start": "08:30",
-     "end": "16:30"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Monday - Friday: 8:30AM - 4:30PM"
-  },
-  {
-   "id": "JE-8824",
-   "name": "Watertown Urban Mission Pantry",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "addr": "247 Factory Street, Watertown, NY 13601",
-   "phone": "315-782-8440",
-   "source": "",
-   "free": true,
-   "days": [
-    {
-     "d": 1,
-     "start": "09:30",
-     "end": "15:00"
-    },
-    {
-     "d": 2,
-     "start": "09:30",
-     "end": "15:00"
-    },
-    {
-     "d": 3,
-     "start": "09:30",
-     "end": "15:00"
-    },
-    {
-     "d": 4,
-     "start": "09:30",
-     "end": "15:00"
-    },
-    {
-     "d": 5,
-     "start": "09:30",
-     "end": "12:00"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Mon-Thu 9:30 AM - 3:00 PM; Fri 9:30 AM - 12:00 PM"
+   "hoursText": "Thu 10:00 AM-2:00 PM"
   },
   {
    "id": "JE-9211",
@@ -773,72 +547,22 @@
    "days": [
     {
      "d": 1,
-     "start": "15:00",
-     "end": "20:00"
-    },
-    {
-     "d": 1,
-     "start": "16:00",
-     "end": "19:00"
-    },
-    {
-     "d": 1,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 2,
-     "start": "15:00",
-     "end": "20:00"
-    },
-    {
-     "d": 2,
-     "start": "17:00",
+     "start": "16:30",
      "end": "19:00"
     },
     {
      "d": 3,
-     "start": "15:00",
-     "end": "20:00"
-    },
-    {
-     "d": 3,
-     "start": "16:00",
-     "end": "19:00"
-    },
-    {
-     "d": 3,
-     "start": "17:00",
-     "end": "19:00"
-    },
-    {
-     "d": 4,
-     "start": "15:00",
-     "end": "20:00"
-    },
-    {
-     "d": 4,
-     "start": "17:00",
+     "start": "16:30",
      "end": "19:00"
     },
     {
      "d": 5,
-     "start": "15:00",
-     "end": "20:00"
-    },
-    {
-     "d": 5,
-     "start": "16:00",
-     "end": "19:00"
-    },
-    {
-     "d": 5,
-     "start": "17:00",
+     "start": "16:30",
      "end": "19:00"
     }
    ],
    "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Community Meal; Monday - Friday (including holidays) 5 PM- 7 PM Food Pantry; Monday, Wednesday Friday, 4 PM - 7 PM Warming/Cooling center; Monday - Friday (incl"
+   "hoursText": "Mon, Wed, Fri 4:30-7:00 PM"
   },
   {
    "id": "JE-9718",
@@ -880,40 +604,6 @@
    "hoursText": "Hours of Operation: Monday - Friday: 7:00 AM - 6:00 PM CT"
   },
   {
-   "id": "JE-10469",
-   "name": "Alexandria Bay Food Pantry",
-   "cat": "Food & meals",
-   "town": "Alexandria Bay",
-   "addr": "42601 State Route 12, Alexandria Bay, NY 13607",
-   "phone": "(315) 486-9322 · also 315-285-5018",
-   "source": "https://alexandriathriftstore.org",
-   "free": true,
-   "days": [
-    {
-     "d": 3,
-     "start": "10:00",
-     "end": "14:00"
-    },
-    {
-     "d": 4,
-     "start": "10:00",
-     "end": "14:00"
-    },
-    {
-     "d": 5,
-     "start": "10:00",
-     "end": "14:00"
-    },
-    {
-     "d": 6,
-     "start": "10:00",
-     "end": "14:00"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Wednesday-Saturday 10:00 a.m.-2:00 p.m."
-  },
-  {
    "id": "JE-10471",
    "name": "ANTWERP FOOD PANTRY INCORPORATED",
    "cat": "Food & meals",
@@ -933,25 +623,6 @@
    "hoursText": "Mon 5:00-7:00 PM"
   },
   {
-   "id": "JE-10549",
-   "name": "Gwen's Pantry",
-   "cat": "Food & meals",
-   "town": "LaFargeville",
-   "addr": "36923 NY State Route 180, LaFargeville, NY 13656",
-   "phone": "",
-   "source": "https://www.stmarysclayton.org/index.php/community-outreach",
-   "free": true,
-   "days": [
-    {
-     "d": 6,
-     "start": "09:00",
-     "end": "12:00"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Sat 9am-Noon"
-  },
-  {
    "id": "JE-10591",
    "name": "Salvation Army of Watertown",
    "cat": "Food & meals",
@@ -962,38 +633,13 @@
    "free": true,
    "days": [
     {
-     "d": 1,
-     "start": "11:30",
-     "end": "13:00"
-    },
-    {
-     "d": 2,
-     "start": "11:30",
-     "end": "13:00"
-    },
-    {
-     "d": 3,
-     "start": "11:30",
-     "end": "13:00"
-    },
-    {
      "d": 4,
-     "start": "11:30",
-     "end": "13:00"
-    },
-    {
-     "d": 5,
-     "start": "11:30",
-     "end": "13:00"
-    },
-    {
-     "d": 6,
      "start": "11:30",
      "end": "13:00"
     }
    ],
    "page": "sub/community-meals--community-dinners.html",
-   "hoursText": "Soup kitchen Mon-Sat 11:30am-1pm"
+   "hoursText": "Thu 11:30 AM-1:00 PM"
   },
   {
    "id": "JE-9272",
@@ -1029,11 +675,383 @@
     {
      "n": 3,
      "d": 3,
-     "start": "16:00",
-     "end": "18:00"
+     "start": "15:30",
+     "end": "17:00"
     }
    ],
-   "hoursText": "Open: 3rd Wednesday of each month, 4-6PM"
+   "hoursText": "3rd Wednesday 3:30-5:00 PM"
+  },
+  {
+   "id": "JE-4639",
+   "name": "Feed Our Vets - Veteran's Food Pantry (Watertown)",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "addr": "Bruce Wright Memorial Conference Center, 1291 Faichney Drive, Watertown, NY 13601",
+   "phone": "315-767-8970",
+   "source": "https://feedourvets.org",
+   "free": true,
+   "days": [],
+   "page": "sub/food-assistance--food-pantries.html",
+   "mdays": [
+    {
+     "n": 3,
+     "d": 6,
+     "start": "09:00",
+     "end": "12:00"
+    }
+   ],
+   "hoursText": "3rd Saturday 9:00 AM-12:00 PM"
+  },
+  {
+   "id": "JE-5525",
+   "name": "Covenant Church Food Pantry",
+   "cat": "Food & meals",
+   "town": "Black River",
+   "addr": "28060 Leray St, Black River, NY 13612",
+   "phone": "(315) 783-5136",
+   "source": "https://covenantchurchny.com/ministries/food-pantry/",
+   "free": true,
+   "days": [],
+   "page": "sub/food-assistance--food-pantries.html",
+   "mdays": [
+    {
+     "n": 2,
+     "d": 6,
+     "start": "12:30",
+     "end": "14:30"
+    },
+    {
+     "n": 4,
+     "d": 6,
+     "start": "12:30",
+     "end": "14:30"
+    }
+   ],
+   "hoursText": "2nd and 4th Saturday 12:30-2:30 PM"
+  },
+  {
+   "id": "JE-11301",
+   "name": "Watertown Urban Mission — Friday Food Drop",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "addr": "247 Factory St, Watertown, NY 13601",
+   "phone": "(315) 782-8440",
+   "source": "https://www.watertownurbanmission.org/programs",
+   "free": true,
+   "days": [
+    {
+     "d": 5,
+     "start": "13:00",
+     "end": "15:00"
+    }
+   ],
+   "page": "sub/food-assistance--food-pantries.html",
+   "hoursText": "Fri 1:00-3:00 PM"
+  },
+  {
+   "id": "JE-11308",
+   "name": "St. Andrew's Food Pantry",
+   "cat": "Food & meals",
+   "town": "Sackets Harbor",
+   "addr": "Parish Center, Woolsey St & E. Main St, Sackets Harbor, NY 13685",
+   "phone": "315-646-2169",
+   "source": "",
+   "free": true,
+   "days": [
+    {
+     "d": 4,
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/food-assistance--food-pantries.html",
+   "hoursText": "Thu 11:00 AM-1:00 PM"
+  },
+  {
+   "id": "JE-10087",
+   "name": "Senior Community Meal — Calcium Community Church",
+   "cat": "Food & meals",
+   "town": "Calcium",
+   "addr": "26816 State Route 342, Calcium, NY 13616",
+   "phone": "(315) 771-3616",
+   "source": "https://www.jeffersoncountyny.gov/nutrition-program",
+   "free": true,
+   "days": [
+    {
+     "d": 2,
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hoursText": "Tue 11:00 AM-1:00 PM"
+  },
+  {
+   "id": "JE-10088",
+   "name": "Senior Community Meal — Centennial Apartments",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "addr": "1010 Washington Street, Watertown, NY 13601",
+   "phone": "(315) 785-3191",
+   "source": "https://www.jeffersoncountyny.gov/nutrition-program",
+   "free": true,
+   "days": [
+    {
+     "d": 3,
+     "start": "11:00",
+     "end": "13:00"
+    },
+    {
+     "d": 5,
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hoursText": "Wed, Fri 11:00 AM-1:00 PM"
+  },
+  {
+   "id": "JE-10090",
+   "name": "Senior Community Meal — Gordon Courts (Alexandria Bay)",
+   "cat": "Food & meals",
+   "town": "Alexandria Bay",
+   "addr": "39 Bolton Ave, ALEXANDRIA BAY, NY 13607",
+   "phone": "(315) 785-3191",
+   "source": "https://www.jeffersoncountyny.gov/nutrition-program",
+   "free": true,
+   "days": [
+    {
+     "d": 1,
+     "start": "11:00",
+     "end": "13:00"
+    },
+    {
+     "d": 3,
+     "start": "11:00",
+     "end": "13:00"
+    },
+    {
+     "d": 5,
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hoursText": "Mon, Wed, Fri 11:00 AM-1:00 PM"
+  },
+  {
+   "id": "JE-10091",
+   "name": "Senior Community Meal — Midtown Towers (Watertown)",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "addr": "142 Mechanic Street, WATERTOWN, NY 13601",
+   "phone": "(315) 785-3191",
+   "source": "https://www.jeffersoncountyny.gov/nutrition-program",
+   "free": true,
+   "days": [
+    {
+     "d": 1,
+     "start": "11:00",
+     "end": "13:00"
+    },
+    {
+     "d": 4,
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hoursText": "Mon, Thu 11:00 AM-1:00 PM"
+  },
+  {
+   "id": "JE-10092",
+   "name": "Senior Community Meal — Paynter Center (Clayton)",
+   "cat": "Food & meals",
+   "town": "Clayton",
+   "addr": "914 Strawberry Lane, CLAYTON, NY 13624",
+   "phone": "(315) 686-3553",
+   "source": "https://www.jeffersoncountyny.gov/nutrition-program",
+   "free": true,
+   "days": [
+    {
+     "d": 2,
+     "start": "11:00",
+     "end": "13:00"
+    },
+    {
+     "d": 4,
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hoursText": "Tue, Thu 11:00 AM-1:00 PM"
+  },
+  {
+   "id": "JE-10093",
+   "name": "Senior Community Meal — Skyline Apartments",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "addr": "454 Mill Street, Watertown, NY 13601",
+   "phone": "(315) 785-3191",
+   "source": "https://www.jeffersoncountyny.gov/nutrition-program",
+   "free": true,
+   "days": [
+    {
+     "d": 2,
+     "start": "11:00",
+     "end": "13:00"
+    },
+    {
+     "d": 4,
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hoursText": "Tue, Thu 11:00 AM-1:00 PM"
+  },
+  {
+   "id": "JE-9216",
+   "name": "Salvation Army of Watertown Soup Kitchen",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "addr": "723 State Street, Watertown, NY 13601",
+   "phone": "(315) 782-4470",
+   "source": "https://easternusa.salvationarmy.org/empire/watertown/home/",
+   "free": true,
+   "days": [
+    {
+     "d": 1,
+     "start": "11:30",
+     "end": "13:00"
+    },
+    {
+     "d": 2,
+     "start": "11:30",
+     "end": "13:00"
+    },
+    {
+     "d": 3,
+     "start": "11:30",
+     "end": "13:00"
+    },
+    {
+     "d": 4,
+     "start": "11:30",
+     "end": "13:00"
+    },
+    {
+     "d": 5,
+     "start": "11:30",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/community-meals--soup-kitchens.html",
+   "hoursText": "Mon-Fri 11:30 AM-1:00 PM"
+  },
+  {
+   "id": "JE-11303",
+   "name": "Senior Community Meal — Alexandria Bay American Legion",
+   "cat": "Food & meals",
+   "town": "Alexandria Bay",
+   "addr": "9 Rock St, Alexandria Bay, NY 13607",
+   "phone": "(315) 785-3191",
+   "source": "https://www.jeffersoncountyny.gov/nutrition-program",
+   "free": true,
+   "days": [
+    {
+     "d": 3,
+     "start": "11:00",
+     "end": "13:00"
+    }
+   ],
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hoursText": "Wed 11:00 AM-1:00 PM"
+  },
+  {
+   "id": "JE-11304",
+   "name": "CAPC Mobile Food Pantry — Evans Mills",
+   "cat": "Food & meals",
+   "town": "Evans Mills",
+   "addr": "8135 Schell Ave, Evans Mills, NY",
+   "phone": "315-782-4900 ext. 221",
+   "source": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+   "free": true,
+   "days": [],
+   "page": "sub/food-assistance--mobile-food-pantries.html",
+   "mdays": [
+    {
+     "n": 1,
+     "d": 1,
+     "start": "09:30",
+     "end": "10:30"
+    }
+   ],
+   "hoursText": "1st Monday 9:30-10:30 AM"
+  },
+  {
+   "id": "JE-11305",
+   "name": "CAPC Mobile Food Pantry — Black River",
+   "cat": "Food & meals",
+   "town": "Black River",
+   "addr": "Gazebo at W. Dexter St & Public Square, Black River, NY",
+   "phone": "315-782-4900 ext. 221",
+   "source": "https://blackriverny.gov",
+   "free": true,
+   "days": [],
+   "page": "sub/food-assistance--mobile-food-pantries.html",
+   "mdays": [
+    {
+     "n": 1,
+     "d": 1,
+     "start": "11:30",
+     "end": "12:30"
+    }
+   ],
+   "hoursText": "1st Monday 11:30 AM-12:30 PM"
+  },
+  {
+   "id": "JE-11306",
+   "name": "CAPC Mobile Food Pantry — Redwood",
+   "cat": "Food & meals",
+   "town": "Redwood",
+   "addr": "Redwood Fire Dept, 43676 Stine Rd, Redwood, NY",
+   "phone": "315-782-4900 ext. 222",
+   "source": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+   "free": true,
+   "days": [],
+   "page": "sub/food-assistance--mobile-food-pantries.html",
+   "mdays": [
+    {
+     "n": 2,
+     "d": 1,
+     "start": "09:45",
+     "end": "10:45"
+    }
+   ],
+   "hoursText": "2nd Monday 9:45-10:45 AM"
+  },
+  {
+   "id": "JE-11307",
+   "name": "CAPC Mobile Food Pantry — Depauville",
+   "cat": "Food & meals",
+   "town": "Depauville",
+   "addr": "15231 School St, Depauville, NY",
+   "phone": "315-782-4900 ext. 222",
+   "source": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+   "free": true,
+   "days": [],
+   "page": "sub/food-assistance--mobile-food-pantries.html",
+   "mdays": [
+    {
+     "n": 2,
+     "d": 1,
+     "start": "11:30",
+     "end": "12:30"
+    }
+   ],
+   "hoursText": "2nd Monday 11:30 AM-12:30 PM"
   },
   {
    "id": "JE-4475",
@@ -1168,35 +1186,6 @@
     }
    ],
    "page": "sub/everyday-essentials--clothing-closets.html"
-  },
-  {
-   "id": "JE-9681",
-   "name": "Clayton Food Pantry",
-   "cat": "Food & meals",
-   "town": "Clayton",
-   "addr": "St. Mary's Church 521 James St., Clayton, NY 13624",
-   "phone": "315-767-1220",
-   "source": "https://stmarysclayton.org/community-outreach",
-   "free": true,
-   "days": [
-    {
-     "d": 2,
-     "start": "10:00",
-     "end": "11:30"
-    },
-    {
-     "d": 4,
-     "start": "13:00",
-     "end": "14:30"
-    },
-    {
-     "d": 6,
-     "start": "11:00",
-     "end": "12:30"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Tue 10:00-11:30 AM; Thu 1:00-2:30 PM; Sat 11:00 AM-12:30 PM"
   }
  ],
  "nohours": [
@@ -1228,21 +1217,21 @@
    "hours": ""
   },
   {
-   "id": "JE-10494",
-   "name": "Rohde Center Food Pantry",
+   "id": "JE-11324",
+   "name": "South Jeff Backpack Program",
    "cat": "Food & meals",
-   "town": "Adams",
-   "phone": "(315) 232-2621",
-   "page": "sub/food-assistance--food-pantries.html",
+   "town": "Adams Center",
+   "phone": "",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
   },
   {
-   "id": "JE-10090",
-   "name": "Community meal at Town Of Alexandria Recreation Center",
+   "id": "JE-11322",
+   "name": "Alexandria Central Backpack Program",
    "cat": "Food & meals",
    "town": "Alexandria Bay",
    "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
   },
   {
@@ -1264,12 +1253,12 @@
    "hours": ""
   },
   {
-   "id": "JE-9887",
-   "name": "Antwerp Food Pantry Inc. — Food Pantry",
+   "id": "JE-11325",
+   "name": "Belleville Henderson Backpack Program",
    "cat": "Food & meals",
-   "town": "Antwerp",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
+   "town": "Belleville",
+   "phone": "315-846-5323",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
   },
   {
@@ -1282,38 +1271,56 @@
    "hours": ""
   },
   {
-   "id": "JE-10086",
-   "name": "Community meal at American Legion",
+   "id": "JE-11316",
+   "name": "Covenant Church Free Community Spaghetti Dinner",
    "cat": "Food & meals",
    "town": "Black River",
    "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-5525",
-   "name": "Covenant Church Food Pantry",
-   "cat": "Food & meals",
-   "town": "Black River",
-   "phone": "(315) 783-5136",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": "Every two weeks, generally in the early afternoon; exact dates rotate."
-  },
-  {
-   "id": "JE-10087",
-   "name": "Community meal at 26816 Ny 342",
-   "cat": "Food & meals",
-   "town": "Calcium",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
+   "page": "sub/holiday-and-seasonal-help--holiday-meals.html",
+   "hours": "Mondays 6:00-7:30 PM, Oct 19 - Dec 28, 2026 only"
   },
   {
    "id": "JE-4643",
    "name": "Cape Vincent Food Pantry",
    "cat": "Food & meals",
    "town": "Cape Vincent",
-   "phone": "(315) 775-4774",
+   "phone": "315-654-2438",
+   "page": "sub/food-assistance--food-pantries.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-11315",
+   "name": "Comfort Food & Conversation — St. John's Episcopal Church",
+   "cat": "Food & meals",
+   "town": "Cape Vincent",
+   "phone": "(315) 285-5526",
+   "page": "sub/community-meals--community-dinners.html",
+   "hours": "Every other month, first Wednesday, 4:00 PM until gone"
+  },
+  {
+   "id": "JE-11323",
+   "name": "Carthage CSD Backpack Program (\"Comet Cares\")",
+   "cat": "Food & meals",
+   "town": "Carthage",
+   "phone": "315-493-5113",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-9980",
+   "name": "Nutritional",
+   "cat": "Food & meals",
+   "town": "Carthage",
+   "phone": "",
+   "page": "sub/seniors--senior-meals.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-4638",
+   "name": "VEM Food Pantry (Carthage)",
+   "cat": "Food & meals",
+   "town": "Carthage",
+   "phone": "315-493-1341",
    "page": "sub/food-assistance--food-pantries.html",
    "hours": ""
   },
@@ -1327,21 +1334,21 @@
    "hours": "Thursdays — reservation required; venue varies"
   },
   {
-   "id": "JE-10089",
-   "name": "Community meal at Lyme Community Center Farmers Market",
-   "cat": "Food & meals",
-   "town": "Chaumont",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
    "id": "JE-8006",
    "name": "Lyme Food Pantry",
    "cat": "Food & meals",
    "town": "Chaumont",
    "phone": "315-649-2424",
    "page": "sub/food-assistance--food-pantries.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-10089",
+   "name": "Senior Community Meal — The Copley House (Chaumont)",
+   "cat": "Food & meals",
+   "town": "Chaumont",
+   "phone": "(315) 405-5074",
+   "page": "sub/community-meals--senior-congregate-meals.html",
    "hours": ""
   },
   {
@@ -1354,13 +1361,22 @@
    "hours": "Pickup Thursday December 17 2026 — Pickup Time 2:30 PM - 4:00 PM"
   },
   {
-   "id": "JE-10092",
-   "name": "Community meal at Paynter Senior Citizens Center",
+   "id": "JE-11329",
+   "name": "Copenhagen Central School Backpack Program",
    "cat": "Food & meals",
-   "town": "Clayton",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
+   "town": "Copenhagen",
+   "phone": "(315) 688-4411",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
+  },
+  {
+   "id": "JE-9708",
+   "name": "Copenhagen Congregate Meal Site",
+   "cat": "Food & meals",
+   "town": "Copenhagen",
+   "phone": "(315) 688-4137 (Main)",
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hours": "Lunches are served Monday- Thursday at all community dining sites. Meals are served at 11:45 a.m."
   },
   {
    "id": "JE-5528",
@@ -1372,13 +1388,22 @@
    "hours": ""
   },
   {
+   "id": "JE-11326",
+   "name": "General Brown Backpack Program",
+   "cat": "Food & meals",
+   "town": "Dexter",
+   "phone": "315-779-2300",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
+   "hours": ""
+  },
+  {
    "id": "JE-4649",
-   "name": "Dexter Methodist Church Food Pantry",
+   "name": "Town of Brownville Food Pantry (Dexter United Methodist Church)",
    "cat": "Food & meals",
    "town": "Dexter",
    "phone": "315-788-5238",
    "page": "sub/food-assistance--food-pantries.html",
-   "hours": "January - October: Second Wednesday each month 2:00-3:00 PM; Third & Fourth Wednesday each month 6:00 PM-7:00 PM; November - December: First"
+   "hours": ""
   },
   {
    "id": "JE-5529",
@@ -1386,15 +1411,6 @@
    "cat": "Food & meals",
    "town": "Evans Mills",
    "phone": "315-782-4900",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-9674",
-   "name": "Evans Mills Food Pantry",
-   "cat": "Food & meals",
-   "town": "Evans Mills",
-   "phone": "(315) 629-4458 (Main)",
    "page": "sub/food-assistance--food-pantries.html",
    "hours": ""
   },
@@ -1426,19 +1442,37 @@
    "hours": ""
   },
   {
-   "id": "JE-3842",
-   "name": "Town Orleans Outreach and Food Pantry",
+   "id": "JE-11309",
+   "name": "Hammond Food Pantry",
    "cat": "Food & meals",
-   "town": "La Fargeville",
-   "phone": "",
+   "town": "Hammond",
+   "phone": "(315) 324-5517",
    "page": "sub/food-assistance--food-pantries.html",
    "hours": ""
   },
   {
-   "id": "JE-9072",
-   "name": "LOWVILLE FOOD PANTRY",
+   "id": "JE-9709",
+   "name": "Harrisville Congregate Meal Site",
    "cat": "Food & meals",
-   "town": "Lowville",
+   "town": "Harrisville",
+   "phone": "(315) 346-1097 (Main)",
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hours": "Lunches are served Monday- Thursday at all community dining sites. Meals are served at 11:45 a.m."
+  },
+  {
+   "id": "JE-11328",
+   "name": "LaFargeville CSD Backpack Program",
+   "cat": "Food & meals",
+   "town": "LaFargeville",
+   "phone": "315-658-2241 ext. 124",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-11311",
+   "name": "Morristown Schools Food Pantry",
+   "cat": "Food & meals",
+   "town": "Morristown",
    "phone": "",
    "page": "sub/food-assistance--food-pantries.html",
    "hours": ""
@@ -1448,7 +1482,7 @@
    "name": "INDIAN RIVER BACKPACK PROGRAM INC",
    "cat": "Food & meals",
    "town": "Philadelphia",
-   "phone": "",
+   "phone": "315-642-0405",
    "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
   },
@@ -1471,21 +1505,12 @@
    "hours": ""
   },
   {
-   "id": "JE-5533",
-   "name": "St Paul's FP",
+   "id": "JE-11327",
+   "name": "Sackets Harbor CSD Backpack Club",
    "cat": "Food & meals",
-   "town": "Redwood",
+   "town": "Sackets Harbor",
    "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-4749",
-   "name": "St. Paul's Food Pantry",
-   "cat": "Food & meals",
-   "town": "Redwood",
-   "phone": "(315) 405-0048",
-   "page": "sub/food-assistance--food-pantries.html",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
   },
   {
@@ -1509,60 +1534,6 @@
   {
    "id": "JE-4441",
    "name": "Community Action Planning Council — Angel Tree, Food Drives & Volunteering",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "phone": "(315) 782-4900",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-10088",
-   "name": "Community meal at Centennial Apartments",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-10091",
-   "name": "Community meal at East Hills Apartments",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-10093",
-   "name": "Community meal at Skyline Apartments",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-10094",
-   "name": "Community meal at United Way of Northern New York, Incorporated",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-4639",
-   "name": "Feed Our Vets - Veteran's Food Pantry (Watertown)",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "phone": "315-767-8970",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-8643",
-   "name": "Food Pantry Volunteers - Community Action Planning Council",
    "cat": "Food & meals",
    "town": "Watertown",
    "phone": "(315) 782-4900",
@@ -1619,8 +1590,53 @@
    "name": "MEALS ON WHEELS OF GREATER WATERTOWN INC",
    "cat": "Food & meals",
    "town": "Watertown",
-   "phone": "",
+   "phone": "(315) 782-8440 ext. 231",
    "page": "sub/food-assistance--home-delivered-meals.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-9797",
+   "name": "Nutrition",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "phone": "(315)782-0415 (Main)",
+   "page": "sub/seniors--senior-meals.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-10019",
+   "name": "Nutritional",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "phone": "",
+   "page": "sub/seniors--senior-meals.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-10020",
+   "name": "Nutritional",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "phone": "",
+   "page": "sub/seniors--senior-meals.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-9985",
+   "name": "Nutritional",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "phone": "",
+   "page": "sub/seniors--senior-meals.html",
+   "hours": ""
+  },
+  {
+   "id": "JE-9995",
+   "name": "Nutritional",
+   "cat": "Food & meals",
+   "town": "Watertown",
+   "phone": "",
+   "page": "sub/seniors--senior-meals.html",
    "hours": ""
   },
   {
@@ -1633,12 +1649,12 @@
    "hours": ""
   },
   {
-   "id": "JE-8660",
-   "name": "Summer Meals for Kids Volunteer (Community Action Planning Council Food Pantry)",
+   "id": "JE-9469",
+   "name": "Senior Nutrition and Dining In Program",
    "cat": "Food & meals",
    "town": "Watertown",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
+   "phone": "315-785-3191",
+   "page": "sub/community-meals--senior-congregate-meals.html",
    "hours": ""
   },
   {
@@ -1651,12 +1667,12 @@
    "hours": "Administrative hours: M-F 8:00AM-3:30PM. Program hours: M-F 9:00AM-1:00PM."
   },
   {
-   "id": "JE-8661",
-   "name": "Volunteer Income Tax Assistant (Community Action Planning Council Food Pantry)",
+   "id": "JE-11330",
+   "name": "Watertown CSD Food4Families",
    "cat": "Food & meals",
    "town": "Watertown",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
+   "phone": "315-785-3700",
+   "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
   },
   {
@@ -1666,15 +1682,6 @@
    "town": "Watertown",
    "phone": "315-785-3844",
    "page": "sub/food-assistance--school-and-summer-meals.html",
-   "hours": ""
-  },
-  {
-   "id": "JE-8659",
-   "name": "Weatherization Program Volunteer (Community Action Planning Council Food Pantry)",
-   "cat": "Food & meals",
-   "town": "Watertown",
-   "phone": "",
-   "page": "sub/food-assistance--food-pantries.html",
    "hours": ""
   }
  ]

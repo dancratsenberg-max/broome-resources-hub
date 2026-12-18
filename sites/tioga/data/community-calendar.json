@@ -19,24 +19,6 @@
  ],
  "weekly": [
   {
-   "id": "TI-1740",
-   "name": "Valley Food Pantry, Waverly — pantry holiday schedule (CALL AHEAD)",
-   "cat": "Food & meals",
-   "town": "",
-   "addr": "",
-   "phone": "(607) 565-8718",
-   "source": "https://www.thevalleybridge.com/get-help/food/",
-   "free": true,
-   "days": [
-    {
-     "d": 3,
-     "start": "14:00",
-     "end": "16:00"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html"
-  },
-  {
    "id": "TI-2009",
    "name": "Valley Food Pantry",
    "cat": "Food & meals",
@@ -597,7 +579,7 @@
     }
    ],
    "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Mon-Wed 10:00 am - 4:30 pm; Sat 10:00 am - Noon"
+   "hoursText": "Mon-Wed 10:00 AM-4:30 PM; Sat 10:00 AM-12:00 PM"
   },
   {
    "id": "TI-3541",
@@ -1150,6 +1132,45 @@
    "hoursText": "Fridays 10:00 AM-2:00 PM (call to confirm)"
   },
   {
+   "id": "TI-3490",
+   "name": "Nutrition Services - Congregate Dining Program - Tioga Opportunities",
+   "cat": "Food & meals",
+   "town": "Owego",
+   "addr": "9 Sheldon Guile Boulevard, Owego, NY 13827",
+   "phone": "866-352-3680",
+   "source": "https://tiogaopp.org/",
+   "free": true,
+   "days": [
+    {
+     "d": 1,
+     "start": "08:00",
+     "end": "17:00"
+    },
+    {
+     "d": 2,
+     "start": "08:00",
+     "end": "17:00"
+    },
+    {
+     "d": 3,
+     "start": "08:00",
+     "end": "17:00"
+    },
+    {
+     "d": 4,
+     "start": "08:00",
+     "end": "17:00"
+    },
+    {
+     "d": 5,
+     "start": "08:00",
+     "end": "17:00"
+    }
+   ],
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hoursText": "Mon-Fri 8:00 AM - 5:00 PM"
+  },
+  {
    "id": "TI-3649",
    "name": "Clothing and Household Items",
    "cat": "Clothing & basics",
@@ -1482,6 +1503,15 @@
    "hours": ""
   },
   {
+   "id": "TI-4546",
+   "name": "Tioga Opportunities Senior Social Hour — Berkshire",
+   "cat": "Food & meals",
+   "town": "Berkshire",
+   "phone": "607-687-4120",
+   "page": "sub/seniors--senior-meals.html",
+   "hours": ""
+  },
+  {
    "id": "TI-2045",
    "name": "Bread of Life Food Pantry",
    "cat": "Food & meals",
@@ -1516,6 +1546,15 @@
    "phone": "607-642-8606",
    "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
+  },
+  {
+   "id": "TI-3711",
+   "name": "Kindness Counts Kitchen — Community Meal/Soup Kitchen",
+   "cat": "Food & meals",
+   "town": "Newark Valley",
+   "phone": "",
+   "page": "sub/community-meals--soup-kitchens.html",
+   "hours": "3rd Wednesday of each month (time not published; call the parish)"
   },
   {
    "id": "TI-4390",
@@ -1635,6 +1674,24 @@
    "hours": ""
   },
   {
+   "id": "TI-4531",
+   "name": "Free Senior Lunch and Activity — The Salvation Army, Sayre Corps",
+   "cat": "Food & meals",
+   "town": "Sayre",
+   "phone": "(570) 888-2153",
+   "page": "sub/community-meals--senior-congregate-meals.html",
+   "hours": "Thursdays at noon"
+  },
+  {
+   "id": "TI-2595",
+   "name": "Soup Kitchen - Sayre/Athens/Waverly/Barton - Salvation Army - Sayre Corps",
+   "cat": "Food & meals",
+   "town": "Sayre",
+   "phone": "(570) 888-2153",
+   "page": "sub/community-meals--soup-kitchens.html",
+   "hours": ""
+  },
+  {
    "id": "TI-4580",
    "name": "Kids' Farmers Market — Spencer Van Etten Middle School (Gym Entrance)",
    "cat": "Food & meals",
@@ -1669,6 +1726,15 @@
    "phone": "607-565-8101 x1151",
    "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
+  },
+  {
+   "id": "TI-1740",
+   "name": "Valley Food Pantry, Waverly — pantry holiday schedule (CALL AHEAD)",
+   "cat": "Food & meals",
+   "town": "Waverly",
+   "phone": "(607) 565-8718",
+   "page": "sub/food-assistance--food-pantries.html",
+   "hours": "3rd Saturday of each month (see description for time)"
   }
  ]
 }
