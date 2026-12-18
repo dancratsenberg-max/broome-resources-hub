@@ -13,6 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 os.chdir(ROOT)
 BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-?4256|725-?8196')
 CREW = re.compile(r'(?i:Draft for Dan|\bdraft\b|crew note|for the desk|\bTODO\b)|\b(?:Sarge|Maxine|Sally|Juno|Vinny|Otis|Deeds)\b|\bPENDING\b')
+HEDGE = re.compile(r"(?i)\bwe (?:did not|didn't|have not|haven't|could not|couldn't) (?:read|check|confirm|verify|find)|\bnot (?:yet )?(?:read|confirmed) by (?:us|the hub)")
 M = {r['id']: r for r in json.load(open(f'masters/{county}.json', encoding='utf-8'))}
 # head + styles borrowed from the situation guides so both kinds of page look the same
 g = sorted(glob.glob(f'sites/{county}/situations/guide/*.html'))
@@ -138,21 +139,32 @@ def render(sp, slug=None):
             f'<aside class="ibox"><h3>{e(sp["name"])}</h3><table>{ib}</table></aside></main></body></html>')
 
 out_dir = f'staging/orgs/{county}/html'; os.makedirs(out_dir, exist_ok=True)
-done, refused, mp, index = [], [], {}, []
+done, refused, held, mp, index = [], [], [], {}, []
 for f in sorted(glob.glob(f'staging/orgs/{county}/spec/*.json')):
     sp = json.load(open(f, encoding='utf-8')); slug = os.path.basename(f)[:-5]
+    if sp.get('hold'):
+        held.append(slug)
+        if PUBLISH and os.path.exists(f'sites/{county}/org/{slug}.html'): os.remove(f'sites/{county}/org/{slug}.html')
+        continue
     page = render(sp, slug)
     text = H.unescape(re.sub(r'<style.*?</style>|<[^>]+>', ' ', page, flags=re.S))
-    bad = BANNED.search(text) or CREW.search(text)
+    bad = BANNED.search(text) or CREW.search(text) or HEDGE.search(text)
     if bad:
-        refused.append((slug, bad.group(0))); continue
+        refused.append((slug, bad.group(0)))
+        if PUBLISH and os.path.exists(f'sites/{county}/org/{slug}.html'): os.remove(f'sites/{county}/org/{slug}.html')
+        continue
     open(f'{out_dir}/{slug}.html', 'w', encoding='utf-8').write(page); done.append(slug)
     for i in sp.get('listing_ids', []) + [x for p in sp.get('programs', []) for x in p.get('ids', [])] + [l.get('id') for l in sp.get('locations', []) if l.get('id')]:
         mp.setdefault(i, f'org/{slug}.html')
     index.append((sp['name'], slug, sp.get('area', 'Help and services')))
 if PUBLISH:
     os.makedirs(f'sites/{county}/org', exist_ok=True)
+    live = set(done)
+    def unlink_missing(page):
+        # links to org pages that are held or refused become plain text
+        return re.sub(r'<a [^>]*href="(?:\.\./org/|/org/|)([a-z0-9-]+)(?:\.html)?"[^>]*>(.*?)</a>',
+                      lambda m: m.group(0) if m.group(1) in live or m.group(1) == 'index' else m.group(2), page, flags=re.S)
     for s in done:
-        open(f'sites/{county}/org/{s}.html', 'w', encoding='utf-8').write(open(f'{out_dir}/{s}.html', encoding='utf-8').read())
+        open(f'sites/{county}/org/{s}.html', 'w', encoding='utf-8').write(unlink_missing(open(f'{out_dir}/{s}.html', encoding='utf-8').read()))
     json.dump(mp, open(f'sites/{county}/data/org-pages-{county}.json', 'w'), indent=0)
-print(json.dumps({'built': len(done), 'refused': refused, 'listing_links': len(mp), 'published': PUBLISH}))
+print(json.dumps({'built': len(done), 'held': len(held), 'refused': refused, 'listing_links': len(mp), 'published': PUBLISH}))
