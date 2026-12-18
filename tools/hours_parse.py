@@ -7,8 +7,11 @@ import re
 D = {'sun': 0, 'mon': 1, 'tue': 2, 'wed': 3, 'thu': 4, 'fri': 5, 'sat': 6}
 DAYW = r'(sun|mon|tue|wed|thu|fri|sat)[a-z]*\.?'
 DAYN = r'(?:sun|mon|tue|wed|thu|fri|sat)[a-z]*\.?'
-SKIPSEG = re.compile(r'\b(1st|2nd|3rd|4th|5th|first|second|third|fourth|last|every other|month|monthly|seniors? only|closed|appointment|variable|varies|call for|see description|per food bank|summer|school year|holiday|thanksgiving|christmas|by request)\b', re.I)
-SKIPALL = re.compile(r'volunteer|summer only|thanksgiving|christmas|\b20\d\d\b|not open during|seasonal', re.I)
+SKIPSEG = re.compile(r'\b(1st|2nd|3rd|4th|5th|first|second|third|fourth|last|every other|month|monthly|seniors? only|variable|varies|see description|per food bank|summer|school year|semesters?)\b', re.I)
+# Dec 17 Sarge (Dan: Jefferson's Salvation Army soup kitchen didn't show): a note AFTER the weekly times ("... Thanksgiving Meal:
+# call for hours", "... emergency help by appointment") no longer throws the weekly times away; the clause is cut at the note.
+SOFT = re.compile(r'\b(closed|appointment|call for|holidays?|thanksgiving|christmas|by request|except)\b', re.I)
+SKIPALL = re.compile(r'volunteer|summer only|(?:daily|every day)[^.;]{0,40}except|except\s+(?:on\s+)?(?:sun|mon|tue|wed|thu|fri|sat)|\b20\d\d\b|not open during|seasonal', re.I)
 T = r'(\d{1,2})(?::(\d{2}))?\s*(a\.?m?\.?|p\.?m?\.?|n(?:oon)?\b)?'
 RANGE = re.compile(T + r'\s*(?:-|–|—|to)\s*' + T, re.I)
 def _ap(s):
@@ -56,10 +59,16 @@ def parse(text):
     if re.search(r'24\s*/\s*7|24 hours', t, re.I): return [{'day': d, 'start': '00:00', 'end': '23:59'} for d in range(7)]
     t = re.sub(r'(\d)\s*noon', r'\1pm', t, flags=re.I).replace('12n', '12pm')
     t = re.sub(r'(-|–|—|\bto)\s*noon\b', r'\1 12pm', t, flags=re.I)
+    t = re.sub(r'\((?:in|ex)cluding[^)]*\)', ' ', t, flags=re.I)                    # "(including holidays)", "(excluding federal holidays)"
+    t = re.sub(r'\s*(?:,|and|/|&)\s*(?:federal\s+)?holidays\b', ' ', t, flags=re.I)     # "Saturday, Sunday and holidays: 10-4" keeps the weekend
+    # "Mon Closed", "Sat-Tue: Closed", "closed Sundays", "(closed Wednesdays)": drop the closed days themselves before anything else
+    t = re.sub(DAYN + r'(?:\s*(?:-|–|—|&|and|to)\s*' + DAYN + r')?\s*:?\s*(?:are\s+|is\s+)?closed\b', ' ', t, flags=re.I)
+    t = re.sub(r'\(?\bclosed\s+(?:on\s+)?' + DAYN + r'(?:\s*(?:-|–|—|&|and)\s*' + DAYN + r')?s?\b\)?', ' ', t, flags=re.I)
     out = []
     for piece in re.split(r';|\n|\.\s+(?=[A-Z])', t):
         # clauses: commas, or a new day word right after a time ("...6 p.m. TUE 12 p.m...")
         cl = re.split(r',|\s+&\s+(?=\d)|(?<=m)\s+(?=' + DAYN + r'\b)|(?<=m\.)\s+(?=' + DAYN + r'\b)', piece, flags=re.I)
+        cl = [c[:SOFT.search(c).start()] if c and SOFT.search(c) else c for c in cl]
         keep = ' , '.join(c for c in cl if c and c.strip() and not SKIPSEG.search(c))
         # walk day groups and time ranges in order; pair each run of days with the run of times next to it
         toks = []

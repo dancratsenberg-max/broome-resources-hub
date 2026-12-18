@@ -52,6 +52,7 @@
     return out.filter(function (r) { var k2 = String(r.w.addr || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 7) + '|' + r.x.start; if (seen[r.w.id] || (r.w.addr && seen[k2])) return false; seen[r.w.id] = 1; if (r.w.addr) seen[k2] = 1; return true; });
   }
   function badge(st) {
+    if (st === 'tmr') return '<span class="tb-badge">Tomorrow</span>';
     return st === 'now' ? '<span class="tb-badge tb-now">Open now</span>' : st === 'later' ? '<span class="tb-badge">' + (SEL_OFF ? esc(dayName(addDays(NOW.iso, SEL_OFF)).split(',')[0]) : 'Later today') + '</span>' :
       st === 'done' ? '<span class="tb-badge tb-done">Done for today</span>' : '<span class="tb-badge">Call for times</span>';
   }
@@ -107,7 +108,13 @@
     var tl = Object.keys(towns).sort();
     if (tl.length > 1) h += '<label class="tb-town">Town: <select id="tb-town"><option value="">All towns</option>' + tl.map(function (t) { return '<option' + (t === TOWN ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join('') + '</select></label>';
     h += '<p class="tb-date">' + esc(dayName(dayIso)) + ' · ' + (SEL_OFF ? food.length + ' food place' + (food.length === 1 ? '' : 's') + ' with hours that day' : openNow ? openNow + ' food place' + (openNow > 1 ? 's' : '') + ' open right now' : laterN ? 'Nothing open this minute; ' + laterN + ' open later today' : 'Times below are for today') + '</p>';
-    if (!SEL_OFF && !openNow && !laterN) h += '<p class="tb-211">No food place with listed hours is open the rest of today. <a href="tel:211">Call 211</a> and ask what may be open tonight, or pick tomorrow above.</p>';
+    if (!SEL_OFF && !openNow && !laterN) {
+      // Dec 17 Sarge (Dan, looking at Jefferson at 9 PM): when today is over, show tomorrow right here instead of an empty page
+      SEL_OFF = 1; var tmr = todayRows(D, 'Food & meals'); SEL_OFF = 0;
+      tmr.forEach(function (r) { r.st = 'tmr'; });
+      h += '<p class="tb-211">No food place with listed hours is open the rest of today. <a href="tel:211">Call 211</a> and ask what may be open tonight.</p>';
+      if (tmr.length) h += '<section class="tb-sec tb-tomorrow" id="tb-tomorrow"><h2>Open tomorrow, ' + esc(dayName(addDays(NOW.iso, 1))) + '</h2><p class="tb-sub">Food places with listed hours tomorrow. Call before you go.</p><ul class="tb-list">' + tmr.sort(function (a, b) { return String(a.x.start).localeCompare(String(b.x.start)); }).map(placeCard).join('') + '</ul></section>';
+    }
     h += '<nav class="tb-jump" aria-label="On this page"><a href="#tb-food">Food &amp; meals</a><a href="#tb-soon">Free meals coming up</a><a href="#tb-basics">Clothing &amp; basics</a><a href="#tb-events">Happening today</a></nav>';
     h += section('tb-food', 'Food &amp; meals open ' + dayLbl, 'Pantries, community meals and food boxes with hours for ' + dayLbl + ', from each place\'s own listing.',
       placeList(food), 'Nothing with listed hours today. Try <a href="/topics/food-assistance.html">Food Assistance</a> or <a href="/topics/community-meals.html">Community Meals</a> and call ahead.');
