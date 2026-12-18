@@ -98,7 +98,7 @@ def facts(c):
                      'hours': hrs[:90],
                      'url': (url.split() or [''])[0], 'date': date}
     return out
-SENT = re.compile(r'(?<=[.!?])((?:<sup>.*?</sup>)*)\s+(?=[A-Z<"“(])')
+SENT = re.compile(r'(?<=[.!?])((?:</b>|</i>|</strong>|</em>|<sup>.*?</sup>)*)\s+(?=[A-Z<"“(])')  # Dec 17: also split after a closing bold
 def split(html):
     parts = SENT.split(html); out = []; i = 0
     while i < len(parts):
@@ -141,7 +141,11 @@ class G:
                 continue
             s.kept += len(plain(sent)); keep.append(sent)
             s.cites.update(int(x) for x in re.findall(r'href="#s(\d+)"', sent))
-        return ' '.join(keep)
+        out = ' '.join(keep)
+        for t in ('b', 'i', 'strong', 'em'):  # a cut inside bold text must not leave a tag open or a stray close
+            out = re.sub(rf'^((?:(?!<{t}>).)*?)</{t}>', r'\1', out, count=1) if out.find(f'</{t}>') != -1 and (out.find(f'<{t}>') == -1 or out.find(f'</{t}>') < out.find(f'<{t}>')) else out
+            out += f'</{t}>' * max(0, out.count(f'<{t}>') - out.count(f'</{t}>'))
+        return out
 def localize(c, slug, F):
     p = json.load(open(os.path.join(SRC, slug + '.json'))); g = G(c); N = NAME[c]
     q = dict(p)
