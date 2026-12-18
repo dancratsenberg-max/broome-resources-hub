@@ -1038,60 +1038,6 @@
    "hoursText": "Mon-Thu 10:00 AM-4:00 PM; Fri 10:00 AM-1:00 PM"
   },
   {
-   "id": "TI-3649",
-   "name": "Clothing and Household Items",
-   "cat": "Clothing & basics",
-   "town": "Nichols",
-   "addr": "932 W. River Road, NICHOLS, NY 13812",
-   "phone": "607-414-1023 (Main)",
-   "source": "",
-   "free": true,
-   "days": [
-    {
-     "d": 2,
-     "start": "09:00",
-     "end": "12:15"
-    },
-    {
-     "d": 2,
-     "start": "13:00",
-     "end": "15:15"
-    },
-    {
-     "d": 3,
-     "start": "09:00",
-     "end": "12:15"
-    },
-    {
-     "d": 3,
-     "start": "13:00",
-     "end": "15:15"
-    },
-    {
-     "d": 4,
-     "start": "09:00",
-     "end": "12:15"
-    },
-    {
-     "d": 4,
-     "start": "13:00",
-     "end": "15:15"
-    },
-    {
-     "d": 5,
-     "start": "09:00",
-     "end": "12:15"
-    },
-    {
-     "d": 5,
-     "start": "13:00",
-     "end": "15:15"
-    }
-   ],
-   "page": "sub/everyday-essentials--clothing-closets.html",
-   "hoursText": "Tue-Fri 9:00 AM-12:15 PM and 1:00-3:15 PM"
-  },
-  {
    "id": "TI-3784",
    "name": "COUNTRYSIDE CAFE — Community Meal/Soup Kitchen",
    "cat": "Food & meals",
@@ -1185,6 +1131,79 @@
    "hoursText": "Tue-Fri 9:00 AM-12:15 PM and 1:00-3:15 PM"
   },
   {
+   "id": "TI-4515",
+   "name": "Lockwood Food Pantry — Tioga County Open Door Mission (at Lockwood United Methodist Church)",
+   "cat": "Food & meals",
+   "town": "Lockwood",
+   "addr": "Lockwood United Methodist Church, 95 Church St, Lockwood, NY 14882",
+   "phone": "(607) 687-1121",
+   "source": "http://opendoormissionandthereddoor.weebly.com",
+   "free": true,
+   "days": [
+    {
+     "d": 5,
+     "start": "10:00",
+     "end": "14:00"
+    }
+   ],
+   "page": "sub/food-assistance--food-pantries.html",
+   "hoursText": "Fridays 10:00 AM-2:00 PM (call to confirm)"
+  },
+  {
+   "id": "TI-3649",
+   "name": "Clothing and Household Items",
+   "cat": "Clothing & basics",
+   "town": "Nichols",
+   "addr": "932 W. River Road, NICHOLS, NY 13812",
+   "phone": "607-414-1023 (Main)",
+   "source": "",
+   "free": true,
+   "days": [
+    {
+     "d": 2,
+     "start": "09:00",
+     "end": "12:15"
+    },
+    {
+     "d": 2,
+     "start": "13:00",
+     "end": "15:15"
+    },
+    {
+     "d": 3,
+     "start": "09:00",
+     "end": "12:15"
+    },
+    {
+     "d": 3,
+     "start": "13:00",
+     "end": "15:15"
+    },
+    {
+     "d": 4,
+     "start": "09:00",
+     "end": "12:15"
+    },
+    {
+     "d": 4,
+     "start": "13:00",
+     "end": "15:15"
+    },
+    {
+     "d": 5,
+     "start": "09:00",
+     "end": "12:15"
+    },
+    {
+     "d": 5,
+     "start": "13:00",
+     "end": "15:15"
+    }
+   ],
+   "page": "sub/everyday-essentials--clothing-closets.html",
+   "hoursText": "Tue-Fri 9:00 AM-12:15 PM and 1:00-3:15 PM"
+  },
+  {
    "id": "TI-4458",
    "name": "Tioga Opportunities Family Health Clinic — Menstrual Supplies",
    "cat": "Clothing & basics",
@@ -1222,25 +1241,6 @@
    ],
    "page": "sub/everyday-essentials--hygiene-supplies.html",
    "hoursText": "Mon 9:00 AM-7:00 PM; Tue-Thu 9:00 AM-5:00 PM; Fri 9:00 AM-3:00 PM"
-  },
-  {
-   "id": "TI-4515",
-   "name": "Lockwood Food Pantry — Tioga County Open Door Mission (at Lockwood United Methodist Church)",
-   "cat": "Food & meals",
-   "town": "Lockwood",
-   "addr": "Lockwood United Methodist Church, 95 Church St, Lockwood, NY 14882",
-   "phone": "(607) 687-1121",
-   "source": "http://opendoormissionandthereddoor.weebly.com",
-   "free": true,
-   "days": [
-    {
-     "d": 5,
-     "start": "10:00",
-     "end": "14:00"
-    }
-   ],
-   "page": "sub/food-assistance--food-pantries.html",
-   "hoursText": "Fridays 10:00 AM-2:00 PM (call to confirm)"
   },
   {
    "id": "TI-4559",
@@ -1300,6 +1300,15 @@
    "phone": "607-642-3945",
    "page": "sub/everyday-essentials--clothing-closets.html",
    "hours": ""
+  },
+  {
+   "id": "TI-4112",
+   "name": "Catholic Charities of Tompkins/Tioga - Nichols Food Pantry (Diapers Available)",
+   "cat": "Clothing & basics",
+   "town": "Nichols",
+   "phone": "(607) 414-1023",
+   "page": "sub/food-assistance--food-pantries.html",
+   "hours": "Food pantry hours Tue-Fri per Food Bank listing; call first"
   },
   {
    "id": "TI-2741",
@@ -1516,15 +1525,6 @@
    "phone": "",
    "page": "sub/food-assistance--school-and-summer-meals.html",
    "hours": ""
-  },
-  {
-   "id": "TI-4112",
-   "name": "Catholic Charities of Tompkins/Tioga - Nichols Food Pantry (Diapers Available)",
-   "cat": "Food & meals",
-   "town": "Nichols",
-   "phone": "(607) 414-1023",
-   "page": "sub/food-assistance--food-pantries.html",
-   "hours": "Food pantry hours Tue-Fri per Food Bank listing; call first"
   },
   {
    "id": "TI-2113",

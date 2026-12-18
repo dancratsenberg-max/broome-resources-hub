@@ -1691,20 +1691,20 @@
 {
 "id": "TI-0047",
 "name": "Elizabeth Square Apartments",
-"category": "Apartment rentals",
+"category": "Affordable housing",
 "county": "Tioga",
 "town": "Waverly",
 "address": "430 Fulton St, Waverly, NY 14892",
 "phone": "+16075652558",
 "source": "http://www.elizabethsquarewaverly.com",
-"description": "Park / picnic area in Waverly, Tioga County.",
+"description": "75 affordable senior homes in Waverly.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Housing",
+"sub": "Affordable housing",
 "delivery": null,
 "title": "Elizabeth Square Apartments",
-"what": "Apartment complex in Waverly. Call the office about vacancies and applications.",
+"what": "75 affordable senior homes in Waverly.",
 "who": "",
 "website": "http://www.elizabethsquarewaverly.com",
 "email": "",
@@ -1716,7 +1716,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--apartment-rentals"
+"housing--affordable-housing",
+"seniors--senior-housing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
@@ -1725,7 +1726,16 @@
 "fill_note": "detail read from the org's own site",
 "moved_from": [
 "parks-and-outdoor-places--public-parks"
-]
+],
+"shelves_was": [
+"home-property-and-trades--apartment-rentals"
+],
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Apartment rentals",
+"description_was": "Park / picnic area in Waverly, Tioga County.",
+"what_was": "Apartment complex in Waverly. Call the office about vacancies and applications.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-0048",
@@ -7112,7 +7122,7 @@
 {
 "id": "TI-0186",
 "name": "Thurber and Thurber",
-"category": "Hospitals",
+"category": "Podiatry",
 "county": "Tioga",
 "town": "Waverly",
 "address": "1 Garfield St Ste 400, Waverly, NY 14892",
@@ -7122,7 +7132,7 @@
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
-"sub": "Hospitals",
+"sub": "Podiatry",
 "delivery": null,
 "title": "Thurber and Thurber",
 "what": "Hospital / emergency care in Waverly, Tioga County.",
@@ -7137,7 +7147,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--podiatry"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -7167,7 +7177,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"shelves_was": [
+"healthcare--hospitals"
+],
+"sub_was": "Hospitals",
+"category_was": "Hospitals",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-0187",
@@ -9469,20 +9485,20 @@
 {
 "id": "TI-0248",
 "name": "Springview Apartments",
-"category": "Apartment rentals",
+"category": "Affordable housing",
 "county": "Tioga",
 "town": "Waverly",
 "address": "80 Spring St, Waverly, NY 14892",
 "phone": "+16075654812",
 "source": "",
-"description": "Park / picnic area in Waverly, Tioga County.",
+"description": "Affordable senior housing owned by Tioga Opportunities.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Housing",
+"sub": "Affordable housing",
 "delivery": null,
 "title": "Springview Apartments",
-"what": "Apartment complex in Waverly. Call the office about vacancies and applications.",
+"what": "Affordable senior housing owned by Tioga Opportunities.",
 "who": "",
 "website": "",
 "email": "",
@@ -9494,13 +9510,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--apartment-rentals"
+"housing--affordable-housing",
+"seniors--senior-housing"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
 "moved_from": [
 "parks-and-outdoor-places--public-parks"
-]
+],
+"shelves_was": [
+"home-property-and-trades--apartment-rentals"
+],
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Apartment rentals",
+"description_was": "Park / picnic area in Waverly, Tioga County.",
+"what_was": "Apartment complex in Waverly. Call the office about vacancies and applications.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-0249",
@@ -25115,17 +25141,17 @@
 {
 "id": "TI-0663",
 "name": "Tioga County Sanitary Service Co.",
-"category": "Trucking & freight",
+"category": "Septic services",
 "county": "Tioga",
 "town": "Owego",
 "address": "5450 Waits Rd, Owego, NY 13827",
 "phone": "+16076873890",
 "source": "http://www.tiogasanitary.com/",
-"description": "Trucking / hauling business in Owego, Tioga County.",
+"description": "Tioga County Sanitary Service: portable toilets and event rentals (not a trucking company).",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Home, Property & Trades",
+"sub": "Septic services",
 "delivery": null,
 "title": "Tioga County Sanitary Service Co.",
 "what": "Trucking / hauling business in Owego, Tioga County.",
@@ -25140,12 +25166,20 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"home-property-and-trades--septic-services"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://www.tiogasanitary.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"description_was": "Trucking / hauling business in Owego, Tioga County.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-0664",
@@ -37439,7 +37473,9 @@
 "In-person services from partner agencies"
 ],
 "checked_url": "https://www.tiogacountyny.com/programs-agencies/tioga-career-center/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "duplicate of TI-1826 (Tioga County Career Center); county-published number is 607-687-8500, Runt gap fill Dec 17 2026",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-0969",
@@ -37469,7 +37505,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"pregnancy-and-new-parents--prenatal-care",
+"healthcare--reproductive-health"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -37485,7 +37523,11 @@
 "X-ray"
 ],
 "checked_url": "https://www.guthrie.org/locations/owego-route-38?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-0970",
@@ -43872,20 +43914,20 @@
 },
 {
 "id": "TI-1137",
-"name": "Lourdes Walk-In Owego",
-"category": "Primary care",
+"name": "Guthrie Owego Fifth Avenue Walk-In Care",
+"category": "Urgent care",
 "county": "Tioga",
 "town": "Owego",
 "address": "500 5th Ave, Owego, NY 13827",
-"phone": "+16079722335",
+"phone": "607-687-1122",
 "source": "https://www.lourdes.com/primary-care/walk-in/",
 "description": "Community clinic / primary care provider in Owego, Tioga County.",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
-"sub": "Primary care",
+"sub": "Urgent care",
 "delivery": null,
-"title": "Lourdes Walk-In Owego",
+"title": "Guthrie Owego Fifth Avenue Walk-In Care",
 "what": "Community clinic / primary care provider in Owego, Tioga County.",
 "who": "",
 "website": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
@@ -43898,14 +43940,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--urgent-care"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "website_status": "the old lourdes.com site did not load in a browser; Lourdes is now Guthrie Lourdes Hospital, so the link now points to its Guthrie page (checked Dec 15, 2026)",
 "website_was": "https://www.lourdes.com/primary-care/walk-in/",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"name_was": "Lourdes Walk-In Owego",
+"title_was": "Lourdes Walk-In Owego",
+"phone_was": "+16079722335",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-1138",
@@ -44100,7 +44151,7 @@
 "phone": "+16076871122",
 "source": "https://www.guthrie.org/locations/owego-fifth-avenue-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
 "description": "Hospital / emergency care in Owego, Tioga County.",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM-4:30 PM",
 "schedule": null,
 "lane": "Healthcare",
 "sub": "Hospitals",
@@ -44118,7 +44169,6 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals",
 "healthcare--podiatry"
 ],
 "date_checked": "2026-12-14",
@@ -44136,7 +44186,12 @@
 ],
 "checked_url": "https://www.guthrie.org/locations/owego-fifth-avenue-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"shelves_was": [
+"healthcare--hospitals",
+"healthcare--podiatry"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-1143",
@@ -44249,7 +44304,7 @@
 "address": "500 5th Ave, Owego, NY 13827",
 "phone": "+16076871122",
 "source": "https://www.guthrie.org/locations/owego-fifth-avenue-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
-"description": "Hospital / emergency care in Owego, Tioga County.",
+"description": "Guthrie lab services in Owego (blood draws and lab tests).",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
@@ -44268,7 +44323,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--imaging-and-laboratory"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -44284,7 +44339,12 @@
 "Care for respiratory infections"
 ],
 "checked_url": "https://www.guthrie.org/locations/owego-fifth-avenue-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"healthcare--hospitals"
+],
+"description_was": "Hospital / emergency care in Owego, Tioga County.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-1147",
@@ -46959,20 +47019,20 @@
 {
 "id": "TI-1219",
 "name": "Owego Square",
-"category": "Public parks",
+"category": "Affordable housing",
 "county": "Tioga",
 "town": "Owego",
 "address": "140 Belva Lockwood Ln, Owego, NY 13827",
 "phone": "+16079726802",
 "source": "https://www.homeleasing.net/owego-square",
-"description": "Park / picnic area in Owego, Tioga County.",
+"description": "92 affordable apartments and townhomes, utilities included (Home Leasing).",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Housing",
+"sub": "Affordable housing",
 "delivery": null,
 "title": "Owego Square",
-"what": "Park / picnic area in Owego, Tioga County.",
+"what": "92 affordable apartments and townhomes, utilities included.",
 "who": "",
 "website": "https://www.homeleasing.net/owego-square",
 "email": "",
@@ -46984,29 +47044,38 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"housing--affordable-housing"
+],
+"date_checked": "",
+"placed_by": "filing pass Dec 14 (unverified)",
+"shelves_was": [
 "parks-and-outdoor-places--public-parks",
 "public-facilities-and-utilities--picnic-tables"
 ],
-"date_checked": "",
-"placed_by": "filing pass Dec 14 (unverified)"
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"description_was": "Park / picnic area in Owego, Tioga County.",
+"what_was": "Park / picnic area in Owego, Tioga County.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-1220",
 "name": "Owego Gardens",
-"category": "Primary care",
+"category": "Affordable housing",
 "county": "Tioga",
 "town": "Owego",
 "address": "130A Southside Dr, Owego, NY 13827",
 "phone": "+16072234014",
-"source": "http://Homeleasing.net/",
-"description": "Community clinic / primary care provider in Owego, Tioga County.",
+"source": "https://www.homeleasing.net",
+"description": "62 affordable one- and two-bedroom homes for people 55 and older, with income limits (Home Leasing).",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Housing",
+"sub": "Affordable housing",
 "delivery": null,
 "title": "Owego Gardens",
-"what": "Community clinic / primary care provider in Owego, Tioga County.",
+"what": "62 affordable one- and two-bedroom homes for people 55 and older, with income limits.",
 "who": "",
 "website": "http://Homeleasing.net/",
 "email": "",
@@ -47018,10 +47087,20 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"housing--affordable-housing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"description_was": "Community clinic / primary care provider in Owego, Tioga County.",
+"what_was": "Community clinic / primary care provider in Owego, Tioga County.",
+"source_was": "http://Homeleasing.net/",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-1221",
@@ -68216,7 +68295,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"addiction-and-recovery--addiction-and-recovery"
+"mental-health--prevention-education"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -68232,7 +68311,11 @@
 "Outreach"
 ],
 "checked_url": "https://casa-trinity.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"addiction-and-recovery--addiction-and-recovery"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-1853",
@@ -68742,7 +68825,7 @@
 "phone": "(607) 687-5333",
 "source": "https://tiogaopp.org",
 "description": "Reproductive healthcare: Tioga Opportunities Family Planning / Family Health Services provides reproductive healthcare for men and women, including reproductive health education, STD testing and birth control options.",
-"hours": "",
+"hours": "Mon 9:00 AM-7:00 PM; Tue-Thu 9:00 AM-5:00 PM; Fri 9:00 AM-3:00 PM",
 "schedule": null,
 "lane": "Healthcare",
 "sub": "Reproductive health",
@@ -68760,10 +68843,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--reproductive-health"
+"healthcare--reproductive-health",
+"healthcare--urgent-care"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"healthcare--reproductive-health"
+],
+"hours_note": "Walk-ins welcome; sliding-scale fees.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-1864",
@@ -69456,7 +69545,7 @@
 "county": "Tioga",
 "town": "Owego",
 "address": "9 Sheldon Guile Blvd, Owego 13827",
-"phone": "(607) 687-4222",
+"phone": "(607) 687-4120",
 "source": "https://tiogaopp.org/our-services/",
 "description": "Caregiver education & support - Caregivers Support: caregivers are provided with tools to take care of themselves and their loved ones; caregiver support open to caregivers of individuals of any age, including in-home visits, counseling, resources for caregivers of people with Alzheimer's and dementia, training and monthly support groups throughout the county. Tioga Opportunities, Inc.",
 "hours": "",
@@ -69477,7 +69566,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--caregiver-support"
+"seniors--caregiver-support",
+"disability-and-accessibility--caregiver-support"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -69493,7 +69583,12 @@
 ]
 },
 "checked_url": "https://tiogaopp.org/our-services/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"seniors--caregiver-support"
+],
+"phone_was": "(607) 687-4222",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-1882",
@@ -73591,12 +73686,12 @@
 },
 {
 "id": "TI-1999",
-"name": "Poison Control",
+"name": "Poison Control (Upstate NY Poison Center)",
 "category": "Poison control",
 "county": "Tioga",
 "town": null,
 "address": "",
-"phone": "*1-800-222-1222",
+"phone": "1-800-222-1222",
 "source": "https://www.poison.org",
 "description": "Listing from the Tioga County Resource Guide 2021 edition (older edition; superseded by the 2025 guide). Section: Important Numbers and Hotlines.",
 "hours": "24 hours a day",
@@ -73604,7 +73699,7 @@
 "lane": "Safety & Crisis Help",
 "sub": "Poison control",
 "delivery": null,
-"title": "Poison Control",
+"title": "Poison Control (Upstate NY Poison Center)",
 "what": "Listing from the Tioga County Resource Guide 2021 edition (older edition; superseded by the 2025 guide). Section: Important Numbers and Hotlines.",
 "who": "",
 "website": "https://www.poison.org",
@@ -73622,7 +73717,11 @@
 "date_checked": "2026-12-15",
 "placed_by": "",
 "checked_url": "https://www.poison.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"phone_was": "*1-800-222-1222",
+"name_was": "Poison Control",
+"title_was": "Poison Control",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-2001",
@@ -76844,10 +76943,10 @@
 "category": "Residential care",
 "county": "Tioga",
 "town": "Owego",
-"address": "Owego",
-"phone": "",
+"address": "PO Box 375, Owego, NY 13827",
+"phone": "(607) 687-7468",
 "source": "https://rehab.org/housing-options/",
-"description": "Mental health residential services: community residences (8-14 residents, staffed 24/7), OMH-licensed treatment apartments, and supported apartments with rental assistance and case management for people with mental illness in Tioga County.",
+"description": "Rehabilitation Support Services in Tioga County: Front Street Residence, treatment apartments, supportive housing, care coordination, a warm line and a wellness center.",
 "hours": "",
 "schedule": [
 {
@@ -76892,7 +76991,7 @@
 "title": "Tioga County Rehabilitative Support Services (RSS)",
 "what": "Mental health residential services: community residences (8-14 residents, staffed 24/7), OMH-licensed treatment apartments, and supported apartments with rental assistance and case management for people with mental illness in Tioga County.",
 "who": "",
-"website": "https://rehab.org/housing-options/",
+"website": "https://rehab.org/county/tioga-county",
 "email": "",
 "apply": "",
 "cost": "",
@@ -76906,7 +77005,11 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Owego",
+"website_was": "https://rehab.org/housing-options/",
+"description_was": "Mental health residential services: community residences (8-14 residents, staffed 24/7), OMH-licensed treatment apartments, and supported apartments with rental assistance and case management for people with mental illness in Tioga County.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-2090",
@@ -77271,7 +77374,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"addiction-and-recovery--addiction-and-recovery",
+"addiction-and-recovery--outpatient-treatment",
 "addiction-and-recovery--medication-assisted-treatment"
 ],
 "date_checked": "2026-12-14",
@@ -77288,7 +77391,12 @@
 "Peer recovery support"
 ],
 "checked_url": "https://casa-trinity.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"addiction-and-recovery--addiction-and-recovery",
+"addiction-and-recovery--medication-assisted-treatment"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-2099",
@@ -88938,20 +89046,20 @@
 "name": "Elmira Psychiatric Center",
 "category": "Psychiatry",
 "county": "Tioga",
-"town": "Barton",
+"town": "Waverly",
 "address": "80 William Donnelly Parkway",
 "phone": "(607)565-4327",
 "source": "",
-"description": "Health Home Non-Medicaid Care Management",
+"description": "NYS Office of Mental Health outpatient clinic in Waverly for children and adults.",
 "hours": "",
 "schedule": null,
 "lane": "Mental Health",
 "sub": "Psychiatry",
 "delivery": null,
 "title": "Elmira Psychiatric Center",
-"what": "Health Home Non-Medicaid Care Management",
+"what": "NYS Office of Mental Health outpatient clinic in Waverly for children and adults.",
 "who": "",
-"website": "",
+"website": "https://omh.ny.gov/omhweb/facilities/elpc/",
 "email": "",
 "apply": "",
 "cost": "",
@@ -88977,7 +89085,11 @@
 },
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Town Of Barton",
-"refresh_card": true
+"refresh_card": true,
+"description_was": "Health Home Non-Medicaid Care Management",
+"what_was": "Health Home Non-Medicaid Care Management",
+"check": "Phone (607) 565-4327 not confirmed on the OMH page (Runt).",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-2393",
@@ -99222,7 +99334,9 @@
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "wrong address; UHS Primary Care Owego is 42 West Main St (already listed as TI-2128), Runt gap fill Dec 17 2026",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-2664",
@@ -107331,7 +107445,9 @@
 "healthcare--reproductive-health"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "duplicate of TI-1863 (TOI Family Health Services), Runt gap fill Dec 17 2026",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-2908",
@@ -111856,7 +111972,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Ride Tioga ceased operations Nov 30, 2014 (County Legislature discontinued it Sept 18, 2014); Runt gap fill Dec 17 2026",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-3048",
@@ -128893,7 +129011,7 @@
 "phone": "(607) 687-1121 ext. 1",
 "source": "https://theopendoormission.com",
 "description": "Provides emergency and regular food plus rent utility and prescription assistance to people in need in the Owego Village area; emergency food delivery for housebound or disabled residents age 65 and over in the Owego Village area",
-"hours": "Mon-Wed 10:00 am - 4:30 pm; Sat 10:00 am - Noon",
+"hours": "Mon-Wed 10:00 AM-4:30 PM; Sat 10:00 AM-12:00 PM",
 "schedule": null,
 "lane": "Food Assistance",
 "sub": "Food pantries",
@@ -128912,14 +129030,23 @@
 "fallbackFor": "",
 "shelves": [
 "food-assistance--food-pantries",
-"housing--rent-arrears-help"
+"housing--rent-arrears-help",
+"food-assistance--emergency-food",
+"food-assistance--home-delivered-meals"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Tioga County Open Door Mission, Inc. is located at 425 North Ave. in Owego, NY. Its website is under construction and says visitors can use the page’s form to get in touch.",
 "checked_url": "https://theopendoormission.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"food-assistance--food-pantries",
+"housing--rent-arrears-help"
+],
+"hours_was": "Mon-Wed 10:00 am - 4:30 pm; Sat 10:00 am - Noon",
+"hours_note": "Emergency food delivery for housebound or disabled people 65+ in the Owego village area.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-3538",
@@ -129411,7 +129538,7 @@
 "category": "Domestic violence shelters",
 "county": "Tioga",
 "town": "Owego",
-"address": "20 Church St, Owego, NY 13827",
+"address": "",
 "phone": "(607)687-6866 (Main)",
 "source": "",
 "description": "Program types: Advocacy",
@@ -129437,7 +129564,11 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "20 Church St, Owego, NY 13827",
+"hide_street": true,
+"address_note": "Shelter location is confidential; call A New Hope Center.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-3552",
@@ -144867,17 +144998,17 @@
 {
 "id": "TI-4021",
 "name": "Upstate New York Poison Center",
-"category": "Senior benefits",
+"category": "Poison control",
 "county": "Tioga",
 "town": "Syracuse",
 "address": "750 East Adams Street, Syracuse, NY 13210",
-"phone": "(315)-464-7078 (Main)",
+"phone": "1-800-222-1222",
 "source": "",
 "description": "Aging services — Services: Poison Control",
 "hours": "",
 "schedule": null,
-"lane": "Seniors",
-"sub": "Senior benefits",
+"lane": "Safety & Crisis Help",
+"sub": "Poison control",
 "delivery": null,
 "title": "Upstate New York Poison Center",
 "what": "Aging services — Services: Poison Control",
@@ -144892,11 +145023,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"safety-and-crisis-help--poison-control"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"shelves_was": [
+"seniors--senior-benefits"
+],
+"phone_was": "(315)-464-7078 (Main)",
+"sub_was": "Senior benefits",
+"lane_was": "Seniors",
+"category_was": "Senior benefits",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4022",
@@ -147671,7 +147810,9 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": "out of area (Adirondack Cardiology, 518 area), Runt gap fill Dec 17 2026",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4101",
@@ -147745,7 +147886,9 @@
 "healthcare--urgent-care"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": "out of area (Albany Med, 518 area), Runt gap fill Dec 17 2026",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4103",
@@ -150918,7 +151061,8 @@
 "fallbackFor": "",
 "shelves": [
 "food-assistance--food-pantries",
-"everyday-essentials--diapers-and-infant-gear"
+"everyday-essentials--diapers-and-infant-gear",
+"everyday-essentials--hygiene-supplies"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -150927,7 +151071,12 @@
 "services": [
 "Food pantry"
 ],
-"checked_url": "https://www.catholiccharitiestt.org/programs/tioga-outreach-services/food-pantry/"
+"checked_url": "https://www.catholiccharitiestt.org/programs/tioga-outreach-services/food-pantry/",
+"shelves_was": [
+"food-assistance--food-pantries",
+"everyday-essentials--diapers-and-infant-gear"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4113",
@@ -153117,7 +153266,8 @@
 "fallbackFor": "",
 "shelves": [
 "food-assistance--food-rescue",
-"food-assistance--community-fridges"
+"food-assistance--community-fridges",
+"food-assistance--community-gardens-and-growing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -153127,7 +153277,12 @@
 "Take vegetables"
 ],
 "checked_url": "https://tioga.cce.cornell.edu/gardening/harvest-share-tables-share-gardens-bounty",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"food-assistance--food-rescue",
+"food-assistance--community-fridges"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4162",
@@ -154593,14 +154748,20 @@
 "fallbackFor": "",
 "shelves": [
 "emergency-shelter--shelters-tonight",
-"housing--sober-living"
+"housing--sober-living",
+"addiction-and-recovery--recovery-housing"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "This is a page for Tioga County Open Door Mission, Inc., associated with its men's homeless shelter. The website is under construction; the page says visitors can use its form to get in touch.",
 "checked_url": "https://theopendoormission.com/mens-homeless-shelter/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"emergency-shelter--shelters-tonight",
+"housing--sober-living"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4314",
@@ -155136,7 +155297,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.tiogaodm.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "duplicate of TI-4313 (Open Door Mission men's shelter), Runt gap fill Dec 17 2026",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4327",
@@ -159491,7 +159654,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--apprenticeships"
+"employment-and-careers--career-counseling"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -159499,7 +159662,11 @@
 "moved_from": [
 "safety-and-crisis-help--domestic-violence-services"
 ],
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"shelves_was": [
+"employment-and-careers--apprenticeships"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4431",
@@ -161312,13 +161479,13 @@
 {
 "id": "TI-4474",
 "name": "Tioga Opportunities, Inc. — Social Care Navigation",
-"category": "Public buses & bus stops",
+"category": "Public benefits",
 "county": "Tioga",
 "town": "Owego",
 "address": "9 Sheldon Guile Blvd, Owego, NY 13827",
 "phone": "607-687-4222 ext. 340",
 "source": "https://tiogaopp.org/social-care-navigation/",
-"description": "TOI program that helps Medicaid members connect to social-needs services: a navigator works with members and families looking for support with food, transportation, or housing, connecting them to the services that fit their health status and need.",
+"description": "Tioga Opportunities is part of the Southern Tier Social Care Network (Care Compass, under New York's 1115 Medicaid waiver). Its Social Care Navigator screens Tioga County Medicaid members for food, transportation and housing needs and connects people who qualify to free help, such as rent or utility help, home changes for medical needs, food prescriptions and rides.",
 "hours": "",
 "schedule": null,
 "lane": "Money, Bills & Benefits",
@@ -161337,7 +161504,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--public-benefits"
+"money-bills-and-benefits--public-benefits",
+"housing--housing-navigation"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Medicaid social-care navigation filed on Public buses (Maxine \"Snow Blocks...\")",
@@ -161357,7 +161525,13 @@
 },
 "moved_from": [
 "transportation-and-getting-around--public-buses-and-bus-stops"
-]
+],
+"shelves_was": [
+"money-bills-and-benefits--public-benefits"
+],
+"category_was": "Public buses & bus stops",
+"description_was": "TOI program that helps Medicaid members connect to social-needs services: a navigator works with members and families looking for support with food, transportation, or housing, connecting them to the services that fit their health status and need.",
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4475",
@@ -162284,7 +162458,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"medication-and-coverage--medical-cost-funds"
+"medication-and-coverage--medical-cost-funds",
+"medication-and-coverage--hospital-charity-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -162299,7 +162474,11 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "mental-health--counseling"
-]
+],
+"shelves_was": [
+"medication-and-coverage--medical-cost-funds"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4498",
@@ -162747,10 +162926,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--vocational-training"
+"employment-and-careers--vocational-training",
+"transportation-and-getting-around--vehicle-repair-and-fuel-assistance"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"employment-and-careers--vocational-training"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4509",
@@ -163658,7 +163842,7 @@
 "phone": "(570) 888-2153",
 "source": "https://easternusa.salvationarmy.org/empire/sayre/",
 "description": "Free senior lunch and activity held Thursdays at noon at the Salvation Army's Sayre Corps, as published in the Corps' own service description (which also lists its hot meals Tuesday mornings at 9 AM and the first Monday of the month at 4 PM, covered by its soup kitchen record). The Sayre Corps serves the Penn-York Valley including Tioga County's Waverly and Barton.",
-"hours": "",
+"hours": "Thursdays at noon",
 "schedule": null,
 "lane": "Seniors",
 "sub": "Senior meals",
@@ -163676,7 +163860,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-meals"
+"seniors--senior-meals",
+"community-meals--senior-congregate-meals"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -163686,7 +163871,11 @@
 ],
 "overview": "This is the Salvation Army Sayre Corps, located on Fulton Street in Sayre, Pennsylvania. The provided text identifies it as a Salvation Army community center but does not describe its activities or services.",
 "checked_url": "https://www.salvationarmyusa.org/pa/sayre/fulton-street-corps/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"seniors--senior-meals"
+],
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
 },
 {
 "id": "TI-4532",
@@ -170900,5 +171089,330 @@
 "moved_from_hub": "broome P-20304",
 "refresh_card": true,
 "internal_note": "Town filled from name (Dec 17 Sarge)."
+},
+{
+"id": "TI-4701",
+"name": "NYS Domestic and Sexual Violence Hotline",
+"title": "NYS Domestic and Sexual Violence Hotline",
+"category": "Domestic violence services",
+"county": "Tioga",
+"town": "Statewide",
+"address": "",
+"phone": "800-942-6906 (text 844-997-2121)",
+"source": "https://opdv.ny.gov/node/106",
+"website": "https://opdv.ny.gov/node/106",
+"description": "Free, confidential help 24 hours a day from New York State: call 800-942-6906, text 844-997-2121, or use the live chat on the OPDV site. Most languages. Advocates can help you plan for safety and connect you to a local program and shelter.",
+"what": "Free, confidential help 24 hours a day from New York State: call 800-942-6906, text 844-997-2121, or use the live chat on the OPDV site. Most languages. Advocates can help you plan for safety and connect you to a local program and shelter.",
+"hours": "24/7",
+"schedule": null,
+"lane": "Safety & Crisis Help",
+"sub": "Domestic violence services",
+"shelves": [
+"safety-and-crisis-help--domestic-violence-services",
+"safety-and-crisis-help--sexual-assault-support"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4702",
+"name": "NYS Office of Victim Services — Victim Compensation",
+"title": "NYS Office of Victim Services — Victim Compensation",
+"category": "Victim advocacy",
+"county": "Tioga",
+"town": "Statewide",
+"address": "",
+"phone": "1-800-247-8035",
+"source": "https://ovs.ny.gov/node/2561",
+"website": "https://ovs.ny.gov/node/2561",
+"description": "State help paying some costs caused by a crime (medical, counseling, lost wages, funeral and more). Apply on your own or with a local victim advocate.",
+"what": "State help paying some costs caused by a crime (medical, counseling, lost wages, funeral and more). Apply on your own or with a local victim advocate.",
+"hours": "Mon-Fri 8:00 AM-5:00 PM",
+"schedule": null,
+"lane": "Safety & Crisis Help",
+"sub": "Victim advocacy",
+"shelves": [
+"safety-and-crisis-help--victim-advocacy"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4703",
+"name": "Greater Valley Emergency Medical Services (GVEMS)",
+"title": "Greater Valley Emergency Medical Services (GVEMS)",
+"category": "Emergency medical services",
+"county": "Tioga",
+"town": "Sayre, PA",
+"address": "904 North Lehigh Ave, Sayre, PA 18840",
+"phone": "(570) 888-6000",
+"source": "https://gvems.com",
+"website": "https://gvems.com",
+"description": "Ambulance service for the Valley, including Waverly and Barton (per the Susquehanna Regional EMS Council Tioga agency list). In an emergency, call 911.",
+"what": "Ambulance service for the Valley, including Waverly and Barton (per the Susquehanna Regional EMS Council Tioga agency list). In an emergency, call 911.",
+"hours": "",
+"schedule": null,
+"lane": "Safety & Crisis Help",
+"sub": "Emergency medical services",
+"shelves": [
+"safety-and-crisis-help--emergency-medical-services"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4704",
+"name": "Tioga Opportunities — Section 8 Housing Choice Vouchers",
+"title": "Tioga Opportunities — Section 8 Housing Choice Vouchers",
+"category": "Housing vouchers",
+"county": "Tioga",
+"town": "Owego",
+"address": "1023 State Route 38, Owego, NY 13827",
+"phone": "607-687-0707",
+"source": "https://tiogaopp.org/",
+"website": "https://tiogaopp.org/",
+"description": "Local office for Section 8 Housing Choice Vouchers in Tioga County. The tenant waiting list has been CLOSED since Sept 6, 2024, and the Owego Square project-based waitlist closed Aug 28, 2026. Call to ask when it reopens.",
+"what": "Local office for Section 8 Housing Choice Vouchers in Tioga County. The tenant waiting list has been CLOSED since Sept 6, 2024, and the Owego Square project-based waitlist closed Aug 28, 2026. Call to ask when it reopens.",
+"hours": "",
+"schedule": null,
+"lane": "Housing",
+"sub": "Housing vouchers",
+"shelves": [
+"housing--housing-navigation"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4705",
+"name": "Guthrie Robert Packer Hospital — Emergency Department",
+"title": "Guthrie Robert Packer Hospital — Emergency Department",
+"category": "Emergency departments",
+"county": "Tioga",
+"town": "Sayre, PA",
+"address": "One Guthrie Square, Sayre, PA 18840",
+"phone": "(570) 888-6666",
+"source": "https://www.guthrie.org",
+"website": "https://www.guthrie.org",
+"description": "Emergency department open 24 hours, a Level I trauma center, and the closest ER to Waverly and southern Tioga County. In an emergency, call 911.",
+"what": "Emergency department open 24 hours, a Level I trauma center, and the closest ER to Waverly and southern Tioga County. In an emergency, call 911.",
+"hours": "24 hours a day, 7 days a week",
+"schedule": null,
+"lane": "Healthcare",
+"sub": "Emergency departments",
+"shelves": [
+"healthcare--emergency-departments"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4706",
+"name": "Mothers & Babies Perinatal Network — Perinatal Services and Home Visiting",
+"title": "Mothers & Babies Perinatal Network — Perinatal Services and Home Visiting",
+"category": "Home visiting",
+"county": "Tioga",
+"town": "Johnson City",
+"address": "346 Grand Ave, Johnson City, NY",
+"phone": "(607) 772-0517",
+"source": "https://mothersandbabies.org",
+"website": "https://mothersandbabies.org",
+"description": "Community health workers and home visits during pregnancy and after birth, birthing classes, breastfeeding and postpartum support, and Cribs for Kids. Serves Tioga County.",
+"what": "Community health workers and home visits during pregnancy and after birth, birthing classes, breastfeeding and postpartum support, and Cribs for Kids. Serves Tioga County.",
+"hours": "",
+"schedule": null,
+"lane": "Pregnancy & New Parents",
+"sub": "Home visiting",
+"shelves": [
+"pregnancy-and-new-parents--home-visiting"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4707",
+"name": "Southern Tier AIDS Program — Syringe Exchange",
+"title": "Southern Tier AIDS Program — Syringe Exchange",
+"category": "Syringe services",
+"county": "Tioga",
+"town": "Regional",
+"address": "",
+"phone": "1-800-333-0892",
+"source": "https://stapinc.org/syringe-exchange-program",
+"website": "https://stapinc.org/syringe-exchange-program",
+"description": "Free sterile supplies, safe disposal and anonymous enrollment, with peer distribution. STAP's own pages do not name a Tioga County site; call to ask how to get supplies in Tioga.",
+"what": "Free sterile supplies, safe disposal and anonymous enrollment, with peer distribution. STAP's own pages do not name a Tioga County site; call to ask how to get supplies in Tioga.",
+"hours": "",
+"schedule": null,
+"lane": "Addiction & Recovery",
+"sub": "Syringe services",
+"shelves": [
+"addiction-and-recovery--syringe-services"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4708",
+"name": "UHS Twin Tier Home Health",
+"title": "UHS Twin Tier Home Health",
+"category": "Visiting nurses",
+"county": "Tioga",
+"town": "Johnson City",
+"address": "601 Riverside Dr, Johnson City, NY",
+"phone": "(607) 763-8946",
+"source": "https://www.nyuhs.org/care-treatment/home-care",
+"website": "https://www.nyuhs.org/care-treatment/home-care",
+"description": "Medicare-certified home health agency serving Tioga County: skilled nursing, physical, occupational and speech therapy, and nutrition at home.",
+"what": "Medicare-certified home health agency serving Tioga County: skilled nursing, physical, occupational and speech therapy, and nutrition at home.",
+"hours": "",
+"schedule": null,
+"lane": "Rehabilitation & Daily Care",
+"sub": "Visiting nurses",
+"shelves": [
+"rehabilitation-and-daily-care--visiting-nurses"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4709",
+"name": "CASA-Trinity — Peer Recovery Program",
+"title": "CASA-Trinity — Peer Recovery Program",
+"category": "Recovery coaching",
+"county": "Tioga",
+"town": "Elmira",
+"address": "911 Stowell St, Elmira, NY",
+"phone": "(607) 737-5215",
+"source": "https://casa-trinity.org",
+"website": "https://casa-trinity.org",
+"description": "Certified peer recovery specialists, alongside outpatient treatment and medication for addiction. The nearest recovery-coaching program for Tioga residents.",
+"what": "Certified peer recovery specialists, alongside outpatient treatment and medication for addiction. The nearest recovery-coaching program for Tioga residents.",
+"hours": "",
+"schedule": null,
+"lane": "Addiction & Recovery",
+"sub": "Recovery coaching",
+"shelves": [
+"addiction-and-recovery--recovery-coaching"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4710",
+"name": "NYSEG — Help With Your Bill (EAP, Project SHARE, payment agreements)",
+"title": "NYSEG — Help With Your Bill (EAP, Project SHARE, payment agreements)",
+"category": "Utility and heating help",
+"county": "Tioga",
+"town": "Statewide",
+"address": "",
+"phone": "800-572-1111 (payment agreements 888-315-1755)",
+"source": "https://www.nyseg.com/HelpWithBill",
+"website": "https://www.nyseg.com/HelpWithBill",
+"description": "NYSEG bill help for Tioga customers: monthly bill credits (Energy Affordability Program), HEAP information, Project SHARE emergency energy grants, and payment agreements you can afford.",
+"what": "NYSEG bill help for Tioga customers: monthly bill credits (Energy Affordability Program), HEAP information, Project SHARE emergency energy grants, and payment agreements you can afford.",
+"hours": "",
+"schedule": null,
+"lane": "Money, Bills & Benefits",
+"sub": "Utility and heating help",
+"shelves": [
+"money-bills-and-benefits--utility-and-heating-help"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4711",
+"name": "211 Susquehanna River Region (United Way of Broome County)",
+"title": "211 Susquehanna River Region (United Way of Broome County)",
+"category": "Public benefits",
+"county": "Tioga",
+"town": "Regional",
+"address": "PO Box 550, Binghamton, NY 13902",
+"phone": "2-1-1 or 1-800-901-2180",
+"source": "https://www.uwbroome.org",
+"website": "https://www.uwbroome.org",
+"description": "Free, confidential help finding local services in Tioga County: food, housing, utilities, health and more. Dial 2-1-1 or 1-800-901-2180, or text your ZIP code to 898211.",
+"what": "Free, confidential help finding local services in Tioga County: food, housing, utilities, health and more. Dial 2-1-1 or 1-800-901-2180, or text your ZIP code to 898211.",
+"hours": "24/7 by phone",
+"schedule": null,
+"lane": "Money, Bills & Benefits",
+"sub": "Public benefits",
+"shelves": [
+"money-bills-and-benefits--public-benefits",
+"housing--housing-navigation"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4712",
+"name": "Binghamton Vet Center (VA)",
+"title": "Binghamton Vet Center (VA)",
+"category": "VA healthcare",
+"county": "Tioga",
+"town": "Binghamton",
+"address": "53 Chenango St, Binghamton, NY",
+"phone": "607-722-2393 (24/7: 877-927-8387)",
+"source": "https://www.va.gov/binghamton-vet-center",
+"website": "https://www.va.gov/binghamton-vet-center",
+"description": "Free, confidential readjustment counseling for veterans, service members and families. No VA enrollment or disability rating needed. Telehealth available. The nearest Vet Center for Tioga.",
+"what": "Free, confidential readjustment counseling for veterans, service members and families. No VA enrollment or disability rating needed. Telehealth available. The nearest Vet Center for Tioga.",
+"hours": "Mon-Fri 8:00 AM-4:30 PM, plus evening times",
+"schedule": null,
+"lane": "Veterans",
+"sub": "VA healthcare",
+"shelves": [
+"veterans--va-healthcare",
+"veterans--peer-support"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4713",
+"name": "LawNY — Clean Slate Act help (record sealing)",
+"title": "LawNY — Clean Slate Act help (record sealing)",
+"category": "Record sealing",
+"county": "Tioga",
+"town": "Ithaca",
+"address": "902 Taber St, Suite 1, Ithaca, NY",
+"phone": "(607) 273-3667 or (800) 724-4170",
+"source": "https://www.lawny.org/node/571",
+"website": "https://www.lawny.org/node/571",
+"description": "Free, confidential legal help with New York's Clean Slate Act (automatic sealing of some old convictions). LawNY is the legal aid office for Tioga County.",
+"what": "Free, confidential legal help with New York's Clean Slate Act (automatic sealing of some old convictions). LawNY is the legal aid office for Tioga County.",
+"hours": "",
+"schedule": null,
+"lane": "Legal Help & Rights",
+"sub": "Record sealing",
+"shelves": [
+"legal-help-and-rights--record-sealing"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+},
+{
+"id": "TI-4714",
+"name": "Care Compass Social Care Network — free screening for Medicaid members",
+"title": "Care Compass Social Care Network — free screening for Medicaid members",
+"category": "Public benefits",
+"county": "Tioga",
+"town": "Regional",
+"address": "",
+"phone": "(607) 352-5264",
+"source": "https://carecompasscollaborative.org/screening-tool/",
+"website": "https://carecompasscollaborative.org/screening-tool/",
+"description": "Medicaid members in Tioga County can get a free 12-question screening for food, housing, transportation and utility needs (5-10 minutes online or by phone). If you qualify, a navigator calls within 5 business days about help such as rent or utility help, food boxes or vouchers, and medically tailored meals. In person in Owego, Tioga Opportunities also screens.",
+"what": "Medicaid members in Tioga County can get a free 12-question screening for food, housing, transportation and utility needs (5-10 minutes online or by phone). If you qualify, a navigator calls within 5 business days about help such as rent or utility help, food boxes or vouchers, and medically tailored meals. In person in Owego, Tioga Opportunities also screens.",
+"hours": "",
+"schedule": null,
+"lane": "Money, Bills & Benefits",
+"sub": "Public benefits",
+"shelves": [
+"money-bills-and-benefits--public-benefits"
+],
+"added": "2026-12-17",
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
 }
 ]
