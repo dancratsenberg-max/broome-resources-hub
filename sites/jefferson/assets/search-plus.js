@@ -117,7 +117,7 @@ var FX={changed:false};
 var seq=0,timer=null;
 function run(){var text=q.value.trim(),my=++seq;box.innerHTML='';out.classList.remove('sp-covered');if(!text||isCrisis(text)||words(text).length===0)return;
  Promise.all([load(),loadSits()]).then(function(){if(my!==seq)return;
-  var kw=kwCount();FX=fixWords(text);var e=expand(FX.changed?text+' '+FX.text:text);if(FX.changed)e.ws=e.ws.concat(words(FX.text).map(stem));var hits=score(e);
+  var kw=kwCount();var IT=(window.BRHIntl19?window.BRHIntl19(text):text);FX=(IT!==text||/[^\x00-\x7f]/.test(text))?{changed:false}:fixWords(text);var e=expand(IT!==text?IT:FX.changed?text+' '+FX.text:text);if(FX.changed)e.ws=e.ws.concat(words(FX.text).map(stem));var hits=score(e);
   var weak=kw===0||kw===1||(kw>0&&kw<3);
   if(!weak&&!e.terms.length){draw(my,text,e,[],[],null);return}
   if(hits.length>=4||!weak){draw(my,text,e,hits,[],null);return}
