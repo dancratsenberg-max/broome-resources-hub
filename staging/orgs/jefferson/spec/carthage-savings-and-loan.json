@@ -6,7 +6,7 @@
   "Carthage Savings and Loan, National Association"
  ],
  "area": "Banking and money help (business)",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 18, 2026",
  "listing_ids": [
   "JE-4941",
   "JE-3067",
@@ -14,27 +14,35 @@
   "JE-0394",
   "JE-5435"
  ],
- "lead": "**Carthage Savings** is a customer-owned \"mutual\" savings and loan association founded in 1888, with offices in Carthage, Clayton, Croghan and Watertown.[s1][s2] It serves Jefferson and Lewis counties with personal checking and savings accounts, mortgages and auto and personal loans.[s2][s6] Its Free Checking account has no monthly fee and no minimum balance, and can be opened with $25.[s4][s5]",
+ "lead": "**Carthage Savings and Loan** is a customer-owned \"mutual\" savings and loan association founded in 1888. It serves Jefferson and Lewis counties from four offices, in Carthage, Watertown, Clayton and Croghan.[s2][s1] It offers personal checking and savings accounts, mortgages, and auto, recreational vehicle and personal loans.[s9] Its Free Checking account has no monthly fee and no minimum balance, and opens with $25.[s4][s5]",
  "infobox": [
   [
    "Type",
    "Savings and loan association (customer-owned)"
   ],
   [
-   "Main office",
-   "313 State St, Carthage, NY 13619"
-  ],
-  [
-   "Phone",
-   "315-493-3480; toll-free 800-232-0450"
-  ],
-  [
-   "Watertown branch",
-   "146 Arsenal St, Watertown; 315-779-9775"
+   "Toll-free",
+   "800-232-0450"
   ],
   [
    "Telephone banking",
    "800-464-9548"
+  ],
+  [
+   "Carthage (main office)",
+   "313 State St, Carthage, NY 13619; 315-493-3480"
+  ],
+  [
+   "Watertown",
+   "146 Arsenal St, Watertown, NY 13601; 315-779-9775"
+  ],
+  [
+   "Clayton",
+   "325 State St, Clayton, NY 13624; 315-686-4850"
+  ],
+  [
+   "Croghan",
+   "9756 State Route 812, Croghan, NY 13327; 315-346-2000"
   ],
   [
    "Free Checking",
@@ -42,7 +50,11 @@
   ],
   [
    "ATMs",
-   "Surcharge-free through the Allpoint Network"
+   "Surcharge-free through the Allpoint network"
+  ],
+  [
+   "Website",
+   "https://www.carthagesavings.com/"
   ]
  ],
  "sections": [
@@ -51,9 +63,15 @@
    "h": "At a glance",
    "items": [
     "**Offices:** Carthage (main office), Watertown, Clayton and Croghan.[s1]",
-    "**Checking:** Free Checking, VIP Free Interest Checking and 50+ Free Interest Checking (for customers 50 or older) each open with $25 and have no monthly service fee or minimum balance. High Interest Checking has an $8 monthly fee unless you keep a $2,500 minimum daily balance.[s4][s5]",
-    "**Loans:** auto, recreational vehicle and general personal loans, plus mortgages including VA and FHA loans. Apply online or at any branch.[s6]",
-    "**Clayton is by appointment:** the Clayton lobby lists Monday and Friday hours and \"by appointment\" Tuesday to Thursday.[s1]",
+    "**Drive-through:** Carthage and Watertown list drive-through hours. Clayton and Croghan list none.[s1]",
+    "**Clayton lobby is partly by appointment:** the Clayton lobby is open Monday and Friday 9–4, and Tuesday to Thursday by appointment only.[s1]",
+    "**Free Checking:** $25 to open, no monthly service fee, no minimum balance and unlimited check writing. The bank pays 10 cents for each signature-based debit card transaction.[s4][s5]",
+    "**VIP Free Interest Checking:** $25 to open, no monthly service fee or minimum balance. It earns interest, and the page says direct deposit or an automatic payment is required.[s4][s7]",
+    "**50+ Free Interest Checking:** available to customers 50 or older, with no monthly service fee and no minimum balance.[s6]",
+    "**High Interest Checking:** earns tiered interest. It has an $8 monthly service fee unless you keep a $2,500 minimum daily balance.[s8]",
+    "**Loans:** auto, recreational vehicle and personal loans, plus home equity, home mortgage, VA, FHA, seasonal and construction mortgage products. Call 800-232-0450 or apply from the bank's loans page.[s9]",
+    "**ATMs:** the bank lists surcharge-free access to the Allpoint network of more than 55,000 ATMs.[s1]",
+    "**Money-management resources:** the bank has an online hub of financial education resources, from saving and investing to borrowing. The pages do not describe a free counseling program.[s10]",
     "**Not financial advice.** Ask about rates, fees and terms before you borrow or open an account."
    ]
   }
@@ -61,14 +79,14 @@
  "programs": [
   {
    "name": "Carthage main office",
-   "text": "313 State Street. Lobby Mon–Fri; drive-through also open Saturday morning.[s1]",
+   "text": "313 State Street. Lobby Monday to Friday; drive-through also open Saturday 9 to noon.[s1]",
    "ids": [
     "JE-4941"
    ]
   },
   {
    "name": "Watertown branch",
-   "text": "146 Arsenal Street. Lobby and drive-through open Saturday 9–noon.[s1]",
+   "text": "146 Arsenal Street. Lobby and drive-through are both open Saturday 9 to noon.[s1]",
    "ids": [
     "JE-3067",
     "JE-5436"
@@ -76,7 +94,7 @@
   },
   {
    "name": "Clayton branch",
-   "text": "325 State Street. Limited lobby hours; call to make an appointment.[s1]",
+   "text": "325 State Street. Lobby open Monday and Friday, by appointment Tuesday to Thursday.[s1]",
    "ids": [
     "JE-0394",
     "JE-5435"
@@ -84,7 +102,7 @@
   },
   {
    "name": "Croghan branch",
-   "text": "9756 State Route 812. Open weekdays, with longest hours on Friday.[s1]",
+   "text": "9756 State Route 812. Lobby open Monday to Friday, with the longest hours on Friday.[s1]",
    "ids": []
   }
  ],
@@ -109,7 +127,7 @@
    "name": "Clayton Branch",
    "address": "325 State St, Clayton, NY 13624",
    "phone": "315-686-4850",
-   "hours": "Lobby Mon 9–4; Tue–Thu by appointment; Fri 9–4",
+   "hours": "Lobby Mon 9–4; Tue–Thu by appointment only; Fri 9–4",
    "id": "JE-0394"
   },
   {
@@ -121,57 +139,77 @@
   }
  ],
  "help": [
-  "Call 800-232-0450 or 315-493-3480 to ask about opening an account, or your nearest branch.[s1]"
+  "Call 800-232-0450, or the office phone, to ask about opening an account or a loan.[s1][s3]",
+  "Telephone banking is 800-464-9548.[s3]"
  ],
  "call_ahead": [
-  "The hours page we read was about seven months old. Call to confirm hours, especially for Clayton, which is partly by appointment.[s1]",
-  "Carthage Savings' 2023 community reinvestment file describes the Clayton office as a loan production office, while the website lists it as a branch. Call before you go to Clayton and ask what services are there.[s1][s7]",
+  "Hours are from the bank's own Locations & Hours page and may change around holidays and weather. Call before you go, especially to Clayton, where Tuesday to Thursday visits are by appointment.[s1]",
+  "The bank's Carthage page lists no Saturday lobby hours. The Carthage drive-through is open Saturday 9 to noon.[s1]",
+  "The bank's pages give different opening deposits for High Interest Checking. Ask what it takes to open one.[s8]",
   "Interest rates and fees are not listed here. Ask for the current rates and fee schedule before you open an account or borrow.[s4]",
-  "We did not find a free counseling or financial education program on the pages we read."
+  "The Hub shows a Clayton listing under two names. Both are the same branch at 325 State Street.[s1]"
  ],
  "sources": [
   {
-   "t": "Carthage Savings — Locations & Hours",
+   "t": "Carthage Savings: Locations & Hours",
    "url": "https://www.carthagesavings.com/about-us/locations-hours.html",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "Carthage Savings — About Us",
+   "t": "Carthage Savings: About Carthage Savings",
    "url": "https://www.carthagesavings.com/about-us/about-carthage-savings.html",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "Carthage Savings — Contact Us",
+   "t": "Carthage Savings: Contact Us",
    "url": "https://www.carthagesavings.com/about-us/contact-us.html",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "Carthage Savings — Compare Checking Accounts",
+   "t": "Carthage Savings: Compare Our Checking Accounts",
    "url": "https://www.carthagesavings.com/deposit-accounts/personal-checking/compare-accounts.html",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "Carthage Savings — Free Checking",
+   "t": "Carthage Savings: Free Checking",
    "url": "https://www.carthagesavings.com/deposit-accounts/personal-checking/free-checking.html",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "Carthage Savings — Personal Loans",
-   "url": "https://carthagesavings.com/loans",
+   "t": "Carthage Savings: 50+ Free Interest Checking",
+   "url": "https://www.carthagesavings.com/deposit-accounts/personal-checking/50-free-interest-checking.html",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "Carthage Savings and Loan — Community Reinvestment Act file (2023)",
-   "url": "https://www.carthagesavings.com/_/kcms-doc/289/77073/CRA-File-For-Upload-03.03.23.pdf",
+   "t": "Carthage Savings: VIP Free Interest Checking",
+   "url": "https://www.carthagesavings.com/deposit-accounts/personal-checking/vip-free-interest-checking.html",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
+  },
+  {
+   "t": "Carthage Savings: High Interest Checking",
+   "url": "https://www.carthagesavings.com/deposit-accounts/personal-checking/high-interest-checking.html",
+   "kind": "org",
+   "checked": "Dec 18, 2026"
+  },
+  {
+   "t": "Carthage Savings: Loans",
+   "url": "https://www.carthagesavings.com/loans",
+   "kind": "org",
+   "checked": "Dec 18, 2026"
+  },
+  {
+   "t": "Carthage Savings: Financial Education Resources",
+   "url": "https://www.carthagesavings.com/services-tools/tools-security/financial-education-resources.html",
+   "kind": "org",
+   "checked": "Dec 18, 2026"
   }
  ],
- "hold": "Redo to the WikiSarge build standard (Dan, Dec 17): a full built page, help organizations first, no \"we did not read\" text."
+ "related_ids": []
 }

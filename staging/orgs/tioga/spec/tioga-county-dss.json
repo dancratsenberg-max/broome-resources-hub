@@ -1,6 +1,10 @@
 {
  "name": "Tioga County Department of Social Services",
- "aka": "Tioga DSS",
+ "aka": [
+  "Tioga DSS",
+  "Tioga County Social Services",
+  "Health and Human Services Building"
+ ],
  "area": "Money, debt and benefits",
  "checked": "Dec 17, 2026",
  "listing_ids": [
@@ -27,131 +31,325 @@
   "TI-4514",
   "TI-2603",
   "TI-2895",
-  "TI-3092"
+  "TI-3092",
+  "TI-2902",
+  "TI-2905",
+  "TI-2906"
  ],
- "lead": "Tioga County DSS (also known as Tioga DSS) runs the county's public benefits: **SNAP, Medicaid, temporary cash assistance and HEAP heating help**, plus child support, child care help, foster care and adoption, and protective services for children and adults.[s1]",
+ "lead": "**Tioga County Department of Social Services (DSS)** is the county office at 1062 State Route 38 in Owego that handles public benefits and protective services. It takes applications for cash assistance, SNAP and Medicaid, runs the county's heating assistance, child care help, child support, foster care and adoption, and responds to reports of child and adult abuse or neglect.[s1]",
  "infobox": [
   [
    "Type",
-   "County government"
+   "County government (Department of Social Services)"
   ],
   [
    "Address",
-   "1062 State Rt. 38, Owego, NY 13827"
+   "1062 State Route 38, Owego, NY 13827 (mailing: PO Box 240, Owego, NY 13827)"
   ],
   [
    "Phone",
-   "607-687-8300"
+   "(607) 687-8300"
   ],
   [
    "Hours",
-   "Mon–Fri 9 AM–5 PM"
+   "Mon to Fri, 9:00 AM to 5:00 PM"
   ],
   [
-   "Child support",
-   "1-888-208-4485 (client help line)"
+   "Child support help line",
+   "1-888-208-4485"
+  ],
+  [
+   "Report child abuse or neglect",
+   "1-800-342-3720 (NYS Central Register, 24 hours)"
+  ],
+  [
+   "Apply online",
+   "https://mybenefits.ny.gov"
   ],
   [
    "Website",
    "https://www.tiogacountyny.gov/departments/social-services/"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Temporary Assistance",
-   "text": "Family Assistance and Safety Net cash help, including emergency help.[s1]",
-   "ids": [
-    "TI-2944",
-    "TI-3008",
-    "TI-4361"
+   "id": "what",
+   "h": "What it is and does",
+   "paras": [
+    "DSS promotes self-sufficiency and protects residents by providing financial and social services to eligible Tioga County residents.[s1] Its units cover Temporary Assistance, SNAP, Medicaid, HEAP, child care, child support, child and adult protective services, preventive services, foster care and adoption, employment services, long term care, and PINS Diversion for youth.[s1]"
    ]
   },
   {
-   "name": "SNAP and HEAP",
-   "text": "Food benefits and help with heating costs.[s1]",
+   "id": "who",
+   "h": "Who it helps",
+   "items": [
+    "**Low-income individuals and families** who need cash help, food benefits, health coverage or help with heating bills.[s1]",
+    "**Working families** who need help paying for child care.[s1][s4]",
+    "**Parents** who need child support established or enforced.[s1]",
+    "**Children and families** involved with a protective or preventive services case, and **adults 18 and older** who cannot meet their essential needs because of an impairment and have no one willing and able to help.[s1]",
+    "**Relatives and other residents** who want to become foster or adoptive parents.[s5]"
+   ]
+  },
+  {
+   "id": "use",
+   "h": "How to use it",
+   "items": [
+    "**Call (607) 687-8300** or visit the office, Monday to Friday, 9:00 AM to 5:00 PM.[s1]",
+    "**Apply online** for SNAP and Medicaid at mybenefits.ny.gov.[s1]",
+    "**HEAP:** apply online, in writing with form LDSS-3421, or in person; you must apply in the county where you live.[s2][s3]",
+    "**Child care:** contact the Daycare Unit at the Tioga Career Center, 1062 State Route 38, Owego, at (607) 687-8500, or toll free at (877) 882-8313, option 3.[s4]",
+    "**Child support:** call the client help line, 1-888-208-4485, or visit the Child Support Enforcement Unit at 20 Court Street, Owego, Mon to Fri, 8:30 AM to 4:30 PM, excluding holidays.[s1]",
+    "**To report suspected child abuse or neglect,** call the NYS Central Register at 1-800-342-3720, which takes reports 24 hours a day.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring or expect",
+   "items": [
+    "For child care, bring one full month of all current household income, both earned and unearned. The county's program sheet lists the other documents.[s4]",
+    "For most programs, call ahead to ask which documents to bring; the county's page does not list them.[s1]",
+    "Applications for HEAP must have every question answered and be signed and dated.[s2]"
+   ]
+  },
+  {
+   "id": "cost",
+   "h": "Cost",
+   "paras": [
+    "Applying for DSS programs is free. Whether you qualify depends on household size, income and resources, and on the program.[s1]"
+   ]
+  }
+ ],
+ "programs_title": "Programs and services",
+ "programs": [
+  {
+   "name": "Temporary Assistance (Family Assistance and Safety Net)",
+   "text": "Family Assistance is a cash benefit based on household size, income and resources. Safety Net is for people not eligible for Family Assistance or SSI.[s1]",
+   "ids": [
+    "TI-2944",
+    "TI-3008"
+   ]
+  },
+  {
+   "name": "SNAP (food benefits)",
+   "text": "Nutrition aid for income-eligible households. Apply at mybenefits.ny.gov.[s1]",
+   "ids": []
+  },
+  {
+   "name": "Medicaid, Managed Care and Child Health Plus",
+   "text": "Medicaid eligibility depends on income, resources, age, disability and other factors. SSI recipients are automatically eligible. Most Medicaid recipients get services through a managed care plan they choose.[s1]",
+   "ids": []
+  },
+  {
+   "name": "HEAP (Home Energy Assistance Program)",
+   "text": "Help with heating and utility costs, based on income and household size. The 2026-2027 Regular HEAP benefit opened November 2, 2026, and Emergency HEAP is scheduled to open January 4, 2027. Monthly gross income limits for 2026-2027 start at $3,563 for one person, $4,659 for two, $5,756 for three and $6,852 for four. Questions can also go to the state HEAP hotline at 1-800-342-3009.[s2][s3]",
    "ids": [
     "TI-4413"
    ]
   },
   {
-   "name": "Medicaid and Child Health Plus",
-   "text": "Health coverage, including managed care.[s1]"
+   "name": "Child care assistance",
+   "text": "For households with income below 85% of the State Median Income who need child care to work, look for a job, or attend school or training. Apply through the Daycare Unit at the Tioga Career Center.[s4]",
+   "ids": [
+    "TI-1859"
+   ]
   },
   {
-   "name": "Child Support Enforcement",
-   "text": "Office at 20 Court St, Owego, open Mon–Fri 8:30 AM–4:30 PM.[s1]",
-   "phone": "1-888-208-4485"
+   "name": "Child support",
+   "text": "Locates parents, establishes paternity and support orders, collects and distributes payments, and enforces and reviews orders.[s1]",
+   "ids": [
+    "TI-2139"
+   ]
+  },
+  {
+   "name": "Child Protective Services and Preventive Services",
+   "text": "Responds to registered reports of child abuse or neglect and assesses the child's safety. Preventive services help children stay safely at home and may be voluntary or court-ordered.[s1]",
+   "ids": [
+    "TI-2902",
+    "TI-4514"
+   ]
+  },
+  {
+   "name": "Adult Protective Services",
+   "text": "For adults 18 and older who cannot meet their essential needs because of an impairment and have no one willing and able to help. Services may include a representative payee or guardian. Call the main line.[s1]",
+   "ids": [
+    "TI-2905",
+    "TI-2039",
+    "TI-2603"
+   ]
+  },
+  {
+   "name": "Long Term Care",
+   "text": "Information and referral, in-home nursing assessments, nursing home placement assessments, and Family Type Home certification. Call (607) 687-8551.[s1]",
+   "ids": [
+    "TI-4499"
+   ]
+  },
+  {
+   "name": "PINS Diversion",
+   "text": "For youth under 18 with school attendance, behavior or exploitation concerns, to avoid a Family Court petition. Call (607) 687-8333.[s1]",
+   "ids": [
+    "TI-2906",
+    "TI-2021",
+    "TI-2126"
+   ]
   },
   {
    "name": "Foster care and adoption",
-   "text": "",
+   "text": "The county recruits, trains and supports foster and adoptive parents. Foster parents receive a monthly payment for room and board, and foster children may receive Medicaid. Call (607) 687-8346 or the main line.[s5]",
    "ids": [
     "TI-4338"
    ]
   },
   {
-   "name": "Protective services",
-   "text": "Child Protective Services, preventive services, and Protective Services for Adults. To report suspected child abuse any time, call the State Central Register at 1-800-342-3720.[s1]",
+   "name": "Employment services",
+   "text": "Welfare-to-work services for Temporary Assistance and SNAP applicants and recipients: assessment, job search help, job readiness training and supportive services.[s1]",
    "ids": [
-    "TI-2039",
-    "TI-2902",
-    "TI-2905"
+    "TI-4410"
    ]
   },
   {
-   "name": "PINS Diversion and long term care",
-   "text": "Help for families of youth at risk, and long term care services.[s1]",
-   "phone": "PINS 607-687-8333; Long Term Care 607-687-8551",
-   "ids": [
-    "TI-2906"
-   ]
-  },
-  {
-   "name": "Employment and child care services",
-   "text": "Job services and help paying for child care.[s1]"
-  },
-  {
-   "name": "Burial help",
-   "text": "Help with burial or cremation costs for people who cannot pay.",
+   "name": "Burial and cremation help",
+   "text": "Under state law the county pays burial costs for financially eligible people. DSS takes an application and works directly with funeral homes. Call DSS to ask how to apply.[s6][s7]",
    "ids": [
     "TI-1832",
-    "TI-2038"
+    "TI-2038",
+    "TI-4414"
    ]
   },
   {
-   "name": "Safe Harbour",
-   "text": "A program for youth at risk of exploitation.",
+   "name": "Emergency help and emergency housing",
+   "text": "Tioga DSS handles emergency measures for people who are homeless in severe weather under the state's Code Blue rule. Call DSS to ask about placement and current details.[s8]",
    "ids": [
-    "TI-2021",
-    "TI-2126"
+    "TI-3008",
+    "TI-4361",
+    "TI-4438",
+    "TI-4439"
    ]
+  },
+  {
+   "name": "Free tax preparation (VITA)",
+   "text": "DSS has been a VITA site since 2004 and helps working people e-file tax returns at no cost. It prepared 216 returns in 2025.[s9]",
+   "ids": [
+    "TI-1830"
+   ]
+  },
+  {
+   "name": "SNAP-Ed NY",
+   "text": "Nutrition education program. Call (607) 213-1229.[s1]",
+   "ids": []
+  }
+ ],
+ "partners_title": "Related organizations",
+ "partners": [
+  {
+   "name": "Tioga Opportunities",
+   "org": "tioga-opportunities",
+   "text": "Community action agency in Owego; also runs the county's WIC program.",
+   "ids": []
+  },
+  {
+   "name": "Tioga County Public Health",
+   "org": "tioga-county-public-health",
+   "text": "County public health services in the same building.",
+   "ids": []
+  },
+  {
+   "name": "Tioga County Mental Hygiene",
+   "org": "tioga-county-mental-hygiene",
+   "text": "County mental health and substance use services.",
+   "ids": []
+  },
+  {
+   "name": "Tioga County Veterans Service Agency",
+   "org": "tioga-county-veterans-service-agency",
+   "text": "Help with veterans benefits.",
+   "ids": []
   }
  ],
  "locations": [
   {
-   "name": "DSS office",
-   "address": "1062 State Rt. 38, Owego, NY 13827",
-   "phone": "607-687-8300",
-   "hours": "Mon–Fri 9 AM–5 PM",
+   "name": "DSS office (Health and Human Services Building)",
+   "address": "1062 State Route 38, Owego, NY 13827",
+   "phone": "(607) 687-8300",
+   "hours": "Mon to Fri, 9:00 AM to 5:00 PM",
    "id": "TI-DSS"
   },
   {
    "name": "Child Support Enforcement Unit",
-   "address": "20 Court St, Owego, NY 13827",
+   "address": "20 Court Street, Owego, NY 13827",
    "phone": "1-888-208-4485",
-   "hours": "Mon–Fri 8:30 AM–4:30 PM"
+   "hours": "Mon to Fri, 8:30 AM to 4:30 PM, excluding holidays"
+  },
+  {
+   "name": "Daycare Unit (Tioga Career Center)",
+   "address": "1062 State Route 38, Owego, NY 13827",
+   "phone": "(607) 687-8500; toll free (877) 882-8313, option 3",
+   "hours": ""
   }
  ],
  "help": [
-  "Call 607-687-8300 or visit the office on Route 38.[s1]"
+  "Call (607) 687-8300 or visit 1062 State Route 38, Owego, Monday to Friday, 9:00 AM to 5:00 PM.[s1]",
+  "Apply for SNAP, Medicaid and HEAP online at mybenefits.ny.gov.[s1][s3]",
+  "Ask about child care help if you need care to work or attend school or training.[s4]"
  ],
  "call_ahead": [
-  "The county's DSS page doesn't mention Safe Harbour or emergency housing; those come from our listings."
+  "The county page does not list a phone number for Adult Protective Services or Foster Care and Adoption; use the main line, (607) 687-8300, and ask for the unit.[s1]",
+  "Child care income limits have changed over time (earlier county notices cite other limits). The June 2024 county sheet says below 85% of State Median Income; confirm with the Daycare Unit.[s4]",
+  "HEAP dates and benefit amounts change each season; confirm what is open.[s2][s3]",
+  "Code Blue placement details and burial-assistance requirements are not on the county's main DSS page; call DSS before you travel.[s1][s8]"
  ],
  "sources": [
   {
-   "t": "Tioga County — Department of Social Services",
+   "t": "Tioga County: Social Services",
    "url": "https://www.tiogacountyny.gov/departments/social-services/",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "NYS OTDA: Home Energy Assistance Program (HEAP)",
+   "url": "https://otda.ny.gov/programs/heap/",
+   "kind": "public",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "NYS OTDA: How to Apply",
+   "url": "https://otda.ny.gov/programs/apply/",
+   "kind": "public",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County DSS: Daycare program information and income guidelines (June 2024)",
+   "url": "https://www.tiogacountyny.gov/media/itdfvabe/daycare-website-programs-and-services-june-2024-1.pdf",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County: Foster Care, Adoption & Home Finding Unit",
+   "url": "https://tiogacountyny.com/programs-agencies/foster-care-adoption/",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County Legislature: August 12, 2025 agenda (funeral home reimbursement rates)",
+   "url": "https://tiogacountyny.gov/media/q0cm4giz/complete-agenda-8th-regular-meeting-8-12-2025.pdf",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County: Health & Human Services committee minutes, July 2025",
+   "url": "https://tiogacountyny.com/media/hycaxbpc/hhs-comittee-minutes-july-2025.pdf",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County Legislature: February 11, 2025 meeting (Code Blue)",
+   "url": "https://tiogacountyny.gov/media/pcwh52e4/second-regular-meeting-february-11-2025.pdf",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County DSS: 2025 Annual Report",
+   "url": "https://tiogacountyny.gov/media/btwdl4hm/social-services-annual-report-2025.pdf",
    "kind": "org",
    "checked": "Dec 17, 2026"
   }

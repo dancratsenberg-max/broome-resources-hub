@@ -5,11 +5,11 @@
   "HR Block"
  ],
  "area": "Paid tax preparation (business)",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 18, 2026",
  "listing_ids": [
   "TI-0712"
  ],
- "lead": "**H&R Block** is a paid tax-preparation company. Its own site lists an Owego office at 42 West Main Street.[s1][s2] The office offers in-person and virtual appointments.[s2]",
+ "lead": "**H&R Block** is a paid tax-preparation company. Its own site lists one Owego office, at 42 West Main Street, phone 607-687-4677.[s1][s2] The office offers in-person and virtual appointments booked online.[s2]",
  "infobox": [
   [
    "Type",
@@ -17,7 +17,15 @@
   ],
   [
    "Owego",
-   "42 W Main St; 607-687-4677"
+   "42 W Main St, Owego, NY 13827; 607-687-4677"
+  ],
+  [
+   "Hours",
+   "By appointment Mon–Sat; closed Sun"
+  ],
+  [
+   "Website",
+   "https://www.hrblock.com/"
   ]
  ],
  "sections": [
@@ -25,9 +33,12 @@
    "id": "glance",
    "h": "At a glance",
    "items": [
-    "**Services listed:** tax preparation, ITIN help, payroll and bookkeeping.[s2]",
-    "**Refund Advance:** the office page says it does not currently offer it.[s2]",
-    "**Cost:** we did not read prices. Ask before you start.",
+    "**Hours:** Monday through Saturday by appointment, closed Sunday. No seasonal hours are listed, and the page does not confirm walk-ins.[s2]",
+    "**Services listed:** tax preparation filed online or in person; a free ITIN application when you file taxes at participating locations; a free Second Look review of your last three returns; small business payroll and bookkeeping with a free consultation; and farm, military and clergy tax help.[s2]",
+    "**Also on the Owego listing:** CPAs and enrolled agents for complex tax situations, drop-off of tax documents and a virtual option where you upload documents to a local tax pro.[s1]",
+    "**Refund Advance:** the office page says it is offered for eligible filers.[s2]",
+    "**Cost:** the page lists no prices. It says pricing depends on your situation and is reviewed with you before filing, and cites a No Surprise guarantee.[s2] Ask for the cost before you start.",
+    "**Free options:** if your income is low, ask about free help such as the Hub's free tax help pages before you pay.",
     "**Not tax or financial advice.**"
    ]
   }
@@ -35,44 +46,53 @@
  "programs": [
   {
    "name": "Owego office",
-   "text": "42 West Main Street.[s2]",
+   "text": "42 West Main Street. In-person and virtual appointments, booked online.[s2]",
    "ids": [
     "TI-0712"
    ]
   }
  ],
  "partners_title": "Related pages",
- "partners": [],
+ "partners": [
+  {
+   "name": "MyFreeTaxes (Tioga County)",
+   "org": "myfreetaxes",
+   "text": "Free filing for many households.",
+   "ids": []
+  }
+ ],
  "locations": [
   {
    "name": "Owego",
    "address": "42 W Main St, Owego, NY 13827",
    "phone": "607-687-4677",
-   "hours": "Hours not read. Call first",
+   "hours": "By appointment Mon–Sat; closed Sun",
    "id": "TI-0712"
   }
  ],
  "help": [
-  "Call the office or book an appointment on H&R Block's site."
+  "Call the office or book an appointment on H&R Block's site.[s2]",
+  "Ask the tax pro for the price before filing.[s2]"
  ],
  "call_ahead": [
-  "We did not read office hours. They change by season. Call or check the H&R Block site before you go.",
-  "H&R Block is a paid tax-preparation service. We did not read prices. Ask for the cost before you start.",
+  "Hours are by appointment and change by season. Call or check H&R Block's site before you go.[s2]",
+  "H&R Block is a paid tax-preparation service, and the office page lists no prices. Ask for the cost before you start.[s2]",
   "If your income is low, ask about free filing options such as VITA (see the Hub's free tax help pages) before you pay."
  ],
  "sources": [
   {
-   "t": "H&R Block — Owego tax offices",
+   "t": "H&R Block: Owego tax offices",
    "url": "https://www.hrblock.com/tax-offices/local/new-york-tax-preparation/owego-tax-professionals/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "H&R Block — 42 W Main St, Owego",
+   "t": "H&R Block: 42 W Main St, Owego",
    "url": "https://www.hrblock.com/tax-office-near-me/new-york/owego/29855/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   }
  ],
- "hold": "Redo to the WikiSarge build standard (Dan, Dec 17): a full built page, help organizations first, no \"we did not read\" text."
+ "programs_title": "Office",
+ "related_ids": []
 }

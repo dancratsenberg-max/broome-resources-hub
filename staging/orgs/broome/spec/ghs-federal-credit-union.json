@@ -4,16 +4,17 @@
   "GHS FCU",
   "GHS"
  ],
- "area": "Banking and money help (business)",
- "checked": "Dec 17, 2026",
+ "area": "Banking and money help",
+ "checked": "Dec 18, 2026",
  "listing_ids": [
   "P-1917"
  ],
- "lead": "**GHS Federal Credit Union** is a member-owned, not-for-profit credit union founded in 1940, with its main branch at 910 Front Street in Binghamton and a second branch in Norwich.[s1][s2] People who live, work, worship, attend school or volunteer in Broome, Chenango or Tioga County can join, as can relatives of members.[s1] GHS also offers **free, confidential financial counseling** with certified counselors.[s3]",
+ "related_ids": [],
+ "lead": "**GHS Federal Credit Union** is a member-owned credit union founded in 1940, with its main branch at 910 Front Street in Binghamton and a second branch in Norwich.[s1][s4] Anyone who lives, works, worships, attends school or volunteers in its service area can join, as can close relatives of members.[s2][s4] GHS also offers **free, confidential financial counseling** with certified counselors.[s3]",
  "infobox": [
   [
    "Type",
-   "Credit union (member-owned, not-for-profit)"
+   "Credit union (member-owned, NCUA-insured)"
   ],
   [
    "Main branch",
@@ -25,103 +26,138 @@
   ],
   [
    "Lobby hours",
-   "Mon–Fri 9 a.m.–5 p.m.; Sat 9 a.m.–noon"
+   "Mon–Fri 9–5; Sat 9–noon"
   ],
   [
    "Drive-up hours",
-   "Mon–Fri 8:30 a.m.–5 p.m.; Sat 9 a.m.–noon"
+   "Mon–Fri 8:30–5; Sat 9–noon"
   ],
   [
-   "Call center hours",
-   "Mon–Fri 8:30 a.m.–5 p.m.; Sat 9 a.m.–noon"
+   "Call center",
+   "Mon–Fri 8:30–5; Sat 9–noon"
   ],
   [
-   "Joining",
-   "$1 minimum deposit and a $1 membership fee"
+   "ATMs",
+   "24-hour vestibule ATM and drive-up ATM"
   ],
   [
    "Free financial counseling",
    "Yes. Book at a branch or by phone"
+  ],
+  [
+   "Website",
+   "https://www.ghsfcu.com/"
   ]
  ],
  "sections": [
   {
-   "id": "glance",
-   "h": "At a glance",
-   "items": [
-    "**Who can join:** anyone who lives, works, worships, attends school or volunteers in Broome, Chenango or Tioga County, or is related to a member who qualifies.[s1] GHS's home page says it now serves 14 counties in New York and Pennsylvania, so ask if you live outside those three.[s4]",
-    "**To join, bring:** a government-issued ID showing your current address, your physical and mailing address, your Social Security number and your date of birth.[s1]",
-    "**At the main branch:** 24-hour ATM, drive-up ATM and teller, coin machine, notary, night drop, on-site loan applications and financial counseling.[s1]",
-    "**Free counseling:** certified counselors work one-on-one on budgeting, credit, debt and major life changes. GHS also brings workshops to schools, nonprofits and community groups.[s3]",
-    "**Not financial advice.** Ask about rates, fees and terms before you borrow or open an account."
-   ]
-  }
- ],
- "programs": [
-  {
-   "name": "Main branch and member services",
-   "text": "Open accounts, apply for loans, and bank in person or at the drive-up. Notary and a coin machine are available at the branch.[s1]",
-   "ids": [
-    "P-1917"
+   "id": "who",
+   "h": "Who can join",
+   "paras": [
+    "GHS accepts people who live, work, worship or attend school in Broome, Chemung, Chenango, Cortland, Delaware, Greene, Schoharie, Sullivan, Steuben, Tioga or Tompkins County in New York, or Bradford, Susquehanna or Tioga County in Pennsylvania. People directly related to a member who qualifies can also join.[s2] The main branch page also lists volunteering in Broome, Chenango and Tioga counties.[s1]"
    ]
   },
   {
+   "id": "bring",
+   "h": "What to bring to join",
+   "items": [
+    "A government-issued photo ID (driver's license, state ID or passport) showing your current address.[s2]",
+    "Your full physical and mailing address.[s2]",
+    "Your Social Security number and date of birth.[s2]",
+    "You can apply online, at a branch, or by calling 800-732-4447.[s2]"
+   ]
+  },
+  {
+   "id": "services",
+   "h": "What the main branch offers",
+   "items": [
+    "24-hour ATM and drive-up ATM and teller.[s1]",
+    "Coin machine, notary and night drop.[s1]",
+    "Loan applications and approval on site.[s1]",
+    "Meetings with a financial counselor.[s1]",
+    "Personal checking, savings, money market and youth savings accounts, credit cards, auto, home equity, mortgage, personal and payday alternative loans.[s2]"
+   ]
+  },
+  {
+   "id": "counsel",
+   "h": "Free financial counseling",
+   "paras": [
+    "Certified credit union financial counselors work one-on-one with members and the wider community on budgeting, credit, debt and major life changes. The service is free and confidential. Stop into a branch or call to schedule.[s3] GHS also partners with schools, nonprofits and community groups to bring financial education to them.[s3]"
+   ]
+  }
+ ],
+ "programs_title": "Programs and services",
+ "programs": [
+  {
+   "name": "Main branch and member services",
+   "text": "Open accounts, apply for loans, and bank in person or at the drive-up. Notary and a coin machine are available.[s1]",
+   "ids": [
+    "P-1917"
+   ],
+   "phone": "800-732-4447"
+  },
+  {
    "name": "Free financial counseling and workshops",
-   "text": "Free, confidential one-on-one sessions with a certified credit union financial counselor, for members and the wider community. Stop into a branch or call to schedule.[s3]",
+   "text": "Free, confidential one-on-one sessions with a certified credit union financial counselor, open to members and the community.[s3]",
+   "ids": []
+  },
+  {
+   "name": "Payday alternative loans",
+   "text": "GHS lists payday alternative loans among its loan products. Ask GHS about amounts, rates and who qualifies.[s2]",
    "ids": []
   }
  ],
- "partners_title": "Related pages",
+ "partners_title": "",
  "partners": [],
  "locations": [
   {
    "name": "GHS Main Branch",
-   "address": "910 Front St, Binghamton, NY 13905",
+   "address": "910 Front Street, Binghamton, NY 13905",
    "phone": "800-732-4447",
-   "hours": "Lobby Mon–Fri 9–5, Sat 9–noon. Drive-up Mon–Fri 8:30–5, Sat 9–noon",
+   "hours": "Lobby Mon–Fri 9–5, Sat 9–noon. Drive-up Mon–Fri 8:30–5, Sat 9–noon. ATMs open 24 hours",
    "id": "P-1917"
   }
  ],
  "help": [
-  "Call 800-732-4447 or stop into the Front Street branch to ask about joining or to book free financial counseling.[s1][s3]"
+  "Call 800-732-4447 or stop into the Front Street branch to ask about joining or to book free financial counseling.[s1][s3]",
+  "For a lost or stolen GHS Visa credit or debit card, or a card dispute, call 1-866-820-9776. To activate a card or set a PIN, call 1-866-985-2273.[s5]"
  ],
  "call_ahead": [
-  "Hours and fees come from GHS's own branch page. Call to confirm before you go, especially around holidays.[s1]",
-  "GHS's pages describe its service area two ways: Broome, Chenango and Tioga counties on the branch page, and 14 counties on its home page.[s1][s4] Ask whether you qualify.",
-  "Only the $1 deposit and $1 membership fee are published here. Ask for the full fee schedule before opening an account.",
+  "Hours can change around holidays. GHS posts a holiday schedule on its main branch page. Call before you go.[s1]",
+  "GHS's pages list the service area two ways: Broome, Chenango and Tioga counties on the branch page, and 14 counties on the Join and About pages.[s1][s2][s4] Ask whether you qualify.",
+  "The pages do not list a minimum opening deposit, membership fee or fee schedule. Ask before you open an account.",
   "The Hub also lists a GHS Federal Credit Union at 105 Court St, Binghamton. GHS's website names only its Front Street and Norwich branches, so that listing is not part of this page."
  ],
  "sources": [
   {
-   "t": "GHS FCU — Front Street Location (main branch)",
+   "t": "GHS FCU: Front Street main branch",
    "url": "https://www.ghsfcu.com/front-street-location",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "GHS FCU — About Us",
-   "url": "https://www.ghsfcu.com/about-us",
+   "t": "GHS FCU: Who can join",
+   "url": "https://www.ghsfcu.com/who-can-join",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "GHS FCU — Financial Wellness: counseling and workshops",
+   "t": "GHS FCU: Financial wellness (free counseling)",
    "url": "https://www.ghsfcu.com/financialwellness",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "GHS FCU — Home page",
-   "url": "https://www.ghsfcu.com/",
+   "t": "GHS FCU: About us",
+   "url": "https://www.ghsfcu.com/about-us",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   },
   {
-   "t": "GHS FCU — Contact Us",
+   "t": "GHS FCU: Contact us",
    "url": "https://www.ghsfcu.com/contact-us",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 18, 2026"
   }
- ],
- "hold": "Redo to the WikiSarge build standard (Dan, Dec 17): a full built page, help organizations first, no \"we did not read\" text."
+ ]
 }

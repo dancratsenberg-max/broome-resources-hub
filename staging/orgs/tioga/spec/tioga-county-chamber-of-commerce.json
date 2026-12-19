@@ -4,13 +4,14 @@
  "area": "Business and community",
  "checked": "Dec 17, 2026",
  "listing_ids": [
-  "TI-2705"
+  "TI-2705",
+  "TI-0955"
  ],
- "lead": "**The Tioga County Chamber of Commerce** is the county's business membership organization, based in Owego.[s3] Its website carries a business directory, a member directory, an events list, a community calendar, local job postings and helpful links.[s1] It also runs the Leadership Tioga professional development program.[s3]",
+ "lead": "**The Tioga County Chamber of Commerce** is the county's business membership organization, based in Owego. Its stated mission is to support and promote the commercial and civic well-being of Tioga County.[s3] Residents, newcomers and visitors can use its website for local business and member directories, events, a community calendar, job listings and helpful links.[s1]",
  "infobox": [
   [
    "Type",
-   "Business membership organization"
+   "Business membership organization (not-for-profit)"
   ],
   [
    "Office",
@@ -29,23 +30,61 @@
    "business@tiogachamber.com"
   ],
   [
-   "Office hours",
-   "Not published"
+   "Hours (Chamber's member directory page)",
+   "Mon to Fri, 9 AM to 4 PM"
+  ],
+  [
+   "Cost to use the website",
+   "Free"
   ],
   [
    "Website",
-   "https://tiogachamber.com/"
+   "https://www.tiogachamber.com/"
   ]
  ],
  "sections": [
   {
-   "id": "glance",
-   "h": "At a glance",
+   "id": "what",
+   "h": "What it is and does",
+   "paras": [
+    "The Chamber is a not-for-profit made up of individuals, professionals and businesses, large and small.[s3] It runs a member network, promotes local businesses, keeps a community calendar, and runs the Leadership Tioga program.[s1][s4] A related Foundation was established in 1987 and has the same Owego address.[s6]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who it helps",
    "items": [
-    "**Who it serves:** the county's business community.[s3] Residents can use the public directories, calendar and job postings on its site.[s1]",
-    "**On its website:** a business directory, a member directory, events, a community calendar, jobs, helpful links and a map.[s1]",
-    "**Also listed:** news features, webinars, membership levels and an application form, Leadership Tioga, a junior chamber and a foundation page.[s1]",
-    "**Contact:** the site's contact page gives one address, one phone number and one email.[s2]"
+    "**Local businesses and nonprofits:** join to be listed and take part in Chamber activity.[s1][s5]",
+    "**Residents:** look up local businesses, events, job postings and helpful links on the website.[s1]",
+    "**Newcomers and visitors:** the site describes itself as a resource for them, with a county map and a link to the Experience Tioga tourism site.[s1]",
+    "**People who want to lead locally:** Leadership Tioga is open to people who live or work in Tioga County.[s4]",
+    "**Young adults:** the Junior Chamber aims to involve young adults in local business and community service.[s6]"
+   ]
+  },
+  {
+   "id": "use",
+   "h": "How to use it",
+   "items": [
+    "**Look something up:** use the business directory, member directory, events list and community calendar on the website.[s1]",
+    "**Find a job:** the site lists local job postings.[s1]",
+    "**Contact the Chamber:** call (607) 687-7335, email business@tiogachamber.com, or use the contact form on the website. The form asks for your name, address, phone, email and how you prefer to be reached.[s2]",
+    "**Join:** use the membership application on the website.[s5]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring or expect",
+   "items": [
+    "For the directories, calendar and jobs, nothing; the website is open to everyone.[s1]",
+    "To join, expect to choose a membership level on the application form.[s5]",
+    "Before a visit, expect to call or email first; see the call-ahead notes below."
+   ]
+  },
+  {
+   "id": "cost",
+   "h": "Membership levels",
+   "paras": [
+    "The application form lists these yearly packages: Economic Driver $2,500; Community Builder $1,000; Community Investor $600; Community Partner $300; Business Connector $150; and Nonprofit $210 (for not-for-profit members, instead of Business Connector).[s5] Fees can change, so confirm on the application or with the Chamber."
    ]
   }
  ],
@@ -57,69 +96,137 @@
   },
   {
    "name": "Events and community calendar",
-   "text": "The site lists events and keeps a community calendar.[s1]",
+   "text": "The site lists events and keeps a community calendar; the Chamber also offers webinars on business topics.[s1]",
    "ids": []
   },
   {
    "name": "Jobs and helpful links",
-   "text": "The community section of the site has job postings, helpful links and a map.[s1]",
+   "text": "Local job postings, helpful links, a county map and links to Tioga County Economic Development & Planning and Experience Tioga.[s1]",
    "ids": []
   },
   {
    "name": "Leadership Tioga",
-   "text": "A professional development program run by the Chamber.[s3]",
+   "text": "A Chamber-sponsored program for people who live or work in Tioga County and want to build leadership skills and learn about community services, resources and issues. The Chamber says it is in its twenty-first year and more than 300 people have completed it.[s4]",
    "ids": []
   },
   {
+   "name": "Junior Chamber",
+   "text": "A group for young adults focused on leadership, community service and local business.[s6]",
+   "ids": [
+    "TI-2238"
+   ]
+  },
+  {
    "name": "Membership",
-   "text": "The site lists membership levels, an application form and a member login.[s1]",
+   "text": "Membership levels, an application form and a member login are on the website.[s1][s5]",
    "ids": []
   }
  ],
- "partners_title": "Related pages",
- "partners": [],
+ "partners_title": "Other chambers in Tioga County",
+ "partners": [
+  {
+   "name": "Greater Valley Chamber of Commerce (Waverly)",
+   "org": "",
+   "text": "A separate chamber serving the Waverly area.",
+   "ids": [
+    "TI-0117"
+   ]
+  },
+  {
+   "name": "Northern Tioga Chamber of Commerce (Newark Valley)",
+   "org": "",
+   "text": "A separate chamber serving the Newark Valley area.",
+   "ids": [
+    "TI-1487"
+   ]
+  },
+  {
+   "name": "Candor Chamber of Commerce",
+   "org": "",
+   "text": "A separate chamber serving Candor.",
+   "ids": [
+    "TI-2183"
+   ]
+  },
+  {
+   "name": "Spencer Chamber of Commerce",
+   "org": "",
+   "text": "A separate chamber serving Spencer.",
+   "ids": [
+    "TI-2262"
+   ]
+  }
+ ],
  "locations": [
   {
    "name": "Tioga County Chamber of Commerce",
    "address": "1 Sheldon Guile Blvd, Owego, NY 13827",
    "phone": "(607) 687-7335 (Chamber's own site); (607) 687-2020 (county government listing)",
-   "id": "TI-2705"
+   "hours": "Mon to Fri, 9 AM to 4 PM (Chamber's member directory page)",
+   "id": "TI-0955"
   }
  ],
  "help": [
-  "Use the Chamber's website to look up local businesses, events and job postings.[s1]",
-  "Email business@tiogachamber.com or call the Chamber.[s2]"
+  "Use the Chamber's website to look up local businesses, events, job postings and helpful links.[s1]",
+  "Email business@tiogachamber.com, call (607) 687-7335, or use the contact form.[s2]",
+  "For a business in the Waverly, Newark Valley, Candor or Spencer area, the local chamber listed below may be closer."
  ],
  "call_ahead": [
-  "The Chamber does not publish office hours, so call or email before you visit.",
-  "Two phone numbers are published: (607) 687-7335 on the Chamber's own site and (607) 687-2020 on the county's community agencies page. If one does not connect, try the other.",
-  "Older listings show 188 Front St. The Chamber's own site, the county and the US Chamber directory all give 1 Sheldon Guile Blvd."
+  "The Chamber's member directory page lists Mon to Fri 9 AM to 4 PM, but its home and contact pages list no hours. Call before you visit.[s2][s3]",
+  "That directory page says the office is inside the Owego-Apalachin high school building, so check in at the school if you go.[s3]",
+  "Two phone numbers are published: (607) 687-7335 on the Chamber's own site and (607) 687-2020 on the county's community agencies page. If one does not connect, try the other.[s7]",
+  "Older listings show 188 Front St. The Chamber's own site, the county and the US Chamber directory give 1 Sheldon Guile Blvd.[s8]",
+  "The Chamber's board page says an update is in progress, and membership fees can change."
  ],
  "sources": [
   {
-   "t": "Tioga County Chamber of Commerce",
-   "url": "https://tiogachamber.com/",
+   "t": "Tioga County Chamber of Commerce: Home",
+   "url": "https://www.tiogachamber.com/",
    "kind": "org",
    "checked": "Dec 17, 2026"
   },
   {
-   "t": "Tioga County Chamber of Commerce — Contact",
+   "t": "Tioga County Chamber of Commerce: Contact",
    "url": "https://www.tiogachamber.com/contact/",
    "kind": "org",
    "checked": "Dec 17, 2026"
   },
   {
-   "t": "Tioga County — Community Agencies",
+   "t": "Tioga County Chamber of Commerce: Member directory listing (hours)",
+   "url": "https://www.tiogachamber.com/list/member/tioga-county-chamber-of-commerce-owego-2436",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County Chamber of Commerce: Leadership Tioga",
+   "url": "https://www.tiogachamber.com/leadership-tioga",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County Chamber of Commerce: Membership application",
+   "url": "https://www.tiogachamber.com/member/newmemberapp",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County Chamber of Commerce: Foundation and Junior Chamber",
+   "url": "https://www.tiogachamber.com/page",
+   "kind": "org",
+   "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Tioga County: Community Agencies",
    "url": "https://tiogacountyny.gov/community-agencies-page",
    "kind": "public",
    "checked": "Dec 17, 2026"
   },
   {
-   "t": "U.S. Chamber of Commerce — Owego chambers directory",
+   "t": "U.S. Chamber of Commerce: Owego chambers directory",
    "url": "https://www.uschamber.com/co/chambers/new-york/owego",
    "kind": "public",
    "checked": "Dec 17, 2026"
   }
  ],
- "hold": "Redo to the WikiSarge build standard (Dan, Dec 17): a full built page, help organizations first, no \"we did not read\" text."
+ "programs_title": "Programs and services"
 }

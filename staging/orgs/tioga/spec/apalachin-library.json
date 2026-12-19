@@ -32,7 +32,15 @@
   ],
   [
    "Hours",
-   "Mon, Tue, Thu 10am–7pm; Fri, Sat 10am–2pm; closed Wed and Sun"
+   "Mon, Tue, Thu 10 a.m. to 7 p.m.; Fri, Sat 10 a.m. to 2 p.m.; closed Wed and Sun"
+  ],
+  [
+   "Cost",
+   "Library cards are free"
+  ],
+  [
+   "Access",
+   "Library says access is ADA-compliant; parking lot on site"
   ],
   [
    "Website",
@@ -40,6 +48,13 @@
   ]
  ],
  "sections": [
+  {
+   "id": "who",
+   "h": "Who it helps",
+   "paras": [
+    "Anyone in Apalachin and the surrounding area, from toddlers at Storytime to seniors at the monthly Senior First Friday lunch and talks.[s2][s4] The library's mission is to meet the reading, information, education and cultural needs of residents."
+   ]
+  },
   {
    "id": "glance",
    "h": "At a glance",
@@ -49,6 +64,37 @@
     "**On site:** computers, printers, a copier and a fax machine; free notary service; meeting spaces; 24-hour WiFi.[s2]",
     "**For families:** games and toys, including a rotating collection of American Girl dolls and accessories.[s2] Storytime is on Tuesdays and Thursdays in the December 2026 program list.[s4]",
     "**Also:** Empire Passes for checkout, and in-library office hours with Tioga PACT, AspireHope NY and Tioga Opportunities.[s2]"
+   ]
+  },
+  {
+   "id": "use",
+   "h": "How to use it",
+   "items": [
+    "**Walk in** during open hours. Ask at the desk for a free library card.[s1][s2]",
+    "**Call 607-625-3333** with questions, to sign up for one-on-one tech help, or to check closures.[s1][s4]",
+    "**Weather:** the library closes when the Owego-Apalachin Central School District has a snow day or closes early for bad weather. Call for updates.[s1]",
+    "**Holiday closures** are on a separate Holiday Closures page on the library's website; they are not on the hours page.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "paras": [
+    "The library's website does not say what a library card requires. Bring a photo ID or something with your address on it and ask the desk. For tech help, bring your device and the question you want help with."
+   ]
+  },
+  {
+   "id": "cost",
+   "h": "Cost",
+   "paras": [
+    "Library cards are free.[s2] The website does not give prices for printing, copying or faxing, or loan periods. Ask at the desk. Free notary service and 24-hour WiFi are listed.[s2]"
+   ]
+  },
+  {
+   "id": "access",
+   "h": "Access",
+   "paras": [
+    "The library says access is ADA-compliant and that it has a parking lot.[s1] The Hub's digital equity listing for the library also reports assistive technology on site; ask what is available."
    ]
   },
   {
@@ -99,11 +145,17 @@
    ]
   },
   {
-   "name": "Weekly adult and all-ages programs",
-   "text": "The December 2026 program list shows weekly yoga and weekly card games, both with no experience or registration needed, plus a Chess Club. Days and times change by month, so check the current program list or call.[s4]",
+   "name": "Programs for seniors and adults",
+   "text": "The December 2026 program list shows a Senior First Friday with live music and lunch on Friday, December 4, 11 a.m. to 1 p.m. (registration required), an Alzheimer's Association talk on the 10 warning signs of Alzheimer's on Saturday, December 12, 11 a.m. to noon, and an Adult Holiday Book Art Class on Friday, December 17 at 1 p.m.[s4] The Hub also lists monthly Evening and Afternoon Book Clubs on Thursdays; they are not on the December list, so call to confirm.",
    "ids": [
-    "TI-4317",
     "TI-4316"
+   ]
+  },
+  {
+   "name": "Weekly adult and all-ages programs",
+   "text": "The December 2026 program list shows weekly yoga and weekly card games, both with no experience or registration needed, plus a Chess Club. Days and times change by month, so check the current program list or call.[s4] The December list also shows a Pokémon Club for all ages; the date shown looks like a typo, so call to confirm.[s4]",
+   "ids": [
+    "TI-4317"
    ]
   },
   {
@@ -126,6 +178,13 @@
    "text": "A volunteer group that supports the library.[s3]",
    "ids": [
     "TI-2695"
+   ]
+  },
+  {
+   "name": "Cooling center in hot weather",
+   "text": "Tioga County Public Health lists the library as a place to cool off during extreme heat. The library's own website does not mention this, so call ahead.",
+   "ids": [
+    "TI-4377"
    ]
   }
  ],
@@ -196,6 +255,5 @@
    "kind": "org",
    "checked": "Dec 17, 2026"
   }
- ],
- "hold": "Redo to the WikiSarge build standard (Dan, Dec 17): a full built page, help organizations first, no \"we did not read\" text."
+ ]
 }
