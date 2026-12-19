@@ -103,10 +103,21 @@ document.head.appendChild(css);out.parentNode.insertBefore(box,out);
 function kwCount(){var st=out.querySelector('[role="status"]');if(!st)return -1;var m=st.textContent.match(/of (\d+) matches/);if(/No listings match/.test(st.textContent))return 0;if(/partial/i.test(st.textContent))return 1;return m?+m[1]:-1}
 function isCrisis(v){try{var U=window.BRHUrgent;if(!U)return false;var k=(U.kind?U.kind(v):'')||(U.classify?U.classify(v):'');return k==='emergency'||k==='crisis'||k==='safety'}catch(e){return false}}
 
+
+/* Typo help (Dec 19, Desk Sarge for Dan): "Did you mean" built from this county's own listing words. Never rewrites what was typed;
+   it only adds the corrected words to the meaning search and offers a one-tap fix. No outside calls. */
+function dl(a,b){if(Math.abs(a.length-b.length)>2)return 9;var d=[],i,j;for(i=0;i<=a.length;i++){d[i]=[i];for(j=1;j<=b.length;j++)d[i][j]=i?0:j}for(i=1;i<=a.length;i++)for(j=1;j<=b.length;j++){var c=a[i-1]===b[j-1]?0:1;d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+c);if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[a.length][b.length]}
+var VOC=null;function vocab(){if(VOC||!rows)return VOC;VOC=new Map();rows.forEach(function(x){(x.t+' '+x.s).split(' ').forEach(function(w){if(w.length>3&&!/\d/.test(w))VOC.set(w,(VOC.get(w)||0)+1)})});STOP.forEach(function(w){if(w.length>3)VOC.set(w,99)});return VOC}
+function fixWords(text){var V=vocab(),raw=norm(text).split(' '),fixed=[],changed=false;if(!V)return {changed:false};
+ raw.forEach(function(w){if(w.length<4||STOP.has(w)||/\d/.test(w)||V.has(w)||V.has(stem(w))){fixed.push(w);return}
+  var best=null,bd=9,bc=0,lim=w.length<6?1:2;V.forEach(function(c,v){if(Math.abs(v.length-w.length)>lim||v[0]!==w[0]&&v[1]!==w[1])return;var d=dl(w,v);if(d<bd||(d===bd&&c>bc)){bd=d;best=v;bc=c}});
+  if(best&&bd<=lim&&bc>=2){fixed.push(best);changed=true}else fixed.push(w)});
+ return {changed:changed,text:fixed.join(' ')}}
+var FX={changed:false};
 var seq=0,timer=null;
 function run(){var text=q.value.trim(),my=++seq;box.innerHTML='';out.classList.remove('sp-covered');if(!text||isCrisis(text)||words(text).length===0)return;
  Promise.all([load(),loadSits()]).then(function(){if(my!==seq)return;
-  var kw=kwCount(),e=expand(text),hits=score(e);
+  var kw=kwCount();FX=fixWords(text);var e=expand(FX.changed?text+' '+FX.text:text);if(FX.changed)e.ws=e.ws.concat(words(FX.text).map(stem));var hits=score(e);
   var weak=kw===0||kw===1||(kw>0&&kw<3);
   if(!weak&&!e.terms.length){draw(my,text,e,[],[],null);return}
   if(hits.length>=4||!weak){draw(my,text,e,hits,[],null);return}
@@ -129,11 +140,11 @@ function draw(my,text,e,hits,ai,kw){if(my!==seq)return;var html='';var kwc=kw==n
  }
  if(sm.length){html+='<div class="sp-sits"><p class="sp-head">Situations that may fit</p>'+sm.map(function(a){return '<a class="brhg-pill" href="/situations/index.html?q='+encodeURIComponent(a[1].t)+'">'+esc(a[1].t)+'</a>'}).join('')+'</div>'}
  if(weak&&!hits.length&&!sm.length)html+='<p class="sp-head">Try saying it another way</p><p class="sp-say"><a href="/ask/index.html?q='+encodeURIComponent(text)+'">Ask in your own words</a> · <a href="/situations/index.html?q='+encodeURIComponent(text)+'">Find My Situation</a></p>'+nodead(text);
- if(html.indexOf('brh-r26-fd-sp')<0)html+=docBox(text);box.innerHTML=html;out.classList.toggle('sp-covered',kwc===0&&!!html);syncSaves()}
+ if(html.indexOf('brh-r26-fd-sp')<0)html+=docBox(text);if(FX.changed&&norm(text)!==FX.text)html='<p class="sp-say sp-dym">Did you mean: <button type="button" class="sp-pill" data-sp-fix="'+esc(FX.text)+'">'+esc(FX.text)+'</button>?</p>'+html;box.innerHTML=html;out.classList.toggle('sp-covered',kwc===0&&!!html);syncSaves()}
 
 function savedIds(){try{return new Set(window.BRHMyList.getSavedIds().map(function(x){return typeof x==='string'?x:x&&x.id}))}catch(e){return null}}
 function syncSaves(){var s=savedIds();box.querySelectorAll('[data-sp-save]').forEach(function(b){if(!s){b.disabled=true;b.textContent='Saved list unavailable';return}var y=s.has(b.dataset.spSave);b.disabled=y;b.textContent=y?'Saved to My List':'Save to My List'})}
-box.addEventListener('click',function(ev){var b=ev.target.closest('[data-sp-save]');if(!b)return;try{window.BRHMyList.add(b.dataset.spSave)}catch(e){}syncSaves()});
+box.addEventListener('click',function(ev){var fx=ev.target.closest('[data-sp-fix]');if(fx){q.value=fx.dataset.spFix;q.dispatchEvent(new Event('input',{bubbles:true}));try{q.form&&q.form.requestSubmit?q.form.requestSubmit():0}catch(_){}return}var b=ev.target.closest('[data-sp-save]');if(!b)return;try{window.BRHMyList.add(b.dataset.spSave)}catch(e){}syncSaves()});
 window.addEventListener('brh-mylist-updated',syncSaves);
 
 function later(){clearTimeout(timer);timer=setTimeout(run,450)}
