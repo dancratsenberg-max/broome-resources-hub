@@ -67,6 +67,10 @@ const R=[[/\b(?:scar(?:ing|es|ed) me|afraid of (?:my|him|her)|(?:hits|beats|thre
 [/\b(?:refugio|albergue|donde dormir|sin hogar|sin casa|en la calle|donde quedarme)\b/,'shelter'],
 [/\b(?:comida|hambre|despensa|alimentos?|comer|cena|almuerzo|desayuno)\b/,'FOOD'],
 [/\b(?:renta|alquiler|desalojo|casero)\b/,'rent help'],
+[/\b(?:vivienda|apartamento|casa para rentar|donde vivir)\b/,'housing'],
+[/\b(?:dentista|dental|muelas?)\b/,'dentist'],
+[/\b(?:farmacia|medicinas?|receta)\b/,'pharmacy'],
+[/\b(?:transporte|autobus|un ride)\b/,'transportation'],
 [/\b(?:calefaccion|corte de luz|la luz|electricidad|gas natural|heap)\b/,'heating assistance'],
 [/\b(?:inmigracion|inmigrante|asilo|visa|ciudadania)\b/,'immigration'],
 [/\b(?:abogad[oa]|ayuda legal|corte)\b/,'legal aid'],
@@ -74,7 +78,7 @@ const R=[[/\b(?:scar(?:ing|es|ed) me|afraid of (?:my|him|her)|(?:hits|beats|thre
 [/\b(?:medico|doctor[a]?|clinica|enferm[oa]|salud)\b/,'primary care'],
 [/\b(?:panales)\b/,'diapers'],[/\b(?:formula para bebe|leche para bebe|formula)\b/,'baby formula'],
 [/\b(?:ropa|abrigo|chaqueta)\b/,'free clothes']];
-const isES=/[\u00f1\u00bf\u00a1]|[\u00e1\u00e9\u00ed\u00f3\u00fa]/.test(String(q||'').toLowerCase())||/\b(?:necesito|quiero|busco|tengo|ayuda|para|mis?|esta|hoy|donde|una?|los|las|del|que|hay|por favor|comida|hambre|despensa|alimentos?|refugio|albergue|renta|alquiler|desalojo|calefaccion|trabajo|empleo|abogad[oa]|inmigracion|medico|clinica|panales|ropa|asust\w*|maltrat\w*|violencia)\b/.test(t);
+const isES=/[\u00f1\u00bf\u00a1]|[\u00e1\u00e9\u00ed\u00f3\u00fa]/.test(String(q||'').toLowerCase())||/\b(?:necesito|quiero|busco|tengo|ayuda|para|mis?|esta|hoy|donde|una?|los|las|del|que|hay|por favor|comida|hambre|despensa|alimentos?|refugio|albergue|renta|alquiler|desalojo|calefaccion|trabajo|empleo|abogad[oa]|inmigracion|medico|clinica|vivienda|apartamento|dentista|farmacia|transporte|panales|ropa|asust\w*|maltrat\w*|violencia)\b/.test(t);
 for(const [rx,to] of R){if(R.indexOf(R.find(x=>x[0]===rx))>0&&!isES)continue;if(rx.test(t)){if(to==='FOOD')return /\b(?:esta noche|hoy|ahora|cena)\b/.test(t)?'free meals':'food pantry';return to}}return q}
 /*r69*/const D69={"pins": {"burial": "TI-1832", "cert": null, "ssa": "TI-4528"}, "grief": "grief support"};function brhDeath69(q){const t=String(q||'').toLowerCase().replace(/[’']/g,"'");const P=D69.pins;
 if(/\b(?:dog|cat|pet|puppy|kitten|horse|bird|fish|hamster|rabbit)\b/.test(t))return null;
