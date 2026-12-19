@@ -30,6 +30,16 @@ for c, orgs in by.items():
     out = [f'# Org page starter packs — {c.title()} (built {__import__("datetime").date.today()})',
            '', 'What the Hub already has for each organization. Start the page from this, check every fact on the org\'s own site, and add any program you find that has no listing.', '']
     for n, v in orgs:
+        # Dec 18 fix: the Dec 17 target list matched names as substrings (RISE took every "Enterprises", WIC took
+        # "Bostwick"). Keep a listing only if the org name is a whole word in its name, or it sits on a website
+        # that a whole-word match uses.
+        wre = re.compile(r'(?<![A-Za-z])' + re.escape(n) + r'(?![A-Za-z])', re.I)
+        rs = [M[i] for i in v['ids'] if i in M and not M[i].get('pulled')]
+        own = {dom(r.get('website')) for r in rs if wre.search(r.get('name') or '')} - {''}
+        own -= {'search.211newyork.org', 'health.data.ny.gov', 'broomecountyny.gov', 'tiogacountyny.gov', 'jeffersoncountyny.gov',
+                'tiogacountyny.com', 'facebook.com', 'nycourts.gov', 'va.gov', 'oasas.ny.gov', 'hcr.ny.gov'} if len(own) > 1 else set()
+        keep = [r['id'] for r in rs if wre.search(r.get('name') or '') or dom(r.get('website')) in own]
+        v = dict(v, ids=keep, n=len(keep), domains=sorted({dom(M[i].get('website')) for i in keep} - {''}))
         out += [f'## {n}', f'Listings: {v["n"]} · websites: {", ".join(v["domains"]) or "none"}', '']
         for d in v['domains']:
             p = FARM.get(d)

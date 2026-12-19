@@ -1,17 +1,17 @@
-# Org page starter packs — Broome (built 2026-12-17)
+# Org page starter packs — Broome (built 2026-12-18)
 
 What the Hub already has for each organization. Start the page from this, check every fact on the org's own site, and add any program you find that has no listing.
 
 ## Crime Victims Assistance Center
-Listings: 4 · websites: cvac.us, broomecountyny.gov
-
-**Farm text (https://cvac.us, read 2026-12-17):** ph:["(607) 334-5437","(607) 722-4256","(607) 723-3200","(607) 725-8196","(607) 778- hrs:["Friday 08:00-16:00","Monday, Tuesday, Wednesday, Thursday 08:00-17:00"]
-
-> skip to content donate now
+Listings: 4 · websites: broomecountyny.gov, cvac.us
 
 **Farm text (https://broomecountyny.gov, read 2026-12-17):** ph:["(607) 778-1196","(607) 778-8000","(866) 723-3697"] hrs:[]
 
 > whether you're a resident, or just visiting, our site has all the information you need! as county executive, my administration is dedicated to providing services and programs that protect all residents young and old and improve the quality of life for all who live here. together, we can continue to make broome county a great place to live, work and raise a family.
+
+**Farm text (https://cvac.us, read 2026-12-17):** ph:["(607) 334-5437","(607) 722-4256","(607) 723-3200","(607) 725-8196","(607) 778- hrs:["Friday 08:00-16:00","Monday, Tuesday, Wednesday, Thursday 08:00-17:00"]
+
+> skip to content donate now
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Listings: 4 · websites: cvac.us, broomecountyny.gov
 | P-23056 | Safe Harbour Program - Broome County (Crime Victims Assistance Center) | 377 Robinson St, Binghamton, NY | (607) 773-8370 |  | runaway prevention / youth exploitation prevention: Safe Harbour program run by the Crime  |
 
 ## RISE
-Listings: 119 · websites: aabinghamton.org, ameripriseadvisors.com, rise-ny.org
+Listings: 2 · websites: ny.gov, rise-ny.org
 
 **Farm text (https://rise-ny.org, read 2026-12-17):** ph:["(607) 748-5174","(607) 748-7453","(607) 754-4340","(877) 754-4340"] hrs:[]
 
@@ -29,45 +29,7 @@ Listings: 119 · websites: aabinghamton.org, ameripriseadvisors.com, rise-ny.org
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
-| P-10144 | T & M Enterprises of Broome County, Inc. | 403 N Naticoke Ave, Endicott, NY |  |  | Local company based in Endicott. |
-| P-10382 | SUNRISE GAS & GROCERY | 2601 RT 26 UNIT 1, MAINE, NY |  |  | Professional & licensed services. |
-| P-10551 | Nirvair Enterprise Inc. | 18 State Route 38B, Endicott, NY |  |  | Local shops & retail in Endicott. |
-| P-10793 | ARS ENTERPRISES | 382 OLD 17, WINDSOR, NY |  |  | Professional & licensed services. |
-| P-10796 | ASHLEY ENTERPRISES | 2 NYS ROUTE 369, BINGHAMTON, NY |  |  | Professional & licensed services. |
-| P-10847 | CNK ENTERPRISES | 135 BURR AVENUE, BINGHAMTON, NY |  |  | Professional & licensed services. |
-| P-10908 | GLK ENTERPRISES INC | 127 WEST SERVICE RD, BINGHAMTON, NY |  |  | Professional & licensed services. |
-| P-10921 | HIGH TOP ENTERPRISES | 488 POLLARD HILL RD, JOHNSON CITY, NY |  |  | Professional & licensed services. |
-| P-10930 | J&M ENTERPRISE | 129 STATE RTE 38B, ENDICOTT, NY |  |  | Professional & licensed services. |
-| P-10968 | LIQUID ENTERPRISES | 642 UPPER COURT ST, BINGHAMTON, NY |  |  | Professional & licensed services. |
-| P-10969 | LJC JR ENTERPRISES | 1206 TRACY CREEK RD, VESTAL CTR, NY | (607) 748-0600 |  | Professional & licensed services. |
-| P-10974 | MARKHAM ENTERPRISES | PB265 1907 NYS RT 12, BINGHAMTON, NY |  |  | Professional & licensed services. |
-| P-10980 | MAT MAN ENTERPRISES | POBOX738 12 HENRY ST, WHITNEY POINT, NY |  |  | Professional & licensed services. |
-| P-11534 | COBBLESTONE ENTERPRISES INC | 120 ELDREDGE ST, BINGHAMTON, NY | 607-723-7222 |  | Trucking & hauling. |
-| P-11611 | COOK ENTERPRISES | 331 MIX RD, CHENANGO FORKS, NY | 607-648-5677 |  | Trucking & hauling. |
-| P-11722 | HARTMAN ENTERPRISES LLC | 318 W CHENANGO RD, CASTLE CREEK, NY | 607-834-0136 |  | Trucking & hauling. |
-| P-11741 | J & J ENTERPRISES OF ENDICOTT LLC | 210 N NANTICOKE AVE, ENDICOTT, NY | 607-785-8656 |  | Trucking & hauling. |
-| P-11750 | J R A ENTERPRISE BUILDING & REMODELING | 51 PIGEON HILL RD, CHENANGO FKS, NY | 607-648-5844 |  | Trucking & hauling. |
-| P-11754 | QUICK BEE ENTERPRISE INC | 16 CLARKE ST, BINGHAMTON, NY | 929-234-0146 |  | Trucking & hauling. |
-| P-11782 | BREARLEY ENTERPRISES INC | 31 MULBERRY ST, BINGHAMTON, NY | 607-761-2599 |  | Trucking & hauling. |
-| P-11834 | B G STRICTLY THE BEST ENTERPRISE INC | 290 HAWKINS RD, NINEVEH, NY | 718-300-7798 |  | Trucking & hauling. |
-| P-12011 | TONYP ENTERPRISES | 69 S WASHINGTON STREET, BINGHAMTON, NY | 800-691-8347 |  | Trucking & hauling. |
-| P-12061 | DARNELL ENTERPRISE LLC | 8 BAXTER STREET, BINGHAMTON, NY | 607-624-2295 |  | Trucking & hauling. |
-| P-12066 | JVA ENTERPRISE INC | 132 HARDIE RD, CONKLIN, NY | 607-762-1090 |  | Trucking & hauling. |
-| P-12072 | BRAD SNELL ENTERPRISES LLC | 614 WILMA ST, ENDICOTT, NY | 607-205-7181 |  | Trucking & hauling. |
-| P-12073 | JTC ENTERPRISES | 4324 WATSON BLVD, JOHNSON CITY, NY | 607-235-3687 |  | Trucking & hauling. |
-| P-12102 | ENGENITO ENTERPRISES LLC | 1329 US HIGHWAY 11 LOT 12, CASTLE CREEK, NY | 607-422-5918 |  | Trucking & hauling. |
-| P-12148 | CAMAROSA ENTERPRISES INC | 908 CASTERLINE RD, ENDICOTT, NY | 607-752-2222 |  | Trucking & hauling. |
-| P-12301 | SEG ENTERPRISES LLC | 55 WASHINGTON AVE, ENDICOTT, NY | 607-785-3337 |  | Trucking & hauling. |
-| P-12322 | WARNER ENTERPRISES | 69 MAIN STREET, DEPOSIT, NY | 607-467-3010 |  | Trucking & hauling. |
-| P-12354 | LAMOREAUX ENTERPRISES LLC | 475 HOADLEY HILL RD, WINDSOR, NY | 607-760-8168 |  | Trucking & hauling. |
-| P-12576 | FIALA ENTERPRISE LLC | 229 KIMBLE RD, VESTAL, NY | 607-651-8008 |  | Trucking & hauling. |
-| P-12745 | Ameriprise Financial Advisors | 111 Grant Ave Ste 202, Endicott, NY | 607-785-9500 |  | Investing in Endicott. |
 | P-12799 | Rise-NY (dba SOS Shelter Inc) | Confidential location; mail: PO Box 393, Endicott, NY 13761 | 607-754-4340 | Advocacy office: Monday through Friday, 8:30 a.m. to 4:30 p.m. | Social or community service in Endicott. |
-| P-1302 | NYSCB Business Enterprise Program (BEP) |  | 866-871-3000 |  | Trains legally blind New Yorkers to run their own food-service business — a newsstand, sna |
-| P-13598 | Ameriprise Financial | 1550 Vestal Pkwy E, Ste B, NY | 607-321-2501 |  | Financial advising. |
-| P-13920 | Ameriprise Financial Advisors | 560 Columbia Dr Ste 202, Johnson City, NY | 607-729-7146 |  | Investing. |
-| P-14126 | Broad Street Enterprises, Llc | 66 N Broad St, Johnson City, NY |  |  | Real estate service. |
-| P-14777 | Ameriprise Financial Advisors | 31 Lewis St Ste 403, Binghamton, NY | 607-238-1822 |  | Investing in Binghamton. |
 | P-1481 | SAFE — Survivors Access Financial Empowerment (flexible survivor funding via Rise-NY) | Confidential shelter location; main office 404 Front Street, Binghamton, NY 13905 | (607) 754-4340 |  | Phone: (607) 754-4340 - Website: ny.gov/survivors-access-financial-empowerment-safe: - SAF |
 
 ## LawNY
@@ -98,21 +60,16 @@ Listings: 2 · websites: broomecountyny.gov, tiogacountyny.gov
 | P-20256 | Assigned Counsel | 56 Main Street #113 | 607-687-8281 |  | Tioga County department/program office. County Contact Directory lists 3 staff contact(s)  |
 
 ## PALS
-Listings: 5 · websites: mothersandbabies.org, ucp.org, btboces.org
+Listings: 4 · websites: btboces.org, mothersandbabies.org
+
+**Farm:** no saved text for btboces.org (needs a fresh fetch).
 
 **Farm text (https://mothersandbabies.org, read 2026-12-18):** ph:[] hrs:[]
 
 > whether you are an expecting mother, a caregiver, or an individual without children, we provide access to health resources, and the tools for you to feel connected, empowered and able to thrive. discover our programs perinatal our programs have resources for moms, dads & caregivers with children up to age 2. youth education evidence-based programs for teens to help them make better choices for themselves. insurance n
 
-**Farm text (https://ucp.org, read 2026-12-11):** ph:["(800) 872-5827"] hrs:[]
-
-> skip to content driving change for people with disabilities since 1949, our network of affiliates and partners has been committed to creating a world where people with disabilities can live life without limits. through advocacy, research, education, and a wide range of resources and programs, we work to promote inclusion, independence, and opportunity for all. about us contact us donate today life without limits ® uc
-
-**Farm:** no saved text for btboces.org (needs a fresh fetch).
-
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
-| P-1262 | United Cerebral Palsy (UCP) — national advocacy | Washington, DC 20006 (street address not listed on source website) | (800) 872-5827 |  | United Cerebral Palsy national listing on NY Connects under Advocacy. |
 | P-14409 | BTboces_PALS | 435 Glenwood Rd, Binghamton, NY | 607-763-3348 |  | School in Binghamton. |
 | P-21348 | PALS Kids Closet - Mothers & Babies Perinatal Network | 457 State St | (607) 772-0517 |  | Children's clothing: The clothing closet at the PAL (Parent and Life Skills) Centers of Mo |
 | P-23449 | School Food Center - PALS BT BOCES (Simply Pawsitive Food Pantry) | 435 Glenwood Road, Binghamton |  |  | Programs: School Food Center; Service types: Online Ordering; Vivery/AccessFood locationId |
@@ -150,9 +107,7 @@ Listings: 2 · websites: hcr.ny.gov
 | P-21808 | Restore The Glory Ministries Inc | 38 HAYES RD, BINGHAMTON |  |  |  |
 
 ## Bar Association
-Listings: 5 · websites: bcbar.org, search.211newyork.org, nysba.org
-
-**Farm:** no saved text for bcbar.org (needs a fresh fetch).
+Listings: 5 · websites: ny.freelegalanswers.org, nysba.org, search.211newyork.org
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -163,19 +118,19 @@ Listings: 5 · websites: bcbar.org, search.211newyork.org, nysba.org
 | P-28788 | Broome County Bar Association — Lawyer Referral Service |  | 607-723-6331 |  | Refers people to a private local lawyer by type of case (for example bankruptcy, consumer, |
 
 ## Community Health Advocates
-Listings: 3 · websites: chenangohealth.org, cssny.org, communityhealthadvocates.org
+Listings: 3 · websites: chenangohealth.org, communityhealthadvocates.org, cssny.org
 
 **Farm text (https://chenangohealth.org, read 2026-12-11):** ph:["(607) 337-4128","(607) 337-4276"] hrs:[]
 
 > 
 
-**Farm text (https://cssny.org, read 2026-12-11):** ph:[] hrs:[]
-
-> more news stories hr pro turned community volunteer more stories in remembrance tom waters we honor the memory of all those who lost their lives to covid-19, including our friend and colleague tom waters. find out about the hopes and challenges of "the unheard third." learn more visit our programs: benefits plus learning center
-
 **Farm text (https://communityhealthadvocates.org, read 2026-12-11):** ph:["(888) 614-5400"] hrs:["Call our helpline at (888) 614-5400 Monday to Friday, 9am to 4pm,"]
 
 > we understand there may be other people improperly using community health advocates’ name (cha). cha can help get help in your language we can help answer your healthcare questions in your language: english , spanish , russian , cantonese , mandarin , haitian creole , bengali , and korean . (888) 614-5400 cha@cssny.org cha can help &ldquo;why did i receive this bill?&rdquo; if you receive a bill, the first thing you
+
+**Farm text (https://cssny.org, read 2026-12-11):** ph:[] hrs:[]
+
+> more news stories hr pro turned community volunteer more stories in remembrance tom waters we honor the memory of all those who lost their lives to covid-19, including our friend and colleague tom waters. find out about the hopes and challenges of "the unheard third." learn more visit our programs: benefits plus learning center
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|

@@ -1,13 +1,9 @@
-# Org page starter packs — Tioga (built 2026-12-17)
+# Org page starter packs — Tioga (built 2026-12-18)
 
 What the Hub already has for each organization. Start the page from this, check every fact on the org's own site, and add any program you find that has no listing.
 
 ## Tioga County Department of Social Services
-Listings: 8 · websites: tiogacountyny.gov, odb.tiogacountyny.gov, tiogacountyny.com
-
-**Farm text (https://ph.tiogacountyny.gov, read 2026-12-11):** ph:["(607) 223-4066","(607) 223-7019","(607) 565-2836","(607) 687-0200","(607) 687- hrs:["Mon-Fri 8:00am – 4:00pm","Mon-Fri 8:30am – 4:00pm"]
-
-> food safety so you want to prepare and serve food in tioga county? click here to go to our food safety page! tioga county public health’s mission is to protect and promote the health and well-being of our community through advocacy, education, enforcement, prevention and partnerships. tioga county public health supports the citizens of the county through environmental health, dental health, disease control, nursing s
+Listings: 8 · websites: odb.tiogacountyny.gov, tiogacountyny.com, tiogacountyny.gov
 
 **Farm text (https://odb.tiogacountyny.gov, read 2026-12-17):** ph:["(607) 687-8200"] hrs:[]
 
@@ -16,6 +12,10 @@ Listings: 8 · websites: tiogacountyny.gov, odb.tiogacountyny.gov, tiogacountyny
 **Farm text (https://tiogacountyny.com, read 2026-12-11):** ph:["(607) 687-8200"] hrs:[]
 
 > 
+
+**Farm text (https://ph.tiogacountyny.gov, read 2026-12-11):** ph:["(607) 223-4066","(607) 223-7019","(607) 565-2836","(607) 687-0200","(607) 687- hrs:["Mon-Fri 8:00am – 4:00pm","Mon-Fri 8:30am – 4:00pm"]
+
+> food safety so you want to prepare and serve food in tioga county? click here to go to our food safety page! tioga county public health’s mission is to protect and promote the health and well-being of our community through advocacy, education, enforcement, prevention and partnerships. tioga county public health supports the citizens of the county through environmental health, dental health, disease control, nursing s
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -29,18 +29,12 @@ Listings: 8 · websites: tiogacountyny.gov, odb.tiogacountyny.gov, tiogacountyny
 | TI-4413 | Tioga County Department of Social Services — HEAP (Home Energy Assistance Program) | 1062 State Route 38, Owego, NY 13827 | (607) 687-8300 | 9:00 AM to 5:00 PM Monday through Friday | Regular and emergency HEAP benefits for heating and utility costs, plus heating equipment  |
 
 ## WIC
-Listings: 11 · websites: tiogaopp.org, openbiblefellowship.net, bostwickauction.com
+Listings: 5 · websites: tiogaopp.org
 
 **Farm:** no saved text for tiogaopp.org (needs a fresh fetch).
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
-| TI-1019 | Open Bible Fellowship at Bostwick Antique Mall | 1121 Owego Rd, Candor, NY 13743-2336 |  |  | Church / faith community in Candor, Tioga County. |
-| TI-1021 | Ayres Country Store at Bostwicks | 1121 Owego Rd, Candor, NY 13743-2336 | +16072407549 |  | Gift shop / local makers in Candor, Tioga County. |
-| TI-1026 | Antique Mall at Bostwicks | 1121 Owego Rd, Candor, NY 13743 | +16076594842 |  | Antiques, thrift and vintage shop in Candor, Tioga County. |
-| TI-2193 | Nicole Kobziewicz Financial Coaching | 733 Glenmary Drive, Owego 13827 | 607-725-0580 |  | Chamber Member |
-| TI-2216 | Bostwick Auctions | 1121 State Route 96, Candor 13743 | (607) 659-4842 |  | Shopping Specialty Retail — Antiques/Restorations; Retail; Retail |
-| TI-2510 | The Rustic Griddle at Bostwick Antique Mall | 1121 Route 96, Candor 13743 | 607-659-5467 |  | Categories: Diners; Dining — Dine in, or take out! Tasty meals, homemade desserts & a fami |
 | TI-3656 | WIC-Women, Infants, Children | 110 Central Ave, OWEGO, NY 13827 | 607-687-3147 | Clinic times are not published; call 607-687-3147. | Program types: Postpartum Mothers, Breastfeeding Support Programs, Nutrition Education, In |
 | TI-4366 | Tioga Opportunities, Inc. — WIC Breastfeeding Peer Counselor Program | 110 Central Ave, Owego, NY 13827 | (607) 687-3147 |  | WIC peer counselors — mothers recruited from the WIC community who have breastfed at least |
 | TI-4401 | Tioga Opportunities WIC Clinic — Spencer (Inspire S-VE) | Inspire S-VE Community and Fitness Center, 57 East Tioga St., Spencer, NY 14883 | 607-687-3147 | Clinic times are not published; call 607-687-3147. | Tioga Opportunities' WIC program holds satellite clinic appointments at the Inspire S-VE C |
@@ -101,15 +95,15 @@ Listings: 3 · websites: nycourts.gov
 | TI-O004 | Tioga County Family Court — petition forms and filing (support, paternity and other family | 20 Court Street, Annex Building, Owego, NY 13827 | 607-689-6077 | Mon-Fri 8:30 AM-4:30 PM (clerk's office) | Form petitions are available from the Family Court Clerk. File in person at the intake win |
 
 ## Probation
-Listings: 8 · websites: tiogacountyny.gov, tiogacountyny.com
-
-**Farm text (https://ph.tiogacountyny.gov, read 2026-12-11):** ph:["(607) 223-4066","(607) 223-7019","(607) 565-2836","(607) 687-0200","(607) 687- hrs:["Mon-Fri 8:00am – 4:00pm","Mon-Fri 8:30am – 4:00pm"]
-
-> food safety so you want to prepare and serve food in tioga county? click here to go to our food safety page! tioga county public health’s mission is to protect and promote the health and well-being of our community through advocacy, education, enforcement, prevention and partnerships. tioga county public health supports the citizens of the county through environmental health, dental health, disease control, nursing s
+Listings: 8 · websites: tiogacountyny.com, tiogacountyny.gov
 
 **Farm text (https://tiogacountyny.com, read 2026-12-11):** ph:["(607) 687-8200"] hrs:[]
 
 > 
+
+**Farm text (https://ph.tiogacountyny.gov, read 2026-12-11):** ph:["(607) 223-4066","(607) 223-7019","(607) 565-2836","(607) 687-0200","(607) 687- hrs:["Mon-Fri 8:00am – 4:00pm","Mon-Fri 8:30am – 4:00pm"]
+
+> food safety so you want to prepare and serve food in tioga county? click here to go to our food safety page! tioga county public health’s mission is to protect and promote the health and well-being of our community through advocacy, education, enforcement, prevention and partnerships. tioga county public health supports the citizens of the county through environmental health, dental health, disease control, nursing s
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -123,15 +117,15 @@ Listings: 8 · websites: tiogacountyny.gov, tiogacountyny.com
 | TI-4496 | Weekend Work Program (WWP) — Tioga County Probation Department | Tioga County Probation Department, 20 Court Street, Suite 1, Owego, NY 13827 | 607-687-8535 |  | ATI program run jointly by Tioga County Probation and the Sheriff's Office since 1991: a w |
 
 ## Tioga Career Center
-Listings: 2 · websites: gstboces.org, broometiogaworks.com
-
-**Farm text (https://gstboces.org, read 2026-12-11):** ph:["(607) 324-7880","(607) 739-3581","(607) 795-2241","(607) 962-3175","(646) 428- hrs:[]
-
-> skip to content skip gallery your browser does not support videos.
+Listings: 2 · websites: broometiogaworks.com, gstboces.org
 
 **Farm text (https://broometiogaworks.com, read 2026-12-11):** ph:["(607) 687-8500","(607) 778-2136"] hrs:["Come visit our Career Center, located at the Oakdale Mall in Johnson City. Walk-ins accepted Monda
 
 > skip to content new to our agency we’re here to help you achieve your career goals come visit our career center, located at the oakdale mall in johnson city. career center staff are dedicated to assisting job seekers and employers in a professional and friendly atmosphere. events calendar each week, we host employers right in the career center at 501 reynolds road in johnson city, at our tioga office, as well as loca
+
+**Farm text (https://gstboces.org, read 2026-12-11):** ph:["(607) 324-7880","(607) 739-3581","(607) 795-2241","(607) 962-3175","(646) 428- hrs:[]
+
+> skip to content skip gallery your browser does not support videos.
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -139,17 +133,17 @@ Listings: 2 · websites: gstboces.org, broometiogaworks.com
 | TI-2011 | Broome Tioga Works - Tioga Career Center | 1062 Rt 38, Owego 13827 | 607-687-8500 | Monday - Friday: 8:00 a.m. - 4:30 p.m. | Employment assistance: official Department of Labor One-Stop Center for Tioga County; free |
 
 ## 211
-Listings: 3 · websites: helpme211.org, uwnys.org, uwbroome.org
+Listings: 3 · websites: helpme211.org, uwbroome.org, uwnys.org
 
 **Farm text (https://helpme211.org, read 2026-12-17):** ph:["(800) 901-2180"] hrs:["Text your zip code to 898211, Mon-Fri 8am-4pm"]
 
 >  text your zip code to 898211, mon-fri 8am-4pm  if this is an emergency call 911 &times; real people. real answers 24/7 search services or programs find help emergencies if you are experiencing a life-threatening medical emergency or fear for your safety, call 911. 2-1-1 connects callers, at no cost, to critical health and human services in their community. learn more about 2-1-1 contact call us we can help connect
 
-**Farm:** no saved text for uwnys.org (needs a fresh fetch).
-
 **Farm text (https://uwbroome.org, read 2026-12-17):** ph:["(607) 240-2000"] hrs:[]
 
 > what we do ways to help give advocate volunteer our impact youth opportunity together, we can ensure all children and youth in broome county have the opportunity to do well in school, graduate on time, succeed in a career, and achieve their full potential. learn more community resiliency united way of broome county believes every community deserves to prosper. we work with our neighbors to build resilient communities
+
+**Farm:** no saved text for uwnys.org (needs a fresh fetch).
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -196,15 +190,13 @@ Existing "how this place helps" lines:
 - TI-4498 [baby] Family medicine with newborn and well-child care.
 
 ## Tioga Opportunities
-Listings: 48 · websites: tiogaopp.org, tiogaopportunities.com, tiogacountyny.com
-
-**Farm:** no saved text for tiogaopp.org (needs a fresh fetch).
-
-**Farm:** no saved text for tiogaopportunities.com (needs a fresh fetch).
+Listings: 40 · websites: tiogacountyny.com, tiogaopp.org
 
 **Farm text (https://tiogacountyny.com, read 2026-12-11):** ph:["(607) 687-8200"] hrs:[]
 
 > 
+
+**Farm:** no saved text for tiogaopp.org (needs a fresh fetch).
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -286,17 +278,17 @@ Listings: 19 · websites: catholiccharitiestt.org, ccocc.org
 | TI-O002 | Catholic Charities Tompkins/Tioga — Emergency Financial Assistance (Tioga Outreach Center) | 932 W. River Rd, Nichols, NY 13812 | (607) 414-1023 | Mon closed except emergencies and appointments; Tue-Fri 9:00 AM-12:15 PM and 1:00-3:15 PM | Limited emergency money for Tioga County residents: help with a security deposit to move i |
 
 ## Open Door Mission
-Listings: 8 · websites: theopendoormission.com, tiogaodm.com, opendoormissionandthereddoor.weebly.com
+Listings: 8 · websites: opendoormissionandthereddoor.weebly.com, theopendoormission.com, tiogaodm.com
+
+**Farm text (https://opendoormissionandthereddoor.weebly.com, read 2026-12-11):** ph:["(607) 249-6062","(607) 687-1121"] hrs:["Our pantries provide nutritious food options as well as advocacy, referrals, and emergency financi
+
+> tioga county open door mission and the red door thrift store and community center find us on social media helping our neighbors for over 45 years we strive to serve all in need in tioga county and beyond through our services! what we do home open door mission (owego location) the red door (waverly location) about events > 1st annual ghost pepper pizza challenge our humble beginning newsletters cool to recover owego/l
 
 **Farm text (https://theopendoormission.com, read 2026-12-17):** ph:["(607) 687-1121"] hrs:[]
 
 > our website is under construction—come back soon we’re currently redesigning our website. we apologize for any inconvenience, but we will be back soon!
 
 **Farm:** no saved text for tiogaodm.com (needs a fresh fetch).
-
-**Farm text (https://opendoormissionandthereddoor.weebly.com, read 2026-12-11):** ph:["(607) 249-6062","(607) 687-1121"] hrs:["Our pantries provide nutritious food options as well as advocacy, referrals, and emergency financi
-
-> tioga county open door mission and the red door thrift store and community center find us on social media helping our neighbors for over 45 years we strive to serve all in need in tioga county and beyond through our services! what we do home open door mission (owego location) the red door (waverly location) about events > 1st annual ghost pepper pizza challenge our humble beginning newsletters cool to recover owego/l
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|

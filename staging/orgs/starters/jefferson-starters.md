@@ -1,15 +1,15 @@
-# Org page starter packs — Jefferson (built 2026-12-17)
+# Org page starter packs — Jefferson (built 2026-12-18)
 
 What the Hub already has for each organization. Start the page from this, check every fact on the org's own site, and add any program you find that has no listing.
 
 ## Samaritan
-Listings: 73 · websites: samaritanhealth.com, bianys.org, health.data.ny.gov
+Listings: 40 · websites: bianys.org, samaritanhealth.com
+
+**Farm:** no saved text for bianys.org (needs a fresh fetch).
 
 **Farm text (https://samaritanhealth.com, read 2026-12-11):** ph:[] hrs:[]
 
 > no matter how you choose to make your gift, we appreciate you continuing the tradition of caring that has helped samaritan thrive since 1881. samaritan keep home, a 272-bed long-term care facility, and samaritan summit village, a 288-bed long-term care and assisted living facility, have established an exceptional reputation for caring for the senior population in northern new york. over 180 physicians in 45 different
-
-**Farm:** no saved text for bianys.org (needs a fresh fetch).
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -100,9 +100,7 @@ Listings: 2 · websites: northjeffersonia.com
 | JE-8724 | North Jefferson Improvement Association — NYS Vacant Rental Program |  | (315) 686-3212 ext 1 | Monday – Friday: 8:30 am – 4:00 pm | Local Program Administrator for the NYS Vacant Rental Program (VRP) for the Jefferson Coun |
 
 ## Frontier Housing
-Listings: 1 · websites: frontierhousingcorporation.com
-
-**Farm:** no saved text for frontierhousingcorporation.com (needs a fresh fetch).
+Listings: 1 · websites: none
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -120,13 +118,11 @@ Listings: 1 · websites: nycourts.gov
 | JE-8889 | Watertown City Court | 317 Washington St, 10th floor, Watertown, NY 13601 (civil and small claims) | 315-570-2720 |  | Watertown City Court: civil cases and small claims (up to $5,000) at 317 Washington St, 10 |
 
 ## Vet Center
-Listings: 2 · websites: va.gov, syracuse.va.gov
+Listings: 2 · websites: va.gov
 
 **Farm text (https://caregiver.va.gov, read 2026-12-11):** ph:["(800) 799-4889","(855) 260-3274"] hrs:["If you have questions about this final rule, or to learn more about supports and services availabl
 
 > we have made changes to make information easier to find. learn more &raquo; pcafc-legal/financial planning pcafc includes legal/financial planning services to support the veterans and their primary family caregivers. learn more on the pcafc direct deposit page caregiver support program (csp) the department of veteran affairs (va) caregiver support program (csp) offers clinical services to caregivers of eligible and c
-
-**Farm:** no saved text for syracuse.va.gov (needs a fresh fetch).
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -158,15 +154,13 @@ Listings: 14 · websites: sunyjefferson.edu, sunyjefferson.libguides.com
 | JE-5834 | STUDENT ASSOCIATION JEFFERSON COMMUNITY COLLEGE | 1220 COFFEEN ST, Watertown, NY 13601 |  |  | Charitable Organization |
 
 ## Watertown Urban Mission
-Listings: 23 · websites: watertownurbanmission.org, jeffersoncountyny.gov, watertownurbanmission.com
-
-**Farm:** no saved text for watertownurbanmission.org (needs a fresh fetch).
+Listings: 23 · websites: jeffersoncountyny.gov, watertownuc.com, watertownurbanmission.org
 
 **Farm text (https://jeffersoncountyny.gov, read 2026-12-11):** ph:[] hrs:[]
 
 > 
 
-**Farm:** no saved text for watertownurbanmission.com (needs a fresh fetch).
+**Farm:** no saved text for watertownurbanmission.org (needs a fresh fetch).
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -195,15 +189,15 @@ Listings: 23 · websites: watertownurbanmission.org, jeffersoncountyny.gov, wate
 | JE-11302 | Watertown Urban Mission — Food Sense | 247 Factory St, Watertown, NY 13601 | (315) 782-8440 |  | A monthly box of 12 to 15 staple foods for $20.50. No limit and no qualifications. Order a |
 
 ## Salvation Army
-Listings: 9 · websites: salvationarmyusa.org, easternusa.salvationarmy.org
-
-**Farm text (https://disaster.salvationarmyusa.org, read 2026-12-11):** ph:[] hrs:[]
-
-> our training program see what classes are available near you to further your disaster education.
+Listings: 9 · websites: easternusa.salvationarmy.org, salvationarmyusa.org
 
 **Farm text (https://easternusa.salvationarmy.org, read 2026-12-17):** ph:[] hrs:[]
 
 > serves communities in 12 northeastern states, puerto rico, and the u.s. reply return the salvation army in eastern territory services arrow_back arrow_forward our impact loading...
+
+**Farm text (https://disaster.salvationarmyusa.org, read 2026-12-11):** ph:[] hrs:[]
+
+> our training program see what classes are available near you to further your disaster education.
 
 | id | name | address | phone | hours | what |
 |---|---|---|---|---|---|
@@ -212,7 +206,7 @@ Listings: 9 · websites: salvationarmyusa.org, easternusa.salvationarmy.org
 | JE-2633 | Salvation Army Thrift Store | 175 Arsenal St, Watertown, NY 13601-2528 | +13157855582 |  | Antique, thrift or vintage shop in Watertown |
 | JE-3425 | The Salvation Army Thrift Store | 20886 Arsenal St, Watertown, NY 13601 | +18007287825 | Mon-Sat 9:00 AM - 8:00 PM; Wed until 9:00 PM | The Salvation Army USA — 'one of the largest social service providers in the United States |
 | JE-4411 | The Salvation Army — Watertown Corps | 723 State Street, Watertown, NY 13601 | 315-782-4470 | General hours: contact for hours (per the corps page). | The Salvation Army Watertown Corps at 723 State Street, Watertown; the corps page lists it |
-| JE-8022 | Salvation Army — Overnight Warming Center (Watertown) | 723 State Street, Watertown, NY 13601 | (315) 782-4470 | Nov 1, 2026 – Apr 30, 2027: 8:00 PM – 8:00 AM daily (winter season) | Overnight warming center with cots, 7 nights a week — one of Jefferson County's three coun |
+| JE-8022 | Salvation Army — Overnight Warming Center (Watertown) | 723 State Street, Watertown, NY 13601 | (315) 782-4470 | 8:00 PM – 8:00 AM every night during the winter season. Call to confirm the night's openin | Overnight warming center at the Salvation Army on State Street: a warm place to sleep, 7 n |
 | JE-8209 | Salvation Army of Watertown Food Pantry | 723 State Street, Watertown | (315) 782-4470 | Mon, Tue, Wed, Fri 9:00 AM-2:30 PM | Food pantry - listed in the Jefferson County Office for the Aging Guide to Services; call  |
 | JE-9216 | Salvation Army of Watertown Soup Kitchen | 723 State Street, Watertown, NY 13601 | (315) 782-4470 | Mon-Fri 11:30 AM-1:00 PM | Free hot lunch on weekdays at the Salvation Army in Watertown. |
 | JE-10591 | Salvation Army of Watertown — Fresh Food Giveaway | 723 State Street, Watertown, NY 13601 | (315) 782-4470 | Thu 11:30 AM-1:00 PM | Free fresh food giveaway every Thursday at the Salvation Army, 723 State St. |
@@ -274,7 +268,7 @@ Listings: 1 · websites: lewiscountyopportunities.com
 | JE-4787 | Lewis County Opportunities - Housing Assistance Services | 749 LeRay Street, Watertown, NY 13601 | 315-788-0193 |  | Housing assistance: rental subsidies, home payments and home improvements for income-eligi |
 
 ## North Country Family Health
-Listings: 5 · websites: nocofamilyhealth.org, wicstrong.com, health.data.ny.gov
+Listings: 5 · websites: nocofamilyhealth.org, wicstrong.com
 
 **Farm text (https://nocofamilyhealth.org, read 2026-12-11):** ph:["(315) 376-2121","(315) 376-4500","(315) 376-4600","(315) 376-6173","(315) 376- hrs:["2nd Monday and 4th Wednesday: 10:30 a.m. – 6:30 p.m.","2nd and 4th Monday — 9:00 a.m. – 6:00 p.m."
 
