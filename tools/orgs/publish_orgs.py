@@ -154,6 +154,8 @@ for f in sorted(glob.glob(f'staging/orgs/{county}/spec/*.json')):
         if PUBLISH and os.path.exists(f'sites/{county}/org/{slug}.html'): os.remove(f'sites/{county}/org/{slug}.html')
         continue
     open(f'{out_dir}/{slug}.html', 'w', encoding='utf-8').write(page); done.append(slug)
+    for i in sp.get('own_ids', []):
+        mp[i] = f'org/{slug}.html'  # a page may claim listings that a broader page also lists
     for i in sp.get('listing_ids', []) + [x for p in sp.get('programs', []) for x in p.get('ids', [])] + [l.get('id') for l in sp.get('locations', []) if l.get('id')]:
         mp.setdefault(i, f'org/{slug}.html')
     index.append((sp['name'], slug, sp.get('area', 'Help and services')))
