@@ -348,12 +348,13 @@ document.getElementById('specs').innerHTML=specs.map((t,i)=>tile(t,i,t.big)).joi
 const H='Help & Community Services',D='Daily Life, Business & Civic',E='Explore & Discover';
 const groups=[
  {id:'today',n:'Get through today',d:'Food, a roof, money, safety and getting there',c:[
-  ['food-assistance','Food Assistance',H],['community-meals','Community Meals',H],['emergency-shelter','Emergency Shelter',H],['housing','Housing & Vouchers',H],['money-bills-and-benefits','Money, Bills & Benefits',H],['everyday-essentials','Everyday Essentials',H],['safety-and-crisis-help','Safety & Crisis Help',H],['legal-help-and-rights','Legal Help & Rights',H],['transportation-and-getting-around','Transportation & Getting Around',H]]},
+  ['food-assistance','Food Assistance',H],['community-meals','Community Meals',H],['emergency-shelter','Emergency Shelter',H],['housing','Housing & Vouchers',H],['money-bills-and-benefits','Money, Bills & Benefits',H],['everyday-essentials','Everyday Essentials',H],['safety-and-crisis-help','Safety & Crisis Help',H],['legal-help-and-rights','Legal Help & Rights',H],['transportation-and-getting-around','Transportation & Getting Around',H],['state-programs','New York State Programs','Help & Community Services'],['federal-programs','Federal Programs','Help & Community Services'],['starting-from-zero','Starting From Zero','Help & Community Services']
+  ]},
  {id:'health',n:'Health and recovery',d:'Body, mind, medicine and support',c:[
   ['healthcare','Healthcare',H],['dental-vision-and-hearing','Dental, Vision & Hearing',H],['medication-and-coverage','Medication & Coverage',H],['mental-health','Mental Health',H],['addiction-and-recovery','Addiction & Recovery',H],['meetings-and-support-groups','Meetings & Support Groups',H],['rehabilitation-and-daily-care','Rehabilitation & Daily Care',H]]},
  {id:'people',n:'People and life stages',d:'Help shaped around who you are',c:[
   ['seniors','Older Adults & Seniors',H],['veterans','Veterans & Military Families',H],['disability-and-accessibility','Disability & Accessibility',H],['child-care-children-and-youth','Child Care, Children & Youth',H],['pregnancy-and-new-parents','Pregnancy & New Parents',H],['end-of-life-and-remembrance','End-of-Life & Remembrance',D],
-  ['new-to-the-us','New to the U.S.','',1],['coming-home','Coming Home',' ',1],['lgbtq','LGBTQ+','',1],['young-people','Young People','',1],['all','All 7 doors for people','',1]]},
+  ['new-to-the-us','New to the U.S.','',1],['coming-home-reentry','Coming Home','Help & Community Services'],['lgbtq','LGBTQ+','',1],['young-people','Young People','',1],['all','All 7 doors for people','',1]]},
  {id:'work',n:'Work, money and learning',d:'Jobs, school, banking and staying connected',c:[
   ['employment-and-careers','Working & Careers',H],['education-and-learning','Education & Learning',H],['banking-and-personal-finance','Banking & Personal Finance',D],['technology-and-communications','Technology & Communications',D]]},
  {id:'home',n:'Home and everyday living',d:'Shops, food, repairs, cars and pets',c:[
@@ -361,7 +362,8 @@ const groups=[
  {id:'county',n:'County and community',d:'Government, public places, news and faith',c:[
   ['government-and-public-services','Government & Public Services',D],['public-facilities-and-utilities','Public Facilities & Utilities',D],['public-bodies-and-civic-participation','Public Bodies & Civic Participation',D],['community-information-and-media','Community Information & Media',D],['faith-and-spirituality','Faith & Spirituality',H]]},
  {id:'explore',n:'Explore and have fun',d:'Parks, play, arts, clubs and visiting',c:[
-  ['parks-and-outdoor-places','Parks & Outdoor Places',E],['outdoor-adventure','Outdoor Adventure',E,0,'Could merge'],['indoor-fun-and-entertainment','Indoor Fun & Entertainment',E],['sports-and-active-recreation','Sports & Active Recreation',E],['arts-culture-and-hands-on','Arts, Culture & Hands-On',E],['clubs-and-shared-interests','Clubs & Shared Interests',E],['travel-and-local-attractions','Travel & Local Attractions',E],['event-venues-and-services','Event Venues & Services',E]]}
+  ['parks-and-outdoor-places','Parks & Outdoor Places',E],['outdoor-adventure','Outdoor Adventure',E,0,'Could merge'],['indoor-fun-and-entertainment','Indoor Fun & Entertainment',E],['sports-and-active-recreation','Sports & Active Recreation',E],['arts-culture-and-hands-on','Arts, Culture & Hands-On',E],['clubs-and-shared-interests','Clubs & Shared Interests',E],['travel-and-local-attractions','Travel & Local Attractions',E],['event-venues-and-services','Event Venues & Services',E],['landmarks-and-historic-places','Landmarks & Historic Places','Help & Community Services']
+  ]}
 ];
 const partners=[['directories-and-networks','Directories & Networks',H,'topics/directories-and-networks.html'],['professional-and-business-services','Professional & Business Services',D],['manufacturing-and-industry','Manufacturing & Industry',D],['wholesale-distribution-and-logistics','Wholesale, Distribution & Logistics',D],['environmental-services','Environmental Services',D]];
 

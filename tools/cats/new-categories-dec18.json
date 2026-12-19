@@ -1,0 +1,393 @@
+{
+ "categories": [
+  {
+   "slug": "state-programs",
+   "name": "New York State Programs",
+   "no": "59",
+   "programs": "state",
+   "home_group": "today",
+   "tile": "New York State Programs",
+   "tile_img": "government-and-public-services.jpg",
+   "blurb": "Help run by New York State, sorted by what you need: food, health coverage, cash, housing, disability, older adults, jobs and more.",
+   "topics": [
+    {
+     "slug": "food",
+     "label": "Food"
+    },
+    {
+     "slug": "health-coverage-and-care",
+     "label": "Health coverage & care"
+    },
+    {
+     "slug": "mental-health-and-recovery",
+     "label": "Mental health & recovery"
+    },
+    {
+     "slug": "cash-bills-and-taxes",
+     "label": "Cash, bills & taxes"
+    },
+    {
+     "slug": "housing-and-rent",
+     "label": "Housing & rent"
+    },
+    {
+     "slug": "disability",
+     "label": "Disability"
+    },
+    {
+     "slug": "older-adults",
+     "label": "Older adults"
+    },
+    {
+     "slug": "veterans",
+     "label": "Veterans"
+    },
+    {
+     "slug": "children-and-families",
+     "label": "Children & families"
+    },
+    {
+     "slug": "jobs-school-and-training",
+     "label": "Jobs, school & training"
+    },
+    {
+     "slug": "rights-complaints-and-safety",
+     "label": "Rights, complaints & safety"
+    },
+    {
+     "slug": "passes-and-discounts",
+     "label": "Passes & discounts"
+    },
+    {
+     "slug": "getting-around",
+     "label": "Getting around"
+    },
+    {
+     "slug": "finding-help",
+     "label": "Help finding help"
+    },
+    {
+     "slug": "farms-and-small-business",
+     "label": "Farms & small business"
+    }
+   ]
+  },
+  {
+   "slug": "federal-programs",
+   "name": "Federal Programs",
+   "no": "60",
+   "programs": "federal",
+   "home_group": "today",
+   "tile": "Federal Programs",
+   "tile_img": "money-bills-and-benefits.jpg",
+   "blurb": "Help run by the U.S. government, sorted by what you need: Social Security, Medicare, veterans, food, housing, farms and more.",
+   "topics": [
+    {
+     "slug": "food",
+     "label": "Food"
+    },
+    {
+     "slug": "health-coverage-and-care",
+     "label": "Health coverage & care"
+    },
+    {
+     "slug": "mental-health-and-recovery",
+     "label": "Mental health & recovery"
+    },
+    {
+     "slug": "cash-bills-and-taxes",
+     "label": "Cash, bills & taxes"
+    },
+    {
+     "slug": "housing-and-rent",
+     "label": "Housing & rent"
+    },
+    {
+     "slug": "disability",
+     "label": "Disability"
+    },
+    {
+     "slug": "older-adults",
+     "label": "Older adults"
+    },
+    {
+     "slug": "veterans",
+     "label": "Veterans"
+    },
+    {
+     "slug": "children-and-families",
+     "label": "Children & families"
+    },
+    {
+     "slug": "jobs-school-and-training",
+     "label": "Jobs, school & training"
+    },
+    {
+     "slug": "rights-complaints-and-safety",
+     "label": "Rights, complaints & safety"
+    },
+    {
+     "slug": "passes-and-discounts",
+     "label": "Passes & discounts"
+    },
+    {
+     "slug": "getting-around",
+     "label": "Getting around"
+    },
+    {
+     "slug": "finding-help",
+     "label": "Help finding help"
+    },
+    {
+     "slug": "farms-and-small-business",
+     "label": "Farms & small business"
+    }
+   ]
+  },
+  {
+   "slug": "coming-home-reentry",
+   "name": "Coming Home — Reentry",
+   "no": "61",
+   "home_group": "people",
+   "replace_tile": "coming-home",
+   "tile": "Coming Home",
+   "tile_img": "tile-coming-home-reentry-v2.jpg",
+   "blurb": "Help after jail or prison: reentry programs, parole and probation, clearing your record, work with a record, and help for families.",
+   "topics": [
+    {
+     "slug": "reentry-programs",
+     "label": "Reentry programs & release help",
+     "feed": {
+      "shelves": [
+       "legal-help-and-rights--reentry-rights"
+      ],
+      "kw": "re-?entry|returning citizen|formerly incarcerated|after release|ex-offender",
+      "not_ids": [
+       "P-26189",
+       "P-26587",
+       "P-9278"
+      ]
+     }
+    },
+    {
+     "slug": "parole-and-probation",
+     "label": "Parole & probation",
+     "feed": {
+      "kw": "\\bparole\\b|\\bprobation\\b",
+      "kw_not": "animal|dog"
+     }
+    },
+    {
+     "slug": "record-sealing-and-rap-sheets",
+     "label": "Clearing your record",
+     "feed": {
+      "shelves": [
+       "legal-help-and-rights--record-sealing"
+      ],
+      "kw": "rap sheet|certificate of relief|good conduct|record seal|expunge"
+     }
+    },
+    {
+     "slug": "public-defenders",
+     "label": "Public defenders & legal help",
+     "feed": {
+      "shelves": [
+       "legal-help-and-rights--criminal-defense-and-public-defenders"
+      ]
+     }
+    },
+    {
+     "slug": "work-with-a-record",
+     "label": "Work with a record",
+     "feed": {
+      "ids": [
+       "P-1134",
+       "P-1157"
+      ]
+     }
+    },
+    {
+     "slug": "jails-prisons-and-visiting",
+     "label": "Jails, prisons & visiting",
+     "feed": {
+      "kw": "correctional facility|county jail|\\bjail\\b|detention center|inmate|incarcerat",
+      "kw_not": "jailbreak|escape room|indoor-fun|restaurants|shopping"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "starting-from-zero",
+   "name": "Starting From Zero — No Address, No ID, No Phone",
+   "no": "62",
+   "home_group": "today",
+   "tile": "Starting From Zero",
+   "tile_img": "everyday-essentials.jpg",
+   "blurb": "When you have nothing to start with: a mailing address, a phone, ID and birth certificates, showers and laundry, clothes, and free computers and charging.",
+   "topics": [
+    {
+     "slug": "mail-and-an-address",
+     "label": "Mail & an address",
+     "feed": {
+      "kw": "general delivery"
+     }
+    },
+    {
+     "slug": "a-phone-number",
+     "label": "A phone that stays yours",
+     "feed": {
+      "kw": "lifeline|safelink|assurance wireless|free (?:cell )?phone",
+      "kw_not": "dental|trans lifeline"
+     }
+    },
+    {
+     "slug": "id-and-birth-certificates",
+     "label": "ID & birth certificates",
+     "feed": {
+      "shelves": [
+       "legal-help-and-rights--vital-records",
+       "everyday-essentials--document-fees"
+      ]
+     }
+    },
+    {
+     "slug": "showers-laundry-and-hygiene",
+     "label": "Showers, laundry & hygiene",
+     "feed": {
+      "shelves": [
+       "everyday-essentials--showers",
+       "everyday-essentials--free-laundry",
+       "everyday-essentials--hygiene-supplies"
+      ]
+     }
+    },
+    {
+     "slug": "clothes",
+     "label": "Free clothes",
+     "feed": {
+      "shelves": [
+       "everyday-essentials--clothing-closets"
+      ]
+     }
+    },
+    {
+     "slug": "computers-printing-and-charging",
+     "label": "Free computers, printing & charging",
+     "feed": {
+      "shelves": [
+       "public-facilities-and-utilities--public-computers",
+       "education-and-learning--technology-lending"
+      ]
+     }
+    },
+    {
+     "slug": "banking-without-a-bank",
+     "label": "Banking with little or no ID",
+     "feed": {
+      "kw": "second chance (?:checking|banking|account)|fresh start (?:checking|account)|hassle-free|myway"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "landmarks-and-historic-places",
+   "name": "Landmarks & Historic Places",
+   "no": "63",
+   "home_group": "explore",
+   "tile": "Landmarks & Historic Places",
+   "tile_img": "arts-culture-and-hands-on.jpg",
+   "blurb": "Historic sites and landmarks, museums, historical societies, monuments and memorials, lighthouses and scenic views.",
+   "topics": [
+    {
+     "slug": "historic-sites-and-landmarks",
+     "label": "Historic sites & landmarks",
+     "feed": {
+      "shelves": [
+       "arts-culture-and-hands-on--historical-sites"
+      ]
+     }
+    },
+    {
+     "slug": "museums",
+     "label": "Museums",
+     "feed": {
+      "shelves": [
+       "arts-culture-and-hands-on--museums"
+      ]
+     }
+    },
+    {
+     "slug": "historical-societies-and-archives",
+     "label": "Historical societies & archives",
+     "feed": {
+      "shelves": [
+       "arts-culture-and-hands-on--genealogy-archives",
+       "community-information-and-media--local-history"
+      ],
+      "kw": "historical society|historian",
+      "not_ids": [
+       "JE-8035",
+       "TI-4347",
+       "TI-4350",
+       "TI-3074",
+       "TI-3075",
+       "TI-3076",
+       "JE-8649",
+       "P-19117",
+       "P-19251",
+       "P-20611"
+      ]
+     }
+    },
+    {
+     "slug": "monuments-and-memorials",
+     "label": "Monuments & memorials",
+     "feed": {
+      "ids": [
+       "P-22810",
+       "P-24522",
+       "P-8413",
+       "P-7826",
+       "JE-10929",
+       "JE-10809"
+      ]
+     }
+    },
+    {
+     "slug": "lighthouses",
+     "label": "Lighthouses",
+     "feed": {
+      "ids": [
+       "JE-1374",
+       "JE-6281",
+       "JE-7226",
+       "JE-7264",
+       "JE-7921",
+       "JE-8736",
+       "JE-8737"
+      ]
+     }
+    },
+    {
+     "slug": "scenic-views",
+     "label": "Scenic overlooks & drives",
+     "feed": {
+      "shelves": [
+       "parks-and-outdoor-places--scenic-overlooks",
+       "travel-and-local-attractions--scenic-drives"
+      ]
+     }
+    },
+    {
+     "slug": "roadside-attractions",
+     "label": "Roadside attractions",
+     "feed": {
+      "shelves": [
+       "travel-and-local-attractions--roadside-attractions"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

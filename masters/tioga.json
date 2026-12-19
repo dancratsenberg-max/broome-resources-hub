@@ -4597,12 +4597,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--federal-offices"
+"government-and-public-services--federal-offices",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-0123",
@@ -6709,7 +6713,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -6737,7 +6743,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives",
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-0176",
@@ -7840,13 +7850,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "Susquehanna River Archaeological Center (SRAC).",
 "checked_url": "https://sracenter.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-0205",
@@ -13275,7 +13289,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -13293,7 +13309,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives",
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-0344",
@@ -21079,7 +21099,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--service-clubs"
+"community-organizations-leaders-and-groups--service-clubs",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -21104,7 +21125,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-0554",
@@ -26221,14 +26245,18 @@
 "fallbackFor": "",
 "shelves": [
 "parks-and-outdoor-places--public-parks",
-"parks-and-outdoor-places--scenic-overlooks"
+"parks-and-outdoor-places--scenic-overlooks",
+"landmarks-and-historic-places--scenic-views"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Vesper Cliff is a Greek Revival-style residence immediately outside the Town of Owego in Tioga County, New York. Its oldest section was built in 1791, and architect Alexander Jackson Davis designed an addition added in 1834. The property was listed on the National Register of Historic Places in 2005.",
 "checked_url": "https://en.wikipedia.org/wiki/index.html?curid=25205993",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--scenic-views"
+]
 },
 {
 "id": "TI-0689",
@@ -27689,7 +27717,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -27707,7 +27737,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives",
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-0726",
@@ -30701,10 +30735,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--criminal-defense-and-public-defenders"
+"legal-help-and-rights--criminal-defense-and-public-defenders",
+"coming-home-reentry--public-defenders"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"coming-home-reentry--public-defenders"
+]
 },
 {
 "id": "TI-0800",
@@ -32974,13 +33012,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "overview": "Tioga County’s contact directory lists the Historian as a county department. The page does not describe the Historian’s work.",
 "checked_url": "https://www.tiogacountyny.com/contact-directory/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-0858",
@@ -56161,11 +56203,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-1454",
@@ -57725,13 +57771,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "http://www.vabeaver.com/nvhs/bementbillingsfarmstead.shtml",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-1494",
@@ -67219,14 +67269,18 @@
 "shelves": [
 "employment-and-careers--career-counseling",
 "public-facilities-and-utilities--public-computers",
-"employment-and-careers--unemployment-assistance"
+"employment-and-careers--unemployment-assistance",
+"starting-from-zero--computers-printing-and-charging"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified); Otis Dec 16, 2026: cross-placed for Tioga depth; the record's own text names this service",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "overview": "Broome-Tioga Workforce NY is identified as a partner of the AmericanJobCenter network. The text does not describe its services.",
 "checked_url": "https://broometiogaworks.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"starting-from-zero--computers-printing-and-charging"
+]
 },
 {
 "id": "TI-1827",
@@ -67827,13 +67881,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"coming-home-reentry--parole-and-probation"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "overview": "This page is for the Tioga County Probation Department. The page text does not describe what it does.",
 "checked_url": "https://tiogacountyny.com/departments/probation",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"coming-home-reentry--parole-and-probation"
+]
 },
 {
 "id": "TI-1840",
@@ -69950,13 +70008,17 @@
 "shelves": [
 "public-facilities-and-utilities--community-meeting-rooms",
 "public-facilities-and-utilities--public-computers",
-"technology-and-communications--public-wi-fi"
+"technology-and-communications--public-wi-fi",
+"starting-from-zero--computers-printing-and-charging"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified)",
 "checked_url": "https://coburnfreelibrary.org/",
 "fill_note": "detail read from the org's own site",
-"overview": "Coburn Free Library is in Owego, New York. The page text does not describe its meeting rooms or study spaces."
+"overview": "Coburn Free Library is in Owego, New York. The page text does not describe its meeting rooms or study spaces.",
+"cross_shelved": [
+"starting-from-zero--computers-printing-and-charging"
+]
 },
 {
 "id": "TI-1891",
@@ -70055,12 +70117,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--federal-offices"
+"government-and-public-services--federal-offices",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1894",
@@ -70304,12 +70370,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--federal-offices"
+"government-and-public-services--federal-offices",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1900",
@@ -72551,14 +72621,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"agriculture-and-farms--agriculture-and-farms"
+"agriculture-and-farms--agriculture-and-farms",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1967",
@@ -72588,14 +72662,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"safety-and-crisis-help--disaster-relief"
+"safety-and-crisis-help--disaster-relief",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "town_source": "read from the listing address (Dec 14)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1968",
@@ -72698,14 +72776,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"environmental-services--soil-and-water-conservation"
+"environmental-services--soil-and-water-conservation",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1971",
@@ -72735,14 +72817,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"environmental-services--soil-and-water-conservation"
+"environmental-services--soil-and-water-conservation",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1972",
@@ -72772,13 +72858,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"agriculture-and-farms--land-access"
+"agriculture-and-farms--land-access",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1973",
@@ -72879,13 +72969,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"agriculture-and-farms--forestry-and-logging"
+"agriculture-and-farms--forestry-and-logging",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1976",
@@ -73021,13 +73115,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"agriculture-and-farms--agriculture-and-farms"
+"agriculture-and-farms--agriculture-and-farms",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "town_source": "read from the listing address (Dec 14)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1981",
@@ -73288,14 +73386,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"banking-and-personal-finance--lending-institutions"
+"banking-and-personal-finance--lending-institutions",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1989",
@@ -73325,13 +73427,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"banking-and-personal-finance--lending-institutions"
+"banking-and-personal-finance--lending-institutions",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "town_source": "read from the listing address (Dec 14)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1990",
@@ -73361,14 +73467,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"banking-and-personal-finance--lending-institutions"
+"banking-and-personal-finance--lending-institutions",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1991",
@@ -73398,13 +73508,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"banking-and-personal-finance--lending-institutions"
+"banking-and-personal-finance--lending-institutions",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-1993",
@@ -73953,10 +74067,14 @@
 "fallbackFor": "",
 "shelves": [
 "everyday-essentials--clothing-closets",
-"holiday-and-seasonal-help--winter-clothing"
+"holiday-and-seasonal-help--winter-clothing",
+"starting-from-zero--clothes"
 ],
 "date_checked": "",
-"placed_by": "filing pass Dec 14 (unverified)"
+"placed_by": "filing pass Dec 14 (unverified)",
+"cross_shelved": [
+"starting-from-zero--clothes"
+]
 },
 {
 "id": "TI-2008",
@@ -73987,12 +74105,16 @@
 "fallbackFor": "",
 "shelves": [
 "everyday-essentials--clothing-closets",
-"holiday-and-seasonal-help--winter-clothing"
+"holiday-and-seasonal-help--winter-clothing",
+"starting-from-zero--clothes"
 ],
 "date_checked": "",
 "placed_by": "filing pass Dec 14 (unverified)",
 "check": "Possible closure (aggregators say permanently closed; the Salvation Army publishes no hours). Unverified: Sally/desk to confirm before anything changes.",
-"entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)"
+"entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)",
+"cross_shelved": [
+"starting-from-zero--clothes"
+]
 },
 {
 "id": "TI-2009",
@@ -74155,13 +74277,17 @@
 "fallbackFor": "",
 "shelves": [
 "education-and-learning--libraries-and-library-programs",
-"public-facilities-and-utilities--public-computers"
+"public-facilities-and-utilities--public-computers",
+"starting-from-zero--computers-printing-and-charging"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
 "overview": "Cady Library invites visitors to “Find yourself at the Cady Library!”",
 "checked_url": "https://cadylibrary.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"starting-from-zero--computers-printing-and-charging"
+]
 },
 {
 "id": "TI-2013",
@@ -74883,7 +75009,8 @@
 "fallbackFor": "",
 "shelves": [
 "government-and-public-services--public-health",
-"education-and-learning--technology-lending"
+"education-and-learning--technology-lending",
+"starting-from-zero--computers-printing-and-charging"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -74898,7 +75025,10 @@
 "Health education"
 ],
 "checked_url": "https://www.tiogacountyny.com/departments/public-health/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"starting-from-zero--computers-printing-and-charging"
+]
 },
 {
 "id": "TI-2033",
@@ -74989,13 +75119,17 @@
 "fallbackFor": "",
 "shelves": [
 "everyday-essentials--free-laundry",
-"everyday-essentials--showers"
+"everyday-essentials--showers",
+"starting-from-zero--showers-laundry-and-hygiene"
 ],
 "date_checked": "",
 "placed_by": "filing pass Dec 14 (unverified)",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://renewalranch.org",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"starting-from-zero--showers-laundry-and-hygiene"
+]
 },
 {
 "id": "TI-2035",
@@ -75255,13 +75389,17 @@
 "fallbackFor": "",
 "shelves": [
 "arts-culture-and-hands-on--museums",
-"money-bills-and-benefits--tax-credits"
+"money-bills-and-benefits--tax-credits",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified)",
 "overview": "This page is an update about the Tioga County Tax-Aide Program. It does not state what services the program provides.",
 "checked_url": "https://tiogaopp.org/tioga-county-tax-aide-program-update/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-2041",
@@ -75746,7 +75884,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--hygiene-supplies"
+"everyday-essentials--hygiene-supplies",
+"starting-from-zero--showers-laundry-and-hygiene"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -75761,7 +75900,10 @@
 ]
 },
 "checked_url": "https://tcrm.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"starting-from-zero--showers-laundry-and-hygiene"
+]
 },
 {
 "id": "TI-2057",
@@ -76716,7 +76858,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--vital-records"
+"legal-help-and-rights--vital-records",
+"starting-from-zero--id-and-birth-certificates"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -76729,7 +76872,10 @@
 "Pistol permits"
 ],
 "checked_url": "https://www.tiogacountysheriff.com/department-records",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"starting-from-zero--id-and-birth-certificates"
+]
 },
 {
 "id": "TI-2083",
@@ -76890,11 +77036,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--housing"
+"housing--housing",
+"federal-programs--farms-and-small-business"
 ],
 "date_checked": "",
 "placed_by": "",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-2087",
@@ -77837,14 +77987,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"transportation-and-getting-around--medical-rides"
+"transportation-and-getting-around--medical-rides",
+"state-programs--getting-around"
 ],
 "date_checked": "Dec 15, 2026",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "phone_was": "(855) 733-9398",
 "refresh_card": true,
-"verification": "NY DOH Medicaid transportation overview lists MAS Upstate 866-932-7740 for Tioga (checked Dec 15, 2026; Maxine filing)."
+"verification": "NY DOH Medicaid transportation overview lists MAS Upstate 866-932-7740 for Tioga (checked Dec 15, 2026; Maxine filing).",
+"cross_shelved": [
+"state-programs--getting-around"
+]
 },
 {
 "id": "TI-2110",
@@ -78235,7 +78389,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--clothing-closets"
+"everyday-essentials--clothing-closets",
+"starting-from-zero--clothes"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -78244,7 +78399,10 @@
 "Clothing"
 ],
 "checked_url": "https://www.thevalleybridge.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"starting-from-zero--clothes"
+]
 },
 {
 "id": "TI-2120",
@@ -81013,12 +81171,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--local-history"
+"community-information-and-media--local-history",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://www.nvhistory.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-2195",
@@ -81114,7 +81276,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--local-history"
+"community-information-and-media--local-history",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -81132,7 +81295,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-2198",
@@ -90810,13 +90976,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--local-history"
+"community-information-and-media--local-history",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-2440",
@@ -92079,7 +92249,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -92093,7 +92264,10 @@
 "Community events and recreation information"
 ],
 "checked_url": "https://villagenv.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2477",
@@ -93067,11 +93241,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "",
 "placed_by": "",
-"internal_note": "Town filled from name (Dec 17 Sarge)."
+"internal_note": "Town filled from name (Dec 17 Sarge).",
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-2504",
@@ -93599,12 +93777,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://tiogahistory.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-2518",
@@ -96529,7 +96711,8 @@
 "shelves": [
 "everyday-essentials--clothing-closets",
 "housing--furniture-and-move-in-help",
-"everyday-essentials--furniture-and-beds"
+"everyday-essentials--furniture-and-beds",
+"starting-from-zero--clothes"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -96540,7 +96723,10 @@
 "Clothing"
 ],
 "checked_url": "https://www.thevalleybridge.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"starting-from-zero--clothes"
+]
 },
 {
 "id": "TI-2603",
@@ -99578,10 +99764,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2668",
@@ -99611,10 +99801,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2669",
@@ -99644,10 +99838,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2670",
@@ -99677,10 +99875,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2671",
@@ -99710,10 +99912,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2672",
@@ -99743,10 +99949,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2673",
@@ -99776,10 +99986,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2674",
@@ -99809,10 +100023,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2675",
@@ -99842,10 +100060,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2676",
@@ -99875,10 +100097,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2677",
@@ -99908,10 +100134,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2678",
@@ -99941,10 +100171,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2680",
@@ -100074,10 +100308,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2684",
@@ -100107,7 +100345,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -100125,7 +100364,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2685",
@@ -100155,10 +100397,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-2686",
@@ -100386,11 +100632,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--local-history"
+"community-information-and-media--local-history",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-2694",
@@ -101583,7 +101833,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--genealogy-archives"
+"arts-culture-and-hands-on--genealogy-archives",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -101604,7 +101855,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-2732",
@@ -101938,11 +102192,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--hygiene-supplies"
+"everyday-essentials--hygiene-supplies",
+"starting-from-zero--showers-laundry-and-hygiene"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"starting-from-zero--showers-laundry-and-hygiene"
+]
 },
 {
 "id": "TI-2742",
@@ -106229,13 +106487,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"safety-and-crisis-help--crisis-lines"
+"safety-and-crisis-help--crisis-lines",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientOSError)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the agency's own page",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-2872",
@@ -106265,7 +106527,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"addiction-and-recovery--assessment-and-referral"
+"addiction-and-recovery--assessment-and-referral",
+"state-programs--mental-health-and-recovery"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -106274,7 +106537,10 @@
 "Addiction support hotline"
 ],
 "checked_url": "https://oasas.ny.gov/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--mental-health-and-recovery"
+]
 },
 {
 "id": "TI-2874",
@@ -106572,7 +106838,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -106583,7 +106850,10 @@
 "Collection and preservation of county historical materials"
 ],
 "checked_url": "https://www.tiogacountyny.gov/departments/historian/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-2884",
@@ -107201,7 +107471,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"medication-and-coverage--insurance-enrollment"
+"medication-and-coverage--insurance-enrollment",
+"state-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -107215,7 +107486,10 @@
 "Help from brokers"
 ],
 "checked_url": "https://nystateofhealth.ny.gov/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-2900",
@@ -107245,7 +107519,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"medication-and-coverage--insurance-enrollment"
+"medication-and-coverage--insurance-enrollment",
+"federal-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -107261,7 +107536,10 @@
 "Talk to someone"
 ],
 "checked_url": "https://www.medicare.gov",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"federal-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-2901",
@@ -108281,14 +108559,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "The Susquehanna River Archaeological Center (SRAC) is an archaeological center.",
 "checked_url": "https://sracenter.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-2931",
@@ -109368,7 +109650,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"peer-advocates-care-managers-and-navigators--care-managers"
+"peer-advocates-care-managers-and-navigators--care-managers",
+"state-programs--finding-help"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -109377,7 +109660,10 @@
 "Comprehensive care management"
 ],
 "checked_url": "https://health.ny.gov/health_care/medicaid/program/medicaid_health_homes/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--finding-help"
+]
 },
 {
 "id": "TI-2968",
@@ -109407,7 +109693,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"peer-advocates-care-managers-and-navigators--general-information-and-referral"
+"peer-advocates-care-managers-and-navigators--general-information-and-referral",
+"state-programs--finding-help"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -109419,7 +109706,10 @@
 "Local office information"
 ],
 "checked_url": "https://nyconnects.ny.gov/consumersite/",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--finding-help"
+]
 },
 {
 "id": "TI-2969",
@@ -109449,7 +109739,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--supported-employment"
+"disability-and-accessibility--supported-employment",
+"federal-programs--disability"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -109462,7 +109753,10 @@
 ],
 "checked_url": "https://choosework.ssa.gov/about/how-it-works",
 "fill_note": "detail read from the org's own site",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"federal-programs--disability"
+]
 },
 {
 "id": "TI-2972",
@@ -110874,14 +111168,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"child-care-children-and-youth--childcare-subsidies"
+"child-care-children-and-youth--childcare-subsidies",
+"state-programs--children-and-families"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientOSError)",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the agency's page was read in a browser Dec 15, 2026",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--children-and-families"
+]
 },
 {
 "id": "TI-3015",
@@ -110911,13 +111209,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"child-care-children-and-youth--child-care-children-and-youth"
+"child-care-children-and-youth--child-care-children-and-youth",
+"state-programs--children-and-families"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientOSError)",
 "website_status": "the agency's page was read in a browser Dec 15, 2026",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--children-and-families"
+]
 },
 {
 "id": "TI-3017",
@@ -110947,7 +111249,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--vocational-training"
+"employment-and-careers--vocational-training",
+"state-programs--jobs-school-and-training"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -110959,7 +111262,10 @@
 "Community information sessions"
 ],
 "checked_url": "https://www.acces.nysed.gov/vr/southern-tier-district-office",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--jobs-school-and-training"
+]
 },
 {
 "id": "TI-3018",
@@ -111075,7 +111381,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--developmental-disability-services"
+"disability-and-accessibility--developmental-disability-services",
+"state-programs--disability"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -111088,7 +111395,10 @@
 "Self-advocacy and family resources"
 ],
 "checked_url": "https://opwdd.ny.gov/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--disability"
+]
 },
 {
 "id": "TI-3021",
@@ -111118,7 +111428,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--supported-employment"
+"disability-and-accessibility--supported-employment",
+"federal-programs--disability"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -111131,7 +111442,10 @@
 ],
 "checked_url": "https://choosework.ssa.gov/about/how-it-works",
 "fill_note": "detail read from the org's own site",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"federal-programs--disability"
+]
 },
 {
 "id": "TI-3022",
@@ -112560,13 +112874,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--farmers-markets"
+"groceries-and-food-stores--farmers-markets",
+"state-programs--food"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The New York State Department of Agriculture and Markets page is about farmers' markets.",
 "checked_url": "https://agriculture.ny.gov/farmersmarkets",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--food"
+]
 },
 {
 "id": "TI-3063",
@@ -112802,13 +113120,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://tiogahistory.org/volunteer/",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-3075",
@@ -112875,7 +113197,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -112885,7 +113208,10 @@
 "Group and private tours"
 ],
 "checked_url": "https://waverlymuseum.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-3077",
@@ -113406,7 +113732,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"coming-home-reentry--parole-and-probation"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -113421,7 +113748,10 @@
 "Online or phone payments for restitution, fines, and fees"
 ],
 "checked_url": "https://www.tiogacountyny.gov/departments/probation/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"coming-home-reentry--parole-and-probation"
+]
 },
 {
 "id": "TI-3092",
@@ -125134,7 +125464,8 @@
 "fallbackFor": "",
 "shelves": [
 "housing-vouchers-and-application-help--voucher-application-help",
-"housing-vouchers-and-application-help--housing-choice-vouchers"
+"housing-vouchers-and-application-help--housing-choice-vouchers",
+"state-programs--housing-and-rent"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -125151,7 +125482,10 @@
 "shelves_was": [
 "housing-vouchers-and-application-help--voucher-application-help"
 ],
-"entry_note": "Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"state-programs--housing-and-rent"
+]
 },
 {
 "id": "TI-3424",
@@ -125183,7 +125517,8 @@
 "shelves": [
 "housing-vouchers-and-application-help--housing-choice-vouchers",
 "housing--rental-applications-and-waiting-lists",
-"housing-vouchers-and-application-help--other-rental-assistance-programs"
+"housing-vouchers-and-application-help--other-rental-assistance-programs",
+"state-programs--housing-and-rent"
 ],
 "date_checked": "",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -125191,7 +125526,10 @@
 "housing-vouchers-and-application-help--housing-choice-vouchers",
 "housing--rental-applications-and-waiting-lists"
 ],
-"entry_note": "Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"state-programs--housing-and-rent"
+]
 },
 {
 "id": "TI-3425",
@@ -125317,13 +125655,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--senior-discounts"
+"seniors-and-veterans-discounts--senior-discounts",
+"state-programs--passes-and-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "New York State Parks and Historic Sites offer visitors places to explore and enjoy outdoor activities.",
 "checked_url": "https://parks.ny.gov/visit/passes/golden-park-program",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--passes-and-discounts"
+]
 },
 {
 "id": "TI-3428",
@@ -125353,7 +125695,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--discount-programs-and-memberships"
+"seniors-and-veterans-discounts--discount-programs-and-memberships",
+"state-programs--passes-and-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -125364,7 +125707,10 @@
 "Digital pass option"
 ],
 "checked_url": "https://parks.ny.gov/visit/passes/empire-pass",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--passes-and-discounts"
+]
 },
 {
 "id": "TI-3429",
@@ -125394,13 +125740,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--veteran-discounts"
+"seniors-and-veterans-discounts--veteran-discounts",
+"state-programs--passes-and-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The New York State Parks and Historic Sites page provides information about passes.",
 "checked_url": "https://parks.ny.gov/visit/passes",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--passes-and-discounts"
+]
 },
 {
 "id": "TI-3430",
@@ -125430,12 +125780,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--veteran-discounts"
+"seniors-and-veterans-discounts--veteran-discounts",
+"state-programs--passes-and-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://parks.ny.gov/visit/passes/lifetime-liberty-pass",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--passes-and-discounts"
+]
 },
 {
 "id": "TI-3431",
@@ -125465,7 +125819,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--discount-programs-and-memberships"
+"seniors-and-veterans-discounts--discount-programs-and-memberships",
+"state-programs--passes-and-discounts"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -125479,7 +125834,10 @@
 "Discounts on camping and cabin rentals at most State Park and DEC campgrounds"
 ],
 "checked_url": "https://parks.ny.gov/visit/passes/access-pass",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--passes-and-discounts"
+]
 },
 {
 "id": "TI-3432",
@@ -125973,11 +126331,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--roadside-attractions"
+"travel-and-local-attractions--roadside-attractions",
+"landmarks-and-historic-places--roadside-attractions"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"landmarks-and-historic-places--roadside-attractions"
+]
 },
 {
 "id": "TI-3446",
@@ -126007,11 +126369,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--roadside-attractions"
+"travel-and-local-attractions--roadside-attractions",
+"landmarks-and-historic-places--roadside-attractions"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"landmarks-and-historic-places--roadside-attractions"
+]
 },
 {
 "id": "TI-3447",
@@ -126041,11 +126407,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--roadside-attractions"
+"travel-and-local-attractions--roadside-attractions",
+"landmarks-and-historic-places--roadside-attractions"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"landmarks-and-historic-places--roadside-attractions"
+]
 },
 {
 "id": "TI-3448",
@@ -127782,7 +128152,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"coming-home-reentry--jails-prisons-and-visiting"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -127796,7 +128167,10 @@
 "Holds a NYS Department of Health food service permit (institution food service); last inspected 2026-06-04."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"coming-home-reentry--jails-prisons-and-visiting"
+]
 },
 {
 "id": "TI-3500",
@@ -128956,13 +129330,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--snap-and-wic"
+"food-assistance--snap-and-wic",
+"state-programs--food"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientOSError)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the agency's own page",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--food"
+]
 },
 {
 "id": "TI-3533",
@@ -130090,14 +130468,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--advocacy"
+"disability-and-accessibility--advocacy",
+"state-programs--disability"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "ICAN is identified on the New York State Department of Health site as a FIDA ombudsman.",
 "checked_url": "https://www.health.ny.gov/health_care/medicaid/redesign/fida/ican.htm",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--disability"
+]
 },
 {
 "id": "TI-3569",
@@ -131371,7 +131753,8 @@
 "shelves": [
 "disability-and-accessibility--equipment-lending",
 "disability-and-accessibility--assistive-technology",
-"education-and-learning--technology-lending"
+"education-and-learning--technology-lending",
+"starting-from-zero--computers-printing-and-charging"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -131394,7 +131777,10 @@
 "fill_note": "detail read from the org's own site",
 "hours_note": "From the organization's website (https://stic-cil.org), read 2026-12-18. Call ahead.",
 "hours_source": "https://stic-cil.org",
-"entry_note": "Watcher farm hours (Runt's method, Dan Dec 17)"
+"entry_note": "Watcher farm hours (Runt's method, Dan Dec 17)",
+"cross_shelved": [
+"starting-from-zero--computers-printing-and-charging"
+]
 },
 {
 "id": "TI-3602",
@@ -132940,7 +133326,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--clothing-closets"
+"everyday-essentials--clothing-closets",
+"starting-from-zero--clothes"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -132948,7 +133335,10 @@
 "hours_source": "catholiccharitiestt.org",
 "hours_checked": "2026-12-17",
 "hours_note": "Same office as the Nichols Food Pantry. Mondays: emergencies and appointments only.",
-"entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)"
+"entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)",
+"cross_shelved": [
+"starting-from-zero--clothes"
+]
 },
 {
 "id": "TI-3650",
@@ -138226,7 +138616,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--chronic-disease-programs"
+"healthcare--chronic-disease-programs",
+"federal-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -138240,7 +138631,10 @@
 "Community education materials"
 ],
 "checked_url": "https://www.nimh.nih.gov/health",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"federal-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-3829",
@@ -138731,10 +139125,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"rehabilitation-and-daily-care--nursing-and-rehabilitation-centers"
+"rehabilitation-and-daily-care--nursing-and-rehabilitation-centers",
+"federal-programs--health-coverage-and-care"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"federal-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-3844",
@@ -139351,7 +139749,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"state-programs--older-adults"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -139367,7 +139766,10 @@
 ],
 "checked_url": "https://www.health.ny.gov/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--older-adults"
+]
 },
 {
 "id": "TI-3861",
@@ -139849,7 +140251,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"federal-programs--older-adults"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -139862,7 +140265,10 @@
 "Effects on consciousness"
 ],
 "checked_url": "https://www.ninds.nih.gov/health-information/disorders/traumatic-brain-injury-tbi",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"federal-programs--older-adults"
+]
 },
 {
 "id": "TI-3877",
@@ -140365,10 +140771,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"federal-programs--older-adults"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"federal-programs--older-adults"
+]
 },
 {
 "id": "TI-3891",
@@ -140860,10 +141270,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"federal-programs--older-adults"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"federal-programs--older-adults"
+]
 },
 {
 "id": "TI-3906",
@@ -140960,10 +141374,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"rehabilitation-and-daily-care--medical-equipment"
+"rehabilitation-and-daily-care--medical-equipment",
+"starting-from-zero--a-phone-number"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"starting-from-zero--a-phone-number"
+]
 },
 {
 "id": "TI-3909",
@@ -141487,13 +141905,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"federal-programs--older-adults"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The Administration on Aging is part of the Administration for Community Living. The site lists aging-related programs and policy areas, including nutrition, caregiving, and support for older adults.",
 "checked_url": "https://acl.gov/about-acl/administration-aging",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"federal-programs--older-adults"
+]
 },
 {
 "id": "TI-3924",
@@ -141975,14 +142397,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"state-programs--older-adults"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientOSError)",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the agency's page was read in a browser Dec 15, 2026",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--older-adults"
+]
 },
 {
 "id": "TI-3937",
@@ -142049,11 +142475,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"dental-vision-and-hearing--optometry-and-ophthalmology"
+"dental-vision-and-hearing--optometry-and-ophthalmology",
+"state-programs--health-coverage-and-care"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-3939",
@@ -142566,7 +142996,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"medication-and-coverage--prescription-assistance"
+"medication-and-coverage--prescription-assistance",
+"state-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -142578,7 +143009,10 @@
 ],
 "checked_url": "https://www.health.ny.gov/health_care/epic/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-3953",
@@ -142608,11 +143042,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"state-programs--older-adults"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--older-adults"
+]
 },
 {
 "id": "TI-3954",
@@ -142642,7 +143080,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"rehabilitation-and-daily-care--nursing-and-rehabilitation-centers"
+"rehabilitation-and-daily-care--nursing-and-rehabilitation-centers",
+"state-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -142654,7 +143093,10 @@
 "Handles nursing home discharge appeals"
 ],
 "checked_url": "https://www.health.ny.gov/facilities/nursing/complaints.htm",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-3955",
@@ -143147,11 +143589,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"rehabilitation-and-daily-care--medical-equipment"
+"rehabilitation-and-daily-care--medical-equipment",
+"starting-from-zero--a-phone-number"
 ],
 "date_checked": "",
 "placed_by": "",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"starting-from-zero--a-phone-number"
+]
 },
 {
 "id": "TI-3968",
@@ -143219,12 +143665,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--disability-rights"
+"legal-help-and-rights--disability-rights",
+"federal-programs--rights-complaints-and-safety"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "checked_url": "https://www.consumerfinance.gov/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"federal-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-3970",
@@ -143254,14 +143704,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--financial-counseling"
+"money-bills-and-benefits--financial-counseling",
+"state-programs--cash-bills-and-taxes"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The Office of the New York State Comptroller has a page about unclaimed funds.",
 "checked_url": "https://www.osc.ny.gov/unclaimed-funds",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-3971",
@@ -143422,7 +143876,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"employment-and-careers--job-boards-and-centers"
+"employment-and-careers--job-boards-and-centers",
+"state-programs--jobs-school-and-training"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -143432,7 +143887,10 @@
 ],
 "checked_url": "https://opwdd.ny.gov/types-services/your-employment-path",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--jobs-school-and-training"
+]
 },
 {
 "id": "TI-3975",
@@ -143462,11 +143920,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--developmental-disability-services"
+"disability-and-accessibility--developmental-disability-services",
+"state-programs--disability"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--disability"
+]
 },
 {
 "id": "TI-3976",
@@ -143496,7 +143958,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--developmental-disability-services"
+"disability-and-accessibility--developmental-disability-services",
+"state-programs--disability"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -143510,7 +143973,10 @@
 ],
 "checked_url": "https://opwdd.ny.gov/types-services/housing-supports",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--disability"
+]
 },
 {
 "id": "TI-3977",
@@ -144828,14 +145294,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"safety-and-crisis-help--victim-advocacy"
+"safety-and-crisis-help--victim-advocacy",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientOSError)",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the agency's page was read in a browser Dec 15, 2026",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-4014",
@@ -144865,13 +145335,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"rehabilitation-and-daily-care--home-health"
+"rehabilitation-and-daily-care--home-health",
+"state-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "overview": "The page is titled New York Independent Assessor Program (NYIAP) and is on the New York State Department of Health website. The provided text does not describe the program or its services.",
 "checked_url": "https://www.health.ny.gov/health_care/medicaid/redesign/nyiap/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-4015",
@@ -144936,10 +145410,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--civil-rights"
+"legal-help-and-rights--civil-rights",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-4017",
@@ -145040,10 +145518,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--disability-rights"
+"legal-help-and-rights--disability-rights",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-4020",
@@ -145230,7 +145712,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--independent-living"
+"disability-and-accessibility--independent-living",
+"state-programs--disability"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -145245,7 +145728,10 @@
 ],
 "checked_url": "https://opwdd.ny.gov/get-started/front-door",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--disability"
+]
 },
 {
 "id": "TI-4025",
@@ -145996,10 +146482,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"veterans--va-claims-and-disability-compensation"
+"veterans--va-claims-and-disability-compensation",
+"federal-programs--veterans"
 ],
 "date_checked": "",
-"placed_by": " | Otis Dec 16, 2026: name corrected; 800-827-1000 is the VA benefits hotline per va.gov/contact-us"
+"placed_by": " | Otis Dec 16, 2026: name corrected; 800-827-1000 is the VA benefits hotline per va.gov/contact-us",
+"cross_shelved": [
+"federal-programs--veterans"
+]
 },
 {
 "id": "TI-4046",
@@ -146647,10 +147137,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"rehabilitation-and-daily-care--medical-equipment"
+"rehabilitation-and-daily-care--medical-equipment",
+"starting-from-zero--a-phone-number"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"starting-from-zero--a-phone-number"
+]
 },
 {
 "id": "TI-4065",
@@ -146812,7 +147306,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"federal-programs--older-adults"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -146827,7 +147322,10 @@
 "Help finding government services"
 ],
 "checked_url": "https://www.usa.gov",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"federal-programs--older-adults"
+]
 },
 {
 "id": "TI-4070",
@@ -147268,7 +147766,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--reproductive-health"
+"healthcare--reproductive-health",
+"state-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -147282,7 +147781,10 @@
 ],
 "checked_url": "https://www.health.ny.gov/diseases/aids/general/about/nyscondom.htm",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-4082",
@@ -147312,14 +147814,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"directories-and-networks--211-and-helplines"
+"directories-and-networks--211-and-helplines",
+"state-programs--finding-help"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "The New York State Department of Health AIDS Institute provides information about drug user health.",
 "checked_url": "https://www.health.ny.gov/diseases/aids/general/about/drug_user_health.htm",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--finding-help"
+]
 },
 {
 "id": "TI-4083",
@@ -147349,14 +147855,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"state-programs--older-adults"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "This page is about the New York State AIDS Institute’s health care services.",
 "checked_url": "https://www.health.ny.gov/diseases/aids/general/about/healthcare.htm",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--older-adults"
+]
 },
 {
 "id": "TI-4084",
@@ -147581,7 +148091,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"medication-and-coverage--prescription-assistance"
+"medication-and-coverage--prescription-assistance",
+"state-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -147592,7 +148103,10 @@
 ],
 "checked_url": "https://www.health.ny.gov/health_care/epic/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"state-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-4091",
@@ -148356,10 +148870,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"disability-and-accessibility--developmental-disability-services"
+"disability-and-accessibility--developmental-disability-services",
+"state-programs--disability"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"state-programs--disability"
+]
 },
 {
 "id": "TI-K003",
@@ -148652,10 +149170,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"peer-advocates-care-managers-and-navigators--care-managers"
+"peer-advocates-care-managers-and-navigators--care-managers",
+"state-programs--finding-help"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"state-programs--finding-help"
+]
 },
 {
 "id": "TI-K012",
@@ -148793,13 +149315,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--adult-day-care"
+"seniors--adult-day-care",
+"state-programs--older-adults"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The New York State Department of Health page is titled “Child and Adult Care Food Program - CACFP.” The supplied site text does not describe the program’s services or how to access them.",
 "checked_url": "https://www.health.ny.gov/prevention/nutrition/cacfp/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--older-adults"
+]
 },
 {
 "id": "TI-K017",
@@ -149106,7 +149632,8 @@
 "fallbackFor": "",
 "shelves": [
 "veterans--veteran-employment",
-"veterans--military-spouse-employment"
+"veterans--military-spouse-employment",
+"state-programs--veterans"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -149119,7 +149646,10 @@
 "Referrals to workforce system services"
 ],
 "checked_url": "https://dol.ny.gov/services-veterans",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--veterans"
+]
 },
 {
 "id": "TI-K025",
@@ -149149,13 +149679,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--clothing-closets"
+"everyday-essentials--clothing-closets",
+"starting-from-zero--clothes"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.facebook.com/login/?next=https://www.facebook.com/Apalachin-United-Methodist-Church-182005088509525",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"starting-from-zero--clothes"
+]
 },
 {
 "id": "TI-K026",
@@ -151169,7 +151703,8 @@
 "shelves": [
 "food-assistance--food-pantries",
 "everyday-essentials--diapers-and-infant-gear",
-"everyday-essentials--hygiene-supplies"
+"everyday-essentials--hygiene-supplies",
+"starting-from-zero--showers-laundry-and-hygiene"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -151183,7 +151718,10 @@
 "food-assistance--food-pantries",
 "everyday-essentials--diapers-and-infant-gear"
 ],
-"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)"
+"entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)",
+"cross_shelved": [
+"starting-from-zero--showers-laundry-and-hygiene"
+]
 },
 {
 "id": "TI-4113",
@@ -152727,7 +153265,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--museums"
+"arts-culture-and-hands-on--museums",
+"landmarks-and-historic-places--museums",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -152752,7 +153292,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives",
+"landmarks-and-historic-places--museums"
+]
 },
 {
 "id": "TI-4148",
@@ -153716,11 +154260,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "TI-4170",
@@ -154342,12 +154890,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"professional-and-business-services--shipping-and-mail"
+"professional-and-business-services--shipping-and-mail",
+"starting-from-zero--mail-and-an-address"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
 "moved_from": [
 "legal-help-and-rights--vital-records"
+],
+"cross_shelved": [
+"starting-from-zero--mail-and-an-address"
 ]
 },
 {
@@ -154709,7 +155261,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"safety-and-crisis-help--victim-advocacy"
+"safety-and-crisis-help--victim-advocacy",
+"coming-home-reentry--parole-and-probation"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -154727,6 +155280,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "safety-and-crisis-help--domestic-violence-services"
+],
+"cross_shelved": [
+"coming-home-reentry--parole-and-probation"
 ]
 },
 {
@@ -155058,7 +155614,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--historical-sites"
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historical-societies-and-archives",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -155068,6 +155626,10 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "legal-help-and-rights--legal-aid"
+],
+"cross_shelved": [
+"landmarks-and-historic-places--historic-sites-and-landmarks",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ]
 },
 {
@@ -155478,7 +156040,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--courts"
+"government-and-public-services--courts",
+"coming-home-reentry--parole-and-probation"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -155496,6 +156059,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "legal-help-and-rights--legal-aid"
+],
+"cross_shelved": [
+"coming-home-reentry--parole-and-probation"
 ]
 },
 {
@@ -157082,7 +157648,8 @@
 "fallbackFor": "",
 "shelves": [
 "legal-help-and-rights--consumer-rights",
-"money-bills-and-benefits--stolen-benefits-and-scams"
+"money-bills-and-benefits--stolen-benefits-and-scams",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified; Otis Dec 16, 2026: cross-placed for Tioga depth; the record's own text names this service",
@@ -157096,6 +157663,9 @@
 "fill_note": "detail read from the org's own site",
 "moved_from": [
 "addiction-and-recovery--outpatient-treatment"
+],
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
 ]
 },
 {
@@ -157759,7 +158329,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"child-care-children-and-youth--youth-leadership"
+"child-care-children-and-youth--youth-leadership",
+"coming-home-reentry--parole-and-probation"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -157777,6 +158348,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "housing--housing-navigation"
+],
+"cross_shelved": [
+"coming-home-reentry--parole-and-probation"
 ]
 },
 {
@@ -157807,7 +158381,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"addiction-and-recovery--assessment-and-referral"
+"addiction-and-recovery--assessment-and-referral",
+"coming-home-reentry--parole-and-probation"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -157821,7 +158396,10 @@
 "Probation Officer monitoring"
 ],
 "checked_url": "https://tiogacountyny.gov/departments/probation/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"coming-home-reentry--parole-and-probation"
+]
 },
 {
 "id": "TI-4383",
@@ -158016,7 +158594,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"transportation-and-getting-around--vehicle-repair-and-fuel-assistance"
+"transportation-and-getting-around--vehicle-repair-and-fuel-assistance",
+"state-programs--getting-around"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -158025,7 +158604,10 @@
 "LGBTQ provider directory"
 ],
 "checked_url": "https://healthweb-back.health.ny.gov/community/lgbt/provider_directory/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--getting-around"
+]
 },
 {
 "id": "TI-4388",
@@ -158419,7 +159001,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"addiction-and-recovery--overdose-prevention"
+"addiction-and-recovery--overdose-prevention",
+"state-programs--mental-health-and-recovery"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -158434,6 +159017,9 @@
 "fill_note": "detail read from the org's own site",
 "moved_from": [
 "addiction-and-recovery--outpatient-treatment"
+],
+"cross_shelved": [
+"state-programs--mental-health-and-recovery"
 ]
 },
 {
@@ -158709,13 +159295,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"child-care-children-and-youth--developmental-screening"
+"child-care-children-and-youth--developmental-screening",
+"coming-home-reentry--parole-and-probation"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "mental-health--counseling"
+],
+"cross_shelved": [
+"coming-home-reentry--parole-and-probation"
 ]
 },
 {
@@ -159048,13 +159638,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--reentry-rights"
+"legal-help-and-rights--reentry-rights",
+"coming-home-reentry--reentry-programs"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "housing--housing-navigation"
+],
+"cross_shelved": [
+"coming-home-reentry--reentry-programs"
 ]
 },
 {
@@ -159246,7 +159840,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"child-care-children-and-youth--childcare-subsidies"
+"child-care-children-and-youth--childcare-subsidies",
+"state-programs--children-and-families"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -159259,7 +159854,10 @@
 "moved_from": [
 "child-care-children-and-youth--parenting-classes-and-family-resource-centers"
 ],
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--children-and-families"
+]
 },
 {
 "id": "TI-4418",
@@ -159420,7 +160018,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--civil-rights"
+"legal-help-and-rights--civil-rights",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -159429,6 +160028,9 @@
 "fill_note": "detail read from the org's own site",
 "moved_from": [
 "legal-help-and-rights--legal-aid"
+],
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
 ]
 },
 {
@@ -160914,7 +161516,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--hygiene-supplies"
+"everyday-essentials--hygiene-supplies",
+"starting-from-zero--showers-laundry-and-hygiene"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -160926,7 +161529,10 @@
 "hours_checked": "2026-12-17",
 "hours_note": "Walk-ins welcome.",
 "source_was": "https://tiogacountyny.com/media/hh4hjdvl/public-health-hhs-committee-packet-5-6-25.pdf",
-"entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)"
+"entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)",
+"cross_shelved": [
+"starting-from-zero--showers-laundry-and-hygiene"
+]
 },
 {
 "id": "TI-4459",
@@ -161051,7 +161657,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--reentry-rights"
+"legal-help-and-rights--reentry-rights",
+"coming-home-reentry--jails-prisons-and-visiting",
+"coming-home-reentry--reentry-programs"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -161069,6 +161677,10 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "mental-health--counseling"
+],
+"cross_shelved": [
+"coming-home-reentry--jails-prisons-and-visiting",
+"coming-home-reentry--reentry-programs"
 ]
 },
 {
@@ -161671,13 +162283,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--legal-aid"
+"legal-help-and-rights--legal-aid",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The New York State Department of State page is about the Office for New Americans.",
 "checked_url": "https://dos.ny.gov/office-new-americans",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-4476",
@@ -162320,7 +162936,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--worker-rights"
+"legal-help-and-rights--worker-rights",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -162337,6 +162954,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "legal-help-and-rights--legal-aid"
+],
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
 ]
 },
 {
@@ -162520,7 +163140,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--criminal-defense-and-public-defenders"
+"legal-help-and-rights--criminal-defense-and-public-defenders",
+"coming-home-reentry--public-defenders",
+"coming-home-reentry--parole-and-probation"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -162538,7 +163160,11 @@
 "Restitution for crime victims"
 ],
 "checked_url": "https://tiogacountyny.gov/departments/probation/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"coming-home-reentry--parole-and-probation",
+"coming-home-reentry--public-defenders"
+]
 },
 {
 "id": "TI-4497",
@@ -163733,12 +164359,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--reentry-rights"
+"legal-help-and-rights--reentry-rights",
+"state-programs--rights-complaints-and-safety",
+"coming-home-reentry--reentry-programs"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
 "moved_from": [
 "legal-help-and-rights--legal-aid"
+],
+"cross_shelved": [
+"coming-home-reentry--reentry-programs",
+"state-programs--rights-complaints-and-safety"
 ]
 },
 {
@@ -163855,7 +164487,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--public-benefits"
+"money-bills-and-benefits--public-benefits",
+"federal-programs--cash-bills-and-taxes"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -163863,7 +164496,10 @@
 "safety-and-crisis-help--domestic-violence-services"
 ],
 "website_status": "the agency's page was read in a browser Dec 15, 2026",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"federal-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4529",
@@ -164423,7 +165059,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--criminal-defense-and-public-defenders"
+"legal-help-and-rights--criminal-defense-and-public-defenders",
+"coming-home-reentry--public-defenders"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -164433,7 +165070,10 @@
 ],
 "overview": "This is the Tioga County Public Defender department page. The supplied text does not describe the department’s work or identify the Waverly office.",
 "checked_url": "https://www.tiogacountyny.gov/departments/public-defender/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"coming-home-reentry--public-defenders"
+]
 },
 {
 "id": "TI-4543",
@@ -165119,7 +165759,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"everyday-essentials--hygiene-supplies"
+"everyday-essentials--hygiene-supplies",
+"starting-from-zero--showers-laundry-and-hygiene"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -165133,7 +165774,10 @@
 "hours_source": "berkshirefreelibrary.org",
 "hours_checked": "2026-12-17",
 "hours_note": "Library hours (the products are at the library).",
-"entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)"
+"entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)",
+"cross_shelved": [
+"starting-from-zero--showers-laundry-and-hygiene"
+]
 },
 {
 "id": "TI-4560",
@@ -165281,7 +165925,8 @@
 "fallbackFor": "",
 "shelves": [
 "legal-help-and-rights--civil-rights",
-"legal-help-and-rights--worker-rights"
+"legal-help-and-rights--worker-rights",
+"state-programs--rights-complaints-and-safety"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -165294,6 +165939,9 @@
 "fill_note": "detail read from the org's own site",
 "moved_from": [
 "legal-help-and-rights--legal-aid"
+],
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
 ]
 },
 {
@@ -165325,7 +165973,8 @@
 "fallbackFor": "",
 "shelves": [
 "public-facilities-and-utilities--public-computers",
-"technology-and-communications--public-wi-fi"
+"technology-and-communications--public-wi-fi",
+"starting-from-zero--computers-printing-and-charging"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
@@ -165340,6 +165989,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "housing--housing-navigation"
+],
+"cross_shelved": [
+"starting-from-zero--computers-printing-and-charging"
 ]
 },
 {
@@ -165984,7 +166636,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-vouchers"
+"food-assistance--food-vouchers",
+"state-programs--food"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -165997,7 +166650,10 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--food"
+]
 },
 {
 "id": "TI-4582",
@@ -166430,7 +167086,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"medication-and-coverage--insurance-enrollment"
+"medication-and-coverage--insurance-enrollment",
+"state-programs--health-coverage-and-care"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: state health-plan marketplace misfiled under Mental health counseling (Maxine \"Plan Changed Mid-Treatment\")",
@@ -166448,7 +167105,10 @@
 ],
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"state-programs--health-coverage-and-care"
+]
 },
 {
 "id": "TI-4591",
@@ -166774,7 +167434,8 @@
 "category": "Seniors",
 "source": "https://eldercare.acl.gov",
 "shelves": [
-"seniors--senior-benefits"
+"seniors--senior-benefits",
+"federal-programs--older-adults"
 ],
 "checked_url": "https://eldercare.acl.gov/home",
 "date_checked": "2026-12-14",
@@ -166785,7 +167446,10 @@
 "services": [
 "Find a resource"
 ],
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"federal-programs--older-adults"
+]
 },
 {
 "id": "TI-4600",
@@ -167498,13 +168162,17 @@
 "category": "Parks & Outdoor Places",
 "source": "https://parks.ny.gov/visit/state-parks/two-rivers-state-park-recreation-area",
 "shelves": [
-"parks-and-outdoor-places--scenic-overlooks"
+"parks-and-outdoor-places--scenic-overlooks",
+"landmarks-and-historic-places--scenic-views"
 ],
 "checked_url": "https://parks.ny.gov/visit/state-parks/two-rivers-state-park-recreation-area",
 "date_checked": "",
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 31662",
-"added": "2026-12-14"
+"added": "2026-12-14",
+"cross_shelved": [
+"landmarks-and-historic-places--scenic-views"
+]
 },
 {
 "id": "TI-4626",
@@ -169354,7 +170022,8 @@
 "lane": "Legal Help & Rights",
 "sub": "Court forms",
 "shelves": [
-"legal-help-and-rights--court-forms"
+"legal-help-and-rights--court-forms",
+"state-programs--rights-complaints-and-safety"
 ],
 "who": "People filing in Tioga County Family Court, with or without a lawyer.",
 "what": "Form petitions are available from the Family Court Clerk. File in person at the intake window (Mon-Fri 8:30 AM-4:30 PM), by mail to PO Box 10, Owego, NY 13827, or online through the courts' EDDS system as a PDF. Petitions cannot be emailed or faxed. Support petitions need a notarized petition, financial disclosure, a copy of any current order, and an intake sheet. The Tioga County Support Collection Unit can help prepare a support petition by appointment. The court does not give legal advice.",
@@ -169364,7 +170033,10 @@
 "date_checked": "2026-12-16",
 "placed_by": "Otis Dec 16, 2026: new from the court's own page",
 "verification": "court page read 2026-12-16",
-"added": "2026-12-16"
+"added": "2026-12-16",
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-O005",
@@ -169379,7 +170051,9 @@
 "lane": "Legal Help & Rights",
 "sub": "Record sealing",
 "shelves": [
-"legal-help-and-rights--record-sealing"
+"legal-help-and-rights--record-sealing",
+"state-programs--rights-complaints-and-safety",
+"coming-home-reentry--record-sealing-and-rap-sheets"
 ],
 "who": "Anyone with a New York arrest or conviction record, including Tioga County cases.",
 "what": "The New York courts' own guide to criminal records and sealing: which records seal automatically after a good result, which violations and traffic infractions are partly sealed, how to fix a record that should have been sealed, sealing after 10 years (CPL 160.59) and drug-related sealing (CPL 160.58), with the forms. Under the Clean Slate Act the courts have until November 16, 2027 to seal eligible convictions automatically (nycourts.gov/cleanslate).",
@@ -169389,7 +170063,11 @@
 "date_checked": "2026-12-16",
 "placed_by": "Otis Dec 16, 2026: new from the courts' own page",
 "verification": "court page read 2026-12-16",
-"added": "2026-12-16"
+"added": "2026-12-16",
+"cross_shelved": [
+"coming-home-reentry--record-sealing-and-rap-sheets",
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-O006",
@@ -169508,14 +170186,18 @@
 "sub": "Document fees",
 "shelves": [
 "everyday-essentials--document-fees",
-"professional-and-business-services--notaries"
+"professional-and-business-services--notaries",
+"starting-from-zero--id-and-birth-certificates"
 ],
 "who": "Anyone needing county records, notary service or a passport application.",
 "what": "Free notary service (bring photo ID). Passport applications: the processing fee is $35 and passport photos are $12; arrive by 3:45 PM. Copies of a divorce judgment for divorces started in Tioga County come from the Clerk (not online). Certified copy of a business certificate (DBA) is $5. Birth, death and marriage certificates are kept by the town or village clerk where the event happened, not the County Clerk. The full fee schedule is on the Clerk's page.",
 "description": "County Clerk: free notary, $35 passport processing, $12 photos, certified copies; birth/death/marriage records are at town or village clerks.",
 "placed_by": "Otis Dec 16, 2026: new from the provider's own page; Otis Dec 16, 2026: Tioga depth pass 8; placed from the provider's own pages",
 "source": "https://www.tiogacountyny.com/departments/county-clerk/",
-"checked_url": "https://www.tiogacountyny.com/departments/county-clerk/"
+"checked_url": "https://www.tiogacountyny.com/departments/county-clerk/",
+"cross_shelved": [
+"starting-from-zero--id-and-birth-certificates"
+]
 },
 {
 "county": "Tioga",
@@ -169686,11 +170368,15 @@
 "lane": "Employment & Careers",
 "sub": "Working papers",
 "shelves": [
-"employment-and-careers--working-papers"
+"employment-and-careers--working-papers",
+"state-programs--jobs-school-and-training"
 ],
 "who": "Young people aged 14-17 who want a job in New York State.",
 "what": "Teens 14-17 need working papers to hold a job. Ask your school's guidance office for the application; if you are not in school, go to the nearest school where you live, which must give you one. Fill it out, have a parent or guardian sign it, and return it to the guidance office. Minors can also apply where they work. Your employer keeps the certificate on file while you work there.",
-"description": "How teens 14-17 get New York working papers: through the school guidance office."
+"description": "How teens 14-17 get New York working papers: through the school guidance office.",
+"cross_shelved": [
+"state-programs--jobs-school-and-training"
+]
 },
 {
 "id": "TI-O018",
@@ -170084,7 +170770,8 @@
 "lane": "Veterans",
 "sub": "Military legal help",
 "shelves": [
-"veterans--military-legal-help"
+"veterans--military-legal-help",
+"federal-programs--veterans"
 ],
 "who": "Veterans and service members.",
 "what": "The VA's guide to free legal help: legal clinics run inside VA facilities, StatesideLegal.org, ABA Free Legal Answers, VetLex and ABA pro bono programs for veterans. The Veterans Justice Outreach Specialist at your nearest VA Medical Center can point you to local clinics and legal aid. VA benefits line 1-800-827-1000.",
@@ -170096,7 +170783,10 @@
 "date_checked": "2026-12-16",
 "placed_by": "Otis Dec 16, 2026: new from the provider's own page",
 "verification": "provider page read 2026-12-16",
-"added": "2026-12-16"
+"added": "2026-12-16",
+"cross_shelved": [
+"federal-programs--veterans"
+]
 },
 {
 "id": "TI-O033",
@@ -170138,7 +170828,8 @@
 "lane": "Veterans",
 "sub": "School transitions",
 "shelves": [
-"veterans--school-transitions"
+"veterans--school-transitions",
+"federal-programs--veterans"
 ],
 "who": "Children of active-duty military families moving between schools. All 50 states, including New York, are in the compact.",
 "what": "The Interstate Compact on Educational Opportunity for Military Children helps military kids who move: schools accept copies of records until official ones arrive, families get 30 days to meet new vaccine rules, kids keep their grade and advanced placement, and seniors can still graduate on time. Military OneSource consultants answer school questions 24/7 at 800-342-9647, and each installation has a school liaison.",
@@ -170150,7 +170841,10 @@
 "date_checked": "2026-12-16",
 "placed_by": "Otis Dec 16, 2026: new from the provider's own page",
 "verification": "provider page read 2026-12-16",
-"added": "2026-12-16"
+"added": "2026-12-16",
+"cross_shelved": [
+"federal-programs--veterans"
+]
 },
 {
 "id": "TI-COOL-01",
@@ -170573,7 +171267,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--town-and-village-offices"
+"government-and-public-services--town-and-village-offices",
+"landmarks-and-historic-places--historical-societies-and-archives"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 16 (moved from the Broome Hub; Tioga place)",
@@ -170582,7 +171277,10 @@
 "overview": "The page is titled “Candor Historical Society - Home.” It does not state what the society does.",
 "moved_from_hub": "broome P-20018",
 "refresh_card": true,
-"internal_note": "Town filled from name (Dec 17 Sarge)."
+"internal_note": "Town filled from name (Dec 17 Sarge).",
+"cross_shelved": [
+"landmarks-and-historic-places--historical-societies-and-archives"
+]
 },
 {
 "id": "TI-FROMB-20072",
@@ -171219,10 +171917,14 @@
 "sub": "Domestic violence services",
 "shelves": [
 "safety-and-crisis-help--domestic-violence-services",
-"safety-and-crisis-help--sexual-assault-support"
+"safety-and-crisis-help--sexual-assault-support",
+"state-programs--rights-complaints-and-safety"
 ],
 "added": "2026-12-17",
-"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)",
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-4702",
@@ -171242,10 +171944,14 @@
 "lane": "Safety & Crisis Help",
 "sub": "Victim advocacy",
 "shelves": [
-"safety-and-crisis-help--victim-advocacy"
+"safety-and-crisis-help--victim-advocacy",
+"state-programs--rights-complaints-and-safety"
 ],
 "added": "2026-12-17",
-"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)",
+"cross_shelved": [
+"state-programs--rights-complaints-and-safety"
+]
 },
 {
 "id": "TI-4703",
@@ -171497,10 +172203,14 @@
 "lane": "Legal Help & Rights",
 "sub": "Record sealing",
 "shelves": [
-"legal-help-and-rights--record-sealing"
+"legal-help-and-rights--record-sealing",
+"coming-home-reentry--record-sealing-and-rap-sheets"
 ],
 "added": "2026-12-17",
-"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)"
+"entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026)",
+"cross_shelved": [
+"coming-home-reentry--record-sealing-and-rap-sheets"
+]
 },
 {
 "id": "TI-4714",
@@ -171543,12 +172253,16 @@
 "sub": "Fair loans & credit builders",
 "category": "Fair loans & credit builders",
 "shelves": [
-"banking-and-personal-finance--fair-loans-and-credit-builders"
+"banking-and-personal-finance--fair-loans-and-credit-builders",
+"state-programs--cash-bills-and-taxes"
 ],
 "source": "https://www.dfs.ny.gov/consumers/banking_money/avoiding_predatory_loans_and_loan_scams",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"state-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4290",
@@ -171568,12 +172282,16 @@
 "sub": "Fair loans & credit builders",
 "category": "Fair loans & credit builders",
 "shelves": [
-"banking-and-personal-finance--fair-loans-and-credit-builders"
+"banking-and-personal-finance--fair-loans-and-credit-builders",
+"state-programs--cash-bills-and-taxes"
 ],
 "source": "https://veterans.ny.gov/node/866 (program page); https://hcr.ny.gov/sonyma",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"state-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4292",
@@ -171593,12 +172311,16 @@
 "sub": "Fair loans & credit builders",
 "category": "Fair loans & credit builders",
 "shelves": [
-"banking-and-personal-finance--fair-loans-and-credit-builders"
+"banking-and-personal-finance--fair-loans-and-credit-builders",
+"state-programs--cash-bills-and-taxes"
 ],
 "source": "https://hcr.ny.gov/remodelny",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"state-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4285",
@@ -171668,12 +172390,16 @@
 "sub": "Fair loans & credit builders",
 "category": "Fair loans & credit builders",
 "shelves": [
-"banking-and-personal-finance--fair-loans-and-credit-builders"
+"banking-and-personal-finance--fair-loans-and-credit-builders",
+"federal-programs--cash-bills-and-taxes"
 ],
 "source": "https://www.va.gov/housing-assistance/home-loans/",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4293",
@@ -171718,12 +172444,16 @@
 "sub": "Student-loan help",
 "category": "Student-loan help",
 "shelves": [
-"education-and-learning--student-loan-help"
+"education-and-learning--student-loan-help",
+"federal-programs--jobs-school-and-training"
 ],
 "source": "https://studentaid.gov/pslf",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--jobs-school-and-training"
+]
 },
 {
 "id": "TI-4253",
@@ -171818,12 +172548,16 @@
 "sub": "Unclaimed property",
 "category": "Unclaimed property",
 "shelves": [
-"money-bills-and-benefits--unclaimed-property"
+"money-bills-and-benefits--unclaimed-property",
+"federal-programs--cash-bills-and-taxes"
 ],
 "source": "https://entp.hud.gov/dsrs/refunds/",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4241",
@@ -171843,12 +172577,16 @@
 "sub": "Unclaimed property",
 "category": "Unclaimed property",
 "shelves": [
-"money-bills-and-benefits--unclaimed-property"
+"money-bills-and-benefits--unclaimed-property",
+"federal-programs--cash-bills-and-taxes"
 ],
 "source": "https://www.irs.gov/taxtopics/tc153",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4239",
@@ -171918,12 +172656,16 @@
 "sub": "Unclaimed property",
 "category": "Unclaimed property",
 "shelves": [
-"money-bills-and-benefits--unclaimed-property"
+"money-bills-and-benefits--unclaimed-property",
+"state-programs--cash-bills-and-taxes"
 ],
 "source": "https://www.tax.ny.gov/pit/file/replacement-check.htm",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"state-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4244",
@@ -171993,12 +172735,16 @@
 "sub": "Unclaimed property",
 "category": "Unclaimed property",
 "shelves": [
-"money-bills-and-benefits--unclaimed-property"
+"money-bills-and-benefits--unclaimed-property",
+"federal-programs--cash-bills-and-taxes"
 ],
 "source": "https://lostandfound.dol.gov",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4250",
@@ -172043,12 +172789,16 @@
 "sub": "Unclaimed property",
 "category": "Unclaimed property",
 "shelves": [
-"money-bills-and-benefits--unclaimed-property"
+"money-bills-and-benefits--unclaimed-property",
+"federal-programs--cash-bills-and-taxes"
 ],
 "source": "https://www.ssa.gov/forms/ssa-1724.html",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4240",
@@ -172093,12 +172843,16 @@
 "sub": "Unclaimed property",
 "category": "Unclaimed property",
 "shelves": [
-"money-bills-and-benefits--unclaimed-property"
+"money-bills-and-benefits--unclaimed-property",
+"federal-programs--cash-bills-and-taxes"
 ],
 "source": "https://www.dol.gov/agencies/whd/wow",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4247",
@@ -172118,12 +172872,16 @@
 "sub": "Unclaimed property",
 "category": "Unclaimed property",
 "shelves": [
-"money-bills-and-benefits--unclaimed-property"
+"money-bills-and-benefits--unclaimed-property",
+"federal-programs--cash-bills-and-taxes"
 ],
 "source": "https://insurance.va.gov/UnclaimedFunds/Search",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--cash-bills-and-taxes"
+]
 },
 {
 "id": "TI-4263",
@@ -172573,12 +173331,16 @@
 "sub": "Help starting or running a business",
 "category": "Help starting or running a business",
 "shelves": [
-"professional-and-business-services--help-starting-or-running-a-business"
+"professional-and-business-services--help-starting-or-running-a-business",
+"federal-programs--farms-and-small-business"
 ],
 "source": "https://www.sba.gov/loans/lender-match/",
 "schedule": null,
 "added": "2026-12-18",
-"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"federal-programs--farms-and-small-business"
+]
 },
 {
 "id": "TI-4272",
