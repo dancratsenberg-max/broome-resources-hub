@@ -1,0 +1,66 @@
+name: PageSpeed check
+
+# Free checks only: PageSpeed Insights API without a key (low volume),
+# no deploy, no paid services, read-only token. Report-only.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 13 * * 2"
+
+permissions:
+  contents: read
+
+jobs:
+  pagespeed:
+    name: PageSpeed on the three live Hubs
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Run PageSpeed
+        run: |
+          python - <<'PY'
+          import json, os, urllib.parse, urllib.request
+
+          sites = [
+              ("Broome", "https://resourcehubs.org/"),
+              ("Broome search", "https://resourcehubs.org/search.html"),
+              ("Tioga", "https://tioga.resourcehubs.org/"),
+              ("Tioga search", "https://tioga.resourcehubs.org/search.html"),
+              ("Jefferson", "https://jefferson.resourcehubs.org/"),
+              ("Jefferson search", "https://jefferson.resourcehubs.org/search.html"),
+          ]
+          cats = ["performance", "accessibility", "best-practices", "seo"]
+          lines = ["# PageSpeed report (mobile)", "",
+                   "| Page | Performance | Accessibility | Best practices | SEO |",
+                   "|---|---|---|---|---|"]
+          for name, url in sites:
+              api = ("https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url="
+                     + urllib.parse.quote(url, safe="") + "&strategy=mobile"
+                     + "".join(f"&category={c}" for c in cats))
+              try:
+                  with urllib.request.urlopen(api, timeout=120) as r:
+                      data = json.load(r)
+                  scores = []
+                  for c in cats:
+                      s = data["lighthouseResult"]["categories"][c]["score"]
+                      scores.append("-" if s is None else str(round(s * 100)))
+                  lines.append(f"| {name} | " + " | ".join(scores) + " |")
+              except Exception as e:
+                  lines.append(f"| {name} | ERROR: {e} | | | |")
+          report = "\n".join(lines) + "\n"
+          print(report)
+          open("pagespeed-report.md", "w").write(report)
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              open(summary, "a").write(report)
+          PY
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pagespeed-report
+          path: pagespeed-report.md
+          if-no-files-found: ignore
