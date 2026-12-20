@@ -1,8 +1,11 @@
 name: Axe accessibility check
 
 # Free checks only: no deploy, no paid services, read-only token.
-# Report-only: results go to the run summary and an artifact; the job
-# never fails on violations (first posture; tighten later if wanted).
+# Report-only on findings: violations never fail the job. But a run
+# that scans ZERO pages fails loudly — Dec 19's first run printed
+# "0 violations" while every page errored (browser.newPage() is not
+# allowed by @axe-core/playwright; it needs an explicit context).
+# Fixes per Johnny's filed repair proposal, Dec 19.
 on:
   workflow_dispatch:
   schedule:
@@ -40,14 +43,17 @@ jobs:
           const paths = ['/', '/search.html'];
           const browser = await chromium.launch();
           const lines = ['# Axe accessibility report', ''];
-          let total = 0;
+          let total = 0, scanned = 0, failed = 0;
           for (const [name, base] of sites) {
             for (const p of paths) {
               const url = base + p;
-              const page = await browser.newPage();
+              const context = await browser.newContext();
+              const page = await context.newPage();
               try {
-                await page.goto(url, { waitUntil: 'networkidle', timeout: 45000 });
+                await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+                try { await page.waitForLoadState('networkidle', { timeout: 15000 }); } catch {}
                 const results = await new AxeBuilder({ page }).analyze();
+                scanned++;
                 const v = results.violations;
                 total += v.length;
                 lines.push(`## ${name} - ${url}`);
@@ -57,19 +63,27 @@ jobs:
                 }
                 if (!v.length) lines.push('- none');
               } catch (e) {
+                failed++;
                 lines.push(`## ${name} - ${url}`);
-                lines.push(`- ERROR loading page: ${e.message.split('\n')[0]}`);
+                lines.push(`- SCAN FAILED: ${e.message.split('\n')[0]}`);
+              } finally {
+                await context.close();
               }
-              await page.close();
               lines.push('');
             }
           }
           await browser.close();
-          lines.push(`**Total violations across all pages: ${total}**`);
+          lines.push(`**Pages scanned: ${scanned} of ${scanned + failed} (failed: ${failed})**`);
+          lines.push(`**Total violations across scanned pages: ${total}**`);
+          if (scanned === 0) {
+            lines.push('');
+            lines.push('## NO PAGES WERE SCANNED — this run measured nothing and is NOT an accessibility pass.');
+          }
           const report = lines.join('\n');
           console.log(report);
           fs.writeFileSync('axe-report.md', report);
           if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n');
+          process.exit(scanned === 0 ? 1 : 0);
           EOF
           node axe_check.mjs
       - name: Upload report
