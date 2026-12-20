@@ -1,0 +1,49 @@
+name: Lychee link check
+
+# Dead-link sweep over the three live Hub homepages + search pages.
+# Report-only: never fails the run, never blocks a deploy.
+# Lychee is the standard link checker (lycheeverse/lychee-action).
+# Scope starts small on purpose: homepages + search pages weekly.
+# Widening to full-site crawls is a separate, deliberate step.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 7 * * 3" # Wednesdays 07:00 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run lychee on the live Hub pages
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-concurrency 4
+            --timeout 20
+            https://resourcehubs.org/
+            https://resourcehubs.org/search.html
+            https://tioga.resourcehubs.org/
+            https://tioga.resourcehubs.org/search.html
+            https://jefferson.resourcehubs.org/
+            https://jefferson.resourcehubs.org/search.html
+          fail: false
+          output: lychee-report.md
+
+      - name: Publish report to run summary
+        if: always()
+        run: |
+          echo "## Lychee link check" >> "$GITHUB_STEP_SUMMARY"
+          cat lychee-report.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "No report produced." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lychee-report
+          path: lychee-report.md
+          if-no-files-found: ignore
