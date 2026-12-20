@@ -1,7 +1,11 @@
 name: PageSpeed check
 
-# Free checks only: PageSpeed Insights API without a key (low volume),
-# no deploy, no paid services, read-only token. Report-only.
+# Dec 19 first run: the keyless PageSpeed Insights API rate-limited
+# all six requests (HTTP 429) and produced no scores. Per Johnny's
+# filed repair proposal, this now runs the Lighthouse CLI directly
+# on the GitHub runner instead — same engine, no API quota, no key,
+# nothing bought. Report-only on scores; a run where ZERO pages
+# produce scores fails loudly so a green check always means measured.
 on:
   workflow_dispatch:
   schedule:
@@ -11,56 +15,81 @@ permissions:
   contents: read
 
 jobs:
-  pagespeed:
-    name: PageSpeed on the three live Hubs
+  lighthouse:
+    name: Lighthouse on the three live Hubs
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
-      - name: Run PageSpeed
+          node-version: "20"
+      - name: Install Lighthouse CLI
+        run: npm i -g lighthouse@12
+      - name: Run Lighthouse (mobile) on the six pages
         run: |
-          python - <<'PY'
-          import json, os, urllib.parse, urllib.request
+          mkdir -p lh
+          export CHROME_PATH="$(which google-chrome || which chromium-browser || which chromium)"
+          echo "Chrome: $CHROME_PATH"
+          urls=(
+            "https://resourcehubs.org/"
+            "https://resourcehubs.org/search.html"
+            "https://tioga.resourcehubs.org/"
+            "https://tioga.resourcehubs.org/search.html"
+            "https://jefferson.resourcehubs.org/"
+            "https://jefferson.resourcehubs.org/search.html"
+          )
+          i=0
+          for url in "${urls[@]}"; do
+            i=$((i+1))
+            echo "=== $i: $url"
+            timeout 240 lighthouse "$url" --quiet \
+              --chrome-flags="--headless=new --no-sandbox --disable-gpu" \
+              --only-categories=performance,accessibility,best-practices,seo \
+              --form-factor=mobile --screenEmulation.mobile=true \
+              --output=json --output-path="lh/$i.json" || true
+          done
+          ls -la lh/
+      - name: Extract scores
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, sys
 
-          sites = [
-              ("Broome", "https://resourcehubs.org/"),
-              ("Broome search", "https://resourcehubs.org/search.html"),
-              ("Tioga", "https://tioga.resourcehubs.org/"),
-              ("Tioga search", "https://tioga.resourcehubs.org/search.html"),
-              ("Jefferson", "https://jefferson.resourcehubs.org/"),
-              ("Jefferson search", "https://jefferson.resourcehubs.org/search.html"),
-          ]
+          names = ["Broome", "Broome search", "Tioga", "Tioga search", "Jefferson", "Jefferson search"]
           cats = ["performance", "accessibility", "best-practices", "seo"]
-          lines = ["# PageSpeed report (mobile)", "",
+          lines = ["# Lighthouse report (mobile, run on the Actions runner)", "",
                    "| Page | Performance | Accessibility | Best practices | SEO |",
                    "|---|---|---|---|---|"]
-          for name, url in sites:
-              api = ("https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url="
-                     + urllib.parse.quote(url, safe="") + "&strategy=mobile"
-                     + "".join(f"&category={c}" for c in cats))
+          ok = 0
+          for i, name in enumerate(names, start=1):
+              path = f"lh/{i}.json"
               try:
-                  with urllib.request.urlopen(api, timeout=120) as r:
-                      data = json.load(r)
+                  data = json.load(open(path))
                   scores = []
                   for c in cats:
-                      s = data["lighthouseResult"]["categories"][c]["score"]
+                      s = data["categories"][c]["score"]
                       scores.append("-" if s is None else str(round(s * 100)))
                   lines.append(f"| {name} | " + " | ".join(scores) + " |")
+                  ok += 1
               except Exception as e:
-                  lines.append(f"| {name} | ERROR: {e} | | | |")
+                  lines.append(f"| {name} | FAILED: {e} | | | |")
+          lines.append("")
+          lines.append(f"**Pages scored: {ok} of {len(names)}**")
+          if ok == 0:
+              lines.append("## NO PAGES WERE SCORED — this run measured nothing.")
           report = "\n".join(lines) + "\n"
           print(report)
           open("pagespeed-report.md", "w").write(report)
           summary = os.environ.get("GITHUB_STEP_SUMMARY")
           if summary:
               open(summary, "a").write(report)
+          sys.exit(0 if ok > 0 else 1)
           PY
-      - name: Upload report
+      - name: Upload report + raw Lighthouse JSON
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: pagespeed-report
-          path: pagespeed-report.md
+          path: |
+            pagespeed-report.md
+            lh/
           if-no-files-found: ignore
