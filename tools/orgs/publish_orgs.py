@@ -121,8 +121,8 @@ def render(sp, slug=None):
         add('places', 'Hub listings for this organization',
             '<ul>' + ''.join(f'<li><a href="/place/{i}">{e(M[i]["name"])}</a></li>' for i in dict.fromkeys(places)) + '</ul>')
     src = '<ol class="src">' + ''.join(
-        f'<li id="s{n}"><a href="{e(s["url"])}">{e(s["t"])}</a> <span class="k">— '
-        + ('from the organization\'s website' if s['kind'] == 'org' else 'gathered from public sources') + f', checked {e(s["checked"])}</span></li>'
+        f'<li id="s{n}">' + (f'<a href="{e(s["url"])}">{e(s["t"])}</a>' if s.get("url") else e(s["t"])) + ' <span class="k">— '
+        + ('from the organization\'s website' if s['kind'] == 'org' else 'supplied by the organization' if s['kind'] == 'owner' else 'gathered from public sources') + f', checked {e(s["checked"])}</span></li>'
         for n, s in enumerate(sp['sources'], 1)) + '</ol>'
     add('sources', 'Sources', src)
     tocb = '<nav class="toc" aria-label="Contents"><b>Contents</b>' + ''.join(toc) + '</nav>'
