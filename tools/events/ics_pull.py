@@ -37,6 +37,7 @@ def parse(text, feed, county):
         if re.search(r'\b(closed|closure|closing)\b', f['SUMMARY'][1], re.I): continue  # closures aren't events  # repeating rules are skipped rather than guessed at
         d, st = when(*f['DTSTART']); e, et = when(*f['DTEND']) if 'DTEND' in f else ('', '')
         if not d: continue
+        if feed.get('category') == 'Library' and d[5:] in feed.get('closed_days', ['12-25']): continue  # library closed that day (Maxine Dec 18: Christmas Day Mahjong at Coburn); recurring programs still post it
         if e and not et and e > d:  # all-day DTEND is the day after
             e = (dt.date.fromisoformat(e) - dt.timedelta(days=1)).isoformat()
         title = unesc(f['SUMMARY'][1]).strip()
