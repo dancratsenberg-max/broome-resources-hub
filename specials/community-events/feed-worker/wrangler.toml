@@ -1,0 +1,31 @@
+# Hub event feed: timer-run Worker + review queue for Community & Live Events.
+# NOT deployed. Before deploying (Dan approves first, on his Cloudflare):
+#   1. wrangler d1 create brh-events            -> paste the database_id below
+#   2. wrangler d1 execute brh-events --remote --file=schema.sql
+#   3. wrangler secret put DESK_KEY             (a long random phrase the desk keeps)
+#   4. wrangler deploy
+# Then the desk opens https://<worker>/desk, and the special reads https://<worker>/api/events.
+name = "brh-events"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "brh-events"
+database_id = "PASTE-DATABASE-ID-HERE"
+
+# Workers AI writes the daily comic script (free plan model, inside the free 10,000 neurons/day).
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGIN = "https://broome.resourcehubs.org,https://tioga.resourcehubs.org,https://jefferson.resourcehubs.org,https://resourcehubs.org,https://broome-resources-hub.pages.dev,https://tioga-resources-hub.pages.dev,https://jefferson-resources-hub.pages.dev"   # comma list: resourcehubs.org addresses + pages.dev underneath
+WINDOW_DAYS = "90"        # only events in the next 90 days come in
+MAX_PER_SOURCE = "300"
+HUB_HEADSUPS = "show"      # "desk" = Hub heads-ups wait for the desk here too
+# BIG_EVENT_WORDS = "pandemic|state of emergency|..."   # optional: replaces the national-news word list
+# SPOTLIGHT_LIST = "https://.../spotlight-{county}.json" # optional: local businesses/groups for the Sunday spotlight
+# Secret for heads-ups from Hub Rapid Alerts: wrangler secret put BRIDGE_SECRET
+
+[triggers]
+crons = ["*/15 * * * *"]   # one timer; the code picks New York times (events 5:15 AM + 4:15 PM, Pulse 6 AM / noon / 5 PM, weather every 15 min)
