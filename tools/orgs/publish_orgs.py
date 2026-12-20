@@ -52,6 +52,7 @@ def tel(s):
 def rich(s):
     s = e(s)
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
+    s = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', r'<a href="\2" rel="nofollow noopener">\1</a>', s)
     s = re.sub(r'\[s(\d+)\]', r'<sup><a href="#s\1">\1</a></sup>', s)
     return tel(s)
 

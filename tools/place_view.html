@@ -86,6 +86,7 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  if(r.apply) how+='<p>'+esc(r.apply)+'</p>';
  if(r.cost) how+='<p>Cost: '+esc(r.cost)+'</p>';
  if(web) how+='<p>Website: <a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web)+'</a></p>';
+ if(r.links&&r.links.length) how+=r.links.map(function(l){var u=url(l.url);return u?'<p>'+esc(l.t)+': <a href="'+esc(u)+'" rel="nofollow noopener">'+esc(u)+'</a></p>':''}).join('');
  var refs='';
  if(src) refs+='<li><a href="'+esc(src)+'" rel="nofollow noopener">'+esc(src)+'</a> — where this listing\'s facts came from.</li>';
  if(web&&web!==src) refs+='<li><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web)+'</a> — the organization\'s own website.</li>';
