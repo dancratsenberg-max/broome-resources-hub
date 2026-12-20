@@ -1,0 +1,81 @@
+name: Axe accessibility check
+
+# Free checks only: no deploy, no paid services, read-only token.
+# Report-only: results go to the run summary and an artifact; the job
+# never fails on violations (first posture; tighten later if wanted).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 13 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  axe:
+    name: Axe on the three live Hubs
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install Playwright + axe
+        run: |
+          npm init -y >/dev/null 2>&1
+          npm i --no-audit --no-fund playwright @axe-core/playwright
+          npx playwright install --with-deps chromium
+      - name: Run axe
+        run: |
+          cat > axe_check.mjs <<'EOF'
+          import { chromium } from 'playwright';
+          import AxeBuilder from '@axe-core/playwright';
+          import fs from 'node:fs';
+
+          const sites = [
+            ['Broome', 'https://resourcehubs.org'],
+            ['Tioga', 'https://tioga.resourcehubs.org'],
+            ['Jefferson', 'https://jefferson.resourcehubs.org'],
+          ];
+          const paths = ['/', '/search.html'];
+          const browser = await chromium.launch();
+          const lines = ['# Axe accessibility report', ''];
+          let total = 0;
+          for (const [name, base] of sites) {
+            for (const p of paths) {
+              const url = base + p;
+              const page = await browser.newPage();
+              try {
+                await page.goto(url, { waitUntil: 'networkidle', timeout: 45000 });
+                const results = await new AxeBuilder({ page }).analyze();
+                const v = results.violations;
+                total += v.length;
+                lines.push(`## ${name} - ${url}`);
+                lines.push(`Violations: ${v.length}`);
+                for (const item of v) {
+                  lines.push(`- [${item.impact ?? 'n/a'}] ${item.id} - ${item.help} (${item.nodes.length} element(s)) - ${item.helpUrl}`);
+                }
+                if (!v.length) lines.push('- none');
+              } catch (e) {
+                lines.push(`## ${name} - ${url}`);
+                lines.push(`- ERROR loading page: ${e.message.split('\n')[0]}`);
+              }
+              await page.close();
+              lines.push('');
+            }
+          }
+          await browser.close();
+          lines.push(`**Total violations across all pages: ${total}**`);
+          const report = lines.join('\n');
+          console.log(report);
+          fs.writeFileSync('axe-report.md', report);
+          if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n');
+          EOF
+          node axe_check.mjs
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: axe-report
+          path: axe-report.md
+          if-no-files-found: ignore
