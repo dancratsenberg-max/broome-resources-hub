@@ -2,7 +2,7 @@
  "name": "Southern Tier Independence Center",
  "aka": "STIC",
  "area": "Disability, equipment and caregiving",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 21, 2026",
  "listing_ids": [
   "P-237",
   "P-20379",
@@ -82,7 +82,7 @@
   ],
   [
    "Hours",
-   "Mon\u2013Thu 8:30 AM\u20134:30 PM; Fri 8:30 AM\u20133 PM"
+   "Mon–Thu 8:30 AM–4:30 PM; Fri 8:30 AM–3 PM"
   ],
   [
    "Email",
@@ -195,12 +195,13 @@
   },
   {
    "name": "CDPAP help",
-   "text": "Guidance on the Consumer Directed Personal Assistance Program with the state's facilitator, PPL.[s1]",
+   "text": "Guidance on the Consumer Directed Personal Assistance Program with the state's facilitator, PPL.[s1] Fillable CDPA forms can be downloaded and emailed back to CDPA@stic-cil.org.[s3]",
    "ids": [
     "P-25639",
     "P-558",
     "P-26257"
-   ]
+   ],
+   "email": "CDPA@stic-cil.org"
   },
   {
    "name": "Education (FACE Centers)",
@@ -214,17 +215,19 @@
   },
   {
    "name": "Information and referral",
-   "text": "Answers and referrals on disability services.[s1]",
+   "text": "Answers and referrals on disability services. Main office 135 East Frederick St, Binghamton, Mon–Thu 8:30 AM–4:30 PM and Fri 8:30 AM–3 PM. Voice (607) 724-2111, toll-free (877) 722-9150, videophone (607) 238-2694, email stic@stic-cil.org. STIC also has satellite offices in Tioga, Chenango, Cortland, Delaware and Tompkins counties.[s2]",
    "ids": [
     "P-15561",
     "P-26067",
     "P-8550",
     "P-996"
-   ]
+   ],
+   "phone": "(607) 724-2111",
+   "email": "stic@stic-cil.org"
   },
   {
    "name": "Food pantry",
-   "text": "For STIC clients working with a staff member, by appointment, up to two visits a month.[s1]",
+   "text": "For STIC clients working with a staff member, by appointment, up to two visits a month, in an accessible area of the Binghamton main office (Mon–Thu 8:30 AM–4:30 PM, Fri 8:30 AM–3 PM).[s1]",
    "ids": []
   },
   {
@@ -233,6 +236,12 @@
    "ids": [
     "P-1948"
    ]
+  },
+  {
+   "name": "NY Connects (long-term care help)",
+   "text": "Free, unbiased information and options counseling about long-term services and supports, by phone, in person or online, in partnership with the Broome County Office for Aging and Tioga Opportunities. Email nyconnects@stic-cil.org.[s4]",
+   "email": "nyconnects@stic-cil.org",
+   "ids": []
   }
  ],
  "locations": [
@@ -240,7 +249,7 @@
    "name": "Main office",
    "address": "135 E Frederick St, Binghamton, NY 13904",
    "phone": "(607) 724-2111",
-   "hours": "Mon\u2013Thu 8:30 AM\u20134:30 PM; Fri 8:30 AM\u20133 PM",
+   "hours": "Mon–Thu 8:30 AM–4:30 PM; Fri 8:30 AM–3 PM",
    "id": "P-237"
   }
  ],
@@ -254,10 +263,28 @@
  ],
  "sources": [
   {
-   "t": "Southern Tier Independence Center \u2014 home page",
+   "t": "Southern Tier Independence Center — home page",
    "url": "https://www.stic-cil.org/",
    "kind": "org",
    "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "STIC — Contact us",
+   "url": "https://www.stic-cil.org/contactus",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "STIC — CDPA forms",
+   "url": "https://stic-cil.org/index.php/cdpa-forms",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "STIC — NY Connects",
+   "url": "https://stic-cil.org/?p=3162",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
   }
  ]
 }

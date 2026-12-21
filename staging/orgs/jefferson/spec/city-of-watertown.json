@@ -5,11 +5,45 @@
   "CitiBus"
  ],
  "area": "Government and transportation",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 21, 2026",
  "listing_ids": [
   "JE-0751",
   "JE-2878",
-  "JE-8940"
+  "JE-8940",
+  "JE-1756",
+  "JE-1876",
+  "JE-2099",
+  "JE-2274",
+  "JE-2744",
+  "JE-2771",
+  "JE-3176",
+  "JE-4480",
+  "JE-4701",
+  "JE-4702",
+  "JE-4785",
+  "JE-7319",
+  "JE-8729",
+  "JE-9203",
+  "JE-9346",
+  "JE-9347",
+  "JE-9348",
+  "JE-9349",
+  "JE-9682",
+  "JE-10883",
+  "JE-10906",
+  "JE-10902",
+  "JE-10751",
+  "JE-2264",
+  "JE-2275",
+  "JE-10837",
+  "JE-10885",
+  "JE-10890",
+  "JE-10891",
+  "JE-10894",
+  "JE-10900",
+  "JE-10901",
+  "JE-10903",
+  "JE-2277"
  ],
  "lead": "The **City of Watertown** runs City Hall at 245 Washington Street, the **CitiBus** public bus and paratransit service, the City Clerk's vital records, and city parks and recreation.[s1][s6]",
  "infobox": [
@@ -37,12 +71,14 @@
  "programs": [
   {
    "name": "CitiBus",
-   "text": "Fixed-route buses around the City of Watertown. Buses kneel down for wheelchair access and carry bike racks.[s6] The regular fare is $1.50, children under 12 ride for $0.50, and one child under 6 rides free with an adult. Ten-ride, 20-ride and 30-day cards are sold on the bus. Have exact fare ready; drivers don't make change.[s4] Call (315) 785-7772 with questions or about lost items.[s3]",
+   "text": "Fixed-route buses around the City of Watertown. Buses kneel down for wheelchair access and carry bike racks.[s6] The regular fare is $1.50, children under 12 ride for $0.50, and one child under 6 rides free with an adult. Ten-ride, 20-ride and 30-day cards are sold on the bus. Have exact fare ready; drivers don't make change.[s4] Call (315) 785-7772 with questions or about lost items.[s3] Buses run Mon–Fri 7 AM–6 PM (last bus leaves 5:40 PM); office at 544 Newell St, weekdays 7 AM–3 PM. Email citibus@watertown-ny.gov.[s3]",
    "ids": [
     "JE-2771",
     "JE-4480",
     "JE-4701"
-   ]
+   ],
+   "phone": "(315) 785-7772",
+   "email": "citibus@watertown-ny.gov"
   },
   {
    "name": "Half Fare Program",
@@ -57,19 +93,22 @@
    "ids": [
     "JE-4702",
     "JE-9682"
-   ]
+   ],
+   "phone": "(315) 755-7272"
   },
   {
    "name": "City Clerk and records",
-   "text": "The City Clerk handles vital records requests, marriage licenses, dog licenses and archived public documents.[s1]",
+   "text": "Vital records (birth, death, marriage), marriage licenses, dog licenses, handicap parking permits and genealogy searches, at City Hall, 245 Washington St, Room 101. Visa, MasterCard, American Express and Discover accepted. Passports are handled by the Jefferson County Clerk, not the city.[s13][s14][s7]",
    "ids": [
     "JE-4785",
     "JE-7319"
-   ]
+   ],
+   "phone": "(315) 785-7780",
+   "email": "cityclerk@watertown-ny.gov"
   },
   {
    "name": "Parks and recreation",
-   "text": "City recreation programs with online registration, plus Thompson Park Golf Course.[s1] Our listings also include the municipal arena, the fairgrounds and city parks.",
+   "text": "City recreation programs with online registration, plus Thompson Park Golf Course.[s1] Our listings also include the municipal arena, the fairgrounds and city parks. Office open Mon–Fri 8 AM–4 PM; call (315) 785-7775 or email parksrec@watertown-ny.gov.[s12]",
    "ids": [
     "JE-2099",
     "JE-2274",
@@ -77,20 +116,56 @@
     "JE-2264",
     "JE-2277",
     "JE-2266"
+   ],
+   "phone": "(315) 785-7775",
+   "email": "parksrec@watertown-ny.gov"
+  },
+  {
+   "name": "Refuse, recycling and bulk pickup (Public Works)",
+   "text": "Weekly trash and every-other-week recycling for homes using city refuse stickers or a city tote. Curbside assistance is available if a physical limitation keeps you from getting totes to the curb (form on the city site). Seasonal bulk-item pickup runs April through October by request. 557 Newell St, Mon–Fri 8 AM–4 PM.[s9][s10]",
+   "phone": "(315) 785-7842",
+   "email": "publicworks@watertown-ny.gov",
+   "ids": [
+    "JE-2744",
+    "JE-9348"
    ]
   },
   {
-   "name": "City offices and services",
-   "text": "The assessor and tax exemptions, refuse and recycling with bulk item pickup, and property maps.[s1] Our listings also include public works, water, code enforcement, civil service and the mayor's office.",
+   "name": "Code enforcement (housing and property complaints)",
+   "text": "Unsafe housing, property complaints, building and fence permits. City Hall Room 105, Mon–Fri 8:30 AM–4:30 PM, or leave a message any time on the complaint hotline (315) 785-7846.[s11][s7]",
+   "phone": "(315) 785-7735",
+   "email": "codeenforcement@watertown-ny.gov",
    "ids": [
-    "JE-3176",
-    "JE-9346",
-    "JE-9347",
-    "JE-9348",
-    "JE-9349",
+    "JE-9347"
+   ]
+  },
+  {
+   "name": "Water department",
+   "text": "Billing and general questions (315) 785-7757; water distribution (315) 785-8870; after-hours water emergencies (315) 785-7845.[s8]",
+   "phone": "(315) 785-7757",
+   "ids": [
     "JE-9203",
-    "JE-2744",
     "JE-1756"
+   ]
+  },
+  {
+   "name": "Assessor",
+   "text": "Property assessments and tax exemptions. City Hall Room 201, Mon–Fri 8:30 AM–4:30 PM.[s15]",
+   "phone": "(315) 785-7760",
+   "ids": [
+    "JE-9346"
+   ]
+  },
+  {
+   "name": "City Manager and civil service",
+   "text": "City Manager's office (also takes FOIL records requests) at City Hall Room 302, Mon–Fri 8:30 AM–4:30 PM, citymanagersoffice@watertown-ny.gov. Civil Service (city jobs and exams) (315) 785-7733, civilservice@watertown-ny.gov.[s16][s7]",
+   "phone": "(315) 785-7730",
+   "email": "citymanagersoffice@watertown-ny.gov",
+   "ids": [
+    "JE-2878",
+    "JE-0751",
+    "JE-3176",
+    "JE-9349"
    ]
   }
  ],
@@ -109,8 +184,9 @@
   }
  ],
  "help": [
-  "Call CitiBus at (315) 785-7772 about routes, the half fare or paratransit.[s3]",
-  "Ask a bus operator for a Half-Fare ID application.[s2]"
+  "Trash, recycling or bulk pickup: Public Works (315) 785-7842.",
+  "Unsafe housing or property complaint: Code Enforcement (315) 785-7735.",
+  "Bus questions: CitiBus (315) 785-7772."
  ],
  "call_ahead": [
   "The city's pages give different CitiBus hours, so check the current schedule before you ride. Our paratransit listings show (315) 755-7272, and the city's paratransit form lists (315) 785-7772. Call to confirm."
@@ -166,6 +242,66 @@
    "url": "https://www.watertown-ny.gov/directory/citibus",
    "kind": "org",
    "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "City of Watertown — 2026 Welcome packet (department phones and mailboxes)",
+   "url": "https://www.watertown-ny.gov/media/CityManager/Welcome%20to%20the%20City%20Packet/2026%20Welcome%20to%20the%20City%20of%20Watertown%20Packet.pdf",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — Report a problem",
+   "url": "https://www.watertown-ny.gov/reportaproblem",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — Refuse & Recycling",
+   "url": "https://www.watertown-ny.gov/refuserecycling",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — Seasonal on-demand bulk pickup",
+   "url": "https://www.watertown-ny.gov/SeasonalOnDemandBulkPickup",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — Code Enforcement FAQ",
+   "url": "https://www.watertown-ny.gov/CodeEnforcementFAQ",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — Parks & Recreation FAQ",
+   "url": "https://www.watertown-ny.gov/parksandrecFAQ",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — City Clerk",
+   "url": "https://www.watertown-ny.gov/directory/Clerk",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — City Clerk FAQ",
+   "url": "https://www.watertown-ny.gov/CityClerkFAQ",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — Assessor",
+   "url": "https://www.watertown-ny.gov/departments/Assessor/news/category/all/",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "City of Watertown — City Manager",
+   "url": "https://www.watertown-ny.gov/directory/citymanager",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
   }
  ]
 }
