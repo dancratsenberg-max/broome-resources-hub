@@ -1,7 +1,7 @@
 {
  "name": "United Health Services (UHS)",
  "area": "Health care and medical costs",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 20, 2026",
  "listing_ids": [
   "P-17093",
   "P-17107",
@@ -13,7 +13,6 @@
   "P-1212",
   "P-1214",
   "P-8383",
-  "P-25697",
   "P-23082",
   "P-18402",
   "P-1046",
@@ -154,13 +153,77 @@
   "P-23785",
   "P-1569",
   "P-27563",
-  "P-12324"
+  "P-12324",
+  "P-15205",
+  "P-24737",
+  "P-23691",
+  "P-8597",
+  "P-24736",
+  "P-25907",
+  "P-23418",
+  "P-23690",
+  "P-27354",
+  "P-24371",
+  "P-8596",
+  "P-24348",
+  "P-14206",
+  "P-27373",
+  "P-26098",
+  "P-28042",
+  "P-28553",
+  "P-26172",
+  "P-14625",
+  "P-17130",
+  "P-16942",
+  "P-17109",
+  "P-17142",
+  "P-18243",
+  "P-16113",
+  "P-23692",
+  "P-23693",
+  "P-6062",
+  "P-26117",
+  "P-24332",
+  "P-14786",
+  "P-775",
+  "P-056",
+  "P-23554",
+  "P-25762",
+  "P-25843",
+  "P-1282",
+  "P-28516",
+  "P-16973",
+  "P-16974",
+  "P-24732",
+  "P-6511",
+  "P-8404",
+  "P-13838",
+  "P-1755",
+  "P-22842",
+  "P-25059",
+  "P-1615",
+  "P-17116",
+  "P-5145",
+  "P-5163",
+  "P-386",
+  "P-26403",
+  "P-17095",
+  "P-17120",
+  "P-23633",
+  "P-26401",
+  "P-23544",
+  "P-7431",
+  "P-25800",
+  "P-1776",
+  "P-25858",
+  "P-5563",
+  "P-1763"
  ],
  "related_ids": [
   "P-782",
   "P-775"
  ],
- "lead": "United Health Services (UHS) is the region's largest health system, with **UHS Binghamton General Hospital** and **UHS Wilson Medical Center** in Johnson City, walk-in centers, primary care, dental care, pharmacies and more.[s1]",
+ "lead": "United Health Services (UHS) is the region's largest health system, with **UHS Binghamton General Hospital** and **UHS Wilson Medical Center** in Johnson City, walk-in centers, a **free clinic for adults without insurance**, primary care, mental health and addiction care, and retail pharmacies.[s1]",
  "infobox": [
   [
    "Type",
@@ -181,8 +244,8 @@
  ],
  "programs": [
   {
-   "name": "UHS Binghamton General Hospital",
-   "text": "Hospital on Mitchell Avenue in Binghamton.[s1]",
+   "name": "Hospitals: UHS Binghamton General and UHS Wilson Medical Center",
+   "text": "UHS Binghamton General Hospital is at 10-42 Mitchell Ave, Binghamton (main line 607-762-2200). UHS Wilson Medical Center is at 33-57 Harrison St, Johnson City (607-763-6000), including the perinatal center for high-risk pregnancies. Both hospitals have clinical labs open 24 hours. [s2]",
    "ids": [
     "P-17093",
     "P-15205",
@@ -190,14 +253,7 @@
     "P-23691",
     "P-8597",
     "P-24736",
-    "P-25907"
-   ]
-  },
-  {
-   "name": "UHS Wilson Medical Center",
-   "text": "Hospital in Johnson City, including the perinatal center for high-risk pregnancies.",
-   "phone": "607-763-6000",
-   "ids": [
+    "P-25907",
     "P-17107",
     "P-1747",
     "P-23418",
@@ -208,51 +264,43 @@
     "P-24348",
     "P-14206",
     "P-27373",
-    "P-26098"
-   ]
+    "P-26098",
+    "P-17103",
+    "P-17110",
+    "P-21370",
+    "P-23007",
+    "P-23008",
+    "P-24376",
+    "P-25925",
+    "P-8369",
+    "P-28042",
+    "P-28553",
+    "P-8383"
+   ],
+   "phone": "607-762-2200"
   },
   {
-   "name": "Walk-in centers",
-   "text": "Walk-in care, with online wait times and spot reservations.[s1]",
+   "name": "Walk-in centers and Virtual Walk-In",
+   "text": "For minor problems that can't wait (cuts, coughs, fevers, flu, ear infections, vomiting), no appointment needed. Broome locations: UHS Walk-In Vestal, 4417 Vestal Pkwy E (607-729-2144, open every day 8 AM to 8 PM), and UHS Walk-In Endicott, 1302 E Main St (607-754-7171). You can save your spot in line online; a reserved spot can move if someone sicker arrives. UHS Virtual Walk-In (online visit) is open 8 AM to 8 PM every day, 8 AM to 5 PM on major holidays, through nyuhs.zipnosis.com or MyChart. [s3]",
    "ids": [
     "P-1587",
     "P-16114"
-   ]
+   ],
+   "phone": "607-729-2144"
   },
   {
-   "name": "Financial assistance",
-   "text": "Help with hospital bills, plus a pharmacy financial assistance program.",
-   "phone": "607-770-0025",
+   "name": "Adult Free Clinic (no insurance)",
+   "text": "Free care for adults 18 and older who can't get insurance or can't afford care: exams, screenings, vaccinations, chronic conditions, medication management, and some labs and imaging; prescriptions come from a cost-free list at the UHS pharmacy next door. Thursdays 1 to 4:30 PM at UHS Primary Care Binghamton, 33 Mitchell Ave, Suite 102. Call first to be screened; walk-ins only for established patients. Counselors may help some patients get insurance. [s4]",
    "ids": [
-    "P-21287",
-    "P-18667",
-    "P-265"
-   ]
-  },
-  {
-   "name": "Dental and primary care",
-   "text": "UHS Dental Center and primary care, including the Clinton Street Health and Mental Health center.",
-   "ids": [
-    "P-1212",
-    "P-1214",
-    "P-26172"
-   ]
-  },
-  {
-   "name": "Addiction treatment and mental health",
-   "text": "See the UHS New Horizons page for addiction treatment. UHS also has an outpatient mental health clinic.",
-   "ids": [
-    "P-775",
-    "P-056",
-    "P-23554",
-    "P-25762",
-    "P-25843",
-    "P-1282"
-   ]
+    "P-18402",
+    "P-26172",
+    "P-385"
+   ],
+   "phone": "607-762-3281"
   },
   {
    "name": "Primary care and pediatrics",
-   "text": "UHS offices and services in our listings. Each listing has its own phone and address; call the office before you go.",
+   "text": "UHS Primary Care Binghamton, 33 Mitchell Ave (Summit Building), is a recognized Patient-Centered Medical Home (607-762-3281). UHS has many other primary care and pediatric offices; each listing below has its own phone and address. [s5]",
    "ids": [
     "P-14972",
     "P-1581",
@@ -286,12 +334,31 @@
     "P-6062",
     "P-26117",
     "P-24332",
-    "P-14786"
-   ]
+    "P-14786",
+    "P-1212",
+    "P-1214",
+    "P-26172"
+   ],
+   "phone": "607-762-3281"
   },
   {
-   "name": "Addiction medicine and mental health",
-   "text": "UHS offices and services in our listings. Each listing has its own phone and address; call the office before you go.",
+   "name": "Outpatient mental health",
+   "text": "Counseling and medication for adults 18 and older, plus a group for people with both mental health and substance use concerns. Walk in Monday to Friday 8:30 to 10 AM if you are not already connected to a mental health program: 33 Mitchell Ave, ground floor (Summit Building, Suite G80), across from Binghamton General. [s6]",
+   "ids": [
+    "P-775",
+    "P-056",
+    "P-23554",
+    "P-25762",
+    "P-25843",
+    "P-1282",
+    "P-18403",
+    "P-28516"
+   ],
+   "phone": "607-762-2340"
+  },
+  {
+   "name": "Addiction medicine (UHS New Horizons)",
+   "text": "Medications for opioid and alcohol use disorders at Outpatient New Horizons: 607-762-3122. Methadone (MAT clinic): 607-762-2800. Peer services: 607-762-3288. See the UHS New Horizons page for the full program. [s7]",
    "ids": [
     "P-14973",
     "P-1601",
@@ -301,12 +368,19 @@
     "P-25427",
     "P-266",
     "P-3159",
-    "P-4230"
-   ]
+    "P-4230",
+    "P-16973",
+    "P-16974",
+    "P-24732",
+    "P-25762",
+    "P-6511",
+    "P-8404"
+   ],
+   "phone": "607-762-3122"
   },
   {
    "name": "Pharmacies",
-   "text": "UHS offices and services in our listings. Each listing has its own phone and address; call the office before you go.",
+   "text": "UHS retail pharmacies in Binghamton, Endicott, Johnson City, Vestal and Walton fill prescriptions from any provider and take most insurance. UHS Pharmacy Johnson City, 345 Main St (across from the Wilson Main Tower), is open 24 hours with a drive-through. [s8]",
    "ids": [
     "P-12757",
     "P-1760",
@@ -317,8 +391,18 @@
    ]
   },
   {
+   "name": "Paying for care and financial help",
+   "text": "Questions about financial assistance or paying a bill yourself: the Self-Pay/Concierge team, 607-338-1120. Cost estimates before a procedure: Customer Service, 607-770-0025. Main line 607-762-2200. [s9]",
+   "ids": [
+    "P-21287",
+    "P-18667",
+    "P-265"
+   ],
+   "phone": "607-338-1120"
+  },
+  {
    "name": "Physical, occupational and speech therapy",
-   "text": "UHS offices and services in our listings. Each listing has its own phone and address; call the office before you go.",
+   "text": "UHS therapy locations; each listing below has its own phone and address.",
    "ids": [
     "P-1166",
     "P-1167",
@@ -336,12 +420,23 @@
     "P-1755",
     "P-22842",
     "P-25059",
-    "P-1615"
+    "P-1615",
+    "P-1166",
+    "P-1167",
+    "P-1168",
+    "P-1634",
+    "P-1635",
+    "P-1755",
+    "P-1768",
+    "P-1753",
+    "P-1754",
+    "P-24736",
+    "P-27348"
    ]
   },
   {
    "name": "Heart, cancer and specialty care",
-   "text": "UHS offices and services in our listings. Each listing has its own phone and address; call the office before you go.",
+   "text": "UHS specialty offices; each listing below has its own phone and address.",
    "ids": [
     "P-13837",
     "P-15133",
@@ -391,26 +486,12 @@
     "P-5145",
     "P-5163",
     "P-386",
-    "P-26403",
-    "P-1763"
-   ]
-  },
-  {
-   "name": "Hospitals and emergency care",
-   "text": "UHS offices and services in our listings. Each listing has its own phone and address; call the office before you go.",
-   "ids": [
-    "P-17103",
-    "P-17110",
-    "P-21370",
-    "P-23007",
-    "P-23008",
-    "P-24376",
-    "P-25925"
+    "P-26403"
    ]
   },
   {
    "name": "Home care, senior living and other services",
-   "text": "UHS offices and services in our listings. Each listing has its own phone and address; call the office before you go.",
+   "text": "UHS home care, senior living and other services; each listing below has its own phone and address.",
    "ids": [
     "P-1355",
     "P-13985",
@@ -433,9 +514,15 @@
     "P-7431",
     "P-25800",
     "P-1776",
-    "P-26100",
     "P-25858",
-    "P-5563"
+    "P-5563",
+    "P-23082",
+    "P-25925",
+    "P-25937",
+    "P-7431",
+    "P-1632",
+    "P-23633",
+    "P-23776"
    ]
   }
  ],
@@ -460,19 +547,68 @@
   }
  ],
  "help": [
-  "Call 607-762-2200 for the main UHS line.[s1]",
-  "Check walk-in wait times on the UHS website before you go.[s1]",
-  "If you can't pay a hospital bill, call the financial assistance program at 607-770-0025."
+  "For something minor that can't wait, use a UHS Walk-In (Vestal is open every day 8 AM to 8 PM) or the Virtual Walk-In.",
+  "No insurance? Call 607-762-3281 to be screened for the Thursday Adult Free Clinic.",
+  "Questions about paying a bill or financial help: 607-338-1120.",
+  "Main UHS line: 607-762-2200."
  ],
  "call_ahead": [
-  "UHS has dozens of sites. Our Hub has more than 180 UHS listings, so use search for a specific clinic."
+  "UHS has dozens of sites; call the specific office before you go."
  ],
  "sources": [
   {
-   "t": "United Health Services \u2014 home page",
+   "t": "United Health Services — home page",
    "url": "https://www.nyuhs.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "UHS — Lab work and prescriptions",
+   "url": "https://www.nyuhs.org/news-search/lab-work-prescriptions-uhs-has-you-covered",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "UHS — Walk-In Centers",
+   "url": "https://www.nyuhs.org/care-treatment/primary-care/walk-in-centers",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "UHS — Adult Community Free Clinic",
+   "url": "https://www.nyuhs.org/location-search/adult-community-free-clinic-uhs-primary-care-binghamton",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "UHS Primary Care Binghamton",
+   "url": "https://www.nyuhs.org/location-search/uhs-primary-care-binghamton",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "UHS — How can I get help? / Assessment services",
+   "url": "https://www.nyuhs.org/node/11681",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "UHS — How can I get help? / Assessment services",
+   "url": "https://www.nyuhs.org/node/11681",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "UHS — Lab work and prescriptions",
+   "url": "https://www.nyuhs.org/news-search/lab-work-prescriptions-uhs-has-you-covered",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "UHS — Paying for your care",
+   "url": "https://www.nyuhs.org/patients-visitors/paying-for-your-care",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
   }
  ]
 }
