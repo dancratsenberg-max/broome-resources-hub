@@ -154,49 +154,57 @@
  {
   "id": "TI-3806",
   "set": {
-   "scope_label": "Statewide program."
+   "description": "Statewide program. Program types: Energy Conservation, Alternative Energy Sources Development/Use, Energy Use Audits",
+   "what": "Statewide program. Program types: Energy Conservation, Alternative Energy Sources Development/Use, Energy Use Audits"
   }
  },
  {
   "id": "TI-3848",
   "set": {
-   "scope_label": "Statewide program."
+   "description": "Statewide program. Program types: Kinship Navigator Programs",
+   "what": "Statewide program. Program types: Kinship Navigator Programs"
   }
  },
  {
   "id": "TI-3905",
   "set": {
-   "scope_label": "Federal information center."
+   "description": "Federal information center. Program types: Alzheimer's Disease, Older Adults, Information and Referral, Formal Caregivers, Informal Caregivers, Caregiver Consultation and Support",
+   "what": "Federal information center. Program types: Alzheimer's Disease, Older Adults, Information and Referral, Formal Caregivers, Informal Caregivers, Caregiver Consultation and Support"
   }
  },
  {
   "id": "TI-3960",
   "set": {
-   "scope_label": "Statewide helpline."
+   "description": "Statewide helpline. Program types: Elder Abuse Hotlines",
+   "what": "Statewide helpline. Program types: Elder Abuse Hotlines"
   }
  },
  {
   "id": "TI-3622",
   "set": {
-   "scope_label": "Regional office. In Tioga, call Tioga Opportunities Aging Services / NY Connects at 607-687-4120 first."
+   "description": "Regional office. In Tioga, call Tioga Opportunities Aging Services / NY Connects at 607-687-4120 first. Program types: Advocacy",
+   "what": "Regional office. In Tioga, call Tioga Opportunities Aging Services / NY Connects at 607-687-4120 first. Program types: Advocacy"
   }
  },
  {
   "id": "TI-4027",
   "set": {
-   "scope_label": "National paid service."
+   "description": "National paid service. Program types: Senior Ride Programs",
+   "what": "National paid service. Program types: Senior Ride Programs"
   }
  },
  {
   "id": "TI-4059",
   "set": {
-   "scope_label": "National program."
+   "description": "National program. Program types: Hearing Loss",
+   "what": "National program. Program types: Hearing Loss"
   }
  },
  {
   "id": "TI-4075",
   "set": {
-   "scope_label": "Statewide Medicaid ride booking."
+   "description": "Statewide Medicaid ride booking. Program types: Non-Emergency Medical Transportation, Taxi Services",
+   "what": "Statewide Medicaid ride booking. Program types: Non-Emergency Medical Transportation, Taxi Services"
   }
  },
  {
@@ -209,17 +217,6 @@
   }
  },
  {
-  "id": "TI-3940",
-  "set": {
-   "shelves": [
-    "safety-and-crisis-help--domestic-violence-services"
-   ],
-   "lane": "Safety & Crisis Help",
-   "sub": "Domestic violence services",
-   "category": "Domestic violence services"
-  }
- },
- {
   "id": "TI-1878",
   "set": {
    "shelves": [
@@ -227,7 +224,8 @@
     "seniors--senior-centers",
     "seniors--senior-benefits"
    ],
-   "entry_note": "Tioga Opportunities' Department of Aging Services is Tioga County's designated Area Agency on Aging (there is no county-run Office for the Aging). Walk in at the Countryside Community Center, 9 Sheldon Guile Blvd, Owego. Email aging@tiogaopp.org."
+   "description": "Senior services - Aging Services: connects older adults to agencies and case workers that provide services to victims of elder abuse; operates Tioga County aging services at the Countryside Community Center. Tioga Opportunities' Department of Aging Services is Tioga County's designated Area Agency on Aging (there is no county-run Office for the Aging). Walk in at the Countryside Community Center, 9 Sheldon Guile Blvd, Owego. Email aging@tiogaopp.org.",
+   "what": "Senior services - Aging Services: connects older adults to agencies and case workers that provide services to victims of elder abuse; operates Tioga County aging services at the Countryside Community Center. Tioga Opportunities' Department of Aging Services is Tioga County's designated Area Agency on Aging (there is no county-run Office for the Aging). Walk in at the Countryside Community Center, 9 Sheldon Guile Blvd, Owego. Email aging@tiogaopp.org."
   }
  },
  {
@@ -390,8 +388,7 @@
    "source": "https://www.tax.ny.gov/pit/property/exemption/seniorexempt.htm",
    "website": "https://www.tax.ny.gov/pit/property/exemption/seniorexempt.htm",
    "description": "Homeowners 65+ with limited income can cut their property taxes. File Form RP-467 with your town assessor by March 1 (renewals use RP-467-Rnw). Tioga County Real Property Tax Services can tell you your town's income scale and assessor. Filing is free.",
-   "hours": "",
-   "hours_note": "Call for office hours.",
+   "hours": "Call for hours.",
    "who": "Homeowners 65+ with income under the local limit.",
    "apply": "File RP-467 with your town assessor by March 1.",
    "cost": "Free to file",
