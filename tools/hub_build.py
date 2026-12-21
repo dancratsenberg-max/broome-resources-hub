@@ -82,6 +82,10 @@ def card(r):
     if r.get('address'): body += f'<p>{e(r["address"])}</p>'
     if r.get('phone'): body += f'<p>{f"<a href=\"tel:{t}\">{e(r["phone"])}</a>" if t else e(r["phone"])}</p>'
     if r.get('website'): body += f'<p><a href="{e(r["website"])}">{e(r["website"])}</a></p>'
+    s = r.get('sms') or {}
+    if re.fullmatch(r'\d{3,10}', str(s.get('to', ''))):
+        b = re.sub(r'[^A-Za-z0-9 ]', '', str(s.get('body', '')))
+        body += f'<p><a href="sms:{s["to"]}' + (f'?&amp;body={b}' if b else '') + f'">Text {e(b)} to {s["to"]}</a></p>'
     return CARD.format(id=e(r['id']), town=e(r.get('town')), name=e(r.get('name')),
                        town_s=f' · {e(r["town"])}' if r.get('town') else '',
                        tel_s=f' · <a href="tel:{t}" onclick="event.stopPropagation()">{e(r["phone"])}</a>' if t else '', body=body)
@@ -191,7 +195,7 @@ def place_data(c, M):
         if r['id'] in GEO: grid.setdefault((int(GEO[r['id']][0] * 50), int(GEO[r['id']][1] * 37)), []).append(r)
     shards = {}
     keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
-            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url', 'website_status', 'links']
+            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url', 'website_status', 'links', 'sms']
     for r0 in M:
         if r0.get('pulled'): continue
         r = public(r0)

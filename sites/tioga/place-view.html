@@ -30,6 +30,7 @@ var COUNTY='Tioga';
 function esc(s){return String(s==null?'':s).trim().replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function slug(s){return String(s||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/-+/g,'-').replace(/^-|-$/g,'')}
 function tel(p){var m=String(p||'').match(/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/);return m?'+1'+m[1]+m[2]+m[3]:''}
+function smsA(s){if(!s||!/^\d{3,10}$/.test(String(s.to||'')))return '';var b=String(s.body||'').replace(/[^A-Za-z0-9 ]/g,'');return '<a class="call" href="sms:'+s.to+(b?'?&body='+encodeURIComponent(b):'')+'">Text '+esc(b||'')+' to '+esc(s.to)+'</a>'}
 function phones(p){var out=[],seen={};String(p||'').split(/\s*(?:;|\s\/\s|\bor\b)\s*/).forEach(function(seg){var re=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/g,m,any=0;while((m=re.exec(seg))){var t='+1'+m[1]+m[2]+m[3];if(seen[t])continue;seen[t]=1;any=1;var lab=seg.replace(m[0],'').replace(/^[\s,:;\-–—]+|[\s,:;\-–—]+$/g,'');out.push({t:t,num:m[0].trim(),lab:lab})}});return out}
 function url(u){u=String(u||'').trim();if(!u)return '';return /^https?:\/\//.test(u)?u:'https://'+u.replace(/^\/+/,'')}
 function shard(id){var d=String(id).replace(/\D/g,'');return d?String(Math.floor(parseInt(d,10)/100)):'x'}
@@ -53,6 +54,7 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
   var PB=phones(r.phone), bl='<dl class="basic">';
   if(PB.length) bl+='<dt>Phone</dt><dd>'+PB.map(function(x){return '<a class="call" href="tel:'+x.t+'">Call '+esc(x.num)+(x.lab?' ('+esc(x.lab)+')':'')+'</a>'}).join(' ')+'</dd>';
   else if(r.phone) bl+='<dt>Phone</dt><dd>'+esc(r.phone)+'</dd>';
+  if(r.sms) bl+='<dt>Text</dt><dd>'+smsA(r.sms)+'</dd>';
   if(r.address) bl+='<dt>Address</dt><dd>'+esc(r.address)+'</dd>';
   if(web) bl+='<dt>Website</dt><dd><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))+'</a></dd>';
   else if(r.website_status) bl+='<dt>Website</dt><dd>'+esc(r.website_status)+'</dd>';
@@ -83,6 +85,7 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  var how='';
  if(PH.length>1) how+='<p>'+PH.map(function(x){return '<a class="call" href="tel:'+x.t+'">Call '+esc(x.num)+(x.lab?' ('+esc(x.lab)+')':'')+'</a>'}).join(' ')+'</p>';
  else if(t) how+='<p><a class="call" href="tel:'+t+'">Call '+esc(r.phone)+'</a></p>';
+ if(r.sms) how+='<p>'+smsA(r.sms)+'</p>';
  if(r.apply) how+='<p>'+esc(r.apply)+'</p>';
  if(r.cost) how+='<p>Cost: '+esc(r.cost)+'</p>';
  if(web) how+='<p>Website: <a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web)+'</a></p>';

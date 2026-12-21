@@ -51,7 +51,37 @@ def build(c):
             + toc + body + '<p class="checked">More organizations are being added. Something wrong? '
             '<a href="/situations/tell-us.html">Tell us</a>.</p></article></main></body></html>')
     open(f'{org}/index.html', 'w', encoding='utf-8').write(page)
-    return {'county': c, 'listed': len(rows), 'areas': len(areas), 'skipped_held': skipped}
+    n_search = connect_search(c, rows, specs)
+    n_map = connect_sitemap(c, [s for _, _, s, _ in rows])
+    return {'county': c, 'listed': len(rows), 'areas': len(areas), 'skipped_held': skipped,
+            'search_entries': n_search, 'sitemap_urls': n_map}
+
+
+def connect_search(c, rows, specs):
+    """Org pages as entries in the site search index (ids ORG-<slug>); old ORG- entries replaced, nothing else touched."""
+    p = os.path.join(ROOT, 'sites', c, 'phase20-search-index.json')
+    raw = open(p, encoding='utf-8').read(); X = json.loads(raw)
+    X = [x for x in X if not str(x.get('id', '')).startswith('ORG-')]
+    X.append({'id': 'ORG-index', 'title': 'Organization pages (all)', 'shelf': 'Organization pages',
+              'href': 'org/index.html', 'img': '', 'text': 'Full pages for local organizations: programs, locations, how to get help.', 'canSave': False})
+    for area, name, slug, aka in rows:
+        lead = re.sub(r'\[s\d+\]|\*\*|<[^>]+>', '', specs.get(slug, {}).get('lead', ''))
+        X.append({'id': f'ORG-{slug}', 'title': name, 'shelf': f'Organization pages / {area}', 'href': f'org/{slug}.html',
+                  'img': '', 'text': ' '.join(t for t in (aka, lead) if t)[:600], 'canSave': False})
+    open(p, 'w', encoding='utf-8').write(json.dumps(X, ensure_ascii=False, separators=(',', ':')) + ('\n' if raw.endswith('\n') else ''))
+    return len(rows) + 1
+
+
+def connect_sitemap(c, slugs):
+    """Add /org/ and every live org page to sitemap.xml (old /org/ entries replaced)."""
+    p = os.path.join(ROOT, 'sites', c, 'sitemap.xml')
+    t = open(p, encoding='utf-8').read()
+    base = re.search(r'<loc>(https://[^/<]+)/</loc>', t).group(1)
+    t = re.sub(r'\s*<url><loc>' + re.escape(base) + r'/org/[^<]*</loc></url>', '', t)
+    add = ''.join(f'\n  <url><loc>{base}/org/{s}.html</loc></url>' for s in [''] + slugs).replace('/org/.html', '/org/')
+    t = t.replace('\n</urlset>', add + '\n</urlset>')
+    open(p, 'w', encoding='utf-8').write(t)
+    return len(slugs) + 1
 
 
 if __name__ == '__main__':

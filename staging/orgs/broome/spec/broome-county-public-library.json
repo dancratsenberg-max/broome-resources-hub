@@ -2,7 +2,7 @@
  "name": "Broome County Public Library",
  "aka": "BCPL",
  "area": "Community and technology",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 20, 2026",
  "listing_ids": [
   "P-035",
   "P-787",
@@ -31,7 +31,7 @@
  "related_ids": [
   "P-21363"
  ],
- "lead": "The Broome County Public Library on Court Street in Binghamton is the central library of the Four County Library System. It offers **free public computers and Wi-Fi**, books and media, and free programs for all ages.[s1][s2]",
+ "lead": "The Broome County Public Library (BCPL) at 185 Court Street in Binghamton is the county's central public library. Anyone can get a free library card with an ID or paperwork showing their name, and any address works, including a shelter, so long as you write it down.[s1] Beyond books and media it offers **free public computers and Wi-Fi**, low-cost printing, a Local History and Genealogy Center, and a **Peer Support program** that helps people connect to housing, food and mental health services.[s2][s3][s4]",
  "infobox": [
   [
    "Type",
@@ -47,11 +47,11 @@
   ],
   [
    "Hours",
-   "Varies by day; open until 8 PM Mon and Tue"
+   "Mon–Tue 9 AM–5 PM (temporary); Wed–Thu 9 AM–8 PM; Fri–Sat 9 AM–5 PM; Sun closed"
   ],
   [
    "Cost",
-   "Free"
+   "Free (printing and copies cost a little)"
   ],
   [
    "Website",
@@ -63,12 +63,15 @@
    "id": "offers",
    "h": "What you can do there",
    "items": [
-    "Use free public computers and Wi-Fi.[s2]",
-    "Borrow books, DVDs and audiobooks.[s2]",
-    "Visit the Local History and Genealogy Center (it keeps its own hours).[s1]",
-    "Bring kids: there are interactive game computers for children and programs for all ages.[s1]",
-    "Get job help: Broome-Tioga Workforce holds career center hours here on Fridays.[s3]",
-    "Park in the library's large lot.[s1]"
+    "Get a library card: bring a picture ID (any state's license, school, military, prison discharge or EBT card) or paperwork with your full name such as a pay stub, lease or Social Security card. Mail does not count. No proof of address is needed.[s1]",
+    "Use a public computer without a reservation: 5 hours a day with a library card, or 90 minutes a day on a guest pass (show ID).[s2]",
+    "Free Wi-Fi in the building (network name bclibrary).[s2]",
+    "Print from a library computer or your phone: 15¢ a black-and-white page, 50¢ color; copies 25¢. Pay with small bills or coins.[s2]",
+    "Scan documents for free, and send faxes for free (you can't receive faxes there).[s2]",
+    "Get a temporary electronic card for e-books and databases by email, good for 3 months.[s1]",
+    "Visit the Local History and Genealogy Center, which keeps its own hours.[s3]",
+    "Take free basic computer classes run by Literacy Volunteers.[s2]",
+    "Get job help: Broome-Tioga Workforce holds career center hours at the library.[s5]"
    ]
   }
  ],
@@ -77,37 +80,60 @@
    "name": "Broome County Public Library",
    "address": "185 Court St, Binghamton, NY 13901",
    "phone": "607-778-6400",
-   "hours": "Mon and Tue 9 AM\u20138 PM; other days, call or check the website",
+   "hours": "Mon 9 AM–5 PM, Tue 9 AM–5 PM (temporary early closing), Wed 9 AM–8 PM, Thu 9 AM–8 PM, Fri 9 AM–5 PM, Sat 9 AM–5 PM, Sun closed. Local History: Mon–Fri 10 AM–1 PM and 2–4 PM.",
    "id": "P-035"
   }
  ],
  "help": [
-  "Call 607-778-6400 or stop in to get a library card and ask about computer time."
+  "Call 607-778-6400 or stop in. Department lines: circulation (cards, borrowing) 607-778-6454; information/reference and Peer Support 607-778-6451; youth services 607-778-6456; Local History 607-778-3572; administration 607-778-6407.[s3]",
+  "To use a computer without a card, ask at the desk for a guest pass and show ID.[s2]"
  ],
  "call_ahead": [
-  "We couldn't read the library's own website when checking, so hours here come from the Four County Library System. Call 607-778-6400 for today's hours."
+  "Since November 16 the library closes at 5 PM on Mondays and Tuesdays because of staffing, until further notice. Call 607-778-6400 before a late visit.[s3]"
  ],
  "sources": [
   {
-   "t": "Four County Library System \u2014 Broome County Public Library",
-   "url": "https://4cls.libguides.com/roadtrip/bcpl",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Broome County Library appointments page",
-   "url": "https://broomecountylibrary.setmore.com",
+   "t": "Broome County Public Library — Get a Card",
+   "url": "https://www.thebcpl.org/get-card",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 20, 2026"
   },
   {
-   "t": "Broome-Tioga Workforce \u2014 library career center",
+   "t": "Broome County Public Library — Computers & Printing",
+   "url": "https://www.thebcpl.org/services/technology",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "Broome County Public Library — Contact Us (hours, departments)",
+   "url": "https://www.thebcpl.org/contact-us",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "Broome County Public Library — Peer Support Program",
+   "url": "https://www.thebcpl.org/peer-support-program",
+   "kind": "org",
+   "checked": "Dec 20, 2026"
+  },
+  {
+   "t": "Broome-Tioga Workforce — library career center",
    "url": "https://broometiogaworks.com/locations/broome-county-library/",
    "kind": "public",
    "checked": "Dec 17, 2026"
   }
  ],
  "programs": [
+  {
+   "name": "Peer Support Program",
+   "text": "In the library rotunda, peer support specialists with lived experience help people connect to housing, meal sites and mental health care, help with DSS paperwork and other forms, advocate with landlords, and offer a phone for needed calls, plus coffee and tea in the mornings. Hours are limited; call 607-778-6451. UHS Peer Outreach is there Tuesday, Thursday and Friday 10 AM–noon. Run with Catholic Charities.[s4]",
+   "ids": []
+  },
+  {
+   "name": "Free Food Fridge and Period Pantry",
+   "text": "Free produce in the Free Food Fridge and free menstrual products for anyone who needs them.[s4]",
+   "ids": []
+  },
   {
    "name": "More at the library",
    "text": "Other library services and programs in our listings.",
