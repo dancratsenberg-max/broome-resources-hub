@@ -86,7 +86,11 @@ def render(sp, slug=None):
     if sp.get('programs'):
         body = ''
         for p in sp['programs']:
-            links = ''.join(f' <a href="/place/{i}">listing</a>' for i in p.get('ids', []) if i in M and not M[i].get('pulled'))
+            _live = [i for i in p.get('ids', []) if i in M and not M[i].get('pulled')]
+            if len(_live) <= 3: links = ''.join(f' <a href="/place/{i}">listing</a>' for i in _live)
+            else:  # Dec 20 Otis: many links fold into a named list instead of a wall of 'listing listing listing'
+                links = (f'<details><summary>See the {len(_live)} Hub listings</summary><ul>'
+                         + ''.join(f'<li><a href="/place/{i}">{e(M[i].get("name") or i)}</a></li>' for i in _live) + '</ul></details>')
             body += f'<div class="prog"><h3>{e(p["name"])}</h3><p>{rich(p["text"])}{(" " + rich(p["phone"])) if p.get("phone") else ""}{links}</p></div>'
         add('programs', sp.get('programs_title', 'Programs and services'), body)
     if sp.get('partners'):
