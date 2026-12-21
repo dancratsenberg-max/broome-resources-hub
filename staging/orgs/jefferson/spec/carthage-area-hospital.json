@@ -4,7 +4,7 @@
   "CAH"
  ],
  "area": "Health care",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 21, 2026",
  "listing_ids": [
   "JE-4452",
   "JE-5328",
@@ -59,65 +59,72 @@
  "programs": [
   {
    "name": "Emergency department",
-   "text": "Open 24 hours at the main campus.[s1]",
+   "text": "Open 24 hours at the main campus.[s1][s2]",
    "ids": [
     "JE-4452",
     "JE-9243"
-   ]
+   ],
+   "phone": "ER: 315-519-5479"
   },
   {
    "name": "Primary care and pediatrics",
-   "text": "Family medicine and the Carthage Pediatric Clinic.[s1]",
+   "text": "Family medicine and the Carthage Pediatric Clinic.[s1][s2]",
    "ids": [
     "JE-6637",
     "JE-9357",
     "JE-8182",
     "JE-8204",
     "JE-5328"
-   ]
+   ],
+   "phone": "Carthage Family Health Center and Pediatric Clinic: 315-493-4187 (Fax 315-493-7227)"
   },
   {
    "name": "Walk-in clinic and mobile health unit",
-   "text": "A walk-in clinic and a mobile health unit.[s1]",
+   "text": "A walk-in clinic at the Carthage Clinics building, 22075 Constitution Dr, and a mobile health unit.[s1][s2]",
    "ids": [
     "JE-6640",
     "JE-8190",
     "JE-8202"
-   ]
+   ],
+   "phone": "Walk-In Clinic: 315-519-5830"
   },
   {
    "name": "Behavioral health",
-   "text": "Carthage Behavioral Health.[s1]",
+   "text": "Carthage Behavioral Health, Professional Building, 3 Bridge St, Suite 6, Carthage.[s2]",
    "ids": [
     "JE-4788",
     "JE-6633"
-   ]
+   ],
+   "phone": "315-493-3300 (Fax 315-493-3306)"
   },
   {
    "name": "Therapy services",
-   "text": "Physical, occupational and speech therapy.[s1]",
+   "text": "Physical, occupational and speech therapy.[s1][s2]",
    "ids": [
     "JE-9131",
     "JE-9132",
     "JE-9133"
-   ]
+   ],
+   "phone": "315-493-1340 (Fax 315-493-1417)"
   },
   {
    "name": "Women's health",
-   "text": "Women's Way to Wellness, OB/GYN.[s1]",
+   "text": "Women's Way to Wellness, OB/GYN.[s1][s2]",
    "ids": [
     "JE-10993",
     "JE-9167",
     "JE-9356",
     "JE-9390"
-   ]
+   ],
+   "phone": "Women's Way to Wellness: 315-493-3100 (Fax 315-493-3113); OB: 315-519-5547"
   },
   {
    "name": "School-based health clinics",
-   "text": "Clinics at Carthage Central High School, Carthage Middle School and Beaver River.[s1]",
+   "text": "Clinics at Carthage Central High School, Carthage Middle School and Beaver River.[s1][s2]",
    "ids": [
     "JE-11141"
-   ]
+   ],
+   "phone": "Beaver River 315-346-3306 (Fax 315-346-6005); Carthage High School 315-493-5070 (Fax 315-493-6306); Carthage Middle School 315-493-5075 (Fax 315-493-4713)"
   },
   {
    "name": "Other clinics in Jefferson County",
@@ -131,12 +138,23 @@
   },
   {
    "name": "Meadowbrook Terrace Assisted Living",
-   "text": "Assisted living run by the hospital.[s1]",
+   "text": "Assisted living run by the hospital.[s1][s2]",
    "ids": [
     "JE-4454",
     "JE-6669",
     "JE-7534"
-   ]
+   ],
+   "phone": "315-519-1246 (Fax 315-519-1339)"
+  },
+  {
+   "name": "Specialty clinics",
+   "text": "At the Professional Building, 3 Bridge St: Cancer Center (Suite 1) 315-493-0434; Urology (Suite 1) 315-519-5990, Fax 315-519-5684; Podiatry (Suite 5) 315-493-6949; Orthopedics (Suite 5) 315-493-3333, Fax 315-493-4875. Endocrinology at 22075 Constitution Dr: 315-786-0224, Fax 315-836-2210.[s2]",
+   "ids": []
+  },
+  {
+   "name": "Bills, records and registration",
+   "text": "Patient Financial Services (billing office, 302 State St): 315-565-7580. Medical Records: 315-519-5524. Registration: 315-519-5474. Lab: 315-519-5450. Radiology: 315-519-5491.[s2]",
+   "ids": []
   }
  ],
  "locations": [
@@ -145,13 +163,34 @@
    "address": "1001 West St, Carthage, NY 13619",
    "phone": "(315) 493-1000",
    "id": "JE-4452"
+  },
+  {
+   "name": "Carthage Community Health Center",
+   "address": "117 N Mechanic St, Carthage, NY 13619",
+   "phone": "Pediatric Clinic 315-493-4187 (Fax 315-493-7227); Women's Way to Wellness 315-493-3100 (Fax 315-493-3113)"
+  },
+  {
+   "name": "Carthage Clinics (Family Health Center, Walk-In Clinic, Endocrinology)",
+   "address": "22075 Constitution Dr, Carthage, NY 13619",
+   "phone": "Family Health Center 315-493-4187; Walk-In Clinic 315-519-5830; Endocrinology 315-786-0224"
+  },
+  {
+   "name": "Professional Building",
+   "address": "3 Bridge St, Carthage, NY 13619",
+   "phone": "Behavioral Health 315-493-3300; Orthopedics 315-493-3333; Urology 315-519-5990"
+  },
+  {
+   "name": "Meadowbrook Terrace Assisted Living",
+   "address": "21957 Cole Rd, Carthage, NY 13619",
+   "phone": "315-519-1246 (Fax 315-519-1339)"
   }
  ],
  "help": [
-  "Call (315) 493-1000.[s1]"
+  "Hospital operator: 315-493-1000.[s2]",
+  "For a clinic, call that clinic's own line above.[s2]"
  ],
  "call_ahead": [
-  "Clinic phone numbers in our listings vary by office; call the office you plan to visit."
+  "The hospital's site does not list walk-in clinic hours. Call 315-519-5830 before you go."
  ],
  "sources": [
   {
@@ -159,6 +198,12 @@
    "url": "https://www.carthagehospital.com/",
    "kind": "org",
    "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Carthage Area Hospital — Contact and phone directory",
+   "url": "https://www.carthagehospital.com/about/contact/",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
   }
  ]
 }
