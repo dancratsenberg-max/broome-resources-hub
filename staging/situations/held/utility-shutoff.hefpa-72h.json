@@ -1,0 +1,74 @@
+{
+ "id": "GUIDE-HEFPA-FIX",
+ "hold": "STAGE ONLY (Otis Dec 21). Safety release with Deeds; Maxine second eyes. Do not publish without that release.",
+ "sources": [
+  "https://dps.ny.gov/file-complaint",
+  "https://dps.ny.gov/your-rights-residential-gas-electric-or-steam-customer-under-hefpa"
+ ],
+ "verified": "Maxine Dec 21 (intake row 1210); Scott's corrected guide 1F8Ag22rCipmlGiTmUuQUc_-YxVKhFYeD",
+ "changes": [
+  {
+   "county": "broome",
+   "file": "staging/situations/broome/spec/utility-shutoff.json",
+   "path": [
+    "where",
+    1,
+    1,
+    1
+   ],
+   "entry_id": "P-888",
+   "entry_name": "Ask PSC — NYS Department of Public Service (consumer assistance)",
+   "old_phone": "800-342-3377 (complaints, business days 8:30 AM–4 PM)",
+   "new_phone": "800-342-3355 (Emergency Hotline: final notice of gas or electric shutoff within 72 hours, weekdays 7:30 AM–7:30 PM); 800-342-3377 (other complaints, business days 8:30 AM–4 PM)",
+   "append_to_description": "If you have a final disconnection notice and your gas or electric service could be shut off within 72 hours, do not use the online complaint form: call the DPS Emergency Hotline at 800-342-3355, weekdays 7:30 AM to 7:30 PM."
+  },
+  {
+   "county": "broome",
+   "file": "staging/situations/broome/spec/utility-shutoff.json",
+   "path": [
+    "box",
+    3
+   ],
+   "old_row": [
+    "Complaints",
+    "Ask PSC, NYS Department of Public Service"
+   ],
+   "new_row": [
+    "Shutoff within 72 hours",
+    "DPS Emergency Hotline 800-342-3355, weekdays 7:30 AM–7:30 PM (final notice of gas or electric shutoff). Other complaints: 800-342-3377, business days 8:30 AM–4 PM."
+   ]
+  },
+  {
+   "county": "tioga",
+   "file": "staging/situations/tioga/spec/utility-shutoff.json",
+   "path": [
+    "box",
+    3
+   ],
+   "old_row": [
+    "Complaints",
+    "Ask PSC, NYS Department of Public Service"
+   ],
+   "new_row": [
+    "Shutoff within 72 hours",
+    "DPS Emergency Hotline 800-342-3355, weekdays 7:30 AM–7:30 PM (final notice of gas or electric shutoff). Other complaints: 800-342-3377, business days 8:30 AM–4 PM."
+   ]
+  },
+  {
+   "county": "jefferson",
+   "file": "staging/situations/jefferson/spec/utility-shutoff.json",
+   "path": [
+    "box",
+    3
+   ],
+   "old_row": [
+    "Complaints",
+    "Ask PSC, NYS Department of Public Service"
+   ],
+   "new_row": [
+    "Shutoff within 72 hours",
+    "DPS Emergency Hotline 800-342-3355, weekdays 7:30 AM–7:30 PM (final notice of gas or electric shutoff). Other complaints: 800-342-3377, business days 8:30 AM–4 PM."
+   ]
+  }
+ ]
+}
