@@ -1,7 +1,7 @@
 {
  "name": "Guthrie Lourdes Hospital",
  "area": "Health care and medical costs",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 21, 2026",
  "listing_ids": [
   "P-14375",
   "P-24483",
@@ -69,14 +69,15 @@
  "programs": [
   {
    "name": "Emergency department",
-   "text": "At the main hospital on Riverside Drive.",
+   "text": "24/7 emergency care at the main hospital, 169 Riverside Dr, Binghamton; a designated Primary Stroke Center.[s3] Hospital main line 607-798-5111.[s8]",
    "ids": [
     "P-24483"
-   ]
+   ],
+   "phone": "607-798-5111"
   },
   {
    "name": "Cancer center",
-   "text": "Cancer treatment and cancer support services.[s1]",
+   "text": "Cancer treatment and support at the hospital. Cancer Center 607-798-5230; Breast Cancer Center 607-798-6161.[s2]",
    "ids": [
     "P-1630",
     "P-2495",
@@ -87,7 +88,8 @@
     "P-659",
     "P-24497",
     "P-25818"
-   ]
+   ],
+   "phone": "607-798-5230"
   },
   {
    "name": "Birthing center",
@@ -102,7 +104,7 @@
   },
   {
    "name": "Rehabilitation and cardiac rehab",
-   "text": "Physical, occupational and cardiac rehabilitation.[s1]",
+   "text": "Physical, occupational and cardiac rehabilitation. Cardiac rehab 607-798-5847.[s2]",
    "ids": [
     "P-1165",
     "P-14588",
@@ -115,11 +117,12 @@
     "P-24694",
     "P-1772",
     "P-24506"
-   ]
+   ],
+   "phone": "607-798-5847"
   },
   {
    "name": "Mental health",
-   "text": "Outpatient mental health at the Guthrie Lourdes Center for Mental Health, 184 Court St.[s1]",
+   "text": "Outpatient mental health clinic (individual, family and group therapy; medication management) at 184 Court St, Binghamton, with a second site at 415 E Main St, Endicott. Call to begin intake.[s7][s2]",
    "ids": [
     "P-15399",
     "P-14461",
@@ -127,7 +130,8 @@
     "P-23551",
     "P-26585",
     "P-657"
-   ]
+   ],
+   "phone": "607-584-4465"
   },
   {
    "name": "Hospice and home care",
@@ -153,7 +157,7 @@
   },
   {
    "name": "Walk-in care nearby",
-   "text": "Guthrie walk-in care in Endicott, Chenango Bridge and Vestal (Shippers Rd) for non-emergencies.",
+   "text": "Guthrie walk-in care for non-emergencies, all ages: Chenango Bridge, 17 Chenango Bridge Rd (607-763-8520), online booking available[s9]; also Vestal (3101 Shippers Rd), Johnson City Pavilion and Owego. Hours vary and change on holidays: call ahead.",
    "ids": [
     "P-16655",
     "P-26116",
@@ -161,7 +165,8 @@
     "P-26196",
     "P-3122",
     "P-383"
-   ]
+   ],
+   "phone": "607-763-8520"
   },
   {
    "name": "Pharmacy and other services",
@@ -171,11 +176,9 @@
     "P-14594",
     "P-16096",
     "P-23058",
-    "P-512",
     "P-4403",
     "P-4404",
     "P-4405",
-    "P-26228",
     "P-22334",
     "P-5509",
     "P-25908",
@@ -234,12 +237,29 @@
     "P-4228",
     "P-475",
     "P-7392",
-    "P-8146",
     "P-8520",
     "P-27294",
     "P-27295",
     "P-15145"
    ]
+  },
+  {
+   "name": "Dental care",
+   "text": "Guthrie Binghamton Dental Care, 219 Front St, Binghamton.[s2]",
+   "phone": "607-584-4545",
+   "ids": []
+  },
+  {
+   "name": "Diabetes program",
+   "text": "Diabetes education for people with diabetes and other endocrine conditions, 27 Lourdes Rd, Binghamton.[s2][s3]",
+   "phone": "607-772-6269",
+   "ids": []
+  },
+  {
+   "name": "Bills, financial help and medical records",
+   "text": "Pay a bill by phone: 800-836-9990 or 570-887-2600 (have your guarantor number from the statement).[s5] Financial assistance (free or discounted care for people who are uninsured or underinsured and can't pay) covers Guthrie Lourdes; apply online, at any registration desk, or call 570-887-2051; free language help 570-887-2600.[s6] Medical records: 607-798-5970, option 3.[s4]",
+   "phone": "570-887-2051",
+   "ids": []
   }
  ],
  "locations": [
@@ -251,18 +271,67 @@
   }
  ],
  "help": [
-  "For questions, call the hospital at 607-798-5111.",
-  "For minor illness or injury, a Guthrie walk-in care site may be faster than the ER."
+  "Emergency: go to the Guthrie Lourdes emergency department, 169 Riverside Dr.",
+  "Non-emergency care today: a Guthrie walk-in (Chenango Bridge 607-763-8520); call ahead for hours.",
+  "Trouble paying: call Guthrie financial assistance, 570-887-2051."
  ],
  "call_ahead": [
   "The hospital's page doesn't list its address, phone, or financial assistance details. Those come from our listings. Ask about financial assistance if you're uninsured."
  ],
  "sources": [
   {
-   "t": "Guthrie \u2014 Lourdes Hospital",
+   "t": "Guthrie — Lourdes Hospital",
    "url": "https://www.guthrie.org/locations/guthrie-lourdes-hospital",
    "kind": "org",
    "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Guthrie — Lourdes locations and phone numbers (PDF)",
+   "url": "https://www.guthrie.org/sites/default/files/PBB%20locations%20web_04_01_25.pdf",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "Guthrie Lourdes — Clinical services",
+   "url": "https://www.guthrie.org/guthrie-lourdes-hospital/lourdes-hospital-clinical-services",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "Guthrie — Lourdes Hospital medical records",
+   "url": "https://www.guthrie.org/lourdes-hospital-medical-records",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "Guthrie — Pay my bill",
+   "url": "https://www.guthrie.org/patients-visitors/pay-my-bill",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "Guthrie — Financial assistance plain-language summary",
+   "url": "https://guthrie.org/sites/default/files/PlainLanguageSummary_241024.pdf",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "Guthrie — Binghamton Mental Health",
+   "url": "https://www.guthrie.org/locations/binghamton-mental-health",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "Guthrie — Community Service Report 2024 (main number)",
+   "url": "https://www.guthrie.org/sites/default/files/Community%20Service%20Report%202024-final%20for%20Board%20(May%202025).pdf",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "Guthrie — Chenango Bridge Walk-In Care",
+   "url": "https://providers.guthrie.org/provider/chenango-bridge-walk-in-care/5879167",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
   }
  ]
 }
