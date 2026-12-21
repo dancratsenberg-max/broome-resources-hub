@@ -1,7 +1,7 @@
 {
  "name": "Watertown Urban Mission",
  "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
+ "checked": "Dec 21, 2026",
  "listing_ids": [
   "JE-2814",
   "JE-4754",
@@ -53,50 +53,61 @@
  "programs": [
   {
    "name": "Food pantry",
-   "text": "Open Mon–Fri 9:30 AM–3 PM; closed the first Tuesday of the month.[s3]",
+   "text": "Monday–Thursday 9:30 AM–3 PM and Friday 9:30 AM–noon. Stop in or call 315-782-8440 during business hours; you get a five-day food supply. A free Food Drop runs Fridays 1–3 PM in the CARE Center, open to everyone.[s7]",
    "ids": [
     "JE-4754",
     "JE-8824",
     "JE-5536"
-   ]
+   ],
+   "phone": "315-782-8440"
+  },
+  {
+   "name": "Food Sense",
+   "text": "A low-cost food package for $20.50, no qualifications needed. Order at the food pantry Monday–Friday 9:30 AM–3 PM or by phone. Cash or EBT in person; card online.[s7]",
+   "phone": "315-782-8440",
+   "ids": []
   },
   {
    "name": "Critical Needs",
-   "text": "Emergency help for people and families with nowhere else to turn. What is available depends on funding.[s4]",
+   "text": "Emergency help for people and families with nowhere else to turn, paid for by donations. Stop in or call during business hours.[s7]",
    "ids": [
     "JE-4477",
     "JE-8207",
     "JE-8216",
     "JE-8217"
-   ]
+   ],
+   "phone": "315-782-8440"
   },
   {
    "name": "Housing assistance and CARE Center",
-   "text": "Several housing programs, including BEST and ESG.[s2]",
+   "text": "Housing help: stop in or call 315-782-8440 during business hours. CARE/Navigation Center: Monday–Friday 9 AM–4 PM; the Mission's programs page lists its line as 315-782-8400.[s7]",
    "ids": [
     "JE-8025",
     "JE-8218",
     "JE-8721",
     "JE-4811"
-   ]
+   ],
+   "phone": "315-782-8440 (housing); 315-782-8400 (CARE Center)"
   },
   {
    "name": "Bridge Program and Getting Ahead",
    "text": "Help for people struggling with substance use, and a workshop for building a more stable future.[s1][s2]",
    "ids": [
     "JE-8206"
-   ]
+   ],
+   "phone": "315-782-8440, ext. 223"
   },
   {
    "name": "Meals on Wheels",
-   "text": "For the Watertown and Carthage areas.[s2]",
+   "text": "Meals delivered five days a week to homebound seniors in the city of Watertown.[s7]",
    "ids": [
     "JE-8658"
-   ]
+   ],
+   "phone": "315-782-8440, ext. 231"
   },
   {
    "name": "Thrift store and clothing",
-   "text": "The Impossible Dream thrift store, and Cinderella and Prince Charming's Closet for formal wear.",
+   "text": "The Impossible Dream thrift store, and Cinderella and Prince Charming's Closet for formal wear. Thrift store hours: Monday–Thursday 9 AM–3:30 PM; closed Friday.[s6]",
    "ids": [
     "JE-4810",
     "JE-8614",
@@ -133,7 +144,7 @@
    "name": "Urban Mission",
    "address": "247 Factory St, Watertown, NY 13601",
    "phone": "(315) 782-8440",
-   "hours": "Mon–Fri 8:30 AM–4 PM",
+   "hours": "Office Mon–Fri 8:30 AM–4:30 PM[s6]",
    "id": "JE-2814"
   },
   {
@@ -143,18 +154,18 @@
    "id": "JE-8227"
   },
   {
-   "name": "Housing Assistance / CARE Center line",
+   "name": "CARE/Navigation Center",
    "address": "247 Factory St, Watertown, NY 13601",
-   "phone": "(315) 782-0090",
-   "id": "JE-8025"
+   "phone": "315-782-8400[s7]",
+   "id": "JE-8025",
+   "hours": "Mon–Fri 9 AM–4 PM[s6]"
   }
  ],
  "help": [
   "Call (315) 782-8440 for the food pantry or Critical Needs.[s3][s4]"
  ],
  "call_ahead": [
-  "A county food list shows the pantry phone as 315-782-8840. 2-1-1 and other sources list 315-782-8440. Try 782-8440 first.[s3][s5]",
-  "One directory lists pantry hours as 9:30–11:30 AM and 1–3 PM. Call to confirm."
+  "The Mission's programs page lists the CARE Center at 315-782-8400, and older listings show 315-782-0090. If one doesn't connect, use the main line, 315-782-8440."
  ],
  "sources": [
   {
@@ -186,6 +197,18 @@
    "url": "https://www.jeffersoncountyny.gov/media/Office for Aging/Food pantry 1 (1).pdf",
    "kind": "public",
    "checked": "Dec 17, 2026"
+  },
+  {
+   "t": "Watertown Urban Mission — home page",
+   "url": "https://www.watertownurbanmission.org/",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "Watertown Urban Mission — Programs",
+   "url": "https://www.watertownurbanmission.org/programs",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
   }
  ]
 }
