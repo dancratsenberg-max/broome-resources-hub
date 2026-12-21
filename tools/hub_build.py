@@ -20,7 +20,8 @@ listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> 
 import glob, html, csv, html, json, os, re, sys
 
 FIELDS_EXTRA = ['internal_note', 'shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
-                'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street']
+                'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street',
+                'side_doors', 'search_refresh', 'pulled_was']
 
 GENERIC_WHAT = re.compile(r'^(Park( and picnic area)?|Listing from|Listed under|Business listed|Retail|Restaurant|Food service establishment|Health clinic|Apartment complex|Mobile home park)\b|^[^.]{0,70}\.?$', re.I)
 
@@ -80,10 +81,11 @@ def card(r):
     body = ''
     if r.get('what') or r.get('description'): body += f'<p>{e(r.get("what") or r.get("description"))}</p>'
     if r.get('address'): body += f'<p>{e(r["address"])}</p>'
-    if r.get('phone'): body += f'<p>{f"<a href=\"tel:{t}\">{e(r["phone"])}</a>" if t else e(r["phone"])}</p>'
-    if r.get('website'): body += f'<p><a href="{e(r["website"])}">{e(r["website"])}</a></p>'
     s = r.get('sms') or {}
-    if re.fullmatch(r'\d{3,10}', str(s.get('to', ''))):
+    sms_ok = bool(re.fullmatch(r'\d{3,10}', str(s.get('to', ''))))
+    if r.get('phone') and (t or not sms_ok): body += f'<p>{f"<a href=\"tel:{t}\">{e(r["phone"])}</a>" if t else e(r["phone"])}</p>'
+    if r.get('website'): body += f'<p><a href="{e(r["website"])}">{e(r["website"])}</a></p>'
+    if sms_ok:
         b = re.sub(r'[^A-Za-z0-9 ]', '', str(s.get('body', '')))
         body += f'<p><a href="sms:{s["to"]}' + (f'?&amp;body={b}' if b else '') + f'">Text {e(b)} to {s["to"]}</a></p>'
     return CARD.format(id=e(r['id']), town=e(r.get('town')), name=e(r.get('name')),
@@ -200,6 +202,7 @@ def place_data(c, M):
         if r0.get('pulled'): continue
         r = public(r0)
         x = {k: r.get(k) for k in keep if r.get(k)}
+        if not x.get('apply') and str(r.get('how') or '').strip() and not re.search(r'\b(911|988|741741)\b', r['how']): x['apply'] = r['how'].strip()  # Dec 20 Otis: S19 records carry steps in 'how'; publish them
         _w = (r.get('overview') or r.get('what') or '').strip()
         _sub = bool(_w) and len(_w) >= 100 and not GENERIC_WHAT.search(_w)
         x['tier'] = 'deep' if (r.get('services') or r.get('hours') or r.get('schedule') or (r.get('who') or '').strip() or r.get('apply') or _sub) else 'basic'
@@ -298,11 +301,22 @@ def search_add(c, M):
             if isinstance(D, dict): D2 = {k: v for k, v in D.items() if k not in pulled}
             else: D2 = [d for d in D if not (isinstance(d, dict) and d.get('id') in pulled)]
             if D2 != D: json.dump(D2, open(extra, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    def _shelf(r):
+        if r.get('lane'): return f"{r.get('lane','')} / {r.get('sub','')}"
+        s0 = (r.get('shelves') or [''])[0].split('--')
+        return ' / '.join(w.replace('-', ' ').title() for w in s0 if w)
+    byid = {r['id']: r for r in M if r.get('search_refresh') and not r.get('pulled')}
+    for x in X:  # Dec 20 Otis: records flagged search_refresh get their search title/text from the master
+        r = byid.get(x.get('id'))
+        if r and not x.get('_added'):
+            r = public(r); x['title'] = r.get('name') or r['id']
+            x['text'] = ' '.join(v for v in [r.get('what'), r.get('who'), r.get('address')] if v)
+            if r.get('shelves'): x['shelf'] = _shelf(r); x['href'] = f"sub/{r['shelves'][0]}.html#r-{r['id']}"
     have = {x['id'] for x in X}; n = 0
     for r0 in M:
         if not r0.get('added') or r0['id'] in have or r0.get('pulled'): continue
         r = public(r0); sh = (r.get('shelves') or [''])[0]
-        X.append({'id': r['id'], 'title': r.get('name') or r['id'], 'shelf': f"{r.get('lane','')} / {r.get('sub','')}", 'href': f'sub/{sh}.html#r-{r["id"]}', 'img': '',
+        X.append({'id': r['id'], 'title': r.get('name') or r['id'], 'shelf': _shelf(r), 'href': f'sub/{sh}.html#r-{r["id"]}', 'img': '',
                   'text': ' '.join(v for v in [r.get('what'), r.get('address'), r.get('town')] if v), 'canSave': True, '_added': 1}); n += 1
     json.dump(X, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return n

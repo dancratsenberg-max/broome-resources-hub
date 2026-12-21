@@ -53,7 +53,7 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  if(r.tier==='basic'){
   var PB=phones(r.phone), bl='<dl class="basic">';
   if(PB.length) bl+='<dt>Phone</dt><dd>'+PB.map(function(x){return '<a class="call" href="tel:'+x.t+'">Call '+esc(x.num)+(x.lab?' ('+esc(x.lab)+')':'')+'</a>'}).join(' ')+'</dd>';
-  else if(r.phone) bl+='<dt>Phone</dt><dd>'+esc(r.phone)+'</dd>';
+  else if(r.phone&&!smsA(r.sms)) bl+='<dt>Phone</dt><dd>'+esc(r.phone)+'</dd>';
   if(r.sms) bl+='<dt>Text</dt><dd>'+smsA(r.sms)+'</dd>';
   if(r.address) bl+='<dt>Address</dt><dd>'+esc(r.address)+'</dd>';
   if(web) bl+='<dt>Website</dt><dd><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))+'</a></dd>';
@@ -74,7 +74,8 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  }
  var box='<aside class="wk-box" aria-label="Quick facts"><h2>'+esc(name)+'</h2><p class="band">Contact</p><dl>';
  var PH=phones(r.phone);
- if(r.phone) box+='<dt>Phone</dt><dd>'+(PH.length>1?PH.map(function(x){return '<a href="tel:'+x.t+'">'+esc(x.num)+'</a>'+(x.lab?' <small>'+esc(x.lab)+'</small>':'')}).join('<br>'):(t?'<a href="tel:'+t+'">'+esc(r.phone)+'</a>':esc(r.phone)))+'</dd>';
+ if(r.phone&&!(PH.length===0&&smsA(r.sms))) box+='<dt>Phone</dt><dd>'+(PH.length>1?PH.map(function(x){return '<a href="tel:'+x.t+'">'+esc(x.num)+'</a>'+(x.lab?' <small>'+esc(x.lab)+'</small>':'')}).join('<br>'):(t?'<a href="tel:'+t+'">'+esc(r.phone)+'</a>':esc(r.phone)))+'</dd>';
+ if(smsA(r.sms)) box+='<dt>Text</dt><dd>'+smsA(r.sms)+'</dd>';
  if(r.address) box+='<dt>Address</dt><dd>'+esc(r.address)+'</dd>';
  if(web) box+='<dt>Website</dt><dd><a href="'+esc(web)+'" rel="nofollow noopener">'+esc(web.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))+'</a></dd>';
  else if(r.website_status) box+='<dt>Website</dt><dd>'+esc(r.website_status.charAt(0).toUpperCase()+r.website_status.slice(1))+'</dd>';

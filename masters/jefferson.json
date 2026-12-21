@@ -49877,25 +49877,25 @@
 },
 {
 "id": "JE-10322",
-"name": "Respite Voucher Program",
+"name": "Respite Voucher Program — NY State Caregiving & Respite Coalition",
 "category": "Respite",
 "county": "Jefferson",
-"town": "Rochester",
-"address": "1900 S Clinton Avenue, Rochester, NY 14618",
-"phone": "585-287-6393 (Main)",
-"source": "",
-"description": "Program types: Respite Care",
+"town": "",
+"address": "",
+"phone": "585-645-4572 (respite voucher questions)",
+"source": "https://www.nyscrc.org/help-paying-for-respite-care",
+"description": "Up to $600 toward respite care, so a family caregiver can take a break. You choose and hire the helper: an agency, an individual, or a family member or friend. Run by the New York State Caregiving & Respite Coalition (Lifespan of Greater Rochester); you apply online or by mail, there is no local office.",
 "hours": "",
 "schedule": null,
 "lane": "Seniors",
 "sub": "Respite",
 "delivery": null,
-"title": "Respite Voucher Program",
-"what": "Program types: Respite Care",
-"who": "New York State Caregiving and Respite Coalition (NYSCRC) managed by Lifespan of Greater Rochester, Inc.",
-"website": "",
+"title": "Respite Voucher Program — NY State Caregiving & Respite Coalition",
+"what": "Up to $600 toward respite care, so a family caregiver can take a break. You choose and hire the helper: an agency, an individual, or a family member or friend. Run by the New York State Caregiving & Respite Coalition (Lifespan of Greater Rochester); you apply online or by mail, there is no local office.",
+"who": "Kinship caregivers raising a child under 18, and caregivers of an adult or child with a long-term chronic condition.",
+"website": "https://www.nyscrc.org/help-paying-for-respite-care",
 "email": "",
-"apply": "",
+"apply": "Apply online (Long-Term Chronic Condition voucher or Kinship voucher) or download the PDF form in English or Spanish from the NYSCRC page. Vouchers currently go to first-time applicants first, in order of application date; a decision takes about 2 to 4 weeks. The page lists no county limit: call ahead to confirm before you hire a provider.",
 "cost": "",
 "cross": "",
 "cal": "",
@@ -49903,11 +49903,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--respite"
+"seniors--respite",
+"disability-and-accessibility--caregiver-support"
 ],
-"date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"date_checked": "2026-12-20",
+"placed_by": "Dec 20 Otis batch 3 (HUB INTAKE 1221): statewide NYSCRC voucher, from nyscrc.org/help-paying-for-respite-care",
+"town_source": "read from the listing address (Dec 14)",
+"checked_url": "https://www.nyscrc.org/help-paying-for-respite-care",
+"all_counties": true,
+"services": [
+"Respite voucher up to $600",
+"Kinship caregiver voucher",
+"Long-term chronic condition voucher"
+],
+"overview": "Up to $600 toward respite care, so a family caregiver can take a break. You choose and hire the helper: an agency, an individual, or a family member or friend. Run by the New York State Caregiving & Respite Coalition (Lifespan of Greater Rochester); you apply online or by mail, there is no local office.",
+"refresh_card": true,
+"search_refresh": true
 },
 {
 "id": "JE-10323",
@@ -131034,7 +131045,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "617 Davidson St, Watertown, NY 13601-1480",
-"phone": "+13157823577",
+"phone": "315-782-3577 (main); ext. 260 Family Support Services",
 "source": "https://www.dpao.org",
 "description": "Nonprofit founded in 1974 serving developmentally disabled children and adults in Jefferson and Lewis counties; the region's primary provider of overnight and hourly respite care, serving over 500 people and their families with individualized services that promote independence.",
 "hours": "",
@@ -131047,7 +131058,7 @@
 "who": "Children and adults with developmental disabilities and their families in Jefferson and Lewis counties.",
 "website": "https://www.dpao.org",
 "email": "tdermady@dpao.net",
-"apply": "Contact DPAO to learn about eligibility and available programs; intake specialists handle paperwork, coordinate assessments and match families to services.",
+"apply": "Contact DPAO to learn about eligibility and available programs; intake specialists handle paperwork, coordinate assessments and match families to services. Family Support Services (family reimbursement) helps families caring at home for a family member with a developmental disability; the money is meant to work alongside other supports, not replace them. Call 315-782-3577 ext. 260 and ask about eligibility and amounts.",
 "cost": "",
 "cross": "Disability & Accessibility; Community Organizations, Leaders & Groups: Charities; Disability & Accessibility: Advocacy; Community Organizations, Leaders & Groups: Nonprofits",
 "cal": "",
@@ -131057,9 +131068,9 @@
 "shelves": [
 "disability-and-accessibility--developmental-disability-services"
 ],
-"date_checked": "2026-12-14",
-"placed_by": "",
-"overview": "Disabled Persons Action Organization is an organization in Watertown. The provided site text does not describe its activities.",
+"date_checked": "2026-12-20",
+"placed_by": "Dec 20 Otis batch 3 (HUB INTAKE 1222): Family Support Services from dpao.org/services (amount not published)",
+"overview": "Nonprofit founded in 1974 serving developmentally disabled children and adults in Jefferson and Lewis counties; the region's primary provider of overnight and hourly respite care, serving over 500 people and their families with individualized services that promote independence.",
 "checked_url": "https://www.dpao.org",
 "fill_note": "detail read from the org's own site",
 "official": {
@@ -131084,7 +131095,17 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"links": [
+{
+"t": "DPAO services (Family Support Services section)",
+"url": "https://www.dpao.org/services/"
+}
+],
+"services": [
+"Family Support Services: family reimbursement"
+],
+"search_refresh": true
 },
 {
 "id": "JE-2921",
@@ -161376,7 +161397,19 @@
 "date": "2026-12-15"
 }
 ]
+},
+"links": [
+{
+"t": "Family health coverage (CHAMPVA): spouse, child or survivor of a Veteran rated permanently and totally disabled from a service-connected disability, or who died from one. Not for anyone eligible for TRICARE. Apply with VA Form 10-10d",
+"url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/champva/"
+},
+{
+"t": "Military family health coverage (TRICARE): active duty, National Guard, Reserve, retirees, their families and survivors. The sponsor's service sets eligibility in DEERS",
+"url": "https://www.tricare.mil/Plans/Eligibility"
 }
+],
+"side_doors": "Dec 20 Otis batch 3 (HUB INTAKE 1283): CHAMPVA/TRICARE side doors from va.gov and tricare.mil",
+"search_refresh": true
 },
 {
 "id": "JE-3738",
@@ -195448,7 +195481,19 @@
 "how": "Appointments recommended — you'll usually need documents.",
 "source_was": "https://www.jeffersoncountyny.gov/departments/",
 "date_checked_was": "2026-12-14",
-"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+"links": [
+{
+"t": "Family health coverage (CHAMPVA): spouse, child or survivor of a Veteran rated permanently and totally disabled from a service-connected disability, or who died from one. Not for anyone eligible for TRICARE. Apply with VA Form 10-10d",
+"url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/champva/"
+},
+{
+"t": "Military family health coverage (TRICARE): active duty, National Guard, Reserve, retirees, their families and survivors. The sponsor's service sets eligibility in DEERS",
+"url": "https://www.tricare.mil/Plans/Eligibility"
+}
+],
+"side_doors": "Dec 20 Otis batch 3 (HUB INTAKE 1283): CHAMPVA/TRICARE side doors from va.gov and tricare.mil",
+"search_refresh": true
 },
 {
 "id": "JE-4685",
@@ -279962,7 +280007,19 @@
 "date": "2026-12-15"
 }
 ]
+},
+"links": [
+{
+"t": "Family health coverage (CHAMPVA): spouse, child or survivor of a Veteran rated permanently and totally disabled from a service-connected disability, or who died from one. Not for anyone eligible for TRICARE. Apply with VA Form 10-10d",
+"url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/champva/"
+},
+{
+"t": "Military family health coverage (TRICARE): active duty, National Guard, Reserve, retirees, their families and survivors. The sponsor's service sets eligibility in DEERS",
+"url": "https://www.tricare.mil/Plans/Eligibility"
 }
+],
+"side_doors": "Dec 20 Otis batch 3 (HUB INTAKE 1283): CHAMPVA/TRICARE side doors from va.gov and tricare.mil",
+"search_refresh": true
 },
 {
 "id": "JE-6656",
@@ -425783,5 +425840,172 @@
 "county": "Jefferson",
 "title": "Power and gas outages and emergencies — NYSEG and National Grid",
 "entry_note": "Added from Homepage pile B (Frank fill) Dec 20 Sarge"
+},
+{
+"county": "Jefferson",
+"address": "",
+"town": "",
+"phone": "HESC 1-888-697-4372 (1-888-NYSHESC), Mon-Fri 8:30 AM-4:30 PM",
+"hours": "HESC phone line: Monday-Friday 8:30 AM-4:30 PM, except holidays",
+"lane": "Education & Learning",
+"sub": "Scholarships",
+"category": "Scholarships",
+"shelves": [
+"education-and-learning--scholarships",
+"state-programs--jobs-school-and-training"
+],
+"all_counties": true,
+"added": "2026-12-20",
+"date_checked": "2026-12-20",
+"refresh_card": true,
+"name": "Tuition Assistance Program (TAP) — New York State (HESC)",
+"what": "A New York State grant of $1,000 to $5,665 a year toward tuition at approved New York colleges. It does not have to be paid back. Full-time, part-time and approved non-degree workforce credential programs can qualify.",
+"who": "New York residents for 12 continuous months who are U.S. citizens or eligible noncitizens, or who qualify through the NYS DREAM Act. NYS net taxable income limits: $125,000 for dependent students and independent students with tax dependents; $60,000 for married independent students without dependents; $30,000 for single independent students without dependents.",
+"apply": "File the FAFSA, then the TAP application (if the FAFSA did not send you there). Reapply every year. Deadline for the 2026-27 school year: June 30, 2027.",
+"links": [
+{
+"t": "TAP application",
+"url": "https://www.tap.hesc.ny.gov/totw/"
+},
+{
+"t": "FAFSA",
+"url": "https://studentaid.gov/fafsa-apply/which-form"
+}
+],
+"website": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/tuition-assistance-program-tap",
+"id": "JE-S1918",
+"title": "Tuition Assistance Program (TAP) — New York State (HESC)",
+"description": "A New York State grant of $1,000 to $5,665 a year toward tuition at approved New York colleges. It does not have to be paid back. Full-time, part-time and approved non-degree workforce credential programs can qualify.",
+"source": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/tuition-assistance-program-tap",
+"checked_url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/tuition-assistance-program-tap",
+"placed_by": "Dec 20 Otis batch 3 (HUB INTAKE 1246): built from HESC's own program page"
+},
+{
+"county": "Jefferson",
+"address": "",
+"town": "",
+"phone": "HESC 1-888-697-4372 (1-888-NYSHESC), Mon-Fri 8:30 AM-4:30 PM",
+"hours": "HESC phone line: Monday-Friday 8:30 AM-4:30 PM, except holidays",
+"lane": "Education & Learning",
+"sub": "Scholarships",
+"category": "Scholarships",
+"shelves": [
+"education-and-learning--scholarships",
+"state-programs--jobs-school-and-training"
+],
+"all_counties": true,
+"added": "2026-12-20",
+"date_checked": "2026-12-20",
+"refresh_card": true,
+"name": "Excelsior Scholarship — tuition-free SUNY/CUNY (HESC)",
+"what": "Covers the rest of tuition at a SUNY or CUNY college after Pell, TAP and other grants are applied. Up to 2 years for an associate degree and 4 years for a bachelor's. Spring 2027 applications are open now: deadline January 28, 2027.",
+"who": "Households with combined federal adjusted gross income of $125,000 or less. Full-time study: at least 12 credits a term and 30 credits a year. You must live in New York (and work there if employed) for as many years as you received the award, or it turns into a no-interest loan.",
+"apply": "Spring term 2027 only: apply through HESC by January 28, 2027. Complete the 2026-27 FAFSA and TAP application first.",
+"links": [
+{
+"t": "Excelsior Scholarship (apply and rules)",
+"url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/excelsior-scholarship-program"
+}
+],
+"website": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/excelsior-scholarship-program",
+"id": "JE-S1919",
+"title": "Excelsior Scholarship — tuition-free SUNY/CUNY (HESC)",
+"description": "Covers the rest of tuition at a SUNY or CUNY college after Pell, TAP and other grants are applied. Up to 2 years for an associate degree and 4 years for a bachelor's. Spring 2027 applications are open now: deadline January 28, 2027.",
+"source": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/excelsior-scholarship-program",
+"checked_url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/excelsior-scholarship-program",
+"placed_by": "Dec 20 Otis batch 3 (HUB INTAKE 1247): built from HESC's own program page"
+},
+{
+"county": "Jefferson",
+"address": "",
+"town": "",
+"phone": "HESC main line 1-888-697-4372, Mon-Fri 8:30 AM-4:30 PM",
+"hours": "HESC phone line: Monday-Friday 8:30 AM-4:30 PM, except holidays",
+"lane": "Education & Learning",
+"sub": "Scholarships",
+"category": "Scholarships",
+"shelves": [
+"education-and-learning--scholarships",
+"state-programs--jobs-school-and-training"
+],
+"all_counties": true,
+"added": "2026-12-20",
+"date_checked": "2026-12-20",
+"refresh_card": true,
+"name": "NYS DREAM Act — state college aid eligibility (HESC)",
+"what": "Lets eligible students, including undocumented students, get New York State college aid such as TAP and other state scholarships. It is not an award by itself: apply for DREAM Act eligibility first, then apply for each award.",
+"who": "Students who earned a high school diploma or GED in New York State, or who are charged in-state tuition at SUNY or CUNY, including undocumented students.",
+"apply": "Apply for DREAM Act eligibility online (open for 2026-27 and 2027-28), then apply for each award you want. The DREAM Act page offers email and chat help; HESC's main phone line also answers questions.",
+"links": [
+{
+"t": "NYS DREAM Act application",
+"url": "https://nysdream.applyists.net/"
+}
+],
+"website": "https://hesc.ny.gov/applying-aid/nys-dream-act",
+"id": "JE-S1920",
+"title": "NYS DREAM Act — state college aid eligibility (HESC)",
+"description": "Lets eligible students, including undocumented students, get New York State college aid such as TAP and other state scholarships. It is not an award by itself: apply for DREAM Act eligibility first, then apply for each award.",
+"source": "https://hesc.ny.gov/applying-aid/nys-dream-act",
+"checked_url": "https://hesc.ny.gov/applying-aid/nys-dream-act",
+"placed_by": "Dec 20 Otis batch 3 (HUB INTAKE 1248): built from HESC's own program page"
+},
+{
+"county": "Jefferson",
+"address": "",
+"town": "",
+"phone": "HESC 1-888-697-4372 (1-888-NYSHESC), Mon-Fri 8:30 AM-4:30 PM",
+"hours": "HESC phone line: Monday-Friday 8:30 AM-4:30 PM, except holidays",
+"lane": "Education & Learning",
+"sub": "Scholarships",
+"category": "Scholarships",
+"shelves": [
+"education-and-learning--scholarships",
+"state-programs--jobs-school-and-training"
+],
+"all_counties": true,
+"added": "2026-12-20",
+"date_checked": "2026-12-20",
+"refresh_card": true,
+"name": "Enhanced Tuition Award (ETA) — HESC (closed for now)",
+"what": "Up to $6,000 a year toward tuition at participating private New York colleges (TAP + ETA + a college match). HESC says the program is now closed. Not taking applications; watch HESC for the next application period.",
+"who": "Households with combined federal adjusted gross income of $125,000 or less; full-time, 30 credits a year (24 for Opportunity Program students); must live in New York (and work there if employed) for as many years as the award was received, or it becomes a no-interest loan.",
+"apply": "Closed now. Check the HESC page for the next application period.",
+"website": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/enhanced-tuition-award-eta",
+"id": "JE-S1921",
+"title": "Enhanced Tuition Award (ETA) — HESC (closed for now)",
+"description": "Up to $6,000 a year toward tuition at participating private New York colleges (TAP + ETA + a college match). HESC says the program is now closed. Not taking applications; watch HESC for the next application period.",
+"source": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/enhanced-tuition-award-eta",
+"checked_url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/enhanced-tuition-award-eta",
+"placed_by": "Dec 20 Otis batch 3 (HUB INTAKE 1249): built from HESC's own program page"
+},
+{
+"county": "Jefferson",
+"address": "",
+"town": "",
+"phone": "HESC 1-888-697-4372 (1-888-NYSHESC), Mon-Fri 8:30 AM-4:30 PM",
+"hours": "HESC phone line: Monday-Friday 8:30 AM-4:30 PM, except holidays",
+"lane": "Education & Learning",
+"sub": "Scholarships",
+"category": "Scholarships",
+"shelves": [
+"education-and-learning--scholarships",
+"state-programs--jobs-school-and-training"
+],
+"all_counties": true,
+"added": "2026-12-20",
+"date_checked": "2026-12-20",
+"refresh_card": true,
+"name": "NYS STEM Incentive Program — tuition for top-10% graduates (HESC)",
+"what": "Tuition award for New York high school graduates in the top 10.0% of their class who go straight to SUNY or CUNY in an approved science, technology, engineering or math degree. Covers tuition up to average SUNY in-state tuition, reduced by TAP and other tuition aid; does not cover fees. No income limit.",
+"who": "Top 10.0% of a New York high school class (10.4% does not qualify); enroll full-time at SUNY or CUNY in the fall right after graduation; keep a 2.5 GPA. You must live in New York and work in an approved STEM job there for five years, or the award becomes a loan with interest.",
+"apply": "Apply during your high school senior year through HESC, after the FAFSA and TAP. Deadline for 2027-28: August 16, 2027.",
+"website": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/nys-science-technology-engineering-and-mathematics-stem-incentive",
+"id": "JE-S1922",
+"title": "NYS STEM Incentive Program — tuition for top-10% graduates (HESC)",
+"description": "Tuition award for New York high school graduates in the top 10.0% of their class who go straight to SUNY or CUNY in an approved science, technology, engineering or math degree. Covers tuition up to average SUNY in-state tuition, reduced by TAP and other tuition aid; does not cover fees. No income limit.",
+"source": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/nys-science-technology-engineering-and-mathematics-stem-incentive",
+"checked_url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships/nys-science-technology-engineering-and-mathematics-stem-incentive",
+"placed_by": "Dec 20 Otis batch 3 (HUB INTAKE 1250): built from HESC's own program page"
 }
 ]
