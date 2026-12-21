@@ -1,40 +1,55 @@
 {
- "name": "Disabled Persons Action Organization",
+ "name": "Disabled Persons Action Organization (DPAO)",
  "aka": "DPAO",
- "area": "Disability, equipment and caregiving",
- "checked": "Dec 17, 2026",
+ "area": "Developmental disability services",
+ "checked": "Dec 21, 2026",
  "listing_ids": [
   "JE-2920",
+  "JE-9267",
+  "JE-9672",
+  "JE-9896",
+  "JE-9897",
+  "JE-9901",
   "JE-2936",
-  "JE-5990",
-  "JE-9670",
-  "JE-9671",
+  "JE-9425",
+  "JE-9463",
+  "JE-9440",
   "JE-9698",
+  "JE-9699",
+  "JE-9900",
+  "JE-9903",
+  "JE-9912",
+  "JE-9913",
+  "JE-9189",
   "JE-9705",
+  "JE-9891",
+  "JE-9902",
+  "JE-9454",
   "JE-9712",
   "JE-9713",
-  "JE-9714",
-  "JE-9891",
-  "JE-9896",
+  "JE-9670",
+  "JE-9671",
   "JE-9899",
-  "JE-9900",
-  "JE-9913",
-  "JE-10535",
-  "JE-2924"
+  "JE-9714",
+  "JE-2924",
+  "JE-5990",
+  "JE-10771",
+  "JE-9898",
+  "JE-10535"
  ],
- "lead": "Disabled Persons Action Organization (also known as DPAO) in Watertown serves **children and adults with developmental disabilities** and their families in Jefferson and Lewis counties, with **overnight and hourly respite**, peer support, case management, assistive technology and individualized services.[s1]",
+ "lead": "The Disabled Persons Action Organization (DPAO) is a Watertown non-profit serving children and adults with **developmental disabilities** and their families in Jefferson and Lewis counties. It is the region's main provider of **overnight and hourly respite**, and also runs day habilitation, employment services, self-direction help and family support. Its intake staff handle paperwork and match families to services.[s1][s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit"
+   "Non-profit"
   ],
   [
-   "Address",
-   "617 Davidson St, Watertown, NY 13601"
+   "Office",
+   "617 Davidson St (PO Box 222), Watertown, NY 13601"
   ],
   [
-   "Phone",
-   "315.782.3577"
+   "Main phone",
+   "315-782-3577"
   ],
   [
    "Serves",
@@ -47,47 +62,102 @@
  ],
  "programs": [
   {
-   "name": "Respite care",
-   "text": "Overnight and hourly respite for families.[s1]",
+   "name": "Family Support Services",
+   "text": "For families caring at home for a family member with a developmental disability: family reimbursement (help paying for supports so a person can keep living at home), information and referral with light case management for people not eligible for Medicaid care management, monthly family education workshops, and a Snoezelen sensory room. OPWDD eligibility is needed for the sensory room.[s2]",
+   "phone": "315-782-3577 ext. 260",
+   "ids": [
+    "JE-2920",
+    "JE-9267",
+    "JE-9672",
+    "JE-9896",
+    "JE-9897",
+    "JE-9901"
+   ]
+  },
+  {
+   "name": "Free-standing respite house (evening, overnight, weekend)",
+   "text": "A staffed respite house for a person with a developmental disability, any age. Stays can be as short as an hour or as long as a week, up to 30 days in a row. By appointment only.[s2]",
+   "phone": "315-782-2485",
    "ids": [
     "JE-2936",
-    "JE-9698",
-    "JE-9425",
-    "JE-9463"
+    "JE-9425"
    ]
   },
   {
-   "name": "Peer support, case management and assistive technology",
-   "text": "Support for people with disabilities and their families.[s1]"
+   "name": "Short-term and hourly respite, activities",
+   "text": "Short-term respite at the William J. McClusky Day Habilitation Center for families facing an emergency or needing a break, plus evening and weekend activities (bingo, bowling, outings, a self-advocacy group, dances, movie nights). Activities line: 315-783-1949.[s2]",
+   "phone": "315-782-5285 ext. 231",
+   "ids": [
+    "JE-9463",
+    "JE-9440",
+    "JE-9698"
+   ]
   },
   {
-   "name": "Self-directed and individualized services",
-   "text": "Including support brokers, fiscal intermediary, community habilitation, and pathways to employment.",
+   "name": "Day Habilitation",
+   "text": "A certified day program at the William J. McClusky Day Habilitation Center for adults who qualify: art, cooking, socializing, volunteering and life skills, each with a personal plan. Day habilitation \"without walls\" (in the community) is offered too.[s2]",
+   "phone": "315-782-5285 ext. 246",
    "ids": [
-    "JE-9670",
-    "JE-9671",
-    "JE-9705",
-    "JE-9712",
-    "JE-9713",
-    "JE-9714",
-    "JE-9891",
-    "JE-9896",
-    "JE-9899",
-    "JE-9454",
-    "JE-9897",
-    "JE-9898",
-    "JE-9901",
-    "JE-9902",
+    "JE-9699",
+    "JE-9900",
     "JE-9903",
     "JE-9912",
-    "JE-9699"
+    "JE-9913"
    ]
   },
   {
-   "name": "Intake help",
-   "text": "Help with paperwork, assessments and matching to services.[s1]",
+   "name": "Employment services",
+   "text": "Pre-vocational services (job shadowing, volunteering, job-readiness training) and supported employment: help finding a paid community job, applying and interviewing, then on-the-job coaching.[s2]",
+   "phone": "315-777-4040",
    "ids": [
-    "JE-9672"
+    "JE-9189",
+    "JE-9705",
+    "JE-9891",
+    "JE-9902"
+   ]
+  },
+  {
+   "name": "Self-direction and fiscal intermediary",
+   "text": "For people using OPWDD self-direction: help building a budget and hiring their own staff, support brokerage, and a fiscal intermediary that handles payroll, paperwork and budget tracking. Fiscal intermediary service covers Jefferson, Lewis, St. Lawrence, Oneida, Oswego, Onondaga and Herkimer counties.[s2]",
+   "phone": "315-782-3577 ext. 233",
+   "ids": [
+    "JE-9454",
+    "JE-9712",
+    "JE-9713",
+    "JE-9670",
+    "JE-9671"
+   ]
+  },
+  {
+   "name": "Community habilitation and waiver respite",
+   "text": "One-to-one support toward personal goals in the community, and one-to-one respite at home or in the community, day, evening or overnight. Available in Jefferson and Lewis counties.[s2]",
+   "phone": "315-782-3577",
+   "ids": [
+    "JE-9899",
+    "JE-9714"
+   ]
+  },
+  {
+   "name": "Lewis County: family respite vouchers and campership",
+   "text": "Families hire their own respite provider and DPAO pays through vouchers; campership funding helps cover camp or summer recreation costs. OPWDD eligibility required and the person must live with family.[s2]",
+   "phone": "315-782-3577",
+   "ids": []
+  },
+  {
+   "name": "DPAO Foundation",
+   "text": "The fundraising arm that supports DPAO programs, including benefit concerts.[s1]",
+   "ids": [
+    "JE-2924",
+    "JE-5990",
+    "JE-10771"
+   ]
+  },
+  {
+   "name": "Other DPAO listings",
+   "text": "Residential and other DPAO program listings on the Hub.",
+   "ids": [
+    "JE-9898",
+    "JE-10535"
    ]
   }
  ],
@@ -95,28 +165,35 @@
   {
    "name": "Main office",
    "address": "617 Davidson St, Watertown, NY 13601",
-   "phone": "315.782.3577",
+   "phone": "315-782-3577",
    "id": "JE-2920"
   },
   {
-   "name": "Weekend respite",
+   "name": "Respite house",
    "address": "652 Thompson St, Watertown",
-   "phone": "(315) 782-2485",
+   "phone": "315-782-2485",
    "id": "JE-2936"
   }
  ],
  "help": [
-  "Call 315.782.3577 to ask about intake.[s1]"
+  "New to DPAO: call 315-782-3577 and ask for intake, or use the contact form on dpao.org.",
+  "Respite house stays: 315-782-2485 (by appointment)."
  ],
  "call_ahead": [
-  "DPAO's page doesn't list hours."
+  "Most services need OPWDD eligibility; ask intake to check."
  ],
  "sources": [
   {
-   "t": "Disabled Persons Action Organization — home page",
+   "t": "DPAO — home page",
    "url": "https://www.dpao.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 21, 2026"
+  },
+  {
+   "t": "DPAO — Services",
+   "url": "https://www.dpao.org/services/",
+   "kind": "org",
+   "checked": "Dec 21, 2026"
   }
  ]
 }
