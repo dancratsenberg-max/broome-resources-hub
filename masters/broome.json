@@ -2407,7 +2407,8 @@
 "facts": [
 "NYS Office of Mental Health program: Health Home Care Management; agency: Cath Char of Broome Co - Diocese of Syracuse."
 ]
-}
+},
+"pulled": "Duplicate of P-6456 (Adult Health Home Care Management — Encompass, Catholic Charities). Its enrollment line now rides on P-6456. Dec 21 Otis per Deeds ruling 1; sources catholiccharitiesbc.org/programs/adults + NYSDOH Health Home designations."
 },
 {
 "id": "P-054",
@@ -12410,7 +12411,8 @@
 "placed_by": "",
 "overview": "Family Enrichment Network lists a Nutrition Outreach Education Program among its community services. The provided site text does not describe the program’s activities or how to access them.",
 "checked_url": "https://www.familyenrichment.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": "NOEP ended Sept 30, 2026; OTDA replaced it with Nutrition Navigators. Family Enrichment Network is not on the Broome Nutrition Navigators provider list; its NOEP number does not carry over. Dec 21 Otis per Deeds ruling 4."
 },
 {
 "id": "P-1020",
@@ -31676,22 +31678,22 @@
 "name": "Housing Access Voucher Program (HAVP) — HCR",
 "category": "Affordable housing",
 "county": "Broome",
-"town": "Albany",
+"town": null,
 "address": "",
-"phone": "607-592-8121",
-"source": "https://www.ny.gov/services/rental-assistance-homeless-new-yorkers",
-"description": "State-funded rental assistance (voucher) for households identified as unhoused or at risk of homelessness; established in 2025, administered by NYS Homes and Community Renewal for counties outside New York City.",
-"hours": "Referral windows only; next window not yet announced (ask Broome County DSS)",
+"phone": "607-592-8121 (Local Administrator, Tompkins Community Action, for people who already have a HAVP case)",
+"source": "https://hcr.ny.gov/housing-access-voucher-program-havp",
+"description": "State-funded rental assistance voucher from NYS Homes and Community Renewal (HCR) for households that are unhoused or at risk of homelessness, in counties outside New York City. The referral window is currently CLOSED. Households cannot apply directly: while a window is open, referrals come only from the County Department of Social Services. If you already have a HAVP case, contact the county's Local Administrator.",
+"hours": "Referral window currently closed",
 "schedule": [],
 "lane": "Housing",
 "sub": "Affordable housing",
 "delivery": null,
 "title": "Housing Access Voucher Program (HAVP) — HCR",
-"what": "State-funded rental assistance (voucher) for households identified as unhoused or at risk of homelessness; established in 2025, administered by NYS Homes and Community Renewal for counties outside New York City.",
-"who": "Households unhoused or at risk of homelessness, referred by Broome County DSS during an HCR referral window. Broome County income limits on the program page: 1 person $31,500; 2 $36,000; 3 $40,500; 4 $44,950; 5 $48,550; 6 $52,150; 7 $55,750; 8 $59,350.",
-"website": "https://www.ny.gov/services/rental-assistance-homeless-new-yorkers",
+"what": "State-funded rental assistance voucher from NYS Homes and Community Renewal (HCR) for households that are unhoused or at risk of homelessness, in counties outside New York City. The referral window is currently CLOSED. Households cannot apply directly: while a window is open, referrals come only from the County Department of Social Services. If you already have a HAVP case, contact the county's Local Administrator.",
+"who": "Households unhoused or at risk of homelessness, referred by Broome County DSS during an HCR referral window. Broome County income limits on HCR's page: $31,500 (1 person); $36,000 (2); $40,500 (3); $44,950 (4); $48,550 (5); $52,150 (6); $55,750 (7); $59,350 (8).",
+"website": "https://hcr.ny.gov/housing-access-voucher-program-havp",
 "email": "",
-"apply": "The Dec 2026 referral window closed Dec 11 at 4 PM; ask Broome County DSS about the next one. Referral only — households must be referred by Broome County DSS or another HCR-designated entity; no direct self-application is stated. The voucher cannot be used outside New York State; the holder can move within NYS after one year.",
+"apply": "Referral window is currently closed (the last window ran Nov 30 to Dec 11, 2026). No direct applications. Ask Broome County DSS about the next referral window. People who already have a case: Local Administrator Tompkins Community Action, 607-592-8121.",
 "cost": "State-funded rental assistance; income limits above. Locally administered — Broome administrator IS confirmed on the source page (Tompkins Community Action); DSS-referral only.",
 "cross": "",
 "cal": "",
@@ -31703,7 +31705,7 @@
 "housing-vouchers-and-application-help--other-rental-assistance-programs",
 "state-programs--housing-and-rent"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "overview": "The Housing Access Voucher Program (HAVP) was established in 2025 and is administered by New York State Homes and Community Renewal. It provides state-funded rental assistance to households identified as unhoused or at risk of homelessness. The program’s referral window is now closed.",
 "services": [
@@ -31711,7 +31713,7 @@
 "Landlord participation program"
 ],
 "checked_url": "https://hcr.ny.gov/housing-access-voucher-program-havp",
-"fill_note": "detail read from the org's own site",
+"fill_note": "detail read from the org's own site | Dec 21 Otis per Deeds ruling (HAVP): closed-window wording, Local Administrator door, HCR program page source.",
 "shelves_was": [
 "housing--affordable-housing"
 ],
@@ -833518,7 +833520,7 @@
 "county": "Broome",
 "town": "Binghamton",
 "address": "290 Front Street, Binghamton, NY 13905",
-"phone": "(607) 729-9166",
+"phone": "(607) 729-9166 (Health Home designated contact); enrollment information: (607) 723-9991 or (607) 677-0523",
 "source": "https://www.catholiccharitiesbc.org/programs/adults",
 "description": "Health Home care management for adults, including the non-Medicaid care management and Specialty Mental Health Care Management variants, through Catholic Charities.",
 "hours": "",
@@ -833541,9 +833543,11 @@
 "shelves": [
 "mental-health--counseling"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"phone_was": "(607) 729-9166",
+"fill_note": "Dec 21 Otis: enrollment numbers from CCBC Adults page (page lists 723-9991 and 677-0523 together, unlabeled -> published with 'or'); P-053 folded in."
 },
 {
 "id": "P-6457",

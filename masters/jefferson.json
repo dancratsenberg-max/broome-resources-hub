@@ -48731,7 +48731,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "cross_shelved": [
 "state-programs--health-coverage-and-care"
-]
+],
+"pulled": "Duplicate of JE-10433 EPIC (same program: EPIC helpline 800-332-3742 and EPIC's DOH page). Dec 21 Otis per Deeds ruling 3."
 },
 {
 "id": "JE-10297",
@@ -426162,5 +426163,44 @@
 "date_checked": "2026-12-20",
 "refresh_card": true,
 "placed_by": "Dec 20 Otis batch 4 (HUB INTAKE 1245): built from the official page"
+},
+{
+"id": "JE-S1927",
+"name": "Housing Access Voucher Program (HAVP) — New York State Homes and Community Renewal",
+"category": "Housing Choice Vouchers",
+"county": "Jefferson",
+"town": null,
+"address": "",
+"phone": "315-788-0193 (Local Administrator, Lewis County Opportunities, Inc., for people who already have a HAVP case)",
+"source": "https://hcr.ny.gov/housing-access-voucher-program-havp",
+"description": "State-funded rental assistance voucher from NYS Homes and Community Renewal (HCR) for households that are unhoused or at risk of homelessness, in counties outside New York City. The referral window is currently CLOSED. Households cannot apply directly: while a window is open, referrals come only from the County Department of Social Services. If you already have a HAVP case, contact the county's Local Administrator.",
+"hours": "Referral window currently closed",
+"schedule": null,
+"lane": "Housing Vouchers & Application Help",
+"sub": "Housing Choice Vouchers",
+"delivery": null,
+"title": "Housing Access Voucher Program (HAVP) — New York State Homes and Community Renewal",
+"what": "State-funded rental assistance voucher from NYS Homes and Community Renewal (HCR) for households that are unhoused or at risk of homelessness, in counties outside New York City. The referral window is currently CLOSED. Households cannot apply directly: while a window is open, referrals come only from the County Department of Social Services. If you already have a HAVP case, contact the county's Local Administrator.",
+"who": "Households unhoused or at risk of homelessness, referred by Jefferson County DSS during an HCR referral window. Jefferson County income limits on HCR's page: $31,500 (1 person); $36,000 (2); $40,500 (3); $44,950 (4); $48,550 (5); $52,150 (6); $55,750 (7); $59,350 (8).",
+"website": "https://hcr.ny.gov/housing-access-voucher-program-havp",
+"email": "",
+"apply": "Referral window is currently closed (the last window ran Nov 30 to Dec 11, 2026). No direct applications. Ask Jefferson County DSS about the next referral window. People who already have a case: Local Administrator Lewis County Opportunities, Inc., 315-788-0193.",
+"cost": "",
+"cross": "",
+"cal": "",
+"connectorType": "",
+"fillsGapFor": "",
+"fallbackFor": "",
+"shelves": [
+"housing-vouchers-and-application-help--housing-choice-vouchers",
+"housing--rental-applications-and-waiting-lists",
+"housing-vouchers-and-application-help--other-rental-assistance-programs",
+"state-programs--housing-and-rent"
+],
+"date_checked": "2026-12-21",
+"placed_by": "Otis Dec 21 per Deeds ruling 2 (HAVP)",
+"added": "2026-12-21",
+"entry_note": "Built Dec 21 Otis per Deeds ruling 2; HCR program page checked Dec 21",
+"fill_note": "Dec 21 Otis per Deeds ruling (HAVP): closed-window wording, Local Administrator door, HCR program page source."
 }
 ]
