@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I want to research my family history, my house or local history — Tioga draft</title>
+<meta name="claude:search" content="A draft situation page for a county resource hub, laid out like an encyclopedia article: summary, at-a-glance side box, numbered steps, places to contact, and numbered sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#1b1d21,#e8e9ec);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#d6d9de,#2f333a);--band:light-dark(#eef2f7,#1c2128);--hub:light-dark(#1f4fa3,#8db4ff);--warn:light-dark(#9a2b12,#ff9b7a);--warnbg:light-dark(#fdf1ec,#2a1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:var(--hub)}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.draft{background:var(--warnbg);color:var(--warn);font-size:14px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.draft div{max-width:1180px;margin:auto}
+.top{border-bottom:1px solid var(--rule);padding:12px 16px}
+.top div{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.top b{color:var(--hub);font-family:"Source Serif 4",serif;font-size:18px}
+</style><style>
+.wrap{max-width:1180px;margin:auto;padding:0 16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:16px;align-self:start;padding-top:28px;font-size:14px}
+nav.toc p{margin:0 0 8px;font-weight:600}
+nav.toc a{display:block;padding:5px 0;color:var(--soft);text-decoration:none;border-left:2px solid var(--rule);padding-left:10px}
+nav.toc a:hover{color:var(--hub);border-color:var(--hub)}
+main{padding:24px 0 64px}
+h1{font-size:clamp(30px,4.6vw,44px);margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+aside.box{float:right;width:310px;margin:0 0 18px 28px;border:1px solid var(--rule);background:var(--bg);font-size:14.5px}
+aside.box h3{margin:0;padding:10px 12px;background:var(--hub);color:#fff;font-size:18px;text-align:center}
+aside.box dl{margin:0}
+aside.box dt{background:var(--band);padding:6px 12px;font-weight:600;font-size:13px}
+aside.box dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--rule)}
+.lead{font-size:18px}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}nav.toc{display:none}aside.box{float:none;width:auto;margin:0 0 20px}}
+</style><style>
+.first{clear:both;border:2px solid var(--hub);border-radius:6px;padding:14px 18px;margin:26px 0}
+.first h2{margin:0 0 6px;font-size:22px}
+.first p{margin:0}
+</style><style>
+.which{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 4px}
+.which div{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--band)}
+.which b{display:block;margin-bottom:4px}
+.which p{margin:0;font-size:14.5px}
+</style><style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px;border-left:2px solid var(--rule);margin-left:16px}
+ol.steps li:last-child{border-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-17px;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--hub);color:#fff;display:grid;place-items:center;font-weight:600}
+ol.steps h3{margin:0 0 4px;font-size:19px}
+ol.steps p{margin:0 0 6px}
+h2{font-size:26px;margin:36px 0 12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+</style><style>
+dl.words{display:grid;grid-template-columns:minmax(140px,190px) minmax(0,1fr);gap:0;border-top:1px solid var(--rule);margin:8px 0}
+dl.words dt,dl.words dd{margin:0;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+dl.words dt{font-weight:600}
+@media(max-width:600px){dl.words{grid-template-columns:minmax(0,1fr)}dl.words dt{border:0;padding-bottom:0}}
+</style><style>
+.bars{display:grid;gap:8px;margin:10px 0 6px;max-width:620px}
+.bars div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.bars span{display:block;background:var(--band);border-radius:4px;position:relative;height:30px}
+.bars i{position:absolute;inset:0 auto 0 0;background:var(--hub);border-radius:4px;opacity:.9}
+.bars em{position:absolute;left:10px;top:4px;font-style:normal;color:#fff;font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+</style><style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--bg)}
+.card h3{font-family:Inter,sans-serif;font-size:15.5px;margin:0 0 4px}
+.card p{margin:0;font-size:14px;color:var(--soft)}
+.card .ph{color:var(--ink);font-weight:600;margin-top:6px}
+.card .src{font-size:12.5px;margin-top:6px}
+.group{font-weight:600;margin:20px 0 8px;font-size:15px}
+</style><style>
+ol.src{font-size:13.5px;color:var(--soft);padding-left:22px}
+ol.src li{margin-bottom:5px}
+.review{margin-top:40px;border:1px dashed var(--warn);border-radius:6px;padding:14px 18px;background:var(--warnbg);font-size:14.5px}
+.review h2{border:0;margin:0 0 8px;font-size:20px;color:var(--warn)}
+.review ul{margin:0;padding-left:20px}
+</style>
+<div class="draft"><div><b>Draft for Dan's look.</b> Not on the live site. Facts checked Dec 16, 2026 against the sources at the bottom. Built and verified by Sarge; the crew looks it over for anything missed. <a href="index.html">All draft pages</a></div></div>
+<div class="top"><div><b>Tioga Resources Hub</b><span>Situations › I want to research my family history, my house or local history</span></div></div>
+<div class="wrap"><nav class="toc" aria-label="Contents"><p>Contents</p><a href="#what-this-is">What this is</a><a href="#who-it-helps">Who it helps</a><a href="#do-this-first">Do this first</a><a href="#the-doors">The doors</a><a href="#steps">Steps</a><a href="#what-to-bring-expect">What to bring / expect</a><a href="#words-to-know">Words to know</a><a href="#how-this-place-can-help-situat">How this place can help / situations it connects to</a><a href="#sources">Sources</a></nav><main>
+<h1>I want to research my family history, my house or local history</h1><p class="sub">Tioga County, New York</p>
+<h2 id="what-this-is">What this is</h2>
+<p>Where to actually do family-history, house-history and local-history research in Tioga County: what each place holds, when it's open, what it costs (mostly nothing), and how to work a question from "I wonder who lived here" to records.</p>
+<h2 id="who-it-helps">Who it helps</h2>
+<p>Anyone tracing family roots in Tioga County, researching a house or street, working on a school or Scout project, looking for a veteran ancestor's records, or wanting to visit or volunteer with a historical society.</p>
+<h2 id="do-this-first">Do this first</h2>
+<p>If your question is about records the county itself keeps — deeds, old county compilations, your town's historian — call the <b>County Historian, Emma Sedore, at 607-687-8646</b> the same week.</p>
+<h2 id="the-doors">The doors</h2>
+<ol><li><b>Tioga County Historical Society (TCHS) — museum, research library, genealogical archive.</b> 110 Front Street, Owego, NY 13827, <b>(607) 687-2460</b>, tiogahistory.org. <b>Open Tuesday–Saturday, 10 AM–4 PM; admission is free; no reservation needed</b> (Society's own Visit/About pages). The building offers elevator access and accessible parking (Society's own accessibility page). Members get free use of the research library — if you are not a member, call ahead and ask about research-library use and any copying fees before you plan a long session.</li><li><b>Tioga County Historian's Office.</b> County Historian <b>Emma M. Sedore</b>, <b>607-687-8646</b>, P.O. The office "provides information and services to the public and historical organizations, and maintains an extensive on-site resource library of historical compilations that relate to all aspects of the history of Tioga County." Sedore has served as County Historian for over two decades and works with the county's town and village historians — if your question belongs to one town (Candor, Waverly, Newark Valley…), this office is how you reach that town's historian. Call or email first; small county offices keep part-time hours.</li><li><b>Tioga County Clerk — land records for house history.</b> 16 Court Street, P.O. Box 307, Owego, NY 13827, <b>607-687-8660</b>, Mon–Fri 8:30 AM–4:30 PM (county office facts sheet, Dec 17, from the Clerk's own county page). The Clerk's office is the door for deed books and recorded documents; the Historical Society and County Historian help you fill in the people and stories between the sales.</li><li><b>HeritageQuest Online — genealogy from home, free with a library card.</b> The Finger Lakes Library System's own public page (flls.org/public, read 2026-12-18) lists <b>HeritageQuest</b>: "discover your family history with this easy-to-search collection of genealogical and historical sources — with coverage dating back to the 1700s" (census records, books, articles). Any Tioga resident can get the FLLS card that unlocks it (see the library-homework guide); FLLS also offers reference help by email at reference@flls.org, Mon–Fri 9 AM–4 PM.</li><li><b>Coburn Free Library (Owego)</b> — 275 Main Street, Owego, <b>607-687-3520</b>; Mon, Wed, Fri 10 AM–5 PM, Tue, Thu 2–7 PM (Saturday CONFLICT — see Conflicts). The library and the Historical Society are a five-minute walk apart on the same end of town — many people do both in one trip.</li></ol>
+<h2 id="steps">Steps</h2>
+<ol><li>Search HeritageQuest (door 4) for census records, then take your questions to the TCHS genealogical archive (door 1) and the County Historian (door 2). Genealogists still use records kept by Tioga clergy and congregations — ask the Historian where a family's church records live.</li><li>Bring the property's address and, if you have it, the tax map / SBL number from your tax bill — it speeds up the deed search.</li><li>For a Tioga veteran's local footprint — units, memorials, newspaper notices — ask the County Historian, who is actively collecting local veterans' history, and see the veterans guide for the County Veterans Service Agency's help with records.</li><li>TCHS takes members and volunteers; town historical societies and museums — ask the County Historian for your town's contact rather than relying on old listings.</li></ol>
+<h2 id="what-to-bring-expect">What to bring / expect</h2>
+<ul><li>Names, dates and places you already know — written down.</li><li>A notebook or phone for photos (ask first — archives have photo rules).</li><li>Expect deed and archive research to be self-service with staff guidance, not staff doing the whole search for you.</li><li>Expect small offices (County Historian, town historians) to be part-time; a phone call ahead turns a wasted trip into an appointment.</li></ul>
+<h2 id="words-to-know">Words to know</h2>
+<ul><li><b>Deed chain</b> — the sequence of recorded sales of a property, oldest to newest, kept by the County Clerk.</li><li><b>SBL</b> — Section-Block-Lot, the tax-map ID printed on your property tax bill.</li></ul>
+<h2 id="how-this-place-can-help-situat">How this place can help / situations it connects to</h2>
+<p>Vital records — birth, death and marriage certificates; free things to do; volunteer; veterans; free books, a library card, internet or a computer for my child's homework; I need a computer or want to learn computer skills.</p>
+<h2 id="sources">Sources</h2><ol class="src"><li>Tioga County Historical Society, tiogahistory.org — Home and About pages (museum/research library/genealogical archive; open Tue–Sat 10 AM–4 PM; admission free; accessibility).</li><li>Tioga County Historian, tiogacountyny.gov/departments/historian (office role and on-site resource library; Emma M. Sedore, Historian, 607-687-8646, P.O. Box 231, Owego).</li><li>Finger Lakes Library System, flls.org/public (HeritageQuest; reference assistance reference@flls.org).</li></ol>
+<p></p>
+</main></div></body></html>

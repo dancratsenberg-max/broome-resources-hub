@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I need a doctor and don&#x27;t have one — Tioga draft</title>
+<meta name="claude:search" content="A draft situation page for a county resource hub, laid out like an encyclopedia article: summary, at-a-glance side box, numbered steps, places to contact, and numbered sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#1b1d21,#e8e9ec);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#d6d9de,#2f333a);--band:light-dark(#eef2f7,#1c2128);--hub:light-dark(#1f4fa3,#8db4ff);--warn:light-dark(#9a2b12,#ff9b7a);--warnbg:light-dark(#fdf1ec,#2a1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:var(--hub)}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.draft{background:var(--warnbg);color:var(--warn);font-size:14px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.draft div{max-width:1180px;margin:auto}
+.top{border-bottom:1px solid var(--rule);padding:12px 16px}
+.top div{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.top b{color:var(--hub);font-family:"Source Serif 4",serif;font-size:18px}
+</style><style>
+.wrap{max-width:1180px;margin:auto;padding:0 16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:16px;align-self:start;padding-top:28px;font-size:14px}
+nav.toc p{margin:0 0 8px;font-weight:600}
+nav.toc a{display:block;padding:5px 0;color:var(--soft);text-decoration:none;border-left:2px solid var(--rule);padding-left:10px}
+nav.toc a:hover{color:var(--hub);border-color:var(--hub)}
+main{padding:24px 0 64px}
+h1{font-size:clamp(30px,4.6vw,44px);margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+aside.box{float:right;width:310px;margin:0 0 18px 28px;border:1px solid var(--rule);background:var(--bg);font-size:14.5px}
+aside.box h3{margin:0;padding:10px 12px;background:var(--hub);color:#fff;font-size:18px;text-align:center}
+aside.box dl{margin:0}
+aside.box dt{background:var(--band);padding:6px 12px;font-weight:600;font-size:13px}
+aside.box dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--rule)}
+.lead{font-size:18px}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}nav.toc{display:none}aside.box{float:none;width:auto;margin:0 0 20px}}
+</style><style>
+.first{clear:both;border:2px solid var(--hub);border-radius:6px;padding:14px 18px;margin:26px 0}
+.first h2{margin:0 0 6px;font-size:22px}
+.first p{margin:0}
+</style><style>
+.which{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 4px}
+.which div{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--band)}
+.which b{display:block;margin-bottom:4px}
+.which p{margin:0;font-size:14.5px}
+</style><style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px;border-left:2px solid var(--rule);margin-left:16px}
+ol.steps li:last-child{border-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-17px;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--hub);color:#fff;display:grid;place-items:center;font-weight:600}
+ol.steps h3{margin:0 0 4px;font-size:19px}
+ol.steps p{margin:0 0 6px}
+h2{font-size:26px;margin:36px 0 12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+</style><style>
+dl.words{display:grid;grid-template-columns:minmax(140px,190px) minmax(0,1fr);gap:0;border-top:1px solid var(--rule);margin:8px 0}
+dl.words dt,dl.words dd{margin:0;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+dl.words dt{font-weight:600}
+@media(max-width:600px){dl.words{grid-template-columns:minmax(0,1fr)}dl.words dt{border:0;padding-bottom:0}}
+</style><style>
+.bars{display:grid;gap:8px;margin:10px 0 6px;max-width:620px}
+.bars div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.bars span{display:block;background:var(--band);border-radius:4px;position:relative;height:30px}
+.bars i{position:absolute;inset:0 auto 0 0;background:var(--hub);border-radius:4px;opacity:.9}
+.bars em{position:absolute;left:10px;top:4px;font-style:normal;color:#fff;font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+</style><style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--bg)}
+.card h3{font-family:Inter,sans-serif;font-size:15.5px;margin:0 0 4px}
+.card p{margin:0;font-size:14px;color:var(--soft)}
+.card .ph{color:var(--ink);font-weight:600;margin-top:6px}
+.card .src{font-size:12.5px;margin-top:6px}
+.group{font-weight:600;margin:20px 0 8px;font-size:15px}
+</style><style>
+ol.src{font-size:13.5px;color:var(--soft);padding-left:22px}
+ol.src li{margin-bottom:5px}
+.review{margin-top:40px;border:1px dashed var(--warn);border-radius:6px;padding:14px 18px;background:var(--warnbg);font-size:14.5px}
+.review h2{border:0;margin:0 0 8px;font-size:20px;color:var(--warn)}
+.review ul{margin:0;padding-left:20px}
+</style>
+<div class="draft"><div><b>Draft for Dan's look.</b> Not on the live site. Facts checked Dec 16, 2026 against the sources at the bottom. Built and verified by Sarge; the crew looks it over for anything missed. <a href="index.html">All draft pages</a></div></div>
+<div class="top"><div><b>Tioga Resources Hub</b><span>Situations › I need a doctor and don&#x27;t have one</span></div></div>
+<div class="wrap"><nav class="toc" aria-label="Contents"><p>Contents</p><a href="#what-this-is">What this is</a><a href="#who-it-helps">Who it helps</a><a href="#do-this-first">Do this first</a><a href="#the-doors">The doors</a><a href="#steps">Steps</a><a href="#what-to-bring-what-to-expect">What to bring / what to expect</a><a href="#how-this-can-help">How this can help</a><a href="#words-to-know">Words to know</a><a href="#situations-it-connects-to">Situations it connects to</a><a href="#sources">Sources</a></nav><main>
+<h1>I need a doctor and don&#x27;t have one</h1><p class="sub">Tioga County, New York</p>
+<h2 id="what-this-is">What this is</h2>
+<p>How a Tioga County resident actually gets a regular doctor: the two health systems that run primary care offices inside the county (UHS and Guthrie), the state look-up tools that show which doctors take your plan, and the coverage door at DSS. It is replaced with the county's real offices.</p>
+<h2 id="who-it-helps">Who it helps</h2>
+<p>Adults and families in Tioga County who need a regular doctor — people new to the county, people whose doctor retired or stopped taking their plan, people on Medicaid or a managed care plan, people with no insurance, and parents looking for a doctor for their kids.</p>
+<h2 id="do-this-first">Do this first</h2>
+<p>Say: "I need a primary care doctor, I'm a new patient, and my insurance is ___." If you have Medicaid or a plan, the office will tell you on that call whether your plan works there. If you have <b>no insurance</b>, make the same call anyway and ask about financial help and payment options — and call <b>Tioga County DSS, (607) 687-8300</b>, the same day to find out if you qualify for Medicaid or Child Health Plus (Door 4). If you need care <b>today</b>, that's a different door — see the ER or urgent care guide.</p>
+<h2 id="the-doors">The doors</h2>
+<ul><li><b>Owego:</b> 42 West Main Street, Owego; <b>(607) 687-0350</b>; lab and imaging on site (UHS's own magazine).</li></ul>
+<ol><li><b>Guthrie primary care — two Tioga clinics.</b></li></ol>
+<ul><li><b>Owego Fifth Avenue:</b> 500 Fifth Avenue, Owego, NY 13827; <b>(607) 687-1122</b>.</li><li>Two miles from the Sayre campus (Door 5 in the ER guide) for everything the clinic can't do.</li></ul>
+<ol><li>Your plan's member services number — on your card — can also find doctors taking new patients. Use these to check a name before you fall for it, but make the Doors 1–2 calls first: in a county this small, the offices above are most of the list.</li></ol>
+<ol><li>No insurance is often a solvable problem: DSS is where Medicaid and Child Health Plus applications start, and a navigator can help you enroll through NY State of Health — see the No health insurance guide.</li></ol>
+<ol><li><b>For kids specifically.</b> UHS Candor takes children <b>beginning with newborns</b> (UHS's own Candor page). Guthrie's family medicine offices see <b>all ages</b>. Kids' teeth run through <b>Tioga Smiles</b>, the county Public Health school-based dental program (no out-of-pocket for students — see the dental emergency guide). Note what Tioga's school-based clinics are and aren't: the county Mental Hygiene department runs licensed <b>mental health</b> satellites in five school districts (Mental Hygiene's own 2025 annual report) — helpful doors, but they are not medical clinics and don't replace a pediatrician.</li></ol>
+<h2 id="steps">Steps</h2>
+<ol><li><b>Have a plan (Medicaid, Essential Plan, Child Health Plus, private)?</b> Call the Door 1 or Door 2 office nearest you, name your plan, ask for a new-patient appointment. If they say no, ask which of their offices does take it — systems shuffle panels between sites.</li><li><b>No insurance?</b> Call the same offices and ask, in these words: "What does a first visit cost if I pay myself, and do you have financial assistance?" Then call DSS (Door 4) about coverage. Don't wait for coverage to be sick in — ask both questions the same week.</li><li><b>Need a specialist, not a regular doctor?</b> Most specialists and programs (Guthrie's Diabetes Center among them) want a referral from a primary care doctor — getting a Door 1–2 doctor is step one even when the real target is specialty care.</li><li><b>Nobody has an opening?</b> Ask to be put on the cancellation/waiting list, ask the other system, and use the state look-up tools (Door 3) to widen the search to the next town — then re-call in a few weeks; panels reopen.</li><li><b>Keep the first appointment.</b> Bring the list below; a missed first appointment can cost you the slot you waited for.</li></ol>
+<h2 id="what-to-bring-what-to-expect">What to bring / what to expect</h2>
+<ul><li>Your insurance card if you have one, and a list of your medicines.</li><li>Records from your last doctor if you can get them — or sign the new office's records-release form at visit one and let them pull the records.</li><li>Expect a wait for a new-patient slot — weeks is normal in a shortage county; ask about same-day sick access once you're established (UHS advertises same-day appointments at its primary care sites).</li></ul>
+<h2 id="how-this-can-help">How this can help</h2>
+<p>A regular doctor is the hub's master key: referrals, refills, screenings, school and work forms, and the paper trail every benefit and program asks for all run through one. Tioga County is an official primary-care shortage area — which is exactly why this guide names the specific offices and phone numbers instead of telling you to "find a provider."</p>
+<h2 id="words-to-know">Words to know</h2>
+<ul><li><b>Primary care doctor (PCP)</b> — your regular doctor: first call for illness, checkups, and referrals.</li><li>Tioga County has no FQHC site of its own — see Conflicts.</li><li>In Tioga, the equivalent conversation is the hospital systems' financial assistance — ask for it by name.</li><li><b>Patient-Centered Medical Home</b> — an NCQA recognition for practices organized around coordinated, team-based care (UHS Candor carries it).</li></ul>
+<h2 id="situations-it-connects-to">Situations it connects to</h2>
+<p>No health insurance; ER or urgent care; dental emergency; chronic conditions (diabetes and long-term care); cancer screening and help; medical records; medical bills you can't pay.</p>
+<h2 id="sources">Sources</h2><ol class="src"><li>UHS — Primary Care Candor location page (54 Main St, Candor; 607-659-7272; Mon–Fri 8–5; NCQA Patient-Centered Medical Home; pediatrics from newborns), nyuhs.org.</li><li>UHS — "Putting Care on the Map," stayhealthyuhs.org (UHS's own magazine: all primary care locations offer same-day appointments and are currently accepting new patients; UHS Primary Care Owego, 42 West Main St, 607-687-0350; Candor hours history).</li><li>UHS Primary Care Newark Valley — 119 Whig St, 607-642-5211 (UHS provider listings cross-checked on the Candor page and state 211 listings).</li><li>Guthrie — Owego Fifth Avenue location page (500 Fifth Ave, Owego; 607-687-1122; family medicine for all ages; walk-in care on site; Accepting New Patients), guthrie.org.</li><li>Guthrie — Waverly location page (29 N Chemung St, Waverly; 607-565-9975; family medicine and internal medicine), guthrie.org.</li><li>County-level HRSA health-center data summary for Tioga County ("no community health center site is listed in Tioga County"), countycommons.us (HRSA data).</li><li>Tioga County Department of Mental Hygiene, 2025 Annual Report (school-based mental health satellites in five districts), tiogacountyny.gov.</li></ol>
+<p></p>
+</main></div></body></html>

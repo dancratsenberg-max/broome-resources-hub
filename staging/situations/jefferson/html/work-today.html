@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I Need Work Today, Any Work — Jefferson draft</title>
+<meta name="claude:search" content="A draft situation page for a county resource hub, laid out like an encyclopedia article: summary, at-a-glance side box, numbered steps, places to contact, and numbered sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#1b1d21,#e8e9ec);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#d6d9de,#2f333a);--band:light-dark(#eef2f7,#1c2128);--hub:light-dark(#1f4fa3,#8db4ff);--warn:light-dark(#9a2b12,#ff9b7a);--warnbg:light-dark(#fdf1ec,#2a1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:var(--hub)}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.draft{background:var(--warnbg);color:var(--warn);font-size:14px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.draft div{max-width:1180px;margin:auto}
+.top{border-bottom:1px solid var(--rule);padding:12px 16px}
+.top div{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.top b{color:var(--hub);font-family:"Source Serif 4",serif;font-size:18px}
+</style><style>
+.wrap{max-width:1180px;margin:auto;padding:0 16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:16px;align-self:start;padding-top:28px;font-size:14px}
+nav.toc p{margin:0 0 8px;font-weight:600}
+nav.toc a{display:block;padding:5px 0;color:var(--soft);text-decoration:none;border-left:2px solid var(--rule);padding-left:10px}
+nav.toc a:hover{color:var(--hub);border-color:var(--hub)}
+main{padding:24px 0 64px}
+h1{font-size:clamp(30px,4.6vw,44px);margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+aside.box{float:right;width:310px;margin:0 0 18px 28px;border:1px solid var(--rule);background:var(--bg);font-size:14.5px}
+aside.box h3{margin:0;padding:10px 12px;background:var(--hub);color:#fff;font-size:18px;text-align:center}
+aside.box dl{margin:0}
+aside.box dt{background:var(--band);padding:6px 12px;font-weight:600;font-size:13px}
+aside.box dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--rule)}
+.lead{font-size:18px}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}nav.toc{display:none}aside.box{float:none;width:auto;margin:0 0 20px}}
+</style><style>
+.first{clear:both;border:2px solid var(--hub);border-radius:6px;padding:14px 18px;margin:26px 0}
+.first h2{margin:0 0 6px;font-size:22px}
+.first p{margin:0}
+</style><style>
+.which{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 4px}
+.which div{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--band)}
+.which b{display:block;margin-bottom:4px}
+.which p{margin:0;font-size:14.5px}
+</style><style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px;border-left:2px solid var(--rule);margin-left:16px}
+ol.steps li:last-child{border-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-17px;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--hub);color:#fff;display:grid;place-items:center;font-weight:600}
+ol.steps h3{margin:0 0 4px;font-size:19px}
+ol.steps p{margin:0 0 6px}
+h2{font-size:26px;margin:36px 0 12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+</style><style>
+dl.words{display:grid;grid-template-columns:minmax(140px,190px) minmax(0,1fr);gap:0;border-top:1px solid var(--rule);margin:8px 0}
+dl.words dt,dl.words dd{margin:0;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+dl.words dt{font-weight:600}
+@media(max-width:600px){dl.words{grid-template-columns:minmax(0,1fr)}dl.words dt{border:0;padding-bottom:0}}
+</style><style>
+.bars{display:grid;gap:8px;margin:10px 0 6px;max-width:620px}
+.bars div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.bars span{display:block;background:var(--band);border-radius:4px;position:relative;height:30px}
+.bars i{position:absolute;inset:0 auto 0 0;background:var(--hub);border-radius:4px;opacity:.9}
+.bars em{position:absolute;left:10px;top:4px;font-style:normal;color:#fff;font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+</style><style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--bg)}
+.card h3{font-family:Inter,sans-serif;font-size:15.5px;margin:0 0 4px}
+.card p{margin:0;font-size:14px;color:var(--soft)}
+.card .ph{color:var(--ink);font-weight:600;margin-top:6px}
+.card .src{font-size:12.5px;margin-top:6px}
+.group{font-weight:600;margin:20px 0 8px;font-size:15px}
+</style><style>
+ol.src{font-size:13.5px;color:var(--soft);padding-left:22px}
+ol.src li{margin-bottom:5px}
+.review{margin-top:40px;border:1px dashed var(--warn);border-radius:6px;padding:14px 18px;background:var(--warnbg);font-size:14.5px}
+.review h2{border:0;margin:0 0 8px;font-size:20px;color:var(--warn)}
+.review ul{margin:0;padding-left:20px}
+</style>
+<div class="draft"><div><b>Draft for Dan's look.</b> Not on the live site. Facts checked Dec 16, 2026 against the sources at the bottom. Built and verified by Sarge; the crew looks it over for anything missed. <a href="index.html">All draft pages</a></div></div>
+<div class="top"><div><b>Jefferson Resources Hub</b><span>Situations › I Need Work Today, Any Work</span></div></div>
+<div class="wrap"><nav class="toc" aria-label="Contents"><p>Contents</p><a href="#what-this-is">What this is</a><a href="#who-this-helps">Who this helps</a><a href="#do-this-first">Do this first</a><a href="#the-doors">The doors</a><a href="#how-to-use-these-doors">How to use these doors</a><a href="#what-to-bring-or-expect">What to bring or expect</a><a href="#words-you-will-hear">Words you will hear</a><a href="#situations-this-connects-to">Situations this connects to</a><a href="#sources">Sources</a></nav><main>
+<h1>I Need Work Today, Any Work</h1><p class="sub">Jefferson County, New York</p>
+<h2 id="what-this-is">What this is</h2>
+<p>You need paid work fast — today, this week, before the rent is due. In Jefferson County the honest map looks like this: the county's free job center, <b>The WorkPlace</b> in Watertown, is the front door for everything from same-week openings to hiring help; staffing agencies place people into warehouse, production, construction, cleaning and food jobs on short cycles, but the agencies that actually post Watertown work run it from <b>Syracuse</b> offices and apps, not Watertown storefronts — this guide labels them that way instead of pretending otherwise; and the county itself hires temporary and seasonal laborers through its civil service portal.</p>
+<h2 id="who-this-helps">Who this helps</h2>
+<p>Anyone in Jefferson County who needs paid work immediately: day-to-day and temp work, seasonal county jobs, a bridge job while you look for a permanent one, and work after incarceration. You must be 18 or older for agency day labor.</p>
+<h2 id="do-this-first">Do this first</h2>
+<p>Call <b>The WorkPlace, (315) 786-3651</b>, or walk in at <b>1000 Coffeen Street, Watertown</b> (Monday–Friday 8:30 AM–4:30 PM) and say plainly: "I need work this week — what is open right now?" Ask about current openings, any employer recruitments or hiring events on the calendar, and temporary and seasonal postings. In parallel, register with the staffing doors below the same day — fast work goes to whoever is already signed up.</p>
+<h2 id="the-doors">The doors</h2>
+<ul><li><b>The WorkPlace (American Job Center)</b> — 1000 Coffeen Street, Watertown, NY 13601 · (315) 786-3651 · Monday–Friday 8:30 AM–4:30 PM. Jefferson County's public job center, run under the Jefferson-Lewis Workforce Development Board: current listings, application and résumé help, workshops, and training referrals. Free.</li><li><b>Manpower</b> — Posts Watertown jobs on its own site (manpower.com) — a Watertown inventory-control opening at $20–$22/hour was live this month. The branch that handles Watertown is its <b>Syracuse branch: 250 Harrison Street, Suite 501, Syracuse, NY 13202 · (315) 423-7213</b>. Apply online or call the branch and say you are looking for Watertown-area assignments.</li><li><b>PeopleReady</b> — Same-day and next-day-pay staffing through the <b>JobStack app</b> (text "READY" to 81555) and peopleready.com. PeopleReady's own job pages promise next-day pay for many positions and work starting as soon as the next day; you must be 18 or older. <b>There is no PeopleReady branch in Watertown</b> — the nearest branch on PeopleReady's own locations site is <b>Syracuse, 1920 Teall Avenue, (315) 434-9499</b> — so treat this as an app-and-phone door, not a place to walk into locally.</li><li><b>Jefferson County temporary and seasonal jobs</b> — The county hires temporary seasonal laborers (highway and other departments) with no exam; postings appear on the county civil service portal, <b>jefferson-portal.mycivilservice.com</b>, and applications go to the County Human Resources Department, 175 Arsenal Street, Watertown, (315) 785-3147. A Highway Department seasonal laborer posting this year paid $19.67/hour with no experience required. Check the portal — these postings come and go with the seasons.</li><li><b>Fort Drum Army Community Service, Employment Readiness Program (military only)</b> — Clark Hall, Building 10720, Mount Belvedere Boulevard, Fort Drum · (315) 772-1090. For soldiers, spouses and family members: résumé workshops, one-on-one career counseling, career fairs on post, and a weekly local job bank you can register to receive. Military families only.</li></ul>
+<h2 id="how-to-use-these-doors">How to use these doors</h2>
+<ul><li><b>The WorkPlace</b> first, for the live picture of what is open in the county this week.</li><li><b>JobStack/PeopleReady</b> for the fastest shifts and next-day pay, from your phone.</li><li><b>Manpower</b> for posted Watertown openings and temp-to-hire placements.</li><li><b>The county portal</b> for seasonal public jobs with posted pay rates.</li><li><b>Fort Drum ERP</b> instead of all of the above if you are a military family member — it is built for you.</li></ul>
+<h2 id="what-to-bring-or-expect">What to bring or expect</h2>
+<ul><li>A photo ID and Social Security card or work papers, if you have them; ask each agency what it needs before you travel.</li><li>Work boots or other gear, if you have them.</li><li>A phone number where they can reach you — and answer it.</li><li>Expect agency work to be W-2 employment through the agency, with pay on the agency's cycle (weekly for most temp work; next-day for many PeopleReady shifts).</li></ul>
+<h2 id="words-you-will-hear">Words you will hear</h2>
+<ul><li><b>Day labor:</b> Short jobs, often one day at a time, through an agency or app.</li><li><b>Temp-to-hire:</b> A temporary placement the employer can convert into a permanent job.</li><li><b>Transitional work:</b> A short-term paid job that helps you build work history while you look for a regular job.</li></ul>
+<h2 id="situations-this-connects-to">Situations this connects to</h2>
+<ul><li>Interview clothes and résumé help; jobs with a record; needing money today; civil service and seasonal county jobs.</li></ul>
+<h2 id="sources">Sources</h2><ol class="src"><li>New York State Department of Labor, American Job Center location page — The WorkPlace, 1000 Coffeen Street, Watertown; (315) 786-3651; Monday–Friday 8:30 AM–4:30 PM. dol.ny.gov. Checked 2026-12-18.</li><li>Manpower, job postings and branch information — Watertown, NY openings posted on manpower.com; branch information Syracuse, 250 Harrison Street, Suite 501, Syracuse, (315) 423-7213. manpower.com. Checked 2026-12-18.</li><li>PeopleReady — day labor and temp staffing pages and job postings (next-day pay for many positions; 18 or older; JobStack app, text "READY" to 81555) and PeopleReady locations site (Syracuse branch, 1920 Teall Avenue, (315) 434-9499; no Watertown branch listed). peopleready.com; locations.peopleready.com; jobs.peopleready.com. Checked 2026-12-18.</li><li>Jefferson County civil service portal — temporary seasonal laborer notice, Jefferson County Highway Department (three openings, $19.67/hour, no experience required; applications to County Human Resources, 175 Arsenal Street, Watertown). jefferson-portal.mycivilservice.com. Checked 2026-12-18.</li><li>Center for Employment Opportunities, organizational listings — New York program locations New York City, the Bronx, Albany, Rochester and Buffalo; no Watertown or Jefferson County site. ceoworks.org via GuideStar/LinkedIn organizational profiles. Checked 2026-12-18.</li><li>Fort Drum Transition Assistance Program page and Military OneSource Fort Drum employment page — Employment Readiness Program services (résumé workshops, career counseling, career fairs, weekly job bank), Clark Hall, Building 10720; ERP numbers including (315) 772-1090. home.army.mil; installations.militaryonesource.mil. Checked 2026-12-18.</li></ol>
+<p></p>
+</main></div></body></html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The bus: routes, passes and reduced fares — Jefferson draft</title>
+<meta name="claude:search" content="A draft situation page for a county resource hub, laid out like an encyclopedia article: summary, at-a-glance side box, numbered steps, places to contact, and numbered sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#1b1d21,#e8e9ec);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#d6d9de,#2f333a);--band:light-dark(#eef2f7,#1c2128);--hub:light-dark(#1f4fa3,#8db4ff);--warn:light-dark(#9a2b12,#ff9b7a);--warnbg:light-dark(#fdf1ec,#2a1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:var(--hub)}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.draft{background:var(--warnbg);color:var(--warn);font-size:14px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.draft div{max-width:1180px;margin:auto}
+.top{border-bottom:1px solid var(--rule);padding:12px 16px}
+.top div{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.top b{color:var(--hub);font-family:"Source Serif 4",serif;font-size:18px}
+</style><style>
+.wrap{max-width:1180px;margin:auto;padding:0 16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:16px;align-self:start;padding-top:28px;font-size:14px}
+nav.toc p{margin:0 0 8px;font-weight:600}
+nav.toc a{display:block;padding:5px 0;color:var(--soft);text-decoration:none;border-left:2px solid var(--rule);padding-left:10px}
+nav.toc a:hover{color:var(--hub);border-color:var(--hub)}
+main{padding:24px 0 64px}
+h1{font-size:clamp(30px,4.6vw,44px);margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+aside.box{float:right;width:310px;margin:0 0 18px 28px;border:1px solid var(--rule);background:var(--bg);font-size:14.5px}
+aside.box h3{margin:0;padding:10px 12px;background:var(--hub);color:#fff;font-size:18px;text-align:center}
+aside.box dl{margin:0}
+aside.box dt{background:var(--band);padding:6px 12px;font-weight:600;font-size:13px}
+aside.box dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--rule)}
+.lead{font-size:18px}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}nav.toc{display:none}aside.box{float:none;width:auto;margin:0 0 20px}}
+</style><style>
+.first{clear:both;border:2px solid var(--hub);border-radius:6px;padding:14px 18px;margin:26px 0}
+.first h2{margin:0 0 6px;font-size:22px}
+.first p{margin:0}
+</style><style>
+.which{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 4px}
+.which div{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--band)}
+.which b{display:block;margin-bottom:4px}
+.which p{margin:0;font-size:14.5px}
+</style><style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px;border-left:2px solid var(--rule);margin-left:16px}
+ol.steps li:last-child{border-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-17px;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--hub);color:#fff;display:grid;place-items:center;font-weight:600}
+ol.steps h3{margin:0 0 4px;font-size:19px}
+ol.steps p{margin:0 0 6px}
+h2{font-size:26px;margin:36px 0 12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+</style><style>
+dl.words{display:grid;grid-template-columns:minmax(140px,190px) minmax(0,1fr);gap:0;border-top:1px solid var(--rule);margin:8px 0}
+dl.words dt,dl.words dd{margin:0;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+dl.words dt{font-weight:600}
+@media(max-width:600px){dl.words{grid-template-columns:minmax(0,1fr)}dl.words dt{border:0;padding-bottom:0}}
+</style><style>
+.bars{display:grid;gap:8px;margin:10px 0 6px;max-width:620px}
+.bars div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.bars span{display:block;background:var(--band);border-radius:4px;position:relative;height:30px}
+.bars i{position:absolute;inset:0 auto 0 0;background:var(--hub);border-radius:4px;opacity:.9}
+.bars em{position:absolute;left:10px;top:4px;font-style:normal;color:#fff;font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+</style><style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--bg)}
+.card h3{font-family:Inter,sans-serif;font-size:15.5px;margin:0 0 4px}
+.card p{margin:0;font-size:14px;color:var(--soft)}
+.card .ph{color:var(--ink);font-weight:600;margin-top:6px}
+.card .src{font-size:12.5px;margin-top:6px}
+.group{font-weight:600;margin:20px 0 8px;font-size:15px}
+</style><style>
+ol.src{font-size:13.5px;color:var(--soft);padding-left:22px}
+ol.src li{margin-bottom:5px}
+.review{margin-top:40px;border:1px dashed var(--warn);border-radius:6px;padding:14px 18px;background:var(--warnbg);font-size:14.5px}
+.review h2{border:0;margin:0 0 8px;font-size:20px;color:var(--warn)}
+.review ul{margin:0;padding-left:20px}
+</style>
+<div class="draft"><div><b>Draft for Dan's look.</b> Not on the live site. Facts checked Dec 16, 2026 against the sources at the bottom. Built and verified by Sarge; the crew looks it over for anything missed. <a href="index.html">All draft pages</a></div></div>
+<div class="top"><div><b>Jefferson Resources Hub</b><span>Situations › The bus: routes, passes and reduced fares</span></div></div>
+<div class="wrap"><nav class="toc" aria-label="Contents"><p>Contents</p><a href="#what-this-is">What this is</a><a href="#who-it-helps">Who it helps</a><a href="#do-this-first">Do this first</a><a href="#your-jefferson-county-doors-fo">Your Jefferson County doors for this</a><a href="#how-a-person-actually-uses-thi">How a person actually uses this</a><a href="#what-to-bring-what-to-expect">What to bring / what to expect</a><a href="#words-to-know">Words to know</a><a href="#situations-this-connects-to">Situations this connects to</a><a href="#sources">Sources</a></nav><main>
+<h1>The bus: routes, passes and reduced fares</h1><p class="sub">Jefferson County, New York</p>
+<p>Checked: December 18, 2026.</p>
+<h2 id="what-this-is">What this is</h2>
+<p>Jefferson County now has two public bus systems, and they do different jobs:</p>
+<ul><li><b>Watertown CitiBus</b> — the City of Watertown's buses: five routes inside the city, running Monday–Saturday.</li><li><b>Jefferson County Public Transit (JCPT)</b> — the county system, new in July 2026 and run by The Arc Jefferson–St. Lawrence: four routes across the county's towns, Monday–Friday, $2 a ride.</li></ul>
+<p>Between them, most trips a resident needs — work, school, medical, shopping, the college, Fort Drum's edge — have a bus answer. This page gives you both systems' real fares, the half-fare program, paratransit, and the free connector service that picks you up at home and brings you to a county bus stop.</p>
+<h2 id="who-it-helps">Who it helps</h2>
+<p>Anyone in Jefferson County who rides, or wants to ride: city riders, rural riders the city bus never reached, seniors and people with disabilities who qualify for half fare, students, workers, and people whose car is down or gone.</p>
+<h2 id="do-this-first">Do this first</h2>
+<ul><li><b>In Watertown:</b> ride CitiBus. Schedules are on the City of Watertown's CitiBus pages at watertown-ny.gov; questions and half-fare appointments: CitiBus office, <b>(315) 785-7772</b> (also (315) 785-7778), 544 Newell Street, Watertown, Mon–Fri 7 a.m.–3 p.m.</li><li><b>Anywhere else in the county:</b> ride Jefferson County Public Transit — routes and schedules at <b>jeffcopublictransit.com</b>, or call <b>315-779-4BUS (4287)</b>.</li><li><b>Can't get to a stop?</b> JCPT Connect will come to you — free connecting rides to and from the nearest JCPT stop, call <b>315-782-8024</b> at least 48 hours ahead.</li><li><b>65+, disabled, or a Medicare cardholder:</b> apply for half fare before you start paying full fare — step 2 below. Seniors start at the Office for the Aging, <b>(315) 785-3191</b>.</li></ul>
+<h2 id="your-jefferson-county-doors-fo">Your Jefferson County doors for this</h2>
+<h3>Watertown CitiBus (city system)</h3>
+<ul><li><b>Fares (City of Watertown FY 2026–27 fee schedule, the city's own adopted schedule):</b> adult base fare <b>$1.50</b>; half fare <b>$0.75</b>; children under 12 <b>$0.50</b> (half fare $0.25); transfers <b>free</b>. Coupon books: 10 rides $10 (half fare $5), 20 rides $20 (half fare $10). <b>Monthly unlimited pass $40 (half fare $20).</b></li><li><b>Routes and hours:</b> five routes (A-1 State–East Main, A-2 Washington Street, B-1 Arsenal–Mall, C-1 Northside Loop, C-2 Coffeen Street–JCC), all looping from the downtown transfer station. Weekday buses leave the transfer station every 40 minutes from 7:00 a.m., last departure 5:40 p.m.; Saturday service runs 9:40 a.m.–about 5:00 p.m.; <b>no Sunday service</b>. Route B (Arsenal) has run a slower midday pattern in a 2026 pilot — check the city's CitiBus page or the Passio GO! app for your route's current times before you rely on them.</li><li><b>Paying:</b> cash on the bus (exact change is safest), coupon books and passes from CitiBus, and — since November 9, 2026 — fares and passes in the <b>MyCitiBus app</b>, scanned on board. Half-fare and paratransit riders: call (315) 785-7772 before buying in the app, so the reduced rate is set up first. (City Manager's update, Nov 20, 2026.)</li><li><b>Half-Fare Program (the city's own program page):</b> 50% off fixed-route rides for <b>Medicare cardholders, seniors 65+, and people with disabilities</b> — a federal program; financial need is not a consideration. It applies to fixed-route buses only, <b>not paratransit</b>. Seniors: start by contacting the Jefferson County Office for the Aging, (315) 785-3191, and complete the Senior's Half-Fare application. People with disabilities: a CitiBus Half-Fare ID application (from a driver, at 544 Newell Street, or by calling (315) 785-7772) plus professional verification; call the office to schedule the appointment. At boarding, show a Medicare card with matching photo ID or the CitiBus Half-Fare ID.</li><li><b>Paratransit (ADA, door-to-door):</b> for people whose disability keeps them from using the fixed-route bus. Apply on the city's Paratransit page or call <b>315-755-PARA (7272)</b>; the application needs a Professional Verification Form completed by your doctor or licensed health care professional, mailed or faxed to CitiBus Paratransit Services, 544 Newell Street, Watertown, NY 13601 (fax (315) 755-9379). Temporary eligibility is granted while your application is reviewed. Service runs the same hours as the fixed routes (Mon–Fri 7 a.m.–6:15 p.m.; Sat 9:40 a.m.–5:35 p.m.), and rides must be booked <b>before 5 p.m. the day before</b>. Fare: <b>$3 per ride</b> — set by the city's fee schedule at twice the base fare, and it covers the passenger and one caregiver. (City's own Paratransit page and fee schedule.)</li><li><b>Office:</b> CitiBus Administration, 544 Newell Street, Watertown, NY 13601 — (315) 785-7772 or (315) 785-7778 — citibus@watertown-ny.gov — Mon–Fri 7 a.m.–3 p.m.</li></ul>
+<h3>Jefferson County Public Transit (county system, since July 2026)</h3>
+<ul><li><b>Fare: $2 one way</b>, cash on the bus. Passes (bought at The Arc, 1022 Railroad Street, Watertown): <b>20 rides $36, 30 rides $53, 40 rides $68</b>. No reduced-fare program is published on JCPT's own site — if cost is the barrier, say so when you call; do not assume the city half-fare applies here, it does not.</li><li><b>Routes (weekdays, Mon–Fri):</b> <b>Black River Line</b> — Watertown, Carthage, Evans Mills, Sackets Harbor, Henderson · <b>Northern Line</b> — Watertown, Evans Mills, Philadelphia, Antwerp, Gouverneur, LeRay/Fort Drum · <b>Seaway Trail Line</b> — Watertown, Dexter, Depauville, Clayton, LaFargeville, Alexandria Bay, Cape Vincent · <b>South Jeff Line</b> — Watertown, Adams, Adams Center, Mannsville, Sandy Creek. Schedules and maps: jeffcopublictransit.com or 315-779-4BUS (4287).</li><li><b>How boarding works:</b> scheduled stops plus <b>flag stops</b> — wave the driver down anywhere along the route and they will stop if it is safe. With prior coordination, the bus can <b>deviate up to ¾ mile off route</b> for a pickup or drop-off. All JCPT buses are fully accessible and have bike racks.</li><li><b>JCPT Connect (free):</b> if you cannot get to a stop, JCPT Connect provides free connecting rides to and from the most convenient stop on your route. Call <b>315-782-8024</b>, at least 48 hours ahead.</li><li><b>Office:</b> 1022 Railroad Street, Watertown, NY 13601 — 315-779-4BUS (4287). Operated by The Arc Jefferson–St. Lawrence for Jefferson County. Ridership more than doubled in its first months (about 500 riders in July 2026 to 1,196 in November), and the county and CitiBus are coordinating rather than duplicating routes.</li></ul>
+<h3>The other ride doors</h3>
+<ul><li><b>Jefferson County Office for the Aging</b> — 175 Arsenal Street, 2nd Floor, Watertown — 315-785-3191 — Mon–Fri 8:30 a.m.–5:00 p.m. The senior door into transportation: it is the starting point for the CitiBus Senior's Half-Fare application, and the office to ask about senior ride options beyond the buses.</li><li><b>Volunteer Transportation Center (VTC)</b> — 203 North Hamilton Street, Watertown — (315) 788-0422 — volunteer drivers using their own vehicles, door-through-door, filling the gaps fixed routes and paratransit cannot meet across Jefferson, Lewis and St. Lawrence counties. The rural and medical-trip fallback when no bus runs.</li><li><b>Medicaid medical trips:</b> if the trip is for a Medicaid-covered appointment, do not pay bus fare for it — see the Hub's medical-ride guide for the ride you are entitled to.</li></ul>
+<h2 id="how-a-person-actually-uses-thi">How a person actually uses this</h2>
+<ol><li><b>Find your system.</b> Inside Watertown city limits → CitiBus. Any town outside → JCPT. Trips that cross (town to city) start on JCPT and end where its routes end — Watertown — where CitiBus takes over.</li><li><b>Check the time, not just the route.</b> CitiBus runs every 40 minutes on weekdays and not at all on Sunday; JCPT is weekdays only. Both systems are thin enough that the schedule is the plan — read it before the day, at watertown-ny.gov (CitiBus) or jeffcopublictransit.com (JCPT).</li><li><b>Set up half fare once</b> (seniors via OFA, (315) 785-3191) and every CitiBus ride after is 75 cents; the monthly unlimited at half fare is $20.</li><li><b>Too far from a stop?</b> JCPT Connect (315-782-8024, 48 hours ahead) or a JCPT route deviation (ask when you call 315-779-4287) — both exist precisely for rural addresses.</li><li><b>No bus reaches it at all:</b> VTC's volunteer drivers, then 211 for anything this page missed.</li></ol>
+<h2 id="what-to-bring-what-to-expect">What to bring / what to expect</h2>
+<ul><li>Exact change or a pass for CitiBus cash fares; JCPT takes cash on the bus. The MyCitiBus app is the phone option for city buses.</li><li>For half fare: Medicare card with matching photo ID, or the CitiBus Half-Fare ID. For paratransit: the application plus your provider's verification form, and book by 5 p.m. the day before.</li><li>Expect small-city service, not a subway: 40-minute gaps in the city, weekday-only service in the county, no Sunday buses. In winter, expect weather changes — both systems post service notices on their own pages.</li></ul>
+<h2 id="words-to-know">Words to know</h2>
+<ul><li><b>Fixed route</b> — a bus that follows a set route and schedule (both systems' main service).</li><li><b>Paratransit</b> — door-to-door van service for people who cannot use the fixed-route bus because of a disability; certified in advance, booked a day ahead.</li><li><b>Half fare</b> — the federal 50% discount on fixed-route fares for seniors 65+, Medicare cardholders and people with disabilities. On CitiBus it does not apply to paratransit.</li><li><b>Flag stop / route deviation</b> — JCPT practices: wave the bus down along its route, or ask in advance for the bus to come up to ¾ mile off route for you.</li></ul>
+<h2 id="situations-this-connects-to">Situations this connects to</h2>
+<p>I need a ride to a medical appointment (medical-ride) · I need a ride to work (ride-to-work) · My car broke down (car-broke-down) · I need a handicap parking permit / accessible travel (disability-parking, paratransit section above) · Back to college (back-to-college — the C-2 route serves SUNY Jefferson) · Somewhere warm to be during the day (day-warm-place).</p>
+<h2 id="sources">Sources</h2><ol class="src"><li>City of Watertown — FY 2026–27 City Fees and Charges Schedule (CitiBus fares, coupon books, monthly unlimited, paratransit $3) at watertown-ny.gov.</li><li>City of Watertown — Half Fare Program page (eligibility: Medicare, 65+, disability; OFA starting point for seniors; application routes; office address, phones, hours).</li><li>City of Watertown — Paratransit page (eligibility, application and professional verification, 315-755-PARA (7272), service hours, book by 5 p.m. the day before, fax).</li><li>City of Watertown — CitiBus department/directory pages and the city's published schedule feed (five routes, transfer-station pattern, Saturday span, no Sunday service); City Manager's Information Update, Nov 20, 2026 (MyCitiBus app, Nov 9 launch).</li><li>Jefferson County Public Transit — jeffcopublictransit.com (operator: The Arc Jefferson–St. Lawrence; $2 fare; 20/30/40-ride passes; JCPT Connect 315-782-8024 with 48 hours' notice; 1022 Railroad Street; 315-779-4BUS (4287)) and JCPT launch flyer (four route lines and towns, flag stops, ¾-mile deviation, ADA-accessible, bike racks).</li><li>Jefferson County transit ridership reporting, Dec 2026 (service launch July 2026; ridership growth; CitiBus–JCPT coordination; CitiBus service study) — used for context and the service-span conflict, not for fares.</li><li>Lewis County Human Services Coordinated Transportation Plan (VTC listing: 203 North Hamilton Street, Watertown, (315) 788-0422, volunteer door-through-door service) — flagged for own-site re-verification in Missing.</li><li>Jefferson County Office for the Aging — county's own page (315-785-3191, 175 Arsenal Street), via the county office facts sheet read Dec 17, 2026, and the city's Half-Fare Program page.</li></ol>
+<p></p>
+</main></div></body></html>

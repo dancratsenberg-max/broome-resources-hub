@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I need a doctor and don&#x27;t have one — Jefferson draft</title>
+<meta name="claude:search" content="A draft situation page for a county resource hub, laid out like an encyclopedia article: summary, at-a-glance side box, numbered steps, places to contact, and numbered sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#1b1d21,#e8e9ec);--soft:light-dark(#55595f,#a9adb4);--rule:light-dark(#d6d9de,#2f333a);--band:light-dark(#eef2f7,#1c2128);--hub:light-dark(#1f4fa3,#8db4ff);--warn:light-dark(#9a2b12,#ff9b7a);--warnbg:light-dark(#fdf1ec,#2a1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:var(--hub)}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.draft{background:var(--warnbg);color:var(--warn);font-size:14px;padding:10px 16px;border-bottom:1px solid var(--rule)}
+.draft div{max-width:1180px;margin:auto}
+.top{border-bottom:1px solid var(--rule);padding:12px 16px}
+.top div{max-width:1180px;margin:auto;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.top b{color:var(--hub);font-family:"Source Serif 4",serif;font-size:18px}
+</style><style>
+.wrap{max-width:1180px;margin:auto;padding:0 16px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:16px;align-self:start;padding-top:28px;font-size:14px}
+nav.toc p{margin:0 0 8px;font-weight:600}
+nav.toc a{display:block;padding:5px 0;color:var(--soft);text-decoration:none;border-left:2px solid var(--rule);padding-left:10px}
+nav.toc a:hover{color:var(--hub);border-color:var(--hub)}
+main{padding:24px 0 64px}
+h1{font-size:clamp(30px,4.6vw,44px);margin:0 0 4px}
+.sub{color:var(--soft);margin:0 0 18px;font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:12px}
+aside.box{float:right;width:310px;margin:0 0 18px 28px;border:1px solid var(--rule);background:var(--bg);font-size:14.5px}
+aside.box h3{margin:0;padding:10px 12px;background:var(--hub);color:#fff;font-size:18px;text-align:center}
+aside.box dl{margin:0}
+aside.box dt{background:var(--band);padding:6px 12px;font-weight:600;font-size:13px}
+aside.box dd{margin:0;padding:8px 12px;border-bottom:1px solid var(--rule)}
+.lead{font-size:18px}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}nav.toc{display:none}aside.box{float:none;width:auto;margin:0 0 20px}}
+</style><style>
+.first{clear:both;border:2px solid var(--hub);border-radius:6px;padding:14px 18px;margin:26px 0}
+.first h2{margin:0 0 6px;font-size:22px}
+.first p{margin:0}
+</style><style>
+.which{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:8px 0 4px}
+.which div{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--band)}
+.which b{display:block;margin-bottom:4px}
+.which p{margin:0;font-size:14.5px}
+</style><style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px;border-left:2px solid var(--rule);margin-left:16px}
+ol.steps li:last-child{border-color:transparent}
+ol.steps li::before{content:counter(s);position:absolute;left:-17px;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--hub);color:#fff;display:grid;place-items:center;font-weight:600}
+ol.steps h3{margin:0 0 4px;font-size:19px}
+ol.steps p{margin:0 0 6px}
+h2{font-size:26px;margin:36px 0 12px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+</style><style>
+dl.words{display:grid;grid-template-columns:minmax(140px,190px) minmax(0,1fr);gap:0;border-top:1px solid var(--rule);margin:8px 0}
+dl.words dt,dl.words dd{margin:0;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+dl.words dt{font-weight:600}
+@media(max-width:600px){dl.words{grid-template-columns:minmax(0,1fr)}dl.words dt{border:0;padding-bottom:0}}
+</style><style>
+.bars{display:grid;gap:8px;margin:10px 0 6px;max-width:620px}
+.bars div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:10px;align-items:center;font-size:14.5px}
+.bars span{display:block;background:var(--band);border-radius:4px;position:relative;height:30px}
+.bars i{position:absolute;inset:0 auto 0 0;background:var(--hub);border-radius:4px;opacity:.9}
+.bars em{position:absolute;left:10px;top:4px;font-style:normal;color:#fff;font-weight:600}
+.note{font-size:14px;color:var(--soft)}
+</style><style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:12px 14px;background:var(--bg)}
+.card h3{font-family:Inter,sans-serif;font-size:15.5px;margin:0 0 4px}
+.card p{margin:0;font-size:14px;color:var(--soft)}
+.card .ph{color:var(--ink);font-weight:600;margin-top:6px}
+.card .src{font-size:12.5px;margin-top:6px}
+.group{font-weight:600;margin:20px 0 8px;font-size:15px}
+</style><style>
+ol.src{font-size:13.5px;color:var(--soft);padding-left:22px}
+ol.src li{margin-bottom:5px}
+.review{margin-top:40px;border:1px dashed var(--warn);border-radius:6px;padding:14px 18px;background:var(--warnbg);font-size:14.5px}
+.review h2{border:0;margin:0 0 8px;font-size:20px;color:var(--warn)}
+.review ul{margin:0;padding-left:20px}
+</style>
+<div class="draft"><div><b>Draft for Dan's look.</b> Not on the live site. Facts checked Dec 16, 2026 against the sources at the bottom. Built and verified by Sarge; the crew looks it over for anything missed. <a href="index.html">All draft pages</a></div></div>
+<div class="top"><div><b>Jefferson Resources Hub</b><span>Situations › I need a doctor and don&#x27;t have one</span></div></div>
+<div class="wrap"><nav class="toc" aria-label="Contents"><p>Contents</p><a href="#what-this-is">What this is</a><a href="#who-it-helps">Who it helps</a><a href="#do-this-first">Do this first</a><a href="#the-doors">The doors</a><a href="#how-to-use-this-step-by-step">How to use this, step by step</a><a href="#what-to-bring-expect">What to bring / expect</a><a href="#words-to-know">Words to know</a><a href="#situations-this-connects-to">Situations this connects to</a><a href="#sources">Sources</a></nav><main>
+<h1>I need a doctor and don&#x27;t have one</h1><p class="sub">Jefferson County, New York</p>
+<p>Checked: December 18, 2026. Jefferson County's federally qualified health center is North Country Family Health Center in Watertown, and it is the lead door below. Both are fixed here. (See Conflicts.)</p>
+<h2 id="what-this-is">What this is</h2>
+<p>How to get a regular doctor in Jefferson County when you don't have one: the health center that takes everyone and charges by income, the hospital family health centers that are accepting patients, the small hospitals' own clinics in Carthage and Alexandria Bay, the free clinic for uninsured adults, and the state look-up tools for people who already have Medicaid or a health plan.</p>
+<h2 id="who-it-helps">Who it helps</h2>
+<p>Adults and families new to the county (including Fort Drum families settling off-post), people with no insurance, people with Medicaid whose plan list is a dead end, people whose doctor retired or moved, and parents looking for a pediatrician.</p>
+<h2 id="do-this-first">Do this first</h2>
+<p><b>If you have no insurance, or your income is low, call North Country Family Health Center — 315-782-9450</b> — and ask to become a patient. It is a federally qualified health center: it serves everyone regardless of ability to pay and charges on a sliding fee scale based on income. Bring photo ID and proof of income so they can put you on the sliding fee scale. <b>If you have Medicaid or a plan,</b> skip to step 2 — your plan's own list decides which doctors are in-network.</p>
+<h2 id="the-doors">The doors</h2>
+<h3>North Country Family Health Center (the county's FQHC)</h3>
+<p><b>Main Campus, 238 Arsenal Street, Watertown — 315-782-9450.</b> Medical and behavioral health hours in its own Patient Handbook 2025: <b>Monday–Friday 8:00 a.m.–6:00 p.m.</b> Family medicine, pediatrics, dental, behavioral health, nutrition and WIC under one roof; it accepts Medicaid, Medicare and private insurance and runs a Sliding Fee Discount Program at or below 200% of the federal poverty guidelines. Also in Watertown: the <b>JCC Health &amp; Wellness Center, 1220 Coffeen Street, Building 17 — 315-786-1042</b> (medical and behavioral health, on the SUNY Jefferson campus — open to the community, not just students). School-based health centers serve enrolled students in the Watertown City and South Jefferson districts. (nocofamilyhealth.org locations page and Patient Handbook 2025, read Dec 18, 2026.)</p>
+<h3>Samaritan Family Health Centers</h3>
+<p>Samaritan Health runs primary care centers around the county; its own site says all of its family health center locations are accepting new patients — call the center of your choice. (samaritanhealth.com, read Dec 18, 2026.)</p>
+<ul><li><b>Watertown Family Health Center</b> — Samaritan Health and Wellness Plaza, 1575 Washington Street, Watertown — <b>315-786-7300</b>. Its own description: treats short-term illnesses and injuries and monitors ongoing care of long-term conditions such as high blood pressure and diabetes. The SMART Clinic (residency clinic) is in the same plaza.</li><li><b>Adams Family Health Center</b> — 10881 US Route 11, Adams — <b>315-232-4400</b>. Primary care for all ages, newborn to geriatric.</li><li><b>Clayton Family Health Center</b> — 909 Strawberry Lane, Clayton — <b>315-686-2094</b>.</li><li><b>Cape Vincent Family Health Center</b> — 782 East Broadway Street, Cape Vincent — <b>315-654-2530</b>. Primary care ages 10 and up, same-day sick appointments.</li><li><b>LeRay Family Health Center</b> — in Evans Mills; Samaritan's own release lists it among the centers accepting patients; address and phone are on Samaritan's locations page (samaritanhealth.com/location/family-health-centers).</li></ul>
+<h3>Carthage Family Health Center</h3>
+<p><b>117 North Mechanic Street, Carthage — 315-493-4187.</b> Carthage Area Hospital's primary care clinic (adults and pediatrics); the hospital's own site says the center "always welcomes new patients," open Monday–Friday. Carthage Area Hospital also runs the Philadelphia Medical Center in Philadelphia, NY. (carthagehospital.com, read Dec 18, 2026.)</p>
+<h3>River Family Health Center (Alexandria Bay)</h3>
+<p><b>4 Fuller Street, Alexandria Bay — 315-482-2094.</b> River Hospital's primary care practice, on the hospital campus. (riverhospital.org, read Dec 18, 2026.)</p>
+<h3>River Community Clinic — the free clinic (uninsured adults)</h3>
+<p><b>River Hospital Medical Office Building, 4 Fuller Street, Alexandria Bay — appointments 315-482-1291.</b> River Hospital's own announcement (June 2026): a free clinic for <b>uninsured adults age 18 and older</b>, offering primary and preventive care — chronic disease management, routine checkups, vaccinations and care coordination — <b>by appointment only, initially on Fridays.</b> This is the county's real free clinic; if you have no coverage and no money, this is the door built for you. (riverhospital.org news release, June 5, 2026, read Dec 18, 2026.)</p>
+<h3>If you have Medicaid or a plan — the state look-up tools</h3>
+<p>New York State maintains a Medicaid-enrolled provider lookup and a cross-plan look-up covering Medicaid managed care, the Essential Plan and Child Health Plus. Your plan's member services number (on your card) can also find doctors taking new patients.</p>
+<h3>Jefferson County DSS — coverage itself</h3>
+<p><b>250 Arsenal Street, Watertown — 315-785-3000.</b> If the reason you have no doctor is that you have no coverage, Medicaid applications start here; the health center's enrollment help can also walk you through a Marketplace, Medicaid or Child Health Plus application.</p>
+<h3>Military families (labeled military-only)</h3>
+<p>Fort Drum's <b>Guthrie Ambulatory Health Care Clinic</b>, 11050 Mount Belvedere Boulevard — appointments <b>315-772-2778 or 1-888-838-1303</b> — is the primary care door for TRICARE Prime enrollees (soldiers, retirees and family members, by enrollment priority). It is a military treatment facility, not a public clinic. (guthrie.tricare.mil; Military OneSource Fort Drum health page, read Dec 18, 2026.)</p>
+<h2 id="how-to-use-this-step-by-step">How to use this, step by step</h2>
+<ol><li><b>No insurance or low income: start at the health center.</b> Call NCFHC (315-782-9450), ask to register as a new patient, and ask for the sliding fee application. The price is set by household income — bring proof of income (below).</li><li><b>Have Medicaid or a plan: use the plan's list first.</b> A doctor who is not in your plan can bill you in full. Use the state look-ups or the member services number on your card, and ask the office "are you taking new patients with my plan?" when you call.</li><li><b>Want a hospital-system doctor:</b> call a Samaritan family health center, Carthage Family Health Center, or River Family Health Center directly (above) and ask if they are taking new patients with your coverage — or without it, and what a first visit costs.</li><li><b>Uninsured and in the river towns:</b> the River Community Clinic (Fridays, by appointment, 315-482-1291) is free for uninsured adults.</li><li><b>For a child:</b> NCFHC does pediatrics at the main campus; Carthage Family Health Center sees children too; if your child attends a Watertown City or South Jefferson school, ask about the school-based health center.</li><li><b>Need care today, before any of this is set up?</b> See the ER or urgent care guide — and know that by federal law a hospital emergency department must screen and stabilize anyone who comes in, insured or not.</li></ol>
+<h2 id="what-to-bring-expect">What to bring / expect</h2>
+<ul><li>Photo ID.</li><li>Proof of income for the sliding fee (the health center's own list: a tax return or W-2, recent pay stubs, an employer letter, or a benefits statement — bank statements are not accepted).</li><li>Your insurance or Medicaid card, if you have one, and a list of your medicines.</li><li>Expect new-patient appointments to book out — ask about the cancellation list, and keep the first appointment you get even if you later find one sooner elsewhere.</li></ul>
+<h2 id="words-to-know">Words to know</h2>
+<ul><li><b>FQHC</b> — federally qualified health center: a clinic funded to serve everyone regardless of ability to pay, with prices set by income.</li><li><b>Sliding fee scale</b> — prices based on your income and household size.</li><li><b>Primary care manager (PCM)</b> — the military/TRICARE name for your assigned regular doctor at Guthrie Clinic.</li></ul>
+<h2 id="situations-this-connects-to">Situations this connects to</h2>
+<ul><li>No health insurance (insurance) — getting covered in the first place.</li><li>I need medical care but don't have ID or insurance (care-no-id) — care when papers are the problem.</li><li>ER or urgent care (er-or-urgent-care) — care today, before you have a doctor.</li><li>I have diabetes or another long-term condition (chronic-conditions) — the ongoing-care programs once you have a doctor.</li></ul>
+<h2 id="sources">Sources</h2><ol class="src"><li>North Country Family Health Center — nocofamilyhealth.org (locations page: Main Campus 238 Arsenal Street, 315-782-9450; JCC Health &amp; Wellness Center, 1220 Coffeen Street Bldg. 17, 315-786-1042; school-based centers) and Patient Handbook 2025 (medical hours Mon–Fri 8:00–6:00; sliding fee at or below 200% FPL; proof-of-income list). Read Dec 18, 2026.</li><li>Samaritan Health — samaritanhealth.com (Family Health Centers: Watertown 1575 Washington Street, 315-786-7300; Adams 10881 US Route 11, 315-232-4400; Clayton 909 Strawberry Lane, 315-686-2094; Cape Vincent 782 East Broadway Street, 315-654-2530; all locations accepting new patients; Sackets Harbor and Lacona clinics closed per Samaritan's Feb 12, 2021 announcement). Read Dec 18, 2026.</li><li>Carthage Area Hospital — carthagehospital.com (Carthage Family Health Center, 117 North Mechanic Street, 315-493-4187, "always welcomes new patients"; Philadelphia Medical Center). Read Dec 18, 2026.</li><li>River Hospital — riverhospital.org (River Family Health Center, 4 Fuller Street, Alexandria Bay, 315-482-2094; River Community Clinic launch release, June 5, 2026: free, uninsured adults 18+, Fridays, by appointment, 315-482-1291). Read Dec 18, 2026.</li><li>Guthrie Ambulatory Health Care Clinic — guthrie.tricare.mil (11050 Mount Belvedere Boulevard, Fort Drum; appointments 315-772-2778 / 1-888-838-1303); Military OneSource, Fort Drum health care page. Read Dec 18, 2026.</li></ol>
+<p></p>
+</main></div></body></html>
