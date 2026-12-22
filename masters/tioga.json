@@ -109888,7 +109888,9 @@
 "date_checked": "",
 "placed_by": "",
 "status": "pulled",
-"pulled_reason": "Address used as the name; the Arc at 56 Broadway, Owego is listed as TI-1125 and TI-3400."
+"pulled_reason": "Address used as the name; the Arc at 56 Broadway, Owego is listed as TI-1125 and TI-3400.",
+"pulled": "Duplicate #330 of TI-3400 (ACHIEVE Owego office); Batch 104 Packet 2",
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-2966",
@@ -124966,7 +124968,9 @@
 "government-and-public-services--county-offices"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"overview": "ACHIEVE's Owego office serves Tioga County for ACHIEVE, The Arc New York's Broome-Tioga chapter, which supports people with intellectual and developmental disabilities. Owego office (607) 687-5140; main office (607) 723-8361. Sources list the street address as both 56 and 60 Broadway, Owego; call ahead to confirm. Most services are OPWDD-funded, so OPWDD eligibility through the Front Door comes first.",
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-3401",
@@ -129887,7 +129891,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "IRA (1-8 BEDS) — 0233 - BROOME DDSO",
-"search_refresh": true
+"search_refresh": true,
+"pulled": "Service label of the Broome DDSO door (TI-3559 / P-25537); Batch 104 Packet 1",
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-3539",
@@ -129923,7 +129929,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Family Care Residential Habilitation",
-"search_refresh": true
+"search_refresh": true,
+"pulled": "Service label of the Broome DDSO door (TI-3559 / P-25537); Batch 104 Packet 1",
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-3540",
@@ -130578,12 +130586,12 @@
 },
 {
 "id": "TI-3559",
-"name": "OPWDD Broome DDSO — Family Care Program",
+"name": "OPWDD Broome DDSO — serves Tioga County",
 "category": "Developmental disability services",
 "county": "Tioga",
 "town": "Binghamton",
 "address": "249 GLENWOOD ROAD, BINGHAMTON, NY 13905",
-"phone": "(607) 770-0211",
+"phone": "(607) 770-0211; OPWDD Information Line 1-866-946-9733",
 "source": "",
 "description": "Program types: Foster Homes for Children With Disabilities, Adult Foster Homes",
 "hours": "",
@@ -130591,7 +130599,7 @@
 "lane": "Disability & Accessibility",
 "sub": "Developmental disability services",
 "delivery": null,
-"title": "OPWDD Broome DDSO — Family Care Program",
+"title": "OPWDD Broome DDSO — serves Tioga County",
 "what": "Program types: Foster Homes for Children With Disabilities, Adult Foster Homes",
 "who": "0233 - BROOME DDSO",
 "website": "",
@@ -130610,7 +130618,11 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "0233 - BROOME DDSO — FAMILY CARE",
-"search_refresh": true
+"search_refresh": true,
+"title_was": "OPWDD Broome DDSO — Family Care Program",
+"overview": "The Broome Developmental Disabilities Services Office (Broome DDSO) is New York State OPWDD's local office for Tioga County and the rest of the Southern Tier, based at 249 Glenwood Road, Binghamton. It offers residential services, Family Care, day and community habilitation and family support for people with developmental disabilities. Services start at the OPWDD Front Door: call the OPWDD Information Line, 1-866-946-9733, to begin eligibility. Office line (607) 770-0211.",
+"phone_was": "(607) 770-0211",
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-3560",
@@ -130819,7 +130831,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out of coverage: AIM Independent Living Center, Elmira office (Chemung County). Tioga residents: STIC, (607) 724-2111. Batch 105 Packet 9",
+"entry_note": "R1 Batch 105"
 },
 {
 "id": "TI-3568",
@@ -131712,7 +131726,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out of coverage: AIM Independent Living Center, Elmira office (Chemung County). Tioga residents: STIC, (607) 724-2111. Batch 105 Packet 9",
+"entry_note": "R1 Batch 105"
 },
 {
 "id": "TI-3591",
@@ -132211,7 +132227,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Program label of the STIC door (TI-3608); Batch 104 Packet 5",
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-3603",
@@ -132386,7 +132404,7 @@
 },
 {
 "id": "TI-3608",
-"name": "Southern Tier Independence Center — Day Habilitation",
+"name": "Southern Tier Independence Center (STIC)",
 "category": "Developmental disability services",
 "county": "Tioga",
 "town": "Binghamton",
@@ -132399,7 +132417,7 @@
 "lane": "Disability & Accessibility",
 "sub": "Developmental disability services",
 "delivery": null,
-"title": "Southern Tier Independence Center — Day Habilitation",
+"title": "Southern Tier Independence Center (STIC)",
 "what": "Program types: Developmental Disabilities Day Habilitation Programs",
 "who": "Southern Tier Independence Center",
 "website": "",
@@ -132431,7 +132449,23 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"name_was": "Southern Tier Independence Center — Day Habilitation",
+"title_was": "Southern Tier Independence Center — Day Habilitation",
+"overview": "The Southern Tier Independence Center (STIC) is the region's Center for Independent Living, run by and for people with disabilities, at 135 East Frederick Street, Binghamton. It offers day and community habilitation, self-direction, supported employment, family support, help hiring your own home-care aide through CDPAP, housing help, help leaving a nursing home for the community, advocacy and a loan closet. Main line (607) 724-2111.",
+"services": [
+"Day habilitation",
+"Community habilitation",
+"Self-direction",
+"Supported employment",
+"Family support services",
+"CDPAP facilitation",
+"Housing help",
+"Nursing home transition (NHTD, Money Follows the Person)",
+"Behavioral consulting",
+"Loan closet and assistive technology"
+],
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-3609",
@@ -132750,7 +132784,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Out of coverage: AIM Independent Living Center, Elmira office (Chemung County). Tioga residents: STIC, (607) 724-2111. Batch 105 Packet 9",
+"entry_note": "R1 Batch 105"
 },
 {
 "id": "TI-3618",
@@ -133431,7 +133467,9 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"search_refresh": true
+"search_refresh": true,
+"pulled": "Program label of ACHIEVE; 47 Riverside Dr address not tied to an ACHIEVE door; Batch 104 Packet 2",
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-3641",
@@ -134267,7 +134305,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Residential Program",
-"search_refresh": true
+"search_refresh": true,
+"pulled": "Program label of Racker's Owego office (TI-2029); (607) 687-0678 unverified; Batch 104 Packet 7",
+"entry_note": "R1 Batch 104"
 },
 {
 "id": "TI-3663",
