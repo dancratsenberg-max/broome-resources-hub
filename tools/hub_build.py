@@ -393,7 +393,8 @@ def build(c):
     L = []
     for r in M:
         if r.get('pulled'): continue
-        x = {k: v for k, v in public(r).items() if k not in FIELDS_EXTRA}
+        # old values (<field>_was) stay in the master for the desk; they never ship in public data
+        x = {k: v for k, v in public(r).items() if k not in FIELDS_EXTRA and not k.endswith('_was')}
         L.append(x)
     json.dump(L, open(f'sites/{c}/data/{c}/listings.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     out = {'county': c, 'listings': len(L)}
