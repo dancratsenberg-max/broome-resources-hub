@@ -19,7 +19,7 @@ listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> 
 """
 import glob, html, csv, html, json, os, re, sys
 
-FIELDS_EXTRA = ['internal_note', 'shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
+FIELDS_EXTRA = ['internal_note', 'entry_note', 'shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
                 'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street',
                 'side_doors', 'search_refresh', 'pulled_was', 'email_source', 'name_was', 'hours_source', 'address_source']
 
