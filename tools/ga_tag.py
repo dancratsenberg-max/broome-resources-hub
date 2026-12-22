@@ -5,7 +5,7 @@ Idempotent: a page that already has its tag is left alone. Run after any builder
   python3 tools/ga_tag.py --check                     (stamp nothing; fail on a missing, doubled or wrong-county tag)
 tools/hub_build.py runs it by itself, so Yesterday's News and the answer pages are covered.
 
-SKIP, community/: these pages carry a live invite or handover token in their address, and Google
+SKIP, community/ and alerts/: these pages carry a live invite, handover or agency code in their address, and Google
 Analytics sends the page address to Google. Leave them untagged unless the token leaves the address first.
 SKIP, apps/: these two block every outside script on purpose (their own Content-Security-Policy).
 """
@@ -13,6 +13,7 @@ import pathlib, re, sys
 
 IDS = {'broome': 'G-WT2FMTV0E5', 'tioga': 'G-52WVE4LZ5S', 'jefferson': 'G-NJH55Q8RT1'}
 SKIP = {'community/account.html', 'community/group.html', 'community/handover.html',
+        'alerts/index.html', 'alerts/agency.html',
         'apps/paper-scan/index.html', 'apps/basics-today/index.html'}
 SNIPPET = '''<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>
 <script>
