@@ -6115,7 +6115,9 @@
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.designwithgoodtaste.com",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "VERIFIED CLOSURE #16: Taste Of Design, 288 E Broadway, Cape Vincent; registry history ends 2017 and its place record says permanently closed. The door now trades as Cup of Joy Cafe (JE-0209); Batch 057",
+"entry_note": "R1 Batch 057"
 },
 {
 "id": "JE-0212",
@@ -15784,7 +15786,7 @@
 "county": "Jefferson",
 "town": "Clayton",
 "address": "413 Riverside Dr, Clayton, NY 13624-1024",
-"phone": "+13159552670",
+"phone": "315-686-5260",
 "source": "http://claytonpopcorncompany.com/",
 "description": "Restaurant in Clayton",
 "hours": "",
@@ -15807,7 +15809,7 @@
 "shelves": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Agriculture & Markets retail food store licenses",
@@ -15832,7 +15834,10 @@
 "Shipping"
 ],
 "checked_url": "https://claytonpopcorncompany.com/contact-us/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"phone_was": "+13159552670",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 063"
 },
 {
 "id": "JE-0463",
@@ -17675,7 +17680,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -17694,7 +17699,10 @@
 ]
 },
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"overview": "Fred's Quick Lube at 906 James Street, Clayton, is a quick-lube and auto maintenance and repair shop established in 2001. Its state repair and inspection licenses lapsed in 2023, so call (315) 686-3720 before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 033"
 },
 {
 "id": "JE-0511",
@@ -22645,7 +22653,7 @@
 {
 "id": "JE-0635",
 "name": "Autoshack",
-"category": "Auto repair",
+"category": "Auto parts",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "42832 State Route 12, Alexandria Bay, NY 13607-2216",
@@ -22655,12 +22663,12 @@
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Auto parts",
 "delivery": null,
 "title": "Autoshack",
 "what": "Auto repair shop in Alexandria Bay",
 "who": "",
-"website": "",
+"website": "https://www.autoshack.com",
 "email": "",
 "apply": "",
 "cost": "",
@@ -22670,10 +22678,20 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"automotive-and-vehicles--auto-parts"
+],
+"date_checked": "2026-12-21",
+"placed_by": "",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": ""
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Autoshack sells replacement auto parts (brakes, suspension, AC and more), mainly online; it lists an Alexandria Bay address on State Route 12. It is a parts seller, not a repair shop. Phone 1-866-990-3871. Checked 2026-12-18.",
+"entry_note": "R1 Batch 005"
 },
 {
 "id": "JE-0636",
@@ -26463,7 +26481,7 @@
 {
 "id": "JE-0733",
 "name": "M-k Rental",
-"category": "Auto repair",
+"category": "Towing",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "19431 State Route 12F, Watertown, NY 13601-1095",
@@ -26473,7 +26491,7 @@
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Towing",
 "delivery": null,
 "title": "M-k Rental",
 "what": "Auto repair shop in Watertown",
@@ -26488,9 +26506,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--towing"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -26501,7 +26519,18 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1985-03-01 (DOS ID 977643; listed as “M - K RENTALS, INC.”)."
 ]
-}
+},
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "M-K Rental in Watertown is a towing, recovery and rental business, not a repair shop; its state repair license expired in 2024. Call (315) 782-9980 to confirm location and services. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 006"
 },
 {
 "id": "JE-0734",
@@ -30825,7 +30854,9 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 2003-08-26 (DOS ID 2946973; listed as “CAFE MIRA, INC.”)."
 ]
-}
+},
+"pulled": "VERIFIED CLOSURE #19: Cafe Mira, 14 Main St, Adams; last food permit expired 2016-12-31 and its place record says permanently closed; Batch 060",
+"entry_note": "R1 Batch 060"
 },
 {
 "id": "JE-0841",
@@ -31579,23 +31610,23 @@
 },
 {
 "id": "JE-0860",
-"name": "Wally’s CDJR - Dylan Hess",
-"category": "Auto repair",
+"name": "Chrysler Jeep Dodge Ram of Adams",
+"category": "Auto dealerships",
 "county": "Jefferson",
 "town": "Adams",
 "address": "10349 US Route 11, Adams, NY 13605-2129",
-"phone": "+13159554375",
+"phone": "315-232-3222",
 "source": "http://wallyscdjradams.com/",
 "description": "Auto repair shop in Adams",
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Auto dealerships",
 "delivery": null,
-"title": "Wally’s CDJR - Dylan Hess",
+"title": "Chrysler Jeep Dodge Ram of Adams",
 "what": "Auto repair shop in Adams",
 "who": "",
-"website": "",
+"website": "https://cdjradams.com",
 "email": "",
 "apply": "",
 "cost": "",
@@ -31605,13 +31636,26 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-dealerships"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://wallyscdjradams.com/",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "Wally’s CDJR - Dylan Hess",
+"title_was": "Wally’s CDJR - Dylan Hess",
+"phone_was": "+13159554375",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Chrysler Jeep Dodge Ram of Adams at 10349 US Route 11, Adams, is a franchised new-car dealership with a licensed service department and NYS inspections. One number for sales, service and parts: (315) 232-3222. Checked 2026-12-18.",
+"entry_note": "R1 Batch 007"
 },
 {
 "id": "JE-0861",
@@ -31648,7 +31692,7 @@
 },
 {
 "id": "JE-0862",
-"name": "DP Bartlett & Sons Heating",
+"name": "DP Bartlett & Sons Heating and Plumbing",
 "category": "HVAC",
 "county": "Jefferson",
 "town": "Adams",
@@ -31661,10 +31705,10 @@
 "lane": "Home, Property & Trades",
 "sub": "HVAC",
 "delivery": null,
-"title": "DP Bartlett & Sons Heating",
+"title": "DP Bartlett & Sons Heating and Plumbing",
 "what": "Home service or repair business in Adams",
 "who": "",
-"website": "",
+"website": "https://dpbartlettandsons.net",
 "email": "",
 "apply": "",
 "cost": "",
@@ -31676,8 +31720,12 @@
 "shelves": [
 "home-property-and-trades--hvac"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"name_was": "DP Bartlett & Sons Heating",
+"title_was": "DP Bartlett & Sons Heating",
+"overview": "DP Bartlett & Sons Heating and Plumbing is a family-owned, licensed plumbing, heating and air conditioning business, open since 1991: installation, maintenance and repair, with free estimates. Phone (315) 232-3280; call to confirm which office (Adams or Route 12, Watertown) to visit. Checked 2026-12-18.",
+"entry_note": "R1 Batch 002"
 },
 {
 "id": "JE-0863",
@@ -32153,7 +32201,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "official": {
@@ -32172,7 +32220,9 @@
 ]
 },
 "website_dead": "https://www.wallysfordadams.net/",
-"refresh_card": true
+"refresh_card": true,
+"overview": "Wally's Ford of Adams at 10409 US Route 11, Adams: its state licenses have lapsed and the property was sold, so call (315) 232-3222 before going. Checked 2026-12-18.",
+"entry_note": "R1 Batch 007"
 },
 {
 "id": "JE-0876",
@@ -34246,7 +34296,7 @@
 "phone": "+13152324404",
 "source": "",
 "description": "Auto repair shop in Adams",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -34266,8 +34316,10 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"overview": "Pattycake's Tire Repair at 10545 US Route 11, Adams, is a state-licensed tire and auto repair shop. Phone (315) 232-4404. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 008"
 },
 {
 "id": "JE-0926",
@@ -36338,7 +36390,7 @@
 },
 {
 "id": "JE-0981",
-"name": "Beese's Depot Cafe",
+"name": "Tina Lynn's Depot Cafe (Beese's Depot Cafe)",
 "category": "Restaurants",
 "county": "Jefferson",
 "town": "Adams Center",
@@ -36346,12 +36398,12 @@
 "phone": "+13152844062",
 "source": "https://www.doordash.com/store/40537791?utm_source=mx_share&aw=mPYP6em69cjCreq8",
 "description": "Restaurant in Adams Center",
-"hours": "",
+"hours": "Mon, Tue, Thu, Fri 8:00 AM - 1:00 PM; Sat 8:00 AM - 12:00 PM; closed Wed and Sun (call ahead to confirm)",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Restaurants",
 "delivery": null,
-"title": "Beese's Depot Cafe",
+"title": "Tina Lynn's Depot Cafe",
 "what": "Restaurant in Adams Center",
 "who": "",
 "website": "https://www.doordash.com/store/40537791?utm_source=mx_share&aw=mPYP6em69cjCreq8",
@@ -36366,7 +36418,7 @@
 "shelves": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -36385,7 +36437,12 @@
 ]
 },
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"name_was": "Beese's Depot Cafe",
+"title_was": "Beese's Depot Cafe",
+"overview": "Tina Lynn's Depot Cafe (state permit under Beese's Depot Cafe LLC) is a small breakfast and lunch cafe at 13449 Depot Street, Adams Center, known for eggs Benedict and French toast, with breakfast sandwiches on homemade bagels; it is wheelchair accessible and delivers through DoorDash. Phone (315) 284-4062. Listed hours are Monday, Tuesday, Thursday and Friday 8 AM to 1 PM and Saturday 8 AM to noon; closed Wednesday and Sunday. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 057"
 },
 {
 "id": "JE-0982",
@@ -47673,7 +47730,7 @@
 "phone": "+13152322614",
 "source": "",
 "description": "Grocery or convenience store in Adams",
-"hours": "",
+"hours": "Mon-Fri 5:30 AM - 9:00 PM; Sat-Sun 6:30 AM - 9:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Groceries & Food Stores",
 "sub": "Convenience stores",
@@ -47693,7 +47750,7 @@
 "shelves": [
 "groceries-and-food-stores--convenience-stores"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Liquor Authority active licenses",
@@ -47722,7 +47779,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "Freeway Grocery is a CITGO gas station and grocery store at 54 West Church Street on Adams' main street. It sells fuel, grocery staples, North Country cheese curds and aged cheddar, and beer. Phone (315) 232-2614. Listed hours are weekdays 5:30 AM to 9 PM and weekends 6:30 AM to 9 PM; call ahead to confirm. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 063"
 },
 {
 "id": "JE-10270",
@@ -55279,7 +55339,7 @@
 },
 {
 "id": "JE-1052",
-"name": "Joyner's Tool House Rentals",
+"name": "Joyner's Inc (Joyner's Tool House Rentals)",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Mannsville",
@@ -55287,15 +55347,15 @@
 "phone": "+13154656661",
 "source": "",
 "description": "Auto repair shop in Mannsville",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM; Sat 9:00 AM - 12:00 PM; Sun closed",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "Joyner's Tool House Rentals",
+"title": "Joyner's Inc",
 "what": "Auto repair shop in Mannsville",
 "who": "",
-"website": "",
+"website": "https://joynersinc.com",
 "email": "",
 "apply": "",
 "cost": "",
@@ -55307,8 +55367,12 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"name_was": "Joyner's Tool House Rentals",
+"title_was": "Joyner's Tool House Rentals",
+"overview": "Joyner's Inc at 2506 US Route 11, Mannsville, is an equipment rental business and KIOTI tractor dealer that also holds state repair licenses. Phone (315) 465-6661. Open Monday to Friday 8 AM to 5 PM and Saturday 9 AM to noon; closed Sunday. Checked 2026-12-18.",
+"entry_note": "R1 Batch 009"
 },
 {
 "id": "JE-1053",
@@ -56645,7 +56709,7 @@
 "phone": "+13158047412",
 "source": "",
 "description": "Auto repair shop in Chaumont",
-"hours": "",
+"hours": "Mon-Fri 9:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -56665,7 +56729,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -56682,7 +56746,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "Green's Auto and Marine at 27112 Weaver Road, Chaumont, is a state-licensed auto repair shop. Phone (315) 804-7412. Listed hours are Monday to Friday 9 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 009"
 },
 {
 "id": "JE-1091",
@@ -56944,7 +57011,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -56961,7 +57028,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "Derrigo's Service Center at 20439 State Route 180, Watertown, is a state-licensed auto repair shop. Phone (315) 646-1026. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 010"
 },
 {
 "id": "JE-1098",
@@ -57699,7 +57769,7 @@
 "phone": "+13156393733",
 "source": "",
 "description": "Cafe or bakery in Dexter",
-"hours": "",
+"hours": "Daily from 7:00 AM (closes 1 or 2 PM; call ahead)",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Cafés",
@@ -57707,7 +57777,7 @@
 "title": "Diane's Coffee Shop",
 "what": "Cafe or bakery in Dexter",
 "who": "",
-"website": "",
+"website": "https://www.facebook.com/dianescoffeeshop",
 "email": "",
 "apply": "",
 "cost": "",
@@ -57719,7 +57789,7 @@
 "shelves": [
 "restaurants-and-dining--caf-s"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -57737,7 +57807,10 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"overview": "Diane's Coffee Shop is Dexter's village diner-cafe at 305 Canal Street, serving breakfast (biscuits and gravy, breakfast specials), coffee and diner lunches, with takeout. Phone (315) 639-3733. It opens daily at 7 AM and closes at 1 or 2 PM; call ahead to confirm. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 057"
 },
 {
 "id": "JE-1118",
@@ -57980,7 +58053,7 @@
 "phone": "+13159184003",
 "source": "",
 "description": "Auto repair shop in Dexter",
-"hours": "",
+"hours": "Mon-Fri 9:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -58000,8 +58073,10 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"overview": "McMurray's Automotive Repair at 503 Brown Street, Dexter, is a state-licensed auto repair shop. Phone (315) 918-4003. Listed hours are Monday to Friday 9 AM to 5 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 010"
 },
 {
 "id": "JE-1126",
@@ -61814,11 +61889,11 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Lyme",
-"address": "12865 NY-12E, Lyme, NY 13622",
+"address": "12865 NY-12E, Chaumont (Town of Lyme), NY 13622",
 "phone": "+13154053842",
 "source": "",
 "description": "Auto repair shop in Lyme",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -61838,8 +61913,11 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"address_was": "12865 NY-12E, Lyme, NY 13622",
+"overview": "Euro Auto Classics at 12865 State Route 12E, Chaumont (Town of Lyme), is a state-licensed auto repair shop. Phone (315) 405-3842. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 011"
 },
 {
 "id": "JE-1226",
@@ -67895,17 +67973,17 @@
 {
 "id": "JE-1382",
 "name": "Detailed Marine & Auto",
-"category": "Auto repair",
+"category": "Detailing",
 "county": "Jefferson",
 "town": "Chaumont",
 "address": "11288 NY-12E, Chaumont, NY 13622",
 "phone": "+13157677027",
 "source": "",
 "description": "Auto repair shop in Chaumont",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM; Sat-Sun 9:00 AM - 2:00 PM",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Detailing",
 "delivery": null,
 "title": "Detailed Marine & Auto",
 "what": "Auto repair shop in Chaumont",
@@ -67920,10 +67998,20 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"automotive-and-vehicles--detailing"
+],
+"date_checked": "2026-12-21",
+"placed_by": "",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": ""
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Detailed Marine & Auto at 11288 State Route 12E, Chaumont, details cars, boats, tractor trailers, RVs and motorcycles. It is not a repair shop. Phone (315) 767-7027. Open Monday to Friday 8 AM to 5 PM and weekends 9 AM to 2 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 011"
 },
 {
 "id": "JE-1383",
@@ -72256,7 +72344,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities",
@@ -72272,7 +72360,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "Beck's Hobby Shop at 17447 County Route 75, Sackets Harbor, is a state-licensed auto repair shop. Phone (315) 646-8092; call to confirm. Checked 2026-12-18.",
+"entry_note": "R1 Batch 011"
 },
 {
 "id": "JE-1501",
@@ -73229,17 +73319,17 @@
 {
 "id": "JE-1523",
 "name": "Nordmann's Detailing",
-"category": "Auto repair",
+"category": "Detailing",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "16029 County Rd 156, Watertown, NY 13601",
 "phone": "+19155397825",
 "source": "http://Nordmannsdetailing.com/",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon-Fri 9:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Detailing",
 "delivery": null,
 "title": "Nordmann's Detailing",
 "what": "Auto repair shop in Watertown",
@@ -73254,14 +73344,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair",
 "automotive-and-vehicles--detailing"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "filing pass Dec 14 (unverified)",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "http://Nordmannsdetailing.com/",
-"refresh_card": true
+"refresh_card": true,
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--detailing"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Nordmann's Detailing at 16029 County Road 156, Watertown, is a vehicle detailing business, not a repair shop. Phone 915-539-7825; call to confirm it is still operating. Listed hours are Monday to Friday 9 AM to 5 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 012"
 },
 {
 "id": "JE-1524",
@@ -76838,7 +76938,7 @@
 {
 "id": "JE-1612",
 "name": "Splash Car Wash Express",
-"category": "Auto repair",
+"category": "Detailing",
 "county": "Jefferson",
 "town": "Evans Mills",
 "address": "26428 Johnson Rd, Evans Mills, NY 13637",
@@ -76848,12 +76948,12 @@
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Detailing",
 "delivery": null,
 "title": "Splash Car Wash Express",
 "what": "Auto repair shop in Evans Mills",
 "who": "",
-"website": "",
+"website": "https://www.splashcarwashes.com/locations/evans-mills-leray",
 "email": "",
 "apply": "",
 "cost": "",
@@ -76863,13 +76963,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--detailing"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "https://locations.splashcarwashes.com/LeRay",
-"refresh_card": true
+"refresh_card": true,
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Splash Car Wash Express at 26428 Johnson Road, Evans Mills, is an express car wash, open seven days a week. It is not a repair shop. Phone (866) 597-9448. Checked 2026-12-18.",
+"entry_note": "R1 Batch 013"
 },
 {
 "id": "JE-1614",
@@ -78533,11 +78643,13 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.watertownautorepair.net",
-"refresh_card": true
+"refresh_card": true,
+"overview": "The repair shop at 26109 State Route 283, Watertown, now trades as Geyer's Watertown Auto Repair, a state-licensed repair shop and inspection station (licensed 2023). The older Watertown Auto Repair licenses expired in 2024. Phone (315) 785-8145; call to confirm. Checked 2026-12-18.",
+"entry_note": "R1 Batch 013"
 },
 {
 "id": "JE-1659",
@@ -79511,7 +79623,7 @@
 "title": "Four Corners Auto Repair",
 "what": "Auto repair shop in Evans Mills",
 "who": "",
-"website": "",
+"website": "https://fourcornersautorepair.com",
 "email": "",
 "apply": "",
 "cost": "",
@@ -79523,11 +79635,13 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.fourcornersautorepair.com",
-"refresh_card": true
+"refresh_card": true,
+"overview": "Four Corners Auto Repair at 28774 State Route 37, Evans Mills, is a fully insured, state-licensed auto repair shop that also does NYS inspections and sells used cars (licensed since 2009). Phone (315) 629-5500. Checked 2026-12-18.",
+"entry_note": "R1 Batch 014"
 },
 {
 "id": "JE-1684",
@@ -84441,7 +84555,7 @@
 {
 "id": "JE-1804",
 "name": "The Detail Shop",
-"category": "Auto repair",
+"category": "Detailing",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "Salmon Run Mall, 175 Arsenal St, Watertown, NY 13601-2522",
@@ -84451,12 +84565,12 @@
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Detailing",
 "delivery": null,
 "title": "The Detail Shop",
 "what": "Auto repair shop in Watertown",
 "who": "",
-"website": "",
+"website": "https://thedetailshop315.com",
 "email": "",
 "apply": "",
 "cost": "",
@@ -84466,11 +84580,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"automotive-and-vehicles--detailing"
+],
+"date_checked": "2026-12-21",
+"placed_by": "filing pass Dec 14 (unverified)",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
 "automotive-and-vehicles--auto-repair",
 "automotive-and-vehicles--detailing"
 ],
-"date_checked": "",
-"placed_by": "filing pass Dec 14 (unverified)"
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "The Detail Shop is a vehicle detailing business in the former Sears Automotive bays at Salmon Run Mall, 175 Arsenal Street, Watertown. It does detailing, not repairs. Phone (315) 921-5858. Checked 2026-12-18.",
+"entry_note": "R1 Batch 014"
 },
 {
 "id": "JE-1805",
@@ -84545,7 +84669,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -84556,7 +84680,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 2012-06-06 (DOS ID 4254743; listed as “CITY AUTO REPAIR & SALES, INC.”)."
 ]
-}
+},
+"overview": "City Auto Repair & Sales Inc at 1544 State Street, Watertown, is a state-licensed shop for tires, brakes, exhaust, belts and general repairs, plus NYS inspections. Phone (315) 779-1111. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 014"
 },
 {
 "id": "JE-1807",
@@ -85524,7 +85651,7 @@
 {
 "id": "JE-1831",
 "name": "Hartz Bros Custom Cycle",
-"category": "Auto repair",
+"category": "Motorcycle, RV & powersports",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1450 Huntington St, Watertown, NY 13601",
@@ -85534,7 +85661,7 @@
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Motorcycle, RV & powersports",
 "delivery": null,
 "title": "Hartz Bros Custom Cycle",
 "what": "Auto repair shop in Watertown",
@@ -85549,10 +85676,20 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"automotive-and-vehicles--motorcycle-rv-and-powersports"
+],
+"date_checked": "2026-12-21",
+"placed_by": "",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": ""
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Hartz Bros Custom Cycle at 1450 Huntington Street, Watertown, is a custom motorcycle and restoration shop holding a state repair license since 2006. Phone (315) 783-3744; hours are not published. Checked 2026-12-18.",
+"entry_note": "R1 Batch 015"
 },
 {
 "id": "JE-1832",
@@ -86574,7 +86711,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -86585,7 +86722,10 @@
 "facts": [
 "Licensed facility with the NYS Department of Motor Vehicles (facility 7129641)."
 ]
-}
+},
+"overview": "Bobby's Motor Service at 787 Pearl Street, Watertown, held a state repair license that expired in February 2026; no phone is published, so check before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 015"
 },
 {
 "id": "JE-1856",
@@ -87698,7 +87838,7 @@
 "shelves": [
 "restaurants-and-dining--bars"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Liquor Authority active licenses",
@@ -87715,7 +87855,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "Fort Pearl (state permit name Pearl Street Pub) is a tavern and restaurant at 557 Pearl Street, Watertown, with a current NYS Department of Health permit. Phone (315) 786-3333. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 054"
 },
 {
 "id": "JE-1883",
@@ -91984,23 +92127,23 @@
 },
 {
 "id": "JE-1985",
-"name": "Innovative Tinting Solutions",
-"category": "Auto repair",
+"name": "Innovative Tinting Solutions (ITS Tinted)",
+"category": "Tinting",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "350 Brainard St, Watertown, NY 13601",
 "phone": "+13368073560",
 "source": "",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon 10:30 AM - 5:00 PM; Tue-Thu 9:00 AM - 5:30 PM; Fri 9:00 AM - 5:00 PM; Sat 9:00 AM - 4:00 PM",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Tinting",
 "delivery": null,
 "title": "Innovative Tinting Solutions",
 "what": "Auto repair shop in Watertown",
 "who": "",
-"website": "",
+"website": "https://itstinted.co",
 "email": "",
 "apply": "",
 "cost": "",
@@ -92010,11 +92153,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"automotive-and-vehicles--tinting"
+],
+"date_checked": "2026-12-21",
+"placed_by": "filing pass Dec 14 (unverified)",
+"name_was": "Innovative Tinting Solutions",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
 "automotive-and-vehicles--auto-repair",
 "automotive-and-vehicles--tinting"
 ],
-"date_checked": "",
-"placed_by": "filing pass Dec 14 (unverified)"
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Innovative Tinting Solutions (ITS Tinted) at 350 Brainard Street, Watertown, is a window-film studio for cars, homes, businesses and boats. It is not a repair shop. Phone 336-807-3560. Open Monday 10:30 AM to 5 PM, Tuesday to Thursday 9 AM to 5:30 PM, Friday 9 AM to 5 PM and Saturday 9 AM to 4 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 016"
 },
 {
 "id": "JE-1986",
@@ -95021,7 +95175,7 @@
 },
 {
 "id": "JE-2056",
-"name": "Roberts, Clyde W",
+"name": "Clyde W. Roberts, Inc.",
 "category": "Restaurants",
 "county": "Jefferson",
 "town": "Watertown",
@@ -95034,7 +95188,7 @@
 "lane": "Restaurants & Dining",
 "sub": "Restaurants",
 "delivery": null,
-"title": "Roberts, Clyde W",
+"title": "Clyde W. Roberts, Inc.",
 "what": "Restaurant in Watertown",
 "who": "",
 "website": "http://www.hobartservice.com/",
@@ -95049,8 +95203,12 @@
 "shelves": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"name_was": "Roberts, Clyde W",
+"title_was": "Roberts, Clyde W",
+"overview": "Clyde W. Roberts, Inc. at 26055 State Route 37, Watertown, is a commercial food-service equipment sales and service business (Hobart service network), not a restaurant. Phone (315) 785-0990. Checked 2026-12-19.",
+"entry_note": "R1 Batch 054"
 },
 {
 "id": "JE-2057",
@@ -95663,17 +95821,17 @@
 {
 "id": "JE-2071",
 "name": "AR Auto Glass",
-"category": "Auto repair",
+"category": "Windshield & glass",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "27515 Perch Lake Rd, Watertown, NY 13601",
-"phone": "+13156400353",
+"phone": "315-640-0353 or 315-783-3072",
 "source": "",
 "description": "Auto repair shop in Watertown",
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Windshield & glass",
 "delivery": null,
 "title": "AR Auto Glass",
 "what": "Auto repair shop in Watertown",
@@ -95688,9 +95846,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--windshield-and-glass"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities",
@@ -95706,7 +95864,18 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"phone_was": "+13156400353",
+"overview": "AR Auto Glass on Perch Lake Road, Watertown, replaces and repairs windshields and other vehicle glass. Call (315) 640-0353 or (315) 783-3072 to confirm location and hours. Checked 2026-12-18.",
+"entry_note": "R1 Batch 016"
 },
 {
 "id": "JE-2072",
@@ -96583,7 +96752,9 @@
 "automotive-and-vehicles--towing"
 ],
 "date_checked": "",
-"placed_by": "filing pass Dec 14 (unverified)"
+"placed_by": "filing pass Dec 14 (unverified)",
+"pulled": "Duplicate of JE-5165 (George's Auto Repair, 104 Relyea St, Glen Park); phone and hours carried to survivor; Batch 033",
+"entry_note": "R1 Batch 033"
 },
 {
 "id": "JE-2094",
@@ -99788,10 +99959,10 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1057 Arsenal St, Watertown, NY 13601",
-"phone": "+13156616002",
+"phone": "315-681-6192",
 "source": "",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon-Fri 10:00 AM - 6:00 PM; Sat 10:00 AM - 4:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -99811,8 +99982,11 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"phone_was": "+13156616002",
+"overview": "Chudman's Audio (Chudman's Audio Arsenal) installs car audio and vehicle electronics: remote starters, touchscreens with Apple CarPlay and Android Auto, backup cameras, LED lighting and heated seats. It is not a repair shop. It has moved from Arsenal Street to the Evans Mills area; call (315) 681-6192 for its current location. Listed hours are Monday to Friday 10 AM to 6 PM and Saturday 10 AM to 4 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 017"
 },
 {
 "id": "JE-2173",
@@ -101203,7 +101377,9 @@
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.bodyprosny.com/elite-auto-care",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Superseded name: 'Elite Auto Repair' no longer holds paper at 18288 US Route 11; the shop there is Gerber Collision & Glass (JE-3359); Batch 017",
+"entry_note": "R1 Batch 017"
 },
 {
 "id": "JE-2207",
@@ -101525,7 +101701,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "21780 Gillette Rd, Watertown, NY 13601",
-"phone": "+13157884250",
+"phone": "315-788-4250 or 315-788-5344",
 "source": "",
 "description": "Auto repair shop in Watertown",
 "hours": "",
@@ -101537,7 +101713,7 @@
 "what": "Auto repair shop in Watertown",
 "who": "",
 "website": "",
-"email": "",
+"email": "amesbrothers@hotmail.com",
 "apply": "",
 "cost": "",
 "cross": "",
@@ -101548,7 +101724,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -101559,7 +101735,11 @@
 "facts": [
 "Licensed facility with the NYS Department of Motor Vehicles (facility 7043347)."
 ]
-}
+},
+"phone_was": "+13157884250",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 027 | R1 Batch 018",
+"overview": "Ames Brothers Collision at 21780 Gillette Road, Watertown, is a state-licensed collision and body repair shop. Call (315) 788-4250 or (315) 788-5344, or email amesbrothers@hotmail.com; hours are not published. Checked 2026-12-18."
 },
 {
 "id": "JE-2215",
@@ -104799,7 +104979,7 @@
 "phone": "+13155863441",
 "source": "",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon-Fri 9:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -104819,7 +104999,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -104836,7 +105016,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "L&D Auto at 521 Cayuga Avenue, Watertown, is a state-licensed auto repair shop; it asks customers to buy parts through the shop. Phone (315) 586-3441. Listed hours are Monday to Friday 9 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 018"
 },
 {
 "id": "JE-2297",
@@ -105188,8 +105371,8 @@
 },
 {
 "id": "JE-2307",
-"name": "NAPA Auto Parts",
-"category": "Auto repair",
+"name": "Standard Auto Parts (NAPA Auto Parts)",
+"category": "Auto parts",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "233 Mill St, Watertown, NY 13601-1928",
@@ -105199,9 +105382,9 @@
 "hours": "Mon: 8:00 AM-6:00 PM; Tue: 8:00 AM-6:00 PM; Wed: 8:00 AM-7:00 PM; Thu: 8:00 AM-6:00 PM; Fri: 8:00 AM-6:00 PM; Sat: 8:00 AM-3:00 PM; Sun: 9:00 AM-2:00 PM",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Auto parts",
 "delivery": null,
-"title": "NAPA Auto Parts",
+"title": "Standard Auto Parts (NAPA Auto Parts)",
 "what": "Auto repair shop in Watertown",
 "who": "",
 "website": "https://www.napaonline.com/en/ny/watertown/store/26250",
@@ -105214,12 +105397,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-parts"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"name_was": "NAPA Auto Parts",
+"title_was": "NAPA Auto Parts",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Standard Auto Parts is Watertown's NAPA Auto Parts store (store #26250) at 233 Mill Street, serving Northern New York and Fort Drum for over 50 years. It sells parts; it is not a repair shop. Phone (315) 788-3700. Open Monday to Friday 8 AM to 6 PM (Wednesday to 7 PM), Saturday 8 AM to 3 PM and Sunday 9 AM to 2 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 039"
 },
 {
 "id": "JE-2308",
@@ -106866,20 +107061,20 @@
 },
 {
 "id": "JE-2350",
-"name": "Kidder Automotive",
+"name": "Kidder Automotive and Detailing",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "18851 County Route 155, Watertown, NY 13601",
+"address": "21461 NY-232, Watertown, NY 13601",
 "phone": "+13157851993",
 "source": "http://www.kidderautomotive.com",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "Kidder Automotive",
+"title": "Kidder Automotive and Detailing",
 "what": "Auto repair shop in Watertown",
 "who": "",
 "website": "",
@@ -106892,9 +107087,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--detailing"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "official": {
@@ -106913,7 +107109,15 @@
 ]
 },
 "website_dead": "http://www.kidderautomotive.com",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "Kidder Automotive",
+"title_was": "Kidder Automotive",
+"address_was": "18851 County Route 155, Watertown, NY 13601",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"entry_note": "R1 Batch 024 | R1 Batch 019",
+"overview": "Kidder Automotive and Detailing at 21461 State Route 232, Watertown, is a state-licensed repair shop and inspection station that also offers detailing. Call (315) 785-1993 or message its Facebook page. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18."
 },
 {
 "id": "JE-2351",
@@ -120980,7 +121184,7 @@
 {
 "id": "JE-2672",
 "name": "Chiappone's Tire Warehouse",
-"category": "Auto repair",
+"category": "Tires",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "557 W Main St, Watertown, NY 13601-1335",
@@ -120990,7 +121194,7 @@
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Tires",
 "delivery": null,
 "title": "Chiappone's Tire Warehouse",
 "what": "Auto repair shop in Watertown",
@@ -121005,9 +121209,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--tires"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -121021,7 +121225,18 @@
 },
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.chiappone-tire.com",
-"refresh_card": true
+"refresh_card": true,
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Chiappone's Tire Warehouse at 557 West Main Street, Watertown, is a tire shop; its state repair license lapsed in May 2025, so call (315) 782-1900 to confirm it is open and which service desk handles your job. Rust Check at Chiappone's shares the address. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 019"
 },
 {
 "id": "JE-2673",
@@ -121033,7 +121248,7 @@
 "phone": "+13157821900",
 "source": "",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon-Fri 9:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -121053,7 +121268,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -121064,7 +121279,10 @@
 "facts": [
 "Licensed facility with the NYS Department of Motor Vehicles (facility 7021210)."
 ]
-}
+},
+"overview": "Rust Check at Chiappone's, 557 West Main Street, Watertown, does rustproofing and state inspections at the Chiappone's Tire Warehouse location. Book rust treatment early in the fall; an appointment takes about two to three hours. Phone (315) 782-1900. Listed hours are Monday to Friday 9 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 021"
 },
 {
 "id": "JE-2674",
@@ -121470,7 +121688,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -121487,7 +121705,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "Watertown Main Auto Parts Inc. at 620 West Main Street, Watertown, is an auto parts store that also holds state licenses for vehicle dismantling, used-car sales, repair and inspections (since 1980). Call (315) 788-1171 and ask for the parts counter, service desk or inspection by name. Hours are not published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 020"
 },
 {
 "id": "JE-2683",
@@ -122100,7 +122321,7 @@
 "phone": "+13157825132",
 "source": "",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon-Fri 8:30 AM - 5:00 PM",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -122120,7 +122341,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -122137,7 +122358,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "Parson's Service Center at 712 West Main Street, Watertown, is a state-licensed auto repair shop. Call (315) 782-5132 to book. Open Monday to Friday 8:30 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 020"
 },
 {
 "id": "JE-2700",
@@ -126151,7 +126375,7 @@
 {
 "id": "JE-2799",
 "name": "Van Tassel Towing & Recovery, LLC",
-"category": "Auto repair",
+"category": "Towing",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "26561 State Route 37, Watertown, NY 13601",
@@ -126161,7 +126385,7 @@
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Towing",
 "delivery": null,
 "title": "Van Tassel Towing & Recovery, LLC",
 "what": "Auto repair shop in Watertown",
@@ -126176,10 +126400,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair",
-"automotive-and-vehicles--towing"
+"automotive-and-vehicles--towing",
+"automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "filing pass Dec 14 (unverified)",
 "official": {
 "registry": "FMCSA motor carrier census (U.S. DOT)",
@@ -126195,7 +126419,15 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--towing"
+],
+"overview": "Van Tassel Towing & Recovery, LLC at 26561 State Route 37, Watertown, is a towing and recovery company that also holds state repair licenses. One call to (315) 788-5006 covers the tow and any repair after. Checked 2026-12-18.",
+"entry_note": "R1 Batch 020"
 },
 {
 "id": "JE-2800",
@@ -126500,7 +126732,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -126511,7 +126743,10 @@
 "facts": [
 "Licensed facility with the NYS Department of Motor Vehicles (facility 7055199)."
 ]
-}
+},
+"overview": "Harold E Russell & Son Inc (Russell's Service Station) at 701 Mill Street, Watertown, was a licensed service station; all its state licenses lapsed in April 2023, so call (315) 788-8330 before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 021"
 },
 {
 "id": "JE-2807",
@@ -131780,7 +132015,7 @@
 "phone": "+13157885090",
 "source": "",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -131800,7 +132035,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -131823,7 +132058,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "Ray's Service Center at 741 LeRay Street, Watertown, is a state-licensed repair shop and inspection station that also does towing and U-Haul rentals, and is a Smart Start ignition-interlock service partner. Phone (315) 788-5090. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 022"
 },
 {
 "id": "JE-2935",
@@ -137145,17 +137383,17 @@
 {
 "id": "JE-3070",
 "name": "Sullivan's Body Shop",
-"category": "Auto repair",
+"category": "Auto body",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "17085 Us Route 11, Watertown, NY 13601",
-"phone": "+13152219243",
+"phone": "315-221-9243 or 315-782-5535",
 "source": "http://bodyprosny.com/",
 "description": "Auto repair shop in Watertown",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Auto body",
 "delivery": null,
 "title": "Sullivan's Body Shop",
 "what": "Auto repair shop in Watertown",
@@ -137170,9 +137408,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-body"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -137192,7 +137430,19 @@
 },
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://bodyprosny.com/",
-"refresh_card": true
+"refresh_card": true,
+"phone_was": "+13152219243",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Sullivan's Body Shop at 17085 US Route 11, Watertown, is a state-licensed auto body shop, licensed since 1980. Call 315-221-9243 or 315-782-5535 to book an estimate. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 022"
 },
 {
 "id": "JE-3071",
@@ -148460,17 +148710,17 @@
 {
 "id": "JE-3350",
 "name": "Hosley Motorsports",
-"category": "Auto repair",
+"category": "Motorcycle, RV & powersports",
 "county": "Jefferson",
 "town": "Rodman",
 "address": "21796 State Route 177, Rodman, NY 13682",
 "phone": "+13152322080",
 "source": "http://hosleymotorsports.com/Welcome.html",
 "description": "Auto repair shop in Rodman",
-"hours": "",
+"hours": "Mon-Thu 9:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Motorcycle, RV & powersports",
 "delivery": null,
 "title": "Hosley Motorsports",
 "what": "Auto repair shop in Rodman",
@@ -148485,9 +148735,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--motorcycle-rv-and-powersports"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -148507,7 +148757,18 @@
 },
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://hosleymotorsports.com/Welcome.html",
-"refresh_card": true
+"refresh_card": true,
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Hosley Motorsports at 21796 State Route 177, Rodman, is a motorsports and powersports shop with state repair and inspection licenses. Call (315) 232-2080 or message its Facebook page. Listed hours are Monday to Thursday 9 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 022"
 },
 {
 "id": "JE-3351",
@@ -148912,7 +149173,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -148929,7 +149190,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "A and M Auto at 17754 US Route 11, Watertown, is a state-licensed auto repair shop and used-car dealer. It does not do state inspections. Phone (315) 529-8317; hours are not published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 023"
 },
 {
 "id": "JE-3362",
@@ -149303,11 +149567,11 @@
 },
 {
 "id": "JE-3372",
-"name": "Dp3 Automotive",
+"name": "DP3 Automotive",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Rodman",
-"address": "CR-97, Rodman, NY 13682",
+"address": "10570 County Route 97, Rodman, NY 13682",
 "phone": "+13157789989",
 "source": "",
 "description": "Auto repair shop in Rodman",
@@ -149316,7 +149580,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "Dp3 Automotive",
+"title": "DP3 Automotive",
 "what": "Auto repair shop in Rodman",
 "who": "",
 "website": "",
@@ -149331,7 +149595,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -149348,7 +149612,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"name_was": "Dp3 Automotive",
+"title_was": "Dp3 Automotive",
+"address_was": "CR-97, Rodman, NY 13682",
+"overview": "DP3 Automotive at 10570 County Route 97, Rodman, is a state-licensed repair shop and inspection station that also sells used cars. It does vehicle repair and NY State inspections. Phone (315) 778-9989; hours are not published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 023"
 },
 {
 "id": "JE-3373",
@@ -155393,8 +155663,8 @@
 "category": "Cafés",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "21182 Salmon Run Mall Loop W, Watertown, NY 13601-2226",
-"phone": "",
+"address": "1 Public Square, Suite 10 (Paddock Arcade), Watertown, NY 13601",
+"phone": "315-955-6972",
 "source": "",
 "description": "Cafe or bakery in Watertown",
 "hours": "",
@@ -155417,8 +155687,11 @@
 "shelves": [
 "restaurants-and-dining--caf-s"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"address_was": "21182 Salmon Run Mall Loop W, Watertown, NY 13601-2226",
+"overview": "CaffeineHolic is a cafe with wi-fi inside the Paddock Arcade at 1 Public Square, Suite 10, Watertown. Phone (315) 955-6972 comes from travel guides; its current status and hours are not confirmed, so call first. Checked 2026-12-19.",
+"entry_note": "R1 Batch 056"
 },
 {
 "id": "JE-3562",
@@ -157958,7 +158231,9 @@
 "placed_by": "filing pass Dec 14 (unverified)",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.kidderautomotive.com/",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of JE-2350 (Kidder Automotive, facility #7116899); correct address 21461 NY-232 and detailing door carried to survivor; Batch 024",
+"entry_note": "R1 Batch 024"
 },
 {
 "id": "JE-3647",
@@ -165203,17 +165478,17 @@
 {
 "id": "JE-3825",
 "name": "NNY Tire Guy LLC",
-"category": "Auto repair",
+"category": "Tires",
 "county": "Jefferson",
 "town": "La Fargeville",
 "address": "37003 County Rd 13, La Fargeville, NY 13656",
 "phone": "+13154304337",
 "source": "",
 "description": "Auto repair shop in La Fargeville",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Tires",
 "delivery": null,
 "title": "NNY Tire Guy LLC",
 "what": "Auto repair shop in La Fargeville",
@@ -165228,9 +165503,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--tires"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -165241,7 +165516,18 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2026-07-09 (DOS ID 7962860; listed as “NNY TIRE GUY LLC”)."
 ]
-}
+},
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "NNY Tire Guy LLC at 37003 County Road 13, La Fargeville, sells new and used tires and does tire installation and repairs. Call (315) 430-4337 or message its Facebook page with your tire size to check stock. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 025"
 },
 {
 "id": "JE-3826",
@@ -168659,7 +168945,7 @@
 "phone": "+13154820885",
 "source": "http://www.abayautomotive.com",
 "description": "Auto repair shop in Alexandria Bay",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM; Sat 9:00 AM - 12:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -168679,7 +168965,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -168693,7 +168979,10 @@
 },
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.abayautomotive.com",
-"refresh_card": true
+"refresh_card": true,
+"overview": "A-Bay Automotive NAPA AutoCare Center at 45024 State Route 12, Alexandria Bay, is a state-licensed auto repair shop (it does not do state inspections). Phone (315) 482-0885. Listed hours are Monday to Friday 8 AM to 5 PM and Saturday 9 AM to noon. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 025"
 },
 {
 "id": "JE-3918",
@@ -174069,7 +174358,7 @@
 "phone": "+13153002739",
 "source": "http://www.riverhousecoffee.com/",
 "description": "Cafe or bakery in Alexandria Bay",
-"hours": "",
+"hours": "Mon 6:00 AM - 3:00 PM; Thu-Sun 7:30 AM - 1:30 PM; Tue-Wed not published (call first)",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Cafés",
@@ -174089,7 +174378,7 @@
 "shelves": [
 "restaurants-and-dining--caf-s"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -174103,7 +174392,10 @@
 },
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "http://www.riverhousecoffee.com/",
-"refresh_card": true
+"refresh_card": true,
+"overview": "River House Coffee Co is a coffee house at 39 Church Street in Alexandria Bay, opened in 2025, serving fresh-roasted coffee and scratch-made treats, with gluten-free options. Phone (315) 300-2739. Listed hours are Monday 6 AM to 3 PM and Thursday to Sunday 7:30 AM to 1:30 PM; Tuesday and Wednesday hours are not published, so call first. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 058"
 },
 {
 "id": "JE-4055",
@@ -174747,7 +175039,7 @@
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "45 Church St, Alexandria Bay, NY 13607",
-"phone": "+13157781276",
+"phone": "315-778-1276 or 315-482-9936",
 "source": "https://indulgery.com/b/dancing-dog-cafe-alexandria-bay",
 "description": "Bar, brewery or winery in Alexandria Bay",
 "hours": "",
@@ -174770,11 +175062,13 @@
 "shelves": [
 "restaurants-and-dining--bars"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "https://indulgery.com/b/dancing-dog-cafe-alexandria-bay",
-"refresh_card": true
+"refresh_card": true,
+"phone_was": "+13157781276",
+"entry_note": "R1 Batch 056"
 },
 {
 "id": "JE-4074",
@@ -175622,7 +175916,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Predecessor trade name (Wake and Bake Coffee Shop, 2022) of the door at 3 James St, Alexandria Bay, which trades again as Coffee Pot Cathy's under a current permit (JE-4084); Batch 058",
+"entry_note": "R1 Batch 058"
 },
 {
 "id": "JE-4097",
@@ -177351,7 +177647,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -177368,7 +177664,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"overview": "JPM Auto at 46563 Log Hill Road, Alexandria Bay, is an independent locally owned garage that repairs foreign and domestic vehicles. Its state repair license expired in 2021, so call (315) 778-6740 before going. It does not do state inspections. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 026"
 },
 {
 "id": "JE-4138",
@@ -177596,11 +177895,11 @@
 },
 {
 "id": "JE-4194",
-"name": "HUSSAIN FOOD MART INC",
+"name": "Hussain Food Mart",
 "category": "Convenience stores",
 "county": "Jefferson",
 "town": "Redwood",
-"address": "REDWOOD, NY 13679",
+"address": "43691 NY Route 37, Redwood, NY 13679",
 "phone": "",
 "source": "",
 "description": "Grocery store or market",
@@ -177609,7 +177908,7 @@
 "lane": "Groceries & Food Stores",
 "sub": "Convenience stores",
 "delivery": null,
-"title": "HUSSAIN FOOD MART INC",
+"title": "Hussain Food Mart",
 "what": "Grocery store or market",
 "who": "",
 "website": "",
@@ -177624,7 +177923,7 @@
 "shelves": [
 "groceries-and-food-stores--convenience-stores"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -177654,16 +177953,22 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"name_was": "HUSSAIN FOOD MART INC",
+"title_was": "HUSSAIN FOOD MART INC",
+"address_was": "REDWOOD, NY 13679",
+"overview": "Hussain Food Mart is a convenience food mart on Route 37 in Redwood (state license #769190). It is a different store from Felder's Minimart on the same road. No phone or hours are published. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 064"
 },
 {
 "id": "JE-4196",
-"name": "JOHNSONS CORNER MART II",
+"name": "Johnson's Corner Mart II",
 "category": "Convenience stores",
 "county": "Jefferson",
 "town": "Carthage",
-"address": "CARTHAGE, NY 13619",
-"phone": "",
+"address": "3 S Broad St, Carthage, NY 13619",
+"phone": "315-519-1818",
 "source": "",
 "description": "Grocery store or market",
 "hours": "",
@@ -177671,7 +177976,7 @@
 "lane": "Groceries & Food Stores",
 "sub": "Convenience stores",
 "delivery": null,
-"title": "JOHNSONS CORNER MART II",
+"title": "Johnson's Corner Mart II (3 S Broad St)",
 "what": "Grocery store or market",
 "who": "",
 "website": "",
@@ -177686,7 +177991,7 @@
 "shelves": [
 "groceries-and-food-stores--convenience-stores"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -177709,7 +178014,12 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"name_was": "JOHNSONS CORNER MART II",
+"title_was": "JOHNSONS CORNER MART II",
+"address_was": "CARTHAGE, NY 13619",
+"overview": "Johnson's Corner Mart II is a gas and convenience store at 3 South Broad Street where Carthage meets West Carthage. It sells fuel, groceries and beer, and opens at 5 AM most days. Phone (315) 519-1818. It is a different store from Johnson Corner Mart at 16 Bridge Street. Checked 2026-12-19.",
+"entry_note": "R1 Batch 064"
 },
 {
 "id": "JE-4197",
@@ -177949,7 +178259,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate #134 of JE-0462 (Clayton Popcorn Company): the LLC entity row of the same door; Batch 063",
+"entry_note": "R1 Batch 063"
 },
 {
 "id": "JE-4202",
@@ -177998,7 +178310,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": "Duplicate #135 of JE-4927 (Aujla Corner, Cady Rd): the corporate entity row of the same door; Batch 063",
+"entry_note": "R1 Batch 063"
 },
 {
 "id": "JE-4203",
@@ -179346,7 +179660,9 @@
 "placed_by": "",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate #137 of JE-7242 (Taste NY at the North Country Welcome Center): the operator-entity row of the same door; Batch 063",
+"entry_note": "R1 Batch 063"
 },
 {
 "id": "JE-4243",
@@ -195861,9 +196177,9 @@
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help"
 ],
-"date_checked": "2026-12-18",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"overview": "This is Jefferson County’s page for the Home Energy Assistance Program (HEAP). The site identifies the program but the provided text does not describe its services.",
+"overview": "HEAP (Home Energy Assistance Program) helps pay home heating costs (electric, gas, oil, propane, wood, pellets, coal, kerosene, corn) and handles heating emergencies. For 2026-27, Regular HEAP opened November 2, 2026; Emergency HEAP is scheduled to open January 4, 2027; furnace and boiler repair or replacement (HERR, homeowners) and Clean and Tune opened October 1, 2026. You may qualify by income (for example, up to $3,563 a month for one person) or by receiving SNAP, Temporary Assistance or Code A SSI. Apply online at myBenefits.ny.gov, in person, or by mail (form LDSS-3421). State HEAP hotline 1-800-342-3009. In Jefferson County, request an application at 315-785-3229 or apply in person at DSS, 250 Arsenal Street, Watertown (main 315-785-3000). Checked 2026-12-18.",
 "checked_url": "https://www.jeffersoncountyny.gov/departments/socialservices/home-energy-assistance-program",
 "fill_note": "detail read from the org's own site",
 "town_source": "read from the listing address (Dec 14)",
@@ -195873,7 +196189,8 @@
 "end_date": "2027-04-16",
 "source_was": "https://www.jeffersoncountyny.gov/departments/socialservices/home-energy-assistance-program",
 "date_checked_was": "2026-12-14",
-"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | R2 State Programs lane (HEAP)",
+"overview_was": "This is Jefferson County’s page for the Home Energy Assistance Program (HEAP). The site identifies the program but the provided text does not describe its services."
 },
 {
 "id": "JE-4684",
@@ -195970,9 +196287,11 @@
 "shelves": [
 "food-assistance--food-vouchers"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"overview": "The Senior Farmers' Market Nutrition Program gives adults 60+ with income at or below 185% of poverty a $25 booklet of coupons for fresh local fruits and vegetables at participating farmers' markets and farm stands. Ask the Jefferson County Office for the Aging, (315) 785-3191, at the start of the season; the 2026 season is over and the next one starts July 1, 2027. Checked 2026-12-18.",
+"entry_note": "R2 Vouchers lane"
 },
 {
 "id": "JE-4686",
@@ -204802,7 +205121,9 @@
 "facts": [
 "Licensed facility with the NYS Department of Motor Vehicles (facility 7043347)."
 ]
-}
+},
+"pulled": "Duplicate of JE-2214 (Ames Brothers Collision, 21780 Gillette Rd, Watertown, facility #7043347); second phone carried to survivor; Batch 027",
+"entry_note": "R1 Batch 027"
 },
 {
 "id": "JE-4922",
@@ -210969,7 +211290,9 @@
 },
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate of JE-3917 (A-Bay Automotive NAPA AutoCare, 45024 State Route 12, Alexandria Bay, facility #7121001); Batch 026",
+"entry_note": "R1 Batch 026"
 },
 {
 "id": "JE-5075",
@@ -211557,11 +211880,11 @@
 },
 {
 "id": "JE-5088",
-"name": "AUTO SPECIALTIES",
+"name": "Auto Specialties",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Dexter",
-"address": "25137 NYS RTE 180, DEXTER, NY 13634",
+"address": "25137 NYS Route 180, Dexter, NY 13634",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7066354",
@@ -211570,7 +211893,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "AUTO SPECIALTIES",
+"title": "Auto Specialties",
 "what": "RS; DMV facility #7066354",
 "who": "",
 "website": "",
@@ -211585,7 +211908,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -211605,7 +211928,13 @@
 },
 "town_was": "DEXTER",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "AUTO SPECIALTIES",
+"title_was": "AUTO SPECIALTIES",
+"address_was": "25137 NYS RTE 180, DEXTER, NY 13634",
+"overview": "Auto Specialties at 25137 State Route 180, Dexter, is an independent auto repair shop, state-licensed at this address since 1994. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 029"
 },
 {
 "id": "JE-5089",
@@ -211851,7 +212180,7 @@
 },
 {
 "id": "JE-5094",
-"name": "BEAUDINS SERVICE",
+"name": "Beaudin's Service",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Alexandria Bay",
@@ -211864,7 +212193,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "BEAUDINS SERVICE",
+"title": "Beaudin's Service",
 "what": "RS; DMV facility #7028521",
 "who": "",
 "website": "",
@@ -211879,7 +212208,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -211899,24 +212228,29 @@
 },
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "BEAUDINS SERVICE",
+"title_was": "BEAUDINS SERVICE",
+"overview": "Beaudin's Service on New State Road, Alexandria Bay, has been a licensed auto repair shop since 1984; its license expired at the end of November 2026 (a renewal may be pending) and no phone is published, so check before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 028"
 },
 {
 "id": "JE-5095",
-"name": "BENWARES AUTOMOTIVE LLC",
+"name": "Benware's Automotive LLC",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Evans Mills",
-"address": "8507 LERAY STREET, EVANS MILLS, NY 13637",
-"phone": "",
+"address": "8507 LeRay St, Evans Mills, NY 13637",
+"phone": "315-629-4862",
 "source": "",
 "description": "RS; DMV facility #7124240",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "BENWARES AUTOMOTIVE LLC",
+"title": "Benware's Automotive",
 "what": "RS; DMV facility #7124240",
 "who": "",
 "website": "",
@@ -211931,7 +212265,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -211951,7 +212285,13 @@
 },
 "town_was": "EVANS MILLS",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "BENWARES AUTOMOTIVE LLC",
+"title_was": "BENWARES AUTOMOTIVE LLC",
+"address_was": "8507 LERAY STREET, EVANS MILLS, NY 13637",
+"overview": "Benware's Automotive LLC is a state-licensed auto repair shop at 8507 LeRay Street, Evans Mills, on the Route 11 / Fort Drum corridor. Phone (315) 629-4862. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 027"
 },
 {
 "id": "JE-5096",
@@ -212166,7 +212506,7 @@
 },
 {
 "id": "JE-5101",
-"name": "BOBS GARAGE",
+"name": "Bob's Garage",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Chaumont",
@@ -212179,7 +212519,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "BOBS GARAGE",
+"title": "Bob's Garage (Chaumont)",
 "what": "RS; DMV facility #7090974",
 "who": "",
 "website": "",
@@ -212194,7 +212534,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -212214,7 +212554,12 @@
 },
 "town_was": "CHAUMONT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "BOBS GARAGE",
+"title_was": "BOBS GARAGE",
+"overview": "Bob's Garage at 16010 County Route 125, Chaumont, was licensed as an auto repair shop from 2001; its license expired in September 2025 and no phone is published, so check before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 028"
 },
 {
 "id": "JE-5102",
@@ -212341,12 +212686,12 @@
 },
 {
 "id": "JE-5105",
-"name": "C&C ROAD SERVICE",
+"name": "C&C Road Service",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "20889 WEAVER RD, WATERTOWN, NY 13601",
-"phone": "",
+"address": "20889 Weaver Rd, Watertown, NY 13601",
+"phone": "315-313-2025",
 "source": "",
 "description": "RS; DMV facility #7120898",
 "hours": "",
@@ -212354,7 +212699,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "C&C ROAD SERVICE",
+"title": "C&C Road Service",
 "what": "RS; DMV facility #7120898",
 "who": "",
 "website": "",
@@ -212369,7 +212714,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -212395,15 +212740,21 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "C&C ROAD SERVICE",
+"title_was": "C&C ROAD SERVICE",
+"address_was": "20889 WEAVER RD, WATERTOWN, NY 13601",
+"overview": "C&C Road Service is a one-truck road-service, towing and repair operation based at 20889 Weaver Road, Watertown, state-licensed for repair since 2016. It comes to you; there is no storefront. Phone (315) 313-2025. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 029"
 },
 {
 "id": "JE-5106",
-"name": "C&M AUTO REPAIR",
+"name": "C&M Auto Repair",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Clayton",
-"address": "14263 HOUSE RD, CLAYTON, NY 13624",
+"address": "14263 House Rd, Clayton, NY 13624",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7095838",
@@ -212412,7 +212763,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "C&M AUTO REPAIR",
+"title": "C&M Auto Repair (Clayton)",
 "what": "RS; DMV facility #7095838",
 "who": "",
 "website": "",
@@ -212427,7 +212778,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -212447,7 +212798,13 @@
 },
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "C&M AUTO REPAIR",
+"title_was": "C&M AUTO REPAIR",
+"address_was": "14263 HOUSE RD, CLAYTON, NY 13624",
+"overview": "C&M Auto Repair at 14263 House Road, Clayton, is an auto repair shop licensed since 2003; its state license lapsed in September 2025 and no phone is published, so check before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 027"
 },
 {
 "id": "JE-5107",
@@ -212710,12 +213067,12 @@
 },
 {
 "id": "JE-5113",
-"name": "CHAMPION PERFORMANCE",
+"name": "Champion Performance",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Carthage",
-"address": "33494 NYS RTE 3, CARTHAGE, NY 13619",
-"phone": "",
+"address": "33494 Route 3, Carthage, NY 13619",
+"phone": "315-486-9132",
 "source": "",
 "description": "RS; DMV facility #7121770",
 "hours": "",
@@ -212723,10 +213080,10 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "CHAMPION PERFORMANCE",
+"title": "Champion Performance",
 "what": "RS; DMV facility #7121770",
 "who": "",
-"website": "",
+"website": "https://championperformance.co",
 "email": "",
 "apply": "",
 "cost": "",
@@ -212738,7 +213095,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -212758,16 +213115,22 @@
 },
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "CHAMPION PERFORMANCE",
+"title_was": "CHAMPION PERFORMANCE",
+"address_was": "33494 NYS RTE 3, CARTHAGE, NY 13619",
+"overview": "Champion Performance is a family-owned custom-coatings shop at 33494 State Route 3, Carthage: powder coating, high-temperature ceramic coatings for exhaust and engine parts, and custom chrome work. It is not a general repair shop; bring the part off the vehicle. Phone (315) 486-9132; call first, as hours are not published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 030"
 },
 {
 "id": "JE-5114",
-"name": "CHECKERED FLAG AUTO CENTER",
+"name": "Checkered Flag Auto Center",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Theresa",
 "address": "36793 STATE RT 37, THERESA, NY 13691",
-"phone": "",
+"phone": "315-681-0880",
 "source": "",
 "description": "RS; DMV facility #7128703",
 "hours": "",
@@ -212775,7 +213138,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "CHECKERED FLAG AUTO CENTER",
+"title": "Checkered Flag Auto Center",
 "what": "RS; DMV facility #7128703",
 "who": "",
 "website": "",
@@ -212790,7 +213153,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -212810,7 +213173,12 @@
 },
 "town_was": "THERESA",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "CHECKERED FLAG AUTO CENTER",
+"title_was": "CHECKERED FLAG AUTO CENTER",
+"overview": "Checkered Flag Auto Center at 36793 State Route 37, Theresa, is a small rural auto repair shop, state-licensed since 2021. Phone (315) 681-0880 (from the Town of Theresa's business listing); hours are not published, so call first. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 030"
 },
 {
 "id": "JE-5115",
@@ -212970,11 +213338,11 @@
 },
 {
 "id": "JE-5118",
-"name": "COMPLIANT AUTOMOTIVE LLC",
+"name": "Compliant Automotive LLC",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Alexandria Bay",
-"address": "42832 NYS ROUTE 12, ALEXANDRIA BAY, NY 13607",
+"address": "42832 NYS Route 12, Alexandria Bay, NY 13607",
 "phone": "",
 "source": "",
 "description": "TRS; DMV facility #7124546",
@@ -212983,7 +213351,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "COMPLIANT AUTOMOTIVE LLC",
+"title": "Compliant Automotive",
 "what": "TRS; DMV facility #7124546",
 "who": "",
 "website": "",
@@ -212998,7 +213366,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -213012,7 +213380,13 @@
 },
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "COMPLIANT AUTOMOTIVE LLC",
+"title_was": "COMPLIANT AUTOMOTIVE LLC",
+"address_was": "42832 NYS ROUTE 12, ALEXANDRIA BAY, NY 13607",
+"overview": "Compliant Automotive LLC at 42832 State Route 12, Alexandria Bay, is a state-licensed transmission repair shop (licensed since 2018); its license covers transmission work, not general repairs. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 028"
 },
 {
 "id": "JE-5119",
@@ -213241,12 +213615,12 @@
 },
 {
 "id": "JE-5123",
-"name": "COVEYS GARAGE IN THE ESTATE OF",
+"name": "Covey's Garage",
 "category": "Registration & inspection",
 "county": "Jefferson",
 "town": "Carthage",
 "address": "1012 ALEXANDRIA ST, CARTHAGE, NY 13619",
-"phone": "",
+"phone": "315-493-1081",
 "source": "",
 "description": "ISP; DMV facility #4230107",
 "hours": "",
@@ -213254,7 +213628,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Registration & inspection",
 "delivery": null,
-"title": "COVEYS GARAGE IN THE ESTATE OF",
+"title": "Covey's Garage",
 "what": "ISP; DMV facility #4230107",
 "who": "",
 "website": "",
@@ -213269,7 +213643,7 @@
 "shelves": [
 "automotive-and-vehicles--registration-and-inspection"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -213283,7 +213657,12 @@
 },
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "COVEYS GARAGE IN THE ESTATE OF",
+"title_was": "COVEYS GARAGE IN THE ESTATE OF",
+"overview": "Covey's Garage at 1012 Alexandria Street, Carthage, is a state-licensed repair shop and inspection station, on state paper since 1981. It does vehicle repair and NY State inspections. Phone (315) 493-1081; call to confirm. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 038"
 },
 {
 "id": "JE-5124",
@@ -214076,11 +214455,11 @@
 },
 {
 "id": "JE-5142",
-"name": "ELLIOTTS AUTOMOTIVE INC",
+"name": "Elliott's Automotive Inc",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Carthage",
-"address": "35682 CTY RTE 36, CARTHAGE, NY 13619",
+"address": "35682 County Route 36, Carthage, NY 13619",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7134721",
@@ -214089,7 +214468,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "ELLIOTTS AUTOMOTIVE INC",
+"title": "Elliott's Automotive Inc",
 "what": "RS; DMV facility #7134721",
 "who": "",
 "website": "",
@@ -214104,7 +214483,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -214124,7 +214503,13 @@
 },
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "ELLIOTTS AUTOMOTIVE INC",
+"title_was": "ELLIOTTS AUTOMOTIVE INC",
+"address_was": "35682 CTY RTE 36, CARTHAGE, NY 13619",
+"overview": "Elliott's Automotive Inc is a newly licensed (August 2025) auto repair shop at 35682 County Route 36, Carthage. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 030"
 },
 {
 "id": "JE-5143",
@@ -214272,20 +214657,20 @@
 },
 {
 "id": "JE-5146",
-"name": "EVOLUTION MOTORSPORT OF WATERTOWN INC",
-"category": "Auto repair",
+"name": "Evolution Motorsport of Watertown",
+"category": "Motorcycle, RV & powersports",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "1867 STATE ST, WATERTOWN, NY 13601",
-"phone": "",
+"address": "1867 State St, Watertown, NY 13601",
+"phone": "315-788-6900",
 "source": "",
 "description": "RS; DMV facility #7121721",
-"hours": "",
+"hours": "Mon-Fri 9:00 AM - 5:30 PM; Sat 9:00 AM - 1:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Motorcycle, RV & powersports",
 "delivery": null,
-"title": "EVOLUTION MOTORSPORT OF WATERTOWN INC",
+"title": "Evolution Motorsport of Watertown",
 "what": "RS; DMV facility #7121721",
 "who": "",
 "website": "",
@@ -214298,9 +214683,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--motorcycle-rv-and-powersports"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -214314,7 +214699,21 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "EVOLUTION MOTORSPORT OF WATERTOWN INC",
+"title_was": "EVOLUTION MOTORSPORT OF WATERTOWN INC",
+"address_was": "1867 STATE ST, WATERTOWN, NY 13601",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Evolution Motorsport of Watertown at 1867 State Street is a motorcycle shop built around Harley-Davidson work: repairs, parts and accessories, and trike kits. It is not a car repair shop. Phone (315) 788-6900. Listed hours are Monday to Friday 9 AM to 5:30 PM and Saturday 9 AM to 1 PM; call to confirm. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 031"
 },
 {
 "id": "JE-5147",
@@ -215169,20 +215568,20 @@
 },
 {
 "id": "JE-5165",
-"name": "GEORGES AUTO REPAIR",
+"name": "George's Auto Repair and Towing",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Glen Park",
 "address": "104 RELYEA STREET, GLEN PARK, NY 13601",
-"phone": "",
+"phone": "315-486-6835",
 "source": "",
 "description": "RS; DMV facility #7116039",
-"hours": "",
+"hours": "Mon-Fri 9:00 AM - 6:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "GEORGES AUTO REPAIR",
+"title": "George's Auto Repair and Towing",
 "what": "RS; DMV facility #7116039",
 "who": "",
 "website": "",
@@ -215197,7 +215596,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -215217,7 +215616,12 @@
 },
 "town_was": "GLEN PARK",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "GEORGES AUTO REPAIR",
+"title_was": "GEORGES AUTO REPAIR",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 033 | R1 Batch 032",
+"overview": "George's Auto Repair and Towing is a small owner-run state-licensed repair shop at 104 Relyea Street, Glen Park (Watertown postal area), licensed since 2013; towing is offered as well. Phone (315) 486-6835; call to confirm. Listed hours are Monday to Friday 9 AM to 6 PM. Checked 2026-12-18."
 },
 {
 "id": "JE-5167",
@@ -215936,7 +216340,7 @@
 },
 {
 "id": "JE-5185",
-"name": "HW GREICO GARAGE",
+"name": "HW Greico Garage",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Black River",
@@ -215949,7 +216353,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "HW GREICO GARAGE",
+"title": "HW Greico Garage",
 "what": "RS; DMV facility #4230297",
 "who": "",
 "website": "",
@@ -215964,7 +216368,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities",
@@ -215983,27 +216387,31 @@
 },
 "town_was": "BLACK RIVER",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "HW GREICO GARAGE",
+"title_was": "HW GREICO GARAGE",
+"overview": "HW Greico Garage at 131 West Street, Black River, was a licensed repair garage from 1981 to 2021. Its license has lapsed and no phone is published, so check before going. Checked 2026-12-18.",
+"entry_note": "R1 Batch 031"
 },
 {
 "id": "JE-5186",
-"name": "IN THE STICKS AUTO REPAIR",
+"name": "In the Sticks Auto Repair",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Lorraine",
 "address": "7955 HAYES ROAD, LORRAINE, NY 13659",
-"phone": "",
+"phone": "315-486-1742",
 "source": "",
 "description": "RS; DMV facility #7128550",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:30 PM; Sat 9:00 AM - 12:00 PM; Sun closed",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "IN THE STICKS AUTO REPAIR",
+"title": "In the Sticks Auto Repair",
 "what": "RS; DMV facility #7128550",
 "who": "",
-"website": "",
+"website": "https://locations.autovalue.com/ny/lorraine/106115",
 "email": "",
 "apply": "",
 "cost": "",
@@ -216015,7 +216423,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -216035,11 +216443,16 @@
 },
 "town_was": "LORRAINE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "IN THE STICKS AUTO REPAIR",
+"title_was": "IN THE STICKS AUTO REPAIR",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 033 | R1 Batch 032",
+"overview": "In the Sticks Auto Repair is a full-service independent auto repair shop at 7955 Hayes Road, Lorraine, and an Auto Value Confidence Plus service center (its work carries a nationwide parts-and-labor warranty). Phone (315) 486-1742. Open Monday to Friday 8 AM to 5:30 PM and Saturday 9 AM to noon. Checked 2026-12-18."
 },
 {
 "id": "JE-5187",
-"name": "IRON PAWS AUTO REPAIR",
+"name": "Iron Paws Auto Repair",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Deferiet",
@@ -216052,7 +216465,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "IRON PAWS AUTO REPAIR",
+"title": "Iron Paws Auto Repair",
 "what": "RS; DMV facility #7119928",
 "who": "",
 "website": "",
@@ -216067,7 +216480,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -216087,7 +216500,12 @@
 },
 "town_was": "DEFERIET",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "IRON PAWS AUTO REPAIR",
+"title_was": "IRON PAWS AUTO REPAIR",
+"overview": "Iron Paws Auto Repair at 34499 State Route 3, Deferiet, is a small country repair shop that was state-licensed from 2015; its repair license lapsed in 2021 and its old website no longer belongs to it, so check before going. No phone is published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 032"
 },
 {
 "id": "JE-5188",
@@ -216193,7 +216611,7 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "LaFargeville",
-"address": "25045 COUNTY RT 3, LAFARGEVILLE, NY 13656",
+"address": "25045 County Route 3, LaFargeville, NY 13656",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7090448",
@@ -216217,7 +216635,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -216237,7 +216655,11 @@
 },
 "town_was": "LAFARGEVILLE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"address_was": "25045 COUNTY RT 3, LAFARGEVILLE, NY 13656",
+"overview": "This owner-operated auto repair shop at 25045 County Route 3, LaFargeville, has been state-licensed since 2001, under the owner's own name. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 032"
 },
 {
 "id": "JE-5191",
@@ -216333,7 +216755,7 @@
 },
 {
 "id": "JE-5193",
-"name": "JESUS AUTO REPAIR INC",
+"name": "Jesus Auto Repair Inc",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
@@ -216346,7 +216768,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "JESUS AUTO REPAIR INC",
+"title": "Jesus Auto Repair Inc",
 "what": "RS; DMV facility #7134024",
 "who": "",
 "website": "",
@@ -216361,7 +216783,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -216381,15 +216803,20 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "JESUS AUTO REPAIR INC",
+"title_was": "JESUS AUTO REPAIR INC",
+"overview": "Jesus Auto Repair Inc is a newly licensed (March 2025) auto repair shop on County Route 60, Watertown. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 032"
 },
 {
 "id": "JE-5194",
-"name": "JLS AUTOMOTIVE",
+"name": "JLS Automotive",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Henderson",
-"address": "8471 ELDORADO ROAD, HENDERSON, NY 13650",
+"address": "8471 Eldorado Rd, Henderson, NY 13650",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7128149",
@@ -216398,7 +216825,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "JLS AUTOMOTIVE",
+"title": "JLS Automotive",
 "what": "RS; DMV facility #7128149",
 "who": "",
 "website": "",
@@ -216413,7 +216840,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -216433,11 +216860,17 @@
 },
 "town_was": "HENDERSON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "JLS AUTOMOTIVE",
+"title_was": "JLS AUTOMOTIVE",
+"address_was": "8471 ELDORADO ROAD, HENDERSON, NY 13650",
+"overview": "JLS Automotive is a state-licensed auto repair shop at 8471 Eldorado Road, Henderson, licensed since 2021. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 033"
 },
 {
 "id": "JE-5195",
-"name": "JOBSONS AUTOBODY & REPAIR SHOP",
+"name": "Jobson's Autobody & Repair Shop",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
@@ -216450,7 +216883,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "JOBSONS AUTOBODY & REPAIR SHOP",
+"title": "Jobson's Autobody & Repair Shop",
 "what": "RS; DMV facility #7065256",
 "who": "",
 "website": "",
@@ -216465,11 +216898,15 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "JOBSONS AUTOBODY & REPAIR SHOP",
+"title_was": "JOBSONS AUTOBODY & REPAIR SHOP",
+"overview": "Jobson's Autobody & Repair Shop on Military Road, Watertown, was a licensed auto body and repair shop from 1994; its state repair license expired at the end of 2021 and no phone is published, so check before going. Checked 2026-12-18.",
+"entry_note": "R1 Batch 034"
 },
 {
 "id": "JE-5196",
@@ -216629,11 +217066,11 @@
 },
 {
 "id": "JE-5199",
-"name": "JPS MOBILE SERVICE",
+"name": "JPS Mobile Service",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "17610 SPENCER ROAD, WATERTOWN, NY 13601",
+"address": "17610 Spencer Rd, Watertown, NY 13601",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7101674",
@@ -216642,7 +217079,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "JPS MOBILE SERVICE",
+"title": "JPS Mobile Service",
 "what": "RS; DMV facility #7101674",
 "who": "",
 "website": "",
@@ -216657,7 +217094,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -216677,7 +217114,13 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "JPS MOBILE SERVICE",
+"title_was": "JPS MOBILE SERVICE",
+"address_was": "17610 SPENCER ROAD, WATERTOWN, NY 13601",
+"overview": "JPS Mobile Service is a state-licensed repair service based at 17610 Spencer Road, Watertown, licensed since 2006; the name says it is a mobile service. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 034"
 },
 {
 "id": "JE-5200",
@@ -216818,11 +217261,11 @@
 },
 {
 "id": "JE-5203",
-"name": "KENS ENGINE REPAIR",
+"name": "Ken's Engine Repair",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Carthage",
-"address": "252 FURNACE ISLAND, CARTHAGE, NY 13619",
+"address": "252 Furnace Island, Carthage, NY 13619",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7120894",
@@ -216831,7 +217274,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "KENS ENGINE REPAIR",
+"title": "Ken's Engine Repair",
 "what": "RS; DMV facility #7120894",
 "who": "",
 "website": "",
@@ -216846,7 +217289,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -216866,7 +217309,13 @@
 },
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "KENS ENGINE REPAIR",
+"title_was": "KENS ENGINE REPAIR",
+"address_was": "252 FURNACE ISLAND, CARTHAGE, NY 13619",
+"overview": "Ken's Engine Repair at 252 Furnace Island, Carthage, is a state-licensed engine repair shop, licensed since 2016. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 034"
 },
 {
 "id": "JE-5205",
@@ -216974,11 +217423,11 @@
 },
 {
 "id": "JE-5207",
-"name": "LANCES REPAIR",
+"name": "Lance's Repair",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "31364 MIDDLE RD, WATERTOWN, NY 13601",
+"address": "31364 Middle Rd, Watertown, NY 13601",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7110678",
@@ -216987,7 +217436,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "LANCES REPAIR",
+"title": "Lance's Repair",
 "what": "RS; DMV facility #7110678",
 "who": "",
 "website": "",
@@ -217002,7 +217451,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -217022,7 +217471,13 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "LANCES REPAIR",
+"title_was": "LANCES REPAIR",
+"address_was": "31364 MIDDLE RD, WATERTOWN, NY 13601",
+"overview": "Lance's Repair at 31364 Middle Road, Watertown, is a state-licensed auto repair shop, licensed since 2010. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 034"
 },
 {
 "id": "JE-5208",
@@ -217409,7 +217864,7 @@
 },
 {
 "id": "JE-5215",
-"name": "MARTINS GARAGE",
+"name": "Martin's Garage",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
@@ -217422,7 +217877,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "MARTINS GARAGE",
+"title": "Martin's Garage",
 "what": "RS; DMV facility #7124677",
 "who": "",
 "website": "",
@@ -217437,7 +217892,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -217457,7 +217912,12 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "MARTINS GARAGE",
+"title_was": "MARTINS GARAGE",
+"overview": "Martin's Garage at 801 Huntington Street, Watertown, was licensed as an auto repair shop in 2018; its license expired in 2022, and another garage may now operate at the address, so call before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 029"
 },
 {
 "id": "JE-5216",
@@ -217800,11 +218260,11 @@
 },
 {
 "id": "JE-5224",
-"name": "MOORES GARAGE III",
+"name": "Moores Garage III",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Henderson",
-"address": "8812 STATE ROUTE 178, HENDERSON, NY 13650",
+"address": "8812 State Route 178, Henderson, NY 13650",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7132731",
@@ -217813,7 +218273,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "MOORES GARAGE III",
+"title": "Moores Garage III",
 "what": "RS; DMV facility #7132731",
 "who": "",
 "website": "",
@@ -217828,7 +218288,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -217848,24 +218308,30 @@
 },
 "town_was": "HENDERSON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "MOORES GARAGE III",
+"title_was": "MOORES GARAGE III",
+"address_was": "8812 STATE ROUTE 178, HENDERSON, NY 13650",
+"overview": "Moores Garage III at 8812 State Route 178, Henderson, is a family auto repair shop, state-licensed in 2024 as the successor to the long-running Moores Garage. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 034"
 },
 {
 "id": "JE-5225",
-"name": "MOSTLY BRITISH",
+"name": "Mostly British",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Chaumont",
 "address": "1210 NYS ROUTE 12E, CHAUMONT, NY 13622",
-"phone": "",
+"phone": "(315) 649-2861; Fax (315) 649-4100",
 "source": "",
 "description": "RS; DMV facility #7118410",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "MOSTLY BRITISH",
+"title": "Mostly British",
 "what": "RS; DMV facility #7118410",
 "who": "",
 "website": "",
@@ -217880,7 +218346,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -217906,7 +218372,12 @@
 },
 "town_was": "CHAUMONT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "MOSTLY BRITISH",
+"title_was": "MOSTLY BRITISH",
+"overview": "Mostly British in Chaumont (State Route 12E) is a British-car specialist: repair and restoration of British makes such as MG, Jaguar and Triumph, and a source of used and refurbished British parts. Its state repair license lapsed in 2024, so call (315) 649-2861 before going. Fax 315-649-4100. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 031"
 },
 {
 "id": "JE-5227",
@@ -218165,12 +218636,12 @@
 },
 {
 "id": "JE-5232",
-"name": "NORTH COUNTRY WELDING INC",
+"name": "North Country Welding Inc",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Theresa",
-"address": "31020 POOL RD, THERESA, NY 13691",
-"phone": "",
+"address": "31020 Pool Rd, Theresa, NY 13691",
+"phone": "315-628-3099",
 "source": "",
 "description": "RS; DMV facility #7070195",
 "hours": "",
@@ -218178,10 +218649,10 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "NORTH COUNTRY WELDING INC",
+"title": "North Country Welding Inc",
 "what": "RS; DMV facility #7070195",
 "who": "",
-"website": "",
+"website": "https://northcountrywelding.com",
 "email": "",
 "apply": "",
 "cost": "",
@@ -218193,7 +218664,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -218219,7 +218690,13 @@
 },
 "town_was": "THERESA",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "NORTH COUNTRY WELDING INC",
+"title_was": "NORTH COUNTRY WELDING INC",
+"address_was": "31020 POOL RD, THERESA, NY 13691",
+"overview": "North Country Welding Inc is a custom steel fabrication and welding shop at 31020 Pool Road, Theresa, in business more than 30 years. It does custom fabrication, general and contract welding, snow-plow repair and heavy-equipment repair for farms, contractors and local governments. It is not a general car repair shop. Phone (315) 628-3099; hours are not published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 035"
 },
 {
 "id": "JE-5233",
@@ -218562,11 +219039,11 @@
 },
 {
 "id": "JE-5240",
-"name": "OLIVERS AUTO REPAIR",
+"name": "Oliver's Auto Repair",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Dexter",
-"address": "26256 COUNTY RT 54, DEXTER, NY 13634",
+"address": "26256 County Route 54, Dexter, NY 13634",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7109518",
@@ -218575,7 +219052,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "OLIVERS AUTO REPAIR",
+"title": "Oliver's Auto Repair",
 "what": "RS; DMV facility #7109518",
 "who": "",
 "website": "",
@@ -218590,7 +219067,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -218610,7 +219087,13 @@
 },
 "town_was": "DEXTER",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "OLIVERS AUTO REPAIR",
+"title_was": "OLIVERS AUTO REPAIR",
+"address_was": "26256 COUNTY RT 54, DEXTER, NY 13634",
+"overview": "Oliver's Auto Repair is an owner-operated auto repair shop at 26256 County Route 54, Dexter, state-licensed since 2009. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 033"
 },
 {
 "id": "JE-5241",
@@ -218813,20 +219296,20 @@
 },
 {
 "id": "JE-5246",
-"name": "PERFORMANCE AUTOMOTIVE",
+"name": "Performance Automotive",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1200 WASHINGTON ST, WATERTOWN, NY 13601",
-"phone": "",
+"phone": "315-785-7431",
 "source": "",
 "description": "RS; DMV facility #7100874",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "PERFORMANCE AUTOMOTIVE",
+"title": "Performance Automotive",
 "what": "RS; DMV facility #7100874",
 "who": "",
 "website": "",
@@ -218841,7 +219324,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -218855,7 +219338,12 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "PERFORMANCE AUTOMOTIVE",
+"title_was": "PERFORMANCE AUTOMOTIVE",
+"overview": "Performance Automotive at 1200 Washington Street, Watertown, is a small owner-operated general auto repair shop, state-licensed since 2005. Call (315) 785-7431 for an appointment. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 031"
 },
 {
 "id": "JE-5247",
@@ -218957,11 +219445,11 @@
 },
 {
 "id": "JE-5249",
-"name": "PIT STOP AUTOMOTIVE",
+"name": "Pit Stop Automotive",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Adams",
-"address": "66 NORTH MAIN STREET, ADAMS, NY 13605",
+"address": "66 North Main St, Adams, NY 13605",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7136288",
@@ -218970,7 +219458,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "PIT STOP AUTOMOTIVE",
+"title": "Pit Stop Automotive (Adams)",
 "what": "RS; DMV facility #7136288",
 "who": "",
 "website": "",
@@ -218985,7 +219473,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -219005,7 +219493,13 @@
 },
 "town_was": "ADAMS",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "PIT STOP AUTOMOTIVE",
+"title_was": "PIT STOP AUTOMOTIVE",
+"address_was": "66 NORTH MAIN STREET, ADAMS, NY 13605",
+"overview": "Pit Stop Automotive is a new auto repair shop at 66 North Main Street, Adams, state-licensed in September 2026. No phone or hours are published yet. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 035"
 },
 {
 "id": "JE-5250",
@@ -219113,11 +219607,11 @@
 },
 {
 "id": "JE-5253",
-"name": "RADLEYS AG SHOP",
+"name": "Radley's Ag Shop",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Cape Vincent",
-"address": "33654 NYS RTE 12E, CAPE VINCENT, NY 13618",
+"address": "33654 NYS Route 12E, Cape Vincent, NY 13618",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #4230269",
@@ -219126,7 +219620,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "RADLEYS AG SHOP",
+"title": "Radley's Ag Shop",
 "what": "RS; DMV facility #4230269",
 "who": "",
 "website": "",
@@ -219141,7 +219635,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -219161,7 +219655,13 @@
 },
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "RADLEYS AG SHOP",
+"title_was": "RADLEYS AG SHOP",
+"address_was": "33654 NYS RTE 12E, CAPE VINCENT, NY 13618",
+"overview": "Radley's Ag Shop at 33654 State Route 12E, Cape Vincent, is a repair shop state-licensed since 1980; its name suggests farm-equipment work. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 035"
 },
 {
 "id": "JE-5254",
@@ -220155,12 +220655,12 @@
 },
 {
 "id": "JE-5274",
-"name": "STEVES TOWING & GARAGE",
+"name": "Steve's Towing & Garage",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "249 COFFEEN STREET, WATERTOWN, NY 13601",
-"phone": "",
+"address": "249 Coffeen St, Watertown, NY 13601",
+"phone": "315-778-0851",
 "source": "",
 "description": "RS; DMV facility #7089978",
 "hours": "",
@@ -220168,7 +220668,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "STEVES TOWING & GARAGE",
+"title": "Steve's Towing & Garage",
 "what": "RS; DMV facility #7089978",
 "who": "",
 "website": "",
@@ -220184,7 +220684,7 @@
 "automotive-and-vehicles--auto-repair",
 "automotive-and-vehicles--towing"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "filing pass Dec 14 (unverified)",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -220204,7 +220704,13 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "STEVES TOWING & GARAGE",
+"title_was": "STEVES TOWING & GARAGE",
+"address_was": "249 COFFEEN STREET, WATERTOWN, NY 13601",
+"overview": "Steve's Towing & Garage at 249 Coffeen Street, Watertown, is a state-licensed repair garage with its own towing truck. Phone (315) 778-0851. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 031"
 },
 {
 "id": "JE-5275",
@@ -220269,11 +220775,11 @@
 },
 {
 "id": "JE-5276",
-"name": "TALCOTT FALLS AUTOMOTIVE",
+"name": "Talcott Falls Automotive",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Adams Center",
-"address": "15458 US RT 11, ADAMS CENTER, NY 13606",
+"address": "15458 US Route 11, Adams Center, NY 13606",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7129966",
@@ -220282,7 +220788,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "TALCOTT FALLS AUTOMOTIVE",
+"title": "Talcott Falls Automotive",
 "what": "RS; DMV facility #7129966",
 "who": "",
 "website": "",
@@ -220297,7 +220803,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -220311,7 +220817,13 @@
 },
 "town_was": "ADAMS CENTER",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "TALCOTT FALLS AUTOMOTIVE",
+"title_was": "TALCOTT FALLS AUTOMOTIVE",
+"address_was": "15458 US RT 11, ADAMS CENTER, NY 13606",
+"overview": "Talcott Falls Automotive is a state-licensed auto repair shop at 15458 US Route 11, Adams Center, licensed in April 2025. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 036"
 },
 {
 "id": "JE-5277",
@@ -220645,23 +221157,23 @@
 },
 {
 "id": "JE-5286",
-"name": "TREADZ LLC",
+"name": "Treadz Tire",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "LaFargeville",
-"address": "23389 STATE RT 411, LAFARGEVILLE, NY 13656",
-"phone": "",
+"address": "23389 State Route 411, LaFargeville, NY 13656",
+"phone": "315-800-3647",
 "source": "",
 "description": "RS; DMV facility #7131845",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 4:00 PM; Sat 8:00 AM - 1:00 PM; Sun closed",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "TREADZ LLC",
+"title": "Treadz Tire",
 "what": "RS; DMV facility #7131845",
 "who": "",
-"website": "",
+"website": "https://treadztire.net",
 "email": "",
 "apply": "",
 "cost": "",
@@ -220673,7 +221185,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -220693,11 +221205,17 @@
 },
 "town_was": "LAFARGEVILLE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "TREADZ LLC",
+"title_was": "TREADZ LLC",
+"address_was": "23389 STATE RT 411, LAFARGEVILLE, NY 13656",
+"overview": "Treadz Tire is a family-owned tire and auto repair shop at 23389 State Route 411, LaFargeville (Town of Orleans). It sells and repairs tires (no used-tire mounting) and does brakes, suspension, diagnostics, oil changes, alignments, pre-inspection checks, and farm and fleet work. It posts its prices online (for example, a $50 general diagnostic) and offers a published military and first-responder discount. Call (315) 800-3647 or book online. Open Monday to Friday 8 AM to 4 PM and Saturday 8 AM to 1 PM; closed Sunday. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 036"
 },
 {
 "id": "JE-5287",
-"name": "TRICKY TRUCK REPAIR",
+"name": "Tricky Truck Repair",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
@@ -220710,7 +221228,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "TRICKY TRUCK REPAIR",
+"title": "Tricky Truck Repair",
 "what": "RS; DMV facility #7119488",
 "who": "",
 "website": "",
@@ -220725,7 +221243,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -220745,15 +221263,20 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "TRICKY TRUCK REPAIR",
+"title_was": "TRICKY TRUCK REPAIR",
+"overview": "Tricky Truck Repair at 521 Cayuga Avenue, Watertown, was a licensed repair shop from 2015; its license expired in 2021 and no current trace of the business was found, so check before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 029"
 },
 {
 "id": "JE-5288",
-"name": "TRIPLE T AUTOMOTIVE",
+"name": "Triple T Automotive",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Antwerp",
-"address": "37357 BEARTOWN RD, ANTWERP, NY 13608",
+"address": "37357 Beartown Rd, Antwerp, NY 13608",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7076845",
@@ -220762,7 +221285,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "TRIPLE T AUTOMOTIVE",
+"title": "Triple T Automotive",
 "what": "RS; DMV facility #7076845",
 "who": "",
 "website": "",
@@ -220777,7 +221300,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -220797,15 +221320,21 @@
 },
 "town_was": "ANTWERP",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "TRIPLE T AUTOMOTIVE",
+"title_was": "TRIPLE T AUTOMOTIVE",
+"address_was": "37357 BEARTOWN RD, ANTWERP, NY 13608",
+"overview": "Triple T Automotive is a rural auto repair shop at 37357 Beartown Road, Antwerp, state-licensed since 1997. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 036"
 },
 {
 "id": "JE-5289",
-"name": "TURN-KEY LSX",
+"name": "Turn-Key LSX",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Clayton",
-"address": "16872 COUNTY RTE 181, CLAYTON, NY 13624",
+"address": "16872 County Route 181, Clayton, NY 13624",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7134722",
@@ -220814,7 +221343,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "TURN-KEY LSX",
+"title": "Turn-Key LSX",
 "what": "RS; DMV facility #7134722",
 "who": "",
 "website": "",
@@ -220829,7 +221358,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -220849,7 +221378,13 @@
 },
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "TURN-KEY LSX",
+"title_was": "TURN-KEY LSX",
+"address_was": "16872 COUNTY RTE 181, CLAYTON, NY 13624",
+"overview": "Turn-Key LSX is a state-licensed auto repair shop at 16872 County Route 181, Clayton, licensed in August 2025. No phone or hours are published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 036"
 },
 {
 "id": "JE-5290",
@@ -221029,7 +221564,9 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate #31 of JE-2197 (Valvoline Instant Oil Change, 1009 Arsenal St, Watertown); Batch 037",
+"entry_note": "R1 Batch 037"
 },
 {
 "id": "JE-5294",
@@ -221410,11 +221947,11 @@
 },
 {
 "id": "JE-5304",
-"name": "WOODVILLE DIESEL & PERFORMANCE",
+"name": "Woodville Diesel & Performance",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Belleville",
-"address": "8053 NYS ROUTE 289, BELLEVILLE, NY 13611",
+"address": "8053 NYS Route 289, Belleville, NY 13611",
 "phone": "",
 "source": "",
 "description": "RS; DMV facility #7130302",
@@ -221423,7 +221960,7 @@
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "WOODVILLE DIESEL & PERFORMANCE",
+"title": "Woodville Diesel & Performance",
 "what": "RS; DMV facility #7130302",
 "who": "",
 "website": "",
@@ -221438,7 +221975,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -221452,7 +221989,13 @@
 },
 "town_was": "BELLEVILLE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "WOODVILLE DIESEL & PERFORMANCE",
+"title_was": "WOODVILLE DIESEL & PERFORMANCE",
+"address_was": "8053 NYS ROUTE 289, BELLEVILLE, NY 13611",
+"overview": "Woodville Diesel & Performance is an auto repair shop at 8053 State Route 289, Belleville, licensed since 2022. Its state license ran to August 2026 and no phone is published, so check before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 036"
 },
 {
 "id": "JE-5305",
@@ -221560,24 +222103,24 @@
 },
 {
 "id": "JE-5307",
-"name": "180 AUTO REPAIR",
+"name": "180 Auto Repair",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Dexter",
-"address": "27328 NY ROUTE 180, DEXTER, NY 13634",
-"phone": "",
+"address": "27328 NY Route 180, Dexter, NY 13634",
+"phone": "315-639-3011",
 "source": "",
 "description": "RS; DMV facility #7128144",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM; Sat-Sun closed",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "180 AUTO REPAIR",
+"title": "180 Auto Repair",
 "what": "RS; DMV facility #7128144",
 "who": "",
-"website": "",
-"email": "",
+"website": "https://180autorepair.wixsite.com/my-site",
+"email": "180autorepair@gmail.com",
 "apply": "",
 "cost": "",
 "cross": "",
@@ -221588,7 +222131,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -221608,7 +222151,13 @@
 },
 "town_was": "DEXTER",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "180 AUTO REPAIR",
+"title_was": "180 AUTO REPAIR",
+"address_was": "27328 NY ROUTE 180, DEXTER, NY 13634",
+"overview": "180 Auto Repair is a small independent auto repair shop at 27328 State Route 180, Dexter. Phone (315) 639-3011 or email 180autorepair@gmail.com; prices vary by job, so ask on the call. Open Monday to Friday 8 AM to 5 PM; closed weekends. Its state repair license lapsed in April 2025, so call before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 037"
 },
 {
 "id": "JE-5308",
@@ -221640,7 +222189,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -221660,7 +222209,10 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"overview": "591 West Main Enterprise LLC at 591 West Main Street, Watertown, held a state auto repair license that expired in September 2026. No phone or hours are published; check before going. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 037"
 },
 {
 "id": "JE-5309",
@@ -267044,11 +267596,11 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Pamelia",
-"address": "Pamelia",
+"address": "24159 Knowlesville Rd, Watertown, NY 13601 (Town of Pamelia)",
 "phone": "(315) 629-4743",
 "source": "",
 "description": "Auto / mechanic / repair",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -267068,9 +267620,12 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Pamelia",
+"overview": "Groffs Corner Automotive is a long-running repair shop and used-vehicle dealer at 24159 Knowlesville Road in the Town of Pamelia (Watertown postal address), licensed at this address since 1992. Phone (315) 629-4743. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 040"
 },
 {
 "id": "JE-6335",
@@ -267078,7 +267633,7 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Carthage",
-"address": "Carthage",
+"address": "50 Franklin St, Carthage, NY 13619",
 "phone": "(315) 493-6720",
 "source": "",
 "description": "Auto / mechanic / repair",
@@ -267102,7 +267657,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -267114,7 +267669,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2001-06-05 (DOS ID 2646816; listed as “LUBE EXPRESS AT FRANKLIN PLACE LLC”)."
 ]
-}
+},
+"address_was": "Carthage",
+"overview": "Lube Express at Franklin Place LLC is a quick-lube, detail and wash shop at 50 Franklin Street, Carthage, state-licensed for repair and inspection since 2012. Phone (315) 493-6720; hours are not published, so call ahead. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 040"
 },
 {
 "id": "JE-6336",
@@ -267170,7 +267729,7 @@
 {
 "id": "JE-6339",
 "name": "5 Seasons Car & Pet Wash",
-"category": "Auto repair",
+"category": "Detailing",
 "county": "Jefferson",
 "town": "Philadelphia",
 "address": "Philadelphia",
@@ -267180,7 +267739,7 @@
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Detailing",
 "delivery": null,
 "title": "5 Seasons Car & Pet Wash",
 "what": "Auto / mechanic / repair",
@@ -267195,11 +267754,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"automotive-and-vehicles--detailing"
+],
+"date_checked": "2026-12-21",
+"placed_by": "",
+"town_source": "read from the listing address (Dec 14)",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "5 Seasons Car & Pet Wash (5 Seasons Car Wash, LLC) is a car wash with a self-serve pet wash in Philadelphia, NY. It is not an auto repair shop. Phone (315) 642-5562; call to confirm hours and location. Checked 2026-12-18.",
+"entry_note": "R1 Batch 042"
 },
 {
 "id": "JE-6340",
@@ -267207,11 +267776,11 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Pamelia",
-"address": "Pamelia",
+"address": "23072 NYS Route 12, Watertown, NY 13601 (Town of Pamelia)",
 "phone": "(315) 777-4668",
 "source": "",
 "description": "Auto / mechanic / repair",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -267231,24 +267800,27 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Pamelia",
+"overview": "A-Z Auto Repair & Collision is a large general repair and collision shop at 23072 State Route 12 in the Town of Pamelia (Watertown postal address), across from the Amazon fulfillment center. Phone (315) 777-4668. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 038"
 },
 {
 "id": "JE-6341",
 "name": "Advantage Auto Stores",
-"category": "Auto repair",
+"category": "Auto parts",
 "county": "Jefferson",
 "town": "Carthage",
-"address": "Carthage",
+"address": "278 State St, Carthage, NY 13619",
 "phone": "(315) 493-7500",
 "source": "",
 "description": "Auto / mechanic / repair",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM; Sat 8:00 AM - 1:00 PM; Sun closed",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Auto parts",
 "delivery": null,
 "title": "Advantage Auto Stores",
 "what": "Auto / mechanic / repair",
@@ -267263,11 +267835,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"automotive-and-vehicles--auto-parts"
+],
+"date_checked": "2026-12-21",
+"placed_by": "",
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Carthage",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Advantage Auto Stores in Carthage is an Auto Value auto parts store at 278 State Street. It sells parts; it is not a repair shop. Phone (315) 493-7500. Open Monday to Friday 8 AM to 5 PM and Saturday 8 AM to 1 PM; closed Sunday. Checked 2026-12-18.",
+"entry_note": "R1 Batch 040"
 },
 {
 "id": "JE-6342",
@@ -267311,7 +267894,9 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2010-10-21 (DOS ID 4009865; listed as “AMES BROTHERS COLLISION SERVICE, LLC”)."
 ]
-}
+},
+"pulled": "Duplicate #34 of JE-2214 (Ames Brothers Collision, 21780 Gillette Rd, Watertown); Batch 039",
+"entry_note": "R1 Batch 039"
 },
 {
 "id": "JE-6343",
@@ -267603,7 +268188,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": "Duplicate #33 of JE-5123 (Covey's Garage, 1012 Alexandria St, Carthage); phone carried to survivor; Batch 038",
+"entry_note": "R1 Batch 038"
 },
 {
 "id": "JE-6350",
@@ -267637,7 +268224,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "VERIFIED CLOSURE: Davidson Pre-Owned Auto Center, Le Ray (US Route 11) sales door closed; group's pre-owned sales consolidated at the Watertown campus; Batch 042",
+"entry_note": "R1 Batch 042"
 },
 {
 "id": "JE-6351",
@@ -267671,7 +268260,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "VERIFIED CLOSURE: Firestone Complete Auto Care, Fort Drum Bldg 11110 closed; Goodyear Auto Service Center #6055 (JE-8376) trades in the same building; Batch 041",
+"entry_note": "R1 Batch 041"
 },
 {
 "id": "JE-6352",
@@ -267723,11 +268314,11 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Black River",
-"address": "Black River",
+"address": "28603 State Route 3, Black River, NY 13612",
 "phone": "(315) 773-8600",
 "source": "",
 "description": "Auto / mechanic / repair",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -267747,9 +268338,12 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Black River",
+"overview": "Get R Done Complete Auto at 28603 State Route 3, Black River, is a state-licensed repair shop and inspection station, and an authorized ignition-interlock service center (install, calibration and removal). Phone (315) 773-8600. Listed hours are Monday to Friday 8 AM to 5 PM; call ahead. Checked 2026-12-18.",
+"entry_note": "R1 Batch 042"
 },
 {
 "id": "JE-6354",
@@ -267863,7 +268457,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate of JE-5186 (In the Sticks Auto Repair, 7955 Hayes Rd, Lorraine; town is Lorraine, not Worth); phone, website and hours carried to survivor; Batch 033",
+"entry_note": "R1 Batch 033"
 },
 {
 "id": "JE-6357",
@@ -267982,7 +268578,7 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Carthage",
-"address": "Carthage",
+"address": "118 Canal St, Carthage, NY 13619",
 "phone": "(315) 519-1003",
 "source": "",
 "description": "Auto / mechanic / repair",
@@ -268007,7 +268603,7 @@
 "automotive-and-vehicles--auto-repair",
 "automotive-and-vehicles--towing"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -268025,7 +268621,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"address_was": "Carthage",
+"overview": "Johnson Towing & Recovery, LLC is a towing and vehicle-recovery company on Canal Street in Carthage, formed in 2024. Call (315) 519-1003 when you need a tow; hours are not published. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 039"
 },
 {
 "id": "JE-6361",
@@ -268144,11 +268744,11 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Champion",
-"address": "Champion",
+"address": "32224 NY Route 3, Carthage (Town of Champion), NY 13619",
 "phone": "(315) 222-3030",
 "source": "",
 "description": "Auto / mechanic / repair",
-"hours": "",
+"hours": "Mon-Fri 9:00 AM - 5:00 PM; Sat 9:00 AM - 2:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -268168,9 +268768,12 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Champion",
+"overview": "Lacey's Auto at 32224 State Route 3 in the Town of Champion (Carthage postal address) is a state-licensed auto repair shop offering repair, body work and used car sales. Phone (315) 222-3030. Listed hours are Monday to Friday 9 AM to 5 PM and Saturday 9 AM to 2 PM; call ahead. It is a different business from Lacey's Towing on US Route 11. Checked 2026-12-18.",
+"entry_note": "R1 Batch 043"
 },
 {
 "id": "JE-6365",
@@ -268178,7 +268781,7 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Pamelia",
-"address": "Pamelia",
+"address": "23751 NYS Route 342, Watertown, NY 13601 (Town of Pamelia)",
 "phone": "(315) 782-6000",
 "source": "",
 "description": "Auto / mechanic / repair",
@@ -268202,7 +268805,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -268214,7 +268817,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1995-03-20 (DOS ID 1904667; listed as “LONG-PARK TIRE, INC.”)."
 ]
-}
+},
+"address_was": "Pamelia",
+"overview": "Long-Park Tire, Inc. is a tire business at 23751 State Route 342 in the Town of Pamelia (Watertown postal address), on the Watertown-Fort Drum corridor, in business since 1995. Phone (315) 782-6000; call for hours. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 041"
 },
 {
 "id": "JE-6366",
@@ -268470,11 +269077,11 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Rutland",
-"address": "Rutland",
-"phone": "(315) 608-3016",
+"address": "30751 NYS Route 3, Felts Mills, NY 13638",
+"phone": "315-631-0480 or 315-608-3016",
 "source": "",
 "description": "Auto / mechanic / repair",
-"hours": "",
+"hours": "Mon-Sat 10:00 AM - 6:00 PM; Sun 12:00 - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -268494,9 +269101,13 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Rutland",
+"phone_was": "(315) 608-3016",
+"overview": "Roberts Motors Auto Sales & Service is a used-car dealer with its own licensed service shop at 30751 State Route 3, Felts Mills (Town of Rutland), focused on budget vehicles. Phone (315) 631-0480 or (315) 608-3016. Listed hours are Monday to Saturday 10 AM to 6 PM and Sunday noon to 5 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 038"
 },
 {
 "id": "JE-6373",
@@ -268564,7 +269175,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Wrong category: ServiceMaster of Watertown is a cleaning and restoration franchise, not auto repair; the operation is listed on the cleaning shelf as JE-2160 / JE-2809; Batch 045",
+"entry_note": "R1 Batch 045"
 },
 {
 "id": "JE-6375",
@@ -268763,11 +269376,11 @@
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Theresa",
-"address": "Theresa",
+"address": "36366 NY-37, Theresa, NY",
 "phone": "(315) 628-4733",
 "source": "",
 "description": "Auto / mechanic / repair",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -268787,9 +269400,12 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Theresa",
+"overview": "Tillman Tire & Fast Lube (Tillman Tire, Inc.) is a tire sales and service and quick-lube shop at 36366 State Route 37, Theresa. Phone (315) 628-4733. Listed hours are Monday to Friday 8 AM to 5 PM. Checked 2026-12-18.",
+"entry_note": "R1 Batch 041"
 },
 {
 "id": "JE-6380",
@@ -273699,7 +274315,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "VERIFIED CLOSURE #18: R Nek A D'Woods Cafe, Natural Bridge; food permit expired 2020-12-31 and its own Facebook page says permanently closed; Batch 058",
+"entry_note": "R1 Batch 058"
 },
 {
 "id": "JE-6495",
@@ -273883,20 +274501,20 @@
 },
 {
 "id": "JE-6500",
-"name": "Staie Cool Corporation",
+"name": "Staie Cool",
 "category": "Restaurants & Dining",
 "county": "Jefferson",
 "town": "Theresa",
-"address": "Theresa",
+"address": "27539 County Route 193, Theresa, NY 13691",
 "phone": "(315) 628-4267",
 "source": "",
 "description": "Restaurant / cafe / food",
-"hours": "",
+"hours": "Daily 2:00 PM - 9:00 PM in season (call ahead)",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "",
 "delivery": null,
-"title": "Staie Cool Corporation",
+"title": "Staie Cool (ice cream stand)",
 "what": "Restaurant / cafe / food",
 "who": "",
 "website": "",
@@ -273911,7 +274529,7 @@
 "shelves": [
 "restaurants-and-dining--restaurants-and-dining"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -273929,7 +274547,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"name_was": "Staie Cool Corporation",
+"title_was": "Staie Cool Corporation",
+"address_was": "Theresa",
+"overview": "Staie Cool is a family-owned seasonal ice cream stand on County Route 193 outside Theresa, serving soft serve, sundaes and shakes. Phone (315) 628-4267. In season it is listed open daily 2 to 9 PM; its state permit runs with the summer season, so call ahead outside summer. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 051"
 },
 {
 "id": "JE-6501",
@@ -274216,11 +274840,11 @@
 },
 {
 "id": "JE-6508",
-"name": "The LA Cafe LLC",
+"name": "The LA Cafe",
 "category": "Cafés",
 "county": "Jefferson",
 "town": "La Fargeville",
-"address": "La Fargeville",
+"address": "36329 State Route 180, La Fargeville, NY 13656",
 "phone": "(315) 658-9313",
 "source": "",
 "description": "Restaurant / cafe / food",
@@ -274229,7 +274853,7 @@
 "lane": "Restaurants & Dining",
 "sub": "Cafés",
 "delivery": null,
-"title": "The LA Cafe LLC",
+"title": "The LA Cafe (La Fargeville)",
 "what": "Restaurant / cafe / food",
 "who": "",
 "website": "",
@@ -274244,7 +274868,7 @@
 "shelves": [
 "restaurants-and-dining--caf-s"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -274256,7 +274880,13 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2026-03-05 (DOS ID 7850430; listed as “THE LA CAFE LLC”)."
 ]
-}
+},
+"name_was": "The LA Cafe LLC",
+"title_was": "The LA Cafe LLC",
+"address_was": "La Fargeville",
+"overview": "The LA Cafe is a cafe on Route 180 in La Fargeville operating under a current NYS Department of Health food service permit (inspected September 2026). Phone (315) 658-9313. Hours and menu are not published; call ahead. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 058"
 },
 {
 "id": "JE-6509",
@@ -274410,11 +275040,11 @@
 "category": "Cafés",
 "county": "Jefferson",
 "town": "Natural Bridge",
-"address": "Natural Bridge",
-"phone": "(315) 644-5023",
+"address": "44028 NY Route 3, Natural Bridge, NY 13665",
+"phone": "315-644-5023 or 315-644-5040",
 "source": "",
 "description": "Restaurant / cafe / food",
-"hours": "",
+"hours": "Mon-Fri 2:00 PM - 8:00 PM; Sat-Sun 12:00 PM - 8:00 PM (seasonal; call ahead)",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Cafés",
@@ -274434,7 +275064,7 @@
 "shelves": [
 "restaurants-and-dining--caf-s"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -274451,7 +275081,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"address_was": "Natural Bridge",
+"phone_was": "(315) 644-5023",
+"overview": "Treats & Tiques is a seasonal ice cream stand and antiques and gift shop in the former Natural Bridge post office building on Route 3, run by Kevin and Nicole Schunck. It serves hard and soft-serve ice cream, sundaes, parfaits and ice cream cakes, sells antiques, Canadian gifts and souvenirs, and has outdoor seating. Phone (315) 644-5023 or (315) 644-5040. Listed hours are weekdays 2 to 8 PM and weekends noon to 8 PM; it is seasonal, so call first. Checked 2026-12-19.",
+"entry_note": "R1 Batch 059"
 },
 {
 "id": "JE-6513",
@@ -274490,7 +275124,7 @@
 {
 "id": "JE-6515",
 "name": "White Creek Gardens",
-"category": "Restaurants",
+"category": "Farm stands",
 "county": "Jefferson",
 "town": "Champion",
 "address": "Champion",
@@ -274499,8 +275133,8 @@
 "description": "Restaurant / cafe / food",
 "hours": "",
 "schedule": null,
-"lane": "Restaurants & Dining",
-"sub": "Restaurants",
+"lane": "Groceries & Food Stores",
+"sub": "Farm stands",
 "delivery": null,
 "title": "White Creek Gardens",
 "what": "Restaurant / cafe / food",
@@ -274515,11 +275149,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"groceries-and-food-stores--farm-stands"
+],
+"date_checked": "2026-12-21",
+"placed_by": "",
+"town_source": "read from the listing address (Dec 14)",
+"category_was": "Restaurants",
+"lane_was": "Restaurants & Dining",
+"sub_was": "Restaurants",
+"shelves_was": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"moved_from": [
+"restaurants-and-dining--restaurants"
+],
+"overview": "White Creek Gardens is Kevin and Sandy Hadley's produce farm and garden center in Champion, started in 2007. It sells fresh produce, salsa, mums and pumpkins, and supplies produce to local restaurants. It is not a restaurant. Phone (315) 777-5394. Checked 2026-12-19.",
+"entry_note": "R1 Batch 054"
 },
 {
 "id": "JE-6516",
@@ -275730,11 +276375,11 @@
 "category": "Cafés",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "Watertown",
+"address": "1310 Washington St, Watertown, NY 13601",
 "phone": "(315) 405-8573",
 "source": "",
 "description": "Restaurant / cafe / food",
-"hours": "",
+"hours": "Mon-Fri 6:00 AM - 5:30 PM; Sat-Sun 9:00 AM - 2:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Cafés",
@@ -275754,9 +276399,12 @@
 "shelves": [
 "restaurants-and-dining--caf-s"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Watertown",
+"overview": "Balanced Nutrition is a nutrition club at 1310 Washington Street, Watertown, serving protein shakes, energy teas and protein bowls. Phone (315) 405-8573. Listed hours are weekdays 6 AM to 5:30 PM and weekends 9 AM to 2 PM; call ahead to confirm. Checked 2026-12-19.",
+"entry_note": "R1 Batch 059"
 },
 {
 "id": "JE-6542",
@@ -277106,7 +277754,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "VERIFIED CLOSURE #12: Herrings Inn, 35802 NY Route 3 (Village of Herrings); food operation inactive in the state file since 2014 and its place record says permanently closed; Batch 051",
+"entry_note": "R1 Batch 051"
 },
 {
 "id": "JE-6574",
@@ -277196,7 +277846,9 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2010-03-05 (DOS ID 3920608; listed as “HOG WILD BBQ LLC”)."
 ]
-}
+},
+"pulled": "VERIFIED CLOSURE #13: Hog Wild BBQ, 8727 Noble St, Evans Mills; no current food permit and its place record says permanently closed; Batch 051",
+"entry_note": "R1 Batch 051"
 },
 {
 "id": "JE-6577",
@@ -277340,7 +277992,7 @@
 "shelves": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
@@ -277359,7 +278011,9 @@
 }
 ]
 },
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"overview": "John Hoover Inn in Evans Mills serves casual pub fare, wings and cold drinks, with a bar and dine-in service. Phone (315) 629-6927. Listed hours run late on Friday and Saturday; call ahead to confirm. Checked 2026-12-19.",
+"entry_note": "R1 Batch 053"
 },
 {
 "id": "JE-6581",
@@ -300707,7 +301361,7 @@
 "phone": "(315) 686-4700",
 "source": "http://lyriccoffeehouse.com/",
 "description": "Cafes & Bakerie in Clayton",
-"hours": "",
+"hours": "Mon-Sat 7:30 AM - 4:00 PM; Sun 8:00 AM - 4:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Cafés",
@@ -300715,7 +301369,7 @@
 "title": "Lyric Cafe & Tearoom",
 "what": "Cafes & Bakerie in Clayton",
 "who": "",
-"website": "",
+"website": "https://lyriccafeandtearoom.com",
 "email": "lyriccoffeehouseevents@gmail.com",
 "apply": "",
 "cost": "",
@@ -300727,7 +301381,7 @@
 "shelves": [
 "restaurants-and-dining--caf-s"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS Liquor Authority active licenses",
@@ -300754,7 +301408,10 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://lyriccoffeehouse.com/",
-"refresh_card": true
+"refresh_card": true,
+"overview": "Lyric Cafe & Tearoom is a coffee house and tearoom inside Clayton's historic Lyric Theatre on James Street, winner of the 2023 Best Coffee Award in Clayton. It serves specialty espresso drinks, fresh baked goods, all-day breakfast sandwiches and small lunch plates, and afternoon tea service Thursday to Sunday 11 AM to 2 PM by reservation. Phone (315) 686-4700. Listed hours are Monday to Saturday 7:30 AM to 4 PM and Sunday 8 AM to 4 PM; call ahead to confirm. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 059"
 },
 {
 "id": "JE-7195",
@@ -302631,7 +303288,7 @@
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "43350 Collins Landing Road, Alexandria Bay, NY 13607",
-"phone": "(315) 482-4187",
+"phone": "315-215-4187",
 "source": "https://www.iloveny.com/listing/north-country-welcome-center/128426/",
 "description": "Service club / community organization in Alexandria Bay",
 "hours": "",
@@ -302654,8 +303311,11 @@
 "shelves": [
 "community-organizations-leaders-and-groups--service-clubs"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-21",
+"placed_by": "",
+"phone_was": "(315) 482-4187",
+"overview": "The Taste NY Market inside the North Country Welcome Center at 43350 Collins Landing Road, Alexandria Bay, is run by Cornell Cooperative Extension of Jefferson County. It serves fresh-made breakfast and lunch (soups, salads, sandwiches, desserts) from North Country growers and producers, and sells regional products such as coffee, baked goods, maple and honey. Phone 315-215-4187. Checked 2026-12-19.",
+"entry_note": "R1 Batch 063"
 },
 {
 "id": "JE-7243",
@@ -308625,7 +309285,9 @@
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "https://odin.aafes.com/conus_ner/ft_drum/",
-"refresh_card": true
+"refresh_card": true,
+"pulled": "Duplicate #45 of JE-8376 (Goodyear Auto Service Center #6055, Bldg 11110 Iraqi Freedom Dr, Fort Drum); Batch 041",
+"entry_note": "R1 Batch 041"
 },
 {
 "id": "JE-7416",
@@ -334266,7 +334928,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": "Duplicate #110 of JE-4073 (Dancing Dog, 45 Church St, Alexandria Bay): the cafe-permit row of the same business; Batch 056",
+"entry_note": "R1 Batch 056"
 },
 {
 "id": "JE-8156",
@@ -337802,20 +338466,20 @@
 },
 {
 "id": "JE-8261",
-"name": "DELINES AUTO WORKS INC",
+"name": "Deline's Auto Works",
 "category": "Auto repair",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "25821 ST RTE 283, WATERTOWN",
-"phone": "",
+"address": "25821 State Route 283, Watertown, NY 13601",
+"phone": "315-782-2991",
 "source": "",
 "description": "RSB; DMV facility #7124976",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM - 5:00 PM (call ahead to confirm)",
 "schedule": null,
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
 "delivery": null,
-"title": "DELINES AUTO WORKS INC",
+"title": "Deline's Auto Works",
 "what": "RSB; DMV facility #7124976",
 "who": "",
 "website": "",
@@ -337830,7 +338494,7 @@
 "shelves": [
 "automotive-and-vehicles--auto-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -337844,7 +338508,13 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "DELINES AUTO WORKS INC",
+"title_was": "DELINES AUTO WORKS INC",
+"address_was": "25821 ST RTE 283, WATERTOWN",
+"overview": "Deline's Auto Works at 25821 State Route 283, Watertown, is a state-licensed auto body repair shop. Phone (315) 782-2991. Listed hours are Monday to Friday 8 AM to 5 PM; call to confirm. Checked 2026-12-18.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 037"
 },
 {
 "id": "JE-8262",
@@ -338386,20 +339056,20 @@
 },
 {
 "id": "JE-8279",
-"name": "ALTMIRE S USED AUTO PARTS",
-"category": "Auto repair",
+"name": "Altmire's Used Auto Parts",
+"category": "Auto parts",
 "county": "Jefferson",
 "town": "Felts Mills",
-"address": "31178 STATE RTE 3, FELTS MILLS",
-"phone": "",
+"address": "31178 State Route 3, Felts Mills, NY 13638",
+"phone": "315-773-5727 or 315-773-8653",
 "source": "",
 "description": "",
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"sub": "Auto parts",
 "delivery": null,
-"title": "ALTMIRE S USED AUTO PARTS",
+"title": "Altmire's Used Auto Parts",
 "what": "EPA FRS Registry ID 110019454311; EPA programs: FIS, NPDES",
 "who": "",
 "website": "",
@@ -338412,14 +339082,27 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-parts"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_was": "FELTS MILLS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019454311; EPA programs: FIS, NPDES"
+"description_was": "EPA FRS Registry ID 110019454311; EPA programs: FIS, NPDES",
+"name_was": "ALTMIRE S USED AUTO PARTS",
+"title_was": "ALTMIRE S USED AUTO PARTS",
+"address_was": "31178 STATE RTE 3, FELTS MILLS",
+"category_was": "Auto repair",
+"sub_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair"
+],
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+],
+"overview": "Altmire's Used Auto Parts is a used-parts yard and vehicle dismantler at 31178 State Route 3, Felts Mills. Its dismantler license is current, but its repair licenses lapsed in 2023 and online listings say it may be closed, so call before going: (315) 773-5727 or (315) 773-8653. Checked 2026-12-18.",
+"entry_note": "R1 Batch 040"
 },
 {
 "id": "JE-8280",
@@ -355475,7 +356158,9 @@
 "Holds a NYS Department of Health food service permit (restaurant); last inspected 2026-02-26."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": "Duplicate #109 of JE-3475 (Panera Bread, 21872 Towne Center Dr, Watertown); Batch 056",
+"entry_note": "R1 Batch 056"
 },
 {
 "id": "JE-8743",
@@ -382451,8 +383136,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "what_was": "Wic service for children and youth, pregnant people",
-"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
-"fill_note": "Dec 21 Otis (Maxine pass row 703): WIC appointment/apply action per corrected draft."
+"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | R2 Vouchers lane",
+"fill_note": "Dec 21 Otis (Maxine pass row 703): WIC appointment/apply action per corrected draft.",
+"overview": "North Country Family Health Center's WIC program (238 Arsenal Street, Watertown, plus a LeRay site at 26908 Independence Way, Evans Mills, and outlying clinic days) gives monthly food benefits on an eWIC card, nutrition education and breastfeeding support for people who are pregnant, breastfeeding or recently gave birth, and children under 5, within WIC income limits. Call 315-782-9222 to apply. Checked 2026-12-18."
 },
 {
 "id": "JE-9465",
@@ -392128,10 +392814,12 @@
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"overview": "HEAP (Home Energy Assistance Program) helps pay home heating costs (electric, gas, oil, propane, wood, pellets, coal, kerosene, corn) and handles heating emergencies. For 2026-27, Regular HEAP opened November 2, 2026; Emergency HEAP is scheduled to open January 4, 2027; furnace and boiler repair or replacement (HERR, homeowners) and Clean and Tune opened October 1, 2026. You may qualify by income (for example, up to $3,563 a month for one person) or by receiving SNAP, Temporary Assistance or Code A SSI. Apply online at myBenefits.ny.gov, in person, or by mail (form LDSS-3421). State HEAP hotline 1-800-342-3009. In Jefferson County, adults 60+ can ask the Office for the Aging (315-785-3191); applications also go through DSS, 250 Arsenal Street, Watertown, 315-785-3229. Checked 2026-12-18.",
+"entry_note": "R2 State Programs lane (HEAP)"
 },
 {
 "id": "JE-9773",
@@ -404759,7 +405447,7 @@
 "category": "Cafés",
 "county": "Jefferson",
 "town": "Redwood",
-"address": "Redwood",
+"address": "42575 State Route 37, Redwood, NY 13679",
 "phone": "(315) 482-0929",
 "source": "",
 "description": "",
@@ -404783,9 +405471,12 @@
 "shelves": [
 "restaurants-and-dining--caf-s"
 ],
-"date_checked": "",
+"date_checked": "2026-12-21",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Redwood",
+"overview": "The Hunney Bee Bakery & Cafe is a bakery-cafe at 42575 State Route 37 in Redwood, in the Indian River Lakes country, with a bakery case, cafe service and baked goods for local events. Phone (315) 482-0929. Hours are not published; call ahead. Checked 2026-12-19.",
+"entry_note": "R1 Batch 057"
 },
 {
 "id": "JE-10559",
@@ -419055,10 +419746,10 @@
 },
 {
 "id": "JE-11179",
-"name": "DOLLAR GENERAL STORE #31386",
+"name": "Dollar General #31386 (Adams Center)",
 "county": "Jefferson",
 "town": "Adams Center",
-"address": "12485 Us Route 11, Adams Center, NY 13606",
+"address": "12485 US Route 11, Adams Center, NY 13606",
 "phone": "",
 "website": "",
 "what": "Food store.",
@@ -419071,7 +419762,7 @@
 "groceries-and-food-stores--convenience-stores"
 ],
 "checked_url": "https://data.ny.gov/d/9a8c-vfzj",
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-21",
 "placed_by": "found-not-shown pass 2026-12-14",
 "verification": "unverified — listed in food_store registry",
 "added": "2026-12-14",
@@ -419095,7 +419786,14 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"name_was": "DOLLAR GENERAL STORE #31386",
+"title": "Dollar General (Adams Center)",
+"address_was": "12485 Us Route 11, Adams Center, NY 13606",
+"hours": "Daily 8:00 AM - 10:00 PM (call ahead to confirm)",
+"overview": "Dollar General's Adams Center store on US Route 11 sells discount groceries and household staples and accepts SNAP/EBT. It is a different store from the Dollar General in Adams. Listed hours are 8 AM to 10 PM daily; call ahead to confirm. Checked 2026-12-19.",
+"date_checked_was": "2026-12-14",
+"entry_note": "R1 Batch 064"
 },
 {
 "id": "JE-11180",
@@ -419134,7 +419832,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": "Duplicate #143 of JE-0364 (The Sweet Bar Candy Shoppe, Clayton): the registry DBA row of the same door; Batch 064",
+"entry_note": "R1 Batch 064"
 },
 {
 "id": "JE-11181",
@@ -419230,7 +419930,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": "Duplicate #145 of JE-4196 (Johnson's Corner Mart II, 3 S Broad St, Carthage): the registry DBA row of the same door; Batch 064",
+"entry_note": "R1 Batch 064"
 },
 {
 "id": "JE-11183",
@@ -427118,5 +427820,29 @@
 "added": "2026-12-21",
 "moved_from_record": "P-20934 (Broome master)",
 "entry_note": "Added from R1 Batch 073"
+},
+{
+"id": "JE-11332",
+"name": "The Gaming Nook",
+"title": "The Gaming Nook (Salmon Run Mall)",
+"county": "Jefferson",
+"town": "Watertown",
+"address": "21182 Salmon Run Mall Loop W, Watertown, NY 13601",
+"phone": "703-609-8453",
+"category": "Arcades",
+"lane": "Indoor Fun & Entertainment",
+"sub": "Arcades",
+"shelves": [
+"indoor-fun-and-entertainment--arcades"
+],
+"website": "https://www.facebook.com/TheGamingNook",
+"hours": "Sun 11 AM - 6 PM; Wed-Sat 12 PM - 8 PM; closed Mon-Tue",
+"description": "Internet and gaming cafe in the Salmon Run Mall, Watertown, with gaming PCs, consoles and tournaments.",
+"what": "Internet and gaming cafe in the Salmon Run Mall, Watertown.",
+"overview": "The Gaming Nook is an internet and gaming cafe in the Salmon Run Mall, Watertown. Walk in to play on gaming PCs and consoles by the session, or join its video game tournaments (it runs a recurring Beyblade tournament series with a small entry fee). It is not a restaurant. Phone 703-609-8453. Hours are Sunday 11 AM to 6 PM and Wednesday to Saturday noon to 8 PM; closed Monday and Tuesday. Follow its Facebook page for tournament dates. Checked 2026-12-19.",
+"date_checked": "2026-12-19",
+"added": "2026-12-21",
+"moved_from_record": "P-21050 (Broome master)",
+"entry_note": "Added from R1 Batch 054"
 }
 ]
