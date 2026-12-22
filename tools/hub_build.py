@@ -295,7 +295,7 @@ def search_add(c, M):
     p = f'sites/{c}/phase20-search-index.json'
     pulled = {r['id'] for r in M if r.get('pulled')}
     X = [x for x in json.load(open(p, encoding='utf-8')) if not x.get('_added') and x.get('id') not in pulled]
-    for extra in (f'sites/{c}/data/search-contacts.json', f'sites/{c}/data/card-links.json'):
+    for extra in (f'sites/{c}/data/search-contacts.json', f'sites/{c}/data/card-links.json', f'sites/{c}/data/{c}/card-links.json'):
         if os.path.exists(extra):
             D = json.load(open(extra, encoding='utf-8'))
             if isinstance(D, dict): D2 = {k: v for k, v in D.items() if k not in pulled}
@@ -314,7 +314,7 @@ def search_add(c, M):
             if r.get('shelves'): x['shelf'] = _shelf(r); x['href'] = f"sub/{r['shelves'][0]}.html#r-{r['id']}"
     have = {x['id'] for x in X}; n = 0
     for r0 in M:
-        if not r0.get('added') or r0['id'] in have or r0.get('pulled'): continue
+        if r0['id'] in have or r0.get('pulled'): continue  # Dec 21 Otis: every live listing is searchable, not only ones flagged 'added'
         r = public(r0); sh = (r.get('shelves') or [''])[0]
         X.append({'id': r['id'], 'title': r.get('name') or r['id'], 'shelf': _shelf(r), 'href': f'sub/{sh}.html#r-{r["id"]}', 'img': '',
                   'text': ' '.join(v for v in [r.get('what'), r.get('address'), r.get('town')] if v), 'canSave': True, '_added': 1}); n += 1
