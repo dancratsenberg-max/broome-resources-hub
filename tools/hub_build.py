@@ -435,3 +435,4 @@ if __name__ == '__main__':
         sys.path.insert(0, 'tools/news'); import news; news.build(c, sys.argv[3] if len(sys.argv) > 3 else None)
     else:
         init(c, sys.argv[3] if len(sys.argv) > 3 else None) if cmd == 'init' else build(c)
+    sys.path.insert(0, 'tools'); import ga_tag; ga_tag.stamp(c)   # each county's own Google Analytics tag on any page just written
