@@ -1,9 +1,11 @@
+<script src="/assets/private-search.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1"><script async src="https://www.googletagmanager.com/gtag/js?id=G-WT2FMTV0E5"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-WT2FMTV0E5');
+  gtag('config', 'G-WT2FMTV0E5', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 
 <style id="phase86-crisis-fallback">.crisisstrip{background:#7a1f1f;color:#fff3dc;padding:10px 18px;font-size:15.5px;text-align:center}.crisisstrip a{color:#ffd98a;font-weight:bold}#brh-quick-exit{position:fixed;bottom:14px;right:14px;z-index:9999;background:#7a1f1f;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 18px;font:700 15px system-ui,sans-serif;cursor:pointer}#brh-quick-exit:focus-visible{outline:3px solid #f1ae19;outline-offset:2px}body:has(#brh-quick-exit){padding-bottom:76px}</style><link rel="stylesheet" href="/assets/brh-royal-base.css"><div id="resume-builder-app" style="font-family: sans-serif; max-width: 900px; margin: 0 auto;">

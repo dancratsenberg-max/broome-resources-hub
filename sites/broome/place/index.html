@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Place pages · Broome Resources Hub</title><meta name="description" content="A full page for every place in the Broome Resources Hub.">
 <link rel="stylesheet" href="/assets/brh-royal-base.css">
 <style>.wk{max-width:900px;margin:1rem auto;padding:0 1rem;font:17px/1.6 system-ui,sans-serif;color:#14233a}.wk-page{background:#fff;border-radius:16px;padding:1.2rem 1.4rem}.wk h1{font-family:Georgia,serif}.wk a{color:#0645ad}
@@ -7,8 +8,9 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-WT2FMTV0E5');
+  gtag('config', 'G-WT2FMTV0E5', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head><body>
 <main class="wk"><div class="wk-page"><p><a href="/">← Home</a></p><h1>Place pages</h1>

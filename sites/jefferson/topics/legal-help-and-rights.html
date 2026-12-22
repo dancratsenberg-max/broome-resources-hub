@@ -2,6 +2,7 @@
 <html lang="en" data-root=".." data-county="jefferson" data-cat="legal-help-and-rights" data-livepage="cat/legal-help-and-rights.html" data-demo="0">
 <!-- Jefferson Resources Hub category template. Per category: copy this file, set data-src to that category's data file, set data-demo="0" for the live site. See README.md. -->
 <head>
+<script src="/assets/private-search.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Legal Help &amp; Rights · Jefferson Resources Hub</title>
@@ -206,8 +207,9 @@ html.a-calm *{transition:none!important;animation:none!important;scroll-behavior
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-NJH55Q8RT1');
+  gtag('config', 'G-NJH55Q8RT1', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head>
 <body class="brhg-backdrop" data-page="topic">
@@ -509,7 +511,7 @@ function bind(){
  $('#qx').onclick=()=>{document.body.innerHTML='<p style="font:20px system-ui;padding:40px">Weather for Jefferson County</p>';try{location.replace('https://weather.com')}catch(e){}};
  document.addEventListener('click',e=>{if(!e.target.closest('#accP,#toolsP,#accBtn,#toolsBtn')){['#accBtn','#toolsBtn'].forEach(b=>$(b).setAttribute('aria-expanded','false'));$('#accP').hidden=$('#toolsP').hidden=true}});
  let t;$('#q').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{st.q=e.target.value.trim();st.shown=20;renderAll();sug()},120)};
- $('#sform').onsubmit=e=>{e.preventDefault();$('#sug').classList.remove('on');if($('#scope').value==='hub'){const u='/search.html?q='+encodeURIComponent(st.q);location.href=window.BRH_SHELL&&BRH_SHELL.href?BRH_SHELL.href(u):u;return}st.view='list';renderAll()};
+ $('#sform').onsubmit=e=>{e.preventDefault();$('#sug').classList.remove('on');if($('#scope').value==='hub'){const u='/search.html?q='+encodeURIComponent(st.q);(window.BRH_GO||function(u){location.href=u})(window.BRH_SHELL&&BRH_SHELL.href?BRH_SHELL.href(u):u);return}st.view='list';renderAll()};
  $('#q').onblur=()=>setTimeout(()=>$('#sug').classList.remove('on'),150);$('#q').onfocus=sug;
  $('#sug').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.shelf){st.shelf=b.dataset.shelf;st.q='';$('#q').value='';openShelves.add(b.dataset.shelf)}else{st.openId=b.dataset.id;st.q='';$('#q').value=''}st.view='list';renderAll()};
  [['town','town'],['day','day'],['tod','tod'],['sort','sort']].forEach(([id,k])=>$('#'+id).onchange=e=>{st[k]=e.target.value;st.shown=20;renderAll()});
@@ -526,7 +528,7 @@ function bind(){
   if(b.dataset.k){clear(b.dataset.k);return}
   if(b.dataset.tool){tool(b.dataset.tool,b.dataset.for);return}
   if(b.dataset.report){openDlg('Report this post','<p>Reporting is not open yet, so nothing was sent.</p>');return}
-  if(b.dataset.sit!=null&&SITS[b.dataset.sit].link){location.href=SITS[b.dataset.sit].link;return}
+  if(b.dataset.sit!=null&&SITS[b.dataset.sit].link){(window.BRH_GO||function(u){location.href=u})(SITS[b.dataset.sit].link);return}
   if(b.dataset.sit!=null&&SITS[b.dataset.sit].tool){tool(SITS[b.dataset.sit].tool);return}
   if(b.dataset.sit!=null){const s=SITS[b.dataset.sit];st.shelf=s.shelf;st.q=s.q;$('#q').value=s.q;st.view='list';st.shown=20;if(s.shelf)openShelves.add(s.shelf);renderAll();return}
   if(b.dataset.hd!=null){st.hday=+b.dataset.hd;renderHours();return}

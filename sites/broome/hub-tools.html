@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hub Tools · Broome Resources Hub</title>
+<!doctype html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hub Tools · Broome Resources Hub</title>
 <meta name="description" content="Hub Tools: free local listings and next steps in Broome County, NY, from the Broome Resources Hub."><style>
 body{font:17px/1.6 system-ui,sans-serif;color:#17314b;background:#f4f8fc;margin:0}header,main,footer{max-width:950px;margin:auto;padding:1.5rem}header{background:#153f67;color:white;max-width:none}header>div{max-width:950px;margin:auto}a{color:#12528c}header a{color:#fff}
 .tool{background:#fff;border:1px solid #c5d5e5;border-radius:12px;padding:16px 18px;margin:0 0 18px}.tool h2{margin:.1rem 0 .5rem;font-size:21px}
@@ -39,8 +40,9 @@ img,video,iframe{max-width:100%}
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-WT2FMTV0E5');
+  gtag('config', 'G-WT2FMTV0E5', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head><body id="top"><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button><header><div><p style="margin:0 0 .4rem"><a href="index.html">&larr; Back to the Hub</a></p><h1 style="margin:.2rem 0">Hub Tools</h1><p style="margin:.2rem 0">Small tools that run right here on this page. Nothing you type is sent anywhere or saved.</p></div></header><main><section class="tool"><h2>★ My List</h2><p>Your saved places live in one place — your list.</p><p><a href="index.html?page=mylist"><strong>Open My List →</strong></a></p></section>
 

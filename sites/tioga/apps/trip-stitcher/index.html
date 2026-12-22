@@ -1,8 +1,10 @@
-<!doctype html><html lang="en" data-county="tioga"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trip stitcher · Tioga</title><link rel="stylesheet" href="/assets/hub-glass.css"><link rel="stylesheet" href="style.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-52WVE4LZ5S"></script>
+<!doctype html><html lang="en" data-county="tioga"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trip stitcher · Tioga</title><link rel="stylesheet" href="/assets/hub-glass.css"><link rel="stylesheet" href="style.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-52WVE4LZ5S"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-52WVE4LZ5S');
+  gtag('config', 'G-52WVE4LZ5S', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head><body><main><a href="/my-list/">← My List</a><h1>Trip stitcher</h1><p>Choose two or three saved places. Group stops by town and review the Hub's listed hours for that day. This is not a map, driving route or guarantee of availability.</p><section class="panel"><label for="date">Trip day</label><input type="date" id="date"><label for="filter">Find saved places</label><input type="search" id="filter" placeholder="Name or town"><p id="count" role="status"></p><div id="places" class="filter"></div><button id="build" class="primary" disabled>Put stops in town order</button><p id="status" role="status">Loading My List…</p></section><section class="panel"><h2>Suggested order</h2><div id="stops"></div><p>Call first to confirm hours, appointments, holiday changes and what to bring. Town order is alphabetical, not distance or travel time.</p><div class="tools"><button id="save" disabled>Save stop reminders to My List</button><button id="print" disabled>Print</button></div></section></main><script src="/mylist-store.js"></script><script src="core.js"></script><script src="shared.js"></script><script src="trip.js"></script></body></html>

@@ -36,7 +36,7 @@
     if(e.target.closest('button, .pickb')) return;
     var g=sum.querySelector('a.sit-guide'); if(!g) return;
     if(e.target.closest('a.sit-guide')) return; // the link handles itself
-    e.preventDefault(); location.href=g.href;
+    e.preventDefault(); (window.BRH_GO||function(u){location.href=u})(g.href);
   },true);
   function hash(){ if(location.hash==='#urgent-needs') open(); }
   window.addEventListener('hashchange',hash); hash();

@@ -15,7 +15,9 @@ IDS = {'broome': 'G-WT2FMTV0E5', 'tioga': 'G-52WVE4LZ5S', 'jefferson': 'G-NJH55Q
 SKIP = {'community/account.html', 'community/group.html', 'community/handover.html',
         'alerts/index.html', 'alerts/agency.html',
         'apps/paper-scan/index.html', 'apps/basics-today/index.html'}
-SNIPPET = '''<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>
+# Runs first on every page: typed search words leave the address before any tracker starts (assets/private-search.js).
+SHIM = b'<script src="/assets/private-search.js"></script>\n'
+OLD = '''<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -23,6 +25,17 @@ SNIPPET = '''<script async src="https://www.googletagmanager.com/gtag/js?id=%s">
   gtag('config', '%s');
 </script>
 '''
+# Second lock on the same door: Google is told the page address without anything after the "?" (campaign labels stay).
+SNIPPET = '''<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
+  gtag('js', new Date());
+  gtag('config', '%s', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
+</script>
+'''
+HEAD_OPEN = re.compile(rb'<head(\s[^>]*)?>\r?\n?', re.I)
 HEAD_END = re.compile(rb'</head\s*>', re.I)
 TITLE_END = re.compile(rb'</title\s*>', re.I)   # pages written without <head> tags: the title still sits in the head
 META = re.compile(rb'<meta\b[^>]*>', re.I)      # last resort: a page with neither
@@ -30,15 +43,30 @@ ANY_TAG = re.compile(rb'googletagmanager\.com/gtag/js\?id=(G-[A-Z0-9]+)')
 
 def tag(c): return (SNIPPET % (IDS[c], IDS[c])).encode()
 
+def everypage(c): return sorted((pathlib.Path('sites') / c).rglob('*.html'))
+
+def shim(c):
+    n = 0
+    for p in everypage(c):
+        b = p.read_bytes()
+        if SHIM in b: continue
+        m = HEAD_OPEN.search(b); at = m.end() if m else None
+        if at is None:
+            m = META.search(b); at = m.start() if m else None
+        if at is None: print(f'no place for private-search.js: {p}'); continue
+        p.write_bytes(b[:at] + SHIM + b[at:]); n += 1
+    return n
+
 def pages(c):
     root = pathlib.Path('sites') / c
     for p in sorted(root.rglob('*.html')):
         if p.relative_to(root).as_posix() not in SKIP: yield p
 
 def stamp(c):
-    n = 0
+    n = shim(c); old = (OLD % (IDS[c], IDS[c])).encode()
     for p in pages(c):
         b = p.read_bytes()
+        if old in b: p.write_bytes(b.replace(old, tag(c))); n += 1; continue
         if ANY_TAG.search(b): continue
         m = HEAD_END.search(b); at = m.start() if m else None
         if at is None:
@@ -49,6 +77,9 @@ def stamp(c):
 
 def check(c):
     bad = []
+    for p in everypage(c):
+        b = p.read_bytes(); at = b.find(SHIM); first = min([i for i in (b.find(x) for x in (b'sentry-cdn', b'"clarity"', b'googletagmanager')) if i >= 0] or [len(b)])
+        if b.count(SHIM) != 1 or at > first: bad.append((str(p), 'private-search.js missing, doubled or after a tracker'))
     for p in pages(c):
         b = p.read_bytes(); ids = ANY_TAG.findall(b)
         if ids != [IDS[c].encode()] or b.count(tag(c)) != 1: bad.append((str(p), ids))
@@ -63,4 +94,4 @@ if __name__ == '__main__':
         bad = [x for c in IDS for x in check(c)]
         for x in bad[:40]: print(*x)
         print(f'{len(bad)} problems'); sys.exit(1 if bad else 0)
-    for c in sys.argv[1:] or IDS: print(c, stamp(c), 'pages tagged')
+    for c in sys.argv[1:] or IDS: print(c, stamp(c), 'edits')

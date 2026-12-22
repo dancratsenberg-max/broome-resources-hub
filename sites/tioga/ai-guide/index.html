@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to use the Hub · Tioga Resources Hub</title>
 <meta name="description" content="How to use the Tioga Resources Hub, on your own or with your own AI, and what is new.">
 <link rel="alternate" type="text/markdown" href="/ai-guide/navigation.md">
@@ -22,8 +23,9 @@ button.copy{margin-top:8px;border:0;border-radius:999px;padding:9px 18px;font-we
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-52WVE4LZ5S');
+  gtag('config', 'G-52WVE4LZ5S', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head>
 <body><nav class="hubbar" aria-label="Site"><a class="home" href="/index.html">Tioga Resources Hub</a><a href="/situations/index.html">Find My Situation</a><a href="/search.html">Search</a></nav>

@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<!DOCTYPE html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="manifest" href="../manifest.json"><meta name="theme-color" content="#142f4e">
 <title>Affordable internet &amp; devices · Everyday Essentials · Jefferson Resources Hub</title>
@@ -270,8 +271,9 @@ main.brh5-workspace{max-width:1480px!important;display:grid!important;grid-templ
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-NJH55Q8RT1');
+  gtag('config', 'G-NJH55Q8RT1', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head><body id="brh305-page-top" tabindex="-1" class="brhg-backdrop" data-page="sub" data-universal="1"><a href="#brh64-main" class="brh64-skip">Skip to main content</a><style>.brh64-skip{position:absolute;top:8px;left:8px;z-index:99999;background:#fff;color:#102746;padding:12px;transform:translateY(-200%)}.brh64-skip:focus{transform:none;outline:3px solid #76bfff}</style>
 <!-- BRH SHELL TOP (stamped by build/tools/build_site.py; edit build/src/shell-top.html, never a page) -->

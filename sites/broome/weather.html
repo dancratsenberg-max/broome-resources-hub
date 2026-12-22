@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Weather · Broome Resources Hub</title>
 <meta name="description" content="Weather: free local listings and next steps in Broome County, NY, from the Broome Resources Hub."><link rel="stylesheet" href="staple-skin.css">
 <style>body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#fff3dc;min-height:100vh;background:linear-gradient(155deg,#102c50,#09162c 65%,#1b4168)}.wrap{max-width:900px;margin:0 auto;padding:18px}h1{color:#f1d6a2;font-size:28px;margin:6px 0}.home{color:#fff3dc;text-decoration:none;border:1px solid #9bbce944;background:#10274699;border-radius:8px;padding:8px 12px}.now{background:#10274699;border:1px solid #9bbce944;border-radius:18px;padding:20px;margin:14px 0;text-align:center}.now .big{font-size:56px;font-weight:800;color:#f1d6a2;line-height:1}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px}.day{background:#10274699;border:1px solid #9bbce944;border-radius:14px;padding:12px;text-align:center}.day .hi{color:#f1d6a2;font-weight:750}.alert{background:#7a1f1f;border:1px solid #f1d6a2;border-radius:14px;padding:14px;margin:10px 0}.muted{color:#c5d4e7}iframe{width:100%;height:420px;border:1px solid #9bbce944;border-radius:14px;background:#0a1c38}.hours{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}.hour{background:#10274699;border:1px solid #9bbce944;border-radius:12px;padding:10px;min-width:74px;text-align:center}</style><style id="brh-mobile-repair-20261130">
@@ -34,8 +35,9 @@ img,video,iframe{max-width:100%}
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-WT2FMTV0E5');
+  gtag('config', 'G-WT2FMTV0E5', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head>
 <body><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button><div class="wrap"><p><a class="home" href="index.html">Home</a></p>

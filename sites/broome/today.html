@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>County Info &amp; Today · Broome Resources Hub</title>
+<!doctype html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><title>County Info &amp; Today · Broome Resources Hub</title>
 <meta name="description" content="County Info &amp; Today: free local listings and next steps in Broome County, NY, from the Broome Resources Hub."><meta http-equiv="refresh" content="0; url=town-info.html"><link rel="stylesheet" href="staple-skin.css"><style id="brh-mobile-repair-20261130">
 /* Progressive mobile repair; content and navigation unchanged. */
 html,body{max-width:100%;overflow-x:clip}
@@ -31,8 +32,9 @@ img,video,iframe{max-width:100%}
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-WT2FMTV0E5');
+  gtag('config', 'G-WT2FMTV0E5', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head><body><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button>
 <p><a href="index.html">← Home</a></p><p>County Info &amp; Today has moved to <a href="town-info.html">one page</a>.</p><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>

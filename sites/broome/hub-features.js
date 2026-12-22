@@ -2,7 +2,7 @@
 function $(s,root){return (root||document).querySelector(s)}
 function all(s,root){return Array.from((root||document).querySelectorAll(s))}
 function onReady(fn){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fn);else fn()}
-function search(q){location.href='/?q='+encodeURIComponent(q)}
+function search(q){(window.BRH_GO||function(u){location.href=u})('/?q='+encodeURIComponent(q))}
 onReady(function(){
  all('[data-print]').forEach(function(b){b.addEventListener('click',function(){window.print()})});
  var grid=$('#activity-grid');if(grid){var cards=all('.panel[data-filter]',grid),active='all';function update(){var visible=0;cards.forEach(function(c){var show=active==='all'||c.dataset.filter.split(' ').includes(active);c.hidden=!show;if(show)visible++});$('#activity-count').textContent=visible+' suggestions shown'}all('[data-show]').forEach(function(b){b.addEventListener('click',function(){active=b.dataset.show;all('[data-show]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});update()})});var surprise=$('[data-surprise]');if(surprise)surprise.addEventListener('click',function(){var visible=cards.filter(function(c){return !c.hidden});if(!visible.length)return;var c=visible[Math.floor(Math.random()*visible.length)];c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});c.style.outline='4px solid #e3a444';setTimeout(function(){c.style.outline=''},2500);c.querySelector('a')?.focus({preventScroll:true})});update()}

@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Before You Go · Jefferson Resources Hub</title>
 <meta name="description" content="Before You Go: free local listings and next steps in Jefferson County, NY, from the Jefferson Resources Hub."><link rel="stylesheet" href="../../staple-skin.css">
 <style>body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#fff3dc;min-height:100vh;background:linear-gradient(155deg,#102c50,#09162c 65%,#1b4168)}.wrap{max-width:860px;margin:0 auto;padding:18px}h1{color:#f1d6a2;font-size:26px;margin:6px 0}.home{color:#fff3dc;text-decoration:none;border:1px solid #9bbce944;background:#10274699;border-radius:9999px;padding:9px 20px;font-weight:700}.item{display:flex;gap:12px;align-items:flex-start;background:rgba(16,39,70,.55);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:12px 14px;margin:8px 0}.item input{width:22px;height:22px;margin-top:2px}.muted{color:#c5d4e7}a.next{color:#f1d6a2}body.embed .brh-page-pic,body.embed .home,body.embed #brh-quick-exit,body.embed h1{display:none!important}body.embed .wrap{padding-top:6px}#byg-place{background:rgba(241,214,162,.14);border:1px solid rgba(241,214,162,.5);border-radius:16px;padding:12px 16px;margin:8px 0}#byg-place b{font-size:19px;color:#f1d6a2}#byg-place a{color:#ffd98a;font-weight:700}</style><style id="brh-mobile-repair-20261130">
@@ -34,8 +35,9 @@ img,video,iframe{max-width:100%}
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-NJH55Q8RT1');
+  gtag('config', 'G-NJH55Q8RT1', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head>
 <body><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button><div class="wrap"><p><a class="home" href="../../index.html">Home</a></p>

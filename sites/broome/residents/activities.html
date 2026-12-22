@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Find something to do · Broome Resources Hub</title>
+<!doctype html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Find something to do · Broome Resources Hub</title>
 <meta name="description" content="Find something to do: free local listings and next steps in Broome County, NY, from the Broome Resources Hub."><link rel="stylesheet" href="../community-spaces.css"><link rel="stylesheet" href="../staple-skin.css"><style id="brh-mobile-repair-20261130">
 /* Progressive mobile repair; content and navigation unchanged. */
 html,body{max-width:100%;overflow-x:clip}
@@ -32,8 +33,9 @@ img,video,iframe{max-width:100%}
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
   gtag('js', new Date());
-  gtag('config', 'G-WT2FMTV0E5');
+  gtag('config', 'G-WT2FMTV0E5', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
 </script>
 </head><body class="residents" id="brh305-page-top" tabindex="-1"><button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately" onclick="location.replace('https://www.google.com/')">✕ Quick Exit</button><header><a class="back" href="../residents.html">← Community Hubs</a> · <a href="../index.html">Hub home</a><h1>Find something to do</h1><p>Choose an interest or discover a suggestion. Check dates, fees and availability before visiting.</p></header><main><button id="surprise" type="button">Surprise me</button><p id="suggestion" aria-live="polite"></p><div class="grid" id="choices"><a class="tile" href="../explore.html"><h2>Find something to do</h2><p>Activities, parks, libraries and more.</p></a><a class="tile" href="../events-calendar.html"><h2>Events calendar</h2><p>Browse scheduled activities.</p></a><a class="tile" href="../index.html?q=library"><h2>Libraries and learning</h2><p>Explore local learning opportunities.</p></a><a class="tile" href="../index.html?q=parks"><h2>Parks and outdoors</h2><p>Find outdoor spaces.</p></a><a class="tile" href="../volunteer-opportunities.html"><h2>Volunteer</h2><p>Find ways to give back.</p></a><a class="tile" href="../savings.html"><h2>Free and low-cost resources</h2><p>Check eligibility and costs.</p></a></div><script src="discovery.js" defer></script></main><footer>Broome Resources Hub<nav class="brh305-page-links" aria-label="Page shortcuts"><a href="/index.html">Back to Home</a><a href="#brh305-page-top">Back to top</a><a href="/tools/contact.html">Contact &amp; Corrections</a></nav></footer><link rel="stylesheet" href="/assets/smart-helpers.css"><script defer src="/assets/reader-helper.js"></script><script defer src="/assets/voice-dictate.js"></script><script defer src="/assets/local-qr.js"></script><script defer src="/assets/card-tools.js"></script><link rel="stylesheet" href="/assets/my-list-workspace93.css"><link rel="stylesheet" href="/assets/category-ui-patch.css"><script defer src="/mylist-store.js"></script><script defer src="/assets/my-list-drawer.js"></script><script src="/assets/signin-bar.js" defer></script>
 <script src="/ask-in-search.js" defer></script></body></html>
