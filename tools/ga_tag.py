@@ -80,6 +80,9 @@ def check(c):
     for p in everypage(c):
         b = p.read_bytes(); at = b.find(SHIM); first = min([i for i in (b.find(x) for x in (b'sentry-cdn', b'"clarity"', b'googletagmanager')) if i >= 0] or [len(b)])
         if b.count(SHIM) != 1 or at > first: bad.append((str(p), 'private-search.js missing, doubled or after a tracker'))
+    for p in everypage(c):   # Dan's ruling, Dec 22, 2026: Sentry and Microsoft Clarity stay off all three sites
+        b = p.read_bytes()
+        if b'sentry-cdn.com' in b or b'clarity.ms' in b: bad.append((str(p), 'Sentry or Clarity is back'))
     for p in pages(c):
         b = p.read_bytes(); ids = ANY_TAG.findall(b)
         if ids != [IDS[c].encode()] or b.count(tag(c)) != 1: bad.append((str(p), ids))
