@@ -364,6 +364,9 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     return p;
   }
   function words(){var out=[]; Q.forEach(function(q){picked(q.k).forEach(function(v){var o=opt(q.k,v); if(o&&!o[2].ex||(o&&q.k==='ins')) out.push(o[1]);});}); return out;}
+  // Crisis panel first (Vinny, Dec 22): when urgent words have put the help panel on screen, a search must never scroll it away.
+  function helpFirst(t){var p=[].filter.call(document.querySelectorAll('.brh-urgent-search'),function(e){return !e.hidden&&e.offsetParent})[0];
+    if(p&&t&&(p.compareDocumentPosition(t)&4)){p.style.scrollMarginTop='12px';return p}return t}
   function run(){
     if(!window.FMS) return; var p=plan(); FMS.refine(p);
     var b=$('.fms-go-btn'); if(b) b.classList.remove('fms-dirty');
@@ -374,7 +377,7 @@ function stem(w){return w.replace(/(ing|ed|es|s)$/,'');}
     parts=parts.concat(words());
     var sum=$('.fms-sum'); if(sum) sum.textContent=parts.length?'Showing matches for: '+parts.join(' · '):'Showing everything';
     guides(p);
-    p.A=A; if(window.FMS_PLACES){ window.FMS_PLACES(p); } else setTimeout(function(){var t=$('.fms-guides:not([hidden])')||$('#count'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});},120);
+    p.A=A; if(window.FMS_PLACES){ window.FMS_PLACES(p); } else setTimeout(function(){var t=$('.fms-guides:not([hidden])')||$('#count'); if(t) helpFirst(t).scrollIntoView({behavior:'smooth',block:'start'});},120);
   }
   // guides: "Help for" group first, then what you picked, crossed with the life area if one is chosen
   var IDX=null, AREA={food:['food'],shelter:['shelter','housing'],safety:['safety'],health:['health'],recovery:['recovery'],money:['money'],legal:['legal'],kids:['kids','family'],pregnancy:['pregnancy'],work:['work','jobs'],disability:['disability'],older:['older'],veterans:['veterans'],transportation:['transportation'],repairs:['repairs'],household:['household'],phones:['phones'],community:['community'],grief:['grief'],pets:['pets']};

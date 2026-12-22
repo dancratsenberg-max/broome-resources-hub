@@ -108,6 +108,9 @@ function restore(n){var st=null;try{st=JSON.parse(sessionStorage.getItem('fms-ba
 }
 if(!/\/situations\/guide\//.test(location.pathname)){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){restore(0)});else restore(0);
   window.addEventListener('pageshow',function(e){if(e.persisted){try{sessionStorage.removeItem('fms-back')}catch(_){}}});}
+// Crisis panel first (Vinny, Dec 22): when urgent words have put the help panel on screen, a search must never scroll it away.
+function helpFirst(t){var p=[].filter.call(document.querySelectorAll('.brh-urgent-search'),function(e){return !e.hidden&&e.offsetParent})[0];
+  if(p&&t&&(p.compareDocumentPosition(t)&4)){p.style.scrollMarginTop='12px';return p}return t}
 window.FMS_PLACES=function(p){ var b=box(); if(b){b.hidden=false;b.innerHTML='<p class="fp-small">Finding places that fit…</p>'}
-  return load().then(function(){ if(!IDX){if(b)b.hidden=true;return} shown=30; last=compute(fromPage(p)); render(); var t=$('#fms-places'); if(t&&!t.hidden) t.scrollIntoView({behavior:'smooth',block:'start'}); }); };
+  return load().then(function(){ if(!IDX){if(b)b.hidden=true;return} shown=30; last=compute(fromPage(p)); render(); var t=$('#fms-places'); if(t&&!t.hidden) helpFirst(t).scrollIntoView({behavior:'smooth',block:'start'}); }); };
 })();
