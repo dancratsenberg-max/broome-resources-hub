@@ -153,7 +153,7 @@ for f in sorted(glob.glob(f'staging/orgs/{county}/spec/*.json')):
         continue
     page = render(sp, slug)
     text = H.unescape(re.sub(r'<style.*?</style>|<[^>]+>', ' ', page, flags=re.S))
-    bad = BANNED.search(text) or CREW.search(text) or HEDGE.search(text)
+    bad = BANNED.search(text) or CREW.search(re.sub(r'Sally Ploof([- ]Hunter)?', '', text)) or HEDGE.search(text)  # real library name, not a crew name (Otis, Dec 23)
     if bad:
         refused.append((slug, bad.group(0)))
         if PUBLISH and os.path.exists(f'sites/{county}/org/{slug}.html'): os.remove(f'sites/{county}/org/{slug}.html')
