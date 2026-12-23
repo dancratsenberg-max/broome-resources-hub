@@ -1,68 +1,137 @@
 {
  "name": "GreenPath Financial Wellness",
- "area": "Money, benefits and documents",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-116",
-  "P-26259"
+ "aka": [
+  "GreenPath"
  ],
- "lead": "GreenPath is a national nonprofit (since 1961) that gives **free financial and debt counseling** by phone and online, along with housing counseling. Its counselors are NFCC- and HUD-certified, and it does not lend money.[s1]",
+ "area": "Money, benefits and documents",
+ "checked": "Dec 23, 2026",
+ "lead": "**Bills piling up? Talk to a real person about it, for free.** They look at what you owe and help you make a plan. No appointment needed.[s1] Call **800-550-1961**.",
  "infobox": [
   [
    "Type",
-   "National nonprofit credit counseling"
+   "National nonprofit"
   ],
   [
    "Phone",
    "800-550-1961"
   ],
   [
-   "Start counseling",
-   "866-648-8117"
-  ],
-  [
-   "Client services",
-   "844-477-6520"
-  ],
-  [
    "Cost",
-   "Most services free"
+   "Free for most help"
   ],
   [
-   "Website",
-   "https://www.greenpath.com"
+   "First call",
+   "About an hour"
+  ],
+  [
+   "Also in",
+   "Spanish"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Free financial and debt counseling",
-   "text": "Help with budgets, debt and money questions, plus a free credit report review.[s1]"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 800-550-1961. Say, \"I'm behind on bills and I need help with a plan.\"",
+    "**You don't have to get ready first.**[s1] But if you can, have your bills and a pay stub next to you.",
+    "**Rent, power or food can't wait?** Call 211 the same day for local help. GreenPath gives advice, not money."
+   ]
   },
   {
-   "name": "Debt Management Program",
-   "text": "A plan to repay credit card debt, often at lower interest.[s1]"
+   "id": "what",
+   "h": "What they help with",
+   "items": [
+    "**Credit cards and other debt.**[s1]",
+    "**Reading your credit report** and fixing mistakes.[s1]",
+    "**Student loans.**[s1]",
+    "**Trouble with your mortgage or rent.**[s1]",
+    "**Buying a first home.**[s1]"
+   ]
   },
   {
-   "name": "Housing counseling",
-   "text": "Foreclosure prevention, homebuyer counseling, reverse mortgage counseling and help for renters.[s1]"
+   "id": "plan",
+   "h": "If they offer a debt plan",
+   "items": [
+    "**It's one payment a month,** and they pay your cards. Your interest may drop.",
+    "**Ask what it costs each month.** Counseling is free, but a plan can have a fee.",
+    "**Ask what happens to your cards.** You usually have to stop using them.",
+    "**You can say no.** The advice is still free."
+   ]
   },
   {
-   "name": "Student loan counseling",
-   "text": "Help understanding student loan options.[s1]"
+   "id": "scam",
+   "h": "Watch out for others",
+   "items": [
+    "**Never pay a company that promises to erase your debt.** That's often a scam.",
+    "**Don't stop paying because a caller told you to.**"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're behind on bills](https://broome.resourcehubs.org/situations/guide/credit-budget.html): where to start.",
+    "[A debt collector is calling](https://broome.resourcehubs.org/situations/guide/debt-collector.html): your rights.",
+    "[You might lose your home](https://broome.resourcehubs.org/situations/guide/foreclosure.html): what to do now.",
+    "[You have student loans](https://broome.resourcehubs.org/situations/guide/student-loans.html): ways to lower them.",
+    "[You're thinking about a payday loan](https://broome.resourcehubs.org/situations/guide/payday-loan.html): safer choices."
+   ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Free money help",
+   "text": "By phone.[s1]",
+   "ids": [
+    "P-116",
+    "P-26259"
+   ],
+   "phone": "800-550-1961"
+  }
+ ],
+ "locations": [],
  "help": [
-  "Call 800-550-1961, or 866-648-8117 to start free counseling.[s1]"
+  "Call 800-550-1961, or ask them to call you at greenpath.com."
  ],
  "call_ahead": [
-  "Some programs, like reverse mortgage or homebuyer help, may have a fee. Ask first.[s1]"
+  "Hours aren't on their main page. Our listing says Monday to Thursday, 8 AM to 10 PM."
  ],
  "sources": [
   {
-   "t": "GreenPath — home page",
+   "t": "GreenPath",
    "url": "https://www.greenpath.com/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Local help",
+ "partners_intro": "**Want to sit down with someone here?**",
+ "partners": [
+  {
+   "name": "Metro Interfaith",
+   "text": "free housing and mortgage advice.",
+   "org": "metro-interfaith"
+  },
+  {
+   "name": "Legal Aid Society",
+   "text": "if you're being sued for a debt. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  },
+  {
+   "name": "Catholic Charities",
+   "text": "some help with bills.",
+   "org": "catholic-charities-of-broome-county"
+  },
+  {
+   "name": "Visions Federal Credit Union",
+   "text": "a low-cost account. 800-242-2120.",
+   "org": "visions-federal-credit-union"
+  }
+ ],
+ "listing_ids": [
+  "P-116",
+  "P-26259"
  ]
 }

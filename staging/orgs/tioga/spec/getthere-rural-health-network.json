@@ -1,129 +1,184 @@
 {
- "name": "Getthere (Rural Health Network of South Central New York)",
- "aka": "Getthere Mobility Management",
- "area": "Transportation",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "TI-K008",
-  "TI-K009",
-  "TI-4351",
-  "TI-4541"
+ "name": "Getthere",
+ "aka": [
+  "Getthere Mobility Management",
+  "Rural Health Network of South Central New York"
  ],
- "lead": "Getthere is a mobility management program of the Rural Health Network of South Central New York. Its call center helps people **find workable, affordable ways to get places**: to health care, to work, and around the community.[s2] It serves Broome, Chenango, Delaware, Otsego and Tioga counties.[s3]",
+ "area": "Transportation",
+ "checked": "Dec 23, 2026",
+ "lead": "**No ride? Call 855-373-4040.** Someone will help you figure out how to get there, for free. They may also help pay for rides to the doctor, or help you get to work.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit transportation help"
+   "Nonprofit ride help"
   ],
   [
-   "Call center",
-   "1-855-373-4040"
+   "Call",
+   "855-373-4040"
+  ],
+  [
+   "Or",
+   "607-296-2509"
   ],
   [
    "Hours",
-   "Mon–Fri 7 AM–5:30 PM"
+   "Mon to Fri, 7 AM to 5:30 PM, as of 2025"
   ],
   [
-   "Office",
-   "455 Court St, Binghamton, NY 13904"
-  ],
-  [
-   "Rural Health Network",
-   "(607) 692-7669"
+   "Counties",
+   "Tioga, Broome and 3 others"
   ],
   [
    "Cost",
-   "Free trip planning; some help depends on eligibility"
-  ],
-  [
-   "Website",
-   "https://gettherescny.org"
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call. Tell them where you need to be, and when.",
+    "**Have an appointment coming up?** Call as soon as you have the date. Rides take time to set up.",
+    "**On Medicaid?** Call 866-932-7740 first. Medicaid gives free rides to covered visits.[s3]",
+    "**Getthere can't do it?** Ask who can. Finding another way is their job."
+   ]
+  },
+  {
+   "id": "health",
+   "h": "Rides to the doctor",
+   "items": [
+    "**It's called Connection to Care.** If you qualify, they help pay for the ride.[s2]",
+    "**It could be** a gas card, bus fare, a cab or a volunteer driver.[s2]",
+    "**Who qualifies?** They'll ask you some questions. Our listing doesn't show an income limit."
+   ]
+  },
+  {
+   "id": "work",
+   "h": "Rides to work",
+   "items": [
+    "**Transportation to Employment** is short-term help getting to a job.[s1]",
+    "Our listing says it's for people with low incomes.",
+    "Got a job offer but no way there? Say that first."
+   ]
+  },
+  {
+   "id": "learn",
+   "h": "Learn to ride the bus",
+   "items": [
+    "**Travel training is free,** our listing says. Someone can ride with you or teach a small group.",
+    "It's good if you're older, have a disability, or just gave up driving."
+   ]
+  },
+  {
+   "id": "ready",
+   "h": "What to have ready",
+   "items": [
+    "The address, date and time.",
+    "If you use a wheelchair or walker, or someone rides with you.",
+    "Your insurance or Medicaid card, for a doctor visit."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a ride now](https://tioga.resourcehubs.org/situations/guide/need-a-ride-now.html): what's running.",
+    "[You need a ride to the doctor](https://tioga.resourcehubs.org/situations/guide/medical-ride.html): who pays.",
+    "[You can't get to work](https://tioga.resourcehubs.org/situations/guide/ride-to-work.html): ways to get there.",
+    "[Your car broke down](https://tioga.resourcehubs.org/situations/guide/car-broke-down.html): help fixing it.",
+    "[You use a wheelchair](https://tioga.resourcehubs.org/situations/guide/paratransit-accessible.html): rides that fit."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Call center and trip planning",
-   "text": "Free trip planning, transportation education and referrals, from staff who know the area's options.[s1]",
-   "phone": "1-855-373-4040",
-   "ids": []
-  },
-  {
    "name": "Connection to Care",
-   "text": "Transportation planning and financial help for eligible people getting to health care appointments.[s2][s4]",
-   "ids": []
-  },
-  {
-   "name": "Volunteer Transportation Service",
-   "text": "Rides from volunteer drivers. In Delaware County, people 60 and older who aren't on Medicaid book medical rides this way through the call center.[s5]",
-   "ids": []
+   "text": "Help paying for rides to health care.[s2]",
+   "ids": [
+    "TI-K008"
+   ],
+   "phone": "855-373-4040"
   },
   {
    "name": "Transportation to Employment",
-   "text": "Help getting to work, including a voucher program, by referral.[s2]",
-   "ids": []
+   "text": "Short-term help getting to work.[s1]",
+   "ids": [
+    "TI-K009",
+    "TI-4541"
+   ],
+   "phone": "855-373-4040"
   },
   {
    "name": "Travel training",
-   "text": "One-on-one help learning to ride the bus and use other options.[s2]",
-   "ids": []
-  },
-  {
-   "name": "Rural Mobility Project",
-   "text": "Work to improve transportation in rural communities.",
-   "ids": []
+   "text": "Learn to use the bus.[s1]",
+   "ids": [
+    "TI-4351"
+   ],
+   "phone": "855-373-4040"
   }
  ],
  "locations": [],
  "help": [
-  "Call 1-855-373-4040, Monday to Friday 7 AM to 5:30 PM, and say where you need to go.[s3][s6]",
-  "For help getting to work, ask your caseworker or employment counselor about a Transportation to Employment referral.[s7]"
+  "Call 855-373-4040, or 607-296-2509.",
+  "No answer? Leave your name, number and the date you need the ride."
  ],
  "call_ahead": [
-  "The Getthere website wasn't readable when we checked, so these details come from public sources. Call the center to confirm."
+  "The hours are from January 2025. Call to check, mostly around the holidays."
  ],
  "sources": [
   {
-   "t": "Village of Margaretville — Getthere notice",
-   "url": "https://villageofmargaretville.com/1373-2/",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Rural Health Network newsletter, December 2024",
+   "url": "https://rhnscny.org/wp-content/uploads/2025/01/Rural-Matters-December-2024.pdf",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "Binghamton University — Getthere Mobility Management",
-   "url": "https://communityopportunities.binghamton.edu/organizations/177",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Rural Health Network: 2024 report",
+   "url": "https://rhnscny.org/wp-content/uploads/2025/05/RHN_Impact-Report-2024_WEB-1.pdf",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "Village of Margaretville — Getthere counties served",
-   "url": "https://villageofmargaretville.com/?p=1373",
+   "t": "Tioga County Resource Guide 2025",
+   "url": "https://sth.tiogacountyny.gov/media/e1vi4ugf/tioga-county-resource-guide-2025.pdf",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "Tioga Opportunities — Getthere partnership",
-   "url": "https://tiogaopp.org/?p=5027",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "The Schoharie News — volunteer transportation through Getthere (Oct 2025)",
-   "url": "https://www.theschoharienews.com/2025/10/ofa-expands-transportation-program-in.html?m=1",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "98.1 The Hawk — Getthere program",
-   "url": "https://981thehawk.com/nys-getthere-program/",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Getthere Transportation to Employment referral form",
-   "url": "https://form.jotform.com/210953500926150",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Rural Health Network: Volunteer Transportation Service",
+   "url": "https://rhnscny.org/vts",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
  ],
- "related_ids": []
+ "partners_title": "Who else gives rides",
+ "partners_intro": "**Getthere's own volunteer drivers cover Broome, but Tioga isn't on their list.[s4] In Tioga, try these.**",
+ "partners": [
+  {
+   "name": "Tioga Opportunities",
+   "text": "volunteer rides for older adults and people with disabilities. 607-687-4222.[s3]",
+   "org": "tioga-opportunities"
+  },
+  {
+   "name": "Ride Tioga",
+   "text": "a taxi for most of the county. 607-687-7433.[s3]"
+  },
+  {
+   "name": "Valley Taxi",
+   "text": "a taxi near Waverly. 570-888-2365.[s3]"
+  },
+  {
+   "name": "Tioga County Veterans Service Agency",
+   "text": "ask about rides to the VA. 607-687-8228.",
+   "org": "tioga-county-veterans-service-agency"
+  }
+ ],
+ "listing_ids": [
+  "TI-K008",
+  "TI-K009",
+  "TI-4541",
+  "TI-4351"
+ ]
 }

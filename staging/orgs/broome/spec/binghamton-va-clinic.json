@@ -1,26 +1,16 @@
 {
  "name": "Binghamton VA Clinic",
- "aka": "Binghamton Community Based Outpatient Clinic (CBOC)",
+ "aka": [
+  "VA outpatient clinic",
+  "Binghamton CBOC"
+ ],
  "area": "Veterans and military families",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-20353",
-  "P-271",
-  "P-16150",
-  "P-22749",
-  "P-23539",
-  "P-23725",
-  "P-26115",
-  "P-413"
- ],
- "related_ids": [
-  "P-527"
- ],
- "lead": "The Binghamton VA Clinic is the Department of Veterans Affairs' outpatient clinic downtown, part of VA Syracuse Health Care. It offers **primary care and specialty care for enrolled veterans**, including mental health care, physical and occupational therapy, prosthetics, audiology, vision care and lab work.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "**Health care for veterans, in downtown Binghamton:** a regular doctor, counseling, eye exams, hearing tests, lab work and more. Call **607-772-9100**.[s1]",
  "infobox": [
   [
    "Type",
-   "U.S. Department of Veterans Affairs"
+   "VA health clinic"
   ],
   [
    "Address",
@@ -28,73 +18,208 @@
   ],
   [
    "Phone",
-   "(607) 772-9100"
+   "607-772-9100"
   ],
   [
-   "Part of",
-   "VA Syracuse Health Care"
+   "Mental health",
+   "315-425-3463"
   ],
   [
-   "Website",
-   "https://www.va.gov/syracuse-health-care/locations/binghamton-va-clinic/"
+   "VA Health Connect",
+   "800-877-6976"
+  ],
+  [
+   "Hours",
+   "Mon to Fri, 7 AM to 4:30 PM"
+  ],
+  [
+   "Parking",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**You've never used VA care:** apply first. See below.",
+    "**A regular doctor:** call 607-772-9100 for an appointment.[s1]",
+    "**You're struggling with stress, grief, anger or drinking:** call 315-425-3463. VA clinics offer same-day mental health help, and you may get it even if you aren't signed up.[s1]",
+    "**You have no place to live, or might lose it:** walk in and ask for homeless veteran care. You don't need an appointment.[s1]",
+    "**You want to quit smoking:** walk in, or call 315-425-3463.[s1]",
+    "**Hearing or eyes:** make an appointment for a hearing test or an eye exam.[s1]",
+    "**Women's health:** you can get primary care, Pap tests, maternity care, and help after military sexual trauma. You don't need a referral.[s1]",
+    "**It's night or a weekend:** the Vet Center call line is open day and night, 877-927-8387."
+   ]
+  },
+  {
+   "id": "apply",
+   "h": "Sign up for VA health care",
+   "items": [
+    "**Online:** va.gov/health-care/how-to-apply.[s2]",
+    "**By phone:** 877-222-8387, Mon to Fri, 8 AM to 8 PM.[s2]",
+    "**In person:** at a VA clinic or medical center.[s2]",
+    "**Want someone to do it with you?** The county veterans office will, for free. 607-778-2147."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Your DD-214 or other discharge papers.[s2]",
+    "Social Security numbers for you, your husband or wife, and your dependents.[s2]",
+    "Insurance cards, including Medicare.[s2]",
+    "Last year's household income. You can skip this, but it may help you qualify.[s2]"
+   ]
+  },
+  {
+   "id": "ride",
+   "h": "Getting there",
+   "items": [
+    "**DAV vans** drive veterans to medical visits, Mon to Fri, 8 AM to 2 PM. You have to book ahead.[s1] Call the clinic and ask for the van number.",
+    "**To the Syracuse VA:** a shuttle runs on weekdays.[s1] Our listing says you need an appointment in Syracuse, and you should be at the clinic 15 minutes before it leaves.",
+    "**Travel pay:** VA may pay you back for mileage. Ask at your visit.[s1]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need VA health care](https://broome.resourcehubs.org/situations/guide/va-health.html): signing up and getting seen.",
+    "[You're filing a VA claim](https://broome.resourcehubs.org/situations/guide/va-claims.html): how it works, step by step.",
+    "[You're having nightmares or flashbacks](https://broome.resourcehubs.org/situations/guide/ptsd-trauma.html): help that works.",
+    "[You need a place to live](https://broome.resourcehubs.org/situations/guide/veteran-housing.html): help for veterans.",
+    "[Your discharge wasn't honorable](https://broome.resourcehubs.org/situations/guide/discharge-upgrade.html): asking for a change.",
+    "[You need a ride to the doctor](https://broome.resourcehubs.org/situations/guide/medical-ride.html): your choices."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
    "name": "Primary and specialty care",
-   "text": "Primary care, mental health care, physical and occupational therapy, prosthetics, audiology, radiology, vision care and lab services.[s1]",
+   "text": "Doctors, eye exams, foot care, X-rays, lab, pharmacy, and physical and occupational therapy.[s1]",
    "ids": [
     "P-20353",
-    "P-549"
-   ]
+    "P-413",
+    "P-16150",
+    "P-22749",
+    "P-23539",
+    "P-23725",
+    "P-26115",
+    "P-25902"
+   ],
+   "phone": "607-772-9100"
   },
   {
-   "name": "Audiology and speech",
-   "text": "Hearing and speech services. No referral needed.[s1]"
+   "name": "Mental health and addiction care",
+   "text": "Counseling, groups and medicine.[s1]",
+   "ids": [
+    "P-25428"
+   ],
+   "phone": "315-425-3463"
   },
   {
-   "name": "Shuttle to the Syracuse VA Medical Center",
-   "text": "The VA runs a shuttle between Binghamton and Syracuse. Call the Binghamton clinic for the schedule.[s2]",
+   "name": "Women's health",
+   "text": "Care for women who served.[s1]",
+   "ids": [
+    "P-7829"
+   ],
+   "phone": "607-772-9100"
+  },
+  {
+   "name": "Care at home",
+   "text": "Our listing shows a team that visits veterans who can't easily get out.",
+   "ids": [
+    "P-549",
+    "P-25746"
+   ],
+   "phone": "607-772-9100"
+  },
+  {
+   "name": "Shuttle to Syracuse",
+   "text": "For veterans with an appointment there.",
    "ids": [
     "P-271"
-   ]
+   ],
+   "phone": "607-772-9100"
   }
+ ],
+ "related_ids": [
+  "P-527"
  ],
  "locations": [
   {
    "name": "Binghamton VA Clinic",
    "address": "203 Court St, Binghamton, NY 13901",
-   "phone": "(607) 772-9100",
+   "phone": "607-772-9100",
+   "hours": "Mon to Fri, 7 AM to 4:30 PM. Closed on federal holidays",
    "id": "P-20353"
   }
  ],
  "help": [
-  "Call the clinic to schedule. If a service needs a referral, contact your VA primary care provider first.[s1]",
-  "Not enrolled in VA health care? The Binghamton Vet Center offers free counseling without enrollment."
+  "Call 607-772-9100.",
+  "Say \"I'm a veteran and I want to be seen here. Am I signed up?\""
  ],
  "call_ahead": [
-  "The VA's page didn't show clinic hours when we checked. Call before you go."
+  "The clinic is closed Christmas Day and New Year's Day."
  ],
  "sources": [
   {
-   "t": "VA Syracuse Health Care \u2014 Binghamton VA Clinic",
+   "t": "VA: Binghamton VA Clinic",
    "url": "https://www.va.gov/syracuse-health-care/locations/binghamton-va-clinic/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "VA Syracuse Health Care \u2014 Syracuse VA Medical Center (shuttle)",
-   "url": "https://va.gov/syracuse-health-care/locations/syracuse-va-medical-center",
+   "t": "VA: How to apply for VA health care",
+   "url": "https://www.va.gov/health-care/how-to-apply/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   }
  ],
+ "partners_title": "Who else helps veterans",
+ "partners_intro": "**VA health care is a federal program. This clinic gives the care, and these offices help you get in the door.**",
  "partners": [
   {
+   "name": "Broome County Veterans Service Agency",
+   "text": "free help signing up and filing claims. 607-778-2147.",
+   "org": "broome-county-veterans-service-agency"
+  },
+  {
    "name": "Binghamton Vet Center",
-   "org": "binghamton-vet-center",
-   "text": "Free counseling for veterans and families, no VA enrollment needed."
+   "text": "free, private counseling. You don't have to be signed up for VA care. 607-722-2393.",
+   "org": "binghamton-vet-center"
+  },
+  {
+   "name": "CHAMPVA and TRICARE",
+   "text": "health insurance for families.",
+   "org": "champva-and-tricare"
+  },
+  {
+   "name": "Tiny Homes for Veterans",
+   "text": "housing for veterans who are homeless.",
+   "org": "tiny-homes-for-veterans"
+  },
+  {
+   "name": "Broome veterans posts",
+   "text": "VFW and American Legion posts near you.",
+   "org": "broome-veterans-posts"
   }
  ],
- "partners_title": "Related VA services"
+ "listing_ids": [
+  "P-20353",
+  "P-413",
+  "P-16150",
+  "P-22749",
+  "P-23539",
+  "P-23725",
+  "P-26115",
+  "P-25902",
+  "P-25428",
+  "P-7829",
+  "P-549",
+  "P-25746",
+  "P-271"
+ ]
 }

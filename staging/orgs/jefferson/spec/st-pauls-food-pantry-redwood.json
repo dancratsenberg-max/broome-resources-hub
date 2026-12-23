@@ -1,69 +1,126 @@
 {
- "name": "St. Paul's Food Pantry (Redwood)",
- "aka": [
-  "Saint Paul's Redwood Food Pantry"
- ],
+ "name": "St. Paul's Food Pantry, Redwood",
  "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-4749",
-  "JE-4648"
- ],
- "lead": "St. Paul's in Redwood runs a **walk-in food pantry** for people in Redwood and nearby. There is no fee; bring proof of where you live.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Free food in Redwood on Wednesday afternoons.** No appointment.[s1] The time has changed before, so call first: **315-405-0048**.",
  "infobox": [
   [
    "Type",
    "Church food pantry"
   ],
   [
-   "Address",
-   "Lake St, Redwood, NY 13679 (43668 or 43688 — see below)"
-  ],
-  [
    "Phone",
    "315-405-0048"
   ],
   [
-   "Website",
-   "http://www.stpaulsredwood.org/"
+   "Address",
+   "43668 Lake St, Redwood"
+  ],
+  [
+   "When",
+   "Wednesdays, 2:30 to 4 PM"
+  ],
+  [
+   "For",
+   "Redwood and nearby"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 315-405-0048 and ask what time to come on Wednesday.",
+    "**Out of food and it's not Wednesday?** Call anyway. They help in emergencies.[s1]",
+    "**No answer?** Dial 211. They'll find food for you today."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**Something that shows where you live.**[s1] A bill or letter is fine. Don't have one? Ask.",
+    "Bags or a box."
+   ]
+  },
+  {
+   "id": "more",
+   "h": "Get food every month",
+   "items": [
+    "**SNAP** puts money on a card for groceries. Free help to apply: 315-437-1899. Say you live in Jefferson County."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food tonight](https://jefferson.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need food and have no ID](https://jefferson.resourcehubs.org/situations/guide/food-no-id.html): where to go.",
+    "[You want help with SNAP](https://jefferson.resourcehubs.org/situations/guide/snap-help.html): free help to apply.",
+    "[You can't get to the store](https://jefferson.resourcehubs.org/situations/guide/need-a-ride-now.html): rides."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
  "programs": [
   {
    "name": "Food pantry",
-   "text": "Walk in. Bring proof of residency. Free.[s1] One food bank directory lists Fridays 8 AM–4:30 PM and other days by appointment.[s2]",
+   "text": "Wednesdays.[s1]",
    "ids": [
-    "JE-4749",
     "JE-4648"
-   ]
+   ],
+   "phone": "315-405-0048"
   }
  ],
  "locations": [
   {
-   "name": "St. Paul's Food Pantry",
-   "address": "43668 Lake St, Redwood, NY 13679 (also listed as 43688 Lake St, the Noah's Ark building)",
+   "name": "St. Paul's",
+   "address": "43668 Lake St, Redwood, NY 13679",
    "phone": "315-405-0048",
-   "id": "JE-4749"
+   "hours": "Wed, 2:30 to 4 PM. Call first"
   }
  ],
  "help": [
-  "Call 315-405-0048 before you go.[s1]"
+  "Call 315-405-0048, then go on Wednesday."
  ],
  "call_ahead": [
-  "Sources give two street numbers (43668 and 43688 Lake St) and our listings have a second phone, 315-482-2931. Call to confirm the address and hours."
+  "Call before you go on December 23 or 30."
  ],
  "sources": [
   {
-   "t": "211 CNY — Saint Paul's Redwood Food Pantry",
+   "t": "211 CNY: St. Paul's Redwood Food Pantry",
    "url": "https://www.211cny.com/?p=9879",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
+  }
+ ],
+ "partners_title": "Other food in Jefferson",
+ "partners_intro": "**Closed, or too far? Try these.**",
+ "partners": [
+  {
+   "name": "Food pantries in Jefferson",
+   "text": "who's open, by town.",
+   "org": "jefferson-food-pantries-and-community-meals"
   },
   {
-   "t": "Plentiful (Food Bank of Central NY) — St Paul's Food Pantry",
-   "url": "https://directory.plentiful.org/new-york/redwood/st-paul-s-food-pantry-fd78825f",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "name": "Food Bank of Central New York",
+   "text": "low-cost food boxes and SNAP help.",
+   "org": "food-bank-of-central-new-york-jefferson"
+  },
+  {
+   "name": "Watertown Urban Mission",
+   "text": "a big pantry in Watertown. 315-782-8440.",
+   "org": "watertown-urban-mission"
   }
+ ],
+ "listing_ids": [
+  "JE-4648"
+ ],
+ "aka": [
+  "Saint Paul's Redwood Food Pantry"
  ]
 }

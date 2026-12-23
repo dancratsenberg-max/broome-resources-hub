@@ -1,71 +1,146 @@
 {
  "name": "RiverView Rehabilitation and Nursing",
  "aka": [
-  "River View Rehabilitation and Nursing Care Center",
-  "RiverView Manor"
+  "River View",
+  "Riverview Manor"
  ],
  "area": "Nursing and rehabilitation",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "TI-2081",
-  "TI-2651",
-  "TI-2652"
- ],
- "lead": "**RiverView Rehabilitation and Nursing** is a nursing home at 510 Fifth Avenue in Owego. It offers long-term care, short-term rehab, outpatient care and palliative care.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A nursing home in Owego.** People come for a short stay to get strong again, or to live.[s1] Call **607-687-1100**.",
  "infobox": [
   [
    "Type",
-   "Nursing and rehabilitation center"
-  ],
-  [
-   "Address",
-   "510 Fifth Avenue, Owego, NY 13827"
+   "Nursing home and rehab"
   ],
   [
    "Phone",
-   "(607) 687-1100 or (607) 687-2594"
+   "607-687-1100"
   ],
   [
-   "Fax",
-   "(607) 687-2316"
+   "Address",
+   "510 Fifth Ave, Owego"
+  ],
+  [
+   "Short stays",
+   "Rehab after the hospital"
+  ],
+  [
+   "Long stays",
+   "Yes"
+  ],
+  [
+   "Also",
+   "Drop off used needles, free"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Long-term care and nursing",
-   "text": "Long-term nursing care and palliative care.[s1]",
-   "ids": [
-    "TI-2081",
-    "TI-2651",
-    "TI-2652"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**In the hospital now?** Ask the discharge planner to send your papers here. Ask today. Beds fill up.",
+    "**Looking for someone at home?** Call 607-687-1100 and ask, \"Do you have a bed, and can we visit?\"",
+    "**Worried about money?** Call NY Connects before you sign anything. In Tioga, start with Tioga Opportunities, 607-687-4222."
    ]
   },
   {
-   "name": "Short-term rehab and outpatient care",
-   "text": "Rehab stays and outpatient care.[s1]",
-   "ids": []
+   "id": "check",
+   "h": "Check it out first",
+   "items": [
+    "**Look up its star rating** at [Medicare's site](https://www.medicare.gov/care-compare/). It changes, so look the day you decide.",
+    "**Visit twice,** once at mealtime.",
+    "**Ask people who live there** what they think.",
+    "**Compare more than one.**"
+   ]
+  },
+  {
+   "id": "pay",
+   "h": "Who pays",
+   "items": [
+    "**Medicare** pays for a short stay after the hospital, if you qualify. It doesn't pay to live there.",
+    "**Medicaid** can pay for a long stay. There are rules about money and your home.",
+    "**Family doesn't have to promise to pay.** Don't sign as the person \"responsible\" until you get advice."
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Visiting",
+   "items": [
+    "**Visitors are welcome.** Call if you have questions.[s1]"
+   ]
+  },
+  {
+   "id": "sharps",
+   "h": "Used needles",
+   "items": [
+    "**Nursing homes have to take used needles from home, free,** our listing says. Put them in a hard plastic bottle with a lid. Call for days."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Someone needs nursing home care](https://tioga.resourcehubs.org/situations/guide/nursing-home-care.html): how to pick one.",
+    "[You're worried about paying](https://tioga.resourcehubs.org/situations/guide/nursing-home-money.html): what Medicaid does.",
+    "[You're leaving the hospital](https://tioga.resourcehubs.org/situations/guide/hospital-discharge.html): your rights.",
+    "[You'd rather stay at home](https://tioga.resourcehubs.org/situations/guide/home-care.html): help at home.",
+    "[Someone is being treated badly](https://tioga.resourcehubs.org/situations/guide/adult-abuse.html): who to call."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Nursing home and rehab",
+   "text": "Call about a bed.[s1]",
+   "ids": [
+    "TI-2081"
+   ],
+   "phone": "607-687-1100"
   }
  ],
  "locations": [
   {
-   "name": "RiverView Rehabilitation and Nursing",
-   "address": "510 Fifth Avenue, Owego, NY 13827",
-   "phone": "(607) 687-1100",
-   "id": "TI-2081"
+   "name": "RiverView",
+   "address": "510 Fifth Ave, Owego, NY 13827",
+   "phone": "607-687-1100",
+   "hours": "Open all the time"
   }
  ],
  "help": [
-  "Call (607) 687-1100 to ask about admissions or rehab.[s1]"
+  "Call 607-687-1100."
  ],
  "call_ahead": [
-  "The website lists 607-687-1100 as the main line and also links 607-687-2594, the number in our listings. Call to confirm which is current."
+  "Visiting over the holidays? Call first, in case people are sick."
  ],
  "sources": [
   {
    "t": "RiverView Rehabilitation and Nursing",
    "url": "http://www.riverviewmanorowego.com/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other choices",
+ "partners_intro": "**You don't have to pick the first one with a bed.**",
+ "partners": [
+  {
+   "name": "Elderwood at Waverly",
+   "text": "another nursing home in Tioga.",
+   "org": "elderwood-at-waverly"
+  },
+  {
+   "name": "Tioga Opportunities",
+   "text": "help staying at home, and NY Connects. 607-687-4222.",
+   "org": "tioga-opportunities"
+  },
+  {
+   "name": "Guthrie Home Health",
+   "text": "nurses who come to you.",
+   "org": "guthrie-home-health-waverly"
+  }
+ ],
+ "listing_ids": [
+  "TI-2081"
  ]
 }

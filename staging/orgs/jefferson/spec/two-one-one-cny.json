@@ -1,56 +1,126 @@
 {
  "name": "211 CNY",
- "area": "Help and services",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-9803",
-  "JE-9735"
+ "aka": [
+  "211"
  ],
- "lead": "211 CNY is a **free service that connects people to health and human services** in Central and Northern New York, including Jefferson County. Dial 2-1-1 to reach it.[s1]",
+ "area": "Help and services",
+ "checked": "Dec 23, 2026",
+ "lead": "**Don't know who to call? Dial 211.** A real person listens and tells you who can help near you. Food, rent, heat, rides, a doctor, anything.[s1] It's free. If 211 doesn't work on your phone, call **844-245-1922**.",
  "infobox": [
   [
    "Type",
-   "Information and referral line"
+   "Free help line"
   ],
   [
-   "Call",
-   "Dial 2-1-1, or 1.844.245.1922"
+   "Dial",
+   "211"
   ],
   [
-   "Serves",
-   "Onondaga, Oswego, Jefferson, Lewis and St. Lawrence counties"
+   "Or call",
+   "844-245-1922"
+  ],
+  [
+   "Text",
+   "Your ZIP code to 898-211"
+  ],
+  [
+   "Hours",
+   "Day and night"
   ],
   [
    "Cost",
    "Free"
-  ],
-  [
-   "Website",
-   "https://www.211cny.com"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Help finding services",
-   "text": "Food, housing, utilities, health care and more. The website also has a searchable resource directory.[s1]",
-   "ids": [
-    "JE-9803",
-    "JE-9735"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** dial 211. Say, \"I live in Jefferson County and I need help with ___.\"",
+    "**Need more than one thing?** Say them all. Start with what can't wait.",
+    "**Someone in danger, or a fire? Call for emergency help first.** 211 can't send anyone."
+   ]
+  },
+  {
+   "id": "what",
+   "h": "What they help with",
+   "items": [
+    "**Food, housing and shelter.**[s1]",
+    "**Doctors, mental health and addiction.**[s1]",
+    "**Rides, jobs and child care.**[s1]",
+    "**Lawyers and benefits.**[s1]",
+    "**Help for veterans, people with disabilities, and new or expecting parents.**[s1]"
+   ]
+  },
+  {
+   "id": "tips",
+   "h": "Get more from the call",
+   "items": [
+    "**Ask for two or three places,** not one.",
+    "**Ask,** \"Do they have money left?\" and \"What do I bring?\"",
+    "**Write down the names and numbers.** You can ask them to text you.",
+    "**It didn't work out? Call back.** Say who said no."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You have no money today](https://jefferson.resourcehubs.org/situations/guide/no-money-today.html): what to do first.",
+    "[You need food tonight](https://jefferson.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need a place to sleep](https://jefferson.resourcehubs.org/situations/guide/shelter.html): what to do now.",
+    "[Your heat is out](https://jefferson.resourcehubs.org/situations/guide/heat.html): fuel and repairs.",
+    "[You need money fast](https://jefferson.resourcehubs.org/situations/guide/emergency-cash.html): every place to ask."
    ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Help finding help",
+   "text": "Dial 211.[s1]",
+   "ids": [
+    "JE-9803"
+   ],
+   "phone": "844-245-1922"
+  }
+ ],
+ "locations": [],
  "help": [
-  "Dial 2-1-1, or call 1.844.245.1922.[s1]"
+  "Dial 211, or call 844-245-1922."
  ],
  "call_ahead": [
-  "The 211 CNY page doesn't list hours."
+  "Open on holidays. You may wait a little longer."
  ],
  "sources": [
   {
-   "t": "211 CNY — home page",
+   "t": "211 CNY",
    "url": "https://www.211cny.com/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "If you'd rather go to a person",
+ "partners_intro": "**Walk in or call these in Watertown.**",
+ "partners": [
+  {
+   "name": "Community Action Planning Council",
+   "text": "help with a lot of things. 315-782-4900.",
+   "org": "community-action-planning-council"
+  },
+  {
+   "name": "Watertown Urban Mission",
+   "text": "food, furniture and emergencies. 315-782-8440.",
+   "org": "watertown-urban-mission"
+  },
+  {
+   "name": "Jefferson County DSS",
+   "text": "SNAP, Medicaid, cash and emergency housing. 315-785-3000.",
+   "org": "jefferson-county-dss"
+  }
+ ],
+ "listing_ids": [
+  "JE-9803"
  ]
 }

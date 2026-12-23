@@ -1,70 +1,163 @@
 {
  "name": "Katie's Clothing Closet",
- "aka": "Katie's Closet",
- "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-139",
-  "P-23090",
-  "P-23529",
-  "P-27635"
+ "aka": [
+  "Katie's Closet",
+  "Christ Church food pantry"
  ],
- "lead": "Katie's Clothing Closet at Christ Episcopal Church in Binghamton gives **free used clothing to anyone who needs it**. It runs on donations from the parish and the community.[s1]",
+ "area": "Food and basic needs",
+ "checked": "Dec 23, 2026",
+ "lead": "**Free clothes and free food in downtown Binghamton. You don't need ID, papers or a referral.** Open Mondays, 10 AM to noon, and Thursdays, 3 to 5 PM.[s1]",
  "infobox": [
   [
    "Type",
    "Church outreach"
   ],
   [
+   "Mondays",
+   "10 AM to noon"
+  ],
+  [
+   "Thursdays",
+   "3 to 5 PM"
+  ],
+  [
+   "Closed",
+   "December 24 and December 31"
+  ],
+  [
    "Address",
-   "10 Henry St, Binghamton, NY 13901"
+   "10 Henry St, Binghamton"
   ],
   [
    "Phone",
-   "(607) 722-2308"
+   "607-722-2308"
   ],
   [
    "Cost",
    "Free"
-  ],
-  [
-   "Website",
-   "https://christchurchbinghamton.org/katies-closet"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Free clothing",
-   "text": "Open when the church's CHOW pantry is open, and on the last Saturday of each month.[s1]",
-   "ids": [
-    "P-27635"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** just show up when they're open.",
+    "**It's closed right now?** Try the other places below.",
+    "**Need clothes for a job interview or a funeral?** Tell them. They may know what's in back."
    ]
   },
   {
-   "name": "Donations",
-   "text": "Drop off clothes on Thursdays from 10 AM to 3 PM. Ring the bell at the door by the church parking lot.[s1]"
+   "id": "doors",
+   "h": "Which door?",
+   "items": [
+    "**Clothes:** the Henry Street door.[s1]",
+    "**Food:** the parking lot door off Water Street. Press the gray buzzer.[s1]"
+   ]
+  },
+  {
+   "id": "what",
+   "h": "What you can get",
+   "items": [
+    "**Clothes** for adults and kids. Our listing shows coats, hats and gloves too.",
+    "**Food.**[s1]",
+    "**Shampoo, soap and deodorant,** and cleaning supplies.[s1]"
+   ]
+  },
+  {
+   "id": "how",
+   "h": "How it works",
+   "items": [
+    "**They'll ask** your name, where you live now, and how many people you need things for.[s1]",
+    "**Take what you need for today and tomorrow.** You can come back.[s1]",
+    "**No address?** Say so. Tell them where you're staying."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Bags.",
+    "Sizes for everyone you're getting clothes for."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need clothes](https://broome.resourcehubs.org/situations/guide/clothing.html): more free places.",
+    "[You need food and have no ID](https://broome.resourcehubs.org/situations/guide/food-no-id.html): where to go.",
+    "[You need interview clothes](https://broome.resourcehubs.org/situations/guide/interview-clothes.html): free outfits.",
+    "[You need a shower or laundry](https://broome.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): where to go.",
+    "[You have no money today](https://broome.resourcehubs.org/situations/guide/no-money-today.html): what to do first."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Free clothes",
+   "text": "Mondays and Thursdays.[s1]",
+   "ids": [
+    "P-27635",
+    "P-139",
+    "P-23090",
+    "P-23529"
+   ],
+   "phone": "607-722-2308"
   }
  ],
  "locations": [
   {
    "name": "Christ Episcopal Church",
    "address": "10 Henry St, Binghamton, NY 13901",
-   "phone": "(607) 722-2308",
-   "id": "P-139"
+   "phone": "607-722-2308",
+   "hours": "Mon, 10 AM to noon; Thu, 3 to 5 PM. Closed Dec 24 and Dec 31"
   }
  ],
  "help": [
-  "Call (607) 722-2308 or check the church's Events page for this month's open days.[s1]"
+  "Go on a Monday morning or Thursday afternoon.",
+  "Questions? Call 607-722-2308."
  ],
  "call_ahead": [
-  "The church's page gives two different descriptions of when the closet is open. Call before you go."
+  "They're closed Thursday, December 24 and Thursday, December 31.[s1]"
  ],
  "sources": [
   {
-   "t": "Christ Episcopal Church — Katie's Closet",
+   "t": "Christ Church Binghamton: Pantry and Katie's Clothing Closet",
    "url": "https://christchurchbinghamton.org/katies-closet",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other places for free clothes and food",
+ "partners_intro": "**Closed today? Try these.**",
+ "partners": [
+  {
+   "name": "PAL Kids' Closet",
+   "text": "clothes for kids.",
+   "org": "pal-kids-closet"
+  },
+  {
+   "name": "Salvation Army",
+   "text": "clothes, food and meals.",
+   "org": "salvation-army-binghamton"
+  },
+  {
+   "name": "Binghamton Rescue Mission",
+   "text": "clothes and meals.",
+   "org": "binghamton-rescue-mission"
+  },
+  {
+   "name": "Food pantries in Broome",
+   "text": "who's open today.",
+   "org": "broome-food-pantries-and-community-meals"
+  }
+ ],
+ "listing_ids": [
+  "P-27635",
+  "P-139",
+  "P-23090",
+  "P-23529"
  ]
 }

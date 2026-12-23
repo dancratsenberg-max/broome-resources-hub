@@ -1,23 +1,14 @@
 {
  "name": "Tioga County Rural Ministry",
- "aka": "TCRM",
- "area": "Food and basic needs",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "TI-0757",
-  "TI-3542",
-  "TI-3425",
-  "TI-1741",
-  "TI-4543",
-  "TI-2056",
-  "TI-3410",
-  "TI-3411",
-  "TI-2785"
+ "aka": [
+  "TCRM"
  ],
+ "area": "Food and basic needs",
+ "checked": "Dec 22, 2026",
  "related_ids": [
   "TI-4163"
  ],
- "lead": "Tioga County Rural Ministry (also known as TCRM) in Owego runs a **food pantry with no income requirements**, gives **emergency financial help** to Tioga County residents, and builds **accessibility ramps** with volunteers.[s1]",
+ "lead": "**Free food for anyone who asks,** enough for your whole family for 5 days. There's no income limit. It also helps Tioga County residents in an emergency with **rent, utilities, car repairs and more**. Call **607-687-3021**.[s1]",
  "infobox": [
   [
    "Type",
@@ -29,101 +20,230 @@
   ],
   [
    "Phone",
-   "(607) 687-3021"
+   "607-687-3021"
   ],
   [
-   "Website",
-   "https://tcrm.org"
+   "Pantry hours",
+   "Mon to Thu, 10 AM to 4 PM. Fri, 10 AM to 1 PM"
+  ],
+  [
+   "Open late",
+   "Last Thursday of the month, until 6 PM"
+  ],
+  [
+   "Office hours",
+   "Mon to Thu, 9 AM to 6 PM. Fri, 9 AM to 1 PM"
+  ],
+  [
+   "Email",
+   "info@tcrm.org"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "What do you need?",
+   "items": [
+    "**Food:** come during pantry hours. You get 5 days of food for everyone in your home, with meat and dairy.[s1]",
+    "**Can't come during those hours?** Call. They'll try to find a time that works.[s1]",
+    "**Rent, utilities, car repairs or another emergency:** call 607-687-3021 for an appointment.[s1]",
+    "**A wheelchair ramp or small repair:** call and ask to be put on the list. Volunteers do these in spring and summer.[s1]",
+    "**Diapers, soap, toilet paper or pet food:** ask when you come for food."
+   ]
+  },
+  {
+   "id": "money",
+   "h": "Emergency money help",
+   "items": [
+    "**Who:** people who live in Tioga County and have an emergency.[s1]",
+    "**How it works:** at your appointment, they go over all of your income and bills.[s1]",
+    "**Call as soon as you know you're short.** Don't wait for the shutoff or court date.",
+    "**Also call Tioga DSS,** 607-687-8300, and ask for emergency help. You can use both."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**For food:** bags or boxes, if you have them. You don't need to prove your income.[s1]",
+    "**For money help:** ID, proof you live in Tioga County, pay stubs or benefit letters, and your bank balance.",
+    "**The bill you need help with:** a lease, eviction papers, shutoff notice or repair estimate."
+   ]
+  },
+  {
+   "id": "season",
+   "h": "During the year",
+   "items": [
+    "**Holiday food:** sign up in early October. Sign-ups for 2026 are over.[s2]",
+    "**Christmas toys:** each December at the Owego VFW on Main Street. Call 607-687-3021 to ask if there's still time.[s1]",
+    "**Cooking and eating on a budget:** a free class, 3rd Wednesday of each month, 10:30 AM.[s2]",
+    "**Spring cleanup:** help with windows, housework and yards, for people 60 and older in Owego and Apalachin.[s2]",
+    "**Back to school:** teens get a budget to pick out clothes and shoes.[s2]",
+    "**Summer camp:** help paying for a week at Mapleridge, ages 7 to 17.[s2]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food and don't have ID](https://tioga.resourcehubs.org/situations/guide/food-no-id.html): call and ask.",
+    "[You need cash right now](https://tioga.resourcehubs.org/situations/guide/emergency-cash.html): make an appointment.",
+    "[You got an eviction notice](https://tioga.resourcehubs.org/situations/guide/eviction.html): call the same day.",
+    "[Your utilities might be shut off](https://tioga.resourcehubs.org/situations/guide/utility-shutoff.html): bring the notice.",
+    "[You need soap, a shower or laundry](https://tioga.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): ask at the pantry.",
+    "[Your home needs repairs](https://tioga.resourcehubs.org/situations/guide/home-repair-owner.html): ramps and small fixes.",
+    "[Your kids need school supplies](https://tioga.resourcehubs.org/situations/guide/school-supplies.html): the back-to-school program."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
  "programs": [
   {
-   "name": "Food pantry",
-   "text": "Five days of food for the whole family per visit, including meat and dairy. Families need not meet any income requirements. Open Mon–Thu 10 AM–4 PM (until 6 PM the last Thursday of the month) and Fri 10 AM–1 PM.[s1]",
+   "name": "Main office and food pantry",
+   "text": "Open to anyone.[s1]",
    "ids": [
+    "TI-0757",
+    "TI-2785",
     "TI-3542"
-   ]
+   ],
+   "phone": "607-687-3021"
   },
   {
-   "name": "Financial assistance",
-   "text": "Emergency help with rent, utilities, car repairs and more for Tioga County residents, after an intake of income and expenses. Call for an appointment.[s1]",
+   "name": "Emergency money help",
+   "text": "By appointment.[s1]",
    "ids": [
     "TI-3425"
-   ]
+   ],
+   "phone": "607-687-3021"
   },
   {
-   "name": "Ramps and minor repairs",
-   "text": "Volunteers build accessibility ramps and do minor repairs in spring and summer.[s1]",
+   "name": "Ramps and small repairs",
+   "text": "Spring and summer.[s1]",
    "ids": [
     "TI-2736"
-   ]
+   ],
+   "phone": "607-687-3021"
   },
   {
-   "name": "Christmas toy distribution",
-   "text": "Each December at the Owego VFW post on Main Street, with the VFW and Toys for Tots.[s1]",
+   "name": "Holiday food, toys, soap and classes",
+   "text": "Different times of the year.[s1] [s2]",
    "ids": [
-    "TI-2737"
-   ]
-  },
-  {
-   "name": "Food giveaways and Soap for Hope",
-   "text": "Seasonal free food giveaways and a personal care program.",
-   "ids": [
+    "TI-2737",
     "TI-1741",
-    "TI-4543",
     "TI-2056",
     "TI-2738",
     "TI-2741",
     "TI-2747",
     "TI-2739"
-   ]
+   ],
+   "phone": "607-687-3021"
   },
   {
-   "name": "Harvest Share Table",
-   "text": "Fresh garden produce shared with Cornell Cooperative Extension.",
-   "ids": [
-    "TI-4163",
-    "TI-4161",
-    "TI-4162"
-   ]
-  },
-  {
-   "name": "Volunteer and sponsor",
-   "text": "",
-   "ids": [
-    "TI-3410",
-    "TI-3411"
-   ]
-  },
-  {
-   "name": "Other programs",
-   "text": "Our listings also show a spring cleanup, a back-to-school program, an Easter project for seniors and summer camp scholarships. Call to ask what's running.",
+   "name": "Seniors, students and camp",
+   "text": "Cleanup, cards, school clothes and camp help.[s2]",
    "ids": [
     "TI-2740",
     "TI-2742",
     "TI-2743",
     "TI-2744"
-   ]
-  }
- ],
- "locations": [
+   ],
+   "phone": "607-687-3021"
+  },
   {
-   "name": "TCRM office and pantry",
-   "address": "146 Central Ave, Suite 2, Owego, NY 13827",
-   "phone": "(607) 687-3021; Fax (607) 687-3033[s1]",
-   "hours": "Office Mon–Thu 9 AM–6 PM, Fri 9 AM–1 PM; pantry Mon–Thu 10 AM–4 PM (last Thursday of the month until 6 PM), Fri 10 AM–1 PM. Closed weekends and most major holidays.[s1]",
-   "id": "TI-0757"
+   "name": "Free garden vegetables",
+   "text": "A share table at the pantry in growing season. There are more in Spencer and Richford, run by Cornell Cooperative Extension.",
+   "ids": [
+    "TI-4163",
+    "TI-4161",
+    "TI-4162"
+   ],
+   "phone": "607-659-5694"
+  },
+  {
+   "name": "Volunteer or give",
+   "text": "Build ramps, sort food or adopt a family.[s2]",
+   "ids": [
+    "TI-3410",
+    "TI-3411"
+   ],
+   "phone": "607-687-3021"
   }
  ],
  "help": [
-  "Come during pantry hours, or call (607) 687-3021 to set up a financial assistance appointment.[s1]"
+  "Call 607-687-3021 or walk in. Tell them everything you need, not only food."
+ ],
+ "call_ahead": [
+  "Closed weekends and most holidays. Call before you go this week."
  ],
  "sources": [
   {
-   "t": "Tioga County Rural Ministry — home page",
+   "t": "Tioga County Rural Ministry",
    "url": "https://tcrm.org/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Tioga County Rural Ministry: Programs",
+   "url": "https://tcrm.org/index.php/our-programs/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "TI-0757",
+  "TI-2785",
+  "TI-3542",
+  "TI-3425",
+  "TI-2736",
+  "TI-2737",
+  "TI-1741",
+  "TI-2056",
+  "TI-2738",
+  "TI-2741",
+  "TI-2747",
+  "TI-2739",
+  "TI-2740",
+  "TI-2742",
+  "TI-2743",
+  "TI-2744",
+  "TI-4163",
+  "TI-4161",
+  "TI-4162",
+  "TI-3410",
+  "TI-3411"
+ ],
+ "partners_title": "Who else helps in Tioga County",
+ "partners_intro": "**Emergency money runs out, so call more than one place.**",
+ "partners": [
+  {
+   "name": "Tioga County DSS",
+   "text": "emergency housing, SNAP and heat. 607-687-8300.",
+   "org": "tioga-county-dss"
+  },
+  {
+   "name": "Tioga Outreach Center",
+   "text": "food, diapers, and help with rent or a shut-off. 607-414-1023.",
+   "org": "tioga-outreach-center"
+  },
+  {
+   "name": "Tioga County Open Door Mission",
+   "text": "food pantry, and a shelter for men. 607-687-1121.",
+   "org": "tioga-county-open-door-mission"
+  },
+  {
+   "name": "Tioga Opportunities",
+   "text": "housing, lower heating bills and help for older adults. 607-687-4222.",
+   "org": "tioga-opportunities"
+  },
+  {
+   "name": "Tioga food pantries and meals",
+   "text": "every pantry in the county.",
+   "org": "tioga-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Food Bank of the Southern Tier",
+   "text": "free help applying for SNAP. 607-689-2767.",
+   "org": "food-bank-of-the-southern-tier"
   }
  ]
 }

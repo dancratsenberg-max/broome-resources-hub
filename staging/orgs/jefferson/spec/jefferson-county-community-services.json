@@ -1,19 +1,16 @@
 {
  "name": "Jefferson County Community Services",
- "area": "Mental health and recovery",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-5324",
-  "JE-4803",
-  "JE-7346",
-  "JE-7517",
-  "JE-7715"
+ "aka": [
+  "Community Services Board",
+  "Mental Hygiene"
  ],
- "lead": "Jefferson County Community Services plans and oversees the county's **mental health, addiction and developmental disability services**, and runs **Early Intervention** for babies and toddlers with delays and the **preschool special education** program.[s1]",
+ "area": "Mental health and recovery",
+ "checked": "Dec 22, 2026",
+ "lead": "Call here if you **worry about how your baby or toddler is growing**, or if your preschooler needs extra help. This county office also oversees mental health, addiction and disability services. Call **315-785-3283**.[s1]",
  "infobox": [
   [
    "Type",
-   "County government"
+   "County office"
   ],
   [
    "Address",
@@ -21,78 +18,270 @@
   ],
   [
    "Phone",
-   "(315) 785-3283"
+   "315-785-3283"
   ],
   [
    "Hours",
-   "Mon–Fri 9 AM–5 PM"
+   "Mon to Fri, 8:30 AM to 4:30 PM. July and August, until 4 PM"
   ],
   [
-   "Website",
-   "https://www.jeffersoncountyny.gov/departments/CommunityServices"
+   "Adult SPOA",
+   "315-777-9617"
+  ],
+  [
+   "Children's SPOA",
+   "315-777-9607"
+  ],
+  [
+   "Open day and night, for a crisis",
+   "Citizen Advocates, 650 State St, 315-755-1251"
   ]
  ],
+ "sections": [
+  {
+   "id": "now",
+   "h": "You need help right now",
+   "items": [
+    "**Walk in, day or night:** Citizen Advocates, 650 State St, Watertown. For mental health or drug and alcohol problems, kids and adults. You don't need an appointment. 315-755-1251.[s5]",
+    "This county office isn't a clinic. It can't see you in a crisis."
+   ]
+  },
+  {
+   "id": "ei",
+   "h": "Babies and toddlers: Early Intervention",
+   "items": [
+    "**Who it's for:** children under 3 who have a disability or are behind in moving, talking, learning, feeling or caring for themselves.[s4]",
+    "**You don't need to be sure.** Call 315-785-3283 and say what worries you.",
+    "**What happens:** a coordinator works with your family, sets up testing, and helps you get services.[s1]",
+    "**What it can include:** speech, physical and occupational therapy, special teaching, and support for you.[s4]"
+   ]
+  },
+  {
+   "id": "cpse",
+   "h": "Ages 3 to 5: preschool special education",
+   "items": [
+    "**Ask your school district** for its Committee on Preschool Special Education.",
+    "**What the county does:** it pays for the services and the ride, and goes to the meetings.[s1]"
+   ]
+  },
+  {
+   "id": "spoa",
+   "h": "SPOA: help for serious mental illness",
+   "items": [
+    "**What it is:** one application that connects you with services, like a care manager.[s2] [s3]",
+    "**Adults, 18 and older:** 315-777-9617.[s2]",
+    "**Children, 17 and younger:** 315-777-9607.[s3]",
+    "**You can ask for yourself or your child.** You don't need a doctor to do it.[s2] [s3]",
+    "The Children's Home of Jefferson County answers these phones."
+   ]
+  },
+  {
+   "id": "wrong",
+   "h": "Something went wrong with a program",
+   "items": [
+    "This office handles complaints about local mental health, addiction and disability agencies. Call 315-785-3283.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Your child's name and birth date.",
+    "What you've noticed, with an example or two.",
+    "Your doctor's name.",
+    "Your insurance card, if you have one."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're worried about your baby or toddler](https://jefferson.resourcehubs.org/situations/guide/early-intervention.html): how to ask for testing.",
+    "[Your child needs help at school](https://jefferson.resourcehubs.org/situations/guide/special-education.html): your rights and the steps.",
+    "[You're in crisis](https://jefferson.resourcehubs.org/situations/guide/crisis.html): who to call right now.",
+    "[You want a counselor](https://jefferson.resourcehubs.org/situations/guide/counseling.html): where to start.",
+    "[You care for someone with mental illness](https://jefferson.resourcehubs.org/situations/guide/mental-illness-caregiver.html): help for you too.",
+    "[You need disability services](https://jefferson.resourcehubs.org/situations/guide/opwdd.html): getting in the door."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Early Intervention (birth to 3)",
-   "text": "The office helps any family that thinks their baby or toddler may have a delay or disability get started with services.[s1]",
+   "name": "Early Intervention",
+   "text": "For children under 3.[s1] [s4]",
    "ids": [
     "JE-4803",
     "JE-9792"
-   ]
+   ],
+   "phone": "315-785-3283"
   },
   {
    "name": "Preschool special education",
-   "text": "Oversees the preschool program for children with disabilities.[s1]"
+   "text": "For ages 3 to 5, through your school district.[s1]",
+   "ids": [],
+   "phone": "315-785-3283"
   },
   {
-   "name": "Single Point of Access (SPOA)",
-   "text": "The county runs Single Point of Access for adults and for children, plus Assisted Outpatient Treatment. Call the office to learn how they work.[s3]",
+   "name": "Adult Single Point of Access (A-SPOA)",
+   "text": "For adults with serious mental illness.[s2]",
    "ids": [
     "JE-9457",
-    "JE-9458",
     "JE-10004",
-    "JE-9925"
-   ]
+    "JE-10005"
+   ],
+   "phone": "315-777-9617"
   },
   {
-   "name": "Mental health and addiction services",
-   "text": "Coordinates local providers, approves their budgets, and links to resources.[s1]",
+   "name": "Children's Single Point of Access (C-SPOA)",
+   "text": "For children 17 and younger.[s3]",
    "ids": [
-    "JE-5324"
-   ]
+    "JE-9458",
+    "JE-9925"
+   ],
+   "phone": "315-777-9607"
+  },
+  {
+   "name": "Suicide prevention training",
+   "text": "The county's coalition gives suicide prevention training to local groups.[s6] Ask when you call.",
+   "ids": [],
+   "phone": "315-785-3283"
+  },
+  {
+   "name": "Main office",
+   "text": "Planning, complaints and questions. Our listings also show outreach and transition management here.",
+   "ids": [
+    "JE-5324",
+    "JE-7715",
+    "JE-10014",
+    "JE-9924"
+   ],
+   "phone": "315-785-3283"
   }
  ],
  "locations": [
   {
    "name": "Community Services",
    "address": "175 Arsenal St, 5th Floor, Watertown, NY 13601",
-   "phone": "(315) 785-3283",
-   "hours": "Mon–Fri 9–5",
+   "phone": "315-785-3283",
+   "hours": "Mon to Fri, 8:30 AM to 4:30 PM. July and August, until 4 PM",
    "id": "JE-5324"
   }
  ],
  "help": [
-  "Call (315) 785-3283 to start Early Intervention or ask about mental health services.[s2]"
+  "Call 315-785-3283. Say \"I'm worried about my child's development\" or \"I need to find mental health services.\"",
+  "For SPOA, call the Children's Home number above."
  ],
  "sources": [
   {
-   "t": "Jefferson County — Community Services",
+   "t": "Jefferson County: Community Services",
    "url": "https://www.jeffersoncountyny.gov/departments/CommunityServices",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Jefferson County — Community Services directory",
-   "url": "https://jeffersoncountyny.gov/directory/CommunityServices",
+   "t": "Children's Home of Jefferson County: Single Point of Access for adults",
+   "url": "https://chjc.org/programs-services/mental-health/single-point-of-access-spoa",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Jefferson County — Mental Hygiene Links",
-   "url": "https://www.jeffersoncountyny.gov/departments/CommunityServices/mental-hygiene-links",
+   "t": "Children's Home of Jefferson County: Single Point of Access for children",
+   "url": "https://chjc.org/programs-services/youth-health-wellness/single-point-of-access-spoa-for-children",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NYS Health Department: Early Intervention",
+   "url": "https://www.health.ny.gov/community/infants_children/early_intervention/",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Citizen Advocates: 24/7 care in Watertown",
+   "url": "https://citizenadvocates.net/24-7-mental-health-and-addiction-watertown",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Jefferson County: Suicide Prevention Coalition",
+   "url": "https://www.jeffersoncountyny.gov/departments/CommunityServices/JeffersonCountySuicidePreventionCoalition",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who gives the services",
+ "partners_intro": "**The county runs the front door. These places do the work.**",
+ "partners": [
+  {
+   "name": "Children's Home of Jefferson County",
+   "text": "SPOA for adults and children, and a 24-hour crisis team. 315-782-2327.",
+   "org": "childrens-home-of-jefferson-county"
+  },
+  {
+   "name": "Citizen Advocates",
+   "text": "walk in, any time. 650 State St, Watertown. 315-755-1251.",
+   "ids": [
+    "JE-1991"
+   ]
+  },
+  {
+   "name": "THRIVE Wellness and Recovery",
+   "text": "counseling and housing help. 315-788-1530.",
+   "org": "thrive-wellness-and-recovery"
+  },
+  {
+   "name": "Mental Health Association",
+   "text": "a drop-in center and people who've been there. 315-788-0970.",
+   "org": "mental-health-association-jefferson"
+  },
+  {
+   "name": "Family Counseling Service",
+   "text": "counseling. 315-782-4483.",
+   "org": "family-counseling-service-of-nny"
+  },
+  {
+   "name": "Samaritan Addiction Services",
+   "text": "drug and alcohol treatment. 315-779-5060.",
+   "org": "samaritan-addiction-services"
+  },
+  {
+   "name": "Carthage Area Hospital",
+   "text": "behavioral health clinic. 315-493-1000.",
+   "org": "carthage-area-hospital"
+  },
+  {
+   "name": "River Hospital",
+   "text": "Community Wellness, in Alexandria Bay. 315-482-2511.",
+   "org": "river-hospital"
+  },
+  {
+   "name": "The Arc Jefferson-St. Lawrence",
+   "text": "disability services. 315-788-2730.",
+   "org": "the-arc-jefferson-st-lawrence"
+  },
+  {
+   "name": "Cerebral Palsy Association of the North Country",
+   "text": "disability services. 315-379-9667.",
+   "org": "cerebral-palsy-association-of-the-north-country"
+  },
+  {
+   "name": "Jefferson County Public Health",
+   "text": "can also start an Early Intervention referral, our listing shows. 315-786-3700.",
+   "org": "jefferson-county-public-health"
+  }
+ ],
+ "listing_ids": [
+  "JE-4803",
+  "JE-9792",
+  "JE-9457",
+  "JE-10004",
+  "JE-10005",
+  "JE-9458",
+  "JE-9925",
+  "JE-5324",
+  "JE-7715",
+  "JE-10014",
+  "JE-9924"
  ]
 }

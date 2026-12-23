@@ -1,127 +1,265 @@
 {
  "name": "Food Bank of the Southern Tier",
  "area": "Food and basic needs",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "TI-K034",
-  "TI-4140",
-  "TI-4117",
-  "TI-4443",
-  "TI-3072",
-  "TI-4159",
-  "TI-4444",
-  "TI-4445",
-  "TI-4446",
-  "TI-4447"
- ],
- "lead": "The Food Bank of the Southern Tier supplies food pantries, meal sites and mobile pantries in six counties, including Tioga. Its **Find Food map** shows what's open near you.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "The food bank that **supplies pantries, free meals and mobile pantries** in Tioga County. To eat today, use its map or call **211 or 1-800-901-2180**. The office itself is in Elmira.[s1] [s2]",
  "infobox": [
   [
    "Type",
    "Regional food bank"
   ],
   [
-   "Office",
-   "388 Upper Oakwood Ave, Elmira, NY 14903"
+   "Find food by phone",
+   "211 or 1-800-901-2180"
   ],
   [
-   "Phone",
+   "Find food online",
+   "https://foodbankst.org/find-food/"
+  ],
+  [
+   "SNAP help, Tioga",
+   "607-689-2767"
+  ],
+  [
+   "Food bank office",
    "607-796-6061"
   ],
   [
-   "Broome SNAP help",
-   "607-778-5879"
-  ],
-  [
-   "Find food",
-   "https://foodbankst.org/find-food/"
+   "Cost",
+   "Free"
   ]
  ],
  "sections": [
   {
-   "id": "pantry",
-   "h": "Good to know before a pantry visit",
+   "id": "now",
+   "h": "Get food",
    "items": [
-    "You don't need a Social Security number.[s1]",
-    "Everyone is welcome, whatever their income, immigration status or benefits.[s1]",
-    "You can go to more than one pantry a month, send someone to pick up for you, and ask about deliveries.[s1]"
+    "**Look at the map:** type in your address or ZIP code at foodbankst.org/find-food. You can pick places open today.[s1]",
+    "**No internet?** Call 211 or 1-800-901-2180. They cover Broome and Tioga, and can sign you up for a mobile pantry.[s2]",
+    "**You need help paying for groceries every month:** call 607-689-2767 for free help with SNAP.[s1]"
    ]
   },
   {
-   "id": "tioga",
-   "h": "In Tioga County",
+   "id": "rights",
+   "h": "Good to know at any pantry",
+   "items": [
+    "**Everyone is welcome.** Your income and immigration status don't matter.[s1]",
+    "**Nobody will ask for your Social Security number.**[s1]",
+    "**They have to help you the first time you come.**[s1]",
+    "**You can use more than one pantry** in a month.[s1]",
+    "**Someone else can pick up for you.** Many pantries deliver too, so ask.[s1]"
+   ]
+  },
+  {
+   "id": "mobile",
+   "h": "Mobile Food Pantry",
+   "items": [
+    "**What it is:** a truck of free groceries that comes to a town on set days.",
+    "**You have to sign up first.** Use the map at foodbankst.org/mfp-map, or call 1-800-901-2180.[s2]",
+    "**Check the town before you sign up.** If you pick the wrong one, you might not get food.[s2]",
+    "**Our listings show two stops:** St. Margaret Mary Church, 1110 Pennsylvania Ave, Apalachin, and the Richford Highway Department, 13 Town Barn Rd. Both run 10 to 11 AM on scheduled days. Sign-up usually opens the day before, and it goes fast."
+   ]
+  },
+  {
+   "id": "kids",
+   "h": "Weekend food for kids: BackPack Program",
    "paras": [
-    "The Food Bank reported to the Tioga County Legislature in May 2026 that it works with 9 food pantries, 2 meal sites, 3 mobile food pantries, 4 senior mobile food pantries and 3 school food centers in Tioga County, plus Kids' Farmers Markets.[s2]"
+    "A bag of easy food goes home every Friday of the school year. Each one has 2 proteins, 2 grains, 2 dairy items and 2 fruits or vegetables. **Call your school and ask for the BackPack coordinator:**[s3]"
+   ],
+   "items": [
+    "**Candor:** 607-659-3935",
+    "**Newark Valley:** 607-642-8606",
+    "**Owego-Apalachin:** 607-687-6255",
+    "**Spencer-Van Etten:** 607-589-7110",
+    "**Tioga Central:** 607-642-3221",
+    "**Waverly:** 607-565-8101"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Bags or a box.",
+    "The number of people in your home.",
+    "Your confirmation, if you signed up for a mobile pantry."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You have no money today](https://tioga.resourcehubs.org/situations/guide/no-money-today.html): food, gas and basics right now.",
+    "[You don't have ID](https://tioga.resourcehubs.org/situations/guide/food-no-id.html): pantries that will still help.",
+    "[It's night or the weekend](https://tioga.resourcehubs.org/situations/guide/hungry-night-weekend.html): what's open.",
+    "[Your SNAP was cut](https://tioga.resourcehubs.org/situations/guide/snap-cut.html): how to fight it, and how to eat meanwhile.",
+    "[You're out of formula](https://tioga.resourcehubs.org/situations/guide/formula-today.html): who has it.",
+    "[School is out](https://tioga.resourcehubs.org/situations/guide/summer-meals.html): free meals for kids."
    ]
   }
  ],
+ "programs_title": "Programs",
  "programs": [
   {
    "name": "Find Food map",
-   "text": "Search by address or ZIP for pantries, meal sites, shelters and mobile distributions. Filter by what's open today, and print a list.[s1]",
-   "ids": []
+   "text": "Pantries, meals, shelters and mobile stops near you. You can print the list.[s1]",
+   "ids": [
+    "TI-K034",
+    "TI-4140"
+   ],
+   "phone": "1-800-901-2180"
   },
   {
    "name": "Mobile Food Pantry",
-   "text": "Free food at mobile distributions. Register or find a stop on the mobile pantry map.[s1]",
-   "ids": []
-  },
-  {
-   "name": "BackPack Program and summer meals",
-   "text": "Food for kids, plus summer meal sites.[s1]",
-   "ids": []
-  },
-  {
-   "name": "SNAP help",
-   "text": "Help applying for SNAP. Broome: 607-778-5879.[s1]",
-   "ids": []
-  },
-  {
-   "name": "Volunteering",
-   "text": "Volunteer at the food bank.",
-   "ids": []
-  },
-  {
-   "name": "School BackPack Program",
-   "text": "Weekend food for students in the Newark Valley, Owego-Apalachin, Tioga and Waverly school districts. Ask your school.",
+   "text": "Sign up for each date.[s2]",
    "ids": [
+    "TI-2550",
+    "TI-4120"
+   ],
+   "phone": "1-800-901-2180"
+  },
+  {
+   "name": "BackPack Program",
+   "text": "Weekend food, through your child's school.[s3]",
+   "ids": [
+    "TI-4117",
+    "TI-4443",
     "TI-4444",
     "TI-4445",
     "TI-4446",
     "TI-4447"
    ]
+  },
+  {
+   "name": "School Food Center, Apalachin",
+   "text": "Our listing shows a food center at West Learning Center, 471 Pennsylvania Ave, open to the public. Call for days.",
+   "ids": [
+    "TI-4441"
+   ],
+   "phone": "607-796-6061"
+  },
+  {
+   "name": "Kids' Farmers Markets",
+   "text": "Free fruit and vegetables for kids in summer. Our listings show 2026 stops at Berkshire Free Library and Spencer-Van Etten Middle School.",
+   "ids": [
+    "TI-4579",
+    "TI-4580"
+   ],
+   "phone": "607-796-6061"
+  },
+  {
+   "name": "Volunteer",
+   "text": "Our listings show weekday shifts with the mobile pantry and the kids' markets.",
+   "ids": [
+    "TI-3072",
+    "TI-4159"
+   ],
+   "phone": "607-796-6061"
+  }
+ ],
+ "locations": [
+  {
+   "name": "Food bank office and warehouse. Not a pantry",
+   "address": "388 Upper Oakwood Ave, Elmira, NY 14903",
+   "phone": "607-796-6061",
+   "hours": "Mon to Thu, 8 AM to 4 PM. Fri, 8 AM to 1 PM"
   }
  ],
  "help": [
-  "Use the Find Food map at foodbankst.org/find-food, or call 2-1-1.[s1]"
+  "Go to foodbankst.org/find-food, or call 1-800-901-2180.",
+  "Say \"I need food today. What's open near me?\""
+ ],
+ "call_ahead": [
+  "Many pantries change their days around Christmas and New Year's. Call the pantry before you go."
  ],
  "sources": [
   {
-   "t": "Food Bank of the Southern Tier — Find Food",
+   "t": "Food Bank of the Southern Tier: Find Food",
    "url": "https://foodbankst.org/find-food/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Tioga County Legislature — worksession minutes, May 21, 2026",
-   "url": "https://tiogacountyny.gov/media/me5doint/worksession-minutes-5-21-26.pdf",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Food Bank of the Southern Tier — Contact us",
-   "url": "https://foodbankst.org/contact-us/",
+   "t": "Food Bank of the Southern Tier: Mobile Food Pantry Map",
+   "url": "https://foodbankst.org/mfp-map/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Food Bank of the Southern Tier: BackPack Program",
+   "url": "https://foodbankst.org/backpack-program/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
  ],
- "related_ids": [],
- "locations": [
+ "partners_title": "Who gives out the food in Tioga County",
+ "partners_intro": "**The food bank supplies the food. These are the places that hand it to you.**",
+ "partners": [
   {
-   "name": "Headquarters and warehouse (Elmira)",
-   "address": "388 Upper Oakwood Ave, Elmira, NY 14903",
-   "phone": "607-796-6061; Fax 607-796-6028[s3]",
-   "hours": "Mon–Thu 8 AM–4 PM; Fri 8 AM–1 PM[s3]"
+   "name": "Food pantries and meals, by day and town",
+   "text": "every pantry and meal in the county.",
+   "org": "tioga-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Tioga County Rural Ministry, Owego",
+   "text": "pantry Mon to Thu, 10 AM to 4 PM, and Fri, 10 AM to 1 PM. 607-687-3021.",
+   "org": "tioga-county-rural-ministry"
+  },
+  {
+   "name": "Tioga County Open Door Mission, Owego",
+   "text": "food pantry. 607-687-1121.",
+   "org": "tioga-county-open-door-mission"
+  },
+  {
+   "name": "Catholic Charities, Nichols",
+   "text": "food pantry. 607-414-1023.",
+   "org": "catholic-charities-tompkins-tioga"
+  },
+  {
+   "name": "Bread of Life, Candor",
+   "text": "food pantry.",
+   "org": "bread-of-life-food-pantry-candor"
+  },
+  {
+   "name": "Berkshire Helping Hands",
+   "text": "food pantry.",
+   "org": "berkshire-helping-hands-food-pantry"
+  },
+  {
+   "name": "Valley Food Pantry",
+   "text": "for the Waverly area.",
+   "org": "valley-food-pantry"
+  },
+  {
+   "name": "Park Terrace, Apalachin",
+   "text": "food pantry.",
+   "org": "park-terrace-food-pantry-apalachin"
+  },
+  {
+   "name": "Tioga County DSS",
+   "text": "where SNAP is decided. 607-687-8300.",
+   "org": "tioga-county-dss"
+  },
+  {
+   "name": "WIC",
+   "text": "food for pregnant women, babies and kids under 5. 607-687-3147.",
+   "org": "tioga-wic"
   }
+ ],
+ "listing_ids": [
+  "TI-K034",
+  "TI-4140",
+  "TI-2550",
+  "TI-4120",
+  "TI-4117",
+  "TI-4443",
+  "TI-4444",
+  "TI-4445",
+  "TI-4446",
+  "TI-4447",
+  "TI-4441",
+  "TI-4579",
+  "TI-4580",
+  "TI-3072",
+  "TI-4159"
  ]
 }

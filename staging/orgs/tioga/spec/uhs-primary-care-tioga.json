@@ -1,95 +1,200 @@
 {
  "name": "UHS Primary Care (Tioga County offices)",
  "area": "Health care",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "TI-2128",
-  "TI-2129",
-  "TI-2130",
-  "TI-0562"
- ],
- "lead": "UHS runs **family primary care offices in Owego, Candor and Newark Valley**. The Owego office is recognized as a **Patient-Centered Medical Home**, where the care team works together on your care.[s1][s3]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A regular doctor's office for adults and kids, in Owego, Candor and Newark Valley.** Open weekdays, 8 AM to 5 PM.[s1] [s2] [s3] Can't afford it? They lower bills based on your income.[s4]",
  "infobox": [
   [
    "Type",
-   "Primary care (UHS health system)"
+   "Doctor's offices"
   ],
   [
    "Owego",
-   "42 West Main St · 607-687-0350"
+   "607-687-0350"
   ],
   [
    "Candor",
-   "54 Main St · 607-659-7272"
+   "607-659-7272"
   ],
   [
    "Newark Valley",
-   "119 Whig St · (607) 642-5211"
+   "607-642-5211"
   ],
   [
-   "Website",
-   "https://www.nyuhs.org"
+   "Help paying",
+   "607-770-0025"
+  ],
+  [
+   "Hours",
+   "Mon to Fri, 8 AM to 5 PM"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call the office closest to you. Ask, \"Are you taking new patients?\"",
+    "**They say no?** Ask which UHS office is. Then try the other places below.",
+    "**Sick today?** Say so when you call. Ask what they have today."
+   ]
+  },
+  {
+   "id": "what",
+   "h": "What they do",
+   "items": [
+    "Checkups, sick visits and care for ongoing problems.",
+    "**Blood work and other lab tests** in Owego and Newark Valley.[s1] [s3] Our listing shows blood draws in Candor, 8 to 10 AM on weekdays.",
+    "**X-rays and other scans** in Owego.[s1] Ask which ones."
+   ]
+  },
+  {
+   "id": "pay",
+   "h": "If money is tight",
+   "items": [
+    "**UHS can lower your bill.** It goes by your family size and income.[s4]",
+    "**Get the form** online or by calling 607-770-0025. It comes in many languages.[s4]",
+    "**Send proof of income,** like pay stubs or a tax return.[s4]",
+    "**They said no?** You can ask them to look again, or set up payments.[s4]",
+    "**Some bills don't count,** like ones from outside specialists.[s4]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Photo ID and your insurance card, if you have them.",
+    "Your medicines, or a list of them.",
+    "The name of your last doctor, so they can get your records."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a doctor](https://tioga.resourcehubs.org/situations/guide/find-doctor.html): who's taking patients.",
+    "[You don't have ID or insurance](https://tioga.resourcehubs.org/situations/guide/care-no-id.html): where to go anyway.",
+    "[You can't pay a medical bill](https://tioga.resourcehubs.org/situations/guide/medical-bill.html): how to lower it.",
+    "[You need a ride to the doctor](https://tioga.resourcehubs.org/situations/guide/medical-ride.html): free and low-cost rides.",
+    "[You're not sure where to go](https://tioga.resourcehubs.org/situations/guide/er-or-urgent-care.html): ER or urgent care."
+   ]
+  }
+ ],
+ "programs_title": "Offices",
  "programs": [
   {
-   "name": "Primary care",
-   "text": "Checkups, illness and injury visits, and vaccines for adults and families.",
+   "name": "Owego",
+   "text": "Doctors, lab and scans.[s1]",
    "ids": [
-    "TI-2128",
+    "TI-2128"
+   ],
+   "phone": "607-687-0350"
+  },
+  {
+   "name": "Candor",
+   "text": "Doctors.[s2]",
+   "ids": [
     "TI-2129",
-    "TI-2130",
     "TI-0562"
-   ]
+   ],
+   "phone": "607-659-7272"
+  },
+  {
+   "name": "Newark Valley",
+   "text": "Doctors and lab.[s3]",
+   "ids": [
+    "TI-2130"
+   ],
+   "phone": "607-642-5211"
   }
  ],
  "locations": [
   {
-   "name": "UHS Primary Care Owego",
-   "address": "42 West Main St, Owego, NY 13827",
+   "name": "Owego",
+   "address": "42 W Main St, Owego, NY 13827",
    "phone": "607-687-0350",
-   "hours": "Mon–Fri 8 AM–5 PM",
-   "id": "TI-2128"
+   "hours": "Mon to Fri, 8 AM to 5 PM"
   },
   {
-   "name": "UHS Primary Care Candor",
+   "name": "Candor",
    "address": "54 Main St, Candor, NY 13743",
    "phone": "607-659-7272",
-   "hours": "Mon–Fri 8 AM–5 PM",
-   "id": "TI-2129"
+   "hours": "Mon to Fri, 8 AM to 5 PM"
   },
   {
-   "name": "UHS Primary Care Newark Valley",
+   "name": "Newark Valley",
    "address": "119 Whig St, Newark Valley, NY 13811",
-   "phone": "(607) 642-5211",
-   "id": "TI-2130"
+   "phone": "607-642-5211",
+   "hours": "Mon to Fri, 8 AM to 5 PM"
   }
  ],
  "help": [
-  "Call the office nearest you to book. UHS MyChart is available for patients online.[s1]"
+  "Call the closest office and ask for a first visit.",
+  "Ask what to bring, and what it'll cost if you don't have insurance."
  ],
  "call_ahead": [
-  "Newark Valley hours are not on the UHS page we could read; call (607) 642-5211.",
-  "UHS's pages do not say whether the Candor or Owego offices are taking new patients, which insurance they accept, or whether they offer telehealth or lab work. Call to ask. Some directory sites show longer weekday hours for Candor than UHS's own page (Mon–Fri, 8 a.m.–5 p.m.)."
+  "Newark Valley is under construction. Follow the parking signs.[s3]",
+  "Offices close on Christmas Day and New Year's Day."
  ],
  "sources": [
   {
    "t": "UHS Primary Care Owego",
    "url": "https://www.nyuhs.org/location-search/uhs-primary-care-owego",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   },
   {
    "t": "UHS Primary Care Candor",
    "url": "https://www.nyuhs.org/location-search/uhs-primary-care-candor",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "UHS — UHS Primary Care Owego profile",
-   "url": "https://nyuhs.org/locations/locations-profile/?id=16",
+   "t": "UHS Primary Care Newark Valley",
+   "url": "https://www.nyuhs.org/location-search/uhs-primary-care-newark-valley",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "UHS: Financial assistance",
+   "url": "https://nyuhs.org/patients-visitors/your-medical-charges-estimated-up-front-/financial-assistance",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other doctors in Tioga County",
+ "partners_intro": "**No openings at UHS? Try these.**",
+ "partners": [
+  {
+   "name": "Guthrie Owego, Fifth Avenue",
+   "text": "doctors in Owego.",
+   "org": "guthrie-owego-fifth-avenue"
+  },
+  {
+   "name": "Guthrie Waverly",
+   "text": "doctors in Waverly.",
+   "org": "guthrie-waverly"
+  },
+  {
+   "name": "Guthrie Apalachin",
+   "text": "doctors in Apalachin.",
+   "org": "guthrie-apalachin"
+  },
+  {
+   "name": "Tioga County Public Health",
+   "text": "shots and other health help.",
+   "org": "tioga-county-public-health"
+  },
+  {
+   "name": "Tioga County DSS",
+   "text": "sign up for Medicaid. 607-687-8300.",
+   "org": "tioga-county-dss"
+  }
+ ],
+ "listing_ids": [
+  "TI-2128",
+  "TI-2129",
+  "TI-0562",
+  "TI-2130"
  ]
 }

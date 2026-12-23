@@ -1,102 +1,176 @@
 {
  "name": "Food Bank of the Southern Tier",
  "area": "Food and basic needs",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-298",
-  "P-23464"
- ],
- "lead": "The Food Bank of the Southern Tier supplies food pantries, meal sites and mobile pantries in Broome and five other counties. Its **Find Food map** shows what's open near you.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Find free food near you today.** Put your address or ZIP code into [their map](https://foodbankst.org/find-food/) and pick \"open today\".[s1] **You don't have to show what you earn, your immigration status or a Social Security number.**[s1]",
  "infobox": [
   [
    "Type",
-   "Regional food bank"
+   "Food bank"
   ],
   [
-   "Office",
-   "388 Upper Oakwood Ave, Elmira, NY 14903"
-  ],
-  [
-   "Phone",
-   "607-796-6061"
-  ],
-  [
-   "Broome SNAP help",
+   "Help getting SNAP",
    "607-778-5879"
   ],
   [
+   "Main phone",
+   "607-796-6061"
+  ],
+  [
    "Find food",
-   "https://foodbankst.org/find-food/"
+   "foodbankst.org/find-food"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
  "sections": [
   {
-   "id": "pantry",
-   "h": "Good to know before a pantry visit",
+   "id": "start",
+   "h": "Where to start",
    "items": [
-    "You don't need a Social Security number.[s1]",
-    "Everyone is welcome, whatever their income, immigration status or benefits.[s1]",
-    "You can go to more than one pantry a month, send someone to pick up for you, and ask about deliveries.[s1]"
+    "**First step:** open [the map](https://foodbankst.org/find-food/), type your ZIP code, and tap a place that's open today.[s1]",
+    "**No internet?** Call 211 and ask who's giving out food today.",
+    "**The first place is closed or out?** Go to the next. **You can use more than one pantry a month.**[s1]",
+    "**Can't get there?** Someone can pick up for you, and many places deliver.[s1]"
+   ]
+  },
+  {
+   "id": "truck",
+   "h": "The food truck (mobile pantry)",
+   "items": [
+    "**It brings fruit, vegetables, milk and other food** to parking lots around Broome, our listing says.",
+    "**See dates and sign up** on the mobile pantry map on their site.[s1]",
+    "**Bring** bags or boxes."
+   ]
+  },
+  {
+   "id": "snap",
+   "h": "Get help with SNAP (food stamps)",
+   "items": [
+    "**Call 607-778-5879.** They'll help you apply, for free.[s1]",
+    "**It's money for groceries every month,** on a card. You can work and still get it.",
+    "**You apply through DSS,** but this person can walk you through the form."
+   ]
+  },
+  {
+   "id": "kids",
+   "h": "For kids",
+   "items": [
+    "**BackPack Program:** food sent home from school for the weekend. Ask your child's school.",
+    "**Free summer meals.** They're on the map when school's out.[s1]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food tonight](https://broome.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need food and have no ID](https://broome.resourcehubs.org/situations/guide/food-no-id.html): where to go.",
+    "[You want SNAP](https://broome.resourcehubs.org/situations/guide/snap-help.html): how to apply.",
+    "[Your SNAP got cut](https://broome.resourcehubs.org/situations/guide/snap-cut.html): how to fight it.",
+    "[You're a senior who needs meals](https://broome.resourcehubs.org/situations/guide/senior-meals.html): at a center or at home."
    ]
   }
  ],
+ "programs_title": "Programs",
  "programs": [
   {
    "name": "Find Food map",
-   "text": "Search by address or ZIP for pantries, meal sites, shelters and mobile distributions. Filter by what's open today, and print a list.[s1]",
+   "text": "Pantries, meals and food trucks.[s1]",
    "ids": [
     "P-298"
-   ]
+   ],
+   "phone": "607-796-6061"
   },
   {
-   "name": "Mobile Food Pantry",
-   "text": "Free food at mobile distributions. Register or find a stop on the mobile pantry map.[s1]",
+   "name": "Food truck",
+   "text": "See dates on their map.[s1]",
    "ids": [
     "P-236"
-   ]
+   ],
+   "phone": "607-796-6061"
   },
   {
-   "name": "BackPack Program and summer meals",
-   "text": "Food for kids, plus summer meal sites.[s1]",
+   "name": "BackPack Program",
+   "text": "This one's at Susquehanna Valley schools.",
    "ids": [
     "P-648"
-   ]
+   ],
+   "phone": "607-775-9149"
   },
   {
-   "name": "SNAP help",
-   "text": "Help applying for SNAP. Broome: 607-778-5879.[s1]"
-  },
-  {
-   "name": "Volunteering",
-   "text": "Volunteer at the food bank.",
+   "name": "Volunteer",
+   "text": "Pack or hand out food.",
    "ids": [
     "P-23464"
-   ]
-  }
- ],
- "help": [
-  "Use the Find Food map at foodbankst.org/find-food, or call 2-1-1.[s1]"
- ],
- "sources": [
-  {
-   "t": "Food Bank of the Southern Tier — Find Food",
-   "url": "https://foodbankst.org/find-food/",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Food Bank of the Southern Tier — Contact us",
-   "url": "https://foodbankst.org/contact-us/",
-   "kind": "org",
-   "checked": "Dec 21, 2026"
+   ],
+   "phone": "607-796-6061"
   }
  ],
  "locations": [
   {
-   "name": "Headquarters and warehouse (Elmira)",
+   "name": "Main office",
    "address": "388 Upper Oakwood Ave, Elmira, NY 14903",
-   "phone": "607-796-6061; Fax 607-796-6028[s2]",
-   "hours": "Mon–Thu 8 AM–4 PM; Fri 8 AM–1 PM[s2]"
+   "phone": "607-796-6061",
+   "hours": "Mon to Thu, 8 AM to 4 PM; Fri, 8 AM to 1 PM[s2]"
   }
+ ],
+ "help": [
+  "Use the map, or call 211.",
+  "For SNAP help, call 607-778-5879."
+ ],
+ "call_ahead": [
+  "The Elmira address is the main office. For food, go to a pantry near you. Many change hours this week and next, so call first."
+ ],
+ "sources": [
+  {
+   "t": "Food Bank of the Southern Tier: Find food",
+   "url": "https://foodbankst.org/find-food/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Food Bank of the Southern Tier: Contact",
+   "url": "https://foodbankst.org/contact-us/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  }
+ ],
+ "partners_title": "Places in Broome with free food",
+ "partners_intro": "**The Food Bank supplies pantries. These are the ones who hand it to you.**",
+ "partners": [
+  {
+   "name": "Food pantries and free meals in Broome",
+   "text": "who's open, by town.",
+   "org": "broome-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Salvation Army",
+   "text": "a pantry and hot meals.",
+   "org": "salvation-army-binghamton"
+  },
+  {
+   "name": "Catholic Charities",
+   "text": "food and other help.",
+   "org": "catholic-charities-of-broome-county"
+  },
+  {
+   "name": "Broome County Council of Churches",
+   "text": "CHOW pantries around the county.",
+   "org": "broome-county-council-of-churches"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "where you apply for SNAP. 607-778-1100.",
+   "org": "broome-county-dss"
+  }
+ ],
+ "listing_ids": [
+  "P-298",
+  "P-236",
+  "P-648",
+  "P-23464"
  ]
 }

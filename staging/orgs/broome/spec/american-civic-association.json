@@ -1,21 +1,15 @@
 {
  "name": "American Civic Association",
- "aka": "ACA",
- "area": "Technology and language access",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-014",
-  "P-20334",
-  "P-4325",
-  "P-6558",
-  "P-23766",
-  "P-711"
+ "aka": [
+  "ACA"
  ],
- "lead": "The American Civic Association has helped immigrants and refugees in Binghamton build new lives since 1939. It is the **only Department of Justice–approved nonprofit in the Southern Tier** offering a full range of immigration services.[s1][s2]",
+ "area": "Technology and language access",
+ "checked": "Dec 22, 2026",
+ "lead": "**Help for immigrants and refugees.** Immigration papers, free English and citizenship classes, jobs and translation. Call **607-723-9419**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit immigrant and refugee services"
+   "Nonprofit"
   ],
   [
    "Address",
@@ -23,107 +17,198 @@
   ],
   [
    "Phone",
-   "(607) 723-9419"
+   "607-723-9419"
   ],
   [
-   "Hours",
-   "Mon–Thu 9 AM–4 PM; Fri until 2 PM"
+   "Immigration help",
+   "Mon to Thu, 9 AM to 4 PM; Fri, 9 AM to 2 PM"
   ],
   [
-   "Cost",
-   "Nominal fees; sliding scale"
+   "English classes",
+   "607-343-7532. Free"
   ],
   [
-   "Website",
-   "https://americancivic.com"
+   "Citizenship classes",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "papers",
+   "h": "Immigration papers",
+   "items": [
+    "**They help with:** citizenship, green cards, bringing family here, asylum, DACA, TPS, travel permits and more.[s2]",
+    "**You were abused by a spouse or parent who's a citizen or has a green card?** You may be able to apply on your own. Ask about VAWA.[s2]",
+    "**Make an appointment:** call, or book on [their site](https://americancivic.com/programs-services/immigration-services/).[s2]",
+    "**Ask what it costs before you start.** The government charges its own fees too.",
+    "**They're approved by the U.S. Department of Justice** to do this work.[s1] Don't pay a \"notario\" for legal advice."
+   ]
+  },
+  {
+   "id": "learn",
+   "h": "Free classes",
+   "items": [
+    "**English:** all levels, in their building. Mon to Fri, 9 AM to noon; Tue and Wed, 5 to 8 PM. Summer hours are different. Call 607-343-7532.[s3]",
+    "**Citizenship:** their site says Thursdays at 10:45 AM. Call 607-723-9419 to save a seat.[s3]",
+    "**Can't come Thursdays?** Ask about the Saturday study group at the library.[s3]"
+   ]
+  },
+  {
+   "id": "refugee",
+   "h": "Refugees, asylees and parolees",
+   "items": [
+    "**Who:** here less than 5 years, living in New York, and 16 or older. There are some exceptions.[s4]",
+    "**What:** help finding a job, work permit forms, food and clothes.[s4]",
+    "**Call 607-723-9419** and ask for refugee support."
+   ]
+  },
+  {
+   "id": "also",
+   "h": "They also do",
+   "items": [
+    "Translation of papers, a notary, and passport photos.[s5]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Your passport, and every immigration paper or letter you have.",
+    "Any deadline or court date.",
+    "If you don't speak English, say your language. You can ask for an interpreter."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need help with immigration](https://broome.resourcehubs.org/situations/guide/immigration-help.html): safe places to ask.",
+    "[You want to learn English](https://broome.resourcehubs.org/situations/guide/english-classes.html): free classes.",
+    "[You trained in another country](https://broome.resourcehubs.org/situations/guide/foreign-degree.html): using your degree here.",
+    "[You need to enroll your child in school](https://broome.resourcehubs.org/situations/guide/school-enroll.html): what you need, and don't.",
+    "[You were treated unfairly](https://broome.resourcehubs.org/situations/guide/discrimination.html): where to report it."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Immigration legal services",
-   "text": "Help with forms and filings with USCIS, including DACA, VAWA petitions and 601 waivers.[s2][s3]"
-  },
-  {
-   "name": "Citizenship classes and law clinics",
-   "text": "Citizenship preparation, plus legal clinics.[s1][s4]"
-  },
-  {
-   "name": "Refugee resettlement and support",
-   "text": "Refugee reception and placement. ACA is the only refugee resettlement agency in the Greater Binghamton area.[s5][s6]",
+   "name": "Refugee help",
+   "text": "Settling in, and finding work.[s4]",
    "ids": [
     "P-20334",
     "P-4325"
-   ]
+   ],
+   "phone": "607-723-9419"
   },
   {
-   "name": "ESL and education",
-   "text": "English classes and other education.[s1]"
+   "name": "English and citizenship",
+   "text": "Free.[s3]",
+   "ids": [
+    "P-711"
+   ],
+   "phone": "607-723-9419"
   },
   {
-   "name": "Health care help and cultural community",
-   "text": "Health care support and cultural events.[s1]",
+   "name": "Culture and events",
+   "text": "Festivals and cultural nights.[s1]",
    "ids": [
     "P-6558"
-   ]
+   ],
+   "phone": "607-723-9419"
+  },
+  {
+   "name": "Volunteer",
+   "text": "Help new families settle in, from our listing.",
+   "ids": [
+    "P-23766"
+   ],
+   "phone": "607-723-9419"
   }
  ],
  "locations": [
   {
    "name": "American Civic Association",
    "address": "131 Front St, Binghamton, NY 13905",
-   "phone": "(607) 723-9419",
-   "hours": "Mon–Thu 9 AM–4 PM; Fri until 2 PM",
+   "phone": "607-723-9419",
+   "hours": "Mon to Thu, 9 AM to 4 PM; Fri, 9 AM to 2 PM",
    "id": "P-014"
   }
  ],
  "help": [
-  "Call (607) 723-9419 or book an appointment on the website. Drop-ins are also accepted.[s1][s7]"
+  "Call 607-723-9419.",
+  "If you have a court date or deadline, say so first."
  ],
  "call_ahead": [
-  "ACA's hours page lists Friday as \"9:00 PM to 2:00 PM,\" which looks like a typo for 9 AM. Call to confirm Friday hours.[s2]"
+  "Call before you come around the holidays."
  ],
  "sources": [
   {
-   "t": "American Civic Association — home page",
+   "t": "American Civic Association",
    "url": "https://americancivic.com/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Immigration Services",
-   "url": "https://ar.americancivic.com/immigration-services",
+   "t": "American Civic Association: Immigration services",
+   "url": "https://americancivic.com/programs-services/immigration-services/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "ImmigrationLawHelp — American Civic Association",
-   "url": "https://www.immigrationlawhelp.org/organization.393222-American_Civic_Association",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "American Civic Association — blog (programs menu)",
-   "url": "https://americancivic.com/category/blog/",
+   "t": "American Civic Association: Education",
+   "url": "https://americancivic.com/programs-services/education",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "MapQuest — American Civic Association",
-   "url": "https://startpage.mapquest.com/us/new-york/american-civic-association-1770508",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "American Civic Association: Refugee support",
+   "url": "https://americancivic.com/programs-services/refugee-support-services-program",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Wikipedia — American Civic Association (Binghamton)",
-   "url": "https://en.wikipedia.org/wiki/American_Civic_Association_(Binghamton)",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Immigration Advocates Network — American Civic Association",
-   "url": "https://www.immigrationadvocates.org/nonprofit/volunteer/organization.393222-American_Civic_Association",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "American Civic Association: More services",
+   "url": "https://americancivic.com/programs-services/additional-services/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps",
+ "partners_intro": "**You can use more than one.**",
+ "partners": [
+  {
+   "name": "Journey's End Refugee Services",
+   "text": "legal help and refugee services.",
+   "org": "journeys-end-refugee-services-southern-tier"
+  },
+  {
+   "name": "Literacy Volunteers of Broome-Tioga",
+   "text": "a free tutor for English and reading.",
+   "org": "literacy-volunteers-of-broome-tioga"
+  },
+  {
+   "name": "Together for Ukraine",
+   "text": "help for people from Ukraine.",
+   "org": "together-for-ukraine-foundation"
+  },
+  {
+   "name": "Legal Services of Central New York",
+   "text": "benefits, housing and an interpreter. 877-777-6152.",
+   "org": "legal-services-of-central-new-york"
+  },
+  {
+   "name": "Catholic Charities of Broome County",
+   "text": "food and basic needs. 607-729-9166.",
+   "org": "catholic-charities-of-broome-county"
+  }
+ ],
+ "listing_ids": [
+  "P-20334",
+  "P-4325",
+  "P-711",
+  "P-6558",
+  "P-23766",
+  "P-014"
  ]
 }

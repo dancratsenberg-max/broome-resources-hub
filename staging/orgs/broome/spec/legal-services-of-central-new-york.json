@@ -1,36 +1,32 @@
 {
  "name": "Legal Services of Central New York",
- "aka": "LSCNY",
- "area": "Legal help",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-144",
-  "P-20354",
-  "P-21352",
-  "P-21380",
-  "P-23523"
+ "aka": [
+  "LSCNY",
+  "Legal Services"
  ],
- "lead": "Legal Services of Central New York (LSCNY) has given **free legal help** for more than 50 years across a 13-county region that includes Broome.[s1][s2] Its Binghamton office is at 105 Court Street, the same building as Legal Aid Society of Mid-New York (one floor below).[s2]",
+ "area": "Legal help",
+ "checked": "Dec 22, 2026",
+ "lead": "**Free lawyers for housing, benefits, debt, health care and job problems.** If your landlord says you have to leave, call now: **877-777-6152**. The Binghamton office is **607-231-5988**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit civil legal services"
+   "Nonprofit law office"
+  ],
+  [
+   "Help line",
+   "877-777-6152"
   ],
   [
    "Binghamton office",
+   "607-231-5988"
+  ],
+  [
+   "Address",
    "105 Court St, 2nd Floor, Binghamton, NY 13901"
   ],
   [
-   "Phone",
-   "(607) 231-5988"
-  ],
-  [
-   "Toll-free help line",
-   "(877) 777-6152"
-  ],
-  [
    "Hours",
-   "Mon–Thu 8:30 AM–5 PM; Fri closed"
+   "Mon to Thu, 8:30 AM to 5 PM. Closed Fridays"
   ],
   [
    "Cost",
@@ -38,73 +34,179 @@
   ],
   [
    "Apply",
-   "https://www.lscny.org/intake-form/"
-  ],
-  [
-   "Website",
-   "https://www.lscny.org"
+   "lscny.org/intake-form"
   ]
  ],
+ "sections": [
+  {
+   "id": "evict",
+   "h": "You might lose your home",
+   "items": [
+    "**Call 877-777-6152 right away.** Follow the steps for a legal emergency.[s2]",
+    "**Don't wait for court papers.** Call as soon as your landlord says you may have to go.[s2]",
+    "**Any kind of rental counts** in Broome County.[s2]",
+    "**Go to court on your date,** even without a lawyer. If you don't go, you'll probably lose."
+   ]
+  },
+  {
+   "id": "help",
+   "h": "What else they do",
+   "items": [
+    "**Benefits cut or denied:** SNAP, cash, HEAP, SSI, SSDI, Medicaid, Medicare and child care.[s3]",
+    "**Debt:** collectors, a debt lawsuit, a bad car deal, student loans, identity theft or credit report mistakes.[s4]",
+    "**Your apartment isn't safe.**[s5]",
+    "**School:** your child isn't getting the help they need.[s5]",
+    "**Work, health care, and living with cancer or HIV.**[s5]",
+    "**Coming home from jail or prison.**[s5]"
+   ]
+  },
+  {
+   "id": "how",
+   "h": "How to get help",
+   "items": [
+    "**Call 877-777-6152,** or [apply online](https://www.lscny.org/intake-form/).[s6]",
+    "**Or go in:** 105 Court St, 2nd floor, Monday to Thursday.[s1]",
+    "**Have a deadline?** Say it first. Benefit appeals and court papers run out fast."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Every letter, notice and court paper.",
+    "Your lease, if it's about housing.",
+    "Proof of income or benefits.",
+    "Photos, texts and receipts."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're being evicted](https://broome.resourcehubs.org/situations/guide/eviction.html): what to do today.",
+    "[Your landlord won't fix things](https://broome.resourcehubs.org/situations/guide/repairs-landlord.html): what works.",
+    "[Your benefits were cut or denied](https://broome.resourcehubs.org/situations/guide/benefits-appeal.html): how to appeal.",
+    "[A debt collector is after you](https://broome.resourcehubs.org/situations/guide/debt-collector.html): your rights.",
+    "[Your boss didn't pay you](https://broome.resourcehubs.org/situations/guide/unpaid-wages.html): getting your money.",
+    "[Your child needs help at school](https://broome.resourcehubs.org/situations/guide/special-education.html): how to ask."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Housing and tenant rights",
-   "text": "Help for renters, including New York's newer protections that require landlords to keep homes safe and livable.[s1]"
-  },
-  {
-   "name": "Consumer rights",
-   "text": "Help with debt, scams and consumer problems.",
+   "name": "Debt and consumer problems",
+   "text": "Collectors, scams and bad deals.[s4]",
    "ids": [
     "P-21352"
-   ]
+   ],
+   "phone": "877-777-6152"
   },
   {
-   "name": "Health care access",
-   "text": "Help getting and keeping health coverage and care.",
+   "name": "Health care",
+   "text": "Getting covered, and fighting bills, from our listing.",
    "ids": [
     "P-21380"
-   ]
+   ],
+   "phone": "877-777-6152"
   },
   {
-   "name": "Employment and workers' rights",
-   "text": "Help with problems at work.",
+   "name": "Work problems",
+   "text": "Unpaid wages, firing and discrimination, from our listing.",
    "ids": [
     "P-23523"
-   ]
+   ],
+   "phone": "877-777-6152"
   }
  ],
  "locations": [
   {
    "name": "Binghamton office",
    "address": "105 Court St, 2nd Floor, Binghamton, NY 13901",
-   "phone": "(607) 231-5988",
-   "hours": "Mon–Thu 8:30 AM–5 PM; Fri closed",
+   "phone": "607-231-5988",
+   "hours": "Mon to Thu, 8:30 AM to 5 PM",
    "id": "P-144"
-  },
-  {
-   "name": "Older Water Street address",
-   "address": "168 Water St, 3rd Floor, Binghamton, NY 13901 (listed in some directories; the website gives Court St)",
-   "id": "P-20354"
   }
  ],
  "help": [
-  "Apply online at lscny.org/intake-form, or call the toll-free help line at (877) 777-6152.[s1]",
-  "You can also walk in to the Binghamton office during open hours, or come to a clinic.[s1][s2]"
+  "Call 877-777-6152.",
+  "If you have a court date or a shutoff date, say so first."
  ],
  "call_ahead": [
-  "Some directories still show a Water Street address. The website lists only 105 Court St, so go there unless told otherwise."
+  "Closed Fridays.[s1] Closed on Christmas Day and New Year's Day."
  ],
  "sources": [
   {
-   "t": "Legal Services of Central New York — home page",
-   "url": "https://www.lscny.org/",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Locations",
+   "t": "Legal Services of Central New York: Offices",
    "url": "https://www.lscny.org/locations/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: Eviction",
+   "url": "https://www.lscny.org/legal-services/eviction-defense/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: Benefits",
+   "url": "https://www.lscny.org/legal-services/public-benefits/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: Consumer rights",
+   "url": "https://www.lscny.org/legal-services/consumer-rights/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: All services",
+   "url": "https://www.lscny.org/legal-services/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York",
+   "url": "https://www.lscny.org/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else can help",
+ "partners_intro": "**You can call more than one.**",
+ "partners": [
+  {
+   "name": "Legal Aid Society of Mid-New York",
+   "text": "divorce, foreclosure, disability and older adults. Same building, 3rd floor. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  },
+  {
+   "name": "Binghamton Tenants Union",
+   "text": "renters helping renters.",
+   "org": "binghamton-tenants-union"
+  },
+  {
+   "name": "Broome County Courthouse",
+   "text": "help with court forms. 607-240-5954.",
+   "org": "broome-county-courthouse"
+  },
+  {
+   "name": "NYS Attorney General",
+   "text": "complaints about a business or landlord. 607-251-2764.",
+   "org": "nys-attorney-general-binghamton"
+  },
+  {
+   "name": "Broome County Public Defender",
+   "text": "if you're charged with a crime.",
+   "org": "broome-county-public-defender"
+  }
+ ],
+ "listing_ids": [
+  "P-21352",
+  "P-21380",
+  "P-23523",
+  "P-144",
+  "P-20354"
  ]
 }

@@ -1,35 +1,28 @@
 {
- "name": "Helping Hands Food Pantry (Berkshire)",
- "aka": "Berkshire Helping Hands Food Pantry",
+ "name": "Helping Hands Food Pantry, Berkshire",
  "area": "Food and emergency help",
- "checked": "Dec 18, 2026",
- "own_ids": [
-  "TI-2112"
- ],
- "listing_ids": [
-  "TI-2112"
- ],
- "lead": "Helping Hands Food Pantry is a small, volunteer-run emergency food pantry at the **Berkshire Community Hall**, serving Berkshire, Richford and Speedsville. It is a Food Bank of the Southern Tier partner and also gives out holiday food boxes.[s1][s2]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Free food in Berkshire, on Mondays and Thursdays.**[s1] It's for people in Berkshire, Richford and Speedsville. Call **607-657-2501** first.",
  "infobox": [
   [
    "Type",
-   "Emergency food pantry"
-  ],
-  [
-   "Address",
-   "11 Jewett Hill Road, Berkshire, NY 13736"
+   "Food pantry"
   ],
   [
    "Phone",
-   "(607) 657-2501 or (607) 657-8158"
+   "607-657-2501"
   ],
   [
-   "Hours",
-   "Monday 6:30–7:30 p.m.; Thursday 2:00–4:00 p.m. Call first, hours change"
+   "Address",
+   "11 Jewett Hill Rd, Berkshire"
   ],
   [
-   "Serves",
-   "Berkshire, Richford and Speedsville (ZIP codes 13736 and 13835)"
+   "Mondays",
+   "6:30 to 7:30 PM"
+  ],
+  [
+   "Thursdays",
+   "2 to 4 PM"
   ],
   [
    "Cost",
@@ -38,46 +31,109 @@
  ],
  "sections": [
   {
-   "id": "who",
-   "h": "Who it helps",
-   "paras": [
-    "Households in Berkshire, Richford and Speedsville who need emergency food, including Thanksgiving and Christmas food boxes. Sign up for holiday boxes by phone before the deadline the pantry announces each year.[s2]"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 607-657-2501, then go on Monday night or Thursday afternoon. It's the lower level of the Community Hall, behind the library.[s2]",
+    "**No answer?** Try 607-657-8158.[s2]",
+    "**Need food on another day?** Call and say it's an emergency. Or see the list below."
    ]
   },
   {
-   "id": "use",
-   "h": "How to use it",
+   "id": "who",
+   "h": "Who it's for",
    "items": [
-    "**Come to 11 Jewett Hill Road** on Monday evening or Thursday afternoon.[s1]",
-    "**Call either number first** to make sure the pantry is open that week, especially around holidays."
+    "**ZIP codes 13736 and 13835:** Berkshire, Richford and Speedsville.[s2]",
+    "**Live somewhere else?** Go to the pantry for your town, below. If you're out of food today, ask anyway."
    ]
   },
   {
    "id": "bring",
    "h": "What to bring",
-   "paras": [
-    "Bring proof that you live in the service area if you have it. Expect a short, volunteer-run distribution."
+   "items": [
+    "Bags or a box.",
+    "Something with your address, if you have it.",
+    "A list of allergies in your home."
+   ]
+  },
+  {
+   "id": "more",
+   "h": "Get food every month",
+   "items": [
+    "**SNAP** puts money on a card for groceries. Free help to apply: 607-689-2767."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food tonight](https://tioga.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need food and have no ID](https://tioga.resourcehubs.org/situations/guide/food-no-id.html): where to go.",
+    "[You want help with SNAP](https://tioga.resourcehubs.org/situations/guide/snap-help.html): free help to apply.",
+    "[You can't get to the store](https://tioga.resourcehubs.org/situations/guide/need-a-ride-now.html): rides."
    ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Food pantry",
+   "text": "Mondays and Thursdays.[s1]",
+   "ids": [
+    "TI-2112"
+   ],
+   "phone": "607-657-2501"
+  }
+ ],
+ "locations": [
+  {
+   "name": "Berkshire Community Hall, lower level",
+   "address": "11 Jewett Hill Rd, Berkshire, NY 13736",
+   "phone": "607-657-2501",
+   "hours": "Mon, 6:30 to 7:30 PM; Thu, 2 to 4 PM"
+  }
+ ],
+ "help": [
+  "Call 607-657-2501, then go."
+ ],
+ "call_ahead": [
+  "Thursdays fall on Christmas Eve and New Year's Eve this year. Call before you go."
+ ],
  "sources": [
   {
-   "t": "211 New York",
-   "url": "https://search.211newyork.org/",
+   "t": "211 Susquehanna River Region: Tioga food list, September 2026",
+   "url": "https://helpme211.org/wp-content/uploads/tioga-county-food-NEW-1.pdf",
    "kind": "public",
-   "checked": "Dec 18, 2026"
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "Food Bank of the Southern Tier partner map",
-   "url": "https://www.foodbankst.org/",
+   "t": "Tioga County: Food pantries",
+   "url": "https://tiogacountyny.com/media/7788/tioga-county-food-pantries.pdf",
    "kind": "public",
-   "checked": "Dec 18, 2026"
-  },
-  {
-   "t": "Tioga County Find Food pantry list",
-   "url": "https://www.tiogacountyny.gov/",
-   "kind": "public",
-   "checked": "Dec 18, 2026"
+   "checked": "Dec 23, 2026"
   }
- ]
+ ],
+ "partners_title": "Other food in Tioga",
+ "partners_intro": "**Closed today? Try one of these.**",
+ "partners": [
+  {
+   "name": "Food pantries in Tioga",
+   "text": "who's open, by town.",
+   "org": "tioga-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Food Bank of the Southern Tier",
+   "text": "food trucks and SNAP help. 607-689-2767.",
+   "org": "food-bank-of-the-southern-tier"
+  },
+  {
+   "name": "Tioga County Rural Ministry",
+   "text": "food and other help in Owego.",
+   "org": "tioga-county-rural-ministry"
+  }
+ ],
+ "listing_ids": [
+  "TI-2112"
+ ],
+ "aka": "Berkshire Helping Hands Food Pantry"
 }

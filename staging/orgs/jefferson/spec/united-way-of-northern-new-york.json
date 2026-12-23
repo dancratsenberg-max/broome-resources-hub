@@ -1,77 +1,156 @@
 {
  "name": "United Way of Northern New York",
- "aka": [
-  "UWNNY"
- ],
  "area": "Community",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-2869",
-  "JE-4448"
- ],
- "lead": "United Way of Northern New York, in Watertown, raises money and funds local programs in **Jefferson, Lewis and St. Lawrence counties**.[s1] It focuses on families who work but still cannot cover basic needs (ALICE).[s1] Its programs reached more than 37,000 North Country residents with help for food, education, child care, transportation, counseling and housing.[s2]",
+ "checked": "Dec 23, 2026",
+ "lead": "**You work, you make too much for help from DSS, and one big bill could sink you? This is who to ask.** They sometimes help working families through a rough patch.[s1] [s2] Call **315-788-5631**.",
  "infobox": [
   [
    "Type",
    "Nonprofit"
   ],
   [
-   "Address",
-   "167 Polk St, Suite 300, Watertown, NY 13601"
+   "Phone",
+   "315-788-5631"
   ],
   [
-   "Phone",
-   "(315) 788-5631"
+   "Email",
+   "info@unitedway-nny.org"
+  ],
+  [
+   "Address",
+   "167 Polk St, Suite 300, Watertown"
+  ],
+  [
+   "For help with anything",
+   "Dial 211"
+  ],
+  [
+   "Covers",
+   "Jefferson, Lewis and St. Lawrence"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Community impact grants",
-   "text": "Funding for local programs across the three counties.[s1]",
-   "ids": [
-    "JE-2869"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 315-788-5631. Say, \"I'm working, and I have an emergency I can't pay for. Who can help?\"",
+    "**Say what it is and how much.** A car repair, a doctor's bill, rent.",
+    "**Don't work, or make very little?** Start with DSS, 315-785-3000. They can do more."
    ]
   },
   {
-   "name": "Socks for Seniors",
-   "text": "See our listing.",
-   "ids": [
-    "JE-4448"
+   "id": "alice",
+   "h": "Who they mean by \"ALICE\"",
+   "items": [
+    "**People with jobs who still can't cover the basics.**[s1]",
+    "**You don't qualify for the usual help,** but an emergency could cost you your home or job.[s2]",
+    "**The money goes through other groups.**[s2] They'll tell you which one to call."
    ]
+  },
+  {
+   "id": "class",
+   "h": "Getting Ahead",
+   "items": [
+    "**A 16-week class** on getting out of a money hole and staying out.[s1] Ask when the next one starts."
+   ]
+  },
+  {
+   "id": "ready",
+   "h": "What to have ready",
+   "items": [
+    "The bill or estimate.",
+    "Pay stubs from the last month.",
+    "What you've already tried."
+   ]
+  },
+  {
+   "id": "give",
+   "h": "If you want to help",
+   "items": [
+    "**Give money or time.** It stays in the North Country. Call the same number."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need money fast](https://jefferson.resourcehubs.org/situations/guide/emergency-cash.html): every place to ask.",
+    "[Your car broke down](https://jefferson.resourcehubs.org/situations/guide/car-broke-down.html): help to fix it.",
+    "[You're behind on rent](https://jefferson.resourcehubs.org/situations/guide/eviction.html): what to do today.",
+    "[You're behind on bills](https://jefferson.resourcehubs.org/situations/guide/credit-budget.html): free money help.",
+    "[You want to volunteer](https://jefferson.resourcehubs.org/situations/guide/volunteer.html): where to help."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "United Way",
+   "text": "Call and ask.[s1]",
+   "ids": [
+    "JE-2869"
+   ],
+   "phone": "315-788-5631"
   }
  ],
  "locations": [
   {
    "name": "Office",
    "address": "167 Polk St, Suite 300, Watertown, NY 13601",
-   "phone": "(315) 788-5631",
-   "id": "JE-2869"
+   "phone": "315-788-5631",
+   "hours": "Call for hours"
   }
  ],
  "help": [
-  "Call (315) 788-5631.[s3]"
+  "Call 315-788-5631.",
+  "For anything else, dial 211."
  ],
  "call_ahead": [
-  "United Way's own site could not be read; this page uses public sources."
+  "Offices close for the holidays. 211 stays open."
  ],
  "sources": [
   {
-   "t": "GuideStar — The United Way of Northern New York",
-   "url": "https://www.guidestar.org/profile/150543356",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "United Way of Northern New York: Working families",
+   "url": "https://unitedway-nny.org/alice",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "Givebutter — United Way of Northern New York 2025/2026 campaign",
-   "url": "https://givebutter.com/UWNNY2025",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "United Way Worldwide — United Way of Northern New York",
-   "url": "https://www.unitedway.org/local/united-states/new-york/united-way-of-northern-new-york-inc",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "United Way of Northern New York: Questions",
+   "url": "https://unitedway-nny.org/frequently-asked-questions",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Places that help directly",
+ "partners_intro": "**Try these the same day.**",
+ "partners": [
+  {
+   "name": "Community Action Planning Council",
+   "text": "rent, food and more. 315-782-4900.",
+   "org": "community-action-planning-council"
+  },
+  {
+   "name": "Watertown Urban Mission",
+   "text": "food, furniture and emergencies. 315-782-8440.",
+   "org": "watertown-urban-mission"
+  },
+  {
+   "name": "Salvation Army",
+   "text": "meals and some bills.",
+   "org": "salvation-army-watertown"
+  },
+  {
+   "name": "211 CNY",
+   "text": "finds the right place for you.",
+   "org": "two-one-one-cny"
+  }
+ ],
+ "listing_ids": [
+  "JE-2869"
+ ],
+ "aka": [
+  "UWNNY"
  ]
 }

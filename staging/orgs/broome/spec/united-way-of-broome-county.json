@@ -1,94 +1,187 @@
 {
  "name": "United Way of Broome County",
  "area": "Help and services",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-13342",
-  "P-9451",
-  "P-23076",
-  "P-23490"
- ],
- "related_ids": [
-  "P-001"
- ],
- "lead": "United Way of Broome County funds local programs, runs **2-1-1** and **Volunteer HQ**, and leads the Healthy Lifestyles Coalition. To find help, it points people to 2-1-1.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "**Need help? Call 211,** or **800-901-2180**. It's free, and United Way runs it. They look up food, housing, rides and more for you. United Way itself mostly pays for other groups' programs.[s1] [s2]",
  "infobox": [
   [
    "Type",
    "Nonprofit"
   ],
   [
-   "Address",
-   "101 S Jensen Rd, Vestal, NY"
+   "Need help",
+   "211, or 800-901-2180"
   ],
   [
-   "Phone",
+   "Text",
+   "Your ZIP code to 898211. Mon to Fri, 8 AM to 4 PM"
+  ],
+  [
+   "Office",
    "607-240-2000"
+  ],
+  [
+   "Address",
+   "101 S Jensen Rd, Vestal, NY 13850"
   ],
   [
    "Email",
    "info@uwbroome.org"
-  ],
-  [
-   "Find help",
-   "Dial 211 or helpme211.org"
-  ],
-  [
-   "Website",
-   "https://www.uwbroome.org"
   ]
  ],
+ "sections": [
+  {
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**Food, rent, heat or a ride:** call 211.[s2] They don't give out money. They tell you who can help.",
+    "**Your taxes done free:** call 800-901-2180 in January and ask about VITA. Sites here usually open in late January or February.",
+    "**Soap, shampoo or laundry soap:** United Way gives them to local pantries.[s3] Ask 211 which one is near you.",
+    "**Something for your kids to do:** try the Lee Barta Community Center, 607-238-1005."
+   ]
+  },
+  {
+   "id": "call",
+   "h": "When you call 211",
+   "items": [
+    "**Have ready:** your ZIP code, how many people are in your home, and what you need most.",
+    "**You don't have to give your name.**",
+    "**Write down** the names and numbers they give you.",
+    "**First place can't help?** Call 211 back."
+   ]
+  },
+  {
+   "id": "vol",
+   "h": "Give your time",
+   "items": [
+    "**Volunteer HQ** lists local places that need help: [uwbroomevolunteers.org](https://www.uwbroomevolunteers.org), from our listing."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food today](https://broome.resourcehubs.org/situations/guide/food.html): where to eat.",
+    "[You have no money at all today](https://broome.resourcehubs.org/situations/guide/no-money-today.html): what to do first.",
+    "[You need your taxes done](https://broome.resourcehubs.org/situations/guide/taxes-help.html): free help near you.",
+    "[You need soap, a shower or laundry](https://broome.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): where to go.",
+    "[You want to volunteer](https://broome.resourcehubs.org/situations/guide/volunteer.html): places that need you."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "2-1-1",
-   "text": "Free help line that connects people to local services (211 Susquehanna River Region, helpme211.org). See the 2-1-1 page.[s1]",
+   "name": "211",
+   "text": "Free, day or night.",
    "ids": [
     "P-001"
-   ]
+   ],
+   "phone": "800-901-2180"
+  },
+  {
+   "name": "Free tax help (VITA)",
+   "text": "Winter and spring only.",
+   "ids": [
+    "P-23076"
+   ],
+   "phone": "800-901-2180"
+  },
+  {
+   "name": "Lee Barta Community Center",
+   "text": "108 Liberty St, Binghamton. Our listing shows Wi-Fi and a computer lab.",
+   "ids": [
+    "P-23490"
+   ],
+   "phone": "607-238-1005"
   },
   {
    "name": "Volunteer HQ",
-   "text": "Find volunteer opportunities across the county on the Volunteer HQ site, uwbroomevolunteers.org.[s1]",
+   "text": "Find a place to help.",
    "ids": [
     "P-9451"
-   ]
-  },
-  {
-   "name": "Free tax preparation (VITA)",
-   "text": "Free tax help in tax season. Call 2-1-1 to find a site.",
-   "ids": [
-    "P-23076"
-   ]
-  },
-  {
-   "name": "Healthy Lifestyles Coalition",
-   "text": "Community health work, based at the Lee Barta Community Center.[s1]",
-   "ids": [
-    "P-23490"
-   ]
-  },
-  {
-   "name": "Community grants",
-   "text": "Grants to local nonprofits.[s1]"
+   ],
+   "phone": "607-240-2000"
   }
  ],
  "locations": [
   {
    "name": "United Way office",
-   "address": "101 S Jensen Rd, Vestal, NY",
+   "address": "101 S Jensen Rd, Vestal, NY 13850",
    "phone": "607-240-2000",
    "id": "P-13342"
   }
  ],
  "help": [
-  "United Way office: 607-240-2000. Email: info@uwbroome.org.[s1]"
+  "If you need help, call 211 or 800-901-2180.",
+  "For anything else, call 607-240-2000."
+ ],
+ "call_ahead": [
+  "Office hours aren't posted.[s4] Call before you go."
  ],
  "sources": [
   {
-   "t": "United Way of Broome County — home page",
+   "t": "United Way of Broome County",
    "url": "https://www.uwbroome.org/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "211 Susquehanna River Region",
+   "url": "https://www.helpme211.org/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "United Way of Broome County: Hygiene Hub",
+   "url": "https://www.uwbroome.org/hygiene-hub/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "United Way of Broome County: Contact",
+   "url": "https://www.uwbroome.org/join-us/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "related_ids": [
+  "P-001"
+ ],
+ "partners_title": "Places you can go right now",
+ "partners_intro": "**You don't have to wait for 211.**",
+ "partners": [
+  {
+   "name": "Broome food pantries and meals",
+   "text": "food by day and town.",
+   "org": "broome-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "cash, SNAP, rent and shelter. 607-778-1100.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Catholic Charities of Broome County",
+   "text": "food and basic needs. 607-729-9166.",
+   "org": "catholic-charities-of-broome-county"
+  },
+  {
+   "name": "The Salvation Army",
+   "text": "meals and emergency help. 607-722-2987.",
+   "org": "salvation-army-binghamton"
+  },
+  {
+   "name": "MyFreeTaxes",
+   "text": "do your taxes online, free.",
+   "org": "myfreetaxes"
+  }
+ ],
+ "listing_ids": [
+  "P-001",
+  "P-23076",
+  "P-23490",
+  "P-9451",
+  "P-13342"
  ]
 }

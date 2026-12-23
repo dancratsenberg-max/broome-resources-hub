@@ -1,18 +1,12 @@
 {
  "name": "Stray Haven Humane Society & SPCA",
- "area": "Pets and animals",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "TI-0327",
-  "TI-0328",
-  "TI-1994",
-  "TI-1996",
-  "TI-1997",
-  "TI-3078",
-  "TI-3409",
-  "TI-4503"
+ "aka": [
+  "Stray Haven",
+  "Stray Haven SPCA"
  ],
- "lead": "Stray Haven Humane Society & SPCA in Waverly gives homeless animals **food, shelter and medical care** and offers **adoptions** and a **clinic**.[s1]",
+ "area": "Pets and animals",
+ "checked": "Dec 22, 2026",
+ "lead": "The animal shelter for Tioga County. **Adopt a pet, get your pet fixed, or get low-cost shots.** Call **607-792-1101**.[s1] [s2] [s3]",
  "infobox": [
   [
    "Type",
@@ -24,72 +18,170 @@
   ],
   [
    "Phone",
-   "(607) 792-1101"
+   "607-792-1101"
   ],
   [
    "Hours",
-   "Tue–Fri 10 AM–5 PM; Sat 10 AM–4 PM"
+   "Tue to Fri, 10 AM to 5 PM; Sat, 10 AM to 4 PM"
   ],
   [
-   "Website",
-   "https://strayhavenspca.org"
+   "Clinic email",
+   "office@strayhavenspca.org"
   ]
  ],
+ "sections": [
+  {
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**You can't afford pet food:** our listing shows a free pet food pantry at the shelter, while it lasts. Call first.",
+    "**You lost your pet, or found one:** call 607-792-1101, and call your town's dog control officer too.",
+    "**You can't keep your pet:** call before you bring them. Ask about the wait and any fee.",
+    "**Your pet is sick or hurt right now:** this isn't an emergency vet. See [help with vet care](https://tioga.resourcehubs.org/situations/guide/pet-vet-care.html).",
+    "**You think an animal is being hurt:** call the police or sheriff."
+   ]
+  },
+  {
+   "id": "price",
+   "h": "Low-cost clinic prices",
+   "items": [
+    "**Rabies shot:** $15.[s2]",
+    "**Distemper shot:** $20.[s2]",
+    "**Microchip:** $20.[s2]",
+    "**Nail trim:** $10.[s2]",
+    "**Tick removal:** $12.[s2]",
+    "**There's also a $10 technician fee.**[s2]",
+    "**Spay and neuter:** the price isn't posted. Ask."
+   ]
+  },
+  {
+   "id": "fix",
+   "h": "Get your pet fixed",
+   "items": [
+    "**1.** Fill out the surgery form on their [clinic page](https://strayhavenspca.org/clinic).[s2]",
+    "**2.** Email it to office@strayhavenspca.org, with any shot or exam records from the last 6 months.[s2]",
+    "**3.** They'll contact you. You have to pay in full before you get a date.[s2]"
+   ]
+  },
+  {
+   "id": "adopt",
+   "h": "What it costs to adopt",
+   "items": [
+    "**Cats:** $100. Kittens under 8 months, $150. Older cats, $50.[s3]",
+    "**Dogs:** $225 if over 30 pounds, $275 if smaller. Puppies, $350. Older dogs, $100.[s3]",
+    "**Fill out the form** on the [adoption page](https://strayhavenspca.org/adoption) before you visit.[s3]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Your pet is lost](https://tioga.resourcehubs.org/situations/guide/pet-lost-found.html): what to do first.",
+    "[You can't afford the vet](https://tioga.resourcehubs.org/situations/guide/pet-vet-care.html): low-cost care.",
+    "[You need pet food or basics](https://tioga.resourcehubs.org/situations/guide/pet-basics.html): where to get them.",
+    "[You might lose your pet because of housing](https://tioga.resourcehubs.org/situations/guide/pet-housing-crisis.html): ways to keep them.",
+    "[You want to volunteer](https://tioga.resourcehubs.org/situations/guide/volunteer.html): places that need you."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
-   "name": "Adoption",
-   "text": "Dogs and cats looking for homes.[s1]",
+   "name": "Adopt",
+   "text": "Dogs and cats.[s3]",
    "ids": [
-    "TI-0327",
-    "TI-0328",
     "TI-3409"
-   ]
+   ],
+   "phone": "607-792-1101"
   },
   {
    "name": "Clinic",
-   "text": "Including spay and neuter clinics.[s1]",
+   "text": "Spay, neuter, shots and microchips.[s2]",
    "ids": [
     "TI-1994",
     "TI-3078"
-   ]
+   ],
+   "phone": "607-792-1101"
   },
   {
-   "name": "Pet food pantry and foster program",
-   "text": "From our listings.",
+   "name": "Pet food and foster homes",
+   "text": "From our listings. Call first.",
    "ids": [
     "TI-1996",
     "TI-1997"
-   ]
+   ],
+   "phone": "607-792-1101"
   },
   {
-   "name": "Classes and humane education",
-   "text": "Dog obedience classes, pet therapy and humane education.",
+   "name": "Dog classes",
+   "text": "Our listing shows dog training and school visits. Call to ask if they're running.",
    "ids": [
     "TI-4503"
-   ]
+   ],
+   "phone": "607-792-1101"
   }
  ],
  "locations": [
   {
    "name": "Stray Haven",
    "address": "194 Shepard Rd, Waverly, NY 14892",
-   "phone": "(607) 792-1101",
-   "hours": "Tue–Fri 10 AM–5 PM; Sat 10 AM–4 PM",
-   "id": "TI-0327"
+   "phone": "607-792-1101",
+   "hours": "Tue to Fri, 10 AM to 5 PM; Sat, 10 AM to 4 PM",
+   "id": "TI-0328"
   }
  ],
  "help": [
-  "Call (607) 792-1101.[s1]"
+  "Call 607-792-1101, or stop by when they're open."
  ],
  "call_ahead": [
-  "Some listings show (607) 565-2859. The shelter's website lists (607) 792-1101.[s1] The pet food pantry and foster program come from our listings, not the home page."
+  "They may close early or stay closed around Christmas and New Year's."
  ],
  "sources": [
   {
-   "t": "Stray Haven Humane Society & SPCA — home page",
+   "t": "Stray Haven Humane Society",
    "url": "https://strayhavenspca.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Stray Haven: Clinic",
+   "url": "https://strayhavenspca.org/clinic",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Stray Haven: Adoption",
+   "url": "https://strayhavenspca.org/adoption",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps",
+ "partners_intro": "**If money for food is the problem, get help for yourself too.**",
+ "partners": [
+  {
+   "name": "Tioga County Rural Ministry",
+   "text": "free food for your household. 607-687-3021.",
+   "org": "tioga-county-rural-ministry"
+  },
+  {
+   "name": "Tioga County Public Health",
+   "text": "call if an animal bites you. 607-687-8600.",
+   "org": "tioga-county-public-health"
+  },
+  {
+   "name": "Tioga food pantries and meals",
+   "text": "some pantries have pet food. Ask.",
+   "org": "tioga-food-pantries-and-community-meals"
+  }
+ ],
+ "listing_ids": [
+  "TI-3409",
+  "TI-1994",
+  "TI-3078",
+  "TI-1996",
+  "TI-1997",
+  "TI-4503",
+  "TI-0328"
  ]
 }

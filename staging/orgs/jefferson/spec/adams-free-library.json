@@ -1,64 +1,141 @@
 {
  "name": "Adams Free Library",
  "area": "Community and technology",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-0851",
-  "JE-4769"
- ],
- "lead": "The Adams Free Library is the public library in the village of Adams.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A small library in Adams where you can copy, print, scan and fax, and use free Wi-Fi.**[s1] Open six days a week. Call **315-232-2265**.",
  "infobox": [
   [
    "Type",
    "Public library"
   ],
   [
-   "Address",
-   "2 North Main St, Adams, NY 13605"
-  ],
-  [
    "Phone",
    "315-232-2265"
   ],
   [
-   "Hours",
-   "Mon, Wed, Fri 12–6 PM; Tue, Thu 10 AM–2 PM; Sat 10 AM–12 PM"
+   "Address",
+   "2 N Main St, Adams"
   ],
   [
-   "Website",
-   "http://www.adamsfreelibrary.org"
+   "Mon, Wed, Fri",
+   "Noon to 6 PM"
+  ],
+  [
+   "Tue, Thu",
+   "10 AM to 2 PM"
+  ],
+  [
+   "Sat",
+   "10 AM to noon"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** stop in. You don't need a card to sit and read.",
+    "**Need to print or fax something?** Call and ask the price, and bring it on your phone or a flash drive.",
+    "**Library closed?** Our listing says the Wi-Fi works all night. You can use it from outside."
+   ]
+  },
+  {
+   "id": "do",
+   "h": "What you can do here",
+   "items": [
+    "**Copy, print, fax and scan.**[s1]",
+    "**Free Wi-Fi.**[s1]",
+    "**Books, movies and events.** Ask what's coming up.[s2]",
+    "**E-books** on your phone with a card. Ask how."
+   ]
+  },
+  {
+   "id": "card",
+   "h": "Get a library card",
+   "items": [
+    "Bring ID and something with your address.",
+    "No ID? Call and ask what else works."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need to print or use Wi-Fi](https://jefferson.resourcehubs.org/situations/guide/print-wifi-today.html): where to go today.",
+    "[You need internet at home](https://jefferson.resourcehubs.org/situations/guide/home-internet.html): low-cost plans.",
+    "[You need somewhere warm in the day](https://jefferson.resourcehubs.org/situations/guide/day-warm-place.html): places to sit.",
+    "[You want to make friends](https://jefferson.resourcehubs.org/situations/guide/make-friends.html): places to go."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
  "programs": [
   {
-   "name": "Wi-Fi",
-   "text": "Our listing shows 24-hour Wi-Fi outside the building.",
+   "name": "Library",
+   "text": "Copies, Wi-Fi and books.[s1]",
+   "ids": [
+    "JE-0851"
+   ],
+   "phone": "315-232-2265"
+  },
+  {
+   "name": "Wi-Fi all night",
+   "text": "From outside the building.",
    "ids": [
     "JE-4769"
-   ]
+   ],
+   "phone": "315-232-2265"
   }
  ],
  "locations": [
   {
    "name": "Adams Free Library",
-   "address": "2 North Main St, Adams, NY 13605",
+   "address": "2 N Main St, Adams, NY 13605",
    "phone": "315-232-2265",
-   "hours": "Mon/Wed/Fri 12–6; Tue/Thu 10–2; Sat 10–12",
-   "id": "JE-0851"
+   "hours": "Mon, Wed and Fri, noon to 6 PM; Tue and Thu, 10 AM to 2 PM; Sat, 10 AM to noon[s2]"
   }
  ],
  "help": [
-  "Call 315-232-2265.[s1]"
+  "Walk in, or call 315-232-2265."
  ],
  "call_ahead": [
-  "The 24-hour Wi-Fi comes from our listing, not the library's site; call to confirm."
+  "Holiday closings are on their site, but the dates weren't shown. Call before you go this week or next."
  ],
  "sources": [
   {
-   "t": "Adams Free Library — home page",
+   "t": "Adams Free Library: Services",
+   "url": "http://www.adamsfreelibrary.org/services/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Adams Free Library",
    "url": "http://www.adamsfreelibrary.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other libraries",
+ "partners_intro": "**Need a computer or longer hours?**",
+ "partners": [
+  {
+   "name": "Adams Center Free Library",
+   "text": "computers and a printer, a few miles away. 315-583-5501.",
+   "org": "adams-center-free-library"
+  },
+  {
+   "name": "Flower Memorial Library",
+   "text": "the big library in Watertown.",
+   "org": "flower-memorial-library"
+  },
+  {
+   "name": "Literacy of Northern New York",
+   "text": "free help learning to read or speak English.",
+   "org": "literacy-of-northern-new-york"
+  }
+ ],
+ "listing_ids": [
+  "JE-0851",
+  "JE-4769"
  ]
 }

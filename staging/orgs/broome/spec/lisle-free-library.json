@@ -1,70 +1,121 @@
 {
  "name": "Lisle Free Library",
- "aka": [],
  "area": "Community and technology",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-1518"
- ],
- "lead": "**Lisle Free Library** is a public library at 8998 Main Street in Lisle.[s1] It runs a monthly book club, reading challenges, a writers' group, kids' craft time and a local history collection.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A small library in Lisle, open six days a week.** Books, a monthly book club and reading challenges.[s1] Call **607-692-3115**.",
  "infobox": [
   [
    "Type",
    "Public library"
   ],
   [
-   "Address",
-   "8998 Main St., Lisle, NY 13797"
-  ],
-  [
    "Phone",
-   "(607) 692-3115"
+   "607-692-3115"
   ],
   [
-   "Hours",
-   "Mon\u2013Fri 11 AM\u20136 PM; Sat 9 AM\u20131 PM"
+   "Email",
+   "lislefreelibrary@gmail.com"
+  ],
+  [
+   "Address",
+   "8998 Main St, Lisle"
+  ],
+  [
+   "Mon to Fri",
+   "11 AM to 6 PM"
+  ],
+  [
+   "Sat",
+   "9 AM to 1 PM"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Book club and groups",
-   "text": "A monthly Wednesday-evening book club (no reading required, and you can join online), a writers' group and a community round table.[s1]",
-   "ids": [
-    "P-1518"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** stop in. You don't need a card to sit and read.",
+    "**Need a computer or a printer?** Call and ask what they have and what it costs.",
+    "**Can't get out?** You can join the book club online. Email and ask.[s1]"
    ]
   },
   {
-   "name": "Kids and reading challenges",
-   "text": "Kiddo Craft Time, a summer reading program and a February reading challenge.[s1]",
-   "ids": []
+   "id": "do",
+   "h": "What you can do here",
+   "items": [
+    "**Book club,** once a month, Wednesdays at 6 PM.[s1]",
+    "**Reading challenges** in winter and summer.[s1]",
+    "**E-books** on your phone with a card. Ask how."
+   ]
   },
   {
-   "name": "Local history and digital books",
-   "text": "A local history collection, digitized archives, and Libby and Transparent Language online.[s1]",
-   "ids": []
+   "id": "card",
+   "h": "Get a library card",
+   "items": [
+    "Bring ID and something with your address.",
+    "No ID? Call and ask what else works."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need to print or use Wi-Fi](https://broome.resourcehubs.org/situations/guide/print-wifi-today.html): where to go today.",
+    "[You need somewhere warm in the day](https://broome.resourcehubs.org/situations/guide/day-warm-place.html): places to sit.",
+    "[Your child needs homework help](https://broome.resourcehubs.org/situations/guide/library-homework.html): free help.",
+    "[You want to make friends](https://broome.resourcehubs.org/situations/guide/make-friends.html): places to go."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Library and book club",
+   "text": "Open six days.[s1]",
+   "ids": [
+    "P-1518"
+   ],
+   "phone": "607-692-3115"
+  }
+ ],
+ "locations": [
+  {
+   "name": "Lisle Free Library",
+   "address": "8998 Main St, Lisle, NY 13797",
+   "phone": "607-692-3115",
+   "hours": "Mon to Fri, 11 AM to 6 PM; Sat, 9 AM to 1 PM"
   }
  ],
  "help": [
-  "Call (607) 692-3115 to ask about programs.[s1]"
+  "Walk in, or call 607-692-3115."
  ],
  "call_ahead": [
-  "Hours change on holidays and bad-weather days. Call before you go."
- ],
- "partners_title": "Related pages",
- "partners": [
-  {
-   "name": "Broome County Public Library",
-   "org": "broome-county-public-library",
-   "text": "The county's main library in downtown Binghamton.",
-   "ids": []
-  }
+  "Call before you go this week or next. Holiday hours aren't posted."
  ],
  "sources": [
   {
    "t": "Lisle Free Library",
    "url": "https://libraries.4cls.org/lisle/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
- ]
+ ],
+ "partners_title": "Other libraries",
+ "partners_intro": "**Need more computers or longer hours?**",
+ "partners": [
+  {
+   "name": "Fenton Free Library",
+   "text": "in Port Crane.",
+   "org": "fenton-free-library"
+  },
+  {
+   "name": "Broome County Public Library",
+   "text": "the big library downtown.",
+   "org": "broome-county-public-library"
+  }
+ ],
+ "listing_ids": [
+  "P-1518"
+ ],
+ "aka": []
 }

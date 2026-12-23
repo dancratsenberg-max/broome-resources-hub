@@ -1,19 +1,11 @@
 {
  "name": "Vestal Public Library",
- "area": "Community and technology",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-23500",
-  "P-18638",
-  "P-1420",
-  "P-18639",
-  "P-663",
-  "P-5165",
-  "P-27358",
-  "P-1837",
-  "P-28825"
+ "aka": [
+  "VPL"
  ],
- "lead": "Vestal Public Library offers books and programs, plus **tech help, homebound book delivery, museum and park pass lending**, a hygiene pantry and a seed library.[s1]",
+ "area": "Community and technology",
+ "checked": "Dec 22, 2026",
+ "lead": "More than books. **Free soap and toothpaste, help with your phone or computer, a social worker you can talk to, and free passes to parks and museums.** There are no late fees. **607-754-4243**.[s1] [s2] [s3] [s4]",
  "infobox": [
   [
    "Type",
@@ -29,59 +21,153 @@
   ],
   [
    "Hours",
-   "Mon–Thu 9 AM–8 PM; Fri 9 AM–5 PM; Sat 10 AM–4 PM; Sun closed"
+   "Mon to Thu, 9 AM to 8 PM. Fri, 9 AM to 5 PM. Sat, 10 AM to 4 PM"
   ],
   [
-   "Website",
-   "https://www.vestalpubliclibrary.org"
+   "Closed",
+   "Sundays"
+  ],
+  [
+   "Late fees",
+   "None"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "What do you need?",
+   "items": [
+    "**Soap, shampoo, toothpaste, pads or laundry soap:** take what you need for a week from the hygiene pantry. No one asks your name.[s2]",
+    "**Help with housing, food, legal problems or a job application:** ask for the social worker. It's a graduate student in training. Mondays and Tuesdays, by appointment.[s3]",
+    "**Help with your phone, tablet or laptop:** bring it in. You can also ask for an appointment.[s5]",
+    "**Print, copy, scan or fax:** see prices below.",
+    "**You can't get to the library:** they'll bring books to you, below.",
+    "**A notary:** they don't do this any more. Visions, 2521 Vestal Pkwy E, does it free.[s6]"
+   ]
+  },
+  {
+   "id": "card",
+   "h": "Getting a library card",
+   "items": [
+    "**It's free** if you live or own property in Broome County, or in Tioga County in the Vestal school district.[s4]",
+    "**Bring a New York driver's license or ID.** Don't have one? Bring one thing that shows where you live: a lease, a utility bill, a bank statement, a student ID, or mail.[s4]",
+    "**It works at every library** in Broome, Chenango, Delaware and Otsego counties.[s4]",
+    "**You keep books 3 weeks** and DVDs 1 week. You pay only for things that are lost or damaged.[s4]"
+   ]
+  },
+  {
+   "id": "print",
+   "h": "Printing, copying and faxing",
+   "items": [
+    "**Print from a library computer:** 15 cents a page, black and white.[s7]",
+    "**Copies:** 15 cents, or 30 cents in color.[s7]",
+    "**Scan or fax:** $1 a page. Go to the information desk.[s7]"
+   ]
+  },
+  {
+   "id": "home",
+   "h": "Books brought to your home",
+   "items": [
+    "**Free, once a month,** if you live in the Vestal school district and can't get to the library.[s8]",
+    "**It's for** older adults, people without a car, people who are hurt or disabled, and parents of new babies.[s8]",
+    "**Call 607-754-4243, press 4.**[s8]"
+   ]
+  },
+  {
+   "id": "borrow",
+   "h": "Things to borrow for free",
+   "items": [
+    "**Passes** to New York State parks, the Corning Museum of Glass, the Sciencenter in Ithaca, and the Vestal pool. You keep a pass for a week.[s4]",
+    "**Kids' tablets** with games and stories. No internet needed.[s4]",
+    "**Activity backpacks** for kids and for people with memory loss.[s4]",
+    "**Seeds:** up to 5 packets a visit, starting in February.[s9]",
+    "**E-books, audiobooks and language lessons** on your phone, with your card and PIN.[s10]"
+   ]
+  },
+  {
+   "id": "kids",
+   "h": "Kids and events",
+   "items": [
+    "**Babies and toddlers:** story times and play times. No sign-up.[s11]",
+    "**Ages 7 to 12:** Lego Club, first Tuesday of the month, 4 to 6 PM.[s11]",
+    "**Free food:** our listing shows pop-up food pantries on some Fridays. Call for the next one."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need soap, a shower or laundry](https://broome.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): the hygiene pantry.",
+    "[You need to print or use Wi-Fi](https://broome.resourcehubs.org/situations/guide/print-wifi-today.html): computers and printers.",
+    "[You want to learn computers](https://broome.resourcehubs.org/situations/guide/computer-skills.html): one-on-one help.",
+    "[You need a warm place in the daytime](https://broome.resourcehubs.org/situations/guide/day-warm-place.html): sit as long as you like while it's open.",
+    "[You need a job](https://broome.resourcehubs.org/situations/guide/work-search.html): computers and help with forms.",
+    "[You want to learn English](https://broome.resourcehubs.org/situations/guide/english-classes.html): ask about conversation workshops."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
  "programs": [
   {
-   "name": "Tech assistance",
-   "text": "Help with computers and devices.[s1]",
+   "name": "Main desk",
+   "text": "General questions.[s1]",
+   "ids": [
+    "P-23500"
+   ],
+   "phone": "607-754-4243"
+  },
+  {
+   "name": "Tech help and e-books",
+   "text": "Free.[s5] [s10]",
    "ids": [
     "P-663",
     "P-666"
-   ]
+   ],
+   "phone": "607-754-4243"
   },
   {
-   "name": "Bound to Please",
-   "text": "Homebound book delivery.[s1]",
-   "phone": "607-754-4243 ext. 4",
+   "name": "Books brought to you",
+   "text": "Once a month.[s8]",
    "ids": [
     "P-5165"
-   ]
+   ],
+   "phone": "607-754-4243, press 4"
   },
   {
-   "name": "Museum, park and Empire Pass lending",
-   "text": "Borrow passes like you borrow books.",
+   "name": "Passes, backpacks and tablets",
+   "text": "Borrow them for a week.[s4]",
    "ids": [
     "P-18638",
-    "P-1420"
-   ]
+    "P-1420",
+    "P-18639"
+   ],
+   "phone": "607-754-4243"
   },
   {
-   "name": "Hygiene pantry and pop-up food pantry",
-   "text": "A hygiene pantry, plus pop-up food pantries with partners.[s1]",
+   "name": "Food and seeds",
+   "text": "Pop-up pantries, and seeds from February.[s9]",
    "ids": [
-    "P-28825",
-    "P-27358"
-   ]
+    "P-27358",
+    "P-27359"
+   ],
+   "phone": "607-754-4243"
   },
   {
-   "name": "GROW seed lending and gardening",
-   "text": "Borrow seeds and learn gardening.[s1]"
-  },
-  {
-   "name": "Programs and events",
-   "text": "Kids and adult events, book clubs, meeting spaces and a café.[s1]",
+   "name": "Events and classes",
+   "text": "Check the calendar or call.",
    "ids": [
     "P-1837",
-    "P-18639",
-    "P-9247",
+    "P-9247"
+   ],
+   "phone": "607-754-4243"
+  },
+  {
+   "name": "Groups that meet here",
+   "text": "Other groups run these.",
+   "ids": [
     "P-20459",
-    "P-7889"
+    "P-7889",
+    "P-1246"
    ]
   }
  ],
@@ -89,23 +175,127 @@
   {
    "name": "Vestal Public Library",
    "address": "320 Vestal Pkwy E, Vestal, NY 13850",
-   "phone": "607-754-4243 (ext. 2 circulation, 3 youth services, 4 reference); Fax 607-754-7936[s1]",
-   "hours": "Mon–Thu 9 AM–8 PM; Fri 9 AM–5 PM; Sat 10 AM–4 PM; closed Sun[s1]",
-   "id": "P-23500"
+   "phone": "607-754-4243",
+   "hours": "Mon to Thu, 9 AM to 8 PM. Fri, 9 AM to 5 PM. Sat, 10 AM to 4 PM"
   }
  ],
  "help": [
-  "Call 607-754-4243: ext. 2 circulation, 3 youth services, 4 reference.[s1]"
+  "Walk in, or call 607-754-4243."
+ ],
+ "call_ahead": [
+  "Closed December 24, 25 and 31, and January 1."
  ],
  "sources": [
   {
-   "t": "Vestal Public Library — home page",
+   "t": "Vestal Public Library",
    "url": "https://www.vestalpubliclibrary.org/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Hygiene pantry",
+   "url": "https://www.vestalpubliclibrary.org/hygiene-pantry",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Community resources",
+   "url": "https://www.vestalpubliclibrary.org/services-7",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Policies",
+   "url": "https://www.vestalpubliclibrary.org/policies",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Tech help",
+   "url": "https://www.vestalpubliclibrary.org/tech-assistance",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Notary",
+   "url": "https://www.vestalpubliclibrary.org/notary-services",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Services",
+   "url": "https://www.vestalpubliclibrary.org/services",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Bound to Please",
+   "url": "https://www.vestalpubliclibrary.org/bound-to-please-homebound-books",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Seeds",
+   "url": "https://www.vestalpubliclibrary.org/grow",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Digital resources",
+   "url": "https://www.vestalpubliclibrary.org/digital-resources",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Vestal Public Library: Kids",
+   "url": "https://www.vestalpubliclibrary.org/kids",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
  ],
- "call_ahead": [
-  "Closed Dec 24–25 and Dec 31–Jan 1 for the holidays.[s1]"
+ "listing_ids": [
+  "P-23500",
+  "P-663",
+  "P-666",
+  "P-5165",
+  "P-18638",
+  "P-1420",
+  "P-18639",
+  "P-27358",
+  "P-27359",
+  "P-1837",
+  "P-9247",
+  "P-20459",
+  "P-7889",
+  "P-1246"
+ ],
+ "partners_title": "Other libraries and free help",
+ "partners_intro": "**There are free libraries all over the county.**",
+ "partners": [
+  {
+   "name": "Broome County Public Library",
+   "text": "in Binghamton. 607-778-6400.",
+   "org": "broome-county-public-library"
+  },
+  {
+   "name": "Your Home Public Library",
+   "text": "in Johnson City. 607-797-4816.",
+   "org": "your-home-public-library"
+  },
+  {
+   "name": "George F. Johnson Memorial Library",
+   "text": "in Endicott. 607-757-5350.",
+   "org": "george-f-johnson-memorial-library"
+  },
+  {
+   "name": "Literacy Volunteers",
+   "text": "free help with reading, math and English. 607-778-6406.",
+   "org": "literacy-volunteers-of-broome-tioga"
+  },
+  {
+   "name": "AARP Tax-Aide",
+   "text": "free tax help in tax season.",
+   "org": "aarp-tax-aide-broome"
+  }
  ]
 }

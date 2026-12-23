@@ -5,95 +5,192 @@
   "Binghamton JCC"
  ],
  "area": "Community centers and child care",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-466"
- ],
- "lead": "The **Jewish Community Center of Binghamton** is a nonprofit community center at 500 Clubhouse Road in Vestal. It is **open to everyone**, of any age or background.[s1] It has a fitness center, indoor pool, gym and tennis courts, an early childhood center and daycare, after-school care and a summer camp.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A gym, a pool, child care and summer camp in Vestal.**[s1] It's open to everyone, our listing says. You don't have to be Jewish. Call **607-724-2417**.",
  "infobox": [
   [
    "Type",
    "Nonprofit community center"
   ],
   [
-   "Address",
-   "500 Clubhouse Road, Vestal, NY 13850"
-  ],
-  [
    "Phone",
    "607-724-2417"
   ],
   [
-   "Office hours",
-   "Mon–Fri 8:30 AM–5 PM"
+   "Address",
+   "500 Clubhouse Rd, Vestal"
   ],
   [
-   "Membership",
-   "Open to everyone"
+   "Office",
+   "Mon to Fri, 8:30 AM to 5 PM"
+  ],
+  [
+   "Gym",
+   "Closed Saturdays"
+  ],
+  [
+   "Baby care from",
+   "6 weeks old"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Early childhood center and daycare",
-   "text": "Preschool and early childhood care.[s1]",
-   "ids": []
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**Need child care?** Call and give your child's age and the date you need it. Ask to be put on the list if they're full.",
+    "**Want the gym or pool?** Ask for a tour and a trial day before you pay.",
+    "**Money's tight?** Ask what help they have, then call DSS about child care help, below."
+   ]
   },
   {
-   "name": "After-school care (Kid Connection)",
-   "text": "School-age care after school. Our listing calls it Kid Connection.[s1]",
+   "id": "baby",
+   "h": "Babies and preschool",
+   "items": [
+    "**From 6 weeks to 5 years old.**[s2]",
+    "**Free pre-K (UPK)** for families in the Binghamton and Vestal school districts.[s2] Ask how to get a spot.",
+    "**Prices** are on their site, or call."
+   ]
+  },
+  {
+   "id": "school",
+   "h": "After school",
+   "items": [
+    "**It's called Kid Connection.** Monday to Friday, 3 to 6 PM.[s3]",
+    "**The Vestal school bus can drop your child off here.**[s3]",
+    "**$85 a week for members, $117 if you're not.** Plus $100 a year to sign up.[s3]",
+    "**Days off school:** 7:30 AM to 6 PM. Sign up ahead.[s3]"
+   ]
+  },
+  {
+   "id": "camp",
+   "h": "Summer camp",
+   "items": [
+    "**Spots run out.**[s4] Ask early in the year.",
+    "**Email** campjcc@binghamtonjcc.org to sign up.[s4]"
+   ]
+  },
+  {
+   "id": "gym",
+   "h": "Gym and pool",
+   "items": [
+    "**Mon to Thu,** 7 AM to 8 PM, closed 1 to 3 PM. **Fri,** 7 AM to 4 PM. **Sun,** 8 AM to 4 PM.[s1]",
+    "**A year costs** $701 for one adult, $834 for a family, $662 for a single parent with kids, $394 if you're 65 or older, and $545 for a college student.[s5]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need child care](https://broome.resourcehubs.org/situations/guide/childcare.html): and help paying.",
+    "[You want free pre-K](https://broome.resourcehubs.org/situations/guide/prek-headstart.html): how to sign up.",
+    "[Your kid needs something to do](https://broome.resourcehubs.org/situations/guide/youth-programs.html): free and cheap.",
+    "[You want to make friends](https://broome.resourcehubs.org/situations/guide/make-friends.html): places to go."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
+ "programs": [
+  {
+   "name": "Community center",
+   "text": "Gym, pool, classes and events.[s1]",
+   "ids": [
+    "P-466"
+   ],
+   "phone": "607-724-2417"
+  },
+  {
+   "name": "After school",
+   "text": "Kid Connection.[s3]",
    "ids": [
     "P-1025"
-   ]
+   ],
+   "phone": "607-724-2417"
   },
   {
    "name": "Camp JCC",
-   "text": "Summer day camp.[s1]",
+   "text": "In summer.[s4]",
    "ids": [
     "P-1144",
     "P-18666"
-   ]
-  },
-  {
-   "name": "Fitness, pool and sports",
-   "text": "Fitness center, indoor pool with swim lessons, gym and tennis courts. Health + Wellness hours: Mon–Thu 7 AM–8 PM (closed 1–3 PM), Fri 7 AM–4 PM, Sun 8 AM–4 PM, closed Saturday.[s1]",
-   "ids": []
-  },
-  {
-   "name": "Arts and culture",
-   "text": "Drama and cultural events.[s1]",
-   "ids": []
+   ],
+   "phone": "607-724-2417"
   }
  ],
  "locations": [
   {
-   "name": "JCC of Binghamton",
-   "address": "500 Clubhouse Road, Vestal, NY 13850",
+   "name": "JCC",
+   "address": "500 Clubhouse Rd, Vestal, NY 13850",
    "phone": "607-724-2417",
-   "id": "P-466",
-   "hours": "Office Mon–Fri 8:30 AM–5 PM. Health + Wellness Mon–Thu 7 AM–8 PM (closed 1–3 PM), Fri 7 AM–4 PM, Sun 8 AM–4 PM; closed Sat.[s1]"
+   "hours": "Office: Mon to Fri, 8:30 AM to 5 PM"
   }
  ],
  "help": [
-  "Call 607-724-2417 or email info@binghamtonjcc.org to ask about child care, camp or membership.[s1]"
+  "Call 607-724-2417, or email info@binghamtonjcc.org."
  ],
  "call_ahead": [
-  "Holiday hours change. Call before you go."
- ],
- "partners_title": "On the same campus",
- "partners": [
-  {
-   "name": "Jewish Federation of Greater Binghamton",
-   "org": "jewish-federation-of-greater-binghamton",
-   "text": "A separate organization at the same address, with its own phone.",
-   "ids": []
-  }
+  "Christmas Eve: closes at 4:45 PM. Christmas Day: only the gym is open, noon to 4 PM. New Year's Day: closed.[s1]"
  ],
  "sources": [
   {
    "t": "Jewish Community Center of Binghamton",
    "url": "https://www.binghamtonjcc.org/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "JCC: Early childhood",
+   "url": "https://www.binghamtonjcc.org/ecc",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "JCC: After school",
+   "url": "https://www.binghamtonjcc.org/kc",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "JCC: Camp",
+   "url": "https://www.binghamtonjcc.org/campjcc",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "JCC: Membership, 2027 prices",
+   "url": "https://www.binghamtonjcc.org/membership",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Help paying, and other places",
+ "partners_intro": "**Child care help is a state program. In Broome, you apply at DSS.**",
+ "partners": [
+  {
+   "name": "Broome County DSS",
+   "text": "help paying for child care. 607-778-1100.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Family Enrichment Network",
+   "text": "help finding child care, and Head Start. 607-723-8313.",
+   "org": "family-enrichment-network"
+  },
+  {
+   "name": "Southern Tier Community Center",
+   "text": "gym, pool and after-school care in Endicott. 607-444-3354.",
+   "org": "southern-tier-community-center"
+  },
+  {
+   "name": "YMCA of Broome County",
+   "text": "gym, pool and child care.",
+   "org": "ymca-of-broome-county"
+  }
+ ],
+ "listing_ids": [
+  "P-466",
+  "P-1025",
+  "P-1144",
+  "P-18666"
  ]
 }

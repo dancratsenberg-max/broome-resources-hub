@@ -1,19 +1,15 @@
 {
  "name": "Guthrie Owego (Route 38)",
- "area": "Health care",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "TI-4611",
-  "TI-O012",
-  "TI-O013",
-  "TI-O014",
-  "TI-O015"
+ "aka": [
+  "Guthrie OB-GYN Owego"
  ],
- "lead": "Guthrie's Owego Route 38 office has **family practice, OB/GYN, cardiology, orthopedics and urogynecology**, plus a lab, mammography and X-ray.[s1]",
+ "area": "Health care",
+ "checked": "Dec 22, 2026",
+ "lead": "A Guthrie doctors' office in Owego with **family doctors, women's health, heart and bone doctors, blood tests, X-rays and mammograms**.[s1] Call **607-687-6101** for an appointment.",
  "infobox": [
   [
    "Type",
-   "Medical office (Guthrie)"
+   "Doctors' office"
   ],
   [
    "Address",
@@ -24,51 +20,108 @@
    "607-687-6101"
   ],
   [
-   "Lab hours",
-   "Mon–Thu 8 AM–4:30 PM; Fri 8 AM–2:45 PM"
+   "Lab",
+   "Mon to Thu, 8 AM to 4:30 PM; Fri, 8 AM to 2:45 PM"
   ],
   [
-   "Website",
-   "https://www.guthrie.org/locations/owego-route-38"
+   "Bill questions",
+   "570-887-2600"
   ]
  ],
+ "sections": [
+  {
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**You need to be seen today:** go to walk-in care at Guthrie's Fifth Avenue office, 500 Fifth Ave. Call 607-972-2335 first.",
+    "**A regular doctor:** ask for Family Practice.[s1]",
+    "**You're pregnant, or need birth control or a checkup:** ask for OB/GYN.[s1]",
+    "**Leaking urine or pelvic pain:** ask for Urogynecology.[s1]",
+    "**Heart or bone problems:** ask if you need your doctor to send you first.[s1]"
+   ]
+  },
+  {
+   "id": "tests",
+   "h": "Test hours",
+   "items": [
+    "**Blood work:** Mon to Thu, 8 AM to 4:30 PM; Fri, 8 AM to 2:45 PM.[s1]",
+    "**Mammograms:** Tue, Wed and Fri, 8:30 AM to 4 PM.[s1]",
+    "**X-rays:** Tue, Wed and Fri, 8 AM to 4:15 PM.[s1]",
+    "**No mammograms or X-rays** on the 2nd and 4th Tuesday of the month.[s1]"
+   ]
+  },
+  {
+   "id": "pay",
+   "h": "If you can't pay",
+   "items": [
+    "**Ask for financial assistance** before your visit. Our listing gives the business office as 570-887-2600.",
+    "**No insurance?** You may be able to get Medicaid or a low-cost plan. See [getting insurance](https://tioga.resourcehubs.org/situations/guide/insurance.html).",
+    "**Lower-cost care:** Tioga Opportunities has a Family Health Clinic, 607-687-4222."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Insurance card, if you have one, and ID.",
+    "A list of your medicines.",
+    "For blood work or an X-ray, the order from your doctor."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a doctor](https://tioga.resourcehubs.org/situations/guide/find-doctor.html): taking new patients.",
+    "[You're pregnant](https://tioga.resourcehubs.org/situations/guide/pregnancy.html): care and help.",
+    "[You have a medical bill](https://tioga.resourcehubs.org/situations/guide/medical-bill.html): how to lower it.",
+    "[You need a ride to the doctor](https://tioga.resourcehubs.org/situations/guide/medical-ride.html): your choices.",
+    "[Clinic or ER?](https://tioga.resourcehubs.org/situations/guide/er-or-urgent-care.html): how to decide."
+   ]
+  }
+ ],
+ "programs_title": "Departments",
  "programs": [
   {
-   "name": "Family practice and OB/GYN",
-   "text": "Family practice and OB/GYN visits at this office.[s1]",
+   "name": "Family practice and women's health",
+   "text": "For all ages, and OB/GYN.[s1]",
    "ids": [
-    "TI-4611",
     "TI-0969",
     "TI-2633"
-   ]
+   ],
+   "phone": "607-687-6101"
   },
   {
-   "name": "Cardiology",
-   "text": "Cardiology visits at this office.[s1]",
+   "name": "Heart",
+   "text": "Cardiology.[s1]",
    "ids": [
     "TI-O012"
-   ]
+   ],
+   "phone": "607-687-6101"
   },
   {
-   "name": "Orthopedics",
-   "text": "Orthopedics visits at this office.[s1]",
+   "name": "Bones and joints",
+   "text": "Orthopedics.[s1]",
    "ids": [
     "TI-O013"
-   ]
+   ],
+   "phone": "607-687-6101"
   },
   {
-   "name": "Urogynecology",
-   "text": "Women's pelvic floor and bladder care.[s1]",
+   "name": "Pelvic health",
+   "text": "Urogynecology.[s1]",
    "ids": [
     "TI-O014"
-   ]
+   ],
+   "phone": "607-687-6101"
   },
   {
-   "name": "Lab, mammography and X-ray",
-   "text": "Lab open Mon–Thu 8 AM–4:30 PM and Fri 8 AM–2:45 PM. Mammography and X-ray hours vary by day.[s1]",
+   "name": "Lab, mammograms and X-rays",
+   "text": "See the hours above.[s1]",
    "ids": [
     "TI-O015"
-   ]
+   ],
+   "phone": "607-687-6101"
   }
  ],
  "locations": [
@@ -76,21 +129,56 @@
    "name": "Guthrie Owego Route 38",
    "address": "1246 State Route 38, Owego, NY 13827",
    "phone": "607-687-6101",
+   "hours": "Our listing says Mon to Fri, 8 AM to 5 PM",
    "id": "TI-4611"
   }
  ],
  "help": [
-  "Call 607-687-6101 for appointments."
+  "Call 607-687-6101.",
+  "Say what's wrong and ask for the soonest visit."
  ],
  "call_ahead": [
-  "Guthrie's page doesn't show the address or phone; ours come from our listings. Call to confirm."
+  "Hours may be shorter around the holidays."
  ],
  "sources": [
   {
-   "t": "Guthrie — Owego Route 38",
+   "t": "Guthrie: Owego Route 38",
    "url": "https://www.guthrie.org/locations/owego-route-38",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Other places for care in Tioga County",
+ "partners_intro": "**If the wait is long, try another.**",
+ "partners": [
+  {
+   "name": "Guthrie Owego Fifth Avenue",
+   "text": "walk-in care on weekdays. 607-972-2335.",
+   "org": "guthrie-owego-fifth-avenue"
+  },
+  {
+   "name": "Tioga Opportunities",
+   "text": "Family Health Clinic, low cost. 607-687-4222.",
+   "org": "tioga-opportunities"
+  },
+  {
+   "name": "UHS Primary Care in Tioga",
+   "text": "doctors in Tioga County.",
+   "org": "uhs-primary-care-tioga"
+  },
+  {
+   "name": "Tioga County Public Health",
+   "text": "dental van and shots. 607-687-8600.",
+   "org": "tioga-county-public-health"
+  }
+ ],
+ "listing_ids": [
+  "TI-0969",
+  "TI-2633",
+  "TI-O012",
+  "TI-O013",
+  "TI-O014",
+  "TI-O015",
+  "TI-4611"
  ]
 }

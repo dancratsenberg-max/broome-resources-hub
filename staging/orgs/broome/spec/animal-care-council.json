@@ -1,49 +1,102 @@
 {
  "name": "Animal Care Council",
- "area": "Pets and animals",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-1011",
-  "P-21731",
-  "P-23051"
+ "aka": [
+  "ACC"
  ],
- "lead": "The Animal Care Council in Endicott runs a **low-cost spay/neuter clinic** and a pet adoption center.[s1]",
+ "area": "Pets and animals",
+ "checked": "Dec 23, 2026",
+ "lead": "**Low-cost spaying and neutering for cats, and cats to adopt, in Endicott.** A male is $50 and a female is $80.[s1] **Cats only.**[s1] Fill out [the form](https://www.animalcarecouncil.org/clinic), or leave a message at **607-786-7729**.",
  "infobox": [
   [
    "Type",
-   "Nonprofit"
-  ],
-  [
-   "Address",
-   "131 Washington Ave, Endicott, NY 13760"
+   "Nonprofit cat shelter"
   ],
   [
    "Phone",
-   "607-786-7729 (leave a voicemail)"
+   "607-786-7729 (leave a message)"
   ],
   [
-   "Email",
-   "info@animalcarecouncil.org"
+   "Address",
+   "131 Washington Ave, Endicott"
   ],
   [
-   "Website",
-   "https://www.animalcarecouncil.org"
+   "Clinic",
+   "Wednesdays, by appointment"
+  ],
+  [
+   "Fix a male",
+   "$50"
+  ],
+  [
+   "Fix a female",
+   "$80"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Spay/neuter clinic",
-   "text": "By appointment on Wednesdays. Prices listed: spay $80, neuter $50, rabies vaccine $10.[s1]",
-   "ids": [
-    "P-23051"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** fill out [the clinic form](https://www.animalcarecouncil.org/clinic). They'll email you what to do next.[s1] Check your junk folder.",
+    "**No internet?** Leave your name and number at 607-786-7729. They call back within 72 hours.[s2]",
+    "**Your cat is sick or hurt?** This isn't an emergency vet. See the guide below."
    ]
   },
   {
-   "name": "Adoptions",
-   "text": "By appointment. The adoption center is open Tuesday and Thursday 3:30–6:30 PM.[s1]",
-   "ids": [
-    "P-1011"
+   "id": "fix",
+   "h": "Getting a cat fixed",
+   "items": [
+    "**Wednesdays only, with an appointment.**[s1]",
+    "**A rabies shot is $10 more.**[s2] New York law says cats need one.",
+    "**Read the email they send you** before the day.[s1]"
    ]
+  },
+  {
+   "id": "adopt",
+   "h": "Adopting a cat",
+   "items": [
+    "**Kittens are $85. Adult cats are $60.**[s3]",
+    "**Apply online.** They take a day to a week to look at it.[s3]",
+    "**Then book a 30-minute visit.**[s3]"
+   ]
+  },
+  {
+   "id": "give",
+   "h": "If you can't keep your cat",
+   "items": [
+    "**Ask about giving one up.** There's a page for it on their site.[s2] Do it early, because space runs out.",
+    "**Is it food or a vet bill that's the problem?** You may be able to keep your cat. See the guides below."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You can't afford the vet](https://broome.resourcehubs.org/situations/guide/pet-vet-care.html): low-cost help.",
+    "[You might have to give up your pet](https://broome.resourcehubs.org/situations/guide/pet-housing-crisis.html): try this first.",
+    "[Your pet is lost](https://broome.resourcehubs.org/situations/guide/pet-lost-found.html): what to do now.",
+    "[You need pet food or basics](https://broome.resourcehubs.org/situations/guide/pet-basics.html): where to get them."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Fixing cats",
+   "text": "Fill out the form.[s1]",
+   "ids": [
+    "P-23051"
+   ],
+   "phone": "607-786-7729"
+  },
+  {
+   "name": "Shelter and adoption",
+   "text": "By appointment.[s3]",
+   "ids": [
+    "P-1011",
+    "P-21731"
+   ],
+   "phone": "607-786-7729"
   }
  ],
  "locations": [
@@ -51,19 +104,52 @@
    "name": "Animal Care Council",
    "address": "131 Washington Ave, Endicott, NY 13760",
    "phone": "607-786-7729",
-   "hours": "Tue and Thu 3:30–6:30 PM; Wed clinic by appointment",
-   "id": "P-1011"
+   "hours": "By appointment"
   }
  ],
  "help": [
-  "Call 607-786-7729 and leave a voicemail. They'll call back within 72 hours.[s1]"
+  "Use the form, or leave a message at 607-786-7729."
+ ],
+ "call_ahead": [
+  "Don't just show up. You need an appointment."
  ],
  "sources": [
   {
-   "t": "Animal Care Council — home page",
+   "t": "Animal Care Council: Clinic",
+   "url": "https://www.animalcarecouncil.org/clinic",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Animal Care Council",
    "url": "https://www.animalcarecouncil.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Animal Care Council: Adopt",
+   "url": "https://www.animalcarecouncil.org/adopt",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other help with pets",
+ "partners_intro": "**Have a dog? Start here.**",
+ "partners": [
+  {
+   "name": "Broome County Humane Society",
+   "text": "dogs and cats: adoption and more.",
+   "org": "broome-county-humane-society"
+  },
+  {
+   "name": "Food Bank of the Southern Tier",
+   "text": "some pantries have pet food. Check the map.",
+   "org": "food-bank-of-the-southern-tier"
+  }
+ ],
+ "listing_ids": [
+  "P-23051",
+  "P-1011",
+  "P-21731"
  ]
 }

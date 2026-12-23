@@ -1,63 +1,158 @@
 {
- "name": "First Presbyterian Church of Johnson City — Food Pantry",
- "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-27284",
-  "P-092",
-  "P-20403"
+ "name": "First Presbyterian Church of Johnson City: This Day program",
+ "aka": [
+  "This Day",
+  "First Presbyterian food pantry"
  ],
- "lead": "First Presbyterian Church in Johnson City runs a **food pantry three days a week**. Ring the bell for service.[s1]",
+ "area": "Food and basic needs",
+ "checked": "Dec 23, 2026",
+ "lead": "**Food, clothes, a shower and a hot meal, all in one place in Johnson City. It's free.**[s1] Come Monday to Wednesday, 10 AM to 2 PM. **Ring the doorbell.**[s1] Call **607-797-0836**.",
  "infobox": [
   [
    "Type",
-   "Church food pantry"
-  ],
-  [
-   "Address",
-   "2 Main St, Johnson City, NY 13790"
+   "Church help center"
   ],
   [
    "Phone",
-   "(607) 797-0836"
+   "607-797-0836"
   ],
   [
-   "Pantry hours",
-   "Mon–Wed 10 AM–2 PM (ring the bell); Thursday by appointment"
+   "Address",
+   "2 Main St, Johnson City"
+  ],
+  [
+   "Hours",
+   "Mon to Wed, 10 AM to 2 PM"
+  ],
+  [
+   "Hot meal",
+   "Wed, 4:30 PM. Doors open at 4"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** go Monday, Tuesday or Wednesday and ring the bell.",
+    "**Hungry on a Wednesday?** Dinner is all you can eat.[s1] Just show up at 4.",
+    "**Want a shower?** Call first. Our listing says you need a time."
+   ]
+  },
+  {
+   "id": "what",
+   "h": "What you can get",
+   "items": [
+    "**Food** to take home.[s1]",
+    "**Clothes** and things for your home.[s1]",
+    "**Soap, shampoo and other basics.**[s1]",
+    "**A shower.**[s1]",
+    "**Help finding shelter,** and someone to speak up for you.[s1]"
+   ]
+  },
+  {
+   "id": "how",
+   "h": "Good to know",
+   "items": [
+    "**No rules are listed about who can come.**[s1]",
+    "**They don't have it?** They work with 43 other groups and can send you to one.[s1]",
+    "**What they have changes,** because people donate it."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Bags.",
+    "Sizes, if you need clothes.",
+    "A towel for a shower, if you have one."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food tonight](https://broome.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need a shower or laundry](https://broome.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): where to go.",
+    "[You need clothes](https://broome.resourcehubs.org/situations/guide/clothing.html): more free places.",
+    "[You need a place to sleep](https://broome.resourcehubs.org/situations/guide/shelter.html): who to call.",
+    "[You're sleeping outside](https://broome.resourcehubs.org/situations/guide/sleeping-outside.html): how to stay safe."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
  "programs": [
   {
-   "name": "Food pantry",
-   "text": "Open Mon–Wed 10 AM–2 PM (ring the bell); Thursday by appointment.[s1]",
+   "name": "Daytime help",
+   "text": "Food, clothes and showers.[s1]",
    "ids": [
-    "P-27284",
     "P-092",
+    "P-27284"
+   ],
+   "phone": "607-797-0836"
+  },
+  {
+   "name": "Wednesday dinner",
+   "text": "4:30 PM.[s1]",
+   "ids": [
     "P-20403"
-   ]
+   ],
+   "phone": "607-797-0836"
   }
  ],
  "locations": [
   {
-   "name": "First Presbyterian Church of Johnson City — Food Pantry",
+   "name": "First Presbyterian Church",
    "address": "2 Main St, Johnson City, NY 13790",
-   "phone": "(607) 797-0836",
-   "hours": "Mon–Wed 10 AM–2 PM (ring the bell); Thursday by appointment",
-   "id": "P-27284"
+   "phone": "607-797-0836",
+   "hours": "Mon to Wed, 10 AM to 2 PM; hot meal Wed, 4:30 PM"
   }
  ],
  "help": [
-  "Call (607) 797-0836 before you go.[s1]"
+  "Ring the bell at 2 Main St, or call 607-797-0836."
  ],
  "call_ahead": [
-  "Hours come from a county food list dated May 2025; call before you go."
+  "Holiday hours aren't posted. Call before you go this week or next."
  ],
  "sources": [
   {
-   "t": "SUNY Broome — Broome County Food Resources (list dated May 16, 2025)",
-   "url": "https://sunybroome.edu/wp-content/uploads/2025/10/Broome-County-Food-Resources.pdf",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "First Presbyterian Church of Johnson City: This Day",
+   "url": "https://firstpresjc.com/this-day/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "If they're closed today",
+ "partners_intro": "**These are open other days.**",
+ "partners": [
+  {
+   "name": "Katie's Closet and pantry",
+   "text": "Mondays and Thursdays, no ID. 607-722-2308.",
+   "org": "katies-clothing-closet"
+  },
+  {
+   "name": "Salvation Army",
+   "text": "food, clothes and meals.",
+   "org": "salvation-army-binghamton"
+  },
+  {
+   "name": "Food pantries in Broome",
+   "text": "who's open, by town.",
+   "org": "broome-food-pantries-and-community-meals"
+  },
+  {
+   "name": "United Presbyterian Overnight Center",
+   "text": "a warm place to spend the night. 607-722-4219.",
+   "org": "united-presbyterian-church-overnight-center"
+  }
+ ],
+ "listing_ids": [
+  "P-092",
+  "P-27284",
+  "P-20403"
  ]
 }

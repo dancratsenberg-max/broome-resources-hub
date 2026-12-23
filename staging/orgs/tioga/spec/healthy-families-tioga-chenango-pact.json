@@ -1,74 +1,131 @@
 {
  "name": "Healthy Families Tioga-Chenango PACT (Guthrie Lourdes)",
  "aka": [
-  "Parents and Children Together",
   "PACT",
-  "Healthy Families PACT"
+  "Parents and Children Together"
  ],
  "area": "Pregnancy, babies and parenting",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "TI-1864",
-  "TI-2123",
-  "TI-4456"
- ],
- "lead": "**Healthy Families Tioga-Chenango PACT** (Parents and Children Together) is a Healthy Families New York **home visiting program** run by Guthrie Lourdes for families in Tioga and Chenango counties.[s1] Its home visitors are certified Parent Educators through the Parents As Teachers National Center.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Pregnant, or have a new baby? Someone friendly can come to your home to help.** They bring toys, books and ideas, and help you find diapers, food or a doctor. You can keep going until your child turns 5.[s1] Call **607-321-4810**.",
  "infobox": [
   [
    "Type",
-   "Home visiting program for families"
+   "Home visits for families"
   ],
   [
    "Run by",
    "Guthrie Lourdes"
   ],
   [
-   "Tioga phone",
+   "Tioga and Chenango",
    "607-321-4810"
   ],
   [
-   "Serves",
-   "Tioga and Chenango counties (a separate PACT serves Broome)"
+   "Best time to join",
+   "While pregnant, or before 3 months"
+  ],
+  [
+   "Ends",
+   "When your child turns 5"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Home visits for parents",
-   "text": "Trained home visitors work with parents at home, using proven parenting curricula.[s1]",
-   "ids": [
-    "TI-1864",
-    "TI-2123",
-    "TI-4456"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 607-321-4810. Say, \"I'm pregnant,\" or \"I have a new baby, and I want to know about home visits.\"",
+    "**Do it early.** Their sign-up form is for people who are pregnant or have a baby under 3 months.[s1]",
+    "**Baby's older than that?** Call anyway. They may take you, or know who will."
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "What a visit is like",
+   "items": [
+    "**They bring things to do** with your baby: toys, books and activities.[s1]",
+    "**They check how your child is growing and learning,** and tell you early if something needs a closer look.[s1]",
+    "**They help you find other help** close by.[s1]",
+    "**It isn't an inspection.** You don't have to clean up first."
+   ]
+  },
+  {
+   "id": "ask",
+   "h": "Good to ask",
+   "items": [
+    "\"Is it free?\" Our listing says yes.",
+    "\"Can the baby's dad or grandma be there?\"",
+    "\"Can we meet somewhere else, not my house?\""
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're pregnant](https://tioga.resourcehubs.org/situations/guide/pregnancy.html): who can help.",
+    "[You just had a baby](https://tioga.resourcehubs.org/situations/guide/newborn-postpartum.html): help for you, too.",
+    "[You need formula today](https://tioga.resourcehubs.org/situations/guide/formula-today.html): where to get some.",
+    "[You need baby things](https://tioga.resourcehubs.org/situations/guide/baby-supplies.html): diapers, cribs and clothes.",
+    "[Parenting is hard right now](https://tioga.resourcehubs.org/situations/guide/parenting.html): classes and support."
    ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Home visits in Tioga",
+   "text": "Call to sign up.[s1]",
+   "ids": [
+    "TI-4456",
+    "TI-1864",
+    "TI-2123"
+   ],
+   "phone": "607-321-4810"
+  }
+ ],
+ "locations": [],
  "help": [
-  "Call 607-321-4810 to learn more about PACT in Tioga County.[s1]"
+  "Call 607-321-4810.",
+  "No answer? Leave your name, number and a good time to call."
  ],
  "call_ahead": [
-  "One of our listings shows 607-687-6145 for Tioga PACT; Guthrie's page gives 607-321-4810. Call to confirm."
- ],
- "partners_title": "Related pages",
- "partners": [
-  {
-   "name": "Cornell Cooperative Extension of Tioga County",
-   "org": "cce-tioga",
-   "text": "Family Resource Center playgroups and parenting classes.",
-   "ids": []
-  },
-  {
-   "name": "Tioga Opportunities",
-   "org": "tioga-opportunities",
-   "text": "Runs WIC for pregnant people, babies and young children.",
-   "ids": []
-  }
+  "Offices close for Christmas and New Year's. If you leave a message this week, they may call back after the holiday."
  ],
  "sources": [
   {
-   "t": "Guthrie — Parents and Children Together (PACT)",
+   "t": "Guthrie: Parents and Children Together (PACT)",
    "url": "https://www.guthrie.org/services-treatments/parents-and-children-together-pact",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other help for new parents",
+ "partners_intro": "**Healthy Families is a state program. In Tioga, Guthrie Lourdes runs it. These can help too.**",
+ "partners": [
+  {
+   "name": "Family Enrichment Network",
+   "text": "child care, Head Start and more. 607-687-6721.",
+   "org": "family-enrichment-network"
+  },
+  {
+   "name": "Tioga County Public Health",
+   "text": "shots and help for kids under 3 who need extra support.",
+   "org": "tioga-county-public-health"
+  },
+  {
+   "name": "Tioga County DSS",
+   "text": "SNAP, Medicaid and cash help. 607-687-8300.",
+   "org": "tioga-county-dss"
+  },
+  {
+   "name": "Tioga Opportunities",
+   "text": "WIC, housing and help with bills. 607-687-4222.",
+   "org": "tioga-opportunities"
+  }
+ ],
+ "listing_ids": [
+  "TI-4456",
+  "TI-1864",
+  "TI-2123"
  ]
 }

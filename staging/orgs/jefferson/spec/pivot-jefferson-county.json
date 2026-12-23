@@ -1,96 +1,204 @@
 {
  "name": "PIVOT (Alcohol & Substance Abuse Council of Jefferson County)",
  "aka": [
-  "ASAC",
-  "Alcohol and Substance Abuse Council of Jefferson County",
-  "PIVOT"
+  "Pivot",
+  "ASAC"
  ],
  "area": "Recovery and mental health",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-9664",
-  "JE-4468",
-  "JE-4498",
-  "JE-4558",
-  "JE-5419",
-  "JE-2863",
-  "JE-4469"
- ],
- "related_ids": [
-  "JE-4469"
- ],
- "lead": "PIVOT, the Alcohol & Substance Abuse Council of Jefferson County, works on **preventing substance use and problem gambling** and offers information, services and programs from offices in Watertown and Lowville.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "Pivot runs the **class you need after a DWI**, helps kids in school who are struggling, and works to keep people off drugs and alcohol. Call **315-788-4660**.[s1] [s2]",
  "infobox": [
   [
    "Type",
    "Nonprofit"
   ],
   [
-   "Watertown office",
-   "167 Polk St, Suite 320 (Marcy Building), Watertown, NY 13601"
+   "Watertown",
+   "167 Polk St, Suite 320, Watertown, NY 13601"
   ],
   [
    "Phone",
-   "315.788.4660"
+   "315-788-4660"
+  ],
+  [
+   "Recovery center (Anchor)",
+   "315-836-3460"
+  ],
+  [
+   "Help through your job",
+   "315-788-4790"
   ],
   [
    "Lowville office",
-   "7714 Number Three Road, Lowville, NY 13367"
-  ],
-  [
-   "Website",
-   "https://pivot2health.com"
+   "7714 Number Three Rd, Lowville, NY 13367"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Prevention",
-   "text": "Prevention and health services, including student assistance in schools.[s1]",
-   "ids": [
-    "JE-4498",
-    "JE-4558"
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**You got a DWI:** see the class below.",
+    "**You're in recovery, or want to be:** call the Anchor Recovery Center, 315-836-3460. The people there have been through it. Families can come too.[s1]",
+    "**Your child is struggling at school:** Pivot has counselors in nine school districts. Ask your school, or call 315-788-4660.[s2]",
+    "**You need treatment now:** Pivot isn't the place for detox. See Samaritan Addiction Services and Community Services below.",
+    "**You need to talk to someone tonight:** the state HOPEline is open day and night, 877-846-7369.[s3] It's for gambling, too.",
+    "**Your job has Pivot's assistance program:** free short-term counseling for you and your family. 315-788-4790.[s1]"
    ]
   },
   {
-   "name": "Impaired Driver Program",
-   "text": "For Jefferson and Lewis counties.",
-   "ids": [
-    "JE-5419"
+   "id": "dwi",
+   "h": "The DWI class (Impaired Driver Program)",
+   "items": [
+    "**Who:** people convicted of driving after drinking or using drugs. Ask the DMV if you can take it.[s1]",
+    "**Sign up at the DMV,** not at Pivot.[s1]",
+    "**Cost:** $233. Pay with cash (exact amount), a check or a money order.[s1]",
+    "**Can't pay it all at once?** Call 315-788-4660 and ask about payments.[s1]",
+    "**When:** 16 hours over 7 weeks, starting at 6 PM.[s1]",
+    "**Where:** 167 Polk St, Watertown.[s1]",
+    "**Call 315-788-4660 for the next start date.**[s1]"
    ]
   },
   {
-   "name": "Employee Assistance Services",
-   "text": "",
-   "ids": [
-    "JE-2863"
+   "id": "youth",
+   "h": "Kids, teens and older adults",
+   "items": [
+    "**Youth Alliance:** teams for ages 9 to 25 who want to make a difference.[s1]",
+    "**In school:** help with stress, grief, anger, family problems, vaping, drinking and drugs.[s2]",
+    "**WISE, for older adults:** lessons on staying healthy and using medicine safely.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**For the DWI class:** your DMV or court papers, and your payment.",
+    "**For help at school:** your child's school and grade.",
+    "**For a court-ordered evaluation:** call first and ask if they do the one you need. Their website doesn't say."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You have a DWI or lost your license](https://jefferson.resourcehubs.org/situations/guide/license-suspended.html): getting it back.",
+    "[You want to stop drinking](https://jefferson.resourcehubs.org/situations/guide/alcohol.html): safe ways to do it.",
+    "[Someone you love is using](https://jefferson.resourcehubs.org/situations/guide/loved-one-using.html): what helps.",
+    "[You can't stop gambling](https://jefferson.resourcehubs.org/situations/guide/gambling.html): free help.",
+    "[You want a meeting tonight](https://jefferson.resourcehubs.org/situations/guide/meeting-tonight.html): times and places.",
+    "[Your child is having trouble at school](https://jefferson.resourcehubs.org/situations/guide/school-problems.html): who can help."
    ]
   }
+ ],
+ "programs_title": "Services",
+ "programs": [
+  {
+   "name": "DWI class",
+   "text": "16 hours, $233.[s1]",
+   "ids": [
+    "JE-5419"
+   ],
+   "phone": "315-788-4660"
+  },
+  {
+   "name": "Prevention and school counseling",
+   "text": "For kids, teens and families.[s2]",
+   "ids": [
+    "JE-4498",
+    "JE-4558",
+    "JE-4468"
+   ],
+   "phone": "315-788-4660"
+  },
+  {
+   "name": "Help through your job",
+   "text": "Free if your employer has signed up.[s1]",
+   "ids": [
+    "JE-2863"
+   ],
+   "phone": "315-788-4790"
+  }
+ ],
+ "related_ids": [
+  "JE-4469"
  ],
  "locations": [
   {
    "name": "Watertown office",
    "address": "167 Polk St, Suite 320, Watertown, NY 13601",
-   "phone": "315.788.4660",
+   "phone": "315-788-4660",
+   "hours": "Call first",
    "id": "JE-9664"
   },
   {
    "name": "Lowville office",
-   "address": "7714 Number Three Road, Lowville, NY 13367",
-   "phone": "315.788.4660"
+   "address": "7714 Number Three Rd, Lowville, NY 13367",
+   "phone": "315-788-4660",
+   "hours": "Call first"
   }
  ],
  "help": [
-  "Call 315.788.4660.[s1]"
+  "Call 315-788-4660.",
+  "For the DWI class, go to the DMV first."
  ],
  "call_ahead": [
-  "PIVOT's home page doesn't list hours or program details; program names come from our listings."
+  "Office hours aren't posted."
  ],
  "sources": [
   {
-   "t": "PIVOT — home page",
-   "url": "https://pivot2health.com/",
+   "t": "Pivot: Programs",
+   "url": "https://www.pivot2health.com/programs",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Pivot: Student Assistance",
+   "url": "https://www.pivot2health.com/students",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Pivot: Resources",
+   "url": "https://www.pivot2health.com/resources",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps with drugs, alcohol and stress",
+ "partners_intro": "**Pivot teaches and prevents. These places treat.**",
+ "partners": [
+  {
+   "name": "Samaritan Addiction Services",
+   "text": "treatment in Watertown.",
+   "org": "samaritan-addiction-services"
+  },
+  {
+   "name": "Jefferson County Community Services",
+   "text": "the county office that points you to the right program.",
+   "org": "jefferson-county-community-services"
+  },
+  {
+   "name": "THRIVE Wellness and Recovery",
+   "text": "treatment, with medicine if you need it.",
+   "org": "thrive-wellness-and-recovery"
+  },
+  {
+   "name": "ACR Health",
+   "text": "Narcan and clean supplies.",
+   "org": "acr-health-watertown"
+  },
+  {
+   "name": "AA in Jefferson County",
+   "text": "free meetings.",
+   "org": "aa-jefferson-county"
+  }
+ ],
+ "listing_ids": [
+  "JE-5419",
+  "JE-4498",
+  "JE-4558",
+  "JE-4468",
+  "JE-2863",
+  "JE-9664"
  ]
 }

@@ -1,92 +1,252 @@
 {
  "name": "Broome County Transit",
- "aka": "BC Transit",
- "area": "Transportation",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-038",
-  "P-21564",
-  "P-9453",
-  "P-931",
-  "P-020",
-  "P-21477"
+ "aka": [
+  "BC Transit",
+  "the bus"
  ],
- "lead": "BC Transit is Broome County's public bus system: **routed buses, BC Lift ADA buses, BC Country rural buses** and the Office for Aging Mini Bus.[s1]",
+ "area": "Transportation",
+ "checked": "Dec 22, 2026",
+ "lead": "**The bus in Broome County. $2 a ride, or $1 if you're 65 or older, disabled, a veteran or on Medicare.** There's also a door-to-door bus for people with disabilities, and one for the country. For bus times, call **607-778-1692**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "County public transit"
+   "County bus system"
   ],
   [
-   "Address",
-   "Public Transportation Facility, 413 Old Mill Rd, Vestal, NY 13850"
-  ],
-  [
-   "General information",
-   "607-763-4464"
-  ],
-  [
-   "Schedule information",
+   "Bus times",
    "607-778-1692"
   ],
   [
-   "Website",
-   "https://broomecountyny.gov/transit"
+   "Main office",
+   "607-763-4464"
+  ],
+  [
+   "Regular ride",
+   "$2"
+  ],
+  [
+   "Reduced ride",
+   "$1"
+  ],
+  [
+   "Under 5",
+   "Free, with an adult"
+  ],
+  [
+   "Main station",
+   "BC Junction, 81 Chenango St, Binghamton"
+  ],
+  [
+   "No buses",
+   "Christmas Day and New Year's Day"
   ]
  ],
+ "sections": [
+  {
+   "id": "holiday",
+   "h": "Christmas week",
+   "items": [
+    "**December 24:** buses stop early. The last ones leave the Junction around 5 PM, and some rides back end sooner.[s1]",
+    "**December 25 and January 1:** no buses.[s1]"
+   ]
+  },
+  {
+   "id": "fares",
+   "h": "What it costs",
+   "items": [
+    "**One ride:** $2. Reduced: $1.[s2]",
+    "**All day:** $5. You can buy it on the bus.[s2]",
+    "**7 days:** $25.[s2]",
+    "**31 days:** $70. Reduced or student: $44.[s2]",
+    "**Changing buses:** free, if you go straight from one to the next.[s2]",
+    "**Paying cash:** bring exact change. No pennies. If you pay too much you get a change card, not cash.[s2]"
+   ]
+  },
+  {
+   "id": "reduced",
+   "h": "Get the $1 fare",
+   "items": [
+    "**Who:** 65 or older, a disability, Medicare, a BC Lift card, or a U.S. military veteran.[s2]",
+    "**Show a card every time.** A Medicare card or BC Lift card works.[s2] Call 607-763-4464 to ask about a disability or veteran card.",
+    "**Medicaid alone doesn't count,** our listing says.",
+    "**SUNY Broome student?** Our listing says your student ID is your bus pass."
+   ]
+  },
+  {
+   "id": "lift",
+   "h": "You can't use the regular bus",
+   "items": [
+    "**BC Lift:** for people whose disability keeps them off the regular bus. $3 a ride.[s3]",
+    "**Apply first.** You and your doctor or nurse fill out a form.[s3]",
+    "**Book a ride:** 607-275-5155.[s6] Or call 607-763-4464 and press 2.[s3]",
+    "**When to call:** 1 business day to 7 days ahead. To cancel, call at least an hour before.[s6]",
+    "**Hours:** Mon to Fri, 5:30 AM to 10 PM; Sat, 5:30 AM to 6 PM; Sun, 9 AM to 5 PM.[s3]",
+    "**Your helper rides free.** Say so when you book.[s3]"
+   ]
+  },
+  {
+   "id": "country",
+   "h": "You live outside town",
+   "items": [
+    "**BC Country:** picks you up in places like Whitney Point, Windsor, Harpursville, Conklin, Kirkwood and Maine. Mon to Fri.[s4]",
+    "**Book it:** 607-275-5142, 8 AM to 4 PM. Call 2 to 7 days ahead, not counting weekends.[s4]",
+    "**Cost:** $3.50. $2.50 with proof of a disability.[s4]"
+   ]
+  },
+  {
+   "id": "sixty",
+   "h": "You're 60 or older",
+   "items": [
+    "**OFA Mini Bus:** weekdays, 9 AM to 4 PM. They ask for $2.50, but nobody is turned away for not paying.[s5]",
+    "**First get a free Office for Aging ID card:** 607-778-2411.[s5]",
+    "**Then book:** 607-275-5164. Call 1 business day to 1 week ahead.[s7]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need to use the bus](https://broome.resourcehubs.org/situations/guide/bus.html): routes, passes and the $1 fare.",
+    "[You need a ride right now](https://broome.resourcehubs.org/situations/guide/need-a-ride-now.html): who to call.",
+    "[You need a ride to the doctor](https://broome.resourcehubs.org/situations/guide/medical-ride.html): free with Medicaid, and more.",
+    "[You have a disability and need a ride](https://broome.resourcehubs.org/situations/guide/paratransit-accessible.html): door-to-door rides.",
+    "[You need to get to work](https://broome.resourcehubs.org/situations/guide/ride-to-work.html): ways to get there."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
-   "name": "Routed buses",
-   "text": "Regular bus routes, with an online trip planner, the GoPass app and a GPS bus tracker.[s1]",
+   "name": "City buses",
+   "text": "Binghamton, Johnson City, Endicott, Endwell and Vestal, from our listing.",
    "ids": [
     "P-038"
-   ]
+   ],
+   "phone": "607-778-1692"
   },
   {
    "name": "BC Lift",
-   "text": "ADA buses for people who can't use the regular bus.[s1]"
+   "text": "For people with disabilities.[s3]",
+   "ids": [
+    "P-020"
+   ],
+   "phone": "607-763-4464"
   },
   {
    "name": "BC Country",
-   "text": "Rural bus service.[s1]",
-   "phone": "607-275-5142",
+   "text": "Rural rides.[s4]",
    "ids": [
     "P-9453"
-   ]
+   ],
+   "phone": "607-275-5142"
   },
   {
-   "name": "OFA Mini Bus",
-   "text": "Shared rides for older adults with an Office for Aging ID card.[s1]"
+   "name": "Bus station",
+   "text": "Greyhound and other long-distance buses leave from here too, from our listing.",
+   "ids": [
+    "P-21477"
+   ],
+   "phone": "607-778-1692"
   },
   {
-   "name": "Language access",
-   "text": "Translation services for riders.",
+   "name": "Help in your language",
+   "text": "Ask for a translator.",
    "ids": [
     "P-931"
-   ]
+   ],
+   "phone": "607-763-4464"
   }
  ],
  "locations": [
   {
-   "name": "Public Transportation Facility",
+   "name": "BC Transit office",
    "address": "413 Old Mill Rd, Vestal, NY 13850",
    "phone": "607-763-4464",
+   "hours": "Our listing says Mon to Fri, 8 AM to 4 PM",
    "id": "P-21564"
   }
  ],
  "help": [
-  "For bus times, call 607-778-1692 or use the trip planner on the BC Transit website.[s1]",
-  "Check the service alerts page for detours and delays.[s1]"
+  "For bus times, call 607-778-1692.",
+  "To apply for BC Lift, call 607-763-4464."
  ],
  "call_ahead": [
-  "The BC Transit home page doesn't show fares or reduced-fare rules. Ask at 607-763-4464 about reduced fares for older adults, people with disabilities and students."
+  "Buses can be late or skip a trip. Check [the alerts](https://broomecountyny.gov/transit) before you go."
  ],
  "sources": [
   {
-   "t": "Broome County Transit",
+   "t": "BC Transit",
    "url": "https://broomecountyny.gov/transit",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "BC Transit: Fares",
+   "url": "https://broomecountyny.gov/transit/fares",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "BC Transit: BC Lift",
+   "url": "https://broomecountyny.gov/transit/bc-lift-ada-home",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "BC Transit: BC Country",
+   "url": "https://broomecountyny.gov/transit/bccountry",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "BC Transit: OFA Mini Bus",
+   "url": "https://broomecountyny.gov/transit/ofa-home",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "BC Transit: Book a BC Lift ride",
+   "url": "https://broomecountyny.gov/transit/bc-lift-ada-reserve",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "BC Transit: Book the OFA Mini Bus",
+   "url": "https://broomecountyny.gov/transit/ofa-reserve",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Other ways to get a ride",
+ "partners_intro": "**If the bus doesn't work for you.**",
+ "partners": [
+  {
+   "name": "Getthere",
+   "text": "helps you find a ride, and may help pay. 607-296-2509.",
+   "org": "getthere-rural-health-network"
+  },
+  {
+   "name": "Broome County Office for Aging",
+   "text": "rides if you're 60 or older. 607-778-2411.",
+   "org": "broome-county-office-for-aging"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "rides to the doctor with Medicaid. 607-778-1100.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "ACHIEVE",
+   "text": "for people with developmental disabilities.",
+   "org": "achieve"
+  }
+ ],
+ "listing_ids": [
+  "P-038",
+  "P-020",
+  "P-9453",
+  "P-21477",
+  "P-931",
+  "P-21564"
  ]
 }

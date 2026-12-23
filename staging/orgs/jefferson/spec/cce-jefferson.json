@@ -1,26 +1,16 @@
 {
  "name": "Cornell Cooperative Extension of Jefferson County",
- "aka": "CCE Jefferson",
- "area": "Community and technology",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "JE-1887",
-  "JE-10474",
-  "JE-10475",
-  "JE-4476",
-  "JE-4654",
-  "JE-10476",
-  "JE-11175",
-  "JE-11177",
-  "JE-11178",
-  "JE-5965",
-  "JE-9766"
+ "aka": [
+  "CCE Jefferson",
+  "Cooperative Extension"
  ],
- "lead": "Cornell Cooperative Extension of Jefferson County (also known as CCE Jefferson) offers workshops and programs from **gardening and canning to parenting and youth development**, including 4-H and 4-H Camp Wabasso, nutrition, agriculture, energy, and **programs for military families**.[s1]",
+ "area": "Community and technology",
+ "checked": "Dec 22, 2026",
+ "lead": "Low-cost classes and free advice on **gardening, food, parenting, energy bills and farming**, plus **4-H, after-school programs and a summer camp** for kids. It also works with military families at Fort Drum. Call **315-788-8450**.[s1]",
  "infobox": [
   [
    "Type",
-   "Nonprofit educational organization"
+   "Nonprofit"
   ],
   [
    "Address",
@@ -32,102 +22,310 @@
   ],
   [
    "Hours",
-   "Mon–Fri 8:30 AM–4:30 PM"
+   "Monday to Friday, 8:30 AM to 4:30 PM"
+  ],
+  [
+   "Email",
+   "jefferson@cornell.edu"
   ],
   [
    "Website",
    "https://cce.cornell.edu/jefferson"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "What do you need?",
+   "items": [
+    "**Lower heating or electric bills:** a free energy advisor can look at what you qualify for, like EmPower+.[s2]",
+    "**Vouchers for fruit and vegetables:** go to six weekly classes and get $25 each time, up to $150. A doctor or community group has to refer you.[s3]",
+    "**Medicaid and need housing, rides or food:** ask for a free screening. They help you connect with services.[s3]",
+    "**A parenting class,** including one that may meet a court order: see below.[s4]",
+    "**Help breastfeeding:** by phone, in person or online.[s4]",
+    "**Something for your kids to do:** 4-H clubs, after-school programs or camp.[s5]",
+    "**A garden problem:** bring a soil sample.[s6]"
+   ]
+  },
+  {
+   "id": "parenting",
+   "h": "Parenting classes",
+   "items": [
+    "**After a separation or divorce:** one 3-hour class, $75. It may meet a court order. **Ask the court first if this class counts.**[s4]",
+    "**Grandparents and relatives raising kids:** Parenting the Second Time Around. 6 hours, $150.[s4]",
+    "**Other classes by age,** birth to 18: most cost $150 in total.[s4]",
+    "**Can't get there?** They can come to you.[s4]",
+    "**Can't afford it?** Ask if there's help with the fee."
+   ]
+  },
+  {
+   "id": "kids",
+   "h": "For kids and teens",
+   "items": [
+    "**4-H clubs,** ages 5 to 19: animals, science, cooking, leadership and more.[s5]",
+    "**After school:** in 19 schools in Jefferson and Lewis counties.[s5]",
+    "**4-H Camp Wabasso,** Redwood: day and overnight camp, ages 6 to 16. **Ask about scholarships.** They gave more than 100 in 2026.[s7]",
+    "**CARE,** ages 10 to 13 and their caregivers: talking about hard things and growing up.[s5]"
+   ]
+  },
+  {
+   "id": "food",
+   "h": "Food and gardening",
+   "items": [
+    "**Soil pH test:** free for up to 3 samples. Drop off weekdays, 8:30 AM to 4 PM.[s6]",
+    "**Canning and preserving:** classes in the growing season. Call for dates.",
+    "**Eating well for less:** free or low-cost workshops.[s3]",
+    "**A dietitian,** if you have a Medicaid managed care plan.[s3]",
+    "**Farmers markets and farm stands:** see the [Local Food Guide](https://www.jcnylocalfoods.org/).[s8]"
+   ]
+  },
+  {
+   "id": "military",
+   "h": "Military families",
+   "items": [
+    "4-H clubs meet on Fort Drum, in the School Age Centers and Teen Programs.[s9]",
+    "They also support Fort Drum programs for money, moving, and family life. Call Army Community Service to sign up.[s9]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Energy help:** recent heating and electric bills, and proof of income.",
+    "**A court-ordered class:** your court papers.",
+    "**Soil test:** two cups of dry soil in a clean bag or plastic container, not metal.[s6]",
+    "**Kids' programs:** your child's birthday, school and health information."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want to be a calmer parent](https://jefferson.resourcehubs.org/situations/guide/parenting.html): classes by age.",
+    "[You're having trouble with heat costs](https://jefferson.resourcehubs.org/situations/guide/heat.html): an energy advisor.",
+    "[You want to eat well on a budget](https://jefferson.resourcehubs.org/situations/guide/cook-budget.html): workshops and vouchers.",
+    "[You're in a military family](https://jefferson.resourcehubs.org/situations/guide/military-family.html): 4-H on post.",
+    "[You need child care](https://jefferson.resourcehubs.org/situations/guide/childcare.html): after-school programs.",
+    "[You want to sell food you make](https://jefferson.resourcehubs.org/situations/guide/sell-homemade-food.html): food business help.",
+    "[You want to start a business](https://jefferson.resourcehubs.org/situations/guide/start-business.html): help for farm and food businesses.",
+    "[You just had a baby](https://jefferson.resourcehubs.org/situations/guide/newborn-postpartum.html): breastfeeding help."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
  "programs": [
   {
-   "name": "Agriculture and natural resources",
-   "text": "Including the Tri-County Ag Team.[s1]",
+   "name": "Main office",
+   "text": "General questions.[s1]",
+   "ids": [
+    "JE-1887",
+    "JE-5965"
+   ],
+   "phone": "315-788-8450"
+  },
+  {
+   "name": "Parenting, babies and military families",
+   "text": "Classes, home visits and breastfeeding help.[s4]",
+   "ids": [
+    "JE-9177",
+    "JE-9311",
+    "JE-9237",
+    "JE-9767"
+   ],
+   "phone": "315-788-8450"
+  },
+  {
+   "name": "Food and nutrition",
+   "text": "Cooking, canning and eating well.[s3]",
+   "ids": [
+    "JE-10475",
+    "JE-9136",
+    "JE-9149",
+    "JE-4625"
+   ],
+   "phone": "315-788-8450"
+  },
+  {
+   "name": "4-H and Camp Wabasso",
+   "text": "43101 County Route 21, Redwood, for camp.[s7]",
+   "ids": [
+    "JE-5398",
+    "JE-6696",
+    "JE-9119",
+    "JE-9217",
+    "JE-9765",
+    "JE-11175",
+    "JE-11177",
+    "JE-11178"
+   ],
+   "phone": "315-788-8450"
+  },
+  {
+   "name": "Energy help",
+   "text": "Free advisors.[s2]",
+   "ids": [
+    "JE-9766",
+    "JE-4827"
+   ],
+   "phone": "315-788-8450"
+  },
+  {
+   "name": "Farms and gardens",
+   "text": "For farmers and home gardeners.[s6]",
    "ids": [
     "JE-10474",
     "JE-9208",
     "JE-9209",
     "JE-9214",
     "JE-9222"
-   ]
+   ],
+   "phone": "315-788-8450"
   },
   {
-   "name": "4-H youth and Camp Wabasso",
-   "text": "Youth programs and a summer camp.[s1]",
-   "ids": [
-    "JE-5398",
-    "JE-6696",
-    "JE-9119",
-    "JE-9217",
-    "JE-9765"
-   ]
-  },
-  {
-   "name": "Nutrition and food preservation",
-   "text": "Nutrition education programs. See the CCE Jefferson nutrition page or call the office.[s2]",
-   "ids": [
-    "JE-10475",
-    "JE-9136",
-    "JE-9149"
-   ]
-  },
-  {
-   "name": "Parenting and military families",
-   "text": "Parenting programs and support for military families.[s1]",
-   "ids": [
-    "JE-9177",
-    "JE-9311",
-    "JE-9237",
-    "JE-9767"
-   ]
-  },
-  {
-   "name": "Food business incubator and local foods guide",
-   "text": "",
+   "name": "Local food and food businesses",
+   "text": "The food guide, and help selling food.[s8]",
    "ids": [
     "JE-4476",
     "JE-4654",
     "JE-9279"
-   ]
+   ],
+   "phone": "315-788-8450"
   },
   {
    "name": "Volunteer",
-   "text": "Volunteer with CCE Jefferson. See the volunteer page or call the office.[s3]",
+   "text": "Kids, gardens and energy.",
    "ids": [
     "JE-10476"
-   ]
-  }
- ],
- "locations": [
-  {
-   "name": "CCE Jefferson office",
-   "address": "203 N Hamilton St, Watertown, NY 13601",
-   "phone": "315-788-8450; Fax 315-788-8461[s1]",
-   "hours": "Mon–Fri 8:30 AM–4:30 PM; closed federal holidays[s1]",
-   "id": "JE-1887"
+   ],
+   "phone": "315-788-8450"
   }
  ],
  "help": [
-  "Call 315-788-8450 or email jefferson@cornell.edu.[s1]"
+  "Call 315-788-8450 and say what you need help with. They'll send you to the right person.",
+  "See the [event list](https://cce.cornell.edu/jefferson) for free classes."
+ ],
+ "call_ahead": [
+  "Class dates and prices change. Call before you go. The office closes on federal holidays."
  ],
  "sources": [
   {
-   "t": "CCE Jefferson County — home page",
+   "t": "CCE Jefferson",
    "url": "https://cce.cornell.edu/jefferson",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "CCE Jefferson — Nutrition",
+   "t": "CCE Jefferson: Energy",
+   "url": "https://cce.cornell.edu/jefferson/programs-and-education/energy",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "CCE Jefferson: Nutrition",
    "url": "https://cce.cornell.edu/jefferson/programs-and-education/nutrition",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "CCE Jefferson — Volunteer",
-   "url": "https://cce.cornell.edu/jefferson/about/volunteer",
+   "t": "CCE Jefferson: Parenting",
+   "url": "https://cce.cornell.edu/jefferson/programs-and-education/parenting",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "CCE Jefferson: 4-H",
+   "url": "https://cce.cornell.edu/jefferson/programs-and-education/new-york-state-4-h",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "CCE Jefferson: Gardening",
+   "url": "https://cce.cornell.edu/jefferson/programs-and-education/gardening",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "CCE Jefferson: Camp Wabasso",
+   "url": "https://cce.cornell.edu/jefferson/programs-and-education/4-h-camp-wabasso",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "CCE Jefferson: Local food",
+   "url": "https://cce.cornell.edu/jefferson/programs-and-education/food-systems",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "CCE Jefferson: Military families",
+   "url": "https://cce.cornell.edu/jefferson/programs-and-education/military-families",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "JE-1887",
+  "JE-5965",
+  "JE-9177",
+  "JE-9311",
+  "JE-9237",
+  "JE-9767",
+  "JE-10475",
+  "JE-9136",
+  "JE-9149",
+  "JE-4625",
+  "JE-5398",
+  "JE-6696",
+  "JE-9119",
+  "JE-9217",
+  "JE-9765",
+  "JE-11175",
+  "JE-11177",
+  "JE-11178",
+  "JE-9766",
+  "JE-4827",
+  "JE-10474",
+  "JE-9208",
+  "JE-9209",
+  "JE-9214",
+  "JE-9222",
+  "JE-4476",
+  "JE-4654",
+  "JE-9279",
+  "JE-10476"
+ ],
+ "partners_title": "Who else offers this help",
+ "partners_intro": "**SNAP nutrition classes and 4-H are federal programs. Extension runs them here. These places help too.**",
+ "partners": [
+  {
+   "name": "Community Action Planning Council",
+   "text": "food, preschool and family help. 315-782-4900.",
+   "org": "community-action-planning-council"
+  },
+  {
+   "name": "North Country Family Health Center",
+   "text": "WIC, doctors and dentists. 315-782-9450.",
+   "org": "north-country-family-health-center"
+  },
+  {
+   "name": "Jefferson food pantries and meals",
+   "text": "where to eat, by day and town.",
+   "org": "jefferson-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Farm Credit East",
+   "text": "loans for farms. 315-782-6050.",
+   "org": "farm-credit-east"
+  },
+  {
+   "name": "Fort Drum Army Community Service",
+   "text": "for military families. 315-772-6556.",
+   "org": "fort-drum-army-community-service"
+  },
+  {
+   "name": "Jefferson County DSS",
+   "text": "SNAP, Medicaid, HEAP and emergency help. 315-785-3000.",
+   "org": "jefferson-county-dss"
   }
  ]
 }

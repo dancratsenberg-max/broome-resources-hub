@@ -1,59 +1,124 @@
 {
- "name": "New Beginning Apostolic Church — Food Pantry",
+ "name": "New Beginning Apostolic Church food pantry",
  "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-095"
- ],
- "lead": "New Beginning Apostolic Church on Vestal Ave runs a **food pantry twice a month**.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Free food on Vestal Avenue in Binghamton, two Saturdays a month.** It's the 2nd and 4th, noon to 2 PM.[s1] **The next one should be December 26.** Call **607-644-0193** to be sure.",
  "infobox": [
   [
    "Type",
    "Church food pantry"
   ],
   [
-   "Address",
-   "1288 Vestal Ave, Binghamton, NY 13903"
-  ],
-  [
    "Phone",
    "607-644-0193"
   ],
   [
-   "Pantry hours",
-   "2nd and 4th Saturday, 12–2 PM"
+   "Address",
+   "1288 Vestal Ave, Binghamton"
+  ],
+  [
+   "When",
+   "2nd and 4th Saturday, noon to 2 PM"
+  ],
+  [
+   "Next",
+   "December 26, then January 9 and 23"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 607-644-0193. The 26th is the day after Christmas, so check.",
+    "**Go early.** Food can run out.",
+    "**Need food before then?** Use the list below. Don't wait."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Bags.",
+    "ID and something with your address, if you have them.",
+    "A list of allergies in your home."
+   ]
+  },
+  {
+   "id": "more",
+   "h": "Get food every month",
+   "items": [
+    "**SNAP** puts money on a card for groceries. Free help to apply: 607-778-5879."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food tonight](https://broome.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need food and have no ID](https://broome.resourcehubs.org/situations/guide/food-no-id.html): where to go.",
+    "[You want help with SNAP](https://broome.resourcehubs.org/situations/guide/snap-help.html): free help to apply.",
+    "[You can't get to the store](https://broome.resourcehubs.org/situations/guide/need-a-ride-now.html): rides."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
  "programs": [
   {
    "name": "Food pantry",
-   "text": "Open 2nd and 4th Saturday, 12–2 PM.[s1]",
+   "text": "2nd and 4th Saturday.[s1]",
    "ids": [
     "P-095"
-   ]
+   ],
+   "phone": "607-644-0193"
   }
  ],
  "locations": [
   {
-   "name": "New Beginning Apostolic Church — Food Pantry",
+   "name": "New Beginning Apostolic Church",
    "address": "1288 Vestal Ave, Binghamton, NY 13903",
    "phone": "607-644-0193",
-   "hours": "2nd and 4th Saturday, 12–2 PM",
-   "id": "P-095"
+   "hours": "2nd and 4th Saturday, noon to 2 PM"
   }
  ],
  "help": [
-  "Call 607-644-0193 before you go.[s1]"
+  "Call 607-644-0193, then go."
  ],
  "call_ahead": [
-  "Hours come from a county food list dated May 2025; call before you go."
+  "Call before you go on December 26."
  ],
  "sources": [
   {
-   "t": "SUNY Broome — Broome County Food Resources (list dated May 16, 2025)",
-   "url": "https://sunybroome.edu/wp-content/uploads/2025/10/Broome-County-Food-Resources.pdf",
+   "t": "211 Susquehanna River Region: Broome pantry list, November 2026",
+   "url": "https://helpme211.org/wp-content/uploads/Broome-County-Food-Pantries-2.pdf",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Food sooner",
+ "partners_intro": "**These are open every week.**",
+ "partners": [
+  {
+   "name": "Food pantries in Broome",
+   "text": "who's open, by town.",
+   "org": "broome-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Katie's Closet and pantry",
+   "text": "Mondays and Thursdays, no ID. 607-722-2308.",
+   "org": "katies-clothing-closet"
+  },
+  {
+   "name": "Salvation Army",
+   "text": "food and hot meals.",
+   "org": "salvation-army-binghamton"
+  }
+ ],
+ "listing_ids": [
+  "P-095"
  ]
 }

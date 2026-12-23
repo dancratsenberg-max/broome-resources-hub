@@ -1,19 +1,8 @@
 {
  "name": "Broome County Clerk",
  "area": "Money, benefits and documents",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-28792",
-  "P-757",
-  "P-18524",
-  "P-18543",
-  "P-8552",
-  "P-2457"
- ],
- "related_ids": [
-  "P-22665"
- ],
- "lead": "The Broome County Clerk keeps the county's **property, business and court records**, going back to 1806, and runs the county DMV offices. People go there for deeds, DBAs, passports, name changes, pistol permits and more.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "Where to get **a passport, a copy of your deed or divorce papers, or a business name (DBA)**. 3rd floor, 60 Hawley St. Call **607-778-2451**.[s1] [s2]",
  "infobox": [
   [
    "Type",
@@ -21,91 +10,208 @@
   ],
   [
    "Address",
-   "Broome County Office Building, 3rd Floor, 60 Hawley St, Binghamton, NY 13901"
-  ],
-  [
-   "Mailing",
-   "PO Box 2062, Binghamton, NY 13902"
+   "60 Hawley St, 3rd Floor, Binghamton, NY 13901"
   ],
   [
    "Phone",
-   "607-778-2451; (607) 778-2255 ext. 6"
+   "607-778-2451, or 607-778-2255 and press 6"
   ],
   [
    "Email",
    "clerkinfo@broomecountyny.gov"
   ],
   [
-   "Website",
-   "https://broomecountyny.gov/clerk"
+   "Look up records",
+   "Mon to Fri, 8 AM to 4 PM"
+  ],
+  [
+   "Record papers",
+   "Mon to Fri, 9 AM to 3:45 PM"
+  ],
+  [
+   "Passports",
+   "Mon to Fri, 9 AM to 3 PM"
+  ],
+  [
+   "Paying cash",
+   "Only 9 AM to 3:45 PM"
   ]
  ],
  "sections": [
   {
-   "id": "do",
-   "h": "What you can do there",
+   "id": "not",
+   "h": "Not here",
    "items": [
-    "Look up or file deeds, mortgages, judgments, liens and maps.[s1]",
-    "File a business name (DBA) and renew a notary commission.[s1]",
-    "Apply for a passport.[s1]",
-    "Name changes, divorce decrees, and uncontested divorce paperwork.[s1]",
-    "Pistol permits, dog licenses, and parking permits for people with disabilities.[s1]",
-    "Veterans services and E-ZPass sales.[s1]",
-    "Sign up for the free property fraud alert."
+    "**Birth or death certificate:** go to the city or town where it happened.",
+    "**Marriage license:** go to a city or town clerk.",
+    "**Driver's license or non-driver ID:** the DMV."
+   ]
+  },
+  {
+   "id": "passport",
+   "h": "Get a passport",
+   "items": [
+    "**Walk in.** Call first only if you have more than 4.[s3]",
+    "**Adult book:** $130 to the State Department, plus $35 to the Clerk.[s3]",
+    "**Under 16:** $100, plus $35.[s3]",
+    "**Just the card:** $30, or $15 under 16, plus $35. You can't fly to another country with it.[s3]",
+    "**Photo:** $10 there.[s3]",
+    "**The State Department part must be a check or money order.**[s3]",
+    "**Bring:** a certified birth certificate, not the hospital one, and a photo ID. Don't sign the form until you're there.[s3]"
+   ]
+  },
+  {
+   "id": "costs",
+   "h": "Other costs",
+   "items": [
+    "**Business name (DBA):** $25 to file, and $1 for the form.[s4]",
+    "**Copy of a recorded paper:** 65 cents a page. Certified: $5.20.[s4]",
+    "**Proof of divorce certificate:** $5.[s4]",
+    "**Start a court case (index number):** $210.[s4] Can't pay? Ask the court for a fee waiver.",
+    "**Record a deed:** $45, plus $5 a page side and state fees.[s4]"
+   ]
+  },
+  {
+   "id": "dba",
+   "h": "Start a small business",
+   "items": [
+    "**You need a DBA** if you'll do business under any name but your own.[s5]",
+    "**It lets you open a bank account** in that name.[s5]",
+    "**It isn't a license.** Ask your city or town if you need one.[s5]"
+   ]
+  },
+  {
+   "id": "fraud",
+   "h": "Protect your house from fraud",
+   "items": [
+    "**Free alert:** get a message if someone files a paper under your name. Sign up on [SearchIQS](https://www.searchiqs.com/fraudalert), from our listing."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a birth, death or marriage certificate](https://broome.resourcehubs.org/situations/guide/vital-records.html): where to ask.",
+    "[You want to change your name](https://broome.resourcehubs.org/situations/guide/name-change.html): steps and costs.",
+    "[You're getting a divorce](https://broome.resourcehubs.org/situations/guide/divorce.html): how it works.",
+    "[You're starting a business](https://broome.resourcehubs.org/situations/guide/start-business.html): free help.",
+    "[You lost your ID](https://broome.resourcehubs.org/situations/guide/lost-wallet-id.html): getting it all back.",
+    "[Someone died and left a house or money](https://broome.resourcehubs.org/situations/guide/estate-after-death.html): what to do."
    ]
   }
  ],
+ "programs_title": "Services",
  "programs": [
   {
    "name": "Passports",
-   "text": "Passport applications at the Clerk's office.",
-   "phone": "607-778-2255",
+   "text": "Mon to Fri, 9 AM to 3 PM.[s2]",
    "ids": [
     "P-18524"
-   ]
+   ],
+   "phone": "607-778-2451"
   },
   {
-   "name": "Court records",
-   "text": "Civil and criminal court filings.[s1]",
+   "name": "Court and property records",
+   "text": "Look them up in person, or online at SearchIQS.[s1]",
    "ids": [
     "P-18543"
-   ]
+   ],
+   "phone": "607-778-2451"
   },
   {
-   "name": "Property fraud alert",
-   "text": "A free alert when a document is recorded under your name.",
+   "name": "Fraud alert",
+   "text": "Free.",
    "ids": [
     "P-8552"
-   ]
-  },
-  {
-   "name": "DMV",
-   "text": "The Clerk runs the county DMV. See the Broome County DMV page for locations and hours.[s1]",
-   "ids": [
-    "P-22665"
-   ]
+   ],
+   "phone": "607-778-2451"
   }
  ],
  "locations": [
   {
-   "name": "County Clerk's Office",
+   "name": "County Clerk",
    "address": "60 Hawley St, 3rd Floor, Binghamton, NY 13901",
    "phone": "607-778-2451",
+   "hours": "Mon to Fri, 8 AM to 4 PM. Passports, 9 AM to 3 PM",
    "id": "P-28792"
   }
  ],
  "help": [
-  "Call 607-778-2451 or email clerkinfo@broomecountyny.gov with questions.[s1]"
+  "Call 607-778-2451 and ask what to bring."
  ],
  "call_ahead": [
-  "The Clerk's page points to a separate page for office hours. Our listing shows Mon–Fri 9 AM–3 PM; call to confirm."
+  "County offices close on Christmas Day and New Year's Day."
  ],
  "sources": [
   {
    "t": "Broome County Clerk",
-   "url": "https://broomecountyny.gov/clerk",
+   "url": "https://broomecountyny.gov/clerk/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Clerk: Contact and hours",
+   "url": "https://broomecountyny.gov/clerk/contact/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Clerk: Passports",
+   "url": "https://broomecountyny.gov/clerk/passports/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Clerk: Fees",
+   "url": "https://broomecountyny.gov/clerk/schedule_of_fees/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Clerk: DBA questions",
+   "url": "https://broomecountyny.gov/clerk/dbafaqs/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "related_ids": [
+  "P-22665"
+ ],
+ "partners_title": "If the Clerk isn't the right place",
+ "partners_intro": "**Try these.**",
+ "partners": [
+  {
+   "name": "Broome County DMV",
+   "text": "licenses, IDs and plates. 607-778-6513.",
+   "org": "broome-county-dmv"
+  },
+  {
+   "name": "City of Binghamton",
+   "text": "city birth, death and marriage records. 607-772-7005.",
+   "org": "city-of-binghamton"
+  },
+  {
+   "name": "Broome County Courthouse",
+   "text": "court cases and help with forms.",
+   "org": "broome-county-courthouse"
+  },
+  {
+   "name": "Legal Aid Society of Mid-New York",
+   "text": "free lawyers. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  },
+  {
+   "name": "Small Business Development Center",
+   "text": "free help starting a business.",
+   "org": "southern-tier-small-business-development-center"
+  }
+ ],
+ "listing_ids": [
+  "P-18524",
+  "P-18543",
+  "P-8552",
+  "P-28792",
+  "P-757",
+  "P-2457"
  ]
 }

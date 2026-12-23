@@ -1,59 +1,124 @@
 {
- "name": "St. Paul's Church (Doubleday St) — Food Pantry",
+ "name": "St. Paul's Church food pantry",
  "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-096"
- ],
- "lead": "St. Paul's Church on Doubleday St runs a **monthly food pantry**.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Free food in Binghamton, one evening a month.** It's the last Tuesday, 4:30 to 5:30 PM.[s1] **The next one should be December 29.** Call **607-722-6492** to be sure.",
  "infobox": [
   [
    "Type",
    "Church food pantry"
   ],
   [
-   "Address",
-   "15 Doubleday St, Binghamton, NY 13901"
-  ],
-  [
    "Phone",
    "607-722-6492"
   ],
   [
-   "Pantry hours",
-   "Last Tuesday of the month, 4:30–5:30 PM"
+   "Address",
+   "15 Doubleday St, Binghamton"
+  ],
+  [
+   "When",
+   "Last Tuesday, 4:30 to 5:30 PM"
+  ],
+  [
+   "Next",
+   "December 29, then January 26"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 607-722-6492 and ask, \"Are you open on the 29th?\"",
+    "**Go on time.** It's only one hour.",
+    "**Need food before then?** Use the list below. Don't wait."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Bags.",
+    "ID and something with your address, if you have them.",
+    "A list of allergies in your home."
+   ]
+  },
+  {
+   "id": "more",
+   "h": "Get food every month",
+   "items": [
+    "**SNAP** puts money on a card for groceries. Free help to apply: 607-778-5879."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food tonight](https://broome.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need food and have no ID](https://broome.resourcehubs.org/situations/guide/food-no-id.html): where to go.",
+    "[You want help with SNAP](https://broome.resourcehubs.org/situations/guide/snap-help.html): free help to apply.",
+    "[You can't get to the store](https://broome.resourcehubs.org/situations/guide/need-a-ride-now.html): rides."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
  "programs": [
   {
    "name": "Food pantry",
-   "text": "Open Last Tuesday of the month, 4:30–5:30 PM.[s1]",
+   "text": "Last Tuesday.[s1]",
    "ids": [
     "P-096"
-   ]
+   ],
+   "phone": "607-722-6492"
   }
  ],
  "locations": [
   {
-   "name": "St. Paul's Church (Doubleday St) — Food Pantry",
+   "name": "St. Paul's Church",
    "address": "15 Doubleday St, Binghamton, NY 13901",
    "phone": "607-722-6492",
-   "hours": "Last Tuesday of the month, 4:30–5:30 PM",
-   "id": "P-096"
+   "hours": "Last Tuesday of the month, 4:30 to 5:30 PM"
   }
  ],
  "help": [
-  "Call 607-722-6492 before you go.[s1]"
+  "Call 607-722-6492, then go."
  ],
  "call_ahead": [
-  "Hours come from a county food list dated May 2025; call before you go."
+  "The holidays may change December's. Call first."
  ],
  "sources": [
   {
-   "t": "SUNY Broome — Broome County Food Resources (list dated May 16, 2025)",
-   "url": "https://sunybroome.edu/wp-content/uploads/2025/10/Broome-County-Food-Resources.pdf",
+   "t": "211 Susquehanna River Region: Broome pantry list, November 2026",
+   "url": "https://helpme211.org/wp-content/uploads/Broome-County-Food-Pantries-2.pdf",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Food sooner",
+ "partners_intro": "**These are open every week.**",
+ "partners": [
+  {
+   "name": "Food pantries in Broome",
+   "text": "who's open, by town.",
+   "org": "broome-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Katie's Closet and pantry",
+   "text": "Mondays and Thursdays, no ID. 607-722-2308.",
+   "org": "katies-clothing-closet"
+  },
+  {
+   "name": "Salvation Army",
+   "text": "food and hot meals.",
+   "org": "salvation-army-binghamton"
+  }
+ ],
+ "listing_ids": [
+  "P-096"
  ]
 }

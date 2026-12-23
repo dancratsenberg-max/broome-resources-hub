@@ -1,108 +1,240 @@
 {
  "name": "Jefferson County SPCA",
- "area": "Pets and animals",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "JE-4415",
-  "JE-3407",
-  "JE-4782",
-  "JE-10486",
-  "JE-8213",
-  "JE-10462",
-  "JE-8636",
-  "JE-8647",
-  "JE-8648"
+ "aka": [
+  "SPCA of Jefferson County"
  ],
- "lead": "The Jefferson County SPCA in Watertown runs an animal shelter and adoption center, an **on-site veterinary clinic**, a **pet food pantry**, and a foster program.[s1]",
+ "area": "Pets and animals",
+ "checked": "Dec 22, 2026",
+ "lead": "Watertown's animal shelter. It can help you **fix your pet, feed your pet, find a lost pet or adopt one**. Call **315-782-3260**.[s1]",
  "infobox": [
   [
    "Type",
    "Nonprofit animal shelter"
   ],
   [
-   "Main shelter",
+   "Shelter",
    "25056 Water St, Watertown, NY 13601"
   ],
   [
    "Phone",
-   "(315) 782-3260"
+   "315-782-3260"
   ],
   [
-   "Hours",
-   "Tue–Sat 10 AM–4:30 PM; closed Sun–Mon"
+   "Shelter hours",
+   "Tue to Sat, 10 AM to 4:30 PM"
   ],
   [
-   "Website",
-   "https://jeffersoncountyspca.org"
+   "Petco adoption center",
+   "21851 Towne Center Dr. Every day, 10 AM to 4 PM"
+  ],
+  [
+   "Animal cruelty",
+   "Sheriff, 315-786-2601"
   ]
  ],
+ "sections": [
+  {
+   "id": "lost",
+   "h": "Lost or found a pet",
+   "items": [
+    "**You found a dog:** only your town's dog control officer can take it. Call your town, or the county dog shelter, 315-779-5900.[s2]",
+    "**You found a cat:** call the SPCA first. They take cats when they have room. They can't take wild ones.[s2]",
+    "**You lost a pet:** call the SPCA and the county dog shelter, and post on local lost pet pages on Facebook.[s2]",
+    "**Don't grab a scared animal.** Stay safe.[s2]",
+    "**Someone is hurting an animal:** the SPCA doesn't investigate. Call the sheriff, 315-786-2601.[s2]"
+   ]
+  },
+  {
+   "id": "fix",
+   "h": "Spay, neuter and shots",
+   "items": [
+    "**Ask early.** Fill out the request form on their website. They'll call you within 2 months.[s3]",
+    "**Prices in our listing:** cats $200, or less with proof of low income. Dogs $240, for people with low incomes only. Dogs have to be under 70 pounds and under 7 years old, with a rabies shot.",
+    "**Outdoor cats (TNR):** our listing shows $50, with shots.",
+    "**Shot clinic:** the last Friday of each month. Sign up on the website.[s3]",
+    "**If you miss an appointment,** it's $25.[s3]",
+    "**It isn't an emergency vet.** If your pet is sick or has trouble after surgery, call your own vet or an emergency clinic.[s3]"
+   ]
+  },
+  {
+   "id": "food",
+   "h": "You can't afford pet food",
+   "items": [
+    "**Pet food pantry:** it's free, our listing shows. Call for hours before you go.",
+    "**Don't give up your pet over food.** Ask for help first."
+   ]
+  },
+  {
+   "id": "adopt",
+   "h": "Adopt",
+   "items": [
+    "**Dogs:** $250, puppies $350, and dogs 7 and older $75.[s4]",
+    "**Cats:** $175, kittens $225, cats 7 and older $75, and barn cats $50.[s4]",
+    "**That includes** spay or neuter, a microchip, shots, deworming and a month of flea medicine.[s4]",
+    "**In the military?** Ask about Pets for Patriots.[s4]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**For surgery:** proof of rabies shot, and proof of income if you want the lower price. Bring dogs on a leash and cats in a carrier.",
+    "**To find a lost pet:** photos and vet records.",
+    "**To adopt:** photo ID. If you rent, check your lease first."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Your pet is lost, or you found one](https://jefferson.resourcehubs.org/situations/guide/pet-lost-found.html): what to do first.",
+    "[You can't afford the vet](https://jefferson.resourcehubs.org/situations/guide/pet-vet-care.html): lower-cost care.",
+    "[You might have to give up your pet](https://jefferson.resourcehubs.org/situations/guide/pet-housing-crisis.html): ways to keep them.",
+    "[You just got a pet](https://jefferson.resourcehubs.org/situations/guide/pet-basics.html): licenses, shots and food.",
+    "[You want to help](https://jefferson.resourcehubs.org/situations/guide/volunteer.html): where you're needed.",
+    "[Your landlord says no pets](https://jefferson.resourcehubs.org/situations/guide/accommodation.html): service and support animals."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
    "name": "Adoption",
-   "text": "At the main shelter and the Petco adoption center.[s1]",
+   "text": "At the shelter and at Petco.[s1] [s4]",
    "ids": [
     "JE-4415",
     "JE-3407"
-   ]
+   ],
+   "phone": "315-782-3260"
   },
   {
-   "name": "Veterinary services",
-   "text": "On-site medical care, including spay and neuter surgery.[s1]",
+   "name": "Spay, neuter and shot clinics",
+   "text": "By request.[s3]",
    "ids": [
     "JE-4782"
-   ]
+   ],
+   "phone": "315-782-3260"
   },
   {
    "name": "Pet food pantry",
-   "text": "Helps families keep their pets fed.[s1]",
+   "text": "Call for hours.",
    "ids": [
     "JE-10486"
-   ]
+   ],
+   "phone": "315-782-3260"
   },
   {
-   "name": "Found a stray?",
-   "text": "The SPCA website has a page on what to do.[s1]",
+   "name": "Lost and found",
+   "text": "Call first.[s2]",
    "ids": [
     "JE-10462"
-   ]
+   ],
+   "phone": "315-782-3260"
   },
   {
    "name": "Foster and volunteer",
-   "text": "Supplies and medical support are provided for foster homes.[s1]",
+   "text": "Take in a pet for a few weeks, or take a shelter dog out for the day. They give you the supplies to foster.[s1]",
    "ids": [
     "JE-8213",
     "JE-8647",
-    "JE-8648",
+    "JE-8648"
+   ],
+   "phone": "315-782-3260"
+  },
+  {
+   "name": "Dog park",
+   "text": "At the shelter, our listing shows.",
+   "ids": [
     "JE-8636"
-   ]
+   ],
+   "phone": "315-782-3260"
   }
  ],
  "locations": [
   {
    "name": "Main shelter",
    "address": "25056 Water St, Watertown, NY 13601",
-   "phone": "(315) 782-3260",
-   "hours": "Tue–Sat 10 AM–4:30 PM; closed Sun–Mon[s1]",
+   "phone": "315-782-3260",
+   "hours": "Tue to Sat, 10 AM to 4:30 PM",
    "id": "JE-4415"
   },
   {
    "name": "Petco adoption center",
    "address": "21851 Towne Center Dr, Watertown, NY 13601",
-   "phone": "(315) 782-3260, ext. 2[s1]",
-   "hours": "Every day 10 AM–4 PM[s1]",
+   "phone": "315-782-3260, then press 2",
+   "hours": "Every day, 10 AM to 4 PM",
    "id": "JE-3407"
   }
  ],
  "help": [
-  "Shelter: (315) 782-3260 or info@jeffersoncountyspca.org. Petco Adoption Center: ext. 2 or petcoadoptioncenter@jeffersoncountyspca.org.[s1]"
+  "Call 315-782-3260, Tuesday to Saturday.",
+  "Say what you need: \"I found a cat,\" \"I need my dog fixed,\" or \"I need pet food.\""
  ],
- "call_ahead": [],
+ "call_ahead": [
+  "Call before you go in a holiday week."
+ ],
  "sources": [
   {
-   "t": "Jefferson County SPCA — home page",
+   "t": "Jefferson County SPCA: Home",
    "url": "https://jeffersoncountyspca.org/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Jefferson County SPCA: Found a stray",
+   "url": "https://jeffersoncountyspca.org/stray/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Jefferson County SPCA: Vet services",
+   "url": "https://jeffersoncountyspca.org/veterinary-services/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Jefferson County SPCA: Adopt",
+   "url": "https://jeffersoncountyspca.org/adopt/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps with pets",
+ "partners_intro": "**The SPCA doesn't do everything. These places cover the rest.**",
+ "partners": [
+  {
+   "name": "Jefferson County Dog Control",
+   "text": "lost and stray dogs in Watertown and 15 towns. 315-779-5900.",
+   "ids": [
+    "JE-7351"
+   ]
+  },
+  {
+   "name": "Rabies clinics",
+   "text": "free rabies shots for pets. 315-786-3730.",
+   "org": "jefferson-county-public-health",
+   "ids": [
+    "JE-4783"
+   ]
+  },
+  {
+   "name": "Pet Peace of Mind",
+   "text": "helps hospice patients keep their pets at home.",
+   "org": "hospice-of-jefferson-county",
+   "ids": [
+    "JE-10458"
+   ]
+  }
+ ],
+ "listing_ids": [
+  "JE-4415",
+  "JE-3407",
+  "JE-4782",
+  "JE-10486",
+  "JE-10462",
+  "JE-8213",
+  "JE-8647",
+  "JE-8648",
+  "JE-8636"
  ]
 }

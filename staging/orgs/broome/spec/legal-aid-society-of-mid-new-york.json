@@ -1,128 +1,219 @@
 {
  "name": "Legal Aid Society of Mid-New York",
- "area": "Legal help",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-143",
-  "P-20357",
-  "P-20356",
-  "P-20345"
+ "aka": [
+  "Legal Aid",
+  "LASMNY"
  ],
- "lead": "The Legal Aid Society of Mid-New York is a nonprofit law office that gives **free civil legal help** (advice and representation in non-criminal cases) to people who cannot afford a lawyer.[s1] Its Binghamton office at 105 Court Street serves Broome County and the Southern Tier.[s2]",
+ "area": "Legal help",
+ "checked": "Dec 22, 2026",
+ "lead": "**Free lawyers for eviction, foreclosure, abuse, disability benefits and more. If you're 60 or older in Broome County, they don't ask what you earn.** Call **607-231-5900** or **877-777-6152**.[s1] [s2] [s3]",
  "infobox": [
   [
    "Type",
-   "Nonprofit civil legal aid"
+   "Nonprofit law office"
   ],
   [
-   "Serves",
-   "People who can't afford a lawyer, Southern Tier"
+   "Binghamton",
+   "607-231-5900"
   ],
   [
-   "Binghamton office",
+   "HelpLine",
+   "877-777-6152"
+  ],
+  [
+   "Eviction line",
+   "315-793-7083"
+  ],
+  [
+   "Address",
    "105 Court St, 3rd Floor, Binghamton, NY 13901"
   ],
   [
-   "Phone",
-   "(607) 231-5900"
-  ],
-  [
-   "Central NY Legal Helpline",
-   "1-877-777-6152 (Mon–Fri 9 AM–3 PM)"
-  ],
-  [
    "Hours",
-   "Mon–Fri 9 AM–5 PM"
+   "Mon to Fri, 9 AM to 5 PM"
   ],
   [
    "Cost",
    "Free"
-  ],
-  [
-   "Apply",
-   "https://www.lasmny.org/apply/"
-  ],
-  [
-   "Website",
-   "https://www.lasmny.org"
   ]
  ],
  "sections": [
   {
-   "id": "about",
-   "h": "About",
-   "paras": [
-    "Legal Aid handles civil cases only. For a criminal charge, the Broome County Public Defender is the place to ask.",
-    "The office is funded in part by the Legal Services Corporation.[s1]"
+   "id": "evict",
+   "h": "You're being evicted",
+   "items": [
+    "**Call right away:** 315-793-7083, or 607-231-5900.[s4]",
+    "**Go to court on your date.** If you don't, the judge can decide against you.[s4]",
+    "**No lawyer yet?** Tell the judge, \"I want more time to get a lawyer.\" You can ask for two weeks. Then call Legal Aid.[s4]",
+    "**Tell the judge if** you never got the papers the right way, you don't owe that much, or you didn't get the notice you should have.[s4]",
+    "**Income limit:** 80% of what's typical for the area, so many working families fit.[s4]"
+   ]
+  },
+  {
+   "id": "sixty",
+   "h": "You're 60 or older",
+   "items": [
+    "**Any income.** It's free in Broome County.[s3]",
+    "**They help with** wills, health care proxies, power of attorney, Medicaid planning and housing.[s3]",
+    "**Someone is hurting you or taking your money?** They help with that too.[s3]"
+   ]
+  },
+  {
+   "id": "ssi",
+   "h": "SSI or SSDI said no",
+   "items": [
+    "**They can go to your hearing with you,** and they don't take part of your money.[s5]",
+    "**Don't miss the deadline on your letter.** Call as soon as you get it."
+   ]
+  },
+  {
+   "id": "more",
+   "h": "They also help with",
+   "items": [
+    "**Getting away from someone who hurts you,** and divorce.[s2]",
+    "**Foreclosure.** Call as soon as you get a letter.[s6]",
+    "**Repairs:** when your landlord won't fix something unsafe.[s4]",
+    "**Farm workers,** anywhere in the state.[s2]",
+    "**Not criminal charges.** Call the Public Defender for those."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Court papers and letters. Say the date first.",
+    "Your lease or mortgage papers.",
+    "Proof of what you earn or get in benefits.",
+    "The names of everyone in the case. They can't help both sides."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're being evicted](https://broome.resourcehubs.org/situations/guide/eviction.html): what to do today.",
+    "[Your landlord won't fix things](https://broome.resourcehubs.org/situations/guide/repairs-landlord.html): what works.",
+    "[Your bank wants your house](https://broome.resourcehubs.org/situations/guide/foreclosure.html): how to fight it.",
+    "[SSI or SSDI said no](https://broome.resourcehubs.org/situations/guide/ssi-ssdi.html): how to appeal.",
+    "[You need protection from someone](https://broome.resourcehubs.org/situations/guide/order-of-protection.html): how to ask a judge.",
+    "[You want to put your wishes in writing](https://broome.resourcehubs.org/situations/guide/planning-documents.html): free forms."
    ]
   }
  ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Tenant Defense Project",
-   "text": "Help for tenants facing eviction or housing problems.[s1]"
+   "name": "Eviction",
+   "text": "Act fast.[s4]",
+   "ids": [
+    "P-20357"
+   ],
+   "phone": "315-793-7083"
   },
   {
-   "name": "Foreclosure Prevention Project",
-   "text": "Help for homeowners at risk of losing their home to foreclosure.[s1]"
+   "name": "Unsafe housing",
+   "text": "Repairs, mold and pests, from our listing.",
+   "ids": [
+    "P-20345"
+   ],
+   "phone": "607-231-5900"
   },
   {
-   "name": "Disability Advocacy Project",
-   "text": "Help with Social Security disability (SSI/SSDI) claims and appeals.[s1]"
-  },
-  {
-   "name": "Free legal help for Broome residents 60 and older",
-   "text": "Under a contract with the Broome County Office for Aging, Legal Aid gives no-cost legal help to Broome County residents over 60, including simple wills and advice on protecting their interests.[s3]"
-  },
-  {
-   "name": "Older Americans Project",
-   "text": "Legal help for older adults.[s1]"
-  },
-  {
-   "name": "Victim Assistance Project",
-   "text": "Civil legal help for survivors of domestic violence and other crime victims.[s1]"
-  },
-  {
-   "name": "Agricultural Worker Project",
-   "text": "Legal help for farmworkers.[s1]"
-  },
-  {
-   "name": "Other help",
-   "text": "Benefits denials and appeals, consumer problems and other civil matters. Ask when you call.[s1]"
+   "name": "Disability benefits",
+   "text": "Denied or cut off.[s5]",
+   "ids": [
+    "P-20356"
+   ],
+   "phone": "877-777-6152"
   }
  ],
  "locations": [
   {
    "name": "Binghamton office",
    "address": "105 Court St, 3rd Floor, Binghamton, NY 13901",
-   "phone": "(607) 231-5900",
-   "hours": "Mon–Fri 9 AM–5 PM",
+   "phone": "607-231-5900",
+   "hours": "Mon to Fri, 9 AM to 5 PM",
    "id": "P-143"
   }
  ],
  "help": [
-  "Apply online at lasmny.org/apply, call the Binghamton office at (607) 231-5900, or call the Central NY Legal Helpline at 1-877-777-6152, Monday to Friday 9 AM–3 PM.[s1][s2][s3]",
-  "Have your court papers, notices or letters ready (eviction papers, denial letters, foreclosure notices). Deadlines in these cases can be short, so call as soon as you get papers.",
-  "If Legal Aid can't take your case, ask who can. Legal Services of Central New York also serves Broome County (toll-free (877) 777-6152)."
+  "Call 607-231-5900 or 877-777-6152, or [apply online](https://www.lasmny.org/apply/).[s2]",
+  "They ask some questions, then match you with someone.[s2]"
+ ],
+ "call_ahead": [
+  "They can't take every case. If they say no, ask who else to call."
  ],
  "sources": [
   {
-   "t": "Legal Aid Society of Mid-New York — home page",
-   "url": "https://www.lasmny.org/",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Binghamton office",
+   "t": "Legal Aid Society: Binghamton office",
    "url": "https://www.lasmny.org/about/office-locations/binghamton/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Broome County Office for Aging — Legal Services for Seniors flyer (2024)",
-   "url": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/Legal%20Services%20for%20Seniors%20Flyer%202024.pdf",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Legal Aid Society: Apply",
+   "url": "https://www.lasmny.org/apply/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Aid Society: Older Americans",
+   "url": "https://lasmny.org/services/older-americans-project/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Aid Society: Eviction",
+   "url": "https://lasmny.org/services/tenant-defense-project",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Aid Society: Disability",
+   "url": "https://lasmny.org/services/disability-advocacy-project/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Aid Society: Foreclosure",
+   "url": "https://www.lasmny.org/services/foreclosure/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else can help",
+ "partners_intro": "**You can call more than one.**",
+ "partners": [
+  {
+   "name": "Legal Services of Central New York",
+   "text": "benefits, debt, school and eviction. Same building, 2nd floor. 607-231-5988.",
+   "org": "legal-services-of-central-new-york"
+  },
+  {
+   "name": "Crime Victims Assistance Center",
+   "text": "support if you were hurt, any time.",
+   "org": "crime-victims-assistance-center"
+  },
+  {
+   "name": "Broome County Office for Aging",
+   "text": "can send you to Legal Aid if you're 60 or older. 607-778-2411.",
+   "org": "broome-county-office-for-aging"
+  },
+  {
+   "name": "Broome County Public Defender",
+   "text": "if you're charged with a crime.",
+   "org": "broome-county-public-defender"
+  },
+  {
+   "name": "Lawyer Referral Service",
+   "text": "a private lawyer, $35 for 30 minutes. 607-723-6331.",
+   "org": "broome-county-bar-association-lawyer-referral"
+  }
+ ],
+ "listing_ids": [
+  "P-20357",
+  "P-20345",
+  "P-20356",
+  "P-143"
  ]
 }

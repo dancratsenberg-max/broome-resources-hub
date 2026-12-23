@@ -1,153 +1,230 @@
 {
  "name": "Getthere (Rural Health Network of South Central New York)",
- "aka": "Getthere Mobility Management",
- "area": "Transportation",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-105",
-  "P-18436",
-  "P-23021",
-  "P-20505",
-  "P-18396",
-  "P-18397",
-  "P-21248",
-  "P-741",
-  "P-3106"
+ "aka": [
+  "Getthere",
+  "GetThere"
  ],
- "lead": "Getthere is a mobility management program of the Rural Health Network of South Central New York. Its call center helps people **find workable, affordable ways to get places**: to health care, to work, and around the community.[s2] It serves Broome, Chenango, Delaware, Otsego and Tioga counties.[s3]",
+ "area": "Transportation",
+ "checked": "Dec 22, 2026",
+ "lead": "**Can't get there? Call 607-296-2509.** They figure out a ride with you: the bus, a volunteer driver, a Medicaid ride, or help getting to work. They serve Broome, Tioga, Chenango, Delaware and Otsego counties.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit transportation help"
+   "Nonprofit ride help"
   ],
   [
-   "Call center",
-   "1-855-373-4040"
+   "Phone",
+   "607-296-2509 or 855-373-4040"
   ],
   [
    "Hours",
-   "Mon\u2013Fri 7 AM\u20135:30 PM"
+   "Mon to Fri, 7 AM to 5:30 PM"
   ],
   [
    "Office",
    "455 Court St, Binghamton, NY 13904"
   ],
   [
-   "Rural Health Network",
-   "(607) 692-7669"
-  ],
-  [
    "Cost",
-   "Free trip planning; some help depends on eligibility"
+   "Free to call"
   ],
   [
-   "Website",
-   "https://gettherescny.org"
+   "Counties",
+   "Broome, Tioga, Chenango, Delaware, Otsego"
   ]
  ],
+ "sections": [
+  {
+   "id": "need",
+   "h": "Where do you need to go?",
+   "items": [
+    "**A doctor, and you have Medicaid:** Medicaid pays for rides. Getthere can show you how to set it up.",
+    "**A doctor, and you don't have Medicaid:** ask about the Volunteer Transportation Service. Drivers use their own cars. It runs in Broome, Chenango, Delaware and Otsego.[s3]",
+    "**Work or job training:** ask about Transportation to Employment. It's for people with low incomes who can't get to a job.[s1] [s4]",
+    "**You have a car but no gas money for a medical visit:** ask about Connection to Care. Our listing shows it can help with gas cards, bus passes and wheelchair vans.",
+    "**You've never taken the bus:** ask for travel training. Someone teaches you, one on one.[s2]",
+    "**You're 60 or older:** ask about the county's mini bus too.[s2]"
+   ]
+  },
+  {
+   "id": "van",
+   "h": "Free van days",
+   "items": [
+    "**Deposit, Tuesdays:** our listing shows rides to the senior center, or to medical visits in Binghamton.",
+    "**Windsor, Wednesdays:** our listing shows rides around the village for shopping, visits and errands.",
+    "**No fee.** You can give if you want. First come, first served. Call 607-296-2509 to get on the list."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready when you call",
+   "items": [
+    "Where you're going, the address, and the time.",
+    "If you need a wheelchair van, or someone is coming with you.",
+    "Your Medicaid card, if you have one.",
+    "For a job ride: where you work, and your shifts."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a ride right now](https://broome.resourcehubs.org/situations/guide/need-a-ride-now.html): fast options.",
+    "[You need a ride to the doctor](https://broome.resourcehubs.org/situations/guide/medical-ride.html): Medicaid rides and more.",
+    "[You need to get to work](https://broome.resourcehubs.org/situations/guide/ride-to-work.html): rides, vouchers and carpools.",
+    "[You use a wheelchair or can't use the bus](https://broome.resourcehubs.org/situations/guide/paratransit-accessible.html): rides that work for you.",
+    "[Your car broke down](https://broome.resourcehubs.org/situations/guide/car-broke-down.html): what to do next.",
+    "[You want to learn the bus](https://broome.resourcehubs.org/situations/guide/bus.html): routes and fares."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Call center and trip planning",
-   "text": "Free trip planning, transportation education and referrals, from staff who know the area's options.[s1]",
-   "phone": "1-855-373-4040",
+   "name": "Call center",
+   "text": "Free trip planning with a real person.[s2]",
    "ids": [
+    "P-105",
     "P-18436",
-    "P-23021"
-   ]
-  },
-  {
-   "name": "Connection to Care",
-   "text": "Transportation planning and financial help for eligible people getting to health care appointments.[s2][s4]"
-  },
-  {
-   "name": "Volunteer Transportation Service",
-   "text": "Rides from volunteer drivers. In Delaware County, people 60 and older who aren't on Medicaid book medical rides this way through the call center.[s5]",
-   "ids": [
-    "P-18396"
-   ]
+    "P-23021",
+    "P-7884"
+   ],
+   "phone": "607-296-2509"
   },
   {
    "name": "Transportation to Employment",
-   "text": "Help getting to work, including a voucher program, by referral.[s2]",
+   "text": "Help getting to a job or training.[s1] [s4] Our listing says a caseworker or job counselor may need to refer you.",
    "ids": [
-    "P-18397",
-    "P-21248",
     "P-741",
-    "P-23522"
-   ]
+    "P-21248",
+    "P-23522",
+    "P-18397"
+   ],
+   "phone": "607-296-2509"
+  },
+  {
+   "name": "Volunteer Transportation Service",
+   "text": "Rides to medical visits with volunteer drivers.[s3]",
+   "ids": [
+    "P-740",
+    "P-18396"
+   ],
+   "phone": "607-296-2509"
+  },
+  {
+   "name": "Connection to Care",
+   "text": "Our listing shows gas cards, bus passes and van rides for medical trips.",
+   "ids": [
+    "P-739",
+    "P-26242"
+   ],
+   "phone": "607-296-2509"
   },
   {
    "name": "Travel training",
-   "text": "One-on-one help learning to ride the bus and use other options.[s2]",
+   "text": "Learn to use the bus.[s2]",
    "ids": [
     "P-3106"
-   ]
+   ],
+   "phone": "607-296-2509"
   },
   {
-   "name": "Rural Mobility Project",
-   "text": "Work to improve transportation in rural communities.",
+   "name": "Deposit and Windsor vans",
+   "text": "Free. Call to sign up.",
    "ids": [
-    "P-20505"
-   ]
+    "P-20505",
+    "P-21243"
+   ],
+   "phone": "607-296-2509"
   }
  ],
  "locations": [
   {
-   "name": "Rural Health Network of SCNY",
+   "name": "Getthere, at the Rural Health Network",
    "address": "455 Court St, Binghamton, NY 13904",
-   "phone": "(607) 692-7669; Getthere 1-855-373-4040",
+   "phone": "607-296-2509 or 855-373-4040",
+   "hours": "Call center: Mon to Fri, 7 AM to 5:30 PM",
    "id": "P-105"
   }
  ],
  "help": [
-  "Call 1-855-373-4040, Monday to Friday 7 AM to 5:30 PM, and say where you need to go.[s3][s6]",
-  "For help getting to work, ask your caseworker or employment counselor about a Transportation to Employment referral.[s7]"
+  "Call 607-296-2509. If it doesn't connect, call 855-373-4040.",
+  "Say \"I need to get to [place] on [day], and I don't have a ride.\"",
+  "Call as early as you can. Volunteer drivers need notice."
  ],
  "call_ahead": [
-  "The Getthere website wasn't readable when we checked, so these details come from public sources. Call the center to confirm."
+  "Their website has posted a notice about phone problems, so keep both numbers."
  ],
  "sources": [
   {
-   "t": "Village of Margaretville \u2014 Getthere notice",
-   "url": "https://villageofmargaretville.com/1373-2/",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Getthere: Home",
+   "url": "https://gettherescny.org/home",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Binghamton University \u2014 Getthere Mobility Management",
-   "url": "https://communityopportunities.binghamton.edu/organizations/177",
+   "t": "Broome County Office for Aging: Senior News, November 2026",
+   "url": "http://broomecountyny.gov/wp-content/uploads/2026/11/Final_SeniorNews_November2026_web.pdf",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Village of Margaretville \u2014 Getthere counties served",
-   "url": "https://villageofmargaretville.com/?p=1373",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Rural Health Network: Volunteer Transportation Service",
+   "url": "https://rhnscny.org/vts/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Tioga Opportunities \u2014 Getthere partnership",
-   "url": "https://tiogaopp.org/?p=5027",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "The Schoharie News \u2014 volunteer transportation through Getthere (Oct 2025)",
-   "url": "https://www.theschoharienews.com/2025/10/ofa-expands-transportation-program-in.html?m=1",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "98.1 The Hawk \u2014 Getthere program",
-   "url": "https://981thehawk.com/nys-getthere-program/",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Getthere Transportation to Employment referral form",
-   "url": "https://form.jotform.com/210953500926150",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Rural Health Network: Transportation",
+   "url": "https://rhnscny.org/transportation/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who gives the rides",
+ "partners_intro": "**Getthere finds the ride. These are some of the people who drive.**",
+ "partners": [
+  {
+   "name": "Broome County Transit",
+   "text": "city buses, and BC Lift for people with disabilities.",
+   "org": "broome-county-transit"
+  },
+  {
+   "name": "Broome County Office for Aging",
+   "text": "a mini bus for people 60 and older. You need their ID card first. 607-778-2411.",
+   "org": "broome-county-office-for-aging"
+  },
+  {
+   "name": "Rural Health Network",
+   "text": "runs Getthere, and has other health programs. 607-692-7669.",
+   "org": "rural-health-network-of-south-central-new-york"
+  },
+  {
+   "name": "Broome-Tioga Workforce",
+   "text": "job help, and a place to ask for a work ride referral. 607-778-2136.",
+   "org": "broome-tioga-workforce"
+  },
+  {
+   "name": "Broome County Veterans Service Agency",
+   "text": "ask about rides to VA visits.",
+   "org": "broome-county-veterans-service-agency"
+  }
+ ],
+ "listing_ids": [
+  "P-105",
+  "P-18436",
+  "P-23021",
+  "P-7884",
+  "P-741",
+  "P-21248",
+  "P-23522",
+  "P-18397",
+  "P-740",
+  "P-18396",
+  "P-739",
+  "P-26242",
+  "P-3106",
+  "P-20505",
+  "P-21243"
  ]
 }

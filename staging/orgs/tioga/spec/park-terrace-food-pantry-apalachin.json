@@ -1,36 +1,27 @@
 {
  "name": "Park Terrace Food Pantry (Apalachin)",
- "aka": "Park Terrace Food Pantry",
+ "aka": [
+  "Park Terrace"
+ ],
  "area": "Food and emergency help",
- "checked": "Dec 18, 2026",
- "own_ids": [
-  "TI-2114"
- ],
- "listing_ids": [
-  "TI-2114",
-  "TI-1738"
- ],
- "lead": "Park Terrace Food Pantry is a Food Bank of the Southern Tier partner pantry on Glann Road in Apalachin, open on **Saturdays**. It serves Apalachin, Campville, eastern Owego and western Vestal.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A Saturday food pantry in Apalachin. Good if you work all week.** It's open 11 AM to 1 PM, and everyone is served, the county's list says.[s1] Call **607-625-4134** first.",
  "infobox": [
   [
    "Type",
    "Food pantry"
   ],
   [
-   "Address",
-   "30 Glann Road, Apalachin, NY 13732"
+   "Phone",
+   "607-625-4134"
   ],
   [
-   "Phone",
-   "(607) 725-0017 or (607) 625-4134"
+   "Address",
+   "30 Glann Rd, Apalachin"
   ],
   [
    "Hours",
-   "Saturday 11:00 a.m.–1:00 p.m. Call ahead in holiday weeks"
-  ],
-  [
-   "Serves",
-   "Apalachin, Campville, eastern Owego and western Vestal"
+   "Saturday, 11 AM to 1 PM"
   ],
   [
    "Cost",
@@ -39,40 +30,101 @@
  ],
  "sections": [
   {
-   "id": "who",
-   "h": "Who it helps",
-   "paras": [
-    "Households in Apalachin, Campville, eastern Owego and western Vestal who need food. It is open on Saturday, which helps people who work during the week when most pantries are open.[s1]"
-   ]
-  },
-  {
-   "id": "use",
-   "h": "How to use it",
+   "id": "start",
+   "h": "Where to start",
    "items": [
-    "**Come to 30 Glann Road** on Saturday between 11:00 a.m. and 1:00 p.m.[s1]",
-    "**Call ahead in holiday weeks;** some holiday Saturdays are paused or moved.[s2]"
+    "**First step:** call 607-625-4134 and ask, \"Are you open this Saturday?\"",
+    "**No answer?** Leave a message, and pick a second place from the list below, just in case.",
+    "**Need food before Saturday?** Use the list below."
    ]
   },
   {
-   "id": "bring",
-   "h": "What to bring",
-   "paras": [
-    "No requirements are published. Call ahead if you are not sure what to bring."
+   "id": "get",
+   "h": "What they have",
+   "items": [
+    "**Food.**[s1]",
+    "**Soap, paper goods and other basics,** our listing says."
+   ]
+  },
+  {
+   "id": "go",
+   "h": "When you go",
+   "items": [
+    "**Bring bags.**",
+    "**They don't deliver,** the county's list says.[s1] Ask if a friend can pick up for you."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food tonight](https://tioga.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need food and have no ID](https://tioga.resourcehubs.org/situations/guide/food-no-id.html): where to go.",
+    "[You want help buying groceries](https://tioga.resourcehubs.org/situations/guide/snap-help.html): how to get SNAP.",
+    "[You're a senior who needs meals](https://tioga.resourcehubs.org/situations/guide/senior-meals.html): at a center or at home."
    ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Food pantry",
+   "text": "Saturdays.[s1]",
+   "ids": [
+    "TI-2114",
+    "TI-1738"
+   ],
+   "phone": "607-625-4134"
+  }
+ ],
+ "locations": [
+  {
+   "name": "Park Terrace Food Pantry",
+   "address": "30 Glann Rd, Apalachin, NY 13732",
+   "phone": "607-625-4134",
+   "hours": "Sat, 11 AM to 1 PM"
+  }
+ ],
+ "help": [
+  "Call 607-625-4134, then go Saturday at 11."
+ ],
+ "call_ahead": [
+  "December 26 and January 2 are Saturdays right after holidays. Call to be sure they're open."
+ ],
  "sources": [
   {
-   "t": "Food Bank of the Southern Tier partner map",
-   "url": "https://www.foodbankst.org/",
+   "t": "Tioga County: Food pantries and meals, 2024 list",
+   "url": "https://tiogacountyny.com/media/w1bfu5rm/tioga-county-pantries-and-meal-sites.pdf",
    "kind": "public",
-   "checked": "Dec 18, 2026"
+   "checked": "Dec 23, 2026"
+  }
+ ],
+ "partners_title": "Other food in Tioga County",
+ "partners_intro": "**You can go to more than one.**",
+ "partners": [
+  {
+   "name": "Food pantries in Tioga",
+   "text": "who's open, by town.",
+   "org": "tioga-food-pantries-and-community-meals"
   },
   {
-   "t": "Broome County Food Council holiday schedule notice, November 2026",
-   "url": "",
-   "kind": "public",
-   "checked": "Dec 18, 2026"
+   "name": "Food Bank of the Southern Tier",
+   "text": "a map of free food near you.",
+   "org": "food-bank-of-the-southern-tier"
+  },
+  {
+   "name": "Tioga County Open Door Mission",
+   "text": "help in Owego.",
+   "org": "tioga-county-open-door-mission"
+  },
+  {
+   "name": "Tioga County DSS",
+   "text": "where you apply for SNAP. 607-687-8300.",
+   "org": "tioga-county-dss"
   }
+ ],
+ "listing_ids": [
+  "TI-2114",
+  "TI-1738"
  ]
 }

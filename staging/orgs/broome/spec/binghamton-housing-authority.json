@@ -1,113 +1,195 @@
 {
  "name": "Binghamton Housing Authority",
- "aka": "BHA",
- "area": "Housing and shelter",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-024",
-  "P-17386",
-  "P-17643",
-  "P-18423",
-  "P-18428",
-  "P-1009"
+ "aka": [
+  "BHA"
  ],
- "lead": "The Binghamton Housing Authority runs **public housing and Section 8 Housing Choice Vouchers** for low- and moderate-income households in Binghamton, many of them older adults or people with disabilities.[s1][s2]",
+ "area": "Housing and shelter",
+ "checked": "Dec 23, 2026",
+ "lead": "**Low-rent apartments in Binghamton.** Rent goes by what you earn. Call **607-723-9491** and ask to get on the list for public housing. **The Section 8 list was closed as of December 22, 2026.**[s1]",
  "infobox": [
   [
    "Type",
-   "Public housing authority"
-  ],
-  [
-   "Address",
-   "35 Exchange St, Binghamton, NY 13901"
+   "Public housing office"
   ],
   [
    "Phone",
-   "(607) 723-9491"
+   "607-723-9491"
   ],
   [
-   "Website",
-   "http://binghamtonha.org"
+   "Address",
+   "35 Exchange St, Binghamton"
+  ],
+  [
+   "Hours",
+   "Mon to Fri, 8 AM to 4:30 PM"
+  ],
+  [
+   "Section 8 list",
+   "Closed"
+  ],
+  [
+   "Usual wait",
+   "About 2 years"
   ]
  ],
  "sections": [
   {
-   "id": "lists",
-   "h": "Waiting lists",
-   "paras": [
-    "Public housing and Section 8 each have a waiting list, and they open and close. You can't apply to a list while it's closed. Call (607) 723-9491 to ask which lists are open now.[s3][s4]",
-    "The Section 8 voucher list has been closed for long stretches. The public housing list has opened at times in 2026 for families and for senior or disabled applicants.[s4][s5]"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 607-723-9491. Ask, \"Which lists are open, and how do I apply today?\"",
+    "**Get on more than one list.** The wait here has been about 26 months.[s1] See the other places below.",
+    "**No place to sleep tonight?** This won't be fast enough. Call Broome County DSS, 607-778-1100. After hours, 607-778-3885."
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Closing soon: another way in",
+   "items": [
+    "**New low-cost apartments in the First Ward. Apply by December 28, 2026.**[s2]",
+    "**Rent runs from $374 a month for a studio to $946 for two bedrooms.** Water and sewer are included.[s2]",
+    "**For 1 to 4 people making about $11,810 to $53,940 a year.** Have a voucher? You may qualify with less.[s2]",
+    "**Apply online** at [New York Housing Search](https://housingsearch.hcr.ny.gov/).[s2] You make an account, then pick the listing.",
+    "**It's a lottery,** so applying early doesn't matter, but the date does. They draw names January 11, 2027.[s2]",
+    "**It isn't run by the Housing Authority.** Need help? Ask First Ward Action Council, below."
+   ]
+  },
+  {
+   "id": "two",
+   "h": "Two kinds of help",
+   "items": [
+    "**Public housing:** you rent an apartment the Housing Authority owns, like Saratoga Terrace or Carlisle.",
+    "**Section 8:** a voucher that pays part of your rent somewhere else. When the list opens, they put it in the newspaper, our listing says."
+   ]
+  },
+  {
+   "id": "wait",
+   "h": "While you wait",
+   "items": [
+    "**Write down the date you applied** and who you talked to.",
+    "**Moved or changed your phone? Tell them right away.** If they can't reach you, you can lose your place.",
+    "**Ask every few months** where you are on the list."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "ID, and Social Security numbers for everyone who has one.",
+    "Birth certificates for your kids.",
+    "Proof of what you earn or get in benefits.",
+    "Where you've lived the last few years.",
+    "**Said no because of a record or an old eviction?** You can ask for a hearing. Get free legal help first."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want a housing voucher](https://broome.resourcehubs.org/situations/guide/section-8.html): every list, and how it works.",
+    "[You're looking for an apartment](https://broome.resourcehubs.org/situations/guide/find-apartment.html): even with bad credit.",
+    "[You're being evicted](https://broome.resourcehubs.org/situations/guide/eviction.html): what to do today.",
+    "[You're a senior who needs housing](https://broome.resourcehubs.org/situations/guide/senior-housing.html): low-cost places.",
+    "[You need money to move in](https://broome.resourcehubs.org/situations/guide/move-in-money.html): help with deposits."
    ]
   }
  ],
+ "programs_title": "Listings",
  "programs": [
   {
-   "name": "Public housing",
-   "text": "Apartments at sites including Saratoga Terrace and Carlisle Hill.",
+   "name": "Main office",
+   "text": "Apply here.[s1]",
    "ids": [
-    "P-17386",
-    "P-18423",
-    "P-18428",
-    "P-17643"
-   ]
+    "P-024"
+   ],
+   "phone": "607-723-9491"
   },
   {
-   "name": "Section 8 Housing Choice Vouchers",
-   "text": "Rent help in private housing for people who get a voucher. Voucher holders must rent within BHA's area.[s2]"
+   "name": "Saratoga Terrace",
+   "text": "Apartments.",
+   "ids": [
+    "P-18428"
+   ],
+   "phone": "607-723-9491"
   },
   {
-   "name": "Youth development",
-   "text": "Programs for young people.",
+   "name": "Carlisle",
+   "text": "Apartments, 453 State St.",
+   "ids": [
+    "P-18423"
+   ],
+   "phone": "607-723-9491"
+  },
+  {
+   "name": "Help for students",
+   "text": "In Binghamton middle schools and the high school. From our listing.",
    "ids": [
     "P-1009"
-   ]
+   ],
+   "phone": "607-762-8200"
   }
  ],
  "locations": [
   {
-   "name": "BHA main office",
+   "name": "Main office",
    "address": "35 Exchange St, Binghamton, NY 13901",
-   "phone": "(607) 723-9491",
-   "id": "P-024"
+   "phone": "607-723-9491",
+   "hours": "Our listing says Mon to Fri, 8 AM to 4:30 PM"
   }
  ],
  "help": [
-  "Call (607) 723-9491 during office hours to ask about open waiting lists.[s2]",
-  "To apply for a voucher list, the head of household must be at least 18 and a U.S. citizen or eligible immigrant.[s4]"
+  "Call 607-723-9491, or go to 35 Exchange St.",
+  "Ask for the application, and ask them to write down the date you turn it in."
  ],
  "call_ahead": [
-  "BHA's own website wouldn't load when we checked, so waiting list status here comes from public listings. Call to confirm."
+  "Their website was down on December 23, 2026. Call instead."
  ],
  "sources": [
   {
-   "t": "Binghamton University CCE — Binghamton Housing Authority",
-   "url": "https://www.binghamton.edu/cce/volunteer/public/organizations/448",
+   "t": "Public Affordable Housing: Binghamton Housing Authority",
+   "url": "https://publicaffordablehousing.com/waiting-lists/new-york/binghamton-housing-authority",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "Affordable Housing Online — Binghamton Housing Authority",
-   "url": "https://lms.affordablehousingonline.com/housing-authority/New-York/Binghamton-Housing-Authority/NY016",
+   "t": "WNBF: Binghamton affordable housing lotteries",
+   "url": "https://wnbf.com/ixp/498/p/binghamton-affordable-housing-lottery",
    "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Affordable Housing Online — public housing waiting list",
-   "url": "https://affordablehousingonline.com/housing-waiting-lists/Public-Housing/Binghamton-Housing-Authority/97404",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Affordable Housing Online — open Section 8 lists in Binghamton",
-   "url": "https://affordablehousingonline.com/open-section-8-waiting-lists/New-York/Binghamton",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Affordable Housing Hub — Stratmill Brook Apartments (BHA waitlist)",
-   "url": "https://affordablehousinghub.org/housing/new-york/broome-county/binghamton/stratmill-brook-apts-31125-lihtc",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other low-rent places",
+ "partners_intro": "**Section 8 is a federal program. More than one office in Broome runs it. Ask each one, the same day.**",
+ "partners": [
+  {
+   "name": "First Ward Action Council",
+   "text": "the December 28 lottery, and other apartments.",
+   "org": "first-ward-action-council"
+  },
+  {
+   "name": "SEPP Group",
+   "text": "apartments for seniors and people with disabilities.",
+   "org": "sepp-group"
+  },
+  {
+   "name": "Metro Interfaith",
+   "text": "low-cost apartments and housing advice.",
+   "org": "metro-interfaith"
+  },
+  {
+   "name": "Section 8 for the rest of Broome",
+   "text": "607-334-7114."
+  },
+  {
+   "name": "Legal Aid Society",
+   "text": "free help if you're being evicted. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  }
+ ],
+ "listing_ids": [
+  "P-024",
+  "P-18428",
+  "P-18423",
+  "P-1009"
  ]
 }

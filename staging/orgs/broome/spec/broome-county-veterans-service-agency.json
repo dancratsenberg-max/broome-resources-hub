@@ -1,65 +1,91 @@
 {
  "name": "Broome County Veterans Service Agency",
  "area": "Veterans and military families",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-041",
-  "P-18539"
- ],
- "lead": "The Broome County Veterans Service Agency helps **veterans, their families and active-duty service members** get VA and other benefits. Its counselors are VA-accredited and can represent you on VA claims.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**You served? Let them do the VA paperwork with you, for free.** They're trained, and they work for you, not the VA. Families can use them too. Call **607-778-2147**.[s1]",
  "infobox": [
   [
    "Type",
-   "County government agency"
-  ],
-  [
-   "Serves",
-   "Veterans of all eras, active-duty members, and families"
-  ],
-  [
-   "Address",
-   "Broome County Veterans Center, 11 Frederick St, Binghamton, NY 13901"
+   "County office"
   ],
   [
    "Phone",
    "607-778-2147"
   ],
   [
-   "Cost",
-   "No fee stated (donations welcome)"
+   "Address",
+   "11 Frederick St, Binghamton"
   ],
   [
-   "Website",
-   "https://broomecountyny.gov/veterans"
+   "Hours",
+   "Mon to Fri, 8 AM to 4 PM"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "VA claims",
-   "text": "Help filing for compensation, pension, death pension and insurance benefits, with representation before the VA.[s1]",
-   "ids": [
-    "P-18539"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 607-778-2147 and make an appointment. Say, \"I want to see what I can get.\"",
+    "**Can't find your discharge papers (DD-214)?** Call anyway. They'll help you get them.[s1]",
+    "**Nowhere to sleep, or about to lose your home?** Say that first.",
+    "**Never pay anyone to file a VA claim.** This is free."
    ]
   },
   {
-   "name": "Records",
-   "text": "Certifying and replacing military documents, and requesting records from the National Personnel Records Center.[s1]"
+   "id": "what",
+   "h": "What they help with",
+   "items": [
+    "**Money for an injury or illness from your service.**[s1]",
+    "**A pension,** if you're older or disabled and don't have much.[s1]",
+    "**School, job training and home loans.**[s1]",
+    "**Lower property taxes.**[s1]",
+    "**Your old job back** after active duty.[s1]"
+   ]
   },
   {
-   "name": "Education, jobs and housing",
-   "text": "Education and training benefits, reemployment rights, VA home loans and the veterans property tax exemption.[s1]"
+   "id": "fam",
+   "h": "For families",
+   "items": [
+    "**Burial, a headstone, a flag and a military funeral.**[s1]",
+    "**Money for a spouse or child** after a veteran dies. Ask."
+   ]
   },
   {
-   "name": "Health",
-   "text": "Help with prosthetics and other VA health benefits.[s1]"
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Your DD-214, if you have it.",
+    "Medical records about the problem.",
+    "Marriage and birth certificates, if you're asking for family.",
+    "Your bank's routing and account numbers."
+   ]
   },
   {
-   "name": "Burial and memorial",
-   "text": "Headstones and markers, burial benefits, memorial flags, military funerals and death gratuity pay.[s1]"
-  },
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want to file a VA claim](https://broome.resourcehubs.org/situations/guide/va-claims.html): how it works.",
+    "[You want VA health care](https://broome.resourcehubs.org/situations/guide/va-health.html): how to sign up.",
+    "[You need housing](https://broome.resourcehubs.org/situations/guide/veteran-housing.html): help for veterans.",
+    "[You got a bad discharge](https://broome.resourcehubs.org/situations/guide/discharge-upgrade.html): how to change it.",
+    "[You're looking for work](https://broome.resourcehubs.org/situations/guide/veteran-work.html): extra help for you."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
   {
-   "name": "Other",
-   "text": "A veterans discount program, an events calendar, and the Tiny Homes for Veterans application.[s1]"
+   "name": "Veterans office",
+   "text": "Call for an appointment.[s1]",
+   "ids": [
+    "P-041"
+   ],
+   "phone": "607-778-2147"
   }
  ],
  "locations": [
@@ -67,22 +93,48 @@
    "name": "Broome County Veterans Center",
    "address": "11 Frederick St, Binghamton, NY 13901",
    "phone": "607-778-2147",
-   "id": "P-041"
+   "hours": "Mon to Fri, 8 AM to 4 PM"
   }
  ],
  "help": [
-  "Call 607-778-2147 to set up a time with a counselor.[s1]",
-  "Bring your DD-214 (discharge papers) if you have it. If you don't, the agency can help you request it.[s1]"
+  "Call 607-778-2147."
  ],
  "call_ahead": [
-  "The agency page doesn't list hours. Call before you go."
+  "County offices close on Christmas Day and New Year's Day."
  ],
  "sources": [
   {
-   "t": "Broome County Veterans Service Agency",
+   "t": "Broome County Veterans Services",
    "url": "https://broomecountyny.gov/veterans",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
+   "kind": "public",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other help for veterans",
+ "partners_intro": "**Use as many as you need.**",
+ "partners": [
+  {
+   "name": "Binghamton Vet Center",
+   "text": "free, private counseling. 607-722-2393.",
+   "org": "binghamton-vet-center"
+  },
+  {
+   "name": "Binghamton VA Clinic",
+   "text": "doctors and medicine.",
+   "org": "binghamton-va-clinic"
+  },
+  {
+   "name": "Tiny Homes for Veterans",
+   "text": "for veterans without a home.",
+   "org": "tiny-homes-for-veterans"
+  },
+  {
+   "name": "Veterans posts",
+   "text": "people who've been there.",
+   "org": "broome-veterans-posts"
+  }
+ ],
+ "listing_ids": [
+  "P-041"
  ]
 }

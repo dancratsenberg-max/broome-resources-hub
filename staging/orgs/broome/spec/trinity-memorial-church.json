@@ -1,17 +1,11 @@
 {
  "name": "Trinity Memorial Episcopal Church",
- "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-23120",
-  "P-320",
-  "P-23511",
-  "P-2139",
-  "P-1473",
-  "P-26485",
-  "P-26821"
+ "aka": [
+  "Trinity Memorial Church"
  ],
- "lead": "Trinity Memorial Episcopal Church on Main Street in Binghamton serves a **free Sunday meal** with other local churches. With Redeemer Lutheran, it also runs a **large monthly food distribution**.[s1]",
+ "area": "Food and basic needs",
+ "checked": "Dec 22, 2026",
+ "lead": "**A free hot meal every Sunday at 11:30 AM,** and a big free food giveaway once a month. 44 Main St, Binghamton. Call **607-723-3593**.[s1]",
  "infobox": [
   [
    "Type",
@@ -23,67 +17,152 @@
   ],
   [
    "Phone",
-   "(607) 723-3593"
+   "607-723-3593"
   ],
   [
-   "Email",
-   "trinity@trinitymemorial.org"
+   "Sunday meal",
+   "11:30 AM"
   ],
   [
-   "Website",
-   "https://www.trinitymemorial.org"
+   "Free groceries",
+   "2nd Tuesday of the month, 9:30 AM"
+  ],
+  [
+   "Next groceries",
+   "January 12, 2027"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "eat",
+   "h": "You need food",
+   "items": [
+    "**Sunday meal:** 11:30 AM. Several churches take turns.[s1] Our listing says you can get a bag meal to take with you.",
+    "**Free groceries:** the 2nd Tuesday of every month at 9:30 AM, with Redeemer Lutheran.[s1] Come early. It can run out.",
+    "**You don't have to belong to the church.**",
+    "**Need food on another day?** See [food today](https://broome.resourcehubs.org/situations/guide/food.html)."
+   ]
+  },
+  {
+   "id": "clothes",
+   "h": "You need clothes",
+   "items": [
+    "**Women's clothes:** our listing shows a free clothes closet here called Helping Hands. The church's website doesn't mention it, so call first."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**For the meal:** nothing. Just come.",
+    "**For groceries:** bags or a cart. Ask if you need ID."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're hungry](https://broome.resourcehubs.org/situations/guide/food.html): where to eat today.",
+    "[You're hungry and it's a night or weekend](https://broome.resourcehubs.org/situations/guide/hungry-night-weekend.html): what's open.",
+    "[You need clothes](https://broome.resourcehubs.org/situations/guide/clothing.html): free and cheap places.",
+    "[You need a warm place in the day](https://broome.resourcehubs.org/situations/guide/day-warm-place.html): where you can sit."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
-   "name": "Sunday meal (Canteen)",
-   "text": "A Sunday meal at 11:30 AM.[s1]",
+   "name": "Sunday meal",
+   "text": "Every Sunday, 11:30 AM.[s1]",
    "ids": [
     "P-320",
     "P-23511"
-   ]
+   ],
+   "phone": "607-723-3593"
   },
   {
-   "name": "Monthly food distribution",
-   "text": "With Redeemer Lutheran, on the second Tuesday of each month at 9:30 AM.[s1]",
+   "name": "Monthly groceries",
+   "text": "2nd Tuesday, 9:30 AM.[s1]",
    "ids": [
     "P-2139"
-   ]
+   ],
+   "phone": "607-723-3593"
   },
   {
-   "name": "Helping Hands Women's Clothes Closet",
-   "text": "Free clothing for women. Our listings also show a meal and a pantry there.",
+   "name": "Women's clothes closet",
+   "text": "From our listing. Call first.",
    "ids": [
     "P-1473",
     "P-26485",
     "P-26821"
-   ]
-  },
-  {
-   "name": "Trinity Community Fund",
-   "text": "Gives money to local organizations. Groups apply through the contact page.[s1]"
+   ],
+   "phone": "607-723-3593"
   }
  ],
  "locations": [
   {
    "name": "Trinity Memorial",
    "address": "44 Main St, Binghamton, NY 13905",
-   "phone": "(607) 723-3593",
+   "phone": "607-723-3593",
+   "hours": "Meal: Sundays, 11:30 AM. Groceries: 2nd Tuesday, 9:30 AM",
    "id": "P-23120"
   }
  ],
  "help": [
-  "Call (607) 723-3593.[s1]"
+  "For the meal, come to 44 Main St on Sunday at 11:30 AM.",
+  "For anything else, call 607-723-3593."
  ],
  "call_ahead": [
-  "The church website doesn't give hours for the Clothes Closet."
+  "Call first the Sundays after Christmas and New Year's."
  ],
  "sources": [
   {
-   "t": "Trinity Memorial Episcopal Church — home page",
+   "t": "Trinity Memorial Episcopal Church",
    "url": "https://www.trinitymemorial.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "More free food nearby",
+ "partners_intro": "**You can use more than one of these.**",
+ "partners": [
+  {
+   "name": "Broome food pantries and meals",
+   "text": "where to eat, by day and town.",
+   "org": "broome-food-pantries-and-community-meals"
+  },
+  {
+   "name": "The Salvation Army",
+   "text": "meals and groceries. 607-722-2987.",
+   "org": "salvation-army-binghamton"
+  },
+  {
+   "name": "Catholic Charities of Broome County",
+   "text": "food pantries. 607-729-9166.",
+   "org": "catholic-charities-of-broome-county"
+  },
+  {
+   "name": "United Presbyterian Church",
+   "text": "a meal and a place to sleep, every night. 607-722-4219.",
+   "org": "united-presbyterian-church-overnight-center"
+  },
+  {
+   "name": "Food Bank of the Southern Tier",
+   "text": "free help getting SNAP. 607-778-5879.",
+   "org": "food-bank-of-the-southern-tier"
+  }
+ ],
+ "listing_ids": [
+  "P-320",
+  "P-23511",
+  "P-2139",
+  "P-1473",
+  "P-26485",
+  "P-26821",
+  "P-23120"
  ]
 }

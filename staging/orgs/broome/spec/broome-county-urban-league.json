@@ -1,76 +1,145 @@
 {
  "name": "Broome County Urban League",
- "aka": "BCUL",
- "area": "Help and services",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-23530",
-  "P-039",
-  "P-620",
-  "P-1315",
-  "P-10175",
-  "P-14784",
-  "P-25656",
-  "P-017"
+ "aka": [
+  "BCUL",
+  "Urban League"
  ],
- "lead": "The Broome County Urban League serves men, women and children of all ages with **youth programs, family support, technology training and workforce development**, and help with food, clothing, housing and utility bills.[s1]",
+ "area": "Help and services",
+ "checked": "Dec 22, 2026",
+ "lead": "**After-school and summer programs for kids, help for families, and computer training** in Binghamton. They may also help with food, clothes or a bill. You need an appointment: call **607-723-7303**.[s1]",
  "infobox": [
   [
    "Type",
    "Nonprofit"
   ],
   [
-   "Main office",
+   "Address",
    "88 Main St, Binghamton, NY 13905"
   ],
   [
    "Phone",
-   "607-723-7303 ext. 101 (clients, by appointment)"
+   "607-723-7303"
   ],
   [
-   "Website",
-   "https://bcul.org"
+   "Visits",
+   "By appointment only"
+  ],
+  [
+   "Clothes and furniture",
+   "45-46 Carroll St; 607-217-7297"
+  ],
+  [
+   "After school",
+   "Mon to Fri, 3 to 6 PM"
   ]
  ],
+ "sections": [
+  {
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**You're behind on rent, your mortgage or a utility bill:** call 607-723-7303 for an appointment. Money is limited in 2026, and it's only for homes in the City of Binghamton.[s1]",
+    "**You need food or other help:** ask for the Center for Help. If they can't do it, they'll look for someone who can.[s2]",
+    "**You need clothes or furniture:** call 607-217-7297. Our listing shows clothes, toys, dishes, dressers, tables and chairs there, but no beds or couches.",
+    "**You need clothes for a job interview:** our listing shows work clothes at the same place.",
+    "**You have nowhere to sleep tonight:** the Overnight Center at 42 Chenango St is open every night, 5 PM to 9 AM. You get dinner and a light breakfast. Call 607-722-4219.[s5]"
+   ]
+  },
+  {
+   "id": "kids",
+   "h": "After school and summer",
+   "items": [
+    "**Ages 5 to 13.** Kids with special needs can come up to age 18.[s3]",
+    "**After school:** Mon to Fri, 3 to 6 PM. It's closed when school is closed.[s3]",
+    "**Cost:** $350 for the first month. It's **free** if your child qualifies for OPWDD (developmental disability) services.[s3]",
+    "**Summer:** Mon to Fri, 8 AM to 5 PM, with trips, art, computers and meals. Call for the cost.[s3]",
+    "**Can't afford it?** Ask about payment plans, and apply for child care help through DSS, 607-778-2628.",
+    "**To sign up:** call 607-723-7303.[s3] Ask which building it's in."
+   ]
+  },
+  {
+   "id": "dd",
+   "h": "Your child or family member has a developmental disability",
+   "items": [
+    "**Family Support Services** can pay you back for respite, so you can take a break.[s4]",
+    "**They also give information** and point you to other services.[s4]",
+    "**New to this?** You usually need to qualify with OPWDD first. Ask them how to start."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**For help with a bill:** the bill or notice, your ID, your lease, and proof of what you earn.",
+    "**For after school:** your child's shot records and any allergies or medicines.",
+    "**Ask when you call,** so you only make one trip."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You can't pay your rent](https://broome.resourcehubs.org/situations/guide/eviction.html): what to do today.",
+    "[Your power or heat is being shut off](https://broome.resourcehubs.org/situations/guide/utility-shutoff.html): who can stop it.",
+    "[You need child care](https://broome.resourcehubs.org/situations/guide/childcare.html): places and help paying.",
+    "[You need clothes for an interview](https://broome.resourcehubs.org/situations/guide/interview-clothes.html): free places.",
+    "[You want to learn computers](https://broome.resourcehubs.org/situations/guide/computer-skills.html): free classes.",
+    "[You need furniture](https://broome.resourcehubs.org/situations/guide/furniture-household.html): low cost or free."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
-   "name": "The Center for Help and Family Support Services",
-   "text": "Help with food, clothing, housing and utility bills. As of January 1, 2026, rent, mortgage and utility help is limited, and funding covers only housing in the City of Binghamton.[s1]",
+   "name": "Center for Help",
+   "text": "Help with bills, food and finding other services.[s1] [s2]",
    "ids": [
-    "P-23530"
-   ]
+    "P-23530",
+    "P-26152",
+    "P-145",
+    "P-14784"
+   ],
+   "phone": "607-723-7303"
   },
   {
-   "name": "Clothing and furniture site",
-   "text": "Clothes, toys, housewares and some furniture.",
-   "phone": "607-217-7297",
+   "name": "Clothes and furniture",
+   "text": "45-46 Carroll St. Call before you go.",
    "ids": [
     "P-039"
-   ]
+   ],
+   "phone": "607-217-7297"
   },
   {
-   "name": "Youth Support Services",
-   "text": "After-school and summer programs for ages 5–13, and children with special needs ages 5–18. Daily 3–6 PM, closed when schools are closed.[s1]",
+   "name": "After school and summer",
+   "text": "Ages 5 to 13, or up to 18 with special needs.[s3]",
    "ids": [
     "P-620",
-    "P-1315"
-   ]
+    "P-1315",
+    "P-10175",
+    "P-26190",
+    "P-26131",
+    "P-26575"
+   ],
+   "phone": "607-723-7303"
   },
   {
-   "name": "Technology Center and ATTAIN Lab",
-   "text": "Technology classes, including Microsoft certification.[s1]",
+   "name": "Family support for disabilities",
+   "text": "Respite money and information.[s4]",
    "ids": [
+    "P-26110",
+    "P-26091"
+   ],
+   "phone": "607-723-7303"
+  },
+  {
+   "name": "Computer lab and job skills",
+   "text": "Free computers and classes. Call to ask about hours.",
+   "ids": [
+    "P-017",
     "P-25656",
-    "P-017"
-   ]
-  },
-  {
-   "name": "Overnight Center (with United Presbyterian Church)",
-   "text": "The Urban League co-runs the overnight center at 42 Chenango St.[s2]"
-  },
-  {
-   "name": "WJOB-FM 93.3 and Young Professionals",
-   "text": "A community radio station and a young professionals group.[s1]"
+    "P-25863"
+   ],
+   "phone": "607-723-7303"
   }
  ],
  "locations": [
@@ -78,37 +147,99 @@
    "name": "Main office",
    "address": "88 Main St, Binghamton, NY 13905",
    "phone": "607-723-7303",
-   "id": "P-23530"
+   "hours": "By appointment"
   },
   {
-   "name": "Youth Support Services",
-   "address": "42 Chenango St, Binghamton, NY 13901",
-   "phone": "607-723-7303 ext. 101",
-   "hours": "Daily 3–6 PM (closed when schools are closed)",
-   "id": "P-620"
-  },
-  {
-   "name": "Clothing and furniture site",
+   "name": "Clothes and furniture",
    "address": "45-46 Carroll St, Binghamton, NY 13901",
    "phone": "607-217-7297",
-   "id": "P-039"
+   "hours": "Call first"
   }
  ],
  "help": [
-  "Call 607-723-7303 ext. 101. Client help is by appointment, and someone calls back within one business day.[s1]"
+  "Call 607-723-7303 and leave a message. They call back within one business day.[s1]",
+  "Say what you need and if there's a deadline, like a court date or shutoff date."
+ ],
+ "call_ahead": [
+  "Call before you go to Carroll Street. Hours aren't posted."
  ],
  "sources": [
   {
-   "t": "Broome County Urban League — home page",
+   "t": "Broome County Urban League",
    "url": "https://bcul.org/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "United Presbyterian Church — Overnight Center",
+   "t": "Urban League: Center for Help",
+   "url": "https://bcul.org/materials-for-learning",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Urban League: After school and summer",
+   "url": "https://bcul.org/new-page",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Urban League: Family Support Services",
+   "url": "https://bcul.org/education-for-teachers",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "United Presbyterian Church: Overnight Center",
    "url": "https://upcbgm.org/overnight/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps",
+ "partners_intro": "**Money for rent and bills runs out, so call more than one place.**",
+ "partners": [
+  {
+   "name": "Broome County DSS",
+   "text": "emergency help with rent, heat and food. After hours, 607-778-3885.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Greater Opportunities",
+   "text": "housing and other help. 607-723-6493.",
+   "org": "greater-opportunities-for-broome-and-chenango"
+  },
+  {
+   "name": "Catholic Charities of Broome County",
+   "text": "food and basics. 607-729-9166.",
+   "org": "catholic-charities-of-broome-county"
+  },
+  {
+   "name": "United Presbyterian Church Overnight Center",
+   "text": "a warm place to sleep, run with the Urban League. 607-722-4219.",
+   "org": "united-presbyterian-church-overnight-center"
+  },
+  {
+   "name": "Boys & Girls Clubs of Binghamton",
+   "text": "after school for $65 a year. 607-203-1266.",
+   "org": "boys-and-girls-clubs-of-binghamton"
+  }
+ ],
+ "listing_ids": [
+  "P-23530",
+  "P-26152",
+  "P-145",
+  "P-14784",
+  "P-039",
+  "P-620",
+  "P-1315",
+  "P-10175",
+  "P-26190",
+  "P-26131",
+  "P-26575",
+  "P-26110",
+  "P-26091",
+  "P-017",
+  "P-25656",
+  "P-25863"
  ]
 }

@@ -4,69 +4,186 @@
   "NOW"
  ],
  "area": "Housing",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-3232",
-  "JE-8722",
-  "JE-8723"
- ],
- "lead": "Neighbors of Watertown is a nonprofit, formed in 1967, whose mission is **to provide safe, decent, affordable housing** and to fix up blighted property.[s1] It rehabilitated the historic Franklin Building downtown into low-income apartments.[s2]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Low-cost apartments in Watertown, money to fix your home, and help buying your first one.** They run 15 apartment buildings.[s1] Call **315-782-8497**.",
  "infobox": [
   [
    "Type",
-   "Nonprofit housing (Neighborhood Preservation Company)"
-  ],
-  [
-   "Address",
-   "112 Franklin St, Watertown, NY 13601"
+   "Nonprofit housing group"
   ],
   [
    "Phone",
-   "(315) 782-8497"
+   "315-782-8497"
+  ],
+  [
+   "Address",
+   "112 Franklin St, Watertown"
+  ],
+  [
+   "Hours",
+   "Mon to Fri, 8 AM to 5 PM"
+  ],
+  [
+   "Apply",
+   "neighborsofwatertown.com"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Affordable rental housing",
-   "text": "Apply or join the waiting list for its apartments (see our listing).",
-   "ids": [
-    "JE-8722"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**Need an apartment?** [Fill out the form on their site](https://www.neighborsofwatertown.com/), or call and ask for a paper one. **Pick every building you'd live in.** It puts you on more lists.",
+    "**Need a place tonight?** This won't be fast enough. Call Jefferson County DSS, 315-785-3000.",
+    "**Own a home that needs work?** Call before you hire anyone. Grants usually don't pay for work you've already done."
    ]
   },
   {
-   "name": "NYS Vacant Rental Program",
-   "text": "See our listing.",
+   "id": "apt",
+   "h": "Apartments",
+   "items": [
+    "**Some of the buildings:** the Brighton, Bugbee, Franklin, Henry Keep, Kelsey Creek, Lillian Towers, Mill & Main, Olympic, Starwood and Stonewood West.[s1]",
+    "**The form puts you on a waiting list.** When something opens, the building's manager calls you in for papers, our listing says.",
+    "**Changed your phone or address?** Tell them, or you could miss the call.",
+    "**Ask** which buildings are for seniors, and which take a voucher."
+   ]
+  },
+  {
+   "id": "fix",
+   "h": "If you own your home",
+   "items": [
+    "**Grants to fix it,** in the city and around the county, if you qualify.[s1]",
+    "**Help replacing an old mobile home.**[s1]",
+    "**Ramps and changes for disabled veterans.**[s1]"
+   ]
+  },
+  {
+   "id": "buy",
+   "h": "If you want to buy a home",
+   "items": [
+    "**A class for first-time buyers.**[s1] Ask when the next one is.",
+    "**Help with buying costs.**[s1]",
+    "**They fix up houses and sell them,** too.[s1]"
+   ]
+  },
+  {
+   "id": "money",
+   "h": "If you're behind",
+   "items": [
+    "**Free talk with a housing counselor** about your mortgage, credit, bills or a scam.[s1] Ask if there's any charge.",
+    "**Don't wait for the last notice.** They can call your lender with you."
+   ]
+  },
+  {
+   "id": "land",
+   "h": "If you rent out homes",
+   "items": [
+    "**Money to fix empty apartments** in Watertown and rent them again.[s1]"
+   ]
+  },
+  {
+   "id": "ready",
+   "h": "What to have ready",
+   "items": [
+    "ID and Social Security cards for everyone.",
+    "Pay stubs or benefit letters.",
+    "For repairs: your deed, tax bill and home insurance."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're looking for an apartment](https://jefferson.resourcehubs.org/situations/guide/find-apartment.html): even with bad credit.",
+    "[Your house needs repairs](https://jefferson.resourcehubs.org/situations/guide/home-repair-owner.html): grants and loans.",
+    "[You want to buy your first home](https://jefferson.resourcehubs.org/situations/guide/first-home.html): step by step.",
+    "[You might lose your home](https://jefferson.resourcehubs.org/situations/guide/foreclosure.html): what to do now.",
+    "[You're being evicted](https://jefferson.resourcehubs.org/situations/guide/eviction.html): what to do today."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Apartments",
+   "text": "Get on the list.[s1]",
+   "ids": [
+    "JE-8722"
+   ],
+   "phone": "315-782-8497"
+  },
+  {
+   "name": "Money for landlords",
+   "text": "To fix empty rentals.[s1]",
    "ids": [
     "JE-8723"
-   ]
+   ],
+   "phone": "315-782-8497"
+  },
+  {
+   "name": "Main office",
+   "text": "Repairs, buying and counseling.[s1]",
+   "ids": [
+    "JE-3232"
+   ],
+   "phone": "315-782-8497"
   }
  ],
  "locations": [
   {
    "name": "Office",
    "address": "112 Franklin St, Watertown, NY 13601",
-   "phone": "(315) 782-8497",
-   "id": "JE-3232"
+   "phone": "315-782-8497",
+   "hours": "Mon to Fri, 8 AM to 5 PM"
   }
  ],
  "help": [
-  "Call (315) 782-8497."
+  "Call 315-782-8497, or go to 112 Franklin St.",
+  "Say if you want to rent, fix or buy."
  ],
  "call_ahead": [
-  "Neighbors of Watertown's own site could not be read; this page uses public sources and our listings."
+  "Offices close for the holidays. Call before you go this week or next."
  ],
  "sources": [
   {
-   "t": "Greater Watertown-North Country Chamber — Neighbors of Watertown, Inc.",
-   "url": "https://business.watertownny.com/list/member/neighbors-of-watertown-inc-719",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Neighbors of Watertown",
+   "url": "https://www.neighborsofwatertown.com/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  }
+ ],
+ "partners_title": "Other housing help in Jefferson County",
+ "partners_intro": "**Ask each one the same day. The lists are separate.**",
+ "partners": [
+  {
+   "name": "Lewis County Opportunities",
+   "text": "Section 8 for Jefferson County. 315-788-0193.",
+   "org": "lewis-county-opportunities-watertown"
   },
   {
-   "t": "Grow America — New life for the historic Franklin Building",
-   "url": "https://growamerica.org/?p=1757",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "name": "Watertown Housing Authority",
+   "text": "public housing in the city.",
+   "org": "watertown-housing-authority"
+  },
+  {
+   "name": "Frontier Housing",
+   "text": "repairs and housing outside the city.",
+   "org": "frontier-housing-corporation"
+  },
+  {
+   "name": "Habitat for Humanity",
+   "text": "homes and repairs.",
+   "org": "thousand-islands-area-habitat-for-humanity"
+  },
+  {
+   "name": "Legal Aid Society",
+   "text": "free help if you're being evicted. 315-955-6700.",
+   "org": "legal-aid-society-of-mid-new-york"
   }
+ ],
+ "listing_ids": [
+  "JE-8722",
+  "JE-8723",
+  "JE-3232"
  ]
 }

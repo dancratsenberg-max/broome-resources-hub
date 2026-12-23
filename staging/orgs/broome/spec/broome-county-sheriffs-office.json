@@ -1,80 +1,222 @@
 {
  "name": "Broome County Sheriff's Office",
- "area": "Safety and public services",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-22710",
-  "P-21364",
-  "P-21333",
-  "P-21334",
-  "P-27220",
-  "P-26273",
-  "P-957",
-  "P-28810"
+ "aka": [
+  "Broome County Jail",
+  "Broome County Correctional Facility",
+  "Sheriff"
  ],
- "lead": "The Broome County Sheriff's Office patrols the county's roads, runs the county jail, serves civil papers such as evictions and judgments, and handles pistol permits, ID cards and fingerprinting.[s1]",
+ "area": "Safety and public services",
+ "checked": "Dec 22, 2026",
+ "lead": "The Sheriff's Office runs **the county jail**, patrols county roads, and handles **evictions, pistol permits and ID cards**. For anything that isn't an emergency, call **607-778-1911**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "County law enforcement"
+   "County law enforcement and jail"
   ],
   [
    "Address",
-   "Public Safety Facility, 155 Lt. VanWinkle Dr, Binghamton, NY 13905"
+   "155 Lt. VanWinkle Dr, Binghamton, NY 13905"
   ],
   [
-   "Phone (non-emergency)",
+   "Phone, not an emergency",
    "607-778-1911"
   ],
   [
-   "Website",
-   "https://broomecountyny.gov/sheriff"
+   "Jail questions",
+   "607-778-1911, option 2"
+  ],
+  [
+   "Pistol permits",
+   "607-778-2113"
+  ],
+  [
+   "ID cards",
+   "607-778-2444"
+  ],
+  [
+   "Evictions and court papers",
+   "607-778-2145"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Highway Patrol Division",
-   "text": "Road patrol, arrests, and criminal and crash investigations.[s1]"
-  },
-  {
-   "name": "Civil Division",
-   "text": "Civil papers: judgments, evictions and auctions.[s1]"
-  },
-  {
-   "name": "Corrections Division",
-   "text": "The county jail, holding people remanded by the courts.[s1]"
-  },
-  {
-   "name": "Identification Division and pistol permits",
-   "text": "Pistol permits, Sheriff ID cards, fingerprinting and criminal records.[s1]",
-   "phone": "607-778-2444",
-   "ids": [
-    "P-21364"
+   "id": "jail",
+   "h": "Someone you love is in jail",
+   "items": [
+    "**Is he or she there?** Call 607-778-1911 and press 2.[s2]",
+    "**Visiting:** your person sets up the visit from inside. Visits are Monday to Friday, with some evenings. There are none on weekends or county holidays.[s3]",
+    "**Phone calls:** set up an account with GTL, 866-230-7761.[s3]",
+    "**Video visits and messages:** gettingout.com. There's a charge.[s3]",
+    "**Money for the commissary:** accesscorrections.com, or 866-394-0490.[s3]",
+    "**Bail:** you can [pay online](https://broomecountyny.gov/sheriff/govpaynet).[s3]",
+    "**Letters:** write their full name, Broome County Sheriff's Correctional Facility, P.O. Box 2047, Binghamton, NY 13902-2047.[s3]",
+    "**They need medicine or have a health problem:** call 607-778-1911, press 2, and say so clearly."
    ]
   },
   {
-   "name": "Sheriff's Assisted Recovery Initiative",
-   "text": "People seeking help with addiction can contact the Sheriff's Office for a ride to treatment.[s2]",
-   "phone": "607-778-1911 ext. 1",
+   "id": "evict",
+   "h": "You got eviction papers",
+   "items": [
+    "**Don't ignore them.** Get free legal help right away: Legal Aid, 607-231-5900, or Legal Services, 877-777-6152.",
+    "**Questions about a date or a notice from the Sheriff:** call the Civil Office, 607-778-2145.[s4]",
+    "**Nowhere to go?** Go to DSS, 36-42 Main St, before the day comes. After hours, call 607-778-3885."
+   ]
+  },
+  {
+   "id": "id",
+   "h": "Sheriff ID cards",
+   "items": [
+    "**Cost:** $10. You get the card the same day.[s5]",
+    "**Hours:** Mon to Fri, 8 AM to 4 PM.[s5]",
+    "**Bring:** your birth certificate, your Social Security card and proof of your address. If you use a married name, bring your marriage license too.[s5]",
+    "**Ask first** if the place you need it for will take it. It isn't the same as a DMV ID."
+   ]
+  },
+  {
+   "id": "permit",
+   "h": "Pistol permits and fingerprints",
+   "items": [
+    "**Who can apply:** Broome County residents 21 and older.[s5]",
+    "**Cost:** $140, in cash or a money order.[s5]",
+    "**New applications:** Mon to Fri, 8 AM to 2:30 PM. Call 607-778-2113.[s5]",
+    "**Renewing (recertifying):** that's done with the State Police, not here.[s5]",
+    "**Fingerprints:** walk in with your ID and a fingerprint card.[s5]"
+   ]
+  },
+  {
+   "id": "court",
+   "h": "You won in court, or need papers served",
+   "items": [
+    "**Serving court papers:** a summons and complaint costs $20, plus a mileage fee.[s4]",
+    "**Collecting from someone's paycheck:** $50 for each of two steps. Call 607-778-2926.[s4]",
+    "**Bring enough copies.** The number depends on the paper, so call 607-778-2145 first.[s4]"
+   ]
+  },
+  {
+   "id": "safe",
+   "h": "Staying safe",
+   "items": [
+    "**You're getting help for addiction:** call 607-778-1911, press 1, and ask about the Sheriff Assisted Initiative.[s6]",
+    "**Someone in your family wanders off:** ask about Project Lifesaver, 607-778-2391. Our listing says the person wears a small radio that helps deputies find them.",
+    "**Old medicine:** our listing shows a drop box in the lobby, Mon to Fri, 8 AM to 5 PM.",
+    "**Meeting someone from an online sale:** our listing shows a spot in the upper parking lot, on camera day and night."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Someone you love is in jail](https://broome.resourcehubs.org/situations/guide/loved-one-jail.html): calls, visits and money.",
+    "[You've been arrested](https://broome.resourcehubs.org/situations/guide/arrested.html): what happens next.",
+    "[You have a warrant](https://broome.resourcehubs.org/situations/guide/warrant.html): how to deal with it.",
+    "[You're being evicted](https://broome.resourcehubs.org/situations/guide/eviction.html): what to do today.",
+    "[Someone is hurting you](https://broome.resourcehubs.org/situations/guide/abuser.html): getting safe.",
+    "[Someone is missing](https://broome.resourcehubs.org/situations/guide/someone-missing.html): who to call.",
+    "[You have a gun at home](https://broome.resourcehubs.org/situations/guide/gun-safety.html): free locks and safe storage."
+   ]
+  }
+ ],
+ "programs_title": "Offices and services",
+ "programs": [
+  {
+   "name": "County jail",
+   "text": "Visits, calls, mail and money.[s3]",
+   "ids": [
+    "P-22708",
+    "P-5244",
+    "P-9452"
+   ],
+   "phone": "607-778-1911, option 2"
+  },
+  {
+   "name": "ID cards, permits and fingerprints",
+   "text": "Mon to Fri, 8 AM to 4 PM.[s5]",
+   "ids": [
+    "P-21364",
+    "P-609",
+    "P-608",
+    "P-611",
+    "P-26041",
+    "P-610"
+   ],
+   "phone": "607-778-2444"
+  },
+  {
+   "name": "Civil Office",
+   "text": "Evictions, court papers and judgments.[s4]",
+   "ids": [
+    "P-28842"
+   ],
+   "phone": "607-778-2145"
+  },
+  {
+   "name": "Help with addiction",
+   "text": "Call and press 1.[s6]",
    "ids": [
     "P-26273",
     "P-957"
+   ],
+   "phone": "607-778-1911"
+  },
+  {
+   "name": "Child and family safety",
+   "text": "Child ID cards, Project Lifesaver and Neighborhood Watch.",
+   "ids": [
+    "P-21333",
+    "P-5126",
+    "P-S1901"
+   ],
+   "phone": "607-778-1168"
+  },
+  {
+   "name": "Car seats",
+   "text": "Free checks by appointment, run by the Health Department.",
+   "ids": [
+    "P-21332",
+    "P-928"
+   ],
+   "phone": "607-778-2807"
+  },
+  {
+   "name": "Medicine drop box",
+   "text": "For old or unused medicine.",
+   "ids": [
+    "P-21334",
+    "P-25994"
+   ],
+   "phone": "607-778-1911"
+  },
+  {
+   "name": "Safe spot for online sales",
+   "text": "Upper parking lot, open day and night.",
+   "ids": [
+    "P-28810"
    ]
   },
   {
-   "name": "Medication drop box",
-   "text": "Drop off unused medicines safely at the Public Safety Facility.",
+   "name": "Getting back a towed car",
+   "text": "Our listing says Mon to Fri, 8 AM to 4 PM. Bring proof you own it, registration, insurance and your license. Call for the cost.",
    "ids": [
-    "P-21334"
-   ]
+    "P-27220"
+   ],
+   "phone": "607-778-1911"
   },
   {
-   "name": "Project Safe Child",
-   "text": "Child ID kits and safety programs.",
-   "phone": "(607) 778-1168",
+   "name": "Yellow Dot",
+   "text": "Our listing shows a sticker program that tells first responders about your health.",
    "ids": [
-    "P-21333"
-   ]
+    "P-25867"
+   ],
+   "phone": "607-778-1911"
+  },
+  {
+   "name": "DWI programs",
+   "text": "The STOP-DWI office, and victim impact panels ordered by a court.",
+   "ids": [
+    "P-21371",
+    "P-21372"
+   ],
+   "phone": "607-778-2056"
   }
  ],
  "locations": [
@@ -82,28 +224,104 @@
    "name": "Public Safety Facility",
    "address": "155 Lt. VanWinkle Dr, Binghamton, NY 13905",
    "phone": "607-778-1911",
+   "hours": "ID office: Mon to Fri, 8 AM to 4 PM. Call for other offices",
    "id": "P-22710"
   }
  ],
  "help": [
-  "For non-emergencies, call 607-778-1911.[s1]",
-  "For addiction help through the Sheriff's Assisted Recovery Initiative, call 607-778-1911 and press 1.[s2]"
+  "Call 607-778-1911 for anything that isn't an emergency.",
+  "Press 1 to report a crime, 2 for the jail, 3 for permits and ID, 4 for records, or 5 for the Civil Office."
  ],
  "call_ahead": [
-  "The Sheriff's page doesn't list office hours or jail visiting rules. Call before you go."
+  "Jail visiting times change by housing unit. Call before you go."
  ],
  "sources": [
   {
    "t": "Broome County Sheriff",
    "url": "https://broomecountyny.gov/sheriff",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Broome County Mental Health — alcohol and substance use services",
+   "t": "Broome County Sheriff: Contact",
+   "url": "https://broomecountyny.gov/sheriff/contact",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Sheriff: Jail",
+   "url": "https://broomecountyny.gov/sheriff/corrections/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Sheriff: Civil Office",
+   "url": "https://broomecountyny.gov/sheriff/civil/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Sheriff: ID cards and permits",
+   "url": "https://broomecountyny.gov/sheriff/id/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County: Alcohol and substance use services",
    "url": "https://broomecountyny.gov/mh/alcohol&substanceuseservices",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else can help",
+ "partners_intro": "**These places are free, and they don't work for the police.**",
+ "partners": [
+  {
+   "name": "Crime Victims Assistance Center",
+   "text": "help after a crime or abuse. 607-723-3200.",
+   "org": "crime-victims-assistance-center"
+  },
+  {
+   "name": "Legal Aid Society of Mid-New York",
+   "text": "free lawyers for evictions and other civil cases. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  },
+  {
+   "name": "Legal Services of Central New York",
+   "text": "free lawyers for housing and benefits. 877-777-6152.",
+   "org": "legal-services-of-central-new-york"
+  },
+  {
+   "name": "Broome County Courthouse Help Center",
+   "text": "help with court forms. 607-240-5954.",
+   "org": "broome-county-courthouse"
+  }
+ ],
+ "listing_ids": [
+  "P-22708",
+  "P-5244",
+  "P-9452",
+  "P-21364",
+  "P-609",
+  "P-608",
+  "P-611",
+  "P-26041",
+  "P-610",
+  "P-28842",
+  "P-26273",
+  "P-957",
+  "P-21333",
+  "P-5126",
+  "P-S1901",
+  "P-21332",
+  "P-928",
+  "P-21334",
+  "P-25994",
+  "P-28810",
+  "P-27220",
+  "P-25867",
+  "P-21371",
+  "P-21372",
+  "P-22710"
  ]
 }

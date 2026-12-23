@@ -1,18 +1,11 @@
 {
  "name": "Action for Older Persons",
- "aka": "AOP",
- "area": "Older adults (seniors)",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-009",
-  "P-20361",
-  "P-23034",
-  "P-497",
-  "P-6535",
-  "P-707",
-  "P-708"
+ "aka": [
+  "AOP"
  ],
- "lead": "Action for Older Persons (AOP) is a private nonprofit that helps **older adults and their families** in Broome and nearby counties, with Medicare counseling (HIICAP), the Long-Term Care Ombudsman, and safety and protection programs.[s1]",
+ "area": "Older adults (seniors)",
+ "checked": "Dec 22, 2026",
+ "lead": "**Free, honest help with Medicare.** They don't sell anything. They also stand up for people in nursing homes, and help you plan for the end of life. Call **607-722-1251**.[s1] [s2]",
  "infobox": [
   [
    "Type",
@@ -24,89 +17,200 @@
   ],
   [
    "Phone",
-   "(607) 722-1251"
+   "607-722-1251"
   ],
   [
    "Hours",
-   "Mon–Fri 8:30 AM–4 PM"
+   "Mon to Fri, 8:30 AM to 4 PM"
   ],
   [
-   "Website",
-   "https://actionforolderpersons.org"
+   "Medicare help",
+   "Broome and Tioga counties"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**Medicare is confusing, or costs too much:** ask for a HIICAP appointment. It's free.[s2]",
+    "**Someone in a nursing home isn't being treated right:** ask for the ombudsman. It's free and private.[s3]",
+    "**You want to choose who decides for you if you get too sick:** ask for a health care proxy form.[s4]",
+    "**Someone is taking an older person's money, or hurting them:** call Adult Protective Services at DSS. See their page below. If they're in danger now, call the police."
+   ]
+  },
+  {
+   "id": "med",
+   "h": "Medicare help (HIICAP)",
+   "items": [
+    "**Who:** anyone with Medicare in Broome or Tioga County.[s2]",
+    "**How:** call 607-722-1251 for an appointment.[s2]",
+    "**Ask about:** drug plans, a bill that looks wrong, and programs that pay your premiums.",
+    "**They also have** free talks about Medicare. Ask for the next one.[s2]",
+    "**Wrong plan for 2027?** You may be able to switch between January 1 and March 31. Ask them."
+   ]
+  },
+  {
+   "id": "omb",
+   "h": "Problems in a nursing home or adult home",
+   "items": [
+    "**What they do:** visit, listen, and help fix it.[s3]",
+    "**What about:** care, food, money, medicine, your rights, or being hurt or ignored.[s3]",
+    "**Where:** Broome, Tioga, Chenango and Delaware counties.[s3]",
+    "**Family can call too.** You don't have to give your name to the home."
+   ]
+  },
+  {
+   "id": "plan",
+   "h": "Plan ahead",
+   "items": [
+    "**Any adult can use this,** not only older people.[s4]",
+    "**Free forms:** health care proxy and living will. Pick them up at the office.[s4]",
+    "**They explain** DNR and MOLST orders, and how to talk to your family about it.[s4]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Your Medicare card and any other insurance cards.",
+    "A list of your medicines, and which drugstore you use.",
+    "Any letters or bills you don't understand.",
+    "Proof of income, if you want help with costs."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need help with Medicare](https://broome.resourcehubs.org/situations/guide/medicare-help.html): where to start.",
+    "[Medicare costs too much](https://broome.resourcehubs.org/situations/guide/medicare-savings.html): programs that pay part of it.",
+    "[Someone in a nursing home needs help](https://broome.resourcehubs.org/situations/guide/nursing-home-care.html): their rights.",
+    "[You want to put your wishes in writing](https://broome.resourcehubs.org/situations/guide/planning-documents.html): free forms.",
+    "[An older person is being hurt or cheated](https://broome.resourcehubs.org/situations/guide/adult-abuse.html): who to call.",
+    "[You want to learn computers](https://broome.resourcehubs.org/situations/guide/computer-skills.html): free classes."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "HIICAP (Medicare counseling)",
-   "text": "Free, unbiased help understanding Medicare and health insurance.[s1]",
+   "name": "Medicare counseling (HIICAP)",
+   "text": "By appointment.[s2]",
    "ids": [
     "P-23034"
-   ]
+   ],
+   "phone": "607-722-1251"
   },
   {
-   "name": "Long-Term Care Ombudsman",
-   "text": "Advocates for people living in nursing homes and adult care homes.[s1]",
+   "name": "Nursing home ombudsman",
+   "text": "Free and private.[s3]",
    "ids": [
     "P-497"
-   ]
+   ],
+   "phone": "607-722-1251"
   },
   {
-   "name": "Independent Consumer Advocacy Network (ICAN)",
-   "text": "Help for people with Medicaid long-term care, including facilitated enrollment for people who are aged, blind or disabled.[s1]"
-  },
-  {
-   "name": "Safety and protection programs",
-   "text": "Including multidisciplinary teams that respond to elder abuse.[s1]",
+   "name": "Teams that stop abuse",
+   "text": "For adults of any age. An agency like Adult Protective Services has to send the case.[s5]",
    "ids": [
     "P-707",
     "P-708"
-   ]
+   ],
+   "phone": "607-722-1251"
   },
   {
-   "name": "Advanced planning for end of life",
-   "text": "Help planning ahead.[s1]"
-  },
-  {
-   "name": "Seminars and the Elder Services Guide",
-   "text": "Free seminars and an online guide to services.[s1]",
+   "name": "Computer classes",
+   "text": "Our listing shows classes for older adults. Call to ask.",
    "ids": [
     "P-6535"
-   ]
+   ],
+   "phone": "607-722-1251"
   }
  ],
  "locations": [
   {
    "name": "Action for Older Persons",
    "address": "609 E Main St, Suite 11, Endicott, NY 13760",
-   "phone": "(607) 722-1251; Fax 607-722-1293[s2]",
-   "hours": "Mon–Fri 8:30 AM–4 PM[s2]",
+   "phone": "607-722-1251",
+   "hours": "Mon to Fri, 8:30 AM to 4 PM",
    "id": "P-009"
-  },
-  {
-   "name": "Plaza Drive office",
-   "address": "200 Plaza Dr, Suite B, Vestal, NY",
-   "phone": "(607) 722-1251",
-   "id": "P-20361"
   }
  ],
  "help": [
-  "Call (607) 722-1251, weekdays 8:30 to 4.[s1]"
+  "Call 607-722-1251, Mon to Fri, 8:30 AM to 4 PM.",
+  "Say \"I need help with my Medicare\" or \"I'm worried about someone in a nursing home.\""
  ],
  "call_ahead": [
-  "AOP's website gives the Endicott address. Some listings show an office at 200 Plaza Dr in Vestal. Call before visiting."
+  "The office may close around Christmas and New Year's."
  ],
  "sources": [
   {
-   "t": "Action for Older Persons — home page",
-   "url": "https://actionforolderpersons.org/",
+   "t": "Action for Older Persons",
+   "url": "https://www.actionforolderpersons.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Action for Older Persons — Contact",
-   "url": "https://actionforolderpersons.org/contact/",
+   "t": "Action for Older Persons: Medicare help",
+   "url": "https://actionforolderpersons.org/programs/health-insurance-information-counseling-and-assistance-program-hiicap/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Action for Older Persons: Ombudsman",
+   "url": "https://actionforolderpersons.org/programs/long-term-care-nursing-home-ombudsman-program/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Action for Older Persons: Planning ahead",
+   "url": "https://actionforolderpersons.org/programs/advance-planning-for-end-of-life-2/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Action for Older Persons: Safety and protection",
+   "url": "https://actionforolderpersons.org/safety-protection-programs/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps older adults",
+ "partners_intro": "**HIICAP is a state program. In Broome and Tioga, this is the office that runs it.**",
+ "partners": [
+  {
+   "name": "Broome County Office for Aging",
+   "text": "meals, help at home and HEAP. 607-778-2411.",
+   "org": "broome-county-office-for-aging"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "Medicaid, and Adult Protective Services. 607-778-1100.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Southern Tier Independence Center",
+   "text": "help applying for Medicaid if you're 65 or older, blind or disabled. 607-724-2111.",
+   "org": "southern-tier-independence-center"
+  },
+  {
+   "name": "Legal Aid Society of Mid-New York",
+   "text": "free wills and proxies if you're 60 or older. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  }
+ ],
+ "listing_ids": [
+  "P-23034",
+  "P-497",
+  "P-707",
+  "P-708",
+  "P-6535",
+  "P-009",
+  "P-20361"
  ]
 }

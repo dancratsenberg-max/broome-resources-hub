@@ -1,99 +1,220 @@
 {
  "name": "Racker",
  "area": "Disability services",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "TI-3143",
-  "TI-2028",
-  "TI-2029",
-  "TI-2108",
-  "TI-3560"
- ],
- "lead": "Racker is a nonprofit that has **supported people with disabilities and their families for over 75 years**, and it serves Tioga County.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "**Help for children and adults with disabilities, and money for families who care for them at home.** In Owego, call **607-687-8929**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit disability services"
+   "Nonprofit"
+  ],
+  [
+   "Owego",
+   "607-687-8929"
   ],
   [
    "Main office",
-   "3226 Wilkins Rd, Ithaca, NY 14850"
-  ],
-  [
-   "Phone",
    "607-272-5891"
   ],
   [
-   "Website",
-   "https://www.racker.org"
+   "Email",
+   "info@racker.org"
+  ],
+  [
+   "Preschool",
+   "1277 Taylor Rd, Owego"
+  ],
+  [
+   "Help at home",
+   "146 Central Ave, Owego"
   ]
  ],
+ "sections": [
+  {
+   "id": "young",
+   "h": "Your child is under 5",
+   "items": [
+    "**You're worried about how your child talks, moves or plays?** Don't wait for a doctor to bring it up.",
+    "**Under 3:** call Tioga County Public Health first and ask for Early Intervention. They check your child, then you can pick Racker for therapy.[s3]",
+    "**Ages 3 to 5:** preschool for children with disabilities.[s4] Ask your school district for an evaluation.",
+    "**Child care:** 18 months to 5 years.[s4] Ask if Owego has it, and what it costs."
+   ]
+  },
+  {
+   "id": "money",
+   "h": "Money for families",
+   "items": [
+    "**Respite:** pays back what you pay someone to give you a break.[s2]",
+    "**Family Fund:** helps buy things your family member needs, and some emergencies.[s2]",
+    "**Who can get it:** the person has OPWDD approval, lives with you, and you've tried other ways to pay. Any age. Tioga County counts.[s2]",
+    "**How:** ask your Care Manager, or send in [the form](https://www.racker.org/programs-services/community-support-services/financial-support/) yourself.[s2]",
+    "**Ask before you spend.** Find out what they'll pay back."
+   ]
+  },
+  {
+   "id": "opwdd",
+   "h": "What's OPWDD, and how do I get it?",
+   "items": [
+    "It's the state office for people with developmental disabilities, like autism, Down syndrome or cerebral palsy.",
+    "**Racker can help you find out if you or your child can get in.**[s5] Call 607-272-5891."
+   ]
+  },
+  {
+   "id": "also",
+   "h": "They also do",
+   "items": [
+    "**Autism and sensory help.**[s5] Our listing shows a library in Owego that lends sensory toys and tools.",
+    "**Help learning skills** at home and in the community.[s5]",
+    "**Self-direction:** you choose your own staff and plan.[s6]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Your child's or family member's birth date and insurance card.",
+    "Any doctor, school or evaluation papers.",
+    "The OPWDD letter, if you have one."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Your young child may have a delay](https://tioga.resourcehubs.org/situations/guide/early-intervention.html): how to get a free check.",
+    "[Your child needs help at school](https://tioga.resourcehubs.org/situations/guide/special-education.html): how to ask.",
+    "[You need disability services](https://tioga.resourcehubs.org/situations/guide/opwdd.html): how to sign up.",
+    "[You care for someone and need a break](https://tioga.resourcehubs.org/situations/guide/caregiver.html): where to get one.",
+    "[You need equipment](https://tioga.resourcehubs.org/situations/guide/equipment.html): borrow or buy for less."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Clinical services",
-   "text": "Early intervention, evaluation, audiology, and physical, occupational and speech therapy.[s1]"
-  },
-  {
-   "name": "Community supports and autism services",
-   "text": "Care management, community habilitation, and an autism and sensory needs program, including an autism lending library and sensory space in Owego.[s1]",
-   "ids": [
-    "TI-2029"
-   ]
-  },
-  {
-   "name": "Family support and respite",
-   "text": "Respite reimbursement for families, and a respite house.[s1]",
-   "ids": [
-    "TI-2028"
-   ]
-  },
-  {
-   "name": "Self-directed services",
-   "text": "People design their own supports.[s1]"
-  },
-  {
-   "name": "Early childhood and school programs",
-   "text": "Childcare, preschool special education, and school-based counseling.[s1]",
+   "name": "Owego center",
+   "text": "Early childhood services.[s1]",
    "ids": [
     "TI-2108"
-   ]
+   ],
+   "phone": "607-687-8929"
+  },
+  {
+   "name": "Pay for respite",
+   "text": "For families with OPWDD approval.[s2]",
+   "ids": [
+    "TI-2028"
+   ],
+   "phone": "607-272-5891"
+  },
+  {
+   "name": "Autism lending library",
+   "text": "From our listing.",
+   "ids": [
+    "TI-2029"
+   ],
+   "phone": "607-687-8929"
+  },
+  {
+   "name": "Group homes",
+   "text": "Ask your Care Manager. From our listing.",
+   "ids": [
+    "TI-3560"
+   ],
+   "phone": "607-272-5891"
   }
  ],
  "locations": [
   {
-   "name": "Owego — Early Childhood Services",
+   "name": "Preschool and early childhood",
    "address": "1277 Taylor Rd, Owego, NY 13827",
-   "phone": "607-687-8929; Fax 607-687-8153[s2]"
+   "phone": "607-687-8929"
   },
   {
-   "name": "Owego — Residential and Community Support Services (The Neighborhood Depot)",
+   "name": "Help at home and in the community",
    "address": "146 Central Ave, Owego, NY 13827",
-   "phone": "607-687-8929; Fax 607-687-8153[s2]"
+   "phone": "607-687-8929"
   },
   {
-   "name": "Main office (Ithaca)",
+   "name": "Main office",
    "address": "3226 Wilkins Rd, Ithaca, NY 14850",
-   "phone": "607-272-5891; Fax 607-272-0188[s2]"
+   "phone": "607-272-5891",
+   "id": "TI-3143"
   }
  ],
  "help": [
-  "In Tioga County, call 607-687-8929. Main office: 607-272-5891 or info@racker.org.[s2]"
+  "Call 607-687-8929. Say the person's age and what you need."
  ],
  "call_ahead": [
-  "Racker's contact page doesn't list office hours. Call before you go."
+  "Hours aren't posted. Schools and preschools close the week of Christmas, so leave a message."
  ],
  "sources": [
   {
-   "t": "Racker — home page",
-   "url": "https://www.racker.org/",
+   "t": "Racker: Locations",
+   "url": "https://www.racker.org/about-us/locations/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Racker — Contact us",
-   "url": "https://www.racker.org/contact-us/",
+   "t": "Racker: Financial support",
+   "url": "https://www.racker.org/programs-services/community-support-services/financial-support/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Racker: Early Intervention",
+   "url": "https://www.racker.org/programs-services/clinical-services/early-intervention/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Racker: Early childhood",
+   "url": "https://www.racker.org/programs-services/early-childhood-services/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Racker: Community support",
+   "url": "https://www.racker.org/programs-services/community-support-services/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Racker",
+   "url": "https://www.racker.org/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps",
+ "partners_intro": "**OPWDD is a state program. Several places in Tioga offer its services, and you can choose.**",
+ "partners": [
+  {
+   "name": "OPWDD in Tioga County",
+   "text": "the state office. Start here if you're new.",
+   "org": "opwdd-tioga"
+  },
+  {
+   "name": "Tioga County Public Health",
+   "text": "Early Intervention, for children under 3.",
+   "org": "tioga-county-public-health"
+  },
+  {
+   "name": "Southern Tier Independence Center",
+   "text": "help with forms, benefits and your rights. 607-724-2111.",
+   "org": "southern-tier-independence-center"
+  },
+  {
+   "name": "Family Enrichment Network",
+   "text": "Head Start takes children with disabilities. 607-687-6721.",
+   "org": "family-enrichment-network"
+  }
+ ],
+ "listing_ids": [
+  "TI-2108",
+  "TI-2028",
+  "TI-2029",
+  "TI-3560",
+  "TI-3143"
  ]
 }

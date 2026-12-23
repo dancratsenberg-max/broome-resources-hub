@@ -1,20 +1,12 @@
 {
  "name": "NYS Kinship Navigator",
  "area": "Kids, teens and parenting",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-920",
-  "P-26959",
-  "P-27201"
- ],
- "related_ids": [
-  "P-140"
- ],
- "lead": "The New York State Kinship Navigator helps **relatives and family friends raising children** whose parents can't, in every county of the state, with information on financial help, legal questions and local resources.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Raising a grandchild, niece, nephew or a friend's child? You can get money for the child, no matter what you earn, in most cases.**[s1] Call **877-454-6463** and they'll walk you through it.[s2]",
  "infobox": [
   [
    "Type",
-   "Statewide information and referral"
+   "Statewide help line"
   ],
   [
    "Phone",
@@ -22,47 +14,159 @@
   ],
   [
    "TTY",
-   "NY Relay 711 or 1-800-421-1220"
+   "800-421-1220"
   ],
   [
-   "Website",
-   "https://nysnavigator.org"
+   "Email",
+   "navigator@nysnavigator.org"
+  ],
+  [
+   "Local help",
+   "Family Enrichment Network, 607-723-8313"
+  ],
+  [
+   "Run by",
+   "Catholic Charities Family and Community Services"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Information and referral",
-   "text": "Help with financial assistance, legal information and referrals.[s1]"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call. Say \"I'm raising a child who isn't mine. What can I get?\"",
+    "**Want someone in person?** Call Family Enrichment Network in Johnson City, 607-723-8313.",
+    "**Money can't wait?** Apply at Broome County DSS today. You don't have to talk to the Navigator first."
+   ]
   },
   {
-   "name": "County resources",
-   "text": "A searchable list of kinship, legal, aging and youth services by county.[s1]"
+   "id": "money",
+   "h": "Money for the child",
+   "items": [
+    "**It's called a child-only grant.** You apply for the child, not yourself.[s1]",
+    "**Your pay usually doesn't count.** Only a parent's or stepparent's does.[s1]",
+    "**One catch:** if a court order made you legally responsible for the child, your income could count.[s1] Ask before you sign anything.",
+    "**You don't have to be a foster parent.**",
+    "**In Broome, apply at DSS.** Say \"child-only grant\". If they say no, ask for it in writing. You can ask for a hearing."
+   ]
   },
   {
-   "name": "Legal fact sheets and education",
-   "text": "Fact sheets, videos, presentations and a weekly newsletter.[s1]"
+   "id": "else",
+   "h": "What else they do",
+   "items": [
+    "**Explain your rights:** custody, guardianship, school and doctors.[s2]",
+    "**Find help near you.** They list kinship, legal, aging and youth help by county.[s3]"
+   ]
   },
   {
-   "name": "In Broome County",
-   "text": "Family Enrichment Network runs a local Kinship Care Program.",
-   "ids": [
-    "P-140"
+   "id": "who",
+   "h": "Who can call",
+   "items": [
+    "Grandparents, aunts, uncles, older brothers and sisters, and family friends.[s2]",
+    "It's for people raising a child full-time.[s2]"
+   ]
+  },
+  {
+   "id": "ready",
+   "h": "What to have ready",
+   "items": [
+    "The child's birth certificate and Social Security number, if you have them.",
+    "Any court papers.",
+    "Something that shows the child lives with you, like a school or doctor letter.",
+    "**Missing some?** Call anyway."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're raising a relative's child](https://broome.resourcehubs.org/situations/guide/raising-relative.html): money and rights.",
+    "[You need custody](https://broome.resourcehubs.org/situations/guide/custody.html): how it works.",
+    "[You need to enroll the child in school](https://broome.resourcehubs.org/situations/guide/school-enroll.html): even without papers.",
+    "[You need child care](https://broome.resourcehubs.org/situations/guide/childcare.html): and help paying.",
+    "[Benefits said no](https://broome.resourcehubs.org/situations/guide/benefits-appeal.html): how to fight it."
    ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Help line",
+   "text": "For all of New York.[s2]",
+   "ids": [
+    "P-920",
+    "P-26959",
+    "P-27201"
+   ],
+   "phone": "877-454-6463"
+  }
+ ],
+ "related_ids": [
+  "P-140"
+ ],
+ "locations": [],
  "help": [
-  "Call 877-454-6463.[s1]",
-  "In Broome, you can also call Family Enrichment Network's Kinship Care Program at (607) 723-8313."
+  "Call 877-454-6463.",
+  "Need it in person? Call Family Enrichment Network, 607-723-8313."
  ],
  "call_ahead": [
-  "The Navigator site doesn't list phone hours. One of our listings shows a second number, (585) 546-7220."
+  "They don't post their hours. If no one answers, leave a message and call the local program."
  ],
  "sources": [
   {
-   "t": "NYS Kinship Navigator — home page",
-   "url": "https://nysnavigator.org/",
+   "t": "Kinship Navigator: Child-only grant",
+   "url": "https://nysnavigator.org/wp-content/uploads/Non-Parent-Child-Only-Grant.pdf",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Kinship Navigator: About",
+   "url": "https://www.nysnavigator.org/about/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Kinship Navigator",
+   "url": "https://www.nysnavigator.org/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Who helps in Broome County",
+ "partners_intro": "**The Navigator is a phone line for the whole state. These are the local places.**",
+ "partners": [
+  {
+   "name": "Family Enrichment Network",
+   "text": "runs the local kinship program. 607-723-8313.",
+   "org": "family-enrichment-network",
+   "ids": [
+    "P-140"
+   ]
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "where you apply for the grant, food help and Medicaid. 607-778-1100.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Broome County Family Court",
+   "text": "custody and guardianship. 607-240-5799.",
+   "org": "broome-county-family-court"
+  },
+  {
+   "name": "Legal Aid Society",
+   "text": "free lawyers, if your income is low. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  },
+  {
+   "name": "Broome County Office for Aging",
+   "text": "if you're 60 or older. 607-778-2411.",
+   "org": "broome-county-office-for-aging"
+  }
+ ],
+ "listing_ids": [
+  "P-920",
+  "P-26959",
+  "P-27201"
  ]
 }

@@ -1,55 +1,98 @@
 {
  "name": "Depauville Free Library",
  "area": "Community and technology",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-1165",
-  "JE-4779",
-  "JE-4651"
- ],
- "lead": "The Depauville Free Library runs a **seed library**, tutoring and after-school programs, and the North Country Archaeology Center, plus online resources like Libby e-books and Ancestry.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A small library in Depauville with free books, free garden seeds, tutoring and after-school programs.**[s1] Call **315-686-3299**.",
  "infobox": [
   [
    "Type",
    "Public library"
   ],
   [
-   "Address",
-   "32333 County Route 179, Depauville, NY 13632"
-  ],
-  [
    "Phone",
    "315-686-3299"
   ],
   [
-   "Hours",
-   "Mon–Thu 9 AM–6 PM; Fri 3–7 PM; closed Sat–Sun"
+   "Address",
+   "32333 County Route 179, Depauville"
   ],
   [
-   "Website",
-   "https://www.depauvillefreelibrary.org"
+   "Mon to Thu",
+   "9 AM to 6 PM"
+  ],
+  [
+   "Fri",
+   "3 to 7 PM"
+  ],
+  [
+   "Closed",
+   "Sat and Sun"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Seed library",
-   "text": "Free seeds to take home and grow.[s1]",
-   "ids": [
-    "JE-4779",
-    "JE-4651"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** stop in. You don't need a card to sit and read.",
+    "**Need tutoring for your child?** Call and give their grade and the subject.",
+    "**Need a computer or to print?** Call first and ask what they have."
    ]
   },
   {
-   "name": "Tutoring and after-school programs",
-   "text": "Tutoring and after-school programs.[s1]"
+   "id": "kids",
+   "h": "For kids",
+   "items": [
+    "**Tutoring and after-school programs.**[s1] Ask for days and ages.",
+    "Books, and a warm place after school."
+   ]
   },
   {
-   "name": "North Country Archaeology Center",
-   "text": "The library is home to the North Country Archaeology Center.[s1]"
+   "id": "seeds",
+   "h": "Free seeds",
+   "items": [
+    "**Take some home,** like a library book.[s2]",
+    "**Save a few seeds from what you grow** and bring them back. If you don't, there's no fine.[s2]"
+   ]
   },
   {
-   "name": "Online resources",
-   "text": "Libby e-books and Ancestry through the North Country Library System.[s1]"
+   "id": "more",
+   "h": "More to do",
+   "items": [
+    "**A small archaeology center** about the North Country.[s1]",
+    "**Food for Thought:** a monthly nature talk with a free bowl of soup, our listing says. Call to see if it's still going.",
+    "**E-books** on your phone with a card. Ask how."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need to print or use Wi-Fi](https://jefferson.resourcehubs.org/situations/guide/print-wifi-today.html): where to go today.",
+    "[Your child needs homework help](https://jefferson.resourcehubs.org/situations/guide/library-homework.html): free help.",
+    "[Your kid needs something to do](https://jefferson.resourcehubs.org/situations/guide/youth-programs.html): free and cheap.",
+    "[You want to make friends](https://jefferson.resourcehubs.org/situations/guide/make-friends.html): places to go."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Library",
+   "text": "Books, tutoring and more.[s1]",
+   "ids": [
+    "JE-1165"
+   ],
+   "phone": "315-686-3299"
+  },
+  {
+   "name": "Free seeds",
+   "text": "Take some home.[s2]",
+   "ids": [
+    "JE-4779",
+    "JE-4651"
+   ],
+   "phone": "315-686-3299"
   }
  ],
  "locations": [
@@ -57,22 +100,51 @@
    "name": "Depauville Free Library",
    "address": "32333 County Route 179, Depauville, NY 13632",
    "phone": "315-686-3299",
-   "hours": "Mon–Thu 9–6; Fri 3–7",
-   "id": "JE-1165"
+   "hours": "Mon to Thu, 9 AM to 6 PM; Fri, 3 to 7 PM"
   }
  ],
  "help": [
-  "Stop in or call 315-686-3299.[s1]"
+  "Walk in, or call 315-686-3299."
  ],
  "call_ahead": [
-  "Our \"Food for Thought\" listing is not on the library's site; call to ask if it is still running."
+  "Holiday hours aren't posted. Call before you go this week or next."
  ],
  "sources": [
   {
-   "t": "Depauville Free Library — home page",
+   "t": "Depauville Free Library",
    "url": "https://www.depauvillefreelibrary.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Depauville Free Library: Seeds",
+   "url": "https://depauvillefreelibrary.org/seed-library/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other libraries",
+ "partners_intro": "**Need more computers or longer hours?**",
+ "partners": [
+  {
+   "name": "Flower Memorial Library",
+   "text": "the big library in Watertown.",
+   "org": "flower-memorial-library"
+  },
+  {
+   "name": "Adams Free Library",
+   "text": "in Adams.",
+   "org": "adams-free-library"
+  },
+  {
+   "name": "Literacy of Northern New York",
+   "text": "free help learning to read or speak English.",
+   "org": "literacy-of-northern-new-york"
+  }
+ ],
+ "listing_ids": [
+  "JE-1165",
+  "JE-4779",
+  "JE-4651"
  ]
 }

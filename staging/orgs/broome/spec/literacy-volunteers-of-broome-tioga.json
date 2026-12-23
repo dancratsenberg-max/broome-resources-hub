@@ -1,23 +1,15 @@
 {
  "name": "Literacy Volunteers of Broome-Tioga",
- "area": "Technology and language access",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-148",
-  "P-23036",
-  "P-26353",
-  "P-7503",
-  "P-27309"
+ "aka": [
+  "LVBT"
  ],
- "lead": "Literacy Volunteers of Broome-Tioga helps **adults build reading, writing, English and computer skills**, free of charge. It's on the 2nd floor of the Broome County Public Library.[s1]",
+ "area": "Technology and language access",
+ "checked": "Dec 23, 2026",
+ "lead": "**Free, private help for adults with reading, English, math, computers, or the written driving test.**[s1] No one here will judge you. Call **607-778-6406** and leave a message. They'll call you back.[s1]",
  "infobox": [
   [
    "Type",
-   "Nonprofit adult literacy"
-  ],
-  [
-   "Address",
-   "185 Court St, 2nd Floor (in the library), Binghamton, NY 13901"
+   "Nonprofit"
   ],
   [
    "Phone",
@@ -28,60 +20,134 @@
    "LVBTC5@gmail.com"
   ],
   [
-   "Cost",
-   "Free"
+   "Where",
+   "2nd floor, Broome County Public Library"
   ],
   [
-   "Website",
-   "https://broometiogaliteracy.org"
+   "Address",
+   "185 Court St, Binghamton"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "One-on-one tutoring",
-   "text": "Individual help with reading and writing.[s1]"
-  },
-  {
-   "name": "Conversation class",
-   "text": "Mondays 9:15–11:30 AM.[s1]"
-  },
-  {
-   "name": "ESL Lab",
-   "text": "English practice, Tuesdays 1–3 PM.[s1]"
-  },
-  {
-   "name": "Computer class",
-   "text": "Wednesdays 10 AM–noon.[s1]",
-   "ids": [
-    "P-7503"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** leave a message at 607-778-6406. Just say your name, number and \"I'd like to start.\"",
+    "**Helping someone who can't call?** You can call for them.",
+    "**Don't just show up.** You need an appointment to begin.[s1]"
    ]
   },
   {
-   "name": "Literacy Lab",
-   "text": "Thursdays 10–11:30 AM.[s1]"
+   "id": "class",
+   "h": "Classes",
+   "items": [
+    "**English conversation:** Mondays, 9:15 to 11:30 AM. On Zoom, Tuesdays, 2:30 to 3:30 PM.[s1]",
+    "**English lab:** Tuesdays, 1 to 3 PM.[s1]",
+    "**Saying words clearly:** Thursdays on Zoom, 3:45 to 4:45 PM.[s1]",
+    "**Reading help:** Thursdays, 10 to 11:30 AM.[s1]",
+    "**Reading and talking about books:** Thursdays, 5:30 to 7:30 PM.[s1]",
+    "**Computers:** Wednesdays, 10 AM to noon.[s1]",
+    "**Written driving test:** Wednesdays, 12:45 to 1:45 PM.[s1]"
+   ]
   },
   {
-   "name": "Other classes",
-   "text": "Written driving test prep, pronunciation, Reading Roundtable and a Technology Education Lab.[s1]"
+   "id": "one",
+   "h": "Want help alone?",
+   "items": [
+    "**They can match you with your own tutor.**[s1] Ask for this if a group makes you nervous."
+   ]
+  },
+  {
+   "id": "vol",
+   "h": "Want to be a tutor?",
+   "items": [
+    "**You don't have to be a teacher.** They train volunteers.[s1] Call the same number."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want to learn English](https://broome.resourcehubs.org/situations/guide/english-classes.html): every free class.",
+    "[You want your high school diploma](https://broome.resourcehubs.org/situations/guide/ged-hse.html): free classes.",
+    "[You want to use a computer better](https://broome.resourcehubs.org/situations/guide/computer-skills.html): where to learn.",
+    "[You're getting your learner permit](https://broome.resourcehubs.org/situations/guide/learner-permit.html): how to pass.",
+    "[You want to volunteer](https://broome.resourcehubs.org/situations/guide/volunteer.html): where to help."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Free tutoring and classes",
+   "text": "Call to start.[s1]",
+   "ids": [
+    "P-148"
+   ],
+   "phone": "607-778-6406"
+  },
+  {
+   "name": "Computer class",
+   "text": "Small groups.[s1]",
+   "ids": [
+    "P-7503"
+   ],
+   "phone": "607-778-6406"
   }
  ],
  "locations": [
   {
-   "name": "In the Broome County Public Library",
-   "address": "185 Court St, 2nd Floor, Binghamton, NY 13901",
+   "name": "Office",
+   "address": "185 Court St, 2nd floor, Binghamton, NY 13901",
    "phone": "607-778-6406",
-   "id": "P-148"
+   "hours": "By appointment"
   }
  ],
  "help": [
-  "Services are by appointment. Leave a voicemail at 607-778-6406 or email LVBTC5@gmail.com, and they'll contact you.[s1]"
+  "Leave a message at 607-778-6406, or email LVBTC5@gmail.com."
+ ],
+ "call_ahead": [
+  "Classes may stop for the holidays. Ask when they start again."
  ],
  "sources": [
   {
-   "t": "Literacy Volunteers of Broome-Tioga — home page",
+   "t": "Literacy Volunteers of Broome-Tioga",
    "url": "https://broometiogaliteracy.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other free classes",
+ "partners_intro": "**Need a diploma or job training too?**",
+ "partners": [
+  {
+   "name": "BOCES Adult Education",
+   "text": "diploma, English and job classes.",
+   "org": "broome-tioga-boces-adult-education"
+  },
+  {
+   "name": "American Civic Association",
+   "text": "English and citizenship classes.",
+   "org": "american-civic-association"
+  },
+  {
+   "name": "ATTAIN Labs",
+   "text": "free computer classes.",
+   "org": "broome-county-attain-labs"
+  },
+  {
+   "name": "Broome County Public Library",
+   "text": "same building, with free computers.",
+   "org": "broome-county-public-library"
+  }
+ ],
+ "listing_ids": [
+  "P-148",
+  "P-7503"
  ]
 }

@@ -1,106 +1,226 @@
 {
  "name": "Social Security Administration — Binghamton office",
- "area": "Money, benefits and documents",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-24714",
-  "P-25841",
-  "P-306",
-  "P-581",
-  "P-1366",
-  "P-5078",
-  "P-922"
+ "aka": [
+  "Social Security office",
+  "SSA"
  ],
- "lead": "The Social Security Administration's Binghamton field office handles **retirement, disability (SSDI), SSI, survivor benefits and Social Security cards** for Broome County.[s1][s2]",
+ "area": "Money, benefits and documents",
+ "checked": "Dec 22, 2026",
+ "lead": "Where to go for **SSI, disability, retirement, survivor benefits and Social Security cards**. You can do a lot by phone or online. **Make an appointment before you go:** **800-772-1213**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Federal agency office"
+   "Federal office"
   ],
   [
    "Address",
    "2 Court St, Suite 300, Binghamton, NY 13901"
   ],
   [
-   "Local phone",
-   "(866) 964-3971"
+   "Local office",
+   "866-964-3971"
   ],
   [
    "National line",
-   "1-800-772-1213"
+   "800-772-1213, Mon to Fri, 8 AM to 7 PM"
   ],
   [
-   "Hours",
-   "Mon–Fri 9 AM–4 PM"
+   "Deaf or hard of hearing",
+   "800-325-0778"
+  ],
+  [
+   "Office hours",
+   "Mon to Fri, 9 AM to 4 PM"
   ],
   [
    "Online",
-   "https://www.ssa.gov/myaccount"
+   "ssa.gov"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "my Social Security",
-   "text": "Online account for benefit letters, payment info and some card replacements.",
-   "ids": [
-    "P-306"
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**A new Social Security card:** it's free. Start [online](https://www.ssa.gov/number-card/replace-card), and it comes by mail in 5 to 10 business days. The office can't print one while you wait.[s3]",
+    "**SSI:** monthly money if you have little or no income, and you're 65 or older, blind or disabled. Children can get it too.[s4]",
+    "**Disability (SSDI):** for people who worked and can't anymore. A decision takes about 200 to 230 days, so apply now.[s1]",
+    "**Proof of what you get (benefit letter):** call 800-772-1213, any time, day or night. The automated line can send one.[s1]",
+    "**Someone died:** call to ask about survivor benefits. Our listing shows a one-time $255 payment, too.",
+    "**A new Medicare card:** the automated line can do it.[s1]"
    ]
   },
   {
-   "name": "Disability (SSDI) and SSI",
-   "text": "Apply for disability benefits or SSI.",
+   "id": "no",
+   "h": "They said no, or cut you off",
+   "items": [
+    "**Appeal. It's free.** The letter tells you the deadline. It's usually 60 days.",
+    "**If your checks are stopping,** appeal within 10 days and ask to keep getting paid while you wait.",
+    "**Get free legal help:** Legal Aid, 607-231-5900, or Legal Services, 877-777-6152."
+   ]
+  },
+  {
+   "id": "call",
+   "h": "Tips for calling",
+   "items": [
+    "**Shortest waits:** mornings, later in the week, and later in the month.[s1]",
+    "**They speak Spanish and other languages.** Interpreters are free.[s3]",
+    "**Write down** the date, who you talked to, and what they said."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Your Social Security number, if you know it.",
+    "ID. Call if you don't have any.",
+    "For SSI: your rent, bank balance, and what you earn.",
+    "For disability: your doctors, medicines, and the jobs you've had."
+   ]
+  },
+  {
+   "id": "scam",
+   "h": "Watch out for scams",
+   "items": [
+    "**Social Security won't call and threaten to arrest you.** It won't ask for gift cards or cash.",
+    "Hang up, then call 800-772-1213 yourself."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You can't work because of a disability](https://broome.resourcehubs.org/situations/guide/ssi-ssdi.html): SSI and SSDI, step by step.",
+    "[Your benefits were cut or denied](https://broome.resourcehubs.org/situations/guide/benefits-appeal.html): how to appeal.",
+    "[You lost your ID or your wallet](https://broome.resourcehubs.org/situations/guide/lost-wallet-id.html): getting it all back.",
+    "[Someone else needs to handle your check](https://broome.resourcehubs.org/situations/guide/rep-payee.html): how it works.",
+    "[You're ready to retire](https://broome.resourcehubs.org/situations/guide/retirement.html): when to start.",
+    "[Someone died](https://broome.resourcehubs.org/situations/guide/someone-died.html): what to do first."
+   ]
+  }
+ ],
+ "programs_title": "Services",
+ "programs": [
+  {
+   "name": "Main office",
+   "text": "Make an appointment first.[s2]",
+   "ids": [
+    "P-25841"
+   ],
+   "phone": "866-964-3971"
+  },
+  {
+   "name": "Your account online",
+   "text": "See your benefits and get letters at ssa.gov/myaccount.",
+   "ids": [
+    "P-306"
+   ],
+   "phone": "800-772-1213"
+  },
+  {
+   "name": "SSI and disability",
+   "text": "Apply online, by phone or at the office.[s4]",
    "ids": [
     "P-581"
-   ]
+   ],
+   "phone": "800-772-1213"
   },
   {
    "name": "Survivor benefits",
-   "text": "Including the lump-sum death payment.",
+   "text": "Call. You usually can't do this one online.",
    "ids": [
     "P-1366"
-   ]
+   ],
+   "phone": "800-772-1213"
+  },
+  {
+   "name": "Going back to work",
+   "text": "Our listings show Ticket to Work and PASS, which let you try work without losing everything.",
+   "ids": [
+    "P-922",
+    "P-5078"
+   ],
+   "phone": "800-772-1213"
   }
  ],
  "locations": [
   {
-   "name": "Binghamton Social Security office",
+   "name": "Binghamton office",
    "address": "2 Court St, Suite 300, Binghamton, NY 13901",
-   "phone": "(866) 964-3971",
-   "hours": "Mon–Fri 9 AM–4 PM",
+   "phone": "866-964-3971",
+   "hours": "Mon to Fri, 9 AM to 4 PM",
    "id": "P-24714"
   }
  ],
  "help": [
-  "Call ahead and ask for an office appointment, either at the local number or at 1-800-772-1213. Hold times on the national line can be long.[s1][s3]",
-  "Many things can be done online at ssa.gov."
+  "Call 800-772-1213 or 866-964-3971 and ask for an appointment.",
+  "Say \"I need to apply for...\" and what you need."
  ],
  "call_ahead": [
-  "The office has closed to walk-ins on some days for renovations. Call before you go.[s4]"
+  "The office is closed on Christmas and New Year's Day. Call before you go, because offices sometimes close early."
  ],
  "sources": [
   {
-   "t": "eGovRush — Binghamton Social Security office",
-   "url": "https://www.egovrush.com/resources/social-security-offices/new-york/binghamton",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Social Security: Call us",
+   "url": "https://www.ssa.gov/agency/contact/phone.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Claimyr — Binghamton office hours",
-   "url": "https://claimyr.com/government-services/us-ssa/new-york-broome-county",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Social Security: Find an office",
+   "url": "https://www.ssa.gov/locator",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Claimyr — Binghamton office phone",
-   "url": "https://claimyr.com/government-services/us-ssa/social-security-office-binghamton-ny-suite-300,-2-court-street-13901",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Social Security: Replace your card",
+   "url": "https://www.ssa.gov/number-card/replace-card",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "98.1 The Hawk — Binghamton SSA office closure",
-   "url": "https://981thehawk.com/binghamton-social-security-office-closure/",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Social Security: SSI",
+   "url": "https://www.ssa.gov/ssi",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who can help you apply",
+ "partners_intro": "**SSI and SSDI are federal programs, and only Social Security decides. These places can help you with the papers, for free.**",
+ "partners": [
+  {
+   "name": "Southern Tier Independence Center",
+   "text": "help for people with disabilities. 607-724-2111.",
+   "org": "southern-tier-independence-center"
+  },
+  {
+   "name": "Legal Aid Society of Mid-New York",
+   "text": "free lawyers if you're denied. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  },
+  {
+   "name": "Legal Services of Central New York",
+   "text": "free lawyers if you're denied. 877-777-6152.",
+   "org": "legal-services-of-central-new-york"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "cash help and SNAP while you wait. 607-778-1100.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Action for Older Persons",
+   "text": "free Medicare advice. 607-722-1251.",
+   "org": "action-for-older-persons"
+  }
+ ],
+ "listing_ids": [
+  "P-25841",
+  "P-306",
+  "P-581",
+  "P-1366",
+  "P-922",
+  "P-5078",
+  "P-24714"
  ]
 }

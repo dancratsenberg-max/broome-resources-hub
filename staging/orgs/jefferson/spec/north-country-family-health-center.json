@@ -1,138 +1,314 @@
 {
  "name": "North Country Family Health Center",
- "aka": "NCFHC",
- "area": "Health and medical care",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-8186",
-  "JE-4595",
-  "JE-8199",
-  "JE-10574",
-  "JE-11173"
+ "aka": [
+  "NoCo",
+  "NCFHC",
+  "North Country Children's Clinic"
  ],
- "lead": "North Country Family Health Center (also known as NCFHC) is a **Federally Qualified Health Center** in Watertown, serving patients **regardless of insurance or ability to pay**, with a **sliding fee scale** based on income. It offers family medicine, pediatrics, behavioral health, dental care, WIC and school-based health services.[s1][s2]",
+ "area": "Health and medical care",
+ "checked": "Dec 22, 2026",
+ "lead": "**Doctors, kids' doctors, counseling, dentists and WIC,** with or without insurance. If your income is low, you pay less. Call **315-782-9450**. Patients can call that number for advice **day or night**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit community health center (FQHC)"
+   "Nonprofit community health center"
   ],
   [
-   "Main site",
+   "Main office",
    "238 Arsenal St, Watertown, NY 13601"
   ],
   [
    "Phone",
-   "(315) 782-9450; also listed 315-782-6400"
+   "315-782-9450. Patients can call 24 hours"
   ],
   [
-   "Hours",
-   "Generally Mon–Fri 8 AM–6 PM"
+   "WIC",
+   "315-782-9222"
   ],
   [
-   "Website",
-   "https://www.nocofamilyhealth.org"
+   "Pharmacy",
+   "315-586-6323"
+  ],
+  [
+   "Dentist",
+   "No new patients now. Dental emergencies are always seen"
+  ],
+  [
+   "Closed",
+   "December 24 and 25, 2026, and January 1, 2027"
   ]
  ],
+ "sections": [
+  {
+   "id": "now",
+   "h": "What do you need?",
+   "items": [
+    "**You're sick today:** call 315-782-9450. Kids can get same-day walk-in sick visits.[s3]",
+    "**You need a doctor:** call and ask to be a new patient.",
+    "**Your tooth is killing you:** call. **They never turn away a dental emergency,** even if you've never been there.[s4]",
+    "**You want a regular dentist:** they aren't taking new dental patients right now. Call and they'll give you other names.[s4]",
+    "**You're pregnant, or have a child under 5:** call WIC, 315-782-9222, for food and breastfeeding help.[s3]",
+    "**You want to talk to someone, or cut back on drinking or drugs:** they have counseling and substance use care.[s5]",
+    "**You're homeless, or can't get a ride:** tell them. They help with both.[s5]"
+   ]
+  },
+  {
+   "id": "pay",
+   "h": "What it costs",
+   "items": [
+    "**They'll care for you no matter what you can pay.**[s6]",
+    "**They take** Medicaid, Child Health Plus, Medicare, military and private insurance.[s2]",
+    "**You have little money:** ask for the **sliding fee discount**. It's for people with income up to twice the federal poverty line, even if you have insurance.[s6]",
+    "**You can bring proof later.** You get 30 days after your first visit.[s6]",
+    "**You have no insurance:** free help signing up on Tuesdays at 238 Arsenal St, or call 315-788-8533.[s2]"
+   ]
+  },
+  {
+   "id": "school",
+   "h": "At your child's school",
+   "items": [
+    "**Watertown, South Jefferson and LaFargeville** students can be seen at school.[s1] [s7]",
+    "**You pay nothing** for a visit at the school clinic. Sick visits, shots, physicals and counseling are all included.[s7]",
+    "**You have to sign your child up first.** Get the form at school. You can keep your own doctor.[s7]",
+    "**Teeth too:** cleanings, sealants and fluoride at many schools.[s7]"
+   ]
+  },
+  {
+   "id": "meds",
+   "h": "Medicine",
+   "items": [
+    "**Parkview Pharmacy** is in the Watertown office. Mon to Fri, 9 AM to 5 PM. 315-586-6323.[s8]",
+    "**You take a lot of pills?** Ask for free packets, sorted by day and time and mailed to you.[s8]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Your insurance card, if you have one.",
+    "Your medicines, or a list.",
+    "For the discount: your tax return, W-2, last 30 days of pay stubs, or a benefits letter. **They don't take bank statements.**[s6]",
+    "For your child: shot records."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a doctor](https://jefferson.resourcehubs.org/situations/guide/find-doctor.html): who takes new patients.",
+    "[Your tooth hurts](https://jefferson.resourcehubs.org/situations/guide/dental-emergency.html): where to go now.",
+    "[You have no insurance](https://jefferson.resourcehubs.org/situations/guide/insurance.html): how to sign up.",
+    "[You have no ID](https://jefferson.resourcehubs.org/situations/guide/care-no-id.html): you can still get care.",
+    "[You're pregnant](https://jefferson.resourcehubs.org/situations/guide/pregnancy.html): doctors, food and more.",
+    "[You need formula](https://jefferson.resourcehubs.org/situations/guide/formula-today.html): help today.",
+    "[You can't get to the doctor](https://jefferson.resourcehubs.org/situations/guide/medical-ride.html): rides.",
+    "[You can't pay a bill](https://jefferson.resourcehubs.org/situations/guide/medical-bill.html): ways to lower it."
+   ]
+  }
+ ],
+ "programs_title": "Offices and programs",
  "programs": [
   {
-   "name": "Primary care and pediatrics",
-   "text": "Care for infants, children and adults. New patients welcome; uninsured patients can use the sliding fee scale.[s1][s3]",
+   "name": "Watertown main office",
+   "text": "Doctors, dentists, counseling and WIC. 238 Arsenal St.[s1]",
    "ids": [
     "JE-8186",
-    "JE-8184",
     "JE-10097"
-   ]
+   ],
+   "phone": "315-782-9450"
   },
   {
-   "name": "Dental care",
-   "text": "Accepts private and military insurance, Medicaid and Child Health Plus, with reduced fees for families without insurance. Watertown dental hours Mon–Thu 7:30 AM–4 PM.[s4]",
+   "name": "Jefferson Community College",
+   "text": "Doctors and counseling. 1220 Coffeen St, Building 17. Follow the NoCo signs; the roads are under construction.[s1]",
+   "ids": [
+    "JE-8184"
+   ],
+   "phone": "315-786-1042"
+  },
+  {
+   "name": "LeRay: dentist",
+   "text": "26908 Independence Way, Suite 202, Evans Mills. Emergencies only if you're new.[s1] [s4]",
    "ids": [
     "JE-4595",
-    "JE-8188"
-   ]
+    "JE-8199"
+   ],
+   "phone": "315-782-2628"
   },
   {
-   "name": "Behavioral health",
-   "text": "At the main campus and the Health and Wellness Center at Jefferson Community College.[s3]"
-  },
-  {
-   "name": "WIC and breastfeeding support",
-   "text": "",
+   "name": "Watertown dentist",
+   "text": "238 Arsenal St. Emergencies only if you're new.[s4]",
    "ids": [
-    "JE-10574",
-    "JE-9464"
-   ]
+    "JE-10982",
+    "JE-8188"
+   ],
+   "phone": "315-782-9450"
   },
   {
-   "name": "School-based health centers",
-   "text": "Clinics in several Watertown schools.[s5]",
+   "name": "WIC",
+   "text": "Watertown, and Suite 200 in Evans Mills.[s1]",
+   "ids": [
+    "JE-9464",
+    "JE-10574",
+    "JE-10490"
+   ],
+   "phone": "315-782-9222"
+  },
+  {
+   "name": "School clinics: Watertown",
+   "text": "North, Wiley, Case and the high school.[s7]",
    "ids": [
     "JE-9384",
+    "JE-11438",
+    "JE-11439",
+    "JE-11440",
+    "JE-11458"
+   ],
+   "phone": "315-782-9450"
+  },
+  {
+   "name": "School clinic: Wilson Elementary, Adams Center",
+   "text": "When school is open.[s1]",
+   "ids": [
     "JE-9106"
-   ]
+   ],
+   "phone": "315-583-5200"
+  },
+  {
+   "name": "Lowville",
+   "text": "Dentist: 7785 N State St. Doctors: 5402 Dayan St, 315-376-4600.[s1]",
+   "ids": [
+    "JE-11173"
+   ],
+   "phone": "315-376-4500"
   }
  ],
  "locations": [
   {
-   "name": "Watertown Family Health Center",
+   "name": "Watertown: doctors",
    "address": "238 Arsenal St, Watertown, NY 13601",
-   "phone": "(315) 782-9450; also listed 315-782-6400",
+   "phone": "315-782-9450",
+   "hours": "Mon and Fri, 8 AM to 6 PM; Tue to Thu, 7 AM to 7 PM; 1st and 3rd Saturday, 8 AM to noon",
    "id": "JE-8186"
   },
   {
-   "name": "JCC Health & Wellness Center",
-   "address": "1220 Coffeen St, Watertown, NY 13601",
-   "phone": "315-786-2376"
+   "name": "Watertown: dentist",
+   "address": "238 Arsenal St, Watertown, NY 13601",
+   "phone": "315-782-9450",
+   "hours": "Mon to Fri, 7:30 AM to 4 PM; 2nd and 4th Saturday, 8 AM to noon"
   },
   {
-   "name": "LeRay / Evans Mills (dental and WIC)",
-   "address": "26908 Independence Way, Evans Mills",
-   "phone": "315-782-2628",
-   "id": "JE-8199"
+   "name": "Jefferson Community College",
+   "address": "1220 Coffeen St, Building 17, Watertown, NY 13601",
+   "phone": "315-786-1042",
+   "hours": "Call for hours"
   },
   {
-   "name": "Lowville",
-   "address": "7785 North State St, Lowville",
-   "phone": "315-376-4500",
-   "id": "JE-11173"
+   "name": "LeRay: dentist and WIC",
+   "address": "26908 Independence Way, Evans Mills, NY 13637",
+   "phone": "Dentist 315-782-2628; WIC 315-782-9222",
+   "hours": "Call for hours"
   }
  ],
  "help": [
-  "Call (315) 782-9450 to make an appointment, or ask about the sliding fee scale."
+  "Call 315-782-9450. Say what hurts, or say you want to be a new patient.",
+  "If money is tight, say \"I want to apply for the sliding fee.\""
  ],
  "call_ahead": [
-  "NCFHC's own website wasn't readable when we checked. Two main phone numbers are published; either should reach the health center."
+  "Saturday hours are only some weeks. WIC closes for staff meetings once a month."
  ],
  "sources": [
   {
-   "t": "Feed America — North Country Family Health Center (HRSA health center data)",
-   "url": "https://feedam.org/resource/159694",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "NoCo: Locations",
+   "url": "https://www.nocofamilyhealth.org/locations",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "National Health Care for the Homeless Council — North Country Family Health Center",
-   "url": "https://nhchc.org/north-country-childrens-clinic-2",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "NoCo: Insurance and discounts",
+   "url": "https://www.nocofamilyhealth.org/insurance",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "FSU College of Social Work — North Country Family Health Center",
-   "url": "https://csw.fsu.edu/node/18661",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "NoCo: Pediatrics",
+   "url": "https://www.nocofamilyhealth.org/pediatrics/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "211 CNY — NCFHC Dental Services",
-   "url": "https://www.211cny.com/resource/ncfhc-dental-services",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "NoCo: Dental care",
+   "url": "https://www.nocofamilyhealth.org/family-dental-care/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Feed America — FQHC health centers in Watertown",
-   "url": "https://feedam.org/health-centers/ny/watertown",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "NoCo: Family medicine and counseling",
+   "url": "https://www.nocofamilyhealth.org/family-medicine/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NoCo: 2026 sliding fee application",
+   "url": "https://nocofamilyhealth.org/wp-content/uploads/2026/03/2026-Sliding-Fee-Discount-Program-Application-with-Schedule.pdf",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NoCo: School clinic questions",
+   "url": "https://nocofamilyhealth.org/school-based-health-center-faq",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NoCo: Pharmacy",
+   "url": "https://www.nocofamilyhealth.org/pharmacy/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else offers this",
+ "partners_intro": "**Low-cost care is offered in more than one place.** If NoCo is full, or you need a regular dentist, call the next.",
+ "partners": [
+  {
+   "name": "Community Health Center of the North Country",
+   "text": "doctors, children's care and **dentists**, with fees based on income. 146 Arsenal St, Suite 8, Watertown. 315-786-0983. Ask if they're taking new dental patients.",
+   "ids": [
+    "JE-2608"
+   ]
+  },
+  {
+   "name": "Carthage Area Hospital",
+   "text": "emergency room, 7-day walk-in clinic and children's care. 315-493-1000.",
+   "org": "carthage-area-hospital"
+  },
+  {
+   "name": "Planned Parenthood, Watertown",
+   "text": "birth control, STI tests and exams. 160 Stone St.",
+   "org": "planned-parenthood-watertown"
+  },
+  {
+   "name": "Jefferson County Public Health",
+   "text": "shots and private STI tests. 315-786-3700.",
+   "org": "jefferson-county-public-health"
+  }
+ ],
+ "listing_ids": [
+  "JE-8186",
+  "JE-10097",
+  "JE-8184",
+  "JE-4595",
+  "JE-8199",
+  "JE-10982",
+  "JE-8188",
+  "JE-9464",
+  "JE-10574",
+  "JE-10490",
+  "JE-9384",
+  "JE-11438",
+  "JE-11439",
+  "JE-11440",
+  "JE-11458",
+  "JE-9106",
+  "JE-11173"
  ]
 }

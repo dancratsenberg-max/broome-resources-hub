@@ -1,98 +1,293 @@
 {
  "name": "Watertown Housing Authority",
- "aka": "WHA",
- "area": "Housing and shelter",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-1971"
+ "aka": [
+  "WHA"
  ],
- "lead": "The Watertown Housing Authority manages **public housing and Section 8 Housing Choice Vouchers** for low-income families, seniors and people with disabilities in Watertown. There is no fee to apply.[s1][s2]",
+ "area": "Housing and shelter",
+ "checked": "Dec 22, 2026",
+ "lead": "**Lower-rent apartments in Watertown** for families, older adults and people with disabilities. There are 642 apartments in seven places. **There's a waiting list, so apply now.** Call **315-782-1251**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Public housing authority"
+   "Public housing"
   ],
   [
-   "Address",
+   "Office",
    "142 Mechanic St, Watertown, NY 13601"
   ],
   [
    "Phone",
-   "(315) 782-1251"
+   "315-782-1251"
   ],
   [
-   "Office hours",
-   "Mon–Fri 8 AM–3 PM, by appointment"
+   "Email",
+   "info@whany.org"
   ],
   [
-   "Phone hours",
-   "Mon–Fri 8 AM–4 PM"
+   "Apply online",
+   "https://whany.org/apply-now"
   ],
   [
-   "Website",
-   "http://www.whany.org"
+   "Section 8?",
+   "Not here. Call Lewis County Opportunities, 315-788-0193"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Public housing",
-   "text": "Apartments including Midtown Towers, Eastbrook and Northside. Applications are available online and at the office.[s1][s3]",
-   "ids": [
-    "JE-1971",
-    "JE-9475",
-    "JE-9479",
-    "JE-9747",
-    "JE-9748",
-    "JE-9749",
-    "JE-9750",
-    "JE-4733",
-    "JE-2856"
+   "id": "right",
+   "h": "Public housing or Section 8?",
+   "items": [
+    "**Public housing** is an apartment the Housing Authority owns. That's what this office does.[s1]",
+    "**Section 8** helps you pay rent to a private landlord. In Jefferson County, that's **Lewis County Opportunities**, 749 LeRay St, Watertown. 315-788-0193.[s9]",
+    "**Apply for both.** Being on one list doesn't take you off the other."
    ]
   },
   {
-   "name": "Section 8 Housing Choice Vouchers",
-   "text": "Rent help for use with private landlords in the authority's area.[s2]"
+   "id": "who",
+   "h": "Can you get in?",
+   "items": [
+    "**Your income has to be under a limit.** The website shows $49,600 a year for one person, $56,650 for two, $63,750 for three and $70,800 for four.[s3]",
+    "**It goes up with family size,** to $93,500 for eight people.[s3]",
+    "**You have a disability?** You can ask for changes you need. There's a form.[s4]"
+   ]
+  },
+  {
+   "id": "apply",
+   "h": "How to apply",
+   "items": [
+    "**Online:** whany.org/apply-now, in English or Spanish.[s2]",
+    "**On paper:** print the form from the website, or call and ask for one.[s2]",
+    "**Everyone goes on a waiting list.** They'll contact you when an apartment opens.[s2]",
+    "**If you move or change your phone, tell them.** If they can't reach you, you can lose your place.",
+    "**Already applied?** Use the contact form on the website, or call.[s2]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "The seven places",
+   "items": [
+    "**East Hills,** 1708 Ohio St. 1 to 4 bedrooms, with a playground.[s3]",
+    "**Meadowbrook,** Walker and Burns Ave. 2 to 4 bedrooms.[s5]",
+    "**Maywood Terrace.** 1 to 4 bedrooms, with a playground.[s6]",
+    "**Hilltop Towers,** 113 W Main St. 1 and 2 bedrooms. They say it's a good fit for older adults and people with disabilities.[s7]",
+    "**Skyline,** 454 Mill St. 1 and 2 bedrooms.[s8]",
+    "**Midtown Towers,** 142 Mechanic St. 1 bedroom.[s10]",
+    "**LeRay Street,** 847 LeRay St. 1 bedroom.[s11]",
+    "They're all on a city bus route."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Photo ID for every adult.",
+    "Social Security numbers and birth certificates.",
+    "Pay stubs, benefit letters or other proof of income.",
+    "Your landlord's name and phone, now and before."
+   ]
+  },
+  {
+   "id": "now",
+   "h": "You need a place now",
+   "items": [
+    "**This list won't help you tonight.** Call Jefferson County DSS, 315-785-3000, and say you have nowhere to stay."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're looking for an apartment](https://jefferson.resourcehubs.org/situations/guide/find-apartment.html): where to look.",
+    "[You want Section 8](https://jefferson.resourcehubs.org/situations/guide/section-8.html): how it works.",
+    "[You're getting evicted](https://jefferson.resourcehubs.org/situations/guide/eviction.html): what to do today.",
+    "[You need shelter tonight](https://jefferson.resourcehubs.org/situations/guide/shelter.html): who to call.",
+    "[You need senior housing](https://jefferson.resourcehubs.org/situations/guide/senior-housing.html): apartments for older adults.",
+    "[You can't pay the deposit](https://jefferson.resourcehubs.org/situations/guide/security-deposit.html): who can help."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Public housing applications",
+   "text": "Apply for any of the seven places.[s2]",
+   "ids": [
+    "JE-1971",
+    "JE-9475",
+    "JE-9479"
+   ],
+   "phone": "315-782-1251"
+  },
+  {
+   "name": "Family apartments",
+   "text": "East Hills and Maywood Terrace.[s3] [s6]",
+   "ids": [
+    "JE-9747",
+    "JE-9748"
+   ],
+   "phone": "315-782-1251"
+  },
+  {
+   "name": "Towers and one-bedrooms",
+   "text": "Hilltop, Skyline, Midtown and LeRay Street.",
+   "ids": [
+    "JE-2856",
+    "JE-4740",
+    "JE-9750",
+    "JE-4733",
+    "JE-9749"
+   ],
+   "phone": "315-782-1251"
+  },
+  {
+   "name": "Lunch for older adults",
+   "text": "Our listings show the county serves community meals at Midtown Towers and Skyline. Call the Office for the Aging.",
+   "ids": [
+    "JE-10091",
+    "JE-10093"
+   ],
+   "phone": "315-785-3191"
   }
  ],
  "locations": [
   {
    "name": "Watertown Housing Authority",
    "address": "142 Mechanic St, Watertown, NY 13601",
-   "phone": "(315) 782-1251",
-   "hours": "Office Mon–Fri 8 AM–3 PM by appointment; phones Mon–Fri 8 AM–4 PM",
+   "phone": "315-782-1251",
+   "hours": "Our listing shows Mon to Fri, 8 AM to 3 PM, by appointment. Phones until 4 PM",
    "id": "JE-1971"
   }
  ],
  "help": [
-  "Call (315) 782-1251 or pick up an application at 142 Mechanic St.[s1][s4]"
+  "Apply at whany.org/apply-now, or call 315-782-1251.",
+  "Ask \"Which building has the shortest wait for my size family?\"",
+  "Then call 315-788-0193 and ask about Section 8."
  ],
  "call_ahead": [
-  "Waiting list status changes; ask whether the public housing and Section 8 lists are open when you call. One housing site reports a wait of many years for Section 8.[s3]"
+  "Call for an appointment before you go to the office."
  ],
  "sources": [
   {
-   "t": "211 CNY — Watertown Housing Authority",
-   "url": "https://www.211cny.com/resource/watertown-housing-authority",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Affordable Housing Online — Watertown Housing Authority",
-   "url": "https://affordablehousingonline.com/housing-authority/New-York/Watertown-Housing-Authority/NY010",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Affordable Housing Hub — Watertown public housing",
-   "url": "https://affordablehousinghub.org/housing/new-york/jefferson-county/watertown/eastbrook-3734-public-housing",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "City of Watertown — Housing Authority Board",
-   "url": "https://www.watertown-ny.gov/WatertownHousingAuthorityBoard",
+   "t": "Watertown Housing Authority: Properties",
+   "url": "https://whany.org/properties",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: Apply",
+   "url": "https://whany.org/apply-now",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: East Hills",
+   "url": "https://whany.org/east-hills-apartments",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: Forms and policies",
+   "url": "https://whany.org/forms-policies",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: Meadowbrook",
+   "url": "https://whany.org/meadowbrook-apartments",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: Maywood Terrace",
+   "url": "https://whany.org/maywood-terrace",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: Hilltop Towers",
+   "url": "https://whany.org/hilltop-towers",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: Skyline",
+   "url": "https://whany.org/skyline-towers",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NYS Homes and Community Renewal: Section 8 offices by county",
+   "url": "https://hcr.ny.gov/hcv",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: Midtown Towers",
+   "url": "https://whany.org/midtown-towers",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Watertown Housing Authority: LeRay Street",
+   "url": "https://whany.org/leray-street-apartments",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else has lower-rent housing",
+ "partners_intro": "**Get on every list you can.** Section 8 and public housing are federal programs, run by different offices here.",
+ "partners": [
+  {
+   "name": "Lewis County Opportunities",
+   "text": "**Section 8** for Jefferson County. 315-788-0193.",
+   "org": "lewis-county-opportunities-watertown",
+   "ids": [
+    "JE-4787"
+   ]
+  },
+  {
+   "name": "Neighbors of Watertown",
+   "text": "apartments, and help for homeowners. 315-782-8497.",
+   "org": "neighbors-of-watertown"
+  },
+  {
+   "name": "North Jefferson Improvement Association",
+   "text": "housing in the north of the county. 315-686-3212.",
+   "org": "north-jefferson-improvement-association"
+  },
+  {
+   "name": "Frontier Housing Corporation",
+   "text": "housing in the county's villages. 315-965-8150.",
+   "org": "frontier-housing-corporation"
+  },
+  {
+   "name": "Community Action Planning Council",
+   "text": "help in a housing crisis. 315-782-4900.",
+   "org": "community-action-planning-council"
+  },
+  {
+   "name": "Legal Aid Society of Mid-New York",
+   "text": "free lawyers if you're being evicted. 315-955-6700.",
+   "org": "legal-aid-society-of-mid-new-york"
+  },
+  {
+   "name": "Jefferson County DSS",
+   "text": "emergency housing. 315-785-3000.",
+   "org": "jefferson-county-dss"
+  }
+ ],
+ "listing_ids": [
+  "JE-1971",
+  "JE-9475",
+  "JE-9479",
+  "JE-9747",
+  "JE-9748",
+  "JE-2856",
+  "JE-4740",
+  "JE-9750",
+  "JE-4733",
+  "JE-9749",
+  "JE-10091",
+  "JE-10093"
  ]
 }

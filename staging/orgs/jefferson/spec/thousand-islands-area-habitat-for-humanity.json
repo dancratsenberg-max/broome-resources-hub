@@ -1,84 +1,157 @@
 {
  "name": "Thousand Islands Area Habitat for Humanity",
  "aka": [
-  "TIA Habitat"
+  "TIA Habitat",
+  "Habitat ReStore"
  ],
  "area": "Housing",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-7004",
-  "JE-2981",
-  "JE-1786",
-  "JE-6044"
- ],
- "lead": "Thousand Islands Area Habitat for Humanity in Watertown builds homes with families in **Jefferson and Lewis counties**, and runs a **ReStore** that resells donated building materials.[s1][s2]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A store with low-cost used furniture, appliances and building supplies.**[s1] They also help families buy a home they can afford. Call **315-785-0308** for both.",
  "infobox": [
   [
    "Type",
-   "Nonprofit housing (Habitat for Humanity affiliate)"
-  ],
-  [
-   "Office",
-   "259 JB Wise Pl, Suite 104, Watertown, NY 13601"
+   "Nonprofit"
   ],
   [
    "Phone",
-   "(315) 785-0308"
+   "315-785-0308"
+  ],
+  [
+   "ReStore",
+   "938 Water St, Watertown"
+  ],
+  [
+   "Store hours",
+   "Were Wed to Sat, 10 AM to 5 PM"
   ],
   [
    "Website",
-   "https://tiahabitat.org"
+   "Don't use tiahabitat.org right now"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Homeownership",
-   "text": "Families partner with Habitat to build and buy a home.[s3]",
-   "ids": [
-    "JE-7004",
-    "JE-2981"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 315-785-0308 before you drive over. Ask if the store's open and if they have what you need.",
+    "**Skip their website.** On December 23, 2026, tiahabitat.org sent people to a gambling site. Don't type anything in there.",
+    "**Need furniture free?** See the places below."
    ]
   },
   {
+   "id": "store",
+   "h": "The ReStore",
+   "items": [
+    "**Used furniture, appliances and building supplies,** for less than new.",
+    "**Hours were Wednesday to Saturday, 10 AM to 5 PM,** in a Fort Drum guide.[s1] They may have changed.",
+    "**Bring** measurements, and a truck or a friend with one.",
+    "**Giving things away?** Call first and ask what they take."
+   ]
+  },
+  {
+   "id": "home",
+   "h": "Buying a home",
+   "items": [
+    "**You buy the house. It isn't free.** Habitat keeps the price low enough to afford.",
+    "**Ask if they're taking names now.** They don't always have a home ready.",
+    "**They'll likely ask about** your pay, your debts and where you live now."
+   ]
+  },
+  {
+   "id": "ask",
+   "h": "What to ask when you call",
+   "items": [
+    "\"Are you taking applications for a home?\"",
+    "\"How much can my family earn and still apply?\"",
+    "\"Do you help with home repairs?\"",
+    "\"Can you mail me the form?\""
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need furniture](https://jefferson.resourcehubs.org/situations/guide/furniture-household.html): free and cheap places.",
+    "[You want to buy your first home](https://jefferson.resourcehubs.org/situations/guide/first-home.html): help with the cost.",
+    "[Your home needs repairs](https://jefferson.resourcehubs.org/situations/guide/home-repair-owner.html): loans and grants.",
+    "[You're looking for a place to rent](https://jefferson.resourcehubs.org/situations/guide/find-apartment.html): where to look.",
+    "[You want free things](https://jefferson.resourcehubs.org/situations/guide/free-things.html): where to find them."
+   ]
+  }
+ ],
+ "programs_title": "Services",
+ "programs": [
+  {
    "name": "ReStore",
-   "text": "Donate or buy new and used building materials.[s2]",
+   "text": "938 Water St.[s1]",
    "ids": [
     "JE-1786"
-   ]
+   ],
+   "phone": "315-785-0308"
+  },
+  {
+   "name": "Homes for families",
+   "text": "Call to ask what's open.",
+   "ids": [
+    "JE-7004",
+    "JE-2981",
+    "JE-6044"
+   ],
+   "phone": "315-785-0308"
   }
  ],
  "locations": [
   {
-   "name": "Office",
-   "address": "259 JB Wise Pl, Suite 104, Watertown, NY 13601",
-   "phone": "(315) 785-0308",
-   "id": "JE-7004"
+   "name": "ReStore",
+   "address": "938 Water St, Watertown, NY 13601",
+   "phone": "315-785-0308",
+   "hours": "Were Wed to Sat, 10 AM to 5 PM. Call to check"
   }
  ],
  "help": [
-  "Call (315) 785-0308 to ask about applying.[s1]"
+  "Call 315-785-0308.",
+  "No answer? Leave your number, and try one of the places below."
  ],
  "call_ahead": [
-  "Habitat's own site could not be read; this page uses public sources. Our listings show a second phone, (315) 755-1407; call to confirm."
+  "Call before you go. These hours are a few years old."
  ],
  "sources": [
   {
-   "t": "NYS Navigator — Thousand Islands Area Habitat for Humanity",
-   "url": "https://www.nysnavigator.org/family-resources/resource-map/thousand-islands-area-habitat-for-humanity",
+   "t": "Fort Drum: Soldier and Family Resource Guide",
+   "url": "https://home.army.mil/drum/3516/6439/2995/Soldier_and_Family_Resource_Guide.pdf",
    "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "ReuseWood — Thousand Islands Area Habitat for Humanity ReStore",
-   "url": "https://reusewood.org/organizations/organization_2422",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Idealist — Thousand Islands Area Habitat for Humanity",
-   "url": "https://www.idealist.org/en/nonprofit/490903bc4ef94430b6285faf9e023111-thousand-islands-area-habitat-for-humanity-watertown",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Who else can help",
+ "partners_intro": "**Habitat might not have a home or the thing you need today. Try these too.**",
+ "partners": [
+  {
+   "name": "Neighbors of Watertown",
+   "text": "help buying or fixing a home.",
+   "org": "neighbors-of-watertown"
+  },
+  {
+   "name": "Watertown Urban Mission",
+   "text": "a thrift store and help with basics.",
+   "org": "watertown-urban-mission"
+  },
+  {
+   "name": "Salvation Army",
+   "text": "help with basics.",
+   "org": "salvation-army-watertown"
+  },
+  {
+   "name": "Watertown Housing Authority",
+   "text": "low-cost apartments.",
+   "org": "watertown-housing-authority"
+  }
+ ],
+ "listing_ids": [
+  "JE-1786",
+  "JE-7004",
+  "JE-2981",
+  "JE-6044"
  ]
 }

@@ -1,23 +1,16 @@
 {
  "name": "Tioga County Open Door Mission",
- "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "TI-0926",
-  "TI-4127",
-  "TI-4313",
-  "TI-4326",
-  "TI-4399",
-  "TI-4411",
-  "TI-4487",
-  "TI-4515",
-  "TI-3537"
+ "aka": [
+  "Open Door Mission",
+  "The Red Door"
  ],
- "lead": "The Tioga County Open Door Mission in Owego runs **the largest food pantry in Tioga County**, a **men's shelter and transitional housing**, outreach, and furniture and household help.[s1]",
+ "area": "Food and basic needs",
+ "checked": "Dec 22, 2026",
+ "lead": "**A food pantry, a men's shelter and thrift stores in Owego.** For food, just come during pantry hours. For a bed or an emergency, call **607-687-1121**.[s1] [s2] [s4]",
  "infobox": [
   [
    "Type",
-   "Nonprofit Christian mission"
+   "Christian nonprofit"
   ],
   [
    "Address",
@@ -25,86 +18,210 @@
   ],
   [
    "Phone",
-   "(607) 687-1121"
+   "607-687-1121"
   ],
   [
-   "Pantry hours",
-   "Mon–Wed 10 AM–12 PM and 1–4:30 PM; Sat 10 AM–12 PM"
+   "Food pantry",
+   "Mon to Wed, 10 AM to noon and 1 to 4:30 PM; Sat, 10 AM to noon"
   ],
   [
-   "Website",
-   "https://theopendoormission.com"
+   "Store",
+   "Mon to Wed, Fri and Sat, 8:30 AM to 5 PM; Thu, 8:30 AM to 8 PM"
+  ],
+  [
+   "Email",
+   "opendoormissionoutreach@gmail.com"
   ]
  ],
+ "sections": [
+  {
+   "id": "food",
+   "h": "You need food",
+   "items": [
+    "**Come in:** Mon to Wed, 10 AM to noon or 1 to 4:30 PM. Saturday, 10 AM to noon.[s1]",
+    "**How often:** the pantry list we have says once every 30 days, and free bread any day.",
+    "**You can't leave home:** call and ask about delivery.",
+    "**In Lockwood:** there's a pantry at the United Methodist Church, 95 Church St, on Fridays. Call for the time, because the lists don't agree.[s4]",
+    "**It's closed and you need food today:** see [hungry tonight](https://tioga.resourcehubs.org/situations/guide/hungry-night-weekend.html)."
+   ]
+  },
+  {
+   "id": "bed",
+   "h": "You need a bed tonight",
+   "items": [
+    "**Men:** call 607-687-1121 and ask about the shelter.[s4] Our listing shows 8 beds in a sober-living home. Ask about the rules before you go.",
+    "**After 5 PM:** our listing says to call the Owego Police, 607-687-2234. They'll reach the Mission for you.",
+    "**Women and families:** this shelter is for men.[s4] Call Tioga DSS, 607-687-8300, or 2-1-1 at night or on a weekend.",
+    "**Someone is hurting you:** see [getting away from someone who hurts you](https://tioga.resourcehubs.org/situations/guide/abuser.html).",
+    "**They're full?** Call DSS. Say \"I have nowhere to sleep tonight.\""
+   ]
+  },
+  {
+   "id": "other",
+   "h": "Other help",
+   "items": [
+    "**An emergency:** call 607-687-1121 when they're open, or send an email.[s1] Our listing says they sometimes help with rent, utilities or prescriptions. Ask before you count on it.",
+    "**Furniture and household things:** ask what they have. Our listing says some goes to people in need, and some is sold.",
+    "**School supplies:** our listing shows free backpacks each summer for kids in kindergarten to 6th grade.",
+    "**A place to sit and have coffee:** The Red Door in Owego has a thrift store, coffee and a small food pantry. Call 607-249-6062.[s3]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**For food:** bags, and ID if you have it. Call if you don't.",
+    "**For the shelter:** ID, your medicines, and any papers about work or benefits.",
+    "**For help with a bill:** the bill or shutoff notice, and proof of what you earn."
+   ]
+  },
+  {
+   "id": "give",
+   "h": "Shop or give",
+   "items": [
+    "**Bag sale:** Thursdays, 5 to 7:30 PM.[s2]",
+    "**Drop off donations:** Mon to Fri, 9 AM to 4 PM; Sat, 9 AM to 3 PM.[s2]",
+    "**The money** from the stores helps pay for the shelter.[s5]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a bed tonight](https://tioga.resourcehubs.org/situations/guide/shelter.html): who to call right now.",
+    "[You're hungry and it's a night or weekend](https://tioga.resourcehubs.org/situations/guide/hungry-night-weekend.html): where to go.",
+    "[You need clothes](https://tioga.resourcehubs.org/situations/guide/clothing.html): free and cheap places.",
+    "[You need furniture](https://tioga.resourcehubs.org/situations/guide/furniture-household.html): places to ask.",
+    "[You want to stay sober](https://tioga.resourcehubs.org/situations/guide/sober-living.html): homes and support.",
+    "[You have no money until payday](https://tioga.resourcehubs.org/situations/guide/no-money-today.html): what to do first."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
-   "name": "Food pantry",
-   "text": "Come once every 30 days; free bread is available to anyone every day. Homebound people can call to arrange delivery.[s1][s2]",
+   "name": "Food pantries",
+   "text": "Owego and Lockwood.[s1] [s4]",
    "ids": [
     "TI-4127",
     "TI-4399",
     "TI-4515"
-   ]
+   ],
+   "phone": "607-687-1121"
   },
   {
-   "name": "Men's shelter and transitional housing",
-   "text": "",
+   "name": "Men's shelter",
+   "text": "For men. Call for a bed.[s4]",
    "ids": [
-    "TI-4313",
-    "TI-4326"
-   ]
+    "TI-4313"
+   ],
+   "phone": "607-687-1121"
   },
   {
-   "name": "Outreach",
-   "text": "The Mission also supports senior citizens, depending on its budget and the person's situation.[s1] Call (607) 687-1121 to ask what help is available.[s3]",
+   "name": "Emergency help",
+   "text": "Call when they're open.[s1]",
    "ids": [
-    "TI-0926",
     "TI-3537"
-   ]
+   ],
+   "phone": "607-687-1121"
   },
   {
-   "name": "Furniture, household items and back-to-school help",
-   "text": "",
+   "name": "Furniture, clothes and school supplies",
+   "text": "From the store and the back-to-school giveaway.",
    "ids": [
     "TI-4487",
     "TI-4411"
-   ]
+   ],
+   "phone": "607-687-1121"
   }
  ],
  "locations": [
   {
    "name": "Open Door Mission",
    "address": "425 North Ave, Owego, NY 13827",
-   "phone": "(607) 687-1121",
-   "hours": "Pantry Mon–Wed 10–12 and 1–4:30; Sat 10–12",
+   "phone": "607-687-1121",
+   "hours": "Pantry: Mon to Wed, 10 AM to noon and 1 to 4:30 PM; Sat, 10 AM to noon",
    "id": "TI-0926"
   }
  ],
  "help": [
-  "Call (607) 687-1121 or come during pantry hours.[s1]"
+  "For food, come during pantry hours.",
+  "For a bed or an emergency, call 607-687-1121.",
+  "If no one answers and it can't wait, call Tioga DSS, 607-687-8300."
  ],
  "call_ahead": [
-  "The Mission's website is being redesigned; hours come from its older outreach page and the county's pantry list.",
-  "The Hub lists outreach help with rent, utilities and prescriptions, and emergency food delivery for housebound or disabled residents 65 and over in the Owego Village area. The Mission's own pages do not describe these, so call to ask before counting on them."
+  "Hours may change over the holidays.",
+  "The county's guide shows the pantry closing at 4. The Mission says 4:30. Come early if you can."
  ],
  "sources": [
   {
-   "t": "Tioga County Open Door Mission — Outreach (older site)",
-   "url": "https://tiogacountyopendoormissioninc.townsquareinteractive.com/outreach/",
+   "t": "Open Door Mission: Outreach",
+   "url": "https://www.tiogaodm.com/outreach",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Tioga emergency food pantries and meal sites (Aug 2025)",
-   "url": "https://docs.google.com/document/d/1xFn5oBHmZ4YdB-gv8SKP78_Zj6CL836-jB-BYwpuooU/export?format=pdf",
+   "t": "Open Door Mission: Contact and hours",
+   "url": "https://www.tiogaodm.com/contact",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Open Door Mission: The Red Door",
+   "url": "https://www.tiogaodm.com/the-red-door",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Tioga County Resource Guide, August 2025",
+   "url": "https://tiogacountyny.com/media/gq0opzum/tioga-county-resource-guide-revised-aug2025.pdf",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Tioga County Open Door Mission — Outreach (current site)",
-   "url": "https://theopendoormission.com/outreach",
+   "t": "Open Door Mission: Our mission",
+   "url": "https://www.tiogaodm.com/our-mission",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps in Tioga County",
+ "partners_intro": "**If the Mission can't help, call the next one.**",
+ "partners": [
+  {
+   "name": "Tioga County DSS",
+   "text": "emergency housing, SNAP and heat. 607-687-8300.",
+   "org": "tioga-county-dss"
+  },
+  {
+   "name": "Tioga County Rural Ministry",
+   "text": "food and help with bills. 607-687-3021.",
+   "org": "tioga-county-rural-ministry"
+  },
+  {
+   "name": "Tioga Outreach Center",
+   "text": "food, clothes and other help from Catholic Charities. 607-414-1023.",
+   "org": "catholic-charities-tompkins-tioga"
+  },
+  {
+   "name": "Tioga food pantries and meals",
+   "text": "every pantry in the county.",
+   "org": "tioga-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Tioga Opportunities",
+   "text": "housing, heat and help for older adults. 607-687-4222.",
+   "org": "tioga-opportunities"
+  }
+ ],
+ "listing_ids": [
+  "TI-4127",
+  "TI-4399",
+  "TI-4515",
+  "TI-4313",
+  "TI-3537",
+  "TI-4487",
+  "TI-4411",
+  "TI-0926"
  ]
 }

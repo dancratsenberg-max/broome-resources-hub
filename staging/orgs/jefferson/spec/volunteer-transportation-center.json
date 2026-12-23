@@ -1,31 +1,23 @@
 {
  "name": "Volunteer Transportation Center",
- "aka": "VTC",
- "area": "Transportation",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-4479",
-  "JE-2032",
-  "JE-8827",
-  "JE-4590",
-  "JE-4591",
-  "JE-9716",
-  "JE-4592",
-  "JE-6315"
+ "aka": [
+  "VTC"
  ],
- "lead": "The Volunteer Transportation Center (also known as VTC) is a Watertown nonprofit, started in 1991, whose certified volunteer drivers give **rides to health care and other destinations** for people in Jefferson, Lewis and St. Lawrence counties who have **no other way to get there**.[s1][s2]",
+ "area": "Transportation",
+ "checked": "Dec 22, 2026",
+ "lead": "**A volunteer drives you to the doctor** when you have no other way to get there, even if you can't pay. Sign up first, then call **315-788-0422** at least **2 business days** before you need the ride.[s1] [s2]",
  "infobox": [
   [
    "Type",
    "Nonprofit"
   ],
   [
-   "Address",
-   "24685 State Route 37, Watertown, NY 13601"
+   "Jefferson County rides",
+   "315-788-0422"
   ],
   [
-   "Jefferson County",
-   "315-788-0422"
+   "You have Medicaid",
+   "866-558-0757"
   ],
   [
    "Lewis County",
@@ -36,38 +28,103 @@
    "315-714-2034"
   ],
   [
-   "Hours",
-   "Mon–Fri 8 AM–5 PM"
+   "Call",
+   "Mon to Fri, 8 AM to 5 PM"
   ],
   [
-   "Website",
-   "https://volunteertransportationcenter.org"
+   "Email",
+   "info@volunteertransportation.org"
   ]
  ],
+ "sections": [
+  {
+   "id": "how",
+   "h": "How to get a ride",
+   "items": [
+    "**1. Sign up.** Fill out the [form online](https://volunteertransportationcenter.org/clients/), or call and do it by phone. You have to do this before your first ride.[s1] [s2]",
+    "**2. Call as soon as you have an appointment.** Give them 2 business days or more. Drivers fill up fast.[s2]",
+    "**3. You have Medicaid?** Call 866-558-0757 instead.[s1]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where they'll take you",
+   "items": [
+    "**Yes:** doctor, dentist, counseling, and other care you can't live without.[s1]",
+    "**60 or older?** Ask about the Senior Transportation Program.[s2]",
+    "**No extra stops** on the way.[s2]",
+    "**Bringing someone?** That's fine, but say so when you call.[s2]",
+    "**No smoking** in the car.[s2]",
+    "**You use a wheelchair?** Tell them when you call. Volunteers drive their own cars, so ask what will work."
+   ]
+  },
+  {
+   "id": "other",
+   "h": "If they can't take you",
+   "items": [
+    "**JCPT Connect:** Jefferson County's bus that you call for a ride. VTC can tell you about it.[s1]",
+    "**Need a ride right now?** See [getting a ride today](https://jefferson.resourcehubs.org/situations/guide/need-a-ride-now.html)."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "The date, time and address of your appointment.",
+    "When you think you'll be done.",
+    "Your Medicaid number, if you have Medicaid.",
+    "A phone number where the driver can reach you."
+   ]
+  },
+  {
+   "id": "drive",
+   "h": "Drive for them",
+   "items": [
+    "You use your own car and pick your own hours. They pay you back for every mile.[s3]",
+    "Call 315-788-0422 to ask how to start.[s3]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a ride to the doctor](https://jefferson.resourcehubs.org/situations/guide/medical-ride.html): every choice in the county.",
+    "[You need a bus](https://jefferson.resourcehubs.org/situations/guide/bus.html): routes and times.",
+    "[You use a wheelchair and need a ride](https://jefferson.resourcehubs.org/situations/guide/paratransit-accessible.html): rides that work for you.",
+    "[You need a ride to work](https://jefferson.resourcehubs.org/situations/guide/ride-to-work.html): ways to get there.",
+    "[Your car broke down](https://jefferson.resourcehubs.org/situations/guide/car-broke-down.html): help with repairs."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
-   "name": "Rides for people with no other transportation",
-   "text": "Rides to medical, social and other destinations.[s1]",
+   "name": "Rides to appointments",
+   "text": "If you have no other way to get there.[s1]",
    "ids": [
     "JE-4590",
-    "JE-9716"
-   ]
+    "JE-9716",
+    "JE-2032",
+    "JE-8827"
+   ],
+   "phone": "315-788-0422"
   },
   {
-   "name": "Medicaid transportation",
-   "text": "Medicaid rides have their own phone line in our listings.",
-   "phone": "866-558-0757",
+   "name": "Medicaid rides",
+   "text": "Has its own phone line.[s1]",
    "ids": [
     "JE-4591"
-   ]
+   ],
+   "phone": "866-558-0757"
   },
   {
-   "name": "Vehicle donations",
-   "text": "",
+   "name": "Give a car",
+   "text": "Our listing says they take cars that run and cars that don't.",
    "ids": [
     "JE-4592",
     "JE-6315"
-   ]
+   ],
+   "phone": "315-303-2590"
   }
  ],
  "locations": [
@@ -75,46 +132,69 @@
    "name": "Watertown office",
    "address": "24685 State Route 37, Watertown, NY 13601",
    "phone": "315-788-0422",
-   "hours": "Mon–Fri 8 AM–5 PM",
+   "hours": "Call Mon to Fri, 8 AM to 5 PM",
    "id": "JE-4479"
-  },
-  {
-   "name": "Canton office (St. Lawrence County)",
-   "address": "3 Commerce Lane, Canton, NY",
-   "phone": "315-714-2034"
   }
  ],
  "help": [
-  "Call 315-788-0422 in Jefferson County.[s1]",
-  "Jefferson County says VTC serves people who live outside the City of Watertown, taking them to appointments in the city and beyond, and has an online application.[s4]"
+  "Call 315-788-0422, Mon to Fri, 8 AM to 5 PM.",
+  "Say \"I need a ride to a doctor and I've never used you before.\""
  ],
  "call_ahead": [
-  "VTC's own website wasn't readable when we checked; details come from 2-1-1, the Watertown chamber and the county."
+  "Offices are often closed on holidays. If your appointment is the week of Christmas or New Year's, call now."
  ],
  "sources": [
   {
-   "t": "211 CNY — Volunteer Transportation Center",
-   "url": "https://www.211cny.com/resource/volunteer-transportation-center-vtc",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Idealist — Volunteer Transportation Center",
-   "url": "https://www.idealist.org/en/nonprofit/a1082a08d87345a6844988674f6f2e45-volunteer-transportation-center-inc-watertown",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Greater Watertown-North Country Chamber — VTC listing",
-   "url": "https://business.watertownny.com/list/member/volunteer-transportation-center-inc-1085",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Jefferson County — Homebound services and supports",
-   "url": "https://www.jeffersoncountyny.gov/HomeboundServicesandSupports",
+   "t": "Volunteer Transportation Center: Get a ride",
+   "url": "https://volunteertransportationcenter.org/clients/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Volunteer Transportation Center: Questions and answers",
+   "url": "https://volunteertransportationcenter.org/faq/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Volunteer Transportation Center: Volunteer",
+   "url": "https://volunteertransportationcenter.org/volunteers/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps with rides",
+ "partners_intro": "**Medicaid rides are a state program. VTC is one of the places that drives you.**",
+ "partners": [
+  {
+   "name": "Jefferson County DSS",
+   "text": "signs you up for Medicaid. Some car help for work, too. 315-785-3000.",
+   "org": "jefferson-county-dss"
+  },
+  {
+   "name": "Jefferson County Office for the Aging",
+   "text": "help if you're 60 or older. 315-785-3191.",
+   "org": "jefferson-county-office-for-the-aging"
+  },
+  {
+   "name": "Watertown Urban Mission",
+   "text": "some help with rides. 315-782-8440.",
+   "org": "watertown-urban-mission"
+  },
+  {
+   "name": "Jefferson County Veterans Service Agency",
+   "text": "ask about rides to VA care. 315-785-3086.",
+   "org": "jefferson-county-veterans-service-agency"
+  }
+ ],
+ "listing_ids": [
+  "JE-4590",
+  "JE-9716",
+  "JE-2032",
+  "JE-8827",
+  "JE-4591",
+  "JE-4592",
+  "JE-6315",
+  "JE-4479"
  ]
 }

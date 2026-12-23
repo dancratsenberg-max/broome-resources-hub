@@ -1,126 +1,285 @@
 {
  "name": "Broome-Tioga BOCES Adult Education",
- "area": "Work, learning and training",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-690",
-  "P-20456",
-  "P-26101",
-  "P-24200",
-  "P-18308",
-  "P-691",
-  "P-692",
-  "P-693",
-  "P-694",
-  "P-695",
-  "P-696",
-  "P-697",
-  "P-698",
-  "P-699",
-  "P-700"
+ "aka": [
+  "BOCES Adult Ed",
+  "Johnson City Learning Center",
+  "JCLC"
  ],
- "lead": "Broome-Tioga BOCES runs **free high school equivalency (GED/HSE) classes, English classes and citizenship education** for adults, plus career training like practical nursing, welding and cosmetology at its Johnson City Learning Center. Adult Education office: 500–502 Main St, Johnson City, (607) 763-3300.[s1]",
+ "area": "Work, learning and training",
+ "checked": "Dec 22, 2026",
+ "lead": "**Free GED classes and free English classes** for adults, plus paid job training in health care and the trades. Classes are in Johnson City. For GED or English, call **607-763-3638**.[s1] [s2] [s3]",
  "infobox": [
   [
    "Type",
-   "Public education (BOCES)"
+   "Public school program"
   ],
   [
-   "Johnson City Learning Center",
-   "500-502 Main St, Johnson City, NY 13790"
+   "Address",
+   "500 Main St, Johnson City, NY 13790"
   ],
   [
-   "Phone",
-   "(607) 763-3300"
+   "GED and English",
+   "607-763-3638"
   ],
   [
-   "Email",
-   "adulted@btboces.org"
+   "Trades",
+   "607-763-3616"
   ],
   [
-   "Website",
-   "https://www.btboces.org/JCLCPrograms.aspx"
+   "Health careers",
+   "607-763-3661"
+  ],
+  [
+   "Cost",
+   "GED and English are free"
   ]
  ],
+ "sections": [
+  {
+   "id": "ged",
+   "h": "Get your GED (free)",
+   "items": [
+    "**Classes:** ages 17 and up. If you're 17 or 18, there are extra rules. Ask.[s1]",
+    "**Study at home:** if you're 21 or older, ask about GRASP. You come in once to sign up and take a test.[s1]",
+    "**You can take the GED test here too.**[s4]",
+    "**You live in Tioga County:** you can come here, or ask the Tioga Career Center about classes in Owego, 607-687-8500."
+   ]
+  },
+  {
+   "id": "eng",
+   "h": "Learn English (free)",
+   "items": [
+    "**Beginner and advanced classes.**[s2]",
+    "**First step:** call 607-763-3638 to sign up. They'll check your level so you get the right class.[s2]",
+    "**Want to become a citizen?** Our listing shows a citizenship class here. Call to ask when it runs."
+   ]
+  },
+  {
+   "id": "train",
+   "h": "Job training (you pay)",
+   "items": [
+    "**Practical nursing (LPN):** 10 months full time, about $17,532, or 20 months part time, about $8,766 a year. There's an entrance test and an interview.[s5]",
+    "**Drawing blood (phlebotomy):** 75 hours, $1,539, two evenings a week.[s6]",
+    "**Welding:** February 8 to June 15, 2027, Monday to Thursday, 3:30 to 6:30 PM. $4,719, tools included.[s7]",
+    "**Home wiring:** February 8 to June 14, 2027, in Binghamton or Owego. $3,786.[s8]",
+    "**Barbering:** $5,847 for 500 hours. The last class started in September 2026.[s9]",
+    "**Also:** building trades, cosmetology, nails, cooking, heating and cooling, and cleaning surgical tools. Call for dates."
+   ]
+  },
+  {
+   "id": "pay",
+   "h": "Help paying for training",
+   "items": [
+    "**Ask before you sign up.** Broome-Tioga Workforce may pay for some training if you're out of work or have a low income. Call 607-778-2136.",
+    "**You have a disability:** ask ACCES-VR, 607-721-8400.",
+    "**You served:** ask if your VA benefits cover it."
+   ]
+  },
+  {
+   "id": "apply",
+   "h": "How to apply for training",
+   "items": [
+    "**You need to be** 18 or older and done with high school.[s3]",
+    "**Steps:** fill out the online form, send your papers, take a reading test, then pay to hold your spot.[s7]",
+    "**Bring or send** ID and your high school diploma or GED.",
+    "**Start early.** Classes fill, and health classes close months ahead."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want your GED](https://broome.resourcehubs.org/situations/guide/ged-hse.html): free classes and home study.",
+    "[You want to learn English](https://broome.resourcehubs.org/situations/guide/english-classes.html): free classes.",
+    "[You want to go back to school](https://broome.resourcehubs.org/situations/guide/back-to-college.html): start with a GED.",
+    "[You want an apprenticeship](https://broome.resourcehubs.org/situations/guide/apprenticeship.html): trades classes can help you get in.",
+    "[You want a health care job](https://broome.resourcehubs.org/situations/guide/health-care-certificate.html): phlebotomy and nursing.",
+    "[You need a job](https://broome.resourcehubs.org/situations/guide/work-search.html): the career center can help pay for training."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
  "programs": [
   {
-   "name": "High school equivalency (HSE/GED)",
-   "text": "Free GED/high school equivalency classes for adults 18+ who have left high school, at the Johnson City Learning Center, 500–502 Main St, Johnson City, plus an HSE testing center for Broome and Tioga.[s1][s2]",
+   "name": "Main office",
+   "text": "General questions.",
+   "ids": [
+    "P-24200",
+    "P-18308"
+   ],
+   "phone": "607-763-3638"
+  },
+  {
+   "name": "GED classes",
+   "text": "Free.[s1]",
    "ids": [
     "P-690"
    ],
-   "phone": "(607) 763-3300",
-   "email": "adulted@btboces.org"
+   "phone": "607-763-3638"
   },
   {
-   "name": "English for speakers of other languages",
-   "text": "English classes (ESOL) for adults at the Johnson City Learning Center.[s1]",
+   "name": "English and citizenship",
+   "text": "Free English classes.[s2]",
    "ids": [
-    "P-26101"
-   ],
-   "phone": "(607) 763-3300",
-   "email": "adulted@btboces.org"
-  },
-  {
-   "name": "Citizenship education",
-   "text": "Classes to prepare for U.S. citizenship, through BOCES adult education. Call to ask about the next session.[s3]",
-   "ids": [
+    "P-26101",
     "P-20456"
    ],
-   "phone": "(607) 763-3300",
-   "email": "adulted@btboces.org"
+   "phone": "607-763-3638"
   },
   {
-   "name": "Career training",
-   "text": "Adult career training: health careers (phlebotomy, practical nursing) — (607) 763-3661; trades (barbering, building trades, cosmetology, culinary foundations, nail specialty, residential electricity, welding) — (607) 763-3616.[s1]",
+   "name": "Health careers",
+   "text": "Nursing, phlebotomy and sterile processing.[s3]",
    "ids": [
     "P-691",
+    "P-699",
+    "P-701"
+   ],
+   "phone": "607-763-3661"
+  },
+  {
+   "name": "Trades",
+   "text": "Building, wiring, welding and cooking.[s3]",
+   "ids": [
     "P-692",
     "P-693",
     "P-694",
+    "P-700"
+   ],
+   "phone": "607-763-3616"
+  },
+  {
+   "name": "Hair and nails",
+   "text": "Barbering, cosmetology and nails.[s3]",
+   "ids": [
     "P-695",
     "P-696",
     "P-697",
-    "P-698",
-    "P-699",
-    "P-700"
+    "P-698"
    ],
-   "phone": "(607) 763-3661",
-   "email": "adulted@btboces.org"
+   "phone": "607-763-3616"
   }
  ],
  "locations": [
   {
    "name": "Johnson City Learning Center",
-   "address": "500-502 Main St, Johnson City, NY 13790",
+   "address": "500 Main St, Johnson City, NY 13790",
    "phone": "607-763-3638",
-   "id": "P-24200"
+   "hours": "Call for hours"
   }
  ],
  "help": [
-  "Call 607-763-3638 or email adulted@btboces.org.[s1]"
+  "For GED or English, call 607-763-3638.",
+  "For job training, call 607-763-3616 for trades or 607-763-3661 for health careers."
  ],
  "call_ahead": [
-  "Career training programs have tuition. HSE and English classes are usually free. Ask when you call."
+  "BOCES is on winter break from December 23. Leave a message and they'll call back after the new year."
  ],
  "sources": [
   {
-   "t": "Broome-Tioga BOCES — Adult Education programs",
+   "t": "Broome-Tioga BOCES: GED",
+   "url": "https://www.btboces.org/GEDAdultBasicEd.aspx",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome-Tioga BOCES: English classes",
+   "url": "https://www.btboces.org/ESOL.aspx",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome-Tioga BOCES: Adult programs",
    "url": "https://www.btboces.org/JCLCPrograms.aspx",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "NYSED — Broome-Tioga BOCES HSE testing center",
-   "url": "https://acces.nysed.gov/hse/test-center/broome-tioga-boces",
+   "t": "New York State: GED test center",
+   "url": "https://www.acces.nysed.gov/hse/test-center/broome-tioga-boces",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome-Tioga BOCES: Practical nursing",
+   "url": "https://www.btboces.org/practicalnursing.aspx",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "NYSED — adult education program contacts",
-   "url": "https://www.acces.nysed.gov/sites/acces/files/aepp/ae-program-contacts.pdf",
-   "kind": "gov",
-   "checked": "Dec 21, 2026"
+   "t": "Broome-Tioga BOCES: Phlebotomy",
+   "url": "https://www.btboces.org/Phlebotomy.aspx",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome-Tioga BOCES: Welding",
+   "url": "https://www.btboces.org/Welding.aspx",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome-Tioga BOCES: Residential electricity",
+   "url": "https://www.btboces.org/ResidentialElectricity.aspx",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome-Tioga BOCES: Barbering",
+   "url": "https://www.btboces.org/barbering.aspx",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "P-24200",
+  "P-18308",
+  "P-690",
+  "P-26101",
+  "P-20456",
+  "P-691",
+  "P-699",
+  "P-701",
+  "P-692",
+  "P-693",
+  "P-694",
+  "P-700",
+  "P-695",
+  "P-696",
+  "P-697",
+  "P-698"
+ ],
+ "partners_title": "Who else offers classes and job training",
+ "partners_intro": "**Some training is free or paid for if you qualify. Ask before you sign up.**",
+ "partners": [
+  {
+   "name": "Broome-Tioga Workforce",
+   "text": "may help pay for training. 607-778-2136.",
+   "org": "broome-tioga-workforce"
+  },
+  {
+   "name": "SUNY Broome",
+   "text": "college, and short job training. 607-778-5000.",
+   "org": "suny-broome-community-college"
+  },
+  {
+   "name": "Literacy Volunteers",
+   "text": "free help with reading, math and English. 607-778-6406.",
+   "org": "literacy-volunteers-of-broome-tioga"
+  },
+  {
+   "name": "ACCES-VR",
+   "text": "help with training if you have a disability.",
+   "org": "acces-vr-southern-tier"
+  },
+  {
+   "name": "Greater Binghamton Urban League",
+   "text": "job help and other programs. 607-723-7303.",
+   "org": "broome-county-urban-league"
+  },
+  {
+   "name": "American Civic Association",
+   "text": "help for immigrants, with English classes. 607-723-9419.",
+   "org": "american-civic-association"
   }
  ]
 }

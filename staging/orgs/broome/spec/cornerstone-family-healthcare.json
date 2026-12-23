@@ -1,101 +1,181 @@
 {
  "name": "Cornerstone Family Healthcare",
  "area": "Health care and medical costs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-069",
-  "P-1267",
-  "P-17115",
-  "P-18481"
- ],
- "lead": "Cornerstone Family Healthcare is a nonprofit **Federally Qualified Health Center**: it gives primary and preventive care to everyone, **regardless of insurance or ability to pay**, with a sliding fee scale.[s1] In Binghamton it has two health centers.[s2][s3]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A doctor and mental health care, even if you have no insurance or money.** What you pay goes by your income.[s1] Two offices in Binghamton: call **607-201-1200** or **607-201-1204**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit community health center (FQHC)"
+   "Nonprofit health center"
   ],
   [
-   "Binghamton sites",
-   "35 Felters Rd (Bldg 8) and 275 Chenango St"
-  ],
-  [
-   "Phone",
+   "Felters Rd",
    "607-201-1200"
   ],
   [
-   "Cost",
-   "Sliding fee; no one turned away for inability to pay"
+   "Chenango St",
+   "607-201-1204"
   ],
   [
-   "Website",
-   "https://cornerstonefamilyhealthcare.org"
+   "Hours",
+   "Mon to Fri, 9 AM to 5 PM"
+  ],
+  [
+   "Late night",
+   "Wed until 7 PM, Felters Rd"
+  ],
+  [
+   "Cost",
+   "Based on your income"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call and say \"I'm a new patient. I need a doctor.\" No insurance? Say that too. It's OK.",
+    "**Sick today?** Ask what they have today.",
+    "**Can't come in the day?** Ask for a Wednesday night on Felters Road."
+   ]
+  },
+  {
+   "id": "what",
+   "h": "What they do",
+   "items": [
+    "**Doctors for adults and families.**[s1] [s2]",
+    "**Counseling and mental health medicine.**[s1]",
+    "**WIC appointments,** for pregnant women and kids under 5.[s1] [s2]",
+    "**Help with addiction and HIV prevention,** our listing shows. It's private. Just ask.",
+    "**Dentist?** Cornerstone has them, but its Binghamton pages don't list one. Ask."
+   ]
+  },
+  {
+   "id": "pay",
+   "h": "What you'll pay",
+   "items": [
+    "**It goes by your family size and what you earn.**[s1]",
+    "**You have insurance but still can't afford it?** You may qualify too.[s3]",
+    "**Bring proof of income** for everyone in your home, and come an hour early to sign up.[s3]",
+    "**No papers?** Come anyway and ask what else they can use."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Photo ID and insurance card, if you have them.",
+    "Your medicines, or a list.",
+    "Pay stubs, a benefits letter, or other proof of income."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a doctor](https://broome.resourcehubs.org/situations/guide/find-doctor.html): who's taking patients.",
+    "[You don't have ID or insurance](https://broome.resourcehubs.org/situations/guide/care-no-id.html): where to go anyway.",
+    "[You want counseling](https://broome.resourcehubs.org/situations/guide/counseling.html): free and low-cost places.",
+    "[You want to stop using](https://broome.resourcehubs.org/situations/guide/start-mat.html): medicine that helps.",
+    "[You need health insurance](https://broome.resourcehubs.org/situations/guide/insurance.html): how to get it."
+   ]
+  }
+ ],
+ "programs_title": "Offices",
  "programs": [
   {
-   "name": "Primary care",
-   "text": "Adult and family medicine, and care for children.[s1]"
+   "name": "Felters Road",
+   "text": "Doctors, counseling and WIC.[s2]",
+   "ids": [
+    "P-069",
+    "P-18481",
+    "P-17115"
+   ],
+   "phone": "607-201-1200"
   },
   {
-   "name": "Dental care",
-   "text": "Dentistry.[s1]"
-  },
-  {
-   "name": "Behavioral health",
-   "text": "Mental health care.[s1]"
-  },
-  {
-   "name": "Women's health",
-   "text": "OB/GYN care.[s1]"
-  },
-  {
-   "name": "Specialty care",
-   "text": "Podiatry, optometry, audiology, cardiology, endocrinology and infectious disease. Ask which are offered in Binghamton.[s1]"
-  },
-  {
-   "name": "Support services",
-   "text": "HIV/AIDS support services and WIC support, plus telehealth.[s1]"
+   "name": "Chenango Street",
+   "text": "Doctors, counseling and WIC.[s1]",
+   "ids": [
+    "P-1267"
+   ],
+   "phone": "607-201-1204"
   }
  ],
  "locations": [
   {
-   "name": "Felters Road Health Center",
+   "name": "Felters Road",
    "address": "35 Felters Rd, Building 8, Binghamton, NY 13903",
    "phone": "607-201-1200",
-   "id": "P-069"
+   "hours": "Mon, Tue, Thu and Fri, 9 AM to 5 PM; Wed, 9 AM to 7 PM"
   },
   {
-   "name": "Chenango Street Health Center",
+   "name": "Chenango Street",
    "address": "275 Chenango St, Binghamton, NY 13901",
-   "phone": "607-201-1200",
-   "id": "P-1267"
+   "phone": "607-201-1204",
+   "hours": "Mon to Fri, 9 AM to 5 PM"
   }
  ],
  "help": [
-  "Call 607-201-1200 for an appointment at either Binghamton site.[s3]",
-  "Ask about the sliding fee scale if you don't have insurance.[s1]"
+  "Call 607-201-1200 or 607-201-1204.",
+  "Ask for a new patient visit, and what to bring."
  ],
  "call_ahead": [
-  "Cornerstone's website lists hours and walk-in urgent care only for its Orange County sites. Call the Binghamton number for hours."
+  "Offices close on holidays. Call before you go this week or next."
  ],
  "sources": [
   {
-   "t": "Cornerstone Family Healthcare — home page",
-   "url": "https://cornerstonefamilyhealthcare.org/",
+   "t": "Cornerstone: Chenango Street",
+   "url": "https://cornerstonefamilyhealthcare.org/locations/chenango-street-binghamton",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "NYS health facility record — Chenango Street site",
-   "url": "https://opengovny.com/health-facility/9886",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Cornerstone: Felters Road",
+   "url": "https://cornerstonefamilyhealthcare.org/locations/felters-road-binghamton",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "Broome County Health Dept — Vaccines for Children practices 2026",
-   "url": "https://broomecountyny.gov/sites/default/files/dept/clinics/VFC%20Practices%202026.pdf",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Cornerstone: New patients",
+   "url": "https://cornerstonefamilyhealthcare.org/patients/become-a-patient",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other places for care",
+ "partners_intro": "**No openings? Try these.**",
+ "partners": [
+  {
+   "name": "UHS",
+   "text": "doctors, walk-in and hospitals.",
+   "org": "united-health-services"
+  },
+  {
+   "name": "Guthrie Lourdes",
+   "text": "doctors and a hospital.",
+   "org": "guthrie-lourdes-hospital"
+  },
+  {
+   "name": "Broome County Health Department",
+   "text": "shots, testing and more.",
+   "org": "broome-county-health-department"
+  },
+  {
+   "name": "Family Planning",
+   "text": "birth control and checkups, whatever you earn.",
+   "org": "family-planning-of-south-central-new-york"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "sign up for Medicaid. 607-778-1100.",
+   "org": "broome-county-dss"
+  }
+ ],
+ "listing_ids": [
+  "P-069",
+  "P-18481",
+  "P-17115",
+  "P-1267"
  ]
 }

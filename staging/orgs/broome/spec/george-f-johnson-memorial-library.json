@@ -1,23 +1,12 @@
 {
  "name": "George F. Johnson Memorial Library",
  "aka": [
-  "GFJ Library"
+  "GFJ Library",
+  "Endicott library"
  ],
  "area": "Community and technology",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-407",
-  "P-934",
-  "P-1221",
-  "P-23096",
-  "P-23095",
-  "P-5146",
-  "P-1363",
-  "P-20454",
-  "P-23002",
-  "P-1489"
- ],
- "lead": "Endicott's public library has a **Tech Center** with tech help, **social work services**, e-books and audiobooks, curbside pickup and meeting rooms.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "More than books. You can **sit down with a social work helper**, get your phone or computer figured out, and pick up free hygiene items. It's in Endicott. Call **607-757-5350**.[s2] [s4]",
  "infobox": [
   [
    "Type",
@@ -29,83 +18,229 @@
   ],
   [
    "Phone",
-   "(607) 757-5350"
+   "607-757-5350"
+  ],
+  [
+   "Tech Center",
+   "607-757-5359"
   ],
   [
    "Hours",
-   "Mon\u2013Thu 9 AM\u20138 PM; Fri\u2013Sat 9 AM\u20135 PM"
+   "Mon to Thu, 9 AM to 8 PM. Fri and Sat, 9 AM to 5 PM"
   ],
   [
-   "Website",
-   "https://www.gfjlibrary.org"
+   "Cost",
+   "Free to come in"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Tech Center and tech help",
-   "text": "Classes and virtual tech help.[s1]",
-   "ids": [
-    "P-407",
-    "P-934"
+   "id": "need",
+   "h": "What do you need?",
+   "items": [
+    "**Food, clothes, counseling or home repairs:** make an appointment with the social work team. They know who helps in Broome County, and they'll help you fill out forms and make calls.[s2]",
+    "**You don't know the bus:** they can plan your trip with you.[s2]",
+    "**Your phone or computer is driving you nuts:** drop in Tuesday or Thursday, 2 to 4 PM, for one-on-one help.[s4]",
+    "**You need soap, shampoo or other basics:** our listing shows a free hygiene pantry. Ask at the desk.",
+    "**No internet at home:** our listing shows you can borrow a hotspot. Return it on time. Late fees are $5 a day.",
+    "**Your GED:** a prep class meets at the Tech Center at 3:30 PM on some weekdays.[s1]",
+    "**You're learning English:** a free class (ESOL) meets at 5:30 PM.[s1]"
    ]
   },
   {
-   "name": "Social work",
-   "text": "The library offers social work services.[s1]"
+   "id": "tech",
+   "h": "Tech Center",
+   "items": [
+    "**All classes are free.**[s3]",
+    "**January classes** cover music streaming, files and folders, Google Photos and Mac computers.[s1]",
+    "**Short on time?** Book a 15-minute Tech Help visit.[s3]",
+    "**Looking for work?** Ask about the job links and resources.[s3]"
+   ]
+  },
+  {
+   "id": "home",
+   "h": "You can't get to the library",
+   "items": [
+    "**Ebooks and audiobooks** are free with a library card.[s5]",
+    "**Someone can borrow for you.** Our listing shows a homebound person can name a caregiver to use their card. Call and ask for the form."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**For a library card:** photo ID and something with your address.",
+    "**For tech help:** the phone, tablet or laptop, the charger, and your passwords.",
+    "**For the social work visit:** any letters or forms you want help with."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need to print something today](https://broome.resourcehubs.org/situations/guide/print-wifi-today.html): where, and what it costs.",
+    "[You want to learn computers](https://broome.resourcehubs.org/situations/guide/computer-skills.html): free classes.",
+    "[You need your GED](https://broome.resourcehubs.org/situations/guide/ged-hse.html): free classes and the test.",
+    "[You want to learn English](https://broome.resourcehubs.org/situations/guide/english-classes.html): free classes nearby.",
+    "[You need internet at home](https://broome.resourcehubs.org/situations/guide/home-internet.html): cheaper plans and hotspots.",
+    "[You need somewhere warm to be](https://broome.resourcehubs.org/situations/guide/day-warm-place.html): places you can stay in the day."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
+ "programs": [
+  {
+   "name": "Social work help",
+   "text": "By appointment. Book at gfjlibrary.libcal.com/appointment/185546, or call.[s2]",
+   "ids": [],
+   "phone": "607-757-5350"
+  },
+  {
+   "name": "Tech help and classes",
+   "text": "Drop in Tuesday and Thursday, 2 to 4 PM.[s4]",
+   "ids": [
+    "P-407",
+    "P-1383"
+   ],
+   "phone": "607-757-5359"
   },
   {
    "name": "Hygiene pantry",
-   "text": "Free hygiene items (see our listing).",
+   "text": "Our listing shows free hygiene items during library hours.",
    "ids": [
     "P-1221"
-   ]
+   ],
+   "phone": "607-757-5350"
   },
   {
-   "name": "Museum passes and birding backpacks",
-   "text": "Borrow passes and backpacks with your card (see our listings).",
+   "name": "English and GED classes",
+   "text": "At the Tech Center.[s1] Our listing shows English classes run Monday to Thursday, 5:30 to 7 PM, with Broome-Tioga BOCES.",
    "ids": [
+    "P-1363"
+   ],
+   "phone": "607-757-5350"
+  },
+  {
+   "name": "Free tax help",
+   "text": "Our listing shows AARP Tax-Aide here in tax season. Call in late January to ask about appointments.",
+   "ids": [
+    "P-23002"
+   ],
+   "phone": "607-757-5350"
+  },
+  {
+   "name": "Things to borrow",
+   "text": "Hotspots, museum passes and birding backpacks, our listings show.",
+   "ids": [
+    "P-934",
     "P-23096",
     "P-20454"
-   ]
+   ],
+   "phone": "607-757-5350"
   },
   {
-   "name": "Caregiver borrowing for homebound readers",
-   "text": "A caregiver can borrow for someone who cannot get to the library (see our listings).",
+   "name": "Homebound borrowing",
+   "text": "Name a caregiver to borrow for you.",
    "ids": [
     "P-23095",
     "P-5146"
-   ]
-  },
-  {
-   "name": "English classes (ESOL) and tax help",
-   "text": "Held at the library with partners (see our listings).",
-   "ids": [
-    "P-1363",
-    "P-23002"
-   ]
+   ],
+   "phone": "607-757-5350"
   }
  ],
  "locations": [
   {
-   "name": "GFJ Library",
+   "name": "George F. Johnson Memorial Library",
    "address": "1001 Park St, Endicott, NY 13760",
-   "phone": "(607) 757-5350",
-   "hours": "Mon\u2013Thu 9\u20138; Fri\u2013Sat 9\u20135",
+   "phone": "607-757-5350",
+   "hours": "Mon to Thu, 9 AM to 8 PM. Fri and Sat, 9 AM to 5 PM. Closed Saturdays in summer",
    "id": "P-407"
   }
  ],
  "help": [
-  "Stop in or call (607) 757-5350.[s1]"
+  "Walk in, or call 607-757-5350.",
+  "Say \"I'd like to talk to the social work person\" or \"I need help with my phone.\""
  ],
  "call_ahead": [
-  "Closed Saturdays in summer. The hygiene pantry, hotspots, museum passes and ESOL come from our listings, not the library homepage; call to confirm."
+  "Call to check holiday hours, and to make sure a class is still on."
  ],
  "sources": [
   {
-   "t": "George F. Johnson Memorial Library \u2014 home page",
+   "t": "George F. Johnson Memorial Library: Home",
    "url": "https://www.gfjlibrary.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "George F. Johnson Memorial Library: Social work",
+   "url": "https://www.gfjlibrary.org/adults/social-work/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "George F. Johnson Memorial Library: Tech Center",
+   "url": "https://www.gfjlibrary.org/tc/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Office for Aging: Senior News, November 2026",
+   "url": "http://broomecountyny.gov/wp-content/uploads/2026/11/Final_SeniorNews_November2026_web.pdf",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "George F. Johnson Memorial Library: Hours and contact",
+   "url": "https://www.gfjlibrary.org/contact/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else offers this",
+ "partners_intro": "**Most libraries can help with computers, printing and classes.** Go to the closest one.",
+ "partners": [
+  {
+   "name": "Broome County Public Library, Binghamton",
+   "text": "tech help, job help and more. 607-778-6400.",
+   "org": "broome-county-public-library"
+  },
+  {
+   "name": "Vestal Public Library",
+   "text": "607-754-4243.",
+   "org": "vestal-public-library"
+  },
+  {
+   "name": "Your Home Public Library, Johnson City",
+   "text": "another library close by.",
+   "org": "your-home-public-library"
+  },
+  {
+   "name": "Broome-Tioga BOCES Adult Education",
+   "text": "GED and English classes in several places.",
+   "org": "broome-tioga-boces-adult-education"
+  },
+  {
+   "name": "Literacy Volunteers of Broome-Tioga",
+   "text": "one-on-one help with reading and English. 607-778-6406.",
+   "org": "literacy-volunteers-of-broome-tioga"
+  },
+  {
+   "name": "AARP Tax-Aide",
+   "text": "every free tax site in Broome County.",
+   "org": "aarp-tax-aide-broome"
+  }
+ ],
+ "listing_ids": [
+  "P-407",
+  "P-1383",
+  "P-1221",
+  "P-1363",
+  "P-23002",
+  "P-934",
+  "P-23096",
+  "P-20454",
+  "P-23095",
+  "P-5146",
+  "P-1489"
  ]
 }

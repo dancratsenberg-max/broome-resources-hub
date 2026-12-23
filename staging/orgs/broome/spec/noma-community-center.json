@@ -1,99 +1,230 @@
 {
  "name": "NoMa Community Center",
- "aka": "North of Main; home of Food Rescue at NoMa",
- "area": "Food and basic needs",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-467",
-  "P-334",
-  "P-100",
-  "P-9371",
-  "P-188",
-  "P-20352",
-  "P-1463",
-  "P-1464",
-  "P-1534"
+ "aka": [
+  "North of Main",
+  "Food Rescue at NoMa"
  ],
- "lead": "NoMa (North of Main) Community Center on the North Side of Binghamton is open to everyone, and **all of its programs are free**. It's home to a Saturday meal and food distribution, a free community closet, workshops and family events.[s1]",
+ "area": "Food and basic needs",
+ "checked": "Dec 22, 2026",
+ "lead": "**Free food, a free Saturday lunch, and free clothes** near downtown Binghamton. Everyone is welcome. Call or text **607-352-8452**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit community center"
+   "Community center"
   ],
   [
    "Address",
    "30 Main St, Binghamton, NY 13905"
   ],
   [
-   "Phone or text",
+   "Call or text",
    "607-352-8452"
   ],
   [
-   "Hours",
-   "Mon 11:30 AM–2 PM; Tue–Wed 11 AM–2 PM; Sat 12:30–2 PM"
+   "Email",
+   "info@northofmain.org"
+  ],
+  [
+   "Open",
+   "Mon, 11:30 AM to 2 PM. Tue and Wed, 11 AM to 2 PM. Sat, 12:30 to 2 PM"
   ],
   [
    "Cost",
    "Free"
-  ],
-  [
-   "Website",
-   "https://northofmain.org"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Saturday meal and food distribution",
-   "text": "Food Rescue at NoMa serves a Saturday meal and gives out food.",
-   "ids": [
-    "P-334",
-    "P-100",
-    "P-9371"
+   "id": "sat",
+   "h": "Saturday: lunch and groceries",
+   "items": [
+    "**Lunch:** 12:30 to 1:30 PM. It's often made from scratch.[s2]",
+    "**Free groceries:** 1:30 to 2:30 PM. Fruit and vegetables, baked goods and more.[s2]",
+    "**How it works:** come in the **Front St door** and get a ticket before 1:30. They draw tickets to decide who goes first.[s4]",
+    "**It happens rain or shine.**[s4]"
    ]
   },
   {
-   "name": "NoMa's Closet",
-   "text": "Free clothing and household items.",
+   "id": "mon",
+   "h": "Monday: clothes and hygiene items",
+   "items": [
+    "**NoMa's Community Closet:** 11:30 AM to 1:30 PM. Free clothes, soap and things like that.[s2]",
+    "**Closed** on federal holidays.[s2]"
+   ]
+  },
+  {
+   "id": "kids",
+   "h": "For kids and teens",
+   "items": [
+    "**Teacher Tuesdays:** 3 to 4:30 PM during the school year, for elementary students. There are activities and snacks. The place changes, so call first.[s2]",
+    "**Aspiring Artists:** art workshops for ages 8 to 12.[s3]",
+    "**Looking for a summer or holiday job?** Ask about resume and interview workshops.[s3]"
+   ]
+  },
+  {
+   "id": "adult",
+   "h": "For adults",
+   "items": [
+    "**Resume help:** one on one. Email info@northofmain.org to set a time.[s3]",
+    "**Art workshops:** learn to turn old clothes into something new.[s3]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Bags for food and clothes.",
+    "Get there a little early on Saturday.",
+    "If you have a food allergy, ask before you eat."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You have no food today](https://broome.resourcehubs.org/situations/guide/food.html): where to go right now.",
+    "[You don't have ID](https://broome.resourcehubs.org/situations/guide/food-no-id.html): places that will still help.",
+    "[It's night or the weekend](https://broome.resourcehubs.org/situations/guide/hungry-night-weekend.html): what's open.",
+    "[You need clothes](https://broome.resourcehubs.org/situations/guide/clothing.html): free places.",
+    "[You need a shower or soap](https://broome.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): where to go.",
+    "[You need something for your kids to do](https://broome.resourcehubs.org/situations/guide/youth-programs.html): free and low cost."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
+ "programs": [
+  {
+   "name": "Saturday lunch and food",
+   "text": "12:30 to 2:30 PM.[s2]",
+   "ids": [
+    "P-100",
+    "P-334",
+    "P-9371"
+   ],
+   "phone": "607-352-8452"
+  },
+  {
+   "name": "Community Closet",
+   "text": "Mondays, 11:30 AM to 1:30 PM.[s2]",
    "ids": [
     "P-188",
     "P-20352"
-   ]
+   ],
+   "phone": "607-352-8452"
   },
   {
    "name": "Workshops",
-   "text": "Including resume and interview help, and art workshops.",
+   "text": "Art, resumes and job interviews.[s3]",
    "ids": [
     "P-1463",
     "P-1534"
-   ]
+   ],
+   "phone": "607-352-8452"
   },
   {
-   "name": "Family events",
-   "text": "Yearly events such as Santa's Workshop and back-to-school.",
+   "name": "Yearly events",
+   "text": "Our listing shows Santa's Workshop in December and free haircuts before school starts.",
    "ids": [
     "P-1464"
-   ]
+   ],
+   "phone": "607-352-8452"
+  },
+  {
+   "name": "Community center",
+   "text": "Drop in or call.[s1]",
+   "ids": [
+    "P-467",
+    "P-21982"
+   ],
+   "phone": "607-352-8452"
   }
  ],
  "locations": [
   {
    "name": "NoMa Community Center",
-   "address": "30 Main St, Binghamton, NY 13905",
+   "address": "30 Main St, Binghamton, NY 13905. On Saturdays, use the Front St door",
    "phone": "607-352-8452",
-   "hours": "Mon 11:30 AM–2 PM; Tue–Wed 11 AM–2 PM; Sat 12:30–2 PM",
+   "hours": "Mon, 11:30 AM to 2 PM. Tue and Wed, 11 AM to 2 PM. Sat, 12:30 to 2 PM",
    "id": "P-467"
   }
  ],
  "help": [
-  "Call or text 607-352-8452, or email info@NorthOfMain.org.[s1]",
-  "Check NoMa's calendar on the website for this week's programs.[s1]"
+  "Just come. You don't have to sign up for food or clothes.",
+  "Questions? Call or text 607-352-8452."
+ ],
+ "call_ahead": [
+  "Call or text before you go on December 26 or January 2, in case they're closed for the holidays."
  ],
  "sources": [
   {
-   "t": "NoMa Community Center — home page",
-   "url": "https://northofmain.org/",
+   "t": "NoMa: Home",
+   "url": "https://www.northofmain.org/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NoMa: Weekly programs",
+   "url": "https://www.northofmain.org/programs/weekly",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NoMa: Short-term and recurring programs",
+   "url": "https://www.northofmain.org/programs/recurring",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Binghamton Food Rescue",
+   "url": "https://binghamtonfoodrescue.com/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else offers this",
+ "partners_intro": "**Not Saturday? There's food somewhere almost every day.**",
+ "partners": [
+  {
+   "name": "Broome food pantries and community meals",
+   "text": "every pantry and meal, by day. CHOW hotline: 607-723-8960.",
+   "org": "broome-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Good Neighbors",
+   "text": "helps run NoMa's Saturday food.",
+   "org": "good-neighbors-ny"
+  },
+  {
+   "name": "Salvation Army, Binghamton",
+   "text": "hot meals, food and hygiene items. 607-722-2987.",
+   "org": "salvation-army-binghamton"
+  },
+  {
+   "name": "Trinity Memorial Church",
+   "text": "607-723-3593.",
+   "org": "trinity-memorial-church"
+  },
+  {
+   "name": "Katie's Clothing Closet",
+   "text": "free clothes. 607-722-2308.",
+   "org": "katies-clothing-closet"
+  },
+  {
+   "name": "Boys & Girls Clubs of Binghamton",
+   "text": "after school, with dinner. 607-203-1266.",
+   "org": "boys-and-girls-clubs-of-binghamton"
+  }
+ ],
+ "listing_ids": [
+  "P-100",
+  "P-334",
+  "P-9371",
+  "P-188",
+  "P-20352",
+  "P-1463",
+  "P-1534",
+  "P-1464",
+  "P-467",
+  "P-21982"
  ]
 }

@@ -1,29 +1,16 @@
 {
  "name": "Jefferson County Office for the Aging",
- "aka": "OFA",
- "area": "Older adults",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-2594",
-  "JE-4682",
-  "JE-4686",
-  "JE-7402",
-  "JE-4758",
-  "JE-4760",
-  "JE-4759",
-  "JE-4761",
-  "JE-4711",
-  "JE-4712",
-  "JE-4713",
-  "JE-8211",
-  "JE-8210",
-  "JE-9771"
+ "aka": [
+  "OFA",
+  "NY Connects Jefferson"
  ],
- "lead": "The Jefferson County Office for the Aging (also known as OFA) helps older adults and caregivers. It runs **NY Connects** for information on long-term services, home-delivered meals and senior nutrition, caregiver support and respite, home modification and chore help, and classes and social programs.[s1][s2]",
+ "area": "Older adults",
+ "checked": "Dec 22, 2026",
+ "lead": "Help for people **60 and older** in Jefferson County, and for the people who care for them. That means **meals, help at home, Medicare questions, breaks for caregivers** and more. One call gets you started: **315-785-3191**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "County government"
+   "County office"
   ],
   [
    "Address",
@@ -31,108 +18,257 @@
   ],
   [
    "Phone",
-   "(315) 785-3191"
+   "315-785-3191"
+  ],
+  [
+   "Medicare help",
+   "315-785-5010"
   ],
   [
    "Hours",
-   "Mon–Fri 8:30 AM–5 PM; July–Aug 8:30 AM–4 PM"
+   "Mon to Fri, 8:30 AM to 5 PM. By appointment"
   ],
   [
    "Email",
-   "ofa@co.jefferson.ny.us"
+   "ofa@jeffersoncountyny.gov"
   ],
   [
-   "Website",
-   "https://jeffersoncountyny.gov/departments/Officefortheaging/Services-1"
+   "Cost",
+   "No one is turned away because they can't give money"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "NY Connects",
-   "text": "The state system for information on long-term services and supports.[s2]",
-   "ids": [
-    "JE-4682",
-    "JE-4708"
+   "id": "start",
+   "h": "What do you need?",
+   "items": [
+    "**You're not sure:** call 315-785-3191 and ask for NY Connects. They help people of any age with long-term care questions, including people with disabilities.[s1]",
+    "**You can't cook or shop for yourself:** ask about home-delivered meals.[s1]",
+    "**You need help bathing, dressing or cleaning:** ask about in-home services (EISEP).[s1]",
+    "**You care for someone and need a break:** ask about Respite Haven, below.[s2]",
+    "**Medicare is confusing or costs too much:** call 315-785-5010.[s1]",
+    "**You're worried an older person is being hurt or cheated:** call Adult Protective Services, 315-785-3210.[s1]",
+    "**English isn't your first language:** they have free interpreters.[s1]"
    ]
   },
   {
-   "name": "Meals and nutrition",
-   "text": "Home-delivered meals and the senior nutrition program.",
+   "id": "meals",
+   "h": "Meals",
+   "items": [
+    "**Meals brought to your home:** for people 60 and older who can't make healthy meals because of a physical or memory problem.[s1]",
+    "**Lunch with other people:** anyone 60 or older can go to a community dining site. Your husband or wife can come too, at any age.[s1]",
+    "**There's no charge.** You can give if you want to.[s1]",
+    "**Farmers market coupons:** for older adults with low incomes, starting in July. First come, first served.[s1]",
+    "**SNAP and HEAP:** they can help you apply.[s1]"
+   ]
+  },
+  {
+   "id": "home",
+   "h": "Help staying in your home",
+   "items": [
+    "**In-home services (EISEP):** housekeeping, personal care, an emergency button and a case manager. It isn't for people who have Medicaid or can get it.[s1]",
+    "**You may be able to pick your own helper,** even a relative or neighbor.[s1]",
+    "**Home changes and repairs:** grab bars, railings, a stove, a fridge or a water heater, for people over 60 who qualify.[s1]",
+    "**Lonely?** Ask for a friendly phone call, a robot pet, or ElliQ, a talking companion for the table.[s1]"
+   ]
+  },
+  {
+   "id": "care",
+   "h": "Breaks for caregivers: Respite Haven",
+   "items": [
+    "**What it is:** a day program with lunch, games, crafts and Tai Chi. You drop off your family member and take a break.[s2]",
+    "**Watertown:** Mondays and Wednesdays, 10 AM to 2 PM, Trinity Episcopal Church.[s2] Our listing shows 227 Sherman St.",
+    "**Clayton:** Thursdays and Fridays, 10 AM to 2 PM, River Community Church.[s2] Our listing shows 38844 Bartlett Point Rd.",
+    "**You have to sign up first.** Call 315-785-3191. They had openings when we checked.[s2]",
+    "**They also offer** support groups, training and one-on-one counseling. You can care for someone 60 or older, or someone of any age with dementia.[s1]"
+   ]
+  },
+  {
+   "id": "medicare",
+   "h": "Medicare and other bills",
+   "items": [
+    "**Free Medicare counseling (HIICAP):** by appointment, 315-785-5010. They can compare drug plans and help fix a wrong bill.[s1]",
+    "**Medicare Savings Program:** pays your Part B premium if your income is low enough. Part B is $202.90 a month in 2026.[s1]",
+    "**EPIC:** help with drug costs for people 65 and older. Apply any time.[s1]",
+    "**Legal help:** they screen you, then send you to the Legal Aid Society. Call 315-785-3191.[s1]",
+    "**Free legal advice by phone:** 844-481-0973.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Your Medicare card and any other insurance cards.",
+    "A list of your medicines, for help picking a drug plan.",
+    "Proof of income, for programs with income limits.",
+    "A bill or letter, if you have a question about one."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[An older adult needs meals](https://jefferson.resourcehubs.org/situations/guide/senior-meals.html): meals at home or at a dining site.",
+    "[You need help at home](https://jefferson.resourcehubs.org/situations/guide/home-care.html): ask about EISEP.",
+    "[You take care of someone](https://jefferson.resourcehubs.org/situations/guide/caregiver.html): Respite Haven and support groups.",
+    "[You need Medicare help](https://jefferson.resourcehubs.org/situations/guide/medicare-help.html): free counseling.",
+    "[Medicare costs too much](https://jefferson.resourcehubs.org/situations/guide/medicare-savings.html): ask if you can get the savings program.",
+    "[Someone has memory loss](https://jefferson.resourcehubs.org/situations/guide/memory-dementia.html): day program and caregiver help.",
+    "[You need senior housing](https://jefferson.resourcehubs.org/situations/guide/senior-housing.html): their guide lists apartments by town."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
+ "programs": [
+  {
+   "name": "Main office and NY Connects",
+   "text": "Start here for anything.[s1]",
    "ids": [
-    "JE-7402",
+    "JE-2594",
+    "JE-4682"
+   ],
+   "phone": "315-785-3191"
+  },
+  {
+   "name": "Medicare counseling (HIICAP)",
+   "text": "Free, by appointment.[s1]",
+   "ids": [
+    "JE-4708"
+   ],
+   "phone": "315-785-5010"
+  },
+  {
+   "name": "Meals",
+   "text": "At home or with other people.[s1]",
+   "ids": [
     "JE-4686",
     "JE-4685",
     "JE-9469"
-   ]
+   ],
+   "phone": "315-785-3191"
   },
   {
-   "name": "Caregiver support and respite",
-   "text": "",
-   "ids": [
-    "JE-4758",
-    "JE-4760",
-    "JE-8210",
-    "JE-4755",
-    "JE-4756"
-   ]
-  },
-  {
-   "name": "Home modification and chores",
-   "text": "",
+   "name": "Help at home and home repairs",
+   "text": "EISEP, and home changes.[s1]",
    "ids": [
     "JE-4759",
     "JE-4687"
-   ]
+   ],
+   "phone": "315-785-3191"
   },
   {
-   "name": "Staying connected",
-   "text": "Friendly callers, companion devices, a virtual senior center and free online classes.",
+   "name": "Caregivers and Respite Haven",
+   "text": "Day programs in Watertown and Clayton.[s2]",
+   "ids": [
+    "JE-4758",
+    "JE-4760",
+    "JE-4755",
+    "JE-4756"
+   ],
+   "phone": "315-785-3191"
+  },
+  {
+   "name": "Company and classes",
+   "text": "Friendly calls, robot pets, online classes and health classes.[s1]",
    "ids": [
     "JE-8211",
     "JE-4761",
     "JE-4713",
-    "JE-4712"
-   ]
-  },
-  {
-   "name": "Health classes",
-   "text": "Chronic Disease Self-Management Program.",
-   "ids": [
+    "JE-4712",
     "JE-4711"
-   ]
+   ],
+   "phone": "315-785-3191"
   },
   {
-   "name": "Legal services for older adults",
-   "text": "See our listing.",
+   "name": "Legal help",
+   "text": "They screen you first.[s1]",
    "ids": [
     "JE-9771"
-   ]
-  }
- ],
- "locations": [
+   ],
+   "phone": "315-785-3191"
+  },
   {
-   "name": "Office for the Aging",
-   "address": "175 Arsenal St, 2nd Floor, Watertown, NY 13601",
-   "phone": "(315) 785-3191",
-   "hours": "Mon–Fri 8:30 AM–5 PM; July–Aug 8:30 AM–4 PM",
-   "id": "JE-2594"
+   "name": "Volunteer",
+   "text": "Help at Respite Haven. They train you.[s1]",
+   "ids": [
+    "JE-8210"
+   ],
+   "phone": "315-785-3191"
   }
  ],
  "help": [
-  "Call (315) 785-3191.[s1]"
+  "Call 315-785-3191, Monday to Friday, 8:30 AM to 5 PM. Make an appointment before you go."
+ ],
+ "call_ahead": [
+  "Programs like EISEP can have a waiting list. Ask to be added the day you call."
  ],
  "sources": [
   {
-   "t": "Jefferson County Office for the Aging — Guide to Services 2024",
-   "url": "https://jeffersoncountyny.gov/media/Office for Aging/Guide to Services 2024.pdf",
+   "t": "Jefferson County Office for the Aging: Guide to Services 2026",
+   "url": "https://www.jeffersoncountyny.gov/media/Office%20for%20Aging/guide-to-services-2026.pdf",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Jefferson County Office for the Aging — Guide to Services 2026",
-   "url": "https://www.jeffersoncountyny.gov/media/Office for Aging/guide-to-services-2026.pdf",
+   "t": "Jefferson County Office for the Aging",
+   "url": "https://www.jeffersoncountyny.gov/departments/OfficefortheAging",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "JE-2594",
+  "JE-4682",
+  "JE-4708",
+  "JE-4686",
+  "JE-4685",
+  "JE-9469",
+  "JE-4759",
+  "JE-4687",
+  "JE-4758",
+  "JE-4760",
+  "JE-4755",
+  "JE-4756",
+  "JE-8211",
+  "JE-4761",
+  "JE-4713",
+  "JE-4712",
+  "JE-4711",
+  "JE-9771",
+  "JE-8210"
+ ],
+ "partners_title": "Who else helps older adults",
+ "partners_intro": "**Meals, Medicare help and home care are state and federal programs. These places can help too.**",
+ "partners": [
+  {
+   "name": "Jefferson County DSS",
+   "text": "SNAP, Medicaid, HEAP and emergency help. 315-785-3000.",
+   "org": "jefferson-county-dss"
+  },
+  {
+   "name": "HIICAP",
+   "text": "free Medicare counselors. 315-785-3191.",
+   "org": "hiicap"
+  },
+  {
+   "name": "Volunteer Transportation Center",
+   "text": "rides to the doctor and more.",
+   "org": "volunteer-transportation-center"
+  },
+  {
+   "name": "Northern Regional Center for Independent Living",
+   "text": "help if you have a disability. 315-785-8703.",
+   "org": "northern-regional-center-for-independent-living"
+  },
+  {
+   "name": "Neighbors of Watertown",
+   "text": "senior apartments and home repair. 315-782-8497.",
+   "org": "neighbors-of-watertown"
+  },
+  {
+   "name": "Watertown Urban Mission",
+   "text": "food, and help with bills. 315-782-8440.",
+   "org": "watertown-urban-mission"
   }
  ]
 }

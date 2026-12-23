@@ -1,22 +1,13 @@
 {
  "name": "Broome County Courthouse — Supreme Court, Surrogate's Court and Court Help Center",
+ "aka": [
+  "Broome County Supreme Court",
+  "Broome County Surrogate's Court",
+  "Court Help Center"
+ ],
  "area": "Legal help, family court and rights",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-5057",
-  "P-1247",
-  "P-5236",
-  "P-24588",
-  "P-22681",
-  "P-9703",
-  "P-9702",
-  "P-20449"
- ],
- "related_ids": [
-  "P-22832",
-  "P-24583"
- ],
- "lead": "The Broome County Courthouse at 92 Court Street in Binghamton holds **State Supreme Court** (civil cases such as divorce and large lawsuits), **Surrogate's Court** (wills, estates and some guardianships), a public law library, and a **free Court Help Center for people without lawyers**.[s1][s2][s3]",
+ "checked": "Dec 22, 2026",
+ "lead": "**Going to court without a lawyer? Start with the free Court Help Center**, on the first floor. They'll help you find the right court and the right form. Call **607-240-5954** before you go.[s1]",
  "infobox": [
   [
    "Type",
@@ -27,132 +18,249 @@
    "92 Court St, Binghamton, NY 13901"
   ],
   [
+   "Court Help Center",
+   "607-240-5954. Mon to Fri, 9 AM to 4 PM"
+  ],
+  [
    "Supreme Court clerk",
    "607-240-5800"
   ],
   [
    "Surrogate's Court",
-   "(607) 240-5789 (our listing)"
-  ],
-  [
-   "Court Help Center",
-   "607-240-5954"
+   "607-240-5789"
   ],
   [
    "Law library",
    "607-240-5786"
   ],
   [
-   "Website",
-   "https://www.nycourts.gov/broome"
+   "Building hours",
+   "Mon to Fri, 8:30 AM to 4:30 PM"
   ]
  ],
- "programs_title": "Courts and services in the building",
- "programs": [
+ "sections": [
   {
-   "name": "Court Help Center",
-   "text": "Free help for people without lawyers, for example how to start or file a case. It is in the law library on the 1st floor.[s3][s4]",
-   "phone": "607-240-5954",
-   "ids": [
-    "P-9702",
-    "P-20449"
+   "id": "which",
+   "h": "Are you in the right place?",
+   "items": [
+    "**Divorce, or suing for a lot of money:** yes. Supreme Court is here.",
+    "**Someone died, and you need to settle their affairs:** yes. Surrogate's Court is here.",
+    "**Custody, child support or a family order of protection:** no. Go to Family Court, 607-240-5799.",
+    "**Eviction, small claims, traffic or an arrest in Binghamton:** no. Go to Binghamton City Court, 607-240-4272.",
+    "**You live outside Binghamton:** your town or village court may handle it. Call the Help Center and ask."
    ]
   },
   {
-   "name": "Supreme Court",
-   "text": "The clerk's office handles civil filings. Everyone entering the courthouse goes through a metal detector.[s1]",
-   "phone": "607-240-5800",
-   "ids": [
-    "P-5057"
+   "id": "help",
+   "h": "What the Help Center can do",
+   "items": [
+    "**Yes:** show you how to start a case, how to answer one, which court to use, and the basics of filling out forms.[s1]",
+    "**Yes:** help you find groups that give free legal help.[s1]",
+    "**No:** they can't give legal advice or tell you what to do.[s1]",
+    "**It's free.**[s1]"
    ]
   },
   {
-   "name": "Surrogate's Court",
-   "text": "Handles wills and estates. Staff give basic information on procedures, court rules and forms to people without lawyers, but cannot give legal advice or fill out forms for you.[s2]",
-   "ids": [
-    "P-1247"
+   "id": "papers",
+   "h": "You got court papers",
+   "items": [
+    "**Don't ignore them.** You could lose just by not answering.",
+    "**Find the deadline** on the papers. Some are only 20 days.",
+    "**Call a free lawyer today,** then the Help Center. The Central New York Legal HelpLine is 1-877-777-6152, Mon to Fri, 9 AM to 3 PM.[s2]"
    ]
   },
   {
-   "name": "Supreme Court Law Library",
-   "text": "A public law library in Room 107 on the 1st floor, open Monday to Friday 8:30 a.m. to 4:30 p.m. except state and federal holidays. Phone 607-240-5786. You can also ask a law librarian by chat, text or email.[s5][s6]",
-   "phone": "607-240-5786",
-   "ids": [
-    "P-5236",
-    "P-24588",
-    "P-9703"
+   "id": "estate",
+   "h": "After someone dies",
+   "items": [
+    "**Surrogate's Court** handles wills and estates. Call 607-240-5789.[s3]",
+    "**Ask for the forms and instructions.** Staff can explain the steps, but they can't fill out forms for you.[s2]",
+    "**There's not much money or property?** Ask if you can file a small estate. It's simpler and cheaper."
+   ]
+  },
+  {
+   "id": "library",
+   "h": "The law library",
+   "items": [
+    "**Anyone can use it.** It's on the first floor, with three public computers.[s4]",
+    "**Open** Mon to Fri, 8:30 AM to 4:30 PM, except holidays. 607-240-5786.[s4]",
+    "**At home?** Ask a law librarian by chat, text or email at askalawlibrarian.nycourts.gov.[s4]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Every court paper you've gotten, and the envelopes.",
+    "Photo ID.",
+    "For an estate: the death certificate and the will, if there is one.",
+    "Time. Everyone goes through a metal detector.[s5]",
+    "**If you need help because of a disability, or need an interpreter,** call first. It's free."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You have a court date](https://broome.resourcehubs.org/situations/guide/going-to-court.html): what to wear, bring and say.",
+    "[You need a lawyer](https://broome.resourcehubs.org/situations/guide/legal.html): free and low-cost help.",
+    "[You want a divorce](https://broome.resourcehubs.org/situations/guide/divorce.html): the steps and the cost.",
+    "[Someone died and left things behind](https://broome.resourcehubs.org/situations/guide/estate-after-death.html): settling an estate.",
+    "[You owe a debt and got sued](https://broome.resourcehubs.org/situations/guide/debt-collector.html): how to answer.",
+    "[You need to be someone's guardian](https://broome.resourcehubs.org/situations/guide/guardianship.html): which court and which forms."
    ]
   }
  ],
+ "programs_title": "What's in the building",
+ "programs": [
+  {
+   "name": "Court Help Center",
+   "text": "Free help for people without lawyers.[s1] Our listing shows walk-in hours on Thursdays, 8:30 AM to 4 PM. Call before any other day.",
+   "ids": [
+    "P-9702",
+    "P-20449",
+    "P-028"
+   ],
+   "phone": "607-240-5954"
+  },
+  {
+   "name": "Supreme Court clerk",
+   "text": "Divorce and larger civil cases.[s5]",
+   "ids": [
+    "P-5057",
+    "P-24590",
+    "P-22681"
+   ],
+   "phone": "607-240-5800"
+  },
+  {
+   "name": "Surrogate's Court",
+   "text": "Wills, estates, and some guardianships.[s3]",
+   "ids": [
+    "P-1247"
+   ],
+   "phone": "607-240-5789"
+  },
+  {
+   "name": "Law library",
+   "text": "Open to everyone.[s4]",
+   "ids": [
+    "P-5236",
+    "P-9703",
+    "P-24588",
+    "P-22832"
+   ],
+   "phone": "607-240-5786"
+  },
+  {
+   "name": "Jury duty",
+   "text": "Our listing shows the Commissioner of Jurors is here. Call the number on your letter first.",
+   "ids": [
+    "P-5235"
+   ],
+   "phone": "607-240-5800"
+  }
+ ],
+ "related_ids": [],
  "locations": [
   {
    "name": "Broome County Courthouse",
    "address": "92 Court St, Binghamton, NY 13901",
-   "phone": "Supreme Court clerk 607-240-5800; Help Center 607-240-5954; Law Library 607-240-5786"
+   "phone": "Help Center 607-240-5954. Clerk 607-240-5800",
+   "hours": "Mon to Fri, 8:30 AM to 4:30 PM. Closed on state and federal holidays"
   }
  ],
  "help": [
-  "Without a lawyer? Call the Court Help Center at 607-240-5954 before you go.[s3]",
-  "For free legal help, see Legal Aid Society of Mid-New York or Legal Services of Central New York."
+  "Call the Help Center, 607-240-5954.",
+  "Say \"I don't have a lawyer, and I need to [start a case / answer these papers].\"",
+  "If you need legal advice, call one of the free law offices below."
  ],
  "call_ahead": [
-  "The courts list Help Center hours two ways: Monday to Friday 9 AM to 4 PM, or phone help daily 8:30 AM to 4:30 PM with walk-in hours on Thursdays 8:30 AM to 4 PM. Hours depend on staff, so call first.[s3][s4]",
-  "The court website was not readable for Surrogate's Court hours; its phone comes from our listing."
+  "The Help Center's hours depend on who's working, so call first.[s1]"
  ],
- "partners": [
+ "sources": [
   {
-   "name": "Broome County Family Court",
-   "org": "broome-county-family-court",
-   "text": "Custody, support and family offense cases."
+   "t": "NY Courts: 6th Judicial District Help Center",
+   "url": "https://www.nycourts.gov/courts/6th-judicial-district/6th-judicial-district-help-center",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   },
   {
+   "t": "NY Courts: Broome Surrogate's Court, for people without lawyers",
+   "url": "https://ww2.nycourts.gov/courts/6jd/broome/Surrogate/SelfRep.shtml",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NY Courts: Broome County Surrogate's Court",
+   "url": "https://ww2.nycourts.gov/courts/6jd/broome/surrogate.shtml",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NY Courts: Broome County Law Library",
+   "url": "https://www.nycourts.gov/courts/6th-judicial-district/broome-county-law-library",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "NY Courts: Broome County Supreme Court",
+   "url": "https://nycourts.gov/courts/6jd/Broome/supreme.shtml",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "partners_title": "Who gives free legal help",
+ "partners_intro": "**The court can't give you advice. These offices can.** If one can't take your case, call the next.",
+ "partners": [
+  {
    "name": "Legal Aid Society of Mid-New York",
-   "org": "legal-aid-society-of-mid-new-york",
-   "text": "Free civil legal help."
+   "text": "607-231-5900, or 1-877-777-6152.",
+   "org": "legal-aid-society-of-mid-new-york"
   },
   {
    "name": "Legal Services of Central New York",
-   "org": "legal-services-of-central-new-york",
-   "text": "Free civil legal help."
+   "text": "607-231-5988. Closed Fridays.",
+   "org": "legal-services-of-central-new-york"
+  },
+  {
+   "name": "Center for Elder Law & Justice",
+   "text": "free advice if you're 55 or older. 1-844-481-0973, Mon to Fri, 9 to 11 AM.",
+   "org": "center-for-elder-law-and-justice"
+  },
+  {
+   "name": "Broome County Bar Association",
+   "text": "helps you find a lawyer to hire. 607-723-6331.",
+   "org": "broome-county-bar-association-lawyer-referral"
+  },
+  {
+   "name": "Broome County Family Court",
+   "text": "custody, support and family safety. 607-240-5799.",
+   "org": "broome-county-family-court"
+  },
+  {
+   "name": "Binghamton City Court",
+   "text": "small claims, eviction and city cases. 607-240-4272.",
+   "org": "binghamton-city-court"
+  },
+  {
+   "name": "ACCORD",
+   "text": "work it out without a judge. 607-724-5153.",
+   "org": "accord-dispute-resolution"
   }
  ],
- "partners_title": "Related legal help",
- "sources": [
-  {
-   "t": "NY Courts — Broome County Supreme Court, address and hours",
-   "url": "https://nycourts.gov/courts/6jd/Broome/supreme.shtml",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "NY Courts — Broome Surrogate's Court, self-represented litigants",
-   "url": "https://ww2.nycourts.gov/courts/6jd/broome/Surrogate/SelfRep.shtml",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "NY Courts — 6th Judicial District Help Center",
-   "url": "https://www.nycourts.gov/es/node/175966",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "NY CourtHelp — Help Centers by county",
-   "url": "https://nycourts.gov/Courthelp/GoingToCourt/helpCenters.shtml",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "NY Courts — Binghamton Supreme Court Law Library",
-   "url": "https://www.nycourts.gov/courts/6th-judicial-district/broome-county-law-library",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "NY Courts — Broome County Law Library (hours and phone)",
-   "url": "https://nycourts.gov/library/6jd/broome/index.shtml",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  }
+ "listing_ids": [
+  "P-9702",
+  "P-20449",
+  "P-028",
+  "P-5057",
+  "P-24590",
+  "P-22681",
+  "P-1247",
+  "P-5236",
+  "P-9703",
+  "P-24588",
+  "P-22832",
+  "P-5235"
  ]
 }

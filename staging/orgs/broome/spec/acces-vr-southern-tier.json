@@ -1,27 +1,19 @@
 {
  "name": "ACCES-VR — Southern Tier District Office",
- "aka": "NYS Adult Career and Continuing Education Services – Vocational Rehabilitation",
- "area": "Work, learning and training",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-006",
-  "P-20374",
-  "P-26890",
-  "P-15386",
-  "P-9439"
+ "aka": [
+  "Vocational Rehabilitation",
+  "VR"
  ],
- "lead": "ACCES-VR is New York's **vocational rehabilitation** agency. It helps **people with disabilities** get ready for, find and keep a job. The Southern Tier office in Binghamton serves Broome and eight nearby counties.[s1]",
+ "area": "Work, learning and training",
+ "checked": "Dec 23, 2026",
+ "lead": "**Have a disability and want to work? They help you get ready, find a job and keep it.** That includes mental health, addiction, bad backs and learning problems, not just wheelchairs. Call **607-721-8400**.[s1]",
  "infobox": [
   [
    "Type",
-   "New York State agency"
+   "State agency"
   ],
   [
-   "Address",
-   "44 Hawley St, Binghamton, NY 13901"
-  ],
-  [
-   "Phone",
+   "Binghamton",
    "607-721-8400"
   ],
   [
@@ -29,66 +21,158 @@
    "800-888-5010"
   ],
   [
-   "Hours",
-   "9 AM–5 PM"
+   "Address",
+   "44 Hawley St, Binghamton"
   ],
   [
-   "Website",
-   "https://www.acces.nysed.gov/vr/southern-tier-district-office"
+   "Hours",
+   "9 AM to 5 PM"
+  ],
+  [
+   "Info sessions",
+   "2nd and 4th Thursdays, 11 AM"
+  ],
+  [
+   "Counties",
+   "Broome, Tioga and 7 more"
   ]
- ],
- "programs": [
-  {
-   "name": "Vocational rehabilitation",
-   "text": "Services that help adults with disabilities work toward a job.[s1]",
-   "ids": [
-    "P-006",
-    "P-26890"
-   ]
-  },
-  {
-   "name": "Transition and youth services",
-   "text": "Help for students with disabilities moving from school to work or college.[s1]"
-  },
-  {
-   "name": "Business services",
-   "text": "Help for employers hiring people with disabilities.[s1]"
-  },
-  {
-   "name": "Interpreters",
-   "text": "Interpreter and ASL services are available.[s1]",
-   "ids": [
-    "P-20374"
-   ]
-  }
  ],
  "sections": [
   {
-   "id": "sessions",
-   "h": "Information sessions",
-   "paras": [
-    "Community information sessions are at 11 AM on the 2nd and 4th Thursdays of each month. Reserve a spot by calling 1-800-888-5010 or 607-721-8400. Bring a photo ID and check in at the 1st-floor security desk.[s1]"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 607-721-8400 and sign up for an info session. You just listen and ask questions.",
+    "**Hate groups or can't get there?** Say so. Ask how to apply by mail or email.[s2]",
+    "**Get SSI or SSDI?** Ask what happens to your check if you work, before you start. There's free help with that."
    ]
+  },
+  {
+   "id": "session",
+   "h": "The info session",
+   "items": [
+    "**2nd and 4th Thursday of the month, 11 AM.**[s1] You have to sign up first.",
+    "**Bring photo ID.** Check in at the security desk on the first floor, a little early.[s1]",
+    "**Need a sign language or other interpreter?** They have them.[s1]",
+    "**Parking:** the lot at Collier and Hawley, or the ramp at Washington and Hawley.[s1]"
+   ]
+  },
+  {
+   "id": "can",
+   "h": "What they may help with",
+   "items": [
+    "Figuring out what kind of work fits you.",
+    "Training or school for a job.",
+    "Finding a job, and a coach to help you learn it.",
+    "Hearing aids or tools you need for work. Our listing says some of this depends on income.",
+    "**Students with disabilities** can start in high school.[s2]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who can get it",
+   "items": [
+    "**They start by assuming you can work with the right help.**[s2] You don't have to prove you can.",
+    "You'll need something from a doctor, school or counselor about your disability. They can help you get it."
+   ]
+  },
+  {
+   "id": "no",
+   "h": "If they say no, or it's not going well",
+   "items": [
+    "**You can disagree.** Ask for their paper on what to do if you don't like a decision.[s2]",
+    "**Get someone on your side.** Disability Rights New York helps for free: 800-993-8982."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[A disability makes it hard to work](https://broome.resourcehubs.org/situations/guide/work-disability.html): what help there is.",
+    "[You're looking for work](https://broome.resourcehubs.org/situations/guide/work-search.html): where to start.",
+    "[Your boss won't make changes you need](https://broome.resourcehubs.org/situations/guide/accommodation.html): your rights.",
+    "[You're applying for SSI or SSDI](https://broome.resourcehubs.org/situations/guide/ssi-ssdi.html): how to apply.",
+    "[You want to go back to school](https://broome.resourcehubs.org/situations/guide/back-to-college.html): how to pay."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Binghamton office",
+   "text": "Job help for people with disabilities.[s1]",
+   "ids": [
+    "P-006",
+    "P-9439"
+   ],
+   "phone": "607-721-8400"
+  },
+  {
+   "name": "Hearing help for work",
+   "text": "From our listing.",
+   "ids": [
+    "P-20374"
+   ],
+   "phone": "607-721-8400"
   }
  ],
  "locations": [
   {
-   "name": "Southern Tier District Office",
+   "name": "Southern Tier office",
    "address": "44 Hawley St, Binghamton, NY 13901",
    "phone": "607-721-8400",
-   "hours": "9 AM–5 PM",
-   "id": "P-006"
+   "hours": "9 AM to 5 PM"
   }
  ],
  "help": [
-  "Call 607-721-8400 or 800-888-5010 to reserve an information session, the usual first step.[s1]"
+  "Call 607-721-8400 or 800-888-5010.",
+  "Say \"I want to sign up for an information session.\""
+ ],
+ "call_ahead": [
+  "State offices close on Christmas Day and New Year's Day."
  ],
  "sources": [
   {
-   "t": "ACCES-VR — Southern Tier District Office",
+   "t": "ACCES-VR: Southern Tier office",
    "url": "https://www.acces.nysed.gov/vr/southern-tier-district-office",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "ACCES-VR",
+   "url": "https://www.acces.nysed.gov/vr",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Who works with them in Broome",
+ "partners_intro": "**ACCES-VR is a state program. It often sends you to local places like these, and you can ask for one.**",
+ "partners": [
+  {
+   "name": "ACHIEVE",
+   "text": "job training and coaching.",
+   "org": "achieve"
+  },
+  {
+   "name": "Southern Tier Independence Center",
+   "text": "job help, benefits and your rights. 607-724-2111.",
+   "org": "southern-tier-independence-center"
+  },
+  {
+   "name": "Broome-Tioga Workforce",
+   "text": "the job center: classes and job leads. 607-778-2136.",
+   "org": "broome-tioga-workforce"
+  },
+  {
+   "name": "Mental Health Association",
+   "text": "peer support and job help.",
+   "org": "mental-health-association-of-the-southern-tier"
+  }
+ ],
+ "listing_ids": [
+  "P-006",
+  "P-9439",
+  "P-20374",
+  "P-15386"
  ]
 }
