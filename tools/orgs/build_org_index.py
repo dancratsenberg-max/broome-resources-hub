@@ -48,8 +48,8 @@ def build(c):
     page = (head + '</head><body>' + bar + '<p class="crumbline">Organizations</p><main class="org"><article>'
             '<h1>Organization pages</h1><p class="lead">Full pages for local organizations: what they do, every program, '
             f'locations, hours, how to get help, and where each fact came from. {len(rows)} organizations so far.</p>'
-            + toc + body + '<p class="checked">More organizations are being added. Something wrong? '
-            '<a href="/situations/tell-us.html">Tell us</a>.</p></article></main></body></html>')
+            + toc + body + '<p class="checked">More organizations are being added. We check this information, but places change and we make mistakes. <strong>Call ahead before you go.</strong> See something wrong? '
+            f'<a href="mailto:{c}@resourcehubs.org">Tell us</a>.</p></article></main></body></html>')
     open(f'{org}/index.html', 'w', encoding='utf-8').write(page)
     n_search = connect_search(c, rows, specs)
     n_map = connect_sitemap(c, [s for _, _, s, _ in rows])

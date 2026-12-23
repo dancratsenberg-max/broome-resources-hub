@@ -51,6 +51,11 @@ def tidy_src(t):
     return re.sub(r'<p class="src">([^<]*)</p>',f,t)
 
 
+def note():  # the line at the bottom of every wiki page (Dan, Dec 23)
+    return ('<p class="hubnote" style="margin-top:2em;font-size:.95rem">We check this information, but places change and we make mistakes. <strong>Call ahead before you go.</strong> See something wrong? '
+            f'<a href="mailto:{COUNTY}@resourcehubs.org">Tell us</a>.</p>')
+
+
 def convert(t, slug, held):
     t = re.sub(r'<div class="draft">.*?</div></div>', '', t, count=1, flags=re.S)
     t = t.replace(' · <a href="index.html">All draft pages</a>', '').replace(' (see the STIC organization page draft)', '')
@@ -70,6 +75,8 @@ def convert(t, slug, held):
         t = re.sub(rf'<li><a href="{h}\.html">.*?</a></li>', '', t)
         t = re.sub(rf'<a href="{h}\.html(#[^"]*)?">(.*?)</a>', r'\2', t)
     t = tidy_src(t)  # public cards: no internal ids, plain dates (main-thread Sarge, Dec 17)
+    if 'class="hubnote"' not in t and '</main>' in t:
+        t = (note() + '</main>').join(t.rsplit('</main>', 1))
     if 'guide-hub.css' not in t:
         t = t.replace('</body>', HUBLOOK + '\n</body>', 1)
     if 'guide-fallbacks.js' not in t:  # If it doesn't work out + Don't forget (main-thread Sarge, Dec 17)
@@ -138,7 +145,7 @@ def main(county):
             '</head><body>' + bar('Situations › All guides') +
             f'<main><h1>Situation guides</h1><p>Plain-language guides for real-life situations in {NAME[COUNTY]} County: '
             'what to do first, step by step, who may qualify, what to bring, and where to go. '
-            'Every guide lists its sources at the bottom.</p><div class="cols">' + ''.join(body) + '</div></main>' + HUBLOOK + '</body></html>')
+            'Every guide lists its sources at the bottom.</p><div class="cols">' + ''.join(body) + '</div>' + note() + '</main>' + HUBLOOK + '</body></html>')
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
     json.dump(ids, open(f'sites/{county}/data/situation-guides-{county}.json', 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
