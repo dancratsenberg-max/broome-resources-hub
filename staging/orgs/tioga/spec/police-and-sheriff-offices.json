@@ -27,7 +27,10 @@
   "JE-2250",
   "JE-2283",
   "JE-4680",
-  "JE-2251"
+  "JE-2251",
+  "TI-3006",
+  "TI-1829",
+  "TI-4461"
  ],
  "lead": "Cities, some villages and the Town of Vestal have their own police departments. Each county also has a sheriff's office, and the New York State Police has stations in all three counties. This page lists their business and non-emergency lines, and where to get a police report or records.[s1][s10][s11][s19]",
  "infobox": [
@@ -145,6 +148,20 @@
    "name": "New York State Police (Jefferson)",
    "text": "Troop D covers Jefferson County. Its Watertown station is at 25873 State Route 37, and its Adams station is at 2 North Main Street. Both are listed at 315-366-6000.[s19]",
    "ids": []
+  },
+  {
+   "name": "Tioga County Sheriff — Operation Safe Child ID cards",
+   "text": "Sheriff's staff make free child ID cards, with digital fingerprints and a photo, at events around Tioga County. To ask about an upcoming event or to have it at yours, call (607) 687-8463.[s20]",
+   "ids": [
+    "TI-1829"
+   ]
+  },
+  {
+   "name": "Tioga County Jail — reentry help",
+   "text": "The jail's mental health department coordinates discharge planning so people leaving the jail have a plan for reentry; the jail also offers education for inmates 16–21 without a high school diploma.[s21] The Sheriff's Office and jail are at 103 Corporate Drive, Owego.[s20]",
+   "ids": [
+    "TI-4461"
+   ]
   }
  ],
  "locations": [],
@@ -280,6 +297,18 @@
    "t": "New York State Police — Troop D stations",
    "url": "https://troopers.ny.gov/location/troop-d",
    "kind": "program",
+   "checked": "2026-12-23"
+  },
+  {
+   "t": "Tioga County Sheriff — Operation Safe Child",
+   "url": "https://tiogacountysheriff.com/programssafechild",
+   "kind": "own",
+   "checked": "2026-12-23"
+  },
+  {
+   "t": "Tioga County Sheriff — Corrections inmate services",
+   "url": "https://tiogacountysheriff.com/correctionsinmateservices",
+   "kind": "own",
    "checked": "2026-12-23"
   }
  ]
