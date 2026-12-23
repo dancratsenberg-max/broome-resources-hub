@@ -1,118 +1,257 @@
 {
  "name": "Volunteers of America Upstate New York",
- "aka": "VOA",
- "area": "Housing and shelter",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-15249",
-  "P-275",
-  "P-276",
-  "P-473",
-  "P-502",
-  "P-18491",
-  "P-1446",
-  "P-14411"
+ "aka": [
+  "VOA",
+  "VOA Binghamton"
  ],
- "lead": "Volunteers of America Upstate New York runs **housing and reentry programs** in Binghamton from its office at 320 Chenango Street: shelter, housing for veterans, permanent supportive housing, and programs for people coming home from incarceration.[s1][s2]",
+ "area": "Housing and shelter",
+ "checked": "Dec 22, 2026",
+ "lead": "A **shelter for men** in Binghamton, and housing help for **veterans** and **people coming home from prison**. **Most nights you can't just walk in. DSS has to send you:** **607-778-1100**, or **607-778-3885** after hours.[s1]",
  "infobox": [
   [
    "Type",
    "Nonprofit"
   ],
   [
-   "Binghamton office",
+   "Address",
    "320 Chenango St, Binghamton, NY 13901"
   ],
   [
    "Phone",
-   "(607) 772-1156"
+   "607-772-1156"
   ],
   [
-   "Website",
-   "https://www.voaupny.org"
+   "Shelter tonight",
+   "DSS, 607-778-1100"
+  ],
+  [
+   "After hours",
+   "607-778-3885"
+  ],
+  [
+   "Walk-ins",
+   "Men only, on Code Blue nights"
   ]
  ],
  "sections": [
   {
-   "id": "first",
-   "h": "Need housing tonight?",
-   "paras": [
-    "VOA can't take walk-ins or open intake for housing. For housing right away in Broome County, VOA sends people to **Broome County DSS at 607-778-1100**, or **607-778-3885 after hours**.[s2]"
-   ]
-  }
- ],
- "programs": [
-  {
-   "name": "Shelter",
-   "text": "Emergency shelter in Binghamton, by referral.[s1]",
-   "ids": [
-    "P-275",
-    "P-9370"
+   "id": "tonight",
+   "h": "You need a bed tonight",
+   "items": [
+    "**Call DSS: 607-778-1100.** Nights and weekends, 607-778-3885. They decide which shelter you go to.[s1]",
+    "**This shelter is for men 18 and older.**[s2]",
+    "**Women and families:** call the same DSS numbers. They'll send you somewhere else."
    ]
   },
   {
-   "name": "Housing for veterans",
-   "text": "Transitional and supportive housing for veterans.[s1]",
+   "id": "blue",
+   "h": "Very cold nights (Code Blue)",
+   "items": [
+    "**When it feels like 32 degrees or colder,** men can walk in without DSS. 4 PM to 8 AM, 320 Chenango St.[s2]",
+    "**Our listing shows it runs through April 15, 2027,** but only on nights when Code Blue is called. Call 607-772-1156 to check.",
+    "**Go to the Binghamton Police first,** on Hawley Street, for a clearance.[s2]",
+    "**You can't stay** if you have a sex offense or arson on your record, or if you're on their restricted list. Call ahead to ask.[s2] If you're turned away, call DSS.",
+    "**During the day,** 8 AM to 4 PM, DSS can place you.[s2]"
+   ]
+  },
+  {
+   "id": "vet",
+   "h": "Veterans",
+   "items": [
+    "**Call 607-772-1156** and say you're a veteran. They have housing and help finding work and health care.[s3]",
+    "**Operation Home** can help with a deposit, utilities or short-term rent. It started in 2026, so ask if money is left.[s4]"
+   ]
+  },
+  {
+   "id": "prison",
+   "h": "Coming home from prison",
+   "items": [
+    "**In Binghamton:** a place to live for a while, a worker, job help and life skills.[s5]",
+    "**Ask your parole officer or prison counselor** about it before you get out, or call 607-772-1156.",
+    "**Federal prison:** the Bureau of Prisons sends people to VOA's center in Rochester. Ask your unit team.[s1]"
+   ]
+  },
+  {
+   "id": "long",
+   "h": "A place of your own",
+   "items": [
+    "**Permanent supportive housing** is for people who've been homeless a long time or are about to lose their housing.[s6]",
+    "**To get on the list,** ask DSS or Greater Opportunities, 607-723-6493, for a Coordinated Entry assessment."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "ID, if you have it. Go even if you don't.",
+    "Your medicines.",
+    "Release papers, or your DD-214 if you served.",
+    "One or two bags. Ask how much you can bring."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a place to stay](https://broome.resourcehubs.org/situations/guide/shelter.html): call DSS first.",
+    "[The shelter said no](https://broome.resourcehubs.org/situations/guide/shelter-denied.html): what to do next.",
+    "[You're sleeping outside](https://broome.resourcehubs.org/situations/guide/sleeping-outside.html): cold nights.",
+    "[You're getting out with nowhere to go](https://broome.resourcehubs.org/situations/guide/release-nowhere.html): plan early.",
+    "[You're a veteran who needs housing](https://broome.resourcehubs.org/situations/guide/veteran-housing.html): who to call.",
+    "[You need long-term housing with help](https://broome.resourcehubs.org/situations/guide/supportive-housing.html): how to get on the list."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
+ "programs": [
+  {
+   "name": "Men's shelter",
+   "text": "Through DSS, or walk in on Code Blue nights.[s1] [s2]",
+   "ids": [
+    "P-275",
+    "P-9370"
+   ],
+   "phone": "607-772-1156"
+  },
+  {
+   "name": "Veterans",
+   "text": "Housing and support.[s3] [s4]",
    "ids": [
     "P-276",
     "P-1446",
     "P-1448"
-   ]
+   ],
+   "phone": "607-772-1156"
   },
   {
-   "name": "Permanent supportive housing",
-   "text": "Long-term housing with support services for individuals and families.[s1]",
-   "ids": [
-    "P-502"
-   ]
-  },
-  {
-   "name": "Reentry programs",
-   "text": "A residential reentry center and community-based programs for people leaving incarceration.[s1]",
+   "name": "Coming home from prison",
+   "text": "Housing and job help.[s5]",
    "ids": [
     "P-473"
-   ]
+   ],
+   "phone": "607-772-1156"
   },
   {
-   "name": "Other programs",
-   "text": "Our listings also show Working Wardrobe, Step-by-Step and a ministry program at the Chenango Street site. Call 607-772-1156 to ask about them.",
+   "name": "Permanent housing",
+   "text": "With a worker.[s6]",
    "ids": [
+    "P-502"
+   ],
+   "phone": "607-772-1156"
+  },
+  {
+   "name": "Main office",
+   "text": "General questions.",
+   "ids": [
+    "P-15249",
     "P-25864",
-    "P-25889",
     "P-25983"
-   ]
+   ],
+   "phone": "607-772-1156"
   }
  ],
  "locations": [
   {
-   "name": "Binghamton office",
+   "name": "Binghamton office and shelter",
    "address": "320 Chenango St, Binghamton, NY 13901",
-   "phone": "(607) 772-1156; Fax (607) 772-1185[s2]",
-   "id": "P-15249"
-  },
-  {
-   "name": "Glenwood Road site",
-   "address": "316 Glenwood Rd, Dickinson, NY",
-   "phone": "607-798-8156",
-   "id": "P-14411"
+   "phone": "607-772-1156",
+   "hours": "Call first"
   }
  ],
  "help": [
-  "For general questions, call (607) 772-1156.[s2]",
-  "VOA shelter and housing take referrals through DSS, not walk-ins. For shelter or housing tonight, call Broome County DSS at 607-778-1100, or 607-778-3885 after hours.[s2]"
+  "For shelter, call DSS at 607-778-1100, or 607-778-3885 after hours.",
+  "For anything else, call 607-772-1156."
+ ],
+ "call_ahead": [
+  "Always call before you walk to the shelter at night."
  ],
  "sources": [
   {
-   "t": "VOA Upstate New York — home page",
-   "url": "https://www.voaupny.org/",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Contact",
+   "t": "Volunteers of America Upstate New York: Contact",
    "url": "https://www.voaupny.org/contact/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Volunteers of America Upstate New York: Code Blue",
+   "url": "https://www.voaupny.org/services/code-blue/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Volunteers of America Upstate New York: Veterans",
+   "url": "https://www.voaupny.org/services/veteran/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Volunteers of America Upstate New York: Broome County grants",
+   "url": "https://www.voaupny.org/broome-county-grants/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Volunteers of America Upstate New York: Coming home",
+   "url": "https://www.voaupny.org/services/reentry/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Volunteers of America Upstate New York: Housing",
+   "url": "https://www.voaupny.org/services/housing/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "P-275",
+  "P-9370",
+  "P-276",
+  "P-1446",
+  "P-1448",
+  "P-473",
+  "P-502",
+  "P-15249",
+  "P-25864",
+  "P-25983"
+ ],
+ "partners_title": "Other places to sleep or get help",
+ "partners_intro": "**DSS sends people to this shelter. If you can't get in, try these.**",
+ "partners": [
+  {
+   "name": "Broome County DSS",
+   "text": "emergency housing, SNAP and heat. After hours, 607-778-3885.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Overnight Center, United Presbyterian Church",
+   "text": "open every night, 5 PM to 9 AM. 607-722-4219.",
+   "org": "united-presbyterian-church-overnight-center"
+  },
+  {
+   "name": "YWCA Binghamton",
+   "text": "shelter for women, and apartments. 607-772-0340.",
+   "org": "ywca-binghamton"
+  },
+  {
+   "name": "Greater Opportunities",
+   "text": "help if you're homeless or behind on rent. 607-723-6493.",
+   "org": "greater-opportunities-for-broome-and-chenango"
+  },
+  {
+   "name": "Fairview Recovery Services",
+   "text": "a place to stay while you recover. 607-722-8987.",
+   "org": "fairview-recovery-services"
+  },
+  {
+   "name": "Tiny Homes for Veterans",
+   "text": "housing for veterans who are homeless.",
+   "org": "tiny-homes-for-veterans"
+  },
+  {
+   "name": "Broome County Veterans Service Agency",
+   "text": "help with VA benefits. 607-778-2147.",
+   "org": "broome-county-veterans-service-agency"
   }
  ]
 }

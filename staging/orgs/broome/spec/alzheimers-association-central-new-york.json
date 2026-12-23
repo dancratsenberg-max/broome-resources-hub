@@ -1,85 +1,167 @@
 {
  "name": "Alzheimer's Association — Central New York Chapter",
+ "aka": [
+  "Alzheimer's Association"
+ ],
  "area": "Disability, equipment and caregiving",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-013",
-  "P-20503",
-  "P-747"
- ],
- "related_ids": [
-  "P-27096",
-  "P-1263"
- ],
- "lead": "The Alzheimer's Association Central New York Chapter serves 14 counties, including Broome, Tioga and Jefferson. It offers a **24/7 Helpline**, support groups, care consultations and education for people living with dementia and their caregivers. Education, guidance and many resources are free.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Someone you love is losing their memory, and you need to talk to somebody? Call 800-272-3900, any time, day or night.** It's free.[s1] You don't need a diagnosis to call.",
  "infobox": [
   [
    "Type",
    "Nonprofit"
   ],
   [
-   "24/7 Helpline",
-   "800.272.3900"
+   "Any time",
+   "800-272-3900"
   ],
   [
-   "Chapter office",
-   "315.472.4201"
+   "Local office",
+   "315-472-4201"
   ],
   [
    "Cost",
-   "Many services free"
+   "Free for most help"
   ],
   [
-   "Website",
-   "https://www.alz.org/centralnewyork"
+   "Counties",
+   "14, with Broome, Tioga and Jefferson"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "24/7 Helpline",
-   "text": "Help any time of day for people with dementia, families and caregivers.[s1]",
-   "phone": "800.272.3900"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 800-272-3900. Say what's hardest today. They've heard it before.",
+    "**It's 3 AM and they won't sleep, or they're scared or angry?** Call. That's what the line is for.",
+    "**They've wandered off?** Call the police right away. Don't wait. Then call the line."
+   ]
   },
   {
-   "name": "Support groups",
-   "text": "Groups for caregivers, including one in Johnson City.[s1]",
+   "id": "what",
+   "h": "How they help",
+   "items": [
+    "**Someone to talk to,** any hour.[s1]",
+    "**Help making a plan** for your family, one on one.[s1]",
+    "**Classes** on what to expect and how to handle it, many online.[s1]",
+    "**Things to do together** for people with memory loss and the person who cares for them. It's called ALZTOGETHER.[s1]"
+   ]
+  },
+  {
+   "id": "group",
+   "h": "A group near you",
+   "items": [
+    "**Johnson City:** third Wednesday of the month at 4 PM, our listing says. You have to sign up first: 315-472-4201.",
+    "**Can't leave the house?** Ask about groups by phone or video.[s2]"
+   ]
+  },
+  {
+   "id": "you",
+   "h": "If you're the caregiver",
+   "items": [
+    "**You need rest too.** Broome County can send someone so you can take a break. Call the Office for Aging, 607-778-2411.",
+    "**Ask about a will and a power of attorney early,** while they can still sign."
+   ]
+  },
+  {
+   "id": "me",
+   "h": "If it's you",
+   "items": [
+    "**You can call for yourself.** There are groups for people in the early stage.[s2]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Someone has memory loss](https://broome.resourcehubs.org/situations/guide/memory-dementia.html): what to do, step by step.",
+    "[You care for someone and need a break](https://broome.resourcehubs.org/situations/guide/caregiver.html): where to get one.",
+    "[You want help at home](https://broome.resourcehubs.org/situations/guide/home-care.html): how to get it.",
+    "[You need to plan ahead](https://broome.resourcehubs.org/situations/guide/planning-documents.html): wills and more.",
+    "[Someone is missing](https://broome.resourcehubs.org/situations/guide/someone-missing.html): what to do now."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Help line",
+   "text": "Day or night.[s1]",
+   "ids": [
+    "P-013"
+   ],
+   "phone": "800-272-3900"
+  },
+  {
+   "name": "Johnson City group",
+   "text": "Call to sign up.",
    "ids": [
     "P-20503"
-   ]
+   ],
+   "phone": "315-472-4201"
   },
   {
    "name": "ALZTOGETHER",
-   "text": "A social program for people living with dementia and their caregivers.[s1]",
+   "text": "Things to do together.[s1]",
    "ids": [
     "P-747"
-   ]
-  },
-  {
-   "name": "Care consultations and education",
-   "text": "One-on-one guidance and education programs. A program catalog comes out three times a year.[s1]"
+   ],
+   "phone": "315-472-4201"
   }
  ],
- "help": [
-  "Call the 24/7 Helpline at 800.272.3900.[s1]",
-  "For local respite help for caregivers, see the Broome County Office for Aging."
+ "related_ids": [
+  "P-27096",
+  "P-1263"
  ],
+ "locations": [],
+ "help": [
+  "Call 800-272-3900, any time."
+ ],
+ "call_ahead": [
+  "Call before you go to any group."
+ ],
+ "sources": [
+  {
+   "t": "Alzheimer's Association, Central New York",
+   "url": "https://www.alz.org/centralnewyork",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Alzheimer's Association: Support groups",
+   "url": "https://alz.org/centralnewyork/support",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  }
+ ],
+ "partners_title": "Help close to home",
+ "partners_intro": "**These are in Broome County.**",
  "partners": [
   {
    "name": "Broome County Office for Aging",
-   "org": "broome-county-office-for-aging",
-   "text": "Runs an Alzheimer's Caregiver Respite Program.",
-   "ids": [
-    "P-1263"
-   ]
+   "text": "breaks for caregivers, meals and more. 607-778-2411.",
+   "org": "broome-county-office-for-aging"
+  },
+  {
+   "name": "Action for Older Persons",
+   "text": "help with Medicare and planning papers.",
+   "org": "action-for-older-persons"
+  },
+  {
+   "name": "Center for Elder Law and Justice",
+   "text": "free legal help for older adults.",
+   "org": "center-for-elder-law-and-justice"
+  },
+  {
+   "name": "Nursing homes in Broome",
+   "text": "if home isn't safe anymore.",
+   "org": "broome-nursing-homes-and-long-term-care"
   }
  ],
- "partners_title": "Local caregiver help",
- "sources": [
-  {
-   "t": "Alzheimer's Association — Central New York Chapter",
-   "url": "https://www.alz.org/centralnewyork",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  }
+ "listing_ids": [
+  "P-013",
+  "P-20503",
+  "P-747"
  ]
 }

@@ -1,22 +1,16 @@
 {
  "name": "Binghamton Rescue Mission",
- "aka": "Rescue Mission Alliance",
- "area": "Housing and shelter",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-378",
-  "P-23520",
-  "P-18480",
-  "P-936",
-  "P-6547",
-  "P-1316",
-  "P-23531"
+ "aka": [
+  "Rescue Mission",
+  "Whitney Place"
  ],
- "lead": "The Binghamton Rescue Mission gives **housing and support to men and women who have experienced homelessness**: a men's residence on Whitney Avenue and a women's home, with case management, job help and rides to appointments.[s1]",
+ "area": "Housing and shelter",
+ "checked": "Dec 22, 2026",
+ "lead": "**A place to live for people who've been homeless,** mostly men. **It isn't a shelter you can walk into tonight.** Call **607-201-1030** to ask about a room.[s1]",
  "infobox": [
   [
    "Type",
-   "Nonprofit (Rescue Mission Alliance)"
+   "Nonprofit housing"
   ],
   [
    "Address",
@@ -24,64 +18,181 @@
   ],
   [
    "Phone",
-   "(607) 201-1030"
+   "607-201-1030"
   ],
   [
-   "Website",
-   "https://rescuemissionalliance.org/binghamton/"
+   "Men",
+   "21 dorm beds and 11 single rooms"
+  ],
+  [
+   "Women",
+   "A 3-bedroom house"
+  ],
+  [
+   "Need a bed tonight?",
+   "DSS, 607-778-1100. After hours, 607-778-3885"
   ]
  ],
+ "sections": [
+  {
+   "id": "tonight",
+   "h": "You need a bed tonight",
+   "items": [
+    "**Call DSS:** 607-778-1100, or 607-778-3885 after hours.",
+    "**Go to the Overnight Center:** 42 Chenango St, open every night, 5 PM to 9 AM. 607-722-4219.",
+    "**Women:** the YWCA has a shelter. 607-772-0340."
+   ]
+  },
+  {
+   "id": "live",
+   "h": "Living here",
+   "items": [
+    "**Whitney Place, for men:** a dorm with 21 beds, and 11 single rooms with a shared kitchen.[s1]",
+    "**Whitney House, for women:** a 3-bedroom house for women who are homeless or might be soon.[s2]",
+    "**A house nearby** with affordable permanent rooms.[s1]",
+    "**Our listing calls it sober housing.** Ask about the rules."
+   ]
+  },
+  {
+   "id": "get",
+   "h": "What you get",
+   "items": [
+    "**A case manager** who makes a plan with you.[s1]",
+    "**Help finding work,** and rides to your job and important appointments.[s1]",
+    "**A kitchen** to make your own meals.[s1]",
+    "**Spiritual care,** if you want it.[s1]"
+   ]
+  },
+  {
+   "id": "in",
+   "h": "How to get in",
+   "items": [
+    "**Call 607-201-1030** and ask if there's room, what it costs and what you need.",
+    "**Or ask someone to refer you:** DSS, a caseworker, a counselor or a hospital. Many people come that way.[s1]",
+    "**Full?** Ask to go on the list, and call the places below."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "ID, if you have it.",
+    "Proof of income or benefits, if you have any.",
+    "Your medicines.",
+    "The name of your caseworker, if you have one."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You have nowhere to sleep tonight](https://broome.resourcehubs.org/situations/guide/shelter.html): who to call right now.",
+    "[You're homeless and want a home](https://broome.resourcehubs.org/situations/guide/help-homeless.html): first steps.",
+    "[You need housing with support](https://broome.resourcehubs.org/situations/guide/supportive-housing.html): how to get it.",
+    "[You want sober housing](https://broome.resourcehubs.org/situations/guide/sober-living.html): places and rules.",
+    "[You're getting out of jail with nowhere to go](https://broome.resourcehubs.org/situations/guide/release-nowhere.html): who can help.",
+    "[You need clothes](https://broome.resourcehubs.org/situations/guide/clothing.html): free and cheap places."
+   ]
+  }
+ ],
+ "programs_title": "Housing and stores",
  "programs": [
   {
-   "name": "Whitney Place (men)",
-   "text": "A 21-bed dormitory plus 11 single rooms with a shared kitchen, and supportive permanent housing in a nearby house.[s1]",
+   "name": "Whitney Place",
+   "text": "For men.[s1]",
    "ids": [
     "P-18480",
     "P-23520",
     "P-6547"
-   ]
+   ],
+   "phone": "607-201-1030"
   },
   {
-   "name": "Whitney House (women)",
-   "text": "A three-bedroom home, opened in 2021, for women who have experienced or are at risk of homelessness, with case management and referrals.[s1]",
+   "name": "Whitney House",
+   "text": "For women.[s2]",
    "ids": [
     "P-936"
-   ]
+   ],
+   "phone": "607-201-1030"
   },
   {
-   "name": "Support for residents",
-   "text": "Case management, employment resources, spiritual care, and rides to work and appointments.[s1]"
-  },
-  {
-   "name": "Thrifty Shopper",
-   "text": "Rescue Mission thrift stores, including 1139 Upper Front St.",
+   "name": "Thrifty Shopper stores",
+   "text": "Low-cost clothes and household things. Our listing shows 1139 Upper Front St.",
    "ids": [
     "P-1316",
     "P-23531"
-   ]
+   ],
+   "phone": "607-348-0092"
   }
  ],
  "locations": [
   {
    "name": "Binghamton Rescue Mission",
    "address": "56 Whitney Ave, Binghamton, NY 13901",
-   "phone": "(607) 201-1030",
+   "phone": "607-201-1030",
+   "hours": "Call first",
    "id": "P-378"
   }
  ],
  "help": [
-  "Call (607) 201-1030 to ask about a bed. Some men are referred by local agencies.[s1]",
-  "For shelter tonight after hours, call DSS emergency housing at 607-778-3885."
- ],
- "call_ahead": [
-  "The Mission's page doesn't list intake hours or steps. Call first."
+  "Need a bed tonight? Call DSS, 607-778-1100, or 607-778-3885 after hours.",
+  "Want to live here? Call 607-201-1030."
  ],
  "sources": [
   {
-   "t": "Rescue Mission Alliance — Binghamton",
+   "t": "Rescue Mission: Binghamton",
    "url": "https://rescuemissionalliance.org/binghamton/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Rescue Mission: Whitney House",
+   "url": "https://rescuemissionalliance.org/locations/binghamton/whitney-house/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Other places to stay",
+ "partners_intro": "**Call more than one.**",
+ "partners": [
+  {
+   "name": "Volunteers of America",
+   "text": "men's shelter. DSS has to send you. 607-772-1156.",
+   "org": "volunteers-of-america-upstate-new-york"
+  },
+  {
+   "name": "YWCA Binghamton",
+   "text": "shelter for women. 607-772-0340.",
+   "org": "ywca-binghamton"
+  },
+  {
+   "name": "Overnight Center",
+   "text": "open every night. 607-722-4219.",
+   "org": "united-presbyterian-church-overnight-center"
+  },
+  {
+   "name": "Fairview Recovery Services",
+   "text": "a place to stay while you recover. 607-722-8987.",
+   "org": "fairview-recovery-services"
+  },
+  {
+   "name": "Greater Opportunities",
+   "text": "help finding a home. 607-723-6493.",
+   "org": "greater-opportunities-for-broome-and-chenango"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "emergency housing. 607-778-1100.",
+   "org": "broome-county-dss"
+  }
+ ],
+ "listing_ids": [
+  "P-18480",
+  "P-23520",
+  "P-6547",
+  "P-936",
+  "P-1316",
+  "P-23531",
+  "P-378"
  ]
 }

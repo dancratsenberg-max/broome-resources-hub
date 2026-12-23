@@ -1,38 +1,11 @@
 {
  "name": "Family Enrichment Network",
- "aka": "FEN",
- "area": "Kids, teens and parenting",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-090",
-  "P-10194",
-  "P-10156",
-  "P-10185",
-  "P-140",
-  "P-049",
-  "P-102",
-  "P-28762",
-  "P-553",
-  "P-551",
-  "P-25422",
-  "P-552",
-  "P-5649",
-  "P-5650",
-  "P-554",
-  "P-555",
-  "P-472",
-  "P-556",
-  "P-8405",
-  "P-27556",
-  "P-25642",
-  "P-25657",
-  "P-25658",
-  "P-26571",
-  "P-26572",
-  "P-20049",
-  "P-20275"
+ "aka": [
+  "FEN"
  ],
- "lead": "Family Enrichment Network (FEN) runs **Head Start and Early Head Start**, special education, the Child Care Resource Center for Broome and Tioga, kinship care support, and programs that help prevent homelessness.[s1]",
+ "area": "Kids, teens and parenting",
+ "checked": "Dec 22, 2026",
+ "lead": "A Johnson City nonprofit with **free preschool, child care help, support for relatives raising children, food stamp help and housing programs** for families in Broome and Tioga. Call **607-723-8313**.[s1]",
  "infobox": [
   [
    "Type",
@@ -43,139 +16,348 @@
    "24 Cherry St, Johnson City, NY 13790"
   ],
   [
-   "Phone",
-   "(607) 723-8313"
+   "Main phone",
+   "607-723-8313"
   ],
   [
-   "Toll-free",
-   "(800) 281-8741"
+   "Tioga office",
+   "607-687-6721"
   ],
   [
-   "Website",
-   "https://www.familyenrichment.org"
+   "Tioga address",
+   "1277 Taylor Rd, Suite 9A, Owego, NY 13827"
+  ],
+  [
+   "Rent or shut-off help",
+   "Call 2-1-1"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Head Start and Early Head Start",
-   "text": "Half-day and full-day early education with health, nutrition and family support. Also a prenatal program, UPK and family literacy.[s1]"
+   "id": "start",
+   "h": "What do you need?",
+   "items": [
+    "**Free preschool or infant care:** Head Start, 607-723-8313. In Tioga, 607-687-6721.[s2]",
+    "**You're pregnant and want support:** the Early Head Start prenatal program, 607-723-8313.[s3]",
+    "**Help finding child care:** 607-723-8313. It's free.[s4]",
+    "**You're raising a grandchild, or any child who isn't yours:** Kinship Care, 607-723-8313.[s5]",
+    "**Help applying for food stamps (SNAP):** 607-723-8313.[s6]",
+    "**You're behind on rent or utilities, or homeless with children:** call **2-1-1** and ask to be screened for Caring Homes.[s7]",
+    "**You just got out of the Broome County Jail:** Walk With Me, 607-723-8313.[s8]",
+    "**You're a dad who wants support:** Guided By Dad, 607-723-8313.[s9]"
+   ]
   },
   {
-   "name": "Special education",
-   "text": "Integrated classrooms, itinerant teachers, evaluations, and speech, occupational and physical therapy.[s1]",
+   "id": "kids",
+   "h": "Head Start, Early Head Start and Pre-K",
+   "items": [
+    "**Early Head Start:** full-day care, 6 weeks to 3 years. Meals are included, and rides are available.[s10]",
+    "**Head Start:** ages 3 to 5. Both programs have income rules.[s2]",
+    "**Broome:** for families in the Binghamton, Johnson City and Susquehanna Valley area schools. **Tioga:** Owego, Newark Valley and Waverly.[s2]",
+    "**Free full-day Pre-K** with the Binghamton City School District. Children can start at 3. Breakfast and lunch are free.[s11]",
+    "**Worried about your child's development?** Ask your school district for a free evaluation, and choose this agency to do it. Under age 3, call the county, 607-778-2823.[s12]"
+   ]
+  },
+  {
+   "id": "kin",
+   "h": "Kinship Care: raising someone else's child",
+   "items": [
+    "**It's free at any income.** You don't have to be related. A family friend or neighbor counts.[s5]",
+    "**Money for the child:** they help you apply for a DSS grant that goes by the child's income, not yours. You can't get it if the child's parent lives with you.[s5]",
+    "**Also:** help in family court, custody questions, counseling and support groups. Tioga has fewer services.[s5]"
+   ]
+  },
+  {
+   "id": "home",
+   "h": "Housing help",
+   "items": [
+    "**Caring Homes:** up to $400 per family for a security deposit, back rent or back utilities. You agree to three months of follow-up.[s7]",
+    "**How to ask:** call 2-1-1. They screen you and send you on. If you fit, this agency calls you.[s7]",
+    "**Housing Connections:** 19 apartments with support. People who are homeless and age 18 to 25, veterans with disabilities, and people leaving abuse are among those who get priority.[s13]",
+    "**Affordable homes:** a few in Johnson City. Two take Section 8.[s14]"
+   ]
+  },
+  {
+   "id": "more",
+   "h": "More help",
+   "items": [
+    "**Walk With Me:** housing, ID, rides, job help and mentors, only for people recently released from the Broome County Jail.[s8]",
+    "**Guided By Dad:** a free 10-week class with meals, for fathers and co-parents 18 and older with low incomes.[s9]",
+    "**Medicaid members:** ask to be screened for help with housing, food and rides.[s15]",
+    "**Developmental disabilities:** community habilitation, with rides included.[s16]",
+    "**Opening a child care business:** they explain the rules and offer the health and safety class.[s17]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**Head Start or Pre-K:** your child's birth certificate, shot record, proof of address and proof of income.",
+    "**SNAP:** ID, proof of income, rent and utility bills. They can come to you or help by phone.[s6]",
+    "**Kinship Care:** any court or custody papers, and the child's birth certificate and Social Security card if you have them.",
+    "**Rent or utility help:** the notice, your lease and the bill.",
+    "**Missing papers?** Call anyway. They'll tell you what else works."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're raising a relative's child](https://broome.resourcehubs.org/situations/guide/raising-relative.html): Kinship Care.",
+    "[You need child care](https://broome.resourcehubs.org/situations/guide/childcare.html): free search help.",
+    "[You want preschool for your child](https://broome.resourcehubs.org/situations/guide/prek-headstart.html): Head Start or Pre-K.",
+    "[You need food stamps](https://broome.resourcehubs.org/situations/guide/snap-help.html): help with the application.",
+    "[Your SNAP was cut](https://broome.resourcehubs.org/situations/guide/snap-cut.html): ask them to go over the letter with you.",
+    "[You're facing eviction](https://broome.resourcehubs.org/situations/guide/eviction.html): call 2-1-1 for Caring Homes, and Legal Aid, 607-231-5900.",
+    "[You're pregnant](https://broome.resourcehubs.org/situations/guide/pregnancy.html): the prenatal program.",
+    "[You need a job with a record](https://broome.resourcehubs.org/situations/guide/job-with-record.html): Walk With Me, if you just left the county jail.",
+    "[You want help with parenting](https://broome.resourcehubs.org/situations/guide/parenting.html): Guided By Dad, or the family programs."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
+ "programs": [
+  {
+   "name": "Main office",
+   "text": "General questions.[s1]",
    "ids": [
-    "P-25422",
-    "P-552",
+    "P-090",
+    "P-10194",
+    "P-10156",
+    "P-10185"
+   ],
+   "phone": "607-723-8313"
+  },
+  {
+   "name": "Head Start, Early Head Start and Pre-K",
+   "text": "Free early learning for families who qualify.[s2] [s10] [s11]",
+   "ids": [
+    "P-551",
     "P-5649",
     "P-5650"
-   ]
+   ],
+   "phone": "607-723-8313"
+  },
+  {
+   "name": "Special education and evaluations",
+   "text": "For preschoolers with delays or disabilities.[s12]",
+   "ids": [
+    "P-552",
+    "P-25422"
+   ],
+   "phone": "607-723-8313"
   },
   {
    "name": "Child Care Resource Center",
-   "text": "Child care referrals for Broome and Tioga, help for providers, the CACFP food program, and help starting a child care business.[s1]",
+   "text": "Finding child care, and help for providers.[s4]",
+   "ids": [
+    "P-28762",
+    "P-553"
+   ],
+   "phone": "607-723-8313"
+  },
+  {
+   "name": "Child care centers in Tioga",
+   "text": "117 Whig St, Newark Valley, and 12 Cooper St, Waverly.[s1]",
    "ids": [
     "P-20049",
     "P-20275"
-   ]
+   ],
+   "phone": "607-687-6721"
   },
   {
-   "name": "Kinship Care Program",
-   "text": "Support for families raising someone else's children in Broome and Tioga.[s1]",
+   "name": "Kinship Care",
+   "text": "For anyone raising someone else's child.[s5]",
    "ids": [
     "P-140"
-   ]
+   ],
+   "phone": "607-723-8313"
   },
   {
-   "name": "Nutrition Outreach and Education Program (NOEP)",
-   "text": "Help for families struggling to put enough food on the table.[s1]",
-   "ids": [
-    "P-102"
-   ]
+   "name": "SNAP application help",
+   "text": "Free and private.[s6]",
+   "ids": [],
+   "phone": "607-723-8313"
   },
   {
-   "name": "Caring Homes and Housing Connections",
-   "text": "Support, education and financial help to prevent homelessness, plus affordable housing.[s1]",
+   "name": "Housing",
+   "text": "Caring Homes, Housing Connections and affordable homes.[s7] [s13]",
    "ids": [
     "P-049",
     "P-554",
     "P-555"
-   ]
+   ],
+   "phone": "2-1-1"
   },
   {
-   "name": "Community services",
-   "text": "Community habilitation, pre-vocational services, Walk With Me, Help Me Grow, care coordination, and Guided By Dad.[s1]",
+   "name": "Community programs",
+   "text": "Walk With Me, Medicaid help and Coats for Kids. **For child care while you're in Family Court, call to confirm the Children's Center is open.**[s8] [s15]",
    "ids": [
     "P-472",
     "P-556",
     "P-8405",
     "P-27556"
-   ]
+   ],
+   "phone": "607-723-8313"
   },
   {
-   "name": "Disability services and self-direction",
-   "text": "OPWDD services for people with developmental disabilities, such as community habilitation, support brokers and self-direction, from the state provider directory in our listings.",
+   "name": "Disability services",
+   "text": "For people approved by OPWDD.[s16]",
    "ids": [
     "P-25642",
     "P-25657",
     "P-25658",
     "P-26571",
     "P-26572"
-   ]
+   ],
+   "phone": "607-723-8313"
   }
  ],
- "locations": [
+ "partners_title": "Related pages",
+ "partners": [
   {
-   "name": "Main office",
-   "address": "24 Cherry St, Johnson City, NY 13790",
-   "phone": "(607) 723-8313; toll-free (800) 281-8741; Fax (607) 723-6173[s2]",
-   "id": "P-090"
-  },
-  {
-   "name": "Washington Street site",
-   "address": "245-249 Washington St, Binghamton, NY",
-   "phone": "607-723-8313",
-   "id": "P-10156"
-  },
-  {
-   "name": "Horace Mann Elementary site",
-   "address": "30 College St, Binghamton, NY",
-   "phone": "607-762-6026; also (607) 723-8313",
-   "id": "P-10185"
-  },
-  {
-   "name": "Carlisle office",
-   "address": "150 Moeller St, Binghamton, NY 13904",
-   "phone": "(607) 238-7119; Fax (607) 235-3036[s2]"
-  },
-  {
-   "name": "Saratoga office",
-   "address": "35 Felters Rd, Binghamton, NY 13903",
-   "phone": "(607) 237-0676; Fax (607) 238-7135[s2]"
-  },
-  {
-   "name": "Fayette Street site",
-   "address": "29 Fayette St, Binghamton, NY 13901",
-   "phone": "Main office (607) 723-8313[s2]"
+   "name": "Broome County child care centers",
+   "org": "broome-child-care-centers",
+   "text": "Every center on our list, with ages and license checks."
   }
  ],
  "help": [
-  "Call (607) 723-8313 for Head Start enrollment, a child care referral, or kinship care help.[s1]"
+  "Call 607-723-8313 and say what's going on. If you need more than one thing, tell them all of it.",
+  "In Tioga, call 607-687-6721."
  ],
  "call_ahead": [
-  "FEN's home page doesn't list hours. Our kinship care listing shows Mon–Fri 7:30 AM–4:30 PM."
+  "Programs run at several addresses. Ask which building to go to."
  ],
  "sources": [
   {
-   "t": "Family Enrichment Network — home page",
-   "url": "https://www.familyenrichment.org/",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Family Enrichment Network — Contact us",
+   "t": "Family Enrichment Network: Contact us",
    "url": "https://www.familyenrichment.org/contact-us-pg.html",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Head Start",
+   "url": "https://www.familyenrichment.org/head-start-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Prenatal program",
+   "url": "https://www.familyenrichment.org/early-head-start-prenatal-program-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Child care referrals",
+   "url": "https://www.familyenrichment.org/child-care-referral-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Kinship Care",
+   "url": "https://www.familyenrichment.org/kinship-care-program-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Nutrition outreach",
+   "url": "https://www.familyenrichment.org/nutrition-outreach-education-program-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Caring Homes",
+   "url": "https://www.familyenrichment.org/caring-homes-program-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Walk With Me",
+   "url": "https://www.familyenrichment.org/walk-with-me-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Guided By Dad",
+   "url": "https://www.familyenrichment.org/guided-by-dad-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Early Head Start",
+   "url": "https://www.familyenrichment.org/early-headstart-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Pre-K",
+   "url": "https://www.familyenrichment.org/upk-program-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Evaluations",
+   "url": "https://www.familyenrichment.org/evaluation-services-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Housing Connections",
+   "url": "https://www.familyenrichment.org/housing-connections-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Affordable housing",
+   "url": "https://www.familyenrichment.org/housing-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Care coordination",
+   "url": "https://www.familyenrichment.org/care-coordination-and-navigation-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Community habilitation",
+   "url": "https://www.familyenrichment.org/community-habilitation-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Family Enrichment Network: Starting a child care business",
+   "url": "https://www.familyenrichment.org/starting-a-childcare-business-pg.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "listing_ids": [
+  "P-090",
+  "P-10194",
+  "P-10156",
+  "P-10185",
+  "P-551",
+  "P-5649",
+  "P-5650",
+  "P-552",
+  "P-25422",
+  "P-28762",
+  "P-553",
+  "P-20049",
+  "P-20275",
+  "P-140",
+  "P-049",
+  "P-554",
+  "P-555",
+  "P-472",
+  "P-556",
+  "P-8405",
+  "P-27556",
+  "P-25642",
+  "P-25657",
+  "P-25658",
+  "P-26571",
+  "P-26572"
  ]
 }

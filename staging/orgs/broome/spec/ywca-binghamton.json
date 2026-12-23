@@ -1,100 +1,289 @@
 {
  "name": "YWCA Binghamton",
- "area": "Housing and shelter",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-14801",
-  "P-786",
-  "P-2073",
-  "P-17445",
-  "P-1149",
-  "P-21330",
-  "P-17041",
-  "P-28826",
-  "P-9712"
+ "aka": [
+  "YWCA of Binghamton and Broome County"
  ],
- "lead": "YWCA Binghamton runs **emergency housing for adult women, 365 days a year**, supportive housing, free mammograms through ENCOREplus, and the Young Wonders early childhood center.[s1]",
+ "area": "Housing and shelter",
+ "checked": "Dec 22, 2026",
+ "lead": "**A shelter for women, open every day of the year,** plus apartments, child care and free mammograms. If you need a bed tonight, call **607-772-0340**.[s1] [s2]",
  "infobox": [
   [
    "Type",
    "Nonprofit"
   ],
   [
-   "Address",
+   "Office",
    "80 Hawley St, Binghamton, NY 13901"
   ],
   [
    "Phone",
-   "(607) 772-0340"
+   "607-772-0340"
   ],
   [
-   "Website",
-   "https://ywcabinghamton.org"
+   "Shelter",
+   "Open 365 days a year, for adult women"
+  ],
+  [
+   "Child care",
+   "Mon to Fri, 6:45 AM to 5:45 PM"
   ]
  ],
+ "sections": [
+  {
+   "id": "tonight",
+   "h": "You need a bed tonight",
+   "items": [
+    "**Women 18 and older:** call 607-772-0340 and ask for the emergency shelter. It's open every day of the year.[s2]",
+    "**You use a wheelchair or have health problems:** say so. One shelter has 12 beds set up for that.[s2]",
+    "**You have kids with you, or you're a man:** the shelter beds are for adult women.[s2] Call 2-1-1, or go to DSS, 36-42 Main St, Mon to Fri, 8 AM to 4 PM. When DSS is closed, call 607-778-3885.",
+    "**Someone is hurting you:** call the Crime Victims Assistance Center, 607-723-3200. They'll help you find a safe place."
+   ]
+  },
+  {
+   "id": "home",
+   "h": "A longer-term place to live",
+   "items": [
+    "**You've been homeless:** ask about supportive apartments. Some are for families, and some are for people with a disability.[s2]",
+    "**You're a mom in recovery:** ask about the Bridge Initiative. It gives up to 2 years of support if your baby was affected by drugs.[s2]",
+    "**You need help paying rent after being homeless:** ask about Rapid Rehousing. It can help with rent and utilities for 12 to 18 months.[s2]",
+    "**You have a low income:** ask about Endicott Square, 70 apartments for women and families in Endicott.[s2]",
+    "**You're 62 or older and need help day to day:** ask about the Hooper Road Apartments.[s2]",
+    "**Someone in your family has a serious mental illness:** ask about Homesteads on Grand, in Johnson City.[s2]"
+   ]
+  },
+  {
+   "id": "child",
+   "h": "Child care: Young Wonders",
+   "items": [
+    "**Ages:** 6 weeks to 12 years.[s3]",
+    "**Hours:** Mon to Fri, 6:45 AM to 5:45 PM, all year.[s3]",
+    "**After school and summer:** ages 5 to 12.[s3]",
+    "**Sign up:** apply on their website, or call to ask if there's a spot.[s3]",
+    "**Can't afford it?** Apply for child care help through DSS, 607-778-2628. Our listing says Young Wonders takes it."
+   ]
+  },
+  {
+   "id": "encore",
+   "h": "Free breast and cervical cancer tests",
+   "items": [
+    "**Who it's for:** women 40 to 64 with little or no insurance.[s4]",
+    "**Income limits on their website:** $24,120 a year for one person, $32,480 for two, $40,840 for three.[s4] Limits often go up each year, so call even if you're a little over.",
+    "**They'll drive you there and back,** and help with child care.[s4]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**To the shelter:** ID if you have it, medicines, and a change of clothes. Don't wait to call because you're missing something.",
+    "**For child care:** shot records and your child's birth certificate.",
+    "**For ENCOREplus:** your insurance card if you have one, and an idea of your yearly income."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need shelter tonight](https://broome.resourcehubs.org/situations/guide/shelter.html): who has a bed.",
+    "[You're sleeping outside](https://broome.resourcehubs.org/situations/guide/sleeping-outside.html): staying safe and getting in.",
+    "[Your partner hurts you](https://broome.resourcehubs.org/situations/guide/abuser.html): getting safe.",
+    "[You need child care](https://broome.resourcehubs.org/situations/guide/childcare.html): finding it and paying for it.",
+    "[You need a screening](https://broome.resourcehubs.org/situations/guide/shots-screenings.html): free tests.",
+    "[You need interview clothes](https://broome.resourcehubs.org/situations/guide/interview-clothes.html): where to get them free."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Emergency housing",
-   "text": "Immediate shelter for adult women, every day of the year.[s1]",
+   "name": "Emergency shelter",
+   "text": "For adult women, every day of the year.[s2]",
    "ids": [
+    "P-286",
     "P-786"
-   ]
+   ],
+   "phone": "607-772-0340"
   },
   {
-   "name": "Supportive housing",
-   "text": "Housing and resources to help women reach lasting independence.[s1]",
+   "name": "Supportive and affordable apartments",
+   "text": "Several buildings and programs.[s2]",
    "ids": [
-    "P-17041"
-   ]
+    "P-25944",
+    "P-17041",
+    "P-17008"
+   ],
+   "phone": "607-772-0340"
   },
   {
-   "name": "ENCOREplus",
-   "text": "Free mammograms for women 40–64 who are uninsured or underinsured and meet income guidelines.[s1]",
+   "name": "The Bridge",
+   "text": "For moms in recovery.[s2]",
    "ids": [
-    "P-28826"
-   ]
+    "P-26316"
+   ],
+   "phone": "607-772-0340"
   },
   {
-   "name": "Young Wonders Early Childhood Center",
-   "text": "Child care and early education for children 6 weeks to 12 years, plus a school-age summer camp.[s1]",
+   "name": "Young Wonders child care",
+   "text": "Ages 6 weeks to 12 years.[s3]",
    "ids": [
     "P-2073",
     "P-17445",
+    "P-28693",
     "P-1149"
-   ]
+   ],
+   "phone": "607-772-0340"
+  },
+  {
+   "name": "ENCOREplus",
+   "text": "Free breast and cervical cancer tests, with a ride.[s4]",
+   "ids": [
+    "P-391",
+    "P-26195"
+   ],
+   "phone": "607-772-0340"
+  },
+  {
+   "name": "Street outreach",
+   "text": "Our listing shows workers who go out to people living outside. Call and ask for street outreach.",
+   "ids": [
+    "P-9712"
+   ],
+   "phone": "607-772-0340"
+  },
+  {
+   "name": "Perfectly Suited",
+   "text": "Our listings show free work clothes for women and men. Call before you go.",
+   "ids": [
+    "P-4273",
+    "P-21330",
+    "P-26325"
+   ],
+   "phone": "607-772-0340"
   },
   {
    "name": "Santa's Helpers",
-   "text": "Christmas gifts for local children facing hard times.[s1]"
+   "text": "Christmas gifts for local kids having a hard time.[s1] Call by November for next year.",
+   "ids": [
+    "P-27216"
+   ],
+   "phone": "607-772-0340"
   },
   {
-   "name": "Professional clothing",
-   "text": "Work clothes for job interviews and new jobs.",
+   "name": "Main office",
+   "text": "General questions and classes.",
    "ids": [
-    "P-21330"
-   ]
+    "P-14801",
+    "P-21600",
+    "P-25813"
+   ],
+   "phone": "607-772-0340"
   }
  ],
  "locations": [
   {
-   "name": "YWCA Binghamton",
+   "name": "YWCA office, child care and one shelter",
    "address": "80 Hawley St, Binghamton, NY 13901",
-   "phone": "(607) 772-0340",
+   "phone": "607-772-0340",
    "id": "P-14801"
   }
  ],
  "help": [
-  "Call (607) 772-0340.[s1]"
+  "Call 607-772-0340.",
+  "Say \"I need a bed tonight,\" \"I need an apartment,\" or \"I need child care.\""
  ],
  "call_ahead": [
-  "The YWCA site doesn't list hours."
+  "Always call before you go to the shelter, so they can tell you which building has a bed."
  ],
  "sources": [
   {
-   "t": "YWCA Binghamton — home page",
+   "t": "YWCA Binghamton: Home",
    "url": "https://ywcabinghamton.org/",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "YWCA Binghamton: Housing",
+   "url": "https://ywcabinghamton.org/supportive-housing/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "YWCA Binghamton: Young Wonders",
+   "url": "https://ywcabinghamton.org/young-wonders-early-childhood-center/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "YWCA Binghamton: ENCOREplus",
+   "url": "https://ywcabinghamton.org/encore-plus/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else offers this",
+ "partners_intro": "**No bed or no opening? Call the next one.**",
+ "partners": [
+  {
+   "name": "Broome County DSS",
+   "text": "places people in emergency housing.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "United Presbyterian Church",
+   "text": "an overnight center and meals. 607-722-4219.",
+   "org": "united-presbyterian-church-overnight-center"
+  },
+  {
+   "name": "Binghamton Rescue Mission",
+   "text": "607-201-1030.",
+   "org": "binghamton-rescue-mission"
+  },
+  {
+   "name": "Volunteers of America",
+   "text": "shelter and housing. 607-772-1156.",
+   "org": "volunteers-of-america-upstate-new-york"
+  },
+  {
+   "name": "SEPP Group",
+   "text": "apartments for older adults and families, including Hooper Road.",
+   "org": "sepp-group"
+  },
+  {
+   "name": "Broome child care centers",
+   "text": "every center in the county.",
+   "org": "broome-child-care-centers"
+  },
+  {
+   "name": "Family Planning of South Central New York",
+   "text": "Pap tests and breast exams. 607-723-8306.",
+   "org": "family-planning-of-south-central-new-york"
+  },
+  {
+   "name": "Katie's Clothing Closet",
+   "text": "free clothes. 607-722-2308.",
+   "org": "katies-clothing-closet"
+  }
+ ],
+ "listing_ids": [
+  "P-286",
+  "P-786",
+  "P-25944",
+  "P-17041",
+  "P-17008",
+  "P-26316",
+  "P-2073",
+  "P-17445",
+  "P-28693",
+  "P-1149",
+  "P-391",
+  "P-26195",
+  "P-9712",
+  "P-4273",
+  "P-21330",
+  "P-26325",
+  "P-27216",
+  "P-14801",
+  "P-21600",
+  "P-25813"
  ]
 }

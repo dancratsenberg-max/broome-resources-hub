@@ -1,19 +1,16 @@
 {
  "name": "Broome County Mental Health Department",
- "area": "Recovery and mental health",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-20406",
-  "P-031",
-  "P-563",
-  "P-564",
-  "P-22712"
+ "aka": [
+  "BCMHD",
+  "Broome County Mental Health"
  ],
- "lead": "The Broome County Mental Health Department plans and oversees the county's **public mental health system**. It doesn't run a clinic itself. It coordinates providers, runs the Single Point of Access (SPOA) for housing and care management, and points people to licensed clinics.[s1]",
+ "area": "Recovery and mental health",
+ "checked": "Dec 22, 2026",
+ "lead": "The county office that **connects people with serious mental illness to housing, care managers and treatment teams**. It isn't a clinic, but it can tell you who is. Call **607-778-2351**.[s1] **In a crisis, call the UHS crisis center, day or night: 607-762-2302.**[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "County government agency"
+   "County office"
   ],
   [
    "Address",
@@ -24,101 +21,272 @@
    "607-778-2351"
   ],
   [
-   "Email",
-   "MHAdmin@broomecountyny.gov"
+   "Crisis, 24 hours",
+   "607-762-2302 or 1-800-451-0560"
   ],
   [
-   "Website",
-   "https://broomecountyny.gov/mh"
+   "Adult housing and care",
+   "607-778-1119"
+  ],
+  [
+   "Children and teens",
+   "607-778-1102"
+  ],
+  [
+   "Email",
+   "MHAdmin@broomecountyny.gov"
   ]
- ],
- "programs": [
-  {
-   "name": "Single Point of Access (SPOA)",
-   "text": "The way in to mental health housing, care management and intensive services. Adults: 607-778-1119. Children: 607-778-1102.[s1]",
-   "ids": [
-    "P-031",
-    "P-26453",
-    "P-26578",
-    "P-26579"
-   ]
-  },
-  {
-   "name": "Assisted Outpatient Treatment (AOT)",
-   "text": "Court-ordered outpatient treatment for some adults with serious mental illness.[s1]"
-  },
-  {
-   "name": "BroomeINCLUDES",
-   "text": "A county mental health initiative.[s1]",
-   "phone": "607-778-1109",
-   "ids": [
-    "P-563"
-   ]
-  },
-  {
-   "name": "Prevention Coalition of Broome County",
-   "text": "Substance use prevention work in the community.[s1]",
-   "phone": "607-778-1005",
-   "ids": [
-    "P-564"
-   ]
-  },
-  {
-   "name": "BC SAFE (Suicide Awareness For Everyone)",
-   "text": "Suicide awareness and prevention.[s1]",
-   "phone": "607-778-1146"
-  },
-  {
-   "name": "Forensics Unit",
-   "text": "Mental health services connected to the courts and jail.[s1]",
-   "phone": "607-778-2126",
-   "ids": [
-    "P-25792"
-   ]
-  },
-  {
-   "name": "Other programs",
-   "text": "Our listings also show a school mental health project and Families First at 501 Reynolds Road. Call 607-778-2351 to ask about them.",
-   "ids": [
-    "P-17021",
-    "P-26106"
-   ]
-  }
  ],
  "sections": [
   {
-   "id": "clinics",
-   "h": "Clinics the department refers people to",
+   "id": "now",
+   "h": "If it's bad right now",
    "items": [
-    "Greater Binghamton Health Center, Community Treatment & Recovery Center: 607-797-0680.[s1]",
-    "Family & Children's Counseling Services: 607-729-6206.[s1]",
-    "Guthrie Binghamton Mental Health: 607-584-4465.[s1]",
-    "UHS Outpatient Mental Health Clinic: 607-762-2340.[s1]",
-    "For a mental health emergency, the Crisis Center (CPEP) at Binghamton General Hospital is at 607-762-2302.[s1]"
+    "**You're thinking about suicide, or someone is in danger:** call 607-762-2302, day or night. Or go to Binghamton General Hospital, 10 to 42 Mitchell Ave.[s2]",
+    "**You can walk in, any time, any age:** MHAST crisis center, 34 W State St, Binghamton. 607-526-7272.[s6]",
+    "**Someone needs a person to come to them:** MHAST crisis team, 607-766-1369, 10 AM to 10 PM.[s2] [s7]",
+    "**You just need to talk:** MHAST Peer Support Warm Line, 607-240-7291. They've been there. Any hour.[s3]",
+    "**It's about drugs or alcohol:** UHS Addiction Crisis Line, 607-762-2257, any hour.[s2]"
    ]
+  },
+  {
+   "id": "clinic",
+   "h": "You want a counselor or a psychiatrist",
+   "paras": [
+    "Call one of these. You don't have to go through the county first.[s1]"
+   ],
+   "items": [
+    "**Family and Children's Counseling:** 607-729-6206.[s1]",
+    "**Guthrie Binghamton Mental Health:** 607-584-4465.[s1]",
+    "**UHS Outpatient, adults:** 607-762-2340.[s1] [s2]",
+    "**Greater Binghamton Health Center, adults:** 607-797-0680. **Up to age 18:** 607-773-4520.[s1] [s2]",
+    "**Ask:** \"How long is the wait? Do you take my insurance? Can I be on a list if someone cancels?\""
+   ]
+  },
+  {
+   "id": "spoa",
+   "h": "You need more than a counselor (SPOA)",
+   "paras": [
+    "**SPOA** is one application for bigger help.[s4]"
+   ],
+   "items": [
+    "**Adults 18 and older:** housing with support, a care manager, or a treatment team that comes to you. You need a serious mental illness, and to live in Broome or be moving here. 607-778-1119.[s1] [s4]",
+    "**Children and teens, about 5 to 21:** a care manager and help for the whole family. 607-778-1102.[s1] [s4]",
+    "**How:** print the form from the [SPOA page](https://broomecountyny.gov/mh/spoa), or ask your counselor, hospital or school to fill it out with you.[s4]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "Other offices here",
+   "items": [
+    "**In jail or court, with a mental illness:** Forensics Unit, 607-778-2126.[s1]",
+    "**Suicide prevention classes for your group or school:** BC SAFE, 607-778-1146.[s1] [s3]",
+    "**Prevention Coalition:** 607-778-1005.[s1]",
+    "**BroomeINCLUDES,** making the county welcoming to people with disabilities: 607-778-1109.[s1] [s5]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Your diagnosis, and who treats you, if you have someone.",
+    "Your medicines.",
+    "Your insurance or Medicaid card.",
+    "Hospital papers, if you've just been in."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You or someone else is in crisis](https://broome.resourcehubs.org/situations/guide/crisis.html): who to call now.",
+    "[You want counseling](https://broome.resourcehubs.org/situations/guide/counseling.html): clinics and costs.",
+    "[Someone you love has a mental illness](https://broome.resourcehubs.org/situations/guide/mental-illness-caregiver.html): help for families.",
+    "[You need housing with support](https://broome.resourcehubs.org/situations/guide/supportive-housing.html): how to apply.",
+    "[You're leaving the hospital](https://broome.resourcehubs.org/situations/guide/hospital-discharge.html): plan before you go.",
+    "[You're worried about your rights in treatment](https://broome.resourcehubs.org/situations/guide/psychiatric-rights.html): what they can and can't do.",
+    "[You want to talk to someone who's been there](https://broome.resourcehubs.org/situations/guide/talk-to-peer.html): warm lines and groups."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
+ "programs": [
+  {
+   "name": "Main office",
+   "text": "Ask which service fits.[s1]",
+   "ids": [
+    "P-20406",
+    "P-26106"
+   ],
+   "phone": "607-778-2351"
+  },
+  {
+   "name": "SPOA: adults",
+   "text": "Housing, care managers and treatment teams.[s4]",
+   "ids": [
+    "P-031",
+    "P-26578",
+    "P-015"
+   ],
+   "phone": "607-778-1119"
+  },
+  {
+   "name": "SPOA: children and teens",
+   "text": "Care managers and family help.[s4]",
+   "ids": [
+    "P-26453",
+    "P-26579"
+   ],
+   "phone": "607-778-1102"
+  },
+  {
+   "name": "Forensics Unit",
+   "text": "For people in jail or court.[s1]",
+   "ids": [
+    "P-25792",
+    "P-6450",
+    "P-17013",
+    "P-17012"
+   ],
+   "phone": "607-778-2126"
+  },
+  {
+   "name": "BroomeINCLUDES",
+   "text": "Including people with disabilities.[s5]",
+   "ids": [
+    "P-563"
+   ],
+   "phone": "607-778-1109"
+  },
+  {
+   "name": "Prevention Coalition",
+   "text": "Preventing drug and alcohol harm.",
+   "ids": [
+    "P-564"
+   ],
+   "phone": "607-778-1005"
+  },
+  {
+   "name": "Mental health in schools",
+   "text": "Ask which schools.",
+   "ids": [
+    "P-17021",
+    "P-6451"
+   ],
+   "phone": "607-778-2351"
   }
  ],
  "locations": [
   {
-   "name": "Mental Health Department",
+   "name": "Broome County Mental Health",
    "address": "501 Reynolds Rd, Johnson City, NY 13790",
    "phone": "607-778-2351",
+   "hours": "Call for hours",
    "id": "P-20406"
   }
  ],
  "help": [
-  "Call 607-778-2351 to ask which service fits.[s1]",
-  "For housing or care management, call SPOA: adults 607-778-1119, children 607-778-1102.[s1]"
+  "Crisis: 607-762-2302.",
+  "Counseling: call a clinic above.",
+  "Housing or a care manager: 607-778-1119 for adults, 607-778-1102 for children.",
+  "Not sure: 607-778-2351."
  ],
  "call_ahead": [
-  "The department page doesn't list office hours."
+  "Call before you go. This office doesn't do walk-in counseling."
  ],
  "sources": [
   {
-   "t": "Broome County Mental Health Department",
+   "t": "Broome County Mental Health",
    "url": "https://broomecountyny.gov/mh",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County: Emergency and community resources, April 2026",
+   "url": "https://broomecountyny.gov/sites/default/files/dept/BC%20SAFE%20Digital%20ResourcesDRAFT%204.1.26.pdf",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "BC SAFE: Suicide prevention",
+   "url": "https://broomecountyny.gov/MH/BCSAFE",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County: Single Point of Access (SPOA)",
+   "url": "https://broomecountyny.gov/mh/spoa",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "BroomeINCLUDES",
+   "url": "https://broomecountyny.gov/mh/broomeincludes",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Walk-in crisis center",
+   "url": "https://mhast.org/programs-and-services/supportive-crisis-stabilization-center/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Crisis team",
+   "url": "https://mhast.org/programs-and-services/mobile-crisis-services/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who offers it",
+ "partners_intro": "The county plans it. **These places do the work, and you can call any of them yourself.** If one has a long wait, call the next.",
+ "partners": [
+  {
+   "name": "Mental Health Association of the Southern Tier (MHAST)",
+   "text": "walk-in crisis center, 34 W State St, always open, 607-526-7272. Crisis team that comes to you, 607-766-1369.",
+   "org": "mental-health-association-of-the-southern-tier"
+  },
+  {
+   "name": "Family and Children's Counseling Services",
+   "text": "counseling for all ages. 607-729-6206.",
+   "org": "family-and-childrens-counseling-services"
+  },
+  {
+   "name": "Greater Binghamton Health Center",
+   "text": "state clinics and hospital. 607-724-1391.",
+   "org": "greater-binghamton-health-center"
+  },
+  {
+   "name": "United Health Services (UHS)",
+   "text": "24-hour crisis center and adult clinic. 607-762-2200.",
+   "org": "united-health-services"
+  },
+  {
+   "name": "Guthrie Lourdes",
+   "text": "counseling and psychiatry in Binghamton and Endicott. 607-584-4465.",
+   "org": "guthrie-lourdes-hospital"
+  },
+  {
+   "name": "Catholic Charities of Broome County",
+   "text": "care managers, housing and support. 607-729-9166.",
+   "org": "catholic-charities-of-broome-county"
+  }
+ ],
+ "listing_ids": [
+  "P-20406",
+  "P-26106",
+  "P-031",
+  "P-26578",
+  "P-015",
+  "P-26453",
+  "P-26579",
+  "P-25792",
+  "P-6450",
+  "P-17013",
+  "P-17012",
+  "P-563",
+  "P-564",
+  "P-17021",
+  "P-6451"
  ]
 }

@@ -1,58 +1,90 @@
 {
  "name": "Identity Youth Center",
- "aka": "Identity LGBTQ+ Youth Center",
  "area": "Kids, teens and parenting",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-24595",
-  "P-27612"
- ],
- "lead": "Identity is an **LGBTQ+ youth center for ages 13–24** in downtown Binghamton: \"a place to explore yourself, discover yourself, and be yourself.\"[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A safe place for LGBTQ+ teens and young adults, 13 to 24, in downtown Binghamton.** Hang out, get help, or just be yourself. All youth are welcome, our listing says. Drop in after school.[s1] Call **607-651-9120**.",
  "infobox": [
   [
    "Type",
    "Youth center"
   ],
   [
-   "Ages",
-   "13–24"
-  ],
-  [
-   "Address",
-   "206 State St, Binghamton, NY 13901"
-  ],
-  [
    "Phone",
    "607-651-9120"
   ],
   [
-   "Drop-in",
-   "Mon, Tue, Thu, Fri 3–6 PM"
+   "Email",
+   "info@idyouth.org"
   ],
   [
-   "Website",
-   "https://www.idyouth.org"
+   "Address",
+   "206 State St, Binghamton"
+  ],
+  [
+   "Drop in",
+   "Mon, Tue, Thu and Fri, 3 to 6 PM"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Drop-in",
-   "text": "Mon, Tue, Thu and Fri, 3–6 PM. Staff are in the office most weekdays 10 AM–3 PM.[s1]",
-   "ids": [
-    "P-27612"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** walk in when they're open. You don't need to sign up first.",
+    "**Nervous?** Email or call. Ask what it's like, or if you can come see it first.",
+    "**Not out at home?** Ask how they contact you, and what they keep private."
    ]
   },
   {
-   "name": "Beyond the Rainbow Wall",
-   "text": "One-hour educational programs on topics like bullying, safer sex and job hunting. Days and times vary.[s1]"
+   "id": "what",
+   "h": "What's there",
+   "items": [
+    "**A place to be with friends** after school.[s1]",
+    "**Talks about real things:** bullying, safer sex, finding a job.[s1]",
+    "**A youth council.** You help decide what happens.[s1]"
+   ]
   },
   {
-   "name": "Youth Leadership Council",
-   "text": "Youth help plan programs, and everyone who attends gets a vote on how Identity runs.[s1]"
+   "id": "adult",
+   "h": "If you're a parent or a teacher",
+   "items": [
+    "**You can call too.** Ask what helps, and what doesn't.",
+    "**Want to help out?** They have adult volunteers.[s1]"
+   ]
   },
   {
-   "name": "Peer Youth Educators and adult mentors",
-   "text": "Peers and volunteer mentors who help run programs and offer support.[s1]"
+   "id": "now",
+   "h": "Need help right now?",
+   "items": [
+    "**The Trevor Project** is for LGBTQ+ young people, any time: 866-488-7386. Or text START to 678678.",
+    "**Nowhere safe to sleep?** Call DSS, 607-778-1100. After hours, 607-778-3885."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're a teen, or have an LGBTQ+ kid](https://broome.resourcehubs.org/situations/guide/lgbtq-youth.html): safe places.",
+    "[You need transgender health care](https://broome.resourcehubs.org/situations/guide/trans-health.html): where to go.",
+    "[You're a teen with nowhere to go](https://broome.resourcehubs.org/situations/guide/teen-nowhere.html): who can help.",
+    "[Someone you're dating scares you](https://broome.resourcehubs.org/situations/guide/teen-dating.html): talk to someone.",
+    "[Your kid needs something to do](https://broome.resourcehubs.org/situations/guide/youth-programs.html): free and cheap."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Drop-in center",
+   "text": "Four days a week.[s1]",
+   "ids": [
+    "P-24595"
+   ],
+   "phone": "607-651-9120"
   }
  ],
  "locations": [
@@ -60,19 +92,49 @@
    "name": "Identity Youth Center",
    "address": "206 State St, Binghamton, NY 13901",
    "phone": "607-651-9120",
-   "hours": "Drop-in Mon, Tue, Thu, Fri 3–6 PM",
-   "id": "P-24595"
+   "hours": "Mon, Tue, Thu and Fri, 3 to 6 PM"
   }
  ],
  "help": [
-  "Just drop in during open hours, or call 607-651-9120.[s1]"
+  "Walk in, or call 607-651-9120."
+ ],
+ "call_ahead": [
+  "Call before you go this week or next. Holiday hours aren't posted."
  ],
  "sources": [
   {
-   "t": "Identity Youth Center — home page",
+   "t": "Identity Youth Center",
    "url": "https://www.idyouth.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
- ]
+ ],
+ "partners_title": "More support",
+ "partners_intro": "**For you, or your family.**",
+ "partners": [
+  {
+   "name": "Pride and Joy Families",
+   "text": "a list of doctors and counselors who welcome you.",
+   "org": "pride-and-joy-families"
+  },
+  {
+   "name": "Southern Tier AIDS Program",
+   "text": "free, private tests. They run Identity.",
+   "org": "southern-tier-aids-program"
+  },
+  {
+   "name": "Broome County Youth Bureau",
+   "text": "programs for young people.",
+   "org": "broome-county-youth-bureau"
+  },
+  {
+   "name": "Family Planning",
+   "text": "gender-affirming and reproductive care. 607-723-8306.",
+   "org": "family-planning-of-south-central-new-york"
+  }
+ ],
+ "listing_ids": [
+  "P-24595"
+ ],
+ "aka": "Identity LGBTQ+ Youth Center"
 }

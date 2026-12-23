@@ -1,106 +1,194 @@
 {
  "name": "ACCORD, A Center for Dispute Resolution",
- "aka": "ACCORD",
- "area": "Legal help, family court and rights",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "TI-2138",
-  "TI-2901",
-  "TI-3080",
-  "TI-4334"
+ "aka": [
+  "ACCORD"
  ],
- "lead": "ACCORD helps people in Broome and Tioga **settle conflicts without going to court**: parenting plans, parent-teen problems, small claims, divorce, special education, neighbors and more. It also runs Voices for Children (CASA).[s1] In Tioga County, ACCORD keeps an office in the county building in Owego.[s2]",
+ "area": "Legal help, family court and rights",
+ "checked": "Dec 23, 2026",
+ "lead": "**Settle a fight without going to court.** Someone who doesn't take sides helps you talk it out. In Owego, call **607-687-8222**.[s1] Fights with a neighbor, landlord or roommate are free.[s1]",
  "infobox": [
   [
    "Type",
-   "Nonprofit dispute resolution center"
+   "Nonprofit"
+  ],
+  [
+   "Owego",
+   "607-687-8222"
+  ],
+  [
+   "Main office",
+   "607-724-5153"
   ],
   [
    "Address",
-   "350 State St, Binghamton, NY 13901"
-  ],
-  [
-   "Phone",
-   "(607) 724-5153"
+   "56 Main St, 2nd Floor, Owego"
   ],
   [
    "Email",
    "contact@accordny.com"
   ],
   [
-   "Serves",
-   "Broome and Tioga"
-  ],
-  [
-   "Website",
-   "https://accordny.com"
+   "Cost",
+   "Free for neighbor, landlord and roommate problems"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call and tell them what the fight's about. They'll say if they can help.[s1]",
+    "**You don't have to call the other person.** Ask ACCORD how they reach out.",
+    "**Got a court date?** Keep it. Go, unless the court tells you not to.",
+    "**The other person says no?** Then it can't happen. See who else can help, below."
+   ]
+  },
+  {
+   "id": "help",
+   "h": "What they help with",
+   "items": [
+    "**Neighbors, landlords and roommates.**[s1]",
+    "**Parents who aren't together:** where the kids live, weekends, holidays and rides. If you agree, they write it up for a judge to look at.[s2]",
+    "**Child support:** who pays for health insurance, doctor bills and child care.[s2]",
+    "**You and your teen:** curfew, dating, school and house rules.[s2]",
+    "**Divorce.** This one costs money. See below.[s3]",
+    "**A store or business** you have a problem with.[s1]"
+   ]
+  },
+  {
+   "id": "safe",
+   "h": "When not to use it",
+   "items": [
+    "**You're afraid of the other person, or they've hurt you.** Tell ACCORD before you agree to anything. You can say no.",
+    "**You need an order of protection.** That comes from a judge, at Family Court."
+   ]
+  },
+  {
+   "id": "cost",
+   "h": "What it costs",
+   "items": [
+    "**Neighbor, landlord and roommate problems:** free.[s1]",
+    "**Divorce:** $50 each to start, then by the hour, based on what you both earn. Writing it all up is $250. A lawyer to file it is extra.[s3]",
+    "**Parenting and child support:** ask when you call."
+   ]
+  },
+  {
+   "id": "ready",
+   "h": "What to have ready",
+   "items": [
+    "The other person's name, phone and address.",
+    "Any court papers, your lease, or letters.",
+    "What you'd be OK with. Think of more than one answer."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want to work it out with someone](https://tioga.resourcehubs.org/situations/guide/mediation.html): how it works.",
+    "[You need custody or visits](https://tioga.resourcehubs.org/situations/guide/custody.html): how it works.",
+    "[You're getting a divorce](https://tioga.resourcehubs.org/situations/guide/divorce.html): how it works.",
+    "[Your landlord won't fix things](https://tioga.resourcehubs.org/situations/guide/repairs-landlord.html): what works.",
+    "[Someone owes you money](https://tioga.resourcehubs.org/situations/guide/small-claims.html): no lawyer needed."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
  "programs": [
   {
-   "name": "Family mediation",
-   "text": "Parenting plans, parent-teen mediation and family conflicts.[s1]",
-   "ids": []
+   "name": "Mediation in Owego",
+   "text": "For families, neighbors and more.[s1]",
+   "ids": [
+    "TI-4334",
+    "TI-3080"
+   ],
+   "phone": "607-687-8222"
   },
   {
-   "name": "Small claims and community mediation",
-   "text": "Help settling small claims and neighbor disputes.[s1]",
-   "ids": []
+   "name": "Child support",
+   "text": "Work out who pays for what.[s2]",
+   "ids": [
+    "TI-2138"
+   ],
+   "phone": "607-687-8222"
   },
   {
-   "name": "Divorce mediation",
-   "text": "Including dividing property.[s1]",
-   "ids": []
-  },
-  {
-   "name": "Special education mediation",
-   "text": "Help resolving disagreements with a school about special education or early intervention.[s1]",
-   "ids": []
-  },
-  {
-   "name": "Voices for Children / CASA",
-   "text": "Volunteer advocates for children in Family Court.[s1]",
-   "ids": []
-  },
-  {
-   "name": "Other services",
-   "text": "Assisted senior communication, conflict coaching, agricultural mediation, lemon law arbitration and restorative practices.[s1]",
-   "ids": []
+   "name": "Main office",
+   "text": "In Binghamton.",
+   "ids": [
+    "TI-2901"
+   ],
+   "phone": "607-724-5153"
   }
  ],
  "locations": [
   {
-   "name": "Tioga County office",
+   "name": "Owego office",
    "address": "56 Main St, 2nd Floor, Owego, NY 13827",
-   "phone": "(607) 687-8222",
-   "id": "TI-3080"
+   "phone": "607-687-8222"
   },
   {
-   "name": "Binghamton main office",
-   "address": "350 State St, Binghamton, NY",
-   "phone": "(607) 724-5153",
-   "id": "TI-2901"
+   "name": "Main office",
+   "address": "350 State St, Binghamton, NY 13901",
+   "phone": "607-724-5153"
   }
  ],
  "help": [
-  "Call (607) 724-5153 or email contact@accordny.com.[s1]"
+  "Call 607-687-8222.",
+  "No answer in Owego? Call 607-724-5153."
  ],
  "call_ahead": [
-  "ACCORD's home page doesn't list hours or costs. Ask when you call."
+  "Hours aren't posted. Call before you go.[s4]"
  ],
  "sources": [
   {
-   "t": "ACCORD — home page",
-   "url": "https://accordny.com/",
+   "t": "ACCORD: Community mediation",
+   "url": "https://accordny.com/other-services/community-mediation/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   },
   {
-   "t": "Tioga County — Community Agencies",
-   "url": "https://tiogacountyny.gov/community-agencies-page",
+   "t": "ACCORD: Family",
+   "url": "https://accordny.com/family/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "ACCORD: Divorce",
+   "url": "https://accordny.com/divorce/",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Tioga County: Community agencies",
+   "url": "https://tiogacountyny.gov/community-agencies-page",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
   }
  ],
- "related_ids": []
+ "partners_title": "If talking it out isn't right for you",
+ "partners_intro": "**These places can help with your case.**",
+ "partners": [
+  {
+   "name": "Tioga County Family Court",
+   "text": "custody, support and orders of protection.",
+   "org": "tioga-county-family-court"
+  },
+  {
+   "name": "LawNY",
+   "text": "free lawyers, if your income is low. 800-724-4170.",
+   "org": "lawny"
+  },
+  {
+   "name": "Tioga County DSS",
+   "text": "child support help. 607-687-8300.",
+   "org": "tioga-county-dss"
+  }
+ ],
+ "listing_ids": [
+  "TI-4334",
+  "TI-3080",
+  "TI-2138",
+  "TI-2901"
+ ]
 }

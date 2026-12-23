@@ -1,22 +1,17 @@
 {
  "name": "United Presbyterian Church of Binghamton — Overnight Center, Meal and Pantry",
- "aka": "UPComfort / Code Blue overnight",
- "area": "Housing and shelter",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-23069",
-  "P-365",
-  "P-18516",
-  "P-23508",
-  "P-20360",
-  "P-23487",
-  "P-2371"
+ "aka": [
+  "Overnight Center at UPC",
+  "UPComfort",
+  "Code Blue overnight"
  ],
- "lead": "United Presbyterian Church in downtown Binghamton runs an **overnight center** with the Broome County Urban League: open 7 nights a week, 5 PM to 9 AM, for up to 50 guests, with dinner and a light breakfast. The church also hosts a free **Tuesday community dinner** and a **Wednesday food pantry**.[s1][s2]",
+ "area": "Housing and shelter",
+ "checked": "Dec 22, 2026",
+ "lead": "**A safe place to sleep, every night, 5 PM to 9 AM.** Dinner and a light breakfast too. There's also a free dinner on Tuesdays and free groceries on Wednesdays. 42 Chenango St, Binghamton. **607-722-4219**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Church community programs"
+   "Church"
   ],
   [
    "Address",
@@ -27,46 +22,90 @@
    "607-722-4219"
   ],
   [
-   "Overnight center",
-   "7 nights, 5 PM–9 AM"
+   "Overnight Center",
+   "Every night, 5 PM to 9 AM"
   ],
   [
-   "Community meal",
-   "Tuesdays 5–6 PM"
+   "Free dinner",
+   "Tuesdays, 5 to 6 PM"
   ],
   [
-   "Food pantry",
-   "Wednesdays noon–5 PM"
+   "Free groceries",
+   "Wednesdays, noon to 5 PM"
   ],
   [
-   "Website",
-   "https://upcbgm.org"
+   "After hours",
+   "DSS, 607-778-3885"
   ]
  ],
+ "sections": [
+  {
+   "id": "sleep",
+   "h": "You need a place to sleep tonight",
+   "items": [
+    "**Go to 42 Chenango St at 5 PM.** There's room for up to 50 people.[s1]",
+    "**Don't wait too long.** Our listing says they stop letting people in at 9 PM, unless DSS or the police send you.",
+    "**You get:** a safe place to sleep, dinner and a light breakfast.[s1]",
+    "**You leave by 9 AM.**[s1]",
+    "**It's full, or you have kids with you?** Call DSS: 607-778-1100, or 607-778-3885 at night and on weekends.",
+    "**Medicine that must stay cold?** Tell them when you check in."
+   ]
+  },
+  {
+   "id": "eat",
+   "h": "You need food",
+   "items": [
+    "**Tuesday dinner, 5 to 6 PM:** a full sit-down meal. Anyone can come.[s2]",
+    "**Wednesday groceries, noon to 5 PM:** no appointment and no ID. They write down your name, age and how many people are in your home.[s2]",
+    "**Soap, toothpaste, pads, laundry soap and toilet paper:** ask on Wednesday. They don't always have it.[s2]"
+   ]
+  },
+  {
+   "id": "learn",
+   "h": "Finish high school",
+   "items": [
+    "The Binghamton school district runs free GED classes in the building on weekdays, 8 AM to 2 PM.[s3] Ask the school district how to join."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need shelter tonight](https://broome.resourcehubs.org/situations/guide/shelter.html): who to call right now.",
+    "[You're sleeping outside](https://broome.resourcehubs.org/situations/guide/sleeping-outside.html): staying safe and getting in.",
+    "[They said no to shelter](https://broome.resourcehubs.org/situations/guide/shelter-denied.html): what to do next.",
+    "[You're hungry](https://broome.resourcehubs.org/situations/guide/food.html): where to eat today.",
+    "[You need a warm place in the day](https://broome.resourcehubs.org/situations/guide/day-warm-place.html): where you can sit.",
+    "[You need a shower or laundry](https://broome.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): where to go."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
    "name": "Overnight Center",
-   "text": "A safe place to sleep for up to 50 unhoused guests a night, with dinner and a light breakfast. Run jointly by the church and the Broome County Urban League.[s1]",
+   "text": "Every night, 5 PM to 9 AM.[s1]",
    "ids": [
-    "P-23069",
-    "P-365",
-    "P-18516"
-   ]
+    "P-365"
+   ],
+   "phone": "607-722-4219"
   },
   {
-   "name": "Community meal",
-   "text": "A free dinner every Tuesday, 5–6 PM, serving about 150 people.[s2]",
+   "name": "Tuesday dinner",
+   "text": "5 to 6 PM.[s2]",
    "ids": [
     "P-23508"
-   ]
+   ],
+   "phone": "607-722-4219"
   },
   {
-   "name": "Food pantry",
-   "text": "Wednesdays, noon–5 PM. No appointment needed and no ID required. They write down your name, age and how many people are in your household.[s2]",
+   "name": "Wednesday groceries",
+   "text": "Noon to 5 PM.[s2]",
    "ids": [
     "P-20360",
     "P-23487"
-   ]
+   ],
+   "phone": "607-722-4219"
   }
  ],
  "locations": [
@@ -74,29 +113,71 @@
    "name": "United Presbyterian Church",
    "address": "42 Chenango St, Binghamton, NY 13901",
    "phone": "607-722-4219",
-   "hours": "Office: Mon, Tue, Thu 9 AM–3 PM; Wed 11:30 AM–5 PM; Fri 9 AM–1 PM",
+   "hours": "Office: Mon, Tue and Thu, 9 AM to 3 PM; Wed, 11:30 AM to 5 PM; Fri, 9 AM to 1 PM",
    "id": "P-2371"
   }
  ],
  "help": [
-  "Come to 42 Chenango St. The overnight center opens at 5 PM.[s1]",
-  "If you need a place to stay after hours, county DSS emergency housing is at 607-778-3885."
+  "For tonight, go to 42 Chenango St at 5 PM.",
+  "If you can't get in, call DSS at 607-778-1100, or 607-778-3885 after hours."
  ],
  "call_ahead": [
-  "The church's site gives no after-hours number for the overnight center, and a county notice from January 2026 named the Addiction Center of Broome County as the operator. Call 607-722-4219 during office hours to confirm current arrangements."
+  "The phone is the church office. It may not be answered at night."
  ],
  "sources": [
   {
-   "t": "United Presbyterian Church — Overnight Center",
+   "t": "United Presbyterian Church: Overnight Center",
    "url": "https://upcbgm.org/overnight/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "United Presbyterian Church — Community Meal and Food Pantry",
+   "t": "United Presbyterian Church: Meal and pantry",
    "url": "https://upcbgm.org/meal/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "United Presbyterian Church: Programs",
+   "url": "https://upcbgm.org/programs-events",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Other places to stay",
+ "partners_intro": "**If this one doesn't work for you.**",
+ "partners": [
+  {
+   "name": "Broome County DSS",
+   "text": "emergency shelter, any time. 607-778-1100, or 607-778-3885 after hours.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Volunteers of America",
+   "text": "men's shelter. DSS has to send you. 607-772-1156.",
+   "org": "volunteers-of-america-upstate-new-york"
+  },
+  {
+   "name": "YWCA Binghamton",
+   "text": "shelter for women. 607-772-0340.",
+   "org": "ywca-binghamton"
+  },
+  {
+   "name": "Binghamton Rescue Mission",
+   "text": "longer-term rooms. 607-201-1030.",
+   "org": "binghamton-rescue-mission"
+  },
+  {
+   "name": "Broome County Urban League",
+   "text": "runs the Overnight Center with the church.",
+   "org": "broome-county-urban-league"
+  }
+ ],
+ "listing_ids": [
+  "P-365",
+  "P-23508",
+  "P-20360",
+  "P-23487",
+  "P-2371"
  ]
 }

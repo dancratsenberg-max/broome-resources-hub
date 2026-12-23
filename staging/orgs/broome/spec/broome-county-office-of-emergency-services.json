@@ -1,99 +1,187 @@
 {
  "name": "Broome County Office of Emergency Services",
- "area": "Safety and emergencies",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-18249",
-  "P-25492",
-  "P-8548",
-  "P-2655",
-  "P-22491"
+ "aka": [
+  "Emergency Management",
+  "OES"
  ],
- "lead": "The Broome County Office of Emergency Services plans for disasters and severe weather, runs emergency communications, and sends **emergency alerts**. Its free **Ready Broome** app puts alerts and preparedness information on your phone.[s1]",
+ "area": "Safety and emergencies",
+ "checked": "Dec 22, 2026",
+ "lead": "**Get free warnings on your phone about storms, floods and other emergencies.** Download the county's Ready Broome app, or text **BROOME** to 333111. The office is **607-778-2170**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "County government"
+   "County office"
+  ],
+  [
+   "Office",
+   "607-778-2170"
   ],
   [
    "Address",
    "153 Lt. Van Winkle Dr, Binghamton, NY 13905"
   ],
   [
-   "Office phone",
-   "607-778-2170"
+   "App",
+   "Ready Broome. Free"
   ],
   [
-   "Emergency Management",
-   "(607) 778-1178"
+   "Text alerts",
+   "BROOME to 333111"
   ],
   [
-   "Website",
-   "https://broomecountyny.gov/readybroome"
+   "Email",
+   "eoc_response@broomecountyny.gov"
   ]
- ],
- "programs": [
-  {
-   "name": "Ready Broome app",
-   "text": "Free for Apple and Android. It has county emergency alerts, National Weather Service alerts, power outage and damage reporting, and road information.[s1]",
-   "ids": [
-    "P-8548"
-   ]
-  },
-  {
-   "name": "Emergency Management",
-   "text": "Disaster planning, flood resources, and the Community Emergency Response Team (CERT), a volunteer group.[s2]",
-   "ids": [
-    "P-25492"
-   ]
-  },
-  {
-   "name": "EMS education",
-   "text": "EMT training classes held at SUNY Broome.",
-   "ids": [
-    "P-2655"
-   ]
-  }
  ],
  "sections": [
   {
    "id": "alerts",
-   "h": "Get alerts by text",
-   "paras": [
-    "New York State also sends free emergency and weather texts. Text your county name to 333111 to sign up.[s3]"
+   "h": "Get warnings",
+   "items": [
+    "**App:** search \"Ready Broome\" on your phone. Then turn on notifications, or it won't warn you.[s1]",
+    "**No smartphone?** Text BROOME to 333111. It's free, but your phone plan may charge for texts.[s2]",
+    "**To stop:** text STOP to 333111.[s2]",
+    "**The app also shows** power outages, road news and safety tips.[s1]"
    ]
+  },
+  {
+   "id": "ready",
+   "h": "Get ready, even with no money",
+   "items": [
+    "**Fill clean jugs with tap water** before a storm.",
+    "**Keep together:** your medicines, ID, a flashlight, a charger and some food you don't have to cook.",
+    "**Know where you'd go** if you had to leave, and how you'd get there.",
+    "**You use medical equipment that plugs in?** Tell NYSEG now: 800-572-1111."
+   ]
+  },
+  {
+   "id": "flood",
+   "h": "In a flood",
+   "items": [
+    "**Leave early if they tell you to.**",
+    "**Don't walk or drive through water.** It's deeper and faster than it looks.",
+    "**After a flood:** take photos before you clean up."
+   ]
+  },
+  {
+   "id": "help",
+   "h": "Help your neighbors",
+   "items": [
+    "**CERT:** free training in fire safety, first aid and light rescue. They meet the 4th Wednesday of most months at 7 PM. Call 607-778-2170.[s3]",
+    "**Become an EMT:** our listing shows county classes at SUNY Broome. Call 607-778-8672."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want to be ready for a storm](https://broome.resourcehubs.org/situations/guide/emergency-prep.html): what to do now.",
+    "[Your power is out](https://broome.resourcehubs.org/situations/guide/outage-equipment.html): safety and medical equipment.",
+    "[You have no heat](https://broome.resourcehubs.org/situations/guide/heat.html): who helps today.",
+    "[Your home was damaged](https://broome.resourcehubs.org/situations/guide/home-hazards.html): who to call.",
+    "[You want to volunteer](https://broome.resourcehubs.org/situations/guide/volunteer.html): places that need you."
+   ]
+  }
+ ],
+ "programs_title": "Services",
+ "programs": [
+  {
+   "name": "Ready Broome app",
+   "text": "Free.[s1]",
+   "ids": [
+    "P-8548"
+   ],
+   "phone": "607-778-2170"
+  },
+  {
+   "name": "Emergency Management",
+   "text": "Planning for storms and floods. Phone from our listing.",
+   "ids": [
+    "P-25492"
+   ],
+   "phone": "607-778-1178"
+  },
+  {
+   "name": "EMT classes",
+   "text": "From our listing. Ask about cost.",
+   "ids": [
+    "P-2655"
+   ],
+   "phone": "607-778-8672"
+  },
+  {
+   "name": "Training center",
+   "text": "3006 Wayne St, Endicott, from our listing.",
+   "ids": [
+    "P-22491"
+   ],
+   "phone": "607-778-2170"
   }
  ],
  "locations": [
   {
-   "name": "Office of Emergency Services",
+   "name": "Emergency Services",
    "address": "153 Lt. Van Winkle Dr, Binghamton, NY 13905",
-   "phone": "607-778-2170; Emergency Management (607) 778-1178",
+   "phone": "607-778-2170",
    "id": "P-18249"
   }
  ],
  "help": [
-  "Download Ready Broome from the App Store or Google Play.[s1]",
-  "For office questions, call 607-778-2170."
+  "For questions, call 607-778-2170.",
+  "This isn't a number for emergencies."
+ ],
+ "call_ahead": [
+  "County offices close on Christmas Day and New Year's Day."
  ],
  "sources": [
   {
-   "t": "Broome County — \"Ready Broome\" app launch",
+   "t": "Broome County: Ready Broome",
    "url": "https://broomecountyny.gov/readybroome",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Broome County — CERT",
-   "url": "https://broomecountyny.gov/e911/cert",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "NYS DHSES — Emergency alerts",
+   "t": "New York State: Emergency alerts",
    "url": "https://www.dhses.ny.gov/emergency-alerts",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County: CERT",
+   "url": "https://broomecountyny.gov/e911/cert",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who helps after a disaster",
+ "partners_intro": "**These places help you recover.**",
+ "partners": [
+  {
+   "name": "American Red Cross",
+   "text": "a place to stay after a fire or flood, any time. 800-733-2767.",
+   "org": "american-red-cross-southern-tier"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "emergency housing and money. 607-778-1100, or 607-778-3885 after hours.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "The Salvation Army",
+   "text": "food and basic needs. 607-722-2987.",
+   "org": "salvation-army-binghamton"
+  },
+  {
+   "name": "211",
+   "text": "who can help with what. 800-901-2180.",
+   "org": "two-one-one-susquehanna-river-region"
+  }
+ ],
+ "listing_ids": [
+  "P-8548",
+  "P-25492",
+  "P-2655",
+  "P-22491",
+  "P-18249"
  ]
 }

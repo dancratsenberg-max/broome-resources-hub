@@ -1,110 +1,246 @@
 {
  "name": "American Red Cross — Southern Tier Chapter",
- "area": "Help right now",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "P-16632",
-  "P-2274",
-  "P-24224",
-  "P-26141",
-  "P-23752",
-  "P-23753",
-  "P-23758",
-  "P-366"
+ "aka": [
+  "Red Cross"
  ],
- "lead": "The American Red Cross Southern Tier Chapter, in Endicott, helps people **after home fires and other disasters**, installs **free smoke alarms**, runs blood drives and a blood donation center, and supports military families.[s1]",
+ "area": "Help right now",
+ "checked": "Dec 22, 2026",
+ "lead": "**Did you just have a fire, flood or other disaster?** Call **800-733-2767**, any time, day or night.[s1] The Red Cross can help with a place to stay for a short time, lost medicine and what to do next.[s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit (American Red Cross)"
+   "Nonprofit"
   ],
   [
-   "Chapter office",
+   "After a fire or disaster",
+   "800-733-2767, day or night"
+  ],
+  [
+   "Military emergency",
+   "877-272-7337, day or night"
+  ],
+  [
+   "Local office",
    "620 E Main St, Endicott, NY 13760"
   ],
   [
-   "Phone",
+   "Office phone",
    "607-785-7207"
   ],
   [
-   "Blood donation",
-   "1-800-RED CROSS"
+   "Give blood",
+   "800-733-2767"
   ],
   [
-   "Website",
-   "https://www.redcross.org/local/new-york/western-new-york.html"
+   "Cost",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "fire",
+   "h": "You had a fire",
+   "items": [
+    "**Make sure everyone is out, and stay out** until the fire department says it's safe.",
+    "**Call 800-733-2767** and tell them you had a home fire.[s2]",
+    "**They can help with:** short-term money for basics, including somewhere to stay. They'll ask questions first to see what you need.[s2]",
+    "**You lost medicine, glasses or medical equipment:** tell them. They can help you replace it.[s2]",
+    "**You're shaken up:** ask to talk with a counselor.[s2]",
+    "**They can't** pay for a new home, drive you places, or help with money for a long time.[s2]",
+    "**You still need housing after that:** go to DSS, 36-42 Main St, Mon to Fri, 8 AM to 4 PM. After hours, call 607-778-3885.",
+    "**Already have a case?** Have your case number ready when you call.[s2]"
+   ]
+  },
+  {
+   "id": "military",
+   "h": "Family emergency, and your person is in the military",
+   "items": [
+    "**Call 877-272-7337,** any time. It's free. They'll get a message to your service member and the command.[s3]",
+    "**Have ready:** their full name, rank, branch, unit, and Social Security number or date of birth.[s3]",
+    "**Also have:** who is sick, hurt or has died, and the name and phone of the hospital, doctor or funeral home.[s3]",
+    "**Money for the trip home:** ask on the same call. Our listing says they can connect you with your branch's aid society."
+   ]
+  },
+  {
+   "id": "alarm",
+   "h": "Free smoke alarms",
+   "items": [
+    "**Ask for one** at [soundthealarm.org/wny](https://soundthealarm.org/wny), or call 607-785-7207.[s4]",
+    "**What happens:** our listing says volunteers put the alarms up for free and help you plan how to get out.",
+    "**Deaf or hard of hearing?** Ask about an alarm that shakes the bed."
+   ]
+  },
+  {
+   "id": "blood",
+   "h": "Give blood or take a class",
+   "items": [
+    "**Blood, platelets and plasma:** 365 Harry L Drive, Johnson City. Make an appointment first: 800-733-2767.[s4]",
+    "**Classes:** CPR, first aid, lifeguarding and swimming.[s1] There may be a fee, so ask."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a place to stay tonight](https://broome.resourcehubs.org/situations/guide/shelter.html): who to call right now.",
+    "[You lost your ID in the fire](https://broome.resourcehubs.org/situations/guide/lost-wallet-id.html): how to replace it.",
+    "[You need furniture and household things](https://broome.resourcehubs.org/situations/guide/furniture-household.html): places that give them away.",
+    "[Your family is in the military](https://broome.resourcehubs.org/situations/guide/military-family.html): help close by.",
+    "[You want to be ready for an emergency](https://broome.resourcehubs.org/situations/guide/emergency-prep.html): a simple plan.",
+    "[You want to volunteer](https://broome.resourcehubs.org/situations/guide/volunteer.html): places that need you."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
-   "name": "Help after a fire or disaster",
-   "text": "Emergency help for people whose home was damaged by fire or another disaster.[s1]"
-  },
-  {
-   "name": "Sound the Alarm",
-   "text": "Free smoke alarm installation. Sign up at soundthealarm.org/wny.[s1]",
+   "name": "Help after a disaster",
+   "text": "Fires, floods and storms. Day or night.[s1] [s2]",
    "ids": [
-    "P-2274"
-   ]
+    "P-366",
+    "P-26093"
+   ],
+   "phone": "800-733-2767"
   },
   {
-   "name": "Blood donation",
-   "text": "Johnson City Blood, Platelet and Plasma Donation Center, 365 Harry L Dr.[s1]",
+   "name": "Free smoke alarms",
+   "text": "Put up in your home at no charge.",
+   "ids": [
+    "P-2274",
+    "P-26308"
+   ],
+   "phone": "607-785-7207"
+  },
+  {
+   "name": "Military families",
+   "text": "Emergency messages and support.[s3]",
+   "ids": [
+    "P-26141",
+    "P-2297"
+   ],
+   "phone": "877-272-7337"
+  },
+  {
+   "name": "Blood donation center",
+   "text": "365 Harry L Drive, Johnson City.[s4]",
    "ids": [
     "P-24224"
-   ]
+   ],
+   "phone": "800-733-2767"
   },
   {
-   "name": "Service to the Armed Forces",
-   "text": "Help for military members, veterans and their families.",
+   "name": "Classes",
+   "text": "CPR, first aid and water safety.[s1]",
    "ids": [
-    "P-26141"
-   ]
+    "P-2660"
+   ],
+   "phone": "607-785-7207"
   },
   {
-   "name": "Volunteering",
-   "text": "Disaster response and other volunteer roles.",
+   "name": "Finding family after a war or disaster",
+   "text": "Our listing shows help tracing relatives in other countries.",
+   "ids": [
+    "P-26071"
+   ],
+   "phone": "607-785-7207"
+  },
+  {
+   "name": "Volunteer",
+   "text": "Disaster help, here or away. Licensed counselors are needed too.",
    "ids": [
     "P-23752",
     "P-23753",
     "P-23758"
-   ]
+   ],
+   "phone": "607-785-7207"
   }
  ],
  "locations": [
   {
    "name": "Southern Tier Chapter",
    "address": "620 E Main St, Endicott, NY 13760",
-   "phone": "607-785-7207[s2]",
+   "phone": "607-785-7207",
+   "hours": "Not posted. Call first",
    "id": "P-16632"
   },
   {
    "name": "Blood donation center",
    "address": "365 Harry L Dr, Johnson City, NY 13790",
-   "phone": "1-800-RED CROSS",
-   "id": "P-24224"
+   "phone": "800-733-2767",
+   "hours": "By appointment"
   }
  ],
  "help": [
-  "After a home fire or other disaster, call 1-800-RED-CROSS (1-800-733-2767), 24 hours a day.[s2]",
-  "Chapter office: 607-785-7207.[s2]",
-  "For a free smoke alarm, sign up at soundthealarm.org/wny.[s1]"
+  "After a fire or disaster, call 800-733-2767.",
+  "Say \"I had a fire and I need help tonight.\"",
+  "For anything else, call 607-785-7207."
  ],
  "call_ahead": [
-  "The chapter page doesn't list office hours. Call before you visit."
+  "Don't go to the Endicott office for help at night. Call 800-733-2767 instead."
  ],
  "sources": [
   {
-   "t": "American Red Cross — Western New York region",
-   "url": "https://www.redcross.org/local/new-york/western-new-york.html",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "American Red Cross — Southern Tier Chapter",
+   "t": "Red Cross: Southern Tier Chapter",
    "url": "https://www.redcross.org/local/new-york/western-new-york/about-us/locations/southern-tier-chapter.html",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Red Cross: Recovery help in Western New York",
+   "url": "https://www.redcross.org/local/new-york/western-new-york/get-help/red-cross-recovery-assistance.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Red Cross: Emergency messages to service members",
+   "url": "https://www.redcross.org/get-help/military-families/emergency-communication.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Red Cross: Western New York",
+   "url": "https://www.redcross.org/local/new-york/western-new-york.html",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps after a fire",
+ "partners_intro": "**The Red Cross covers the first few days. These places can help after that.**",
+ "partners": [
+  {
+   "name": "Broome County DSS",
+   "text": "emergency housing and cash help. After hours, 607-778-3885.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "The Salvation Army",
+   "text": "food, clothes and other basics. 607-722-2987.",
+   "org": "salvation-army-binghamton"
+  },
+  {
+   "name": "Catholic Charities of Broome County",
+   "text": "food and other basics. 607-729-9166.",
+   "org": "catholic-charities-of-broome-county"
+  },
+  {
+   "name": "Broome County Council of Churches",
+   "text": "food and home repair help. 607-724-9130.",
+   "org": "broome-county-council-of-churches"
+  }
+ ],
+ "listing_ids": [
+  "P-366",
+  "P-26093",
+  "P-2274",
+  "P-26308",
+  "P-26141",
+  "P-2297",
+  "P-24224",
+  "P-2660",
+  "P-26071",
+  "P-23752",
+  "P-23753",
+  "P-23758",
+  "P-16632"
  ]
 }

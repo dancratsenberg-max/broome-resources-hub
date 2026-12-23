@@ -1,61 +1,151 @@
 {
  "name": "NYS Office of Victim Services",
- "aka": "OVS",
- "area": "Safety, crisis and survivor support",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-349",
-  "P-577"
+ "aka": [
+  "OVS"
  ],
- "lead": "The New York State Office of Victim Services (OVS) can help **crime victims** pay out-of-pocket costs such as medical and counseling bills, funeral costs and lost wages. It also funds more than 200 local victim assistance programs.[s1]",
+ "area": "Safety, crisis and survivor support",
+ "checked": "Dec 23, 2026",
+ "lead": "**Hurt by a crime in New York? The state may pay your medical bills, counseling, lost pay or moving costs.** You don't need a police report, and it doesn't matter if anyone was arrested.[s2] You have 3 years to ask.[s2] Call **800-247-8035**.",
  "infobox": [
   [
    "Type",
-   "New York State agency"
+   "State agency"
   ],
   [
    "Phone",
-   "1-800-247-8035"
+   "800-247-8035"
   ],
   [
-   "File a claim",
-   "https://ovs.ny.gov/victim-compensation"
+   "Hours",
+   "Mon to Fri, 8 AM to 5 PM"
   ],
   [
-   "Find local help",
-   "https://ovs.ny.gov/connect"
+   "Deadline",
+   "3 years"
   ],
   [
-   "Website",
-   "https://ovs.ny.gov"
+   "Police report",
+   "Not needed"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Victim compensation",
-   "text": "Help with medical and counseling costs, funeral costs and lost wages for people hurt by a crime.[s1]",
-   "ids": [
-    "P-577"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** let someone help you with the form. Our local victim center does this for free. See below.",
+    "**Rather do it alone?** [Apply online](https://ovs.ny.gov/victim-compensation).[s1] If you do it as a guest, you have to finish in one sitting.[s1]",
+    "**Someone died, and you need money for the funeral now?** Say so. They can pay up to $6,000 fast.[s2]"
    ]
   },
   {
-   "name": "Local victim assistance programs",
-   "text": "OVS funds local programs that offer counseling, advocacy, emergency shelter and relocation help. Use OVS Resource Connect to find one.[s1]"
+   "id": "pay",
+   "h": "What it can pay for",
+   "items": [
+    "**Doctor, hospital and counseling bills.**[s1]",
+    "**Lost pay or support,** up to $30,000.[s1]",
+    "**A funeral,** up to $12,000.[s1]",
+    "**Moving to be safe,** up to $2,500.[s1]",
+    "**Fixing or replacing things you can't do without,** up to $2,500.[s1]",
+    "**Cleaning up,** and rides you needed because of the crime.[s1] [s2]"
+   ]
+  },
+  {
+   "id": "noreport",
+   "h": "If you didn't call the police",
+   "items": [
+    "**You can still apply.**[s2]",
+    "**Tell a victim helper, doctor, nurse or counselor.** They can fill out a short form that says what happened.[s2]",
+    "**You don't need a Social Security number.**[s1]"
+   ]
+  },
+  {
+   "id": "late",
+   "h": "If it's been longer than 3 years",
+   "items": [
+    "**Ask anyway.** They can say yes if you had a good reason, like not knowing about this.[s2]"
+   ]
+  },
+  {
+   "id": "keep",
+   "h": "What to keep",
+   "items": [
+    "Every bill and receipt.",
+    "Notes from your job about days you missed.",
+    "Letters from your insurance.",
+    "The date of the crime, and names of anyone who helped."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You were the victim of a crime](https://broome.resourcehubs.org/situations/guide/victim-rights.html): your rights and next steps.",
+    "[You have costs from a crime](https://broome.resourcehubs.org/situations/guide/crime-victim-costs.html): who pays for what.",
+    "[You're being abused](https://broome.resourcehubs.org/situations/guide/abuser.html): help to get safe.",
+    "[You were sexually assaulted](https://broome.resourcehubs.org/situations/guide/sexual-assault.html): help, on your terms.",
+    "[Someone you love was killed](https://broome.resourcehubs.org/situations/guide/community-violence.html): who can help."
+   ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Money for crime victims",
+   "text": "Apply online, by mail or with help.[s1]",
+   "ids": [
+    "P-577",
+    "P-349"
+   ],
+   "phone": "800-247-8035"
+  }
+ ],
+ "locations": [],
  "help": [
-  "Call 1-800-247-8035, or file a claim online.[s1]",
-  "Keep bills, receipts and any police report number."
+  "Call 800-247-8035, or apply at ovs.ny.gov."
  ],
  "call_ahead": [
-  "The OVS home page doesn't list filing deadlines. Ask when you call, and file soon after the crime."
+  "State offices close on Christmas Day and New Year's Day."
  ],
  "sources": [
   {
-   "t": "NYS Office of Victim Services — home page",
-   "url": "https://ovs.ny.gov/",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
+   "t": "NYS Office of Victim Services: Money for victims",
+   "url": "https://ovs.ny.gov/victim-compensation",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "NYS Office of Victim Services: What changed",
+   "url": "https://ovs.ny.gov/compensation-program-updates-victims-and-survivors",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Who can help you apply in Broome",
+ "partners_intro": "**The money comes from the state. These local places help you get it, for free.**",
+ "partners": [
+  {
+   "name": "Crime Victims Assistance Center",
+   "text": "someone to talk to, any time, and help with the form.",
+   "org": "crime-victims-assistance-center"
+  },
+  {
+   "name": "Legal Aid Society",
+   "text": "free legal help. 607-231-5900.",
+   "org": "legal-aid-society-of-mid-new-york"
+  },
+  {
+   "name": "YWCA Binghamton",
+   "text": "a safe place for women and families. 607-772-0340.",
+   "org": "ywca-binghamton"
+  }
+ ],
+ "listing_ids": [
+  "P-577",
+  "P-349"
  ]
 }

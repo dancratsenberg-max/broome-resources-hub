@@ -1,22 +1,15 @@
 {
  "name": "Binghamton Vet Center",
- "area": "Veterans and military families",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-527",
-  "P-23570",
-  "P-26063",
-  "P-7754",
-  "P-7755",
-  "P-7756",
-  "P-7757",
-  "P-7758"
+ "aka": [
+  "Vet Center"
  ],
- "lead": "The Binghamton Vet Center gives **free, confidential counseling** to veterans, service members and their families, including readjustment, family and military sexual trauma counseling. You don't need to be enrolled in VA health care, and any discharge character is accepted.[s1]",
+ "area": "Veterans and military families",
+ "checked": "Dec 22, 2026",
+ "lead": "**Free, private counseling for veterans, service members and their families.** You don't have to be signed up for VA health care, and **any kind of discharge is OK**. Call **607-722-2393**, or 877-927-8387 day or night.[s1]",
  "infobox": [
   [
    "Type",
-   "U.S. Department of Veterans Affairs"
+   "VA counseling center"
   ],
   [
    "Address",
@@ -27,56 +20,123 @@
    "607-722-2393"
   ],
   [
-   "24/7 Vet Center Call Center",
+   "Day or night",
    "877-927-8387"
   ],
   [
    "Hours",
-   "Mon–Fri 8 AM–4:30 PM"
+   "Mon to Fri, 8 AM to 4:30 PM"
+  ],
+  [
+   "Evenings",
+   "Sometimes. Call to ask"
   ],
   [
    "Cost",
    "Free"
-  ],
-  [
-   "Website",
-   "https://www.va.gov/binghamton-vet-center/"
   ]
  ],
+ "sections": [
+  {
+   "id": "who",
+   "h": "Can you go?",
+   "items": [
+    "**You served in a combat zone,** or flew drones in support of combat.[s1]",
+    "**You cared for the wounded or the dead** in a war.[s1]",
+    "**You responded to a national emergency or disaster** while serving.[s1]",
+    "**You were sexually assaulted or harassed in the military.** It doesn't matter when you served.[s1]",
+    "**You're using the GI Bill** or VA job training (VR&E).[s1]",
+    "**You're in the Guard or Reserve** and your service is weighing on you.[s1]",
+    "**You're family.** You can come when it helps your veteran, or after a death on active duty or by suicide.[s1]",
+    "**Not sure?** Call and ask. They'll work it out with you."
+   ]
+  },
+  {
+   "id": "what",
+   "h": "What they help with",
+   "items": [
+    "**Hard things:** PTSD, depression, anxiety, anger, grief and trauma.[s1]",
+    "**Your relationship or family:** couples and family counseling.[s1]",
+    "**Military sexual trauma:** you can ask for a man or a woman as your counselor.[s1]",
+    "**Getting settled after service:** VA benefits, claims, school and housing.[s1]",
+    "**Drinking, drugs or no place to live:** they'll connect you with help.[s1]",
+    "**Can't come in?** You can talk by phone or video.[s1]",
+    "**Groups and classes:** yoga, anger management, communication skills, and a series called 2nd Half of Life.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Your DD-214, deployment orders, or anything that shows your service.[s1]",
+    "**Don't have papers?** Come anyway. Staff can help you prove your service.[s1]"
+   ]
+  },
+  {
+   "id": "there",
+   "h": "Getting there",
+   "items": [
+    "**By bus:** it's across the street from the BC Transit hub.[s1]",
+    "**By car:** there are meters on the street, near the State Street garage.[s1]",
+    "**Need a ride?** Call 855-373-4040 and ask about free rides to veteran appointments.[s1]",
+    "**Wednesdays, 9 AM to 3 PM:** their van is at the Broome County Veteran Resource Center, 11 Frederick St.[s1]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're having nightmares or flashbacks](https://broome.resourcehubs.org/situations/guide/ptsd-trauma.html): help that works.",
+    "[You just want to talk to someone](https://broome.resourcehubs.org/situations/guide/counseling.html): where to start.",
+    "[Your discharge wasn't honorable](https://broome.resourcehubs.org/situations/guide/discharge-upgrade.html): asking for a change.",
+    "[You're filing a VA claim](https://broome.resourcehubs.org/situations/guide/va-claims.html): step by step.",
+    "[You've lost someone](https://broome.resourcehubs.org/situations/guide/grief-support.html): counseling and groups.",
+    "[You need a place to live](https://broome.resourcehubs.org/situations/guide/veteran-housing.html): help for veterans."
+   ]
+  }
+ ],
+ "programs_title": "Services",
  "programs": [
   {
-   "name": "Readjustment counseling",
-   "text": "Help returning to civilian life, including VA benefits, claims, education and housing.[s1]",
+   "name": "One-on-one counseling",
+   "text": "For combat stress, trauma, grief and coming home.[s1]",
    "ids": [
-    "P-23570"
-   ]
+    "P-23570",
+    "P-26063"
+   ],
+   "phone": "607-722-2393"
   },
   {
    "name": "Couples and family counseling",
-   "text": "When it supports the veteran's or service member's goals.[s1]",
+   "text": "When it helps the veteran or service member.[s1]",
    "ids": [
     "P-7756",
     "P-7755"
-   ]
+   ],
+   "phone": "607-722-2393"
   },
   {
-   "name": "Military sexual trauma (MST) counseling",
-   "text": "Confidential, with male and female counselors. Anyone who experienced MST is eligible, whatever their era of service.[s1]"
+   "name": "Military sexual trauma",
+   "text": "For anyone who went through it, from any era.[s1]",
+   "ids": [],
+   "phone": "607-722-2393"
   },
   {
-   "name": "Bereavement counseling",
-   "text": "For families after an active-duty death, a death while the veteran was using Vet Center services, or a death by suicide.[s1]",
+   "name": "After a death",
+   "text": "Counseling for families.[s1]",
    "ids": [
     "P-7757"
-   ]
+   ],
+   "phone": "607-722-2393"
   },
   {
    "name": "Groups and workshops",
-   "text": "Peer groups, a community volunteering group, and the \"2nd Half of Life\" workshops.",
+   "text": "Our listing also shows a volunteer group for veterans.",
    "ids": [
     "P-7754",
     "P-7758"
-   ]
+   ],
+   "phone": "607-722-2393"
   }
  ],
  "locations": [
@@ -84,20 +144,64 @@
    "name": "Binghamton Vet Center",
    "address": "53 Chenango St, Binghamton, NY 13901",
    "phone": "607-722-2393",
-   "hours": "Mon–Fri 8 AM–4:30 PM",
+   "hours": "Mon to Fri, 8 AM to 4:30 PM",
    "id": "P-527"
+  },
+  {
+   "name": "Mobile Vet Center",
+   "address": "Broome County Veteran Resource Center, 11 Frederick St, Binghamton, NY 13901",
+   "phone": "607-722-2393",
+   "hours": "Wednesdays, 9 AM to 3 PM"
   }
  ],
  "help": [
-  "Walk in during office hours on your first visit, or call 607-722-2393.[s1]",
-  "After hours, the Vet Center Call Center is open 24/7 at 877-927-8387.[s1]"
+  "Call 607-722-2393, or walk in on a weekday.",
+  "Say \"I served, and I'd like to talk to someone.\" That's enough to start.",
+  "At night or on a weekend, call 877-927-8387."
+ ],
+ "call_ahead": [
+  "Closed Christmas Day and New Year's Day. The day-or-night line stays open."
  ],
  "sources": [
   {
-   "t": "VA — Binghamton Vet Center",
+   "t": "VA: Binghamton Vet Center",
    "url": "https://www.va.gov/binghamton-vet-center/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else helps veterans",
+ "partners_intro": "**Vet Centers are a federal program. This one gives the counseling. These offices help with the rest.**",
+ "partners": [
+  {
+   "name": "Binghamton VA Clinic",
+   "text": "doctors, medicine and mental health care. 607-772-9100.",
+   "org": "binghamton-va-clinic"
+  },
+  {
+   "name": "Broome County Veterans Service Agency",
+   "text": "help with claims, benefits and papers. 607-778-2147.",
+   "org": "broome-county-veterans-service-agency"
+  },
+  {
+   "name": "Tiny Homes for Veterans",
+   "text": "housing for veterans who are homeless.",
+   "org": "tiny-homes-for-veterans"
+  },
+  {
+   "name": "Broome veterans posts",
+   "text": "VFW and American Legion posts near you.",
+   "org": "broome-veterans-posts"
+  }
+ ],
+ "listing_ids": [
+  "P-23570",
+  "P-26063",
+  "P-7756",
+  "P-7755",
+  "P-7757",
+  "P-7754",
+  "P-7758",
+  "P-527"
  ]
 }

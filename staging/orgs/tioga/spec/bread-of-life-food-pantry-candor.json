@@ -1,36 +1,31 @@
 {
  "name": "Bread of Life Food Pantry (Candor)",
- "aka": "Resource Center of Candor food pantry",
+ "aka": [
+  "Resource Center of Candor"
+ ],
  "area": "Food and emergency help",
- "checked": "Dec 18, 2026",
- "own_ids": [
-  "TI-2045"
- ],
- "listing_ids": [
-  "TI-2045",
-  "TI-4110"
- ],
- "lead": "Bread of Life Food Pantry is an emergency food pantry in Candor, run by the **Resource Center of Candor**. It is a Food Bank of the Southern Tier partner and **serves anyone**, no matter where they live or work.[s1][s2]",
+ "checked": "Dec 23, 2026",
+ "lead": "**A food pantry in Candor for anyone, no matter where you live or work.**[s1] It's open Wednesdays, 3 to 5:30 PM, the county's list says.[s1] They may also deliver, and have diapers.[s1] Call **607-354-1174** first.",
  "infobox": [
   [
    "Type",
-   "Emergency food pantry"
-  ],
-  [
-   "Address",
-   "1 Water Street, Candor, NY 13743"
+   "Food pantry"
   ],
   [
    "Phone",
-   "(607) 354-1174 or (607) 659-3343"
+   "607-354-1174"
+  ],
+  [
+   "Address",
+   "1 Water St, Candor"
   ],
   [
    "Hours",
-   "Wednesday 3:00–5:30 p.m. Call first"
+   "Wednesday, 3 to 5:30 PM"
   ],
   [
-   "Serves",
-   "Anyone; no residency rule"
+   "Diapers",
+   "Yes. Ask for your size"
   ],
   [
    "Cost",
@@ -39,46 +34,103 @@
  ],
  "sections": [
   {
-   "id": "who",
-   "h": "Who it helps",
-   "paras": [
-    "Anyone who needs emergency food. The pantry states no residency rule.[s2]"
-   ]
-  },
-  {
-   "id": "use",
-   "h": "How to use it",
+   "id": "start",
+   "h": "Where to start",
    "items": [
-    "**Come to 1 Water Street in Candor** on Wednesday between 3:00 and 5:30 p.m.[s1][s3]",
-    "**Call ahead** if you can, especially in bad weather or holiday weeks."
+    "**First step:** call 607-354-1174 and ask, \"Are you open this Wednesday?\"",
+    "**Can't get there?** Ask if they'll bring it to you.",
+    "**Need food before Wednesday?** Use the list below."
    ]
   },
   {
-   "id": "bring",
-   "h": "What to bring",
-   "paras": [
-    "No requirements are published. Ask the Resource Center of Candor about anything beyond food."
+   "id": "get",
+   "h": "What they have",
+   "items": [
+    "**Food and diapers.**[s1]",
+    "**Pet food, soap and things for the house,** our listing says."
+   ]
+  },
+  {
+   "id": "go",
+   "h": "When you go",
+   "items": [
+    "**Look for the old auction barn,** across from the Candor Post Office, our listing says.",
+    "**Bring bags.**",
+    "**You can stay in your car or go in,** our listing says."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food tonight](https://tioga.resourcehubs.org/situations/guide/hungry-night-weekend.html): who's open.",
+    "[You need food and have no ID](https://tioga.resourcehubs.org/situations/guide/food-no-id.html): where to go.",
+    "[You need baby things](https://tioga.resourcehubs.org/situations/guide/baby-supplies.html): diapers, cribs and clothes.",
+    "[You want help buying groceries](https://tioga.resourcehubs.org/situations/guide/snap-help.html): how to get SNAP.",
+    "[You need pet food](https://tioga.resourcehubs.org/situations/guide/pet-basics.html): where to get it."
    ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Food pantry",
+   "text": "Wednesdays.[s1]",
+   "ids": [
+    "TI-2045",
+    "TI-4110"
+   ],
+   "phone": "607-354-1174"
+  }
+ ],
+ "locations": [
+  {
+   "name": "Bread of Life Food Pantry",
+   "address": "1 Water St, Candor, NY 13743",
+   "phone": "607-354-1174",
+   "hours": "Wed, 3 to 5:30 PM"
+  }
+ ],
+ "help": [
+  "Call 607-354-1174, then go Wednesday at 3."
+ ],
+ "call_ahead": [
+  "Wednesday, December 30 is between holidays. Call to be sure they're open."
+ ],
  "sources": [
   {
-   "t": "211 New York",
-   "url": "https://search.211newyork.org/",
+   "t": "Tioga County: Food pantries and meals, 2024 list",
+   "url": "https://tiogacountyny.com/media/w1bfu5rm/tioga-county-pantries-and-meal-sites.pdf",
    "kind": "public",
-   "checked": "Dec 18, 2026"
-  },
-  {
-   "t": "Food Bank of the Southern Tier partner map",
-   "url": "https://www.foodbankst.org/",
-   "kind": "public",
-   "checked": "Dec 18, 2026"
-  },
-  {
-   "t": "Town of Candor newsletter",
-   "url": "",
-   "kind": "public",
-   "checked": "Dec 18, 2026"
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Other food in Tioga County",
+ "partners_intro": "**You can go to more than one.**",
+ "partners": [
+  {
+   "name": "Food pantries in Tioga",
+   "text": "who's open, by town.",
+   "org": "tioga-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Food Bank of the Southern Tier",
+   "text": "a map of free food near you.",
+   "org": "food-bank-of-the-southern-tier"
+  },
+  {
+   "name": "Catholic Charities",
+   "text": "food and other help in Owego.",
+   "org": "catholic-charities-tompkins-tioga"
+  },
+  {
+   "name": "Tioga County DSS",
+   "text": "where you apply for SNAP. 607-687-8300.",
+   "org": "tioga-county-dss"
+  }
+ ],
+ "listing_ids": [
+  "TI-2045",
+  "TI-4110"
  ]
 }

@@ -1,16 +1,13 @@
 {
  "name": "Mental Health Association in Jefferson County",
- "aka": "MHA",
- "area": "Recovery and mental health",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "JE-4983",
-  "JE-4812",
-  "JE-8026",
-  "JE-9186",
-  "JE-9932"
+ "aka": [
+  "MHA",
+  "MHAJC",
+  "Bridges"
  ],
- "lead": "The Mental Health Association in Jefferson County (also known as MHA) runs a **peer-led drop-in center** for people in recovery and a **warmline** for peer support, plus housing help for people who are homeless.[s1]",
+ "area": "Recovery and mental health",
+ "checked": "Dec 22, 2026",
+ "lead": "**A place in Watertown to drop in, be around people, and talk with someone who's been through it too.** You can send yourself. You don't need a doctor's note. Go to 425 Washington St, or call **315-788-0970** and press 4.[s1]",
  "infobox": [
   [
    "Type",
@@ -22,70 +19,194 @@
   ],
   [
    "Phone",
-   "(315) 788-0970"
+   "315-788-0970, press 4 for the drop-in center"
   ],
   [
-   "Website",
-   "https://www.mhajc.org"
+   "Drop-in hours",
+   "Mon to Fri, 8:30 AM to 3:30 PM"
+  ],
+  [
+   "In a crisis",
+   "315-782-2327, 24 hours"
   ]
  ],
+ "sections": [
+  {
+   "id": "crisis",
+   "h": "If you're in crisis",
+   "items": [
+    "**This isn't a crisis center.** Call the county's mobile crisis team, 315-782-2327, any time. They can come to you.[s1]",
+    "**You can also walk in** to 650 State St, Watertown, any time, day or night. 315-755-1251.[s1]",
+    "**Someone is hurt, or took too much:** go to an emergency room."
+   ]
+  },
+  {
+   "id": "drop",
+   "h": "The drop-in center (Bridges)",
+   "items": [
+    "**What it is:** a relaxed place run by people who are in recovery themselves.[s1]",
+    "**When:** Monday to Friday, 8:30 AM to 3:30 PM. Come any time, or call first.[s1]",
+    "**First time?** You can just say, “I'm new. What do you do here?”"
+   ]
+  },
+  {
+   "id": "more",
+   "h": "Other help to ask about",
+   "items": [
+    "**Someone to talk to by phone:** ask about the warmline when you call.",
+    "**You're homeless and have a mental health diagnosis:** our listing shows a housing program here. Call 315-788-0970.",
+    "**Help at home, at work or at school:** our listings show peer support, job help, family support and respite. Most need a certain kind of Medicaid. Ask if you can get them.",
+    "**You're a parent who needs support:** ask about the Agape Project."
+   ]
+  },
+  {
+   "id": "doc",
+   "h": "If you need a counselor or medicine",
+   "items": [
+    "**Go to a clinic for that.** Citizen Advocates, 650 State St, takes walk-ins 24 hours. 315-755-1251.[s1]",
+    "**Community Clinic,** 211 J.B. Wise Pl, Watertown, takes walk-ins during open hours. 315-782-7445.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Nothing, for the drop-in center.",
+    "For housing or other programs: ID, your Medicaid card, and any letters about your diagnosis or where you're staying."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're in crisis](https://jefferson.resourcehubs.org/situations/guide/crisis.html): every number, day or night.",
+    "[You want to talk to someone who's been there](https://jefferson.resourcehubs.org/situations/guide/talk-to-peer.html): the drop-in center.",
+    "[You need counseling](https://jefferson.resourcehubs.org/situations/guide/counseling.html): where to walk in.",
+    "[You need shelter](https://jefferson.resourcehubs.org/situations/guide/shelter.html): ask about the housing program.",
+    "[You take care of someone with a mental illness](https://jefferson.resourcehubs.org/situations/guide/mental-illness-caregiver.html): ask about family support.",
+    "[You want to make friends](https://jefferson.resourcehubs.org/situations/guide/make-friends.html): drop in."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
  "programs": [
   {
-   "name": "Drop-In Center / Bridges",
-   "text": "An informal, peer-driven recovery space. Monday to Friday 8:30 AM–3:30 PM; drop in or call (315) 788-0970 option 4.[s1]",
+   "name": "Main office",
+   "text": "General questions.",
+   "ids": [
+    "JE-4983",
+    "JE-9371"
+   ],
+   "phone": "315-788-0970"
+  },
+  {
+   "name": "Drop-in center",
+   "text": "Mon to Fri, 8:30 AM to 3:30 PM.[s1]",
    "ids": [
     "JE-4812",
     "JE-9186",
     "JE-9932"
-   ]
+   ],
+   "phone": "315-788-0970, press 4"
   },
   {
-   "name": "Warmline",
-   "text": "A number to call for peer support during MHA's operating hours: (315) 788-0970, option 8.[s1]"
-  },
-  {
-   "name": "HUD homeless programs",
-   "text": "",
+   "name": "Housing",
+   "text": "For homeless adults with a mental health diagnosis.",
    "ids": [
     "JE-8026"
-   ]
+   ],
+   "phone": "315-788-0970"
   },
   {
-   "name": "Adult home and community services",
-   "text": "Our listings also show adult home and community-based services at 425 Washington Street, including peer supports, family support, habilitation, job help and a respite program. Call to ask what's available.",
+   "name": "Help at home, work and school",
+   "text": "Call and ask what you can get.",
    "ids": [
-    "JE-10013",
     "JE-9914",
     "JE-9926",
     "JE-9927",
     "JE-9928",
     "JE-9929",
     "JE-9930",
-    "JE-9931"
-   ]
+    "JE-9931",
+    "JE-10013"
+   ],
+   "phone": "315-788-0970"
+  },
+  {
+   "name": "Parents",
+   "text": "The Agape Project.",
+   "ids": [
+    "JE-9400"
+   ],
+   "phone": "315-788-0970"
   }
  ],
  "locations": [
   {
-   "name": "MHA",
+   "name": "Main office and drop-in center",
    "address": "425 Washington St, Watertown, NY 13601",
-   "phone": "(315) 788-0970",
-   "hours": "Drop-in Mon–Fri 8:30 AM–3:30 PM",
-   "id": "JE-4983"
+   "phone": "315-788-0970",
+   "hours": "Drop-in: Mon to Fri, 8:30 AM to 3:30 PM"
   }
  ],
  "help": [
-  "Call (315) 788-0970 or drop in during center hours.[s1]"
+  "Drop in at 425 Washington St, or call 315-788-0970."
  ],
  "call_ahead": [
-  "MHA's own website wasn't readable when we checked; details come from the state's Jefferson County resource guide."
+  "Call before you go this week. Holiday hours may be different."
  ],
  "sources": [
   {
-   "t": "NYS OMH — Central NY Jefferson resource guide",
-   "url": "https://omh.ny.gov/omhweb/Regional Resource Guides/cny-jefferson-resource-guide.pdf",
+   "t": "New York State Office of Mental Health: Jefferson County guide, June 2026",
+   "url": "https://omh.ny.gov/omhweb/regional-resource-guides/cny-jefferson-resource-guide.pdf",
    "kind": "public",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "JE-4983",
+  "JE-9371",
+  "JE-4812",
+  "JE-9186",
+  "JE-9932",
+  "JE-8026",
+  "JE-9914",
+  "JE-9926",
+  "JE-9927",
+  "JE-9928",
+  "JE-9929",
+  "JE-9930",
+  "JE-9931",
+  "JE-10013",
+  "JE-9400"
+ ],
+ "partners_title": "Other places for support",
+ "partners_intro": "**You can go to more than one.**",
+ "partners": [
+  {
+   "name": "Jefferson County Community Services",
+   "text": "where to start if you don't know who to call. 315-785-3283.",
+   "org": "jefferson-county-community-services"
+  },
+  {
+   "name": "Family Counseling Service of Northern New York",
+   "text": "counseling for adults, kids and families. 315-782-4483.",
+   "org": "family-counseling-service-of-nny"
+  },
+  {
+   "name": "Watertown Vet Center",
+   "text": "free counseling for veterans and their families. 315-782-5479.",
+   "org": "watertown-vet-center"
+  },
+  {
+   "name": "Thrive Wellness and Recovery",
+   "text": "recovery help. 315-788-1530.",
+   "org": "thrive-wellness-and-recovery"
+  },
+  {
+   "name": "Samaritan Addiction Services",
+   "text": "treatment for drinking or drugs. 315-779-5074.",
+   "org": "samaritan-addiction-services"
   }
  ]
 }

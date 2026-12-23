@@ -1,104 +1,305 @@
 {
  "name": "The Salvation Army — Binghamton",
- "area": "Food and basic needs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-225",
-  "P-14641",
-  "P-15033",
-  "P-18404",
-  "P-224",
-  "P-23765",
-  "P-25432",
-  "P-8561",
-  "P-27285",
-  "P-8554",
-  "P-26268",
-  "P-26269"
+ "aka": [
+  "Salvation Army Binghamton Corps"
  ],
- "lead": "The Salvation Army's Binghamton Corps helps area residents with a wide range of **basic needs**: food, meals, hygiene items and emergency help.[s1][s2]",
+ "area": "Food and basic needs",
+ "checked": "Dec 22, 2026",
+ "lead": "**Free hot meals, groceries and hygiene items** in downtown Binghamton. Call **607-722-2987**.[s1] Dinner may start as early as 4 PM, so **get there by 4**.",
  "infobox": [
   [
    "Type",
-   "Nonprofit (church and social services)"
+   "Church and charity"
+  ],
+  [
+   "Address",
+   "86 Walnut St, Binghamton, NY 13901"
   ],
   [
    "Phone",
-   "(607) 722-2987"
+   "607-722-2987"
   ],
   [
-   "Hours",
-   "9 AM–3 PM (general)"
+   "Office",
+   "9 AM to 3 PM"
   ],
   [
-   "Website",
-   "https://www.salvationarmyusa.org/ny/binghamton/washington-street-corps/"
+   "Groceries",
+   "Mon to Fri, 10 AM to 12:30 PM. Call first on Wednesday"
+  ],
+  [
+   "Cost",
+   "Free"
   ]
  ],
+ "sections": [
+  {
+   "id": "eat",
+   "h": "Eat today",
+   "items": [
+    "**Breakfast:** Mon to Fri, 9:30 to 10:30 AM.[s1]",
+    "**Dinner:** their website says every day, 4:30 to 5:30 PM.[s1] 211's list says Thursday to Monday, 4 to 5 PM.[s2] Go at 4, and **call first on Tuesday or Wednesday**.",
+    "**Dinner on Tuesday, if they're closed:** United Presbyterian Church, 42 Chenango St, 5 to 6 PM.[s2]",
+    "**Dinner on Wednesday, if they're closed:** Tabernacle Church, 83 Main St, 5 to 6 PM.[s2]"
+   ]
+  },
+  {
+   "id": "food",
+   "h": "Groceries and hygiene items",
+   "items": [
+    "**Food pantry:** Mon to Fri, 10 AM to 12:30 PM.[s1] 211's list leaves out Wednesday, so call first that day.[s3]",
+    "**Hygiene pantry:** same hours. Soap, toothpaste and things like that.[s1]"
+   ]
+  },
+  {
+   "id": "door",
+   "h": "Which door?",
+   "items": [
+    "Their website gives two addresses: 86 Walnut St, and 127 to 131 Washington St.[s1] [s4] Call and ask which door is open for what you need.",
+    "Our listing shows the dining room is through the back entrance."
+   ]
+  },
+  {
+   "id": "more",
+   "h": "Other help",
+   "items": [
+    "**You're short on something basic:** ask about emergency help. Our listing shows this can include vouchers for clothes and household goods at the thrift store.",
+    "**You want a steady person to help you get ahead:** ask for Pathway of Hope.[s1]",
+    "**Christmas gifts for kids (Angel Tree):** sign-up is usually in October and early November."
+   ]
+  },
+  {
+   "id": "rehab",
+   "h": "Live-in recovery program",
+   "items": [
+    "**What it is:** about 6 months of housing, meals, counseling and work, with worship services. It's at 3 to 9 Griswold St, Binghamton. 607-723-5381.[s5] [s6]",
+    "**Cost:** usually free, and you don't need insurance.[s6]",
+    "**Who can go:** adults 21 to 65 who can work up to 8 hours a day. You have to pass a drug test and a breath test when you arrive. Rules can differ, so ask.[s6]",
+    "**Don't quit drinking or benzos cold to pass the test.** Stopping suddenly can kill you. Call the UHS addiction crisis line first, day or night: **607-762-2257**.[s7]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Nothing for a meal.",
+    "For groceries, bring ID for everyone in your home if you have it. If you don't, go anyway and ask."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need food today](https://broome.resourcehubs.org/situations/guide/hungry-night-weekend.html): nights and weekends too.",
+    "[You don't have ID](https://broome.resourcehubs.org/situations/guide/food-no-id.html): pantries that will still help.",
+    "[You need a shower or soap](https://broome.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): where to go.",
+    "[You need a bed tonight](https://broome.resourcehubs.org/situations/guide/shelter.html): who to call.",
+    "[You have no money today](https://broome.resourcehubs.org/situations/guide/no-money-today.html): food, rides and basics.",
+    "[You need clothes](https://broome.resourcehubs.org/situations/guide/clothing.html): free closets.",
+    "[You want to stop using](https://broome.resourcehubs.org/situations/guide/recovery-homeless.html): places that take you when you have no home."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
  "programs": [
   {
-   "name": "Hygiene pantry",
-   "text": "Hygiene items at 127–131 Washington St, Mon–Fri 10 AM–12:30 PM.[s2]"
+   "name": "Meals",
+   "text": "Go at 4 PM for dinner.[s1] [s2]",
+   "ids": [
+    "P-23765",
+    "P-26268",
+    "P-26482"
+   ],
+   "phone": "607-722-2987"
   },
   {
-   "name": "Food pantries",
-   "text": "Food pantry help in Binghamton, plus monthly sites in Binghamton and Johnson City. Call for the current schedule.",
+   "name": "Food and hygiene pantry",
+   "text": "10 AM to 12:30 PM.[s1]",
    "ids": [
     "P-18404",
-    "P-224",
     "P-27285",
+    "P-25432",
+    "P-26269",
+    "P-224"
+   ],
+   "phone": "607-722-2987"
+  },
+  {
+   "name": "Main office",
+   "text": "9 AM to 3 PM.[s1]",
+   "ids": [
+    "P-14641"
+   ],
+   "phone": "607-722-2987"
+  },
+  {
+   "name": "Emergency help",
+   "text": "Basics when you're stuck.",
+   "ids": [
+    "P-225",
+    "P-25801",
+    "P-25725"
+   ],
+   "phone": "607-722-2987"
+  },
+  {
+   "name": "Holidays",
+   "text": "Holiday meals and gifts for kids.",
+   "ids": [
     "P-8554",
-    "P-26268",
-    "P-26269"
-   ]
+    "P-8561"
+   ],
+   "phone": "607-722-2987"
   },
   {
-   "name": "Soup kitchen dinner",
-   "text": "Evening meal at 131 Washington St.",
+   "name": "Older adults, camps and other programs",
+   "text": "Ask what's running now.",
    "ids": [
-    "P-23765"
-   ]
+    "P-26191",
+    "P-25896",
+    "P-25984",
+    "P-25905"
+   ],
+   "phone": "607-722-2987"
   },
   {
-   "name": "Emergency assistance and thrift",
-   "text": "Help with basic needs, and the thrift store.",
+   "name": "Live-in recovery program",
+   "text": "3 to 9 Griswold St, Binghamton.[s5]",
    "ids": [
-    "P-225"
-   ]
+    "P-500"
+   ],
+   "phone": "607-723-5381"
+  },
+  {
+   "name": "Family Stores (thrift)",
+   "text": "5 Griswold St, Binghamton, and 711 E Main St, Endicott.[s5]",
+   "ids": [
+    "P-4274",
+    "P-25945"
+   ],
+   "phone": "1-800-728-7825"
   }
  ],
  "locations": [
   {
-   "name": "Washington Street (assistance, hygiene pantry, meals)",
-   "address": "127–131 Washington St, Binghamton, NY 13901",
-   "phone": "(607) 722-2987",
-   "id": "P-15033"
+   "name": "Meals, pantry and office",
+   "address": "86 Walnut St, Binghamton, NY 13901",
+   "phone": "607-722-2987",
+   "hours": "Office 9 AM to 3 PM"
   },
   {
-   "name": "Walnut Street",
-   "address": "86 Walnut St, Binghamton, NY",
-   "phone": "(607) 722-2987",
-   "id": "P-14641"
+   "name": "Recovery program and Family Store",
+   "address": "3 to 9 Griswold St, Binghamton, NY 13904",
+   "phone": "607-723-5381",
+   "hours": "Call for hours"
   }
  ],
  "help": [
-  "Call (607) 722-2987 for today's food and meal times.[s1]"
+  "For food, go during the hours above. If it's Tuesday or Wednesday, call first.",
+  "For anything else, call 607-722-2987 between 9 AM and 3 PM."
  ],
  "call_ahead": [
-  "The Salvation Army's own page lists its services as \"loading\" and gives only general hours, so pantry and meal times here come from other listings. Call before you go."
+  "Meal and pantry times change in holiday weeks."
  ],
  "sources": [
   {
-   "t": "The Salvation Army — Binghamton Corps",
-   "url": "https://www.salvationarmyusa.org/ny/binghamton/washington-street-corps/",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "The Salvation Army Eastern USA — Binghamton",
+   "t": "Salvation Army Binghamton: Home",
    "url": "https://easternusa.salvationarmy.org/empire/binghamton/home/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "211: Broome County community meals, October 6, 2026",
+   "url": "https://helpme211.org/wp-content/uploads/Broome-County-Community-Meals-NEW-1.pdf",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "211: Broome County food pantries, November 11, 2026",
+   "url": "https://helpme211.org/wp-content/uploads/Broome-County-Food-Pantries-2.pdf",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Salvation Army: Binghamton Corps",
+   "url": "https://easternusa.salvationarmy.org/empire/binghamton/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Salvation Army: Binghamton Adult Rehabilitation Center",
+   "url": "https://binghamtonarc.salvationarmy.org",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Salvation Army: Adult Rehabilitation Centers",
+   "url": "https://www.salvationarmyusa.org/recovery/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County: Alcohol and substance use services",
+   "url": "https://broomecountyny.gov/mh/alcohol&substanceuseservices",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else offers this",
+ "partners_intro": "Free food, a bed or treatment is offered in more than one place. If one says no, call the next.",
+ "partners": [
+  {
+   "name": "Food pantries and meals, by day and town",
+   "text": "every free meal and pantry in Broome County.",
+   "org": "broome-food-pantries-and-community-meals"
+  },
+  {
+   "name": "Catholic Charities of Broome County",
+   "text": "two food pantries, and help with housing. 607-729-9166.",
+   "org": "catholic-charities-of-broome-county"
+  },
+  {
+   "name": "Overnight Center at United Presbyterian Church",
+   "text": "a warm place to sleep, 5 PM to 9 AM, 42 Chenango St. 607-722-4219.",
+   "org": "united-presbyterian-church-overnight-center"
+  },
+  {
+   "name": "Binghamton Rescue Mission",
+   "text": "homes for men and women who've been homeless. 607-201-1030.",
+   "org": "binghamton-rescue-mission"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "SNAP, cash help and emergency housing. 607-778-1100.",
+   "org": "broome-county-dss"
+  },
+  {
+   "name": "Fairview Recovery Services",
+   "text": "live-in treatment. 607-722-8987.",
+   "org": "fairview-recovery-services"
+  }
+ ],
+ "listing_ids": [
+  "P-23765",
+  "P-26268",
+  "P-26482",
+  "P-18404",
+  "P-27285",
+  "P-25432",
+  "P-26269",
+  "P-224",
+  "P-14641",
+  "P-225",
+  "P-25801",
+  "P-25725",
+  "P-8554",
+  "P-8561",
+  "P-26191",
+  "P-25896",
+  "P-25984",
+  "P-25905",
+  "P-500",
+  "P-4274",
+  "P-25945"
  ]
 }

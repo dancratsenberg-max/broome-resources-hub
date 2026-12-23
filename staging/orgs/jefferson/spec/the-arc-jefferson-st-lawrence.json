@@ -1,96 +1,322 @@
 {
  "name": "The Arc Jefferson-St. Lawrence",
  "aka": [
-  "The Arc JSL"
+  "The Arc JSL",
+  "Jefferson Rehabilitation Center",
+  "JRC"
  ],
  "area": "Disability services",
- "checked": "Dec 21, 2026",
- "listing_ids": [
-  "JE-4805",
-  "JE-5325"
- ],
- "lead": "The Arc Jefferson-St. Lawrence serves **children and adults with developmental disabilities and their families**. It offers early childhood programs, a clinic, job help, day and residential services, self-direction support and family support.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "Help for **children and adults with autism, intellectual disabilities and other developmental disabilities**. That includes child care, therapy, jobs, day programs and group homes. Call **315-788-2730**. Most adult programs start with the state's Front Door, **866-946-9733**.[s1] [s2]",
  "infobox": [
   [
    "Type",
-   "Nonprofit disability services"
-  ],
-  [
-   "Jefferson County office",
-   "380 Gaffney Dr, Watertown, NY 13601"
+   "Nonprofit"
   ],
   [
    "Phone",
    "315-788-2730"
   ],
   [
-   "Website",
-   "https://www.thearcjslc.org"
+   "Child care and preschool",
+   "420 Gaffney Dr, Watertown. 315-836-1242"
+  ],
+  [
+   "Jobs",
+   "315-836-1420"
+  ],
+  [
+   "Adult programs",
+   "380 Gaffney Dr, Watertown"
+  ],
+  [
+   "State Front Door",
+   "866-946-9733"
   ]
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**Child care, preschool or job help:** call them directly, below.",
+    "**Everything else:** first the state has to say you qualify. Call the Front Door, 866-946-9733. You also need Medicaid.[s2]",
+    "**You qualify if** the disability started before age 22 and will last for life.[s3]",
+    "**It can take months.** Start now, even if you don't need help yet. Ask The Arc to walk you through it: 315-788-2730."
+   ]
+  },
+  {
+   "id": "kids",
+   "h": "Children",
+   "items": [
+    "**Child care and preschool (Bright Beginnings):** ages 18 months to 5, for children with and without disabilities. Full days, half days, or a few days a week. 315-836-1242.[s4]",
+    "**Your child is under 3 and may be behind:** call Jefferson County Public Health, 315-786-3730, and ask for Early Intervention.[s4]",
+    "**Your child is 3 or 4:** ask your school district's preschool special education office (CPSE).[s4]",
+    "**Free pre-K** for ages 3 and 4, through Watertown schools.[s4]",
+    "**After school and weekends (Bridges):** clubs, trips and life skills for ages 3 to 21.[s2]",
+    "**Your child has Medicaid and emotional or behavior problems:** ask for Children's Care Management, 315-788-2730.[s5]"
+   ]
+  },
+  {
+   "id": "jobs",
+   "h": "Jobs",
+   "items": [
+    "**Career Solutions** helps with resumes, interviews, finding a job, and coaching once you start. 315-836-1420.[s6]",
+    "**Any documented disability counts,** including a mental health diagnosis.[s6]",
+    "**You need a referral.** They'll help you get one.[s6]"
+   ]
+  },
+  {
+   "id": "clinic",
+   "h": "Therapy clinic",
+   "items": [
+    "**What:** physical, occupational and speech therapy, and checks for wheelchairs and feeding problems.[s7]",
+    "**Who:** ages 4 and up, with a developmental disability and Medicaid. You don't have to use The Arc for anything else.[s7]",
+    "**Where:** 420 Gaffney Dr, Watertown, 8 AM to 4 PM, by appointment. 315-788-2730.[s7]"
+   ]
+  },
+  {
+   "id": "adult",
+   "h": "Adults: days, homes and choosing your own help",
+   "items": [
+    "**Day programs:** daily living skills, outings, art and therapy.[s8]",
+    "**Group homes, and homes with less staff** for people who can do more on their own. From Adams Center to Massena.[s9]",
+    "**Self-direction:** you pick your own staff and manage your own budget. It can also pay for classes, a gym or camp.[s3]",
+    "**Family breaks:** ask about respite.[s2]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "Medicaid card and Social Security number.",
+    "School records, IEPs, and any testing or diagnosis from before age 22.",
+    "Doctors' names and a list of medicines.",
+    "Guardianship papers, if there are any."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Someone has a developmental disability](https://jefferson.resourcehubs.org/situations/guide/opwdd.html): how to get state services.",
+    "[Your child may have a delay](https://jefferson.resourcehubs.org/situations/guide/early-intervention.html): free, under age 3.",
+    "[Your child needs special education](https://jefferson.resourcehubs.org/situations/guide/special-education.html): who to ask.",
+    "[You need preschool](https://jefferson.resourcehubs.org/situations/guide/prek-headstart.html): Bright Beginnings.",
+    "[You have a disability and want to work](https://jefferson.resourcehubs.org/situations/guide/work-disability.html): Career Solutions.",
+    "[You need child care](https://jefferson.resourcehubs.org/situations/guide/childcare.html): ages 18 months to 5.",
+    "[You take care of someone](https://jefferson.resourcehubs.org/situations/guide/caregiver.html): ask about respite."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
  "programs": [
   {
-   "name": "Bright Beginnings",
-   "text": "Day care, early intervention and preschool.[s1]",
+   "name": "Main office",
+   "text": "General questions.",
    "ids": [
-    "JE-3702",
+    "JE-5325"
+   ],
+   "phone": "315-788-2730"
+  },
+  {
+   "name": "Bright Beginnings",
+   "text": "Child care and preschool.[s4]",
+   "ids": [
     "JE-4314",
+    "JE-3702",
     "JE-9121"
-   ]
+   ],
+   "phone": "315-836-1242"
   },
   {
    "name": "Bridges",
-   "text": "Services for children and young adults, from age three into adulthood.[s1]"
+   "text": "Ages 3 to 35.[s2]",
+   "ids": [
+    "JE-9114"
+   ],
+   "phone": "315-386-3055"
   },
   {
-   "name": "Clinical services",
-   "text": "An Article 16 clinic, nursing, nutrition and behavior support.[s1]"
-  },
-  {
-   "name": "Career Solutions",
-   "text": "Job help for people with documented disabilities.[s1]",
+   "name": "Career Solutions and jobs",
+   "text": "With a referral.[s6]",
    "ids": [
     "JE-9187",
-    "JE-9191",
     "JE-10016",
     "JE-10065",
     "JE-9953",
-    "JE-10098"
-   ]
+    "JE-10098",
+    "JE-9894",
+    "JE-9711"
+   ],
+   "phone": "315-836-1420"
   },
   {
-   "name": "Day, community and residential services",
-   "text": "Day services, community habilitation, prevocational services and group homes.[s1]"
-  },
-  {
-   "name": "Family support and self-direction",
-   "text": "Family support services, a fiscal intermediary and self-direction services.[s1]",
+   "name": "Enterprises",
+   "text": "Factory jobs for people with and without disabilities.[s10]",
    "ids": [
-    "JE-4805"
-   ]
+    "JE-9191"
+   ],
+   "phone": "315-788-2730"
   },
   {
-   "name": "Children's care management",
-   "text": "For Medicaid-eligible children.[s1]"
+   "name": "Family support",
+   "text": "Help at home and in town.",
+   "ids": [
+    "JE-4805",
+    "JE-9904"
+   ],
+   "phone": "315-788-2730"
+  },
+  {
+   "name": "Day programs",
+   "text": "After the Front Door says yes.[s8]",
+   "ids": [
+    "JE-9892",
+    "JE-9909"
+   ],
+   "phone": "315-788-2730"
+  },
+  {
+   "name": "Self-direction",
+   "text": "Choose your own staff.[s3]",
+   "ids": [
+    "JE-9895",
+    "JE-9668",
+    "JE-9707"
+   ],
+   "phone": "315-836-1267"
   }
  ],
  "locations": [
   {
-   "name": "Jefferson County office",
+   "name": "Adult programs and jobs",
    "address": "380 Gaffney Dr, Watertown, NY 13601",
-   "phone": "315-788-2730",
-   "id": "JE-4805"
+   "phone": "315-788-2730"
+  },
+  {
+   "name": "Bright Beginnings and therapy clinic",
+   "address": "420 Gaffney Dr, Watertown, NY 13601",
+   "phone": "315-836-1242"
   }
  ],
  "help": [
-  "Call 315-788-2730.[s1]"
+  "Call 315-788-2730. Say how old the person is and what they need."
+ ],
+ "call_ahead": [
+  "Child care and group homes can have a waiting list. Ask to be added."
  ],
  "sources": [
   {
-   "t": "The Arc Jefferson-St. Lawrence — home page",
-   "url": "https://www.thearcjslc.org/",
+   "t": "The Arc Jefferson-St. Lawrence: About",
+   "url": "https://www.thearcjslc.org/about-arc-jefferson-st-lawrence",
    "kind": "org",
-   "checked": "Dec 21, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Bridges",
+   "url": "https://www.thearcjslc.org/bridges",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Self-direction",
+   "url": "https://www.thearcjslc.org/fiscal-intermediary",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Bright Beginnings",
+   "url": "https://www.thearcjslc.org/bright-beginnings-early-learning-center",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Children's Care Management",
+   "url": "https://www.thearcjslc.org/childrens-care-management",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Career Solutions",
+   "url": "https://www.thearcjslc.org/career-solutions",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Clinic",
+   "url": "https://www.thearcjslc.org/clinical-services",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Day services",
+   "url": "https://www.thearcjslc.org/day-services",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Homes",
+   "url": "https://www.thearcjslc.org/residential-services",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "The Arc Jefferson-St. Lawrence: Enterprises",
+   "url": "https://www.thearcjslc.org/enterprises",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "JE-5325",
+  "JE-4314",
+  "JE-3702",
+  "JE-9121",
+  "JE-9114",
+  "JE-9187",
+  "JE-10016",
+  "JE-10065",
+  "JE-9953",
+  "JE-10098",
+  "JE-9894",
+  "JE-9711",
+  "JE-9191",
+  "JE-4805",
+  "JE-9904",
+  "JE-9892",
+  "JE-9909",
+  "JE-9895",
+  "JE-9668",
+  "JE-9707"
+ ],
+ "partners_title": "Who else offers this help",
+ "partners_intro": "**Most of these are state programs, and you can choose who gives you the service.**",
+ "partners": [
+  {
+   "name": "Northern Regional Center for Independent Living",
+   "text": "help for people with any disability. 315-785-8703.",
+   "org": "northern-regional-center-for-independent-living"
+  },
+  {
+   "name": "Disabled Persons Action Organization",
+   "text": "help for people with disabilities and their families. 315-782-3577.",
+   "org": "disabled-persons-action-organization"
+  },
+  {
+   "name": "Cerebral Palsy Association of the North Country",
+   "text": "services for people with disabilities. 315-379-9667.",
+   "org": "cerebral-palsy-association-of-the-north-country"
+  },
+  {
+   "name": "The WorkPlace",
+   "text": "free job help. 315-786-3651.",
+   "org": "the-workplace-jefferson-lewis"
+  },
+  {
+   "name": "Jefferson County DSS",
+   "text": "SNAP, Medicaid, HEAP and emergency help. 315-785-3000.",
+   "org": "jefferson-county-dss"
   }
  ]
 }

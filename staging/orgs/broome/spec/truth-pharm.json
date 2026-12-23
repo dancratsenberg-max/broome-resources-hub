@@ -1,16 +1,8 @@
 {
  "name": "Truth Pharm",
  "area": "Recovery and mental health",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-264",
-  "P-1524",
-  "P-18482",
-  "P-3163",
-  "P-4241",
-  "P-6508"
- ],
- "lead": "Truth Pharm is a Binghamton nonprofit working to **reduce harm from substance use**. It educates the public, fights stigma, and supports families who have lost someone to overdose. It also runs the national Trail of Truth movement.[s1]",
+ "checked": "Dec 22, 2026",
+ "lead": "**Free Narcan and training, fentanyl test strips, and support for families.** For people who use drugs, people who stopped, and anyone who lost someone to an overdose. Call **607-296-3016**.[s1] [s2]",
  "infobox": [
   [
    "Type",
@@ -25,71 +17,176 @@
    "607-296-3016"
   ],
   [
-   "Website",
-   "https://truthpharm.org"
+   "Email",
+   "info@truthpharm.org"
+  ],
+  [
+   "Narcan and training",
+   "Free"
+  ],
+  [
+   "Hours",
+   "Call first"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Education and Narcan",
-   "text": "Programs for schools, families, workplaces and medical professionals, including how Narcan works.[s1]",
-   "ids": [
-    "P-264"
+   "id": "get",
+   "h": "What you can get",
+   "items": [
+    "**Narcan (naloxone):** a nose spray that can stop an opioid overdose. The kit and the training are free.[s2]",
+    "**Fentanyl test strips:** to check drugs for fentanyl.[s2]",
+    "**Hope Holders:** a bag of personal care items if you're going into treatment, or coming home from treatment or jail.[s2]",
+    "**A shower:** our listing shows a mobile shower. Call 607-296-3016 for where and when."
    ]
   },
   {
-   "name": "NaloxBox",
-   "text": "Public boxes holding naloxone (Narcan), for example at the Lisle Free Library.",
+   "id": "od",
+   "h": "If you think someone is overdosing",
+   "items": [
+    "**Signs:** won't wake up, slow or no breathing, blue or gray lips.",
+    "**Call for an ambulance right away.** Then give Narcan.",
+    "**Give another dose after 2 to 3 minutes** if they don't wake up. Stay with them, on their side.",
+    "**New York law protects you** from most drug possession charges when you call for help."
+   ]
+  },
+  {
+   "id": "family",
+   "h": "You lost someone, or you're scared you will",
+   "items": [
+    "**Grief support:** the Wings Project is for children and adults, from our listing. Call for the next meeting.",
+    "**First steps:** their site has [a guide for families](https://truthpharm.org/addiction-treatment/first-steps/).",
+    "**Remember them:** you can add someone to the memorial map.[s1]"
+   ]
+  },
+  {
+   "id": "learn",
+   "h": "Classes and training",
+   "items": [
+    "**Garden of Hope:** a free public talk every month that ends with overdose training.[s3]",
+    "**For schools, workplaces and medical staff:** they'll come to you.[s1]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want Narcan or test strips](https://broome.resourcehubs.org/situations/guide/naloxone-harm-reduction.html): where to get them free.",
+    "[Someone you love is using](https://broome.resourcehubs.org/situations/guide/loved-one-using.html): what helps.",
+    "[You relapsed](https://broome.resourcehubs.org/situations/guide/relapsed.html): what to do now.",
+    "[You want medicine to stop opioids](https://broome.resourcehubs.org/situations/guide/start-mat.html): how to start.",
+    "[You're grieving](https://broome.resourcehubs.org/situations/guide/grief-support.html): groups and counseling.",
+    "[You need a shower or laundry](https://broome.resourcehubs.org/situations/guide/hygiene-shower-laundry.html): where to go."
+   ]
+  }
+ ],
+ "programs_title": "Programs",
+ "programs": [
+  {
+   "name": "Narcan and training",
+   "text": "Free.[s2]",
+   "ids": [
+    "P-264"
+   ],
+   "phone": "607-296-3016"
+  },
+  {
+   "name": "Outdoor Narcan boxes",
+   "text": "Our listings show free kits in boxes around the county, day or night. One is outside the Lisle Free Library.",
    "ids": [
     "P-3163",
     "P-4241"
-   ]
+   ],
+   "phone": "607-296-3016"
   },
   {
-   "name": "Mobile Shower Unit",
-   "text": "A mobile shower. Our listing has its own line, (607) 245-6878.",
-   "phone": "(607) 245-6878",
+   "name": "Mobile shower",
+   "text": "From our listing. Call for the schedule.",
    "ids": [
     "P-6508"
-   ]
+   ],
+   "phone": "607-296-3016"
   },
   {
    "name": "Wings Project",
-   "text": "A Truth Pharm project.",
+   "text": "Grief support.",
    "ids": [
     "P-18482"
-   ]
-  },
-  {
-   "name": "Support for families",
-   "text": "A Memorial Map and memorial videos for families who lost someone.[s1]"
-  },
-  {
-   "name": "Advocacy",
-   "text": "Policy work, including on how opioid settlement money is spent.[s1]"
+   ],
+   "phone": "607-296-3016"
   }
  ],
  "locations": [
   {
-   "name": "Truth Pharm office",
+   "name": "Truth Pharm",
    "address": "49 Pine St, Suite 6, Binghamton, NY 13901",
    "phone": "607-296-3016",
+   "hours": "Call first",
    "id": "P-264"
   }
  ],
  "help": [
-  "Call 607-296-3016.[s1]",
-  "Check the events calendar for trainings."
+  "Call 607-296-3016 and say what you need. You don't have to stop using to ask.",
+  "For events, check [their calendar](https://truthpharm.org/calendar-events/)."
  ],
  "call_ahead": [
-  "The website doesn't list hours or the shower schedule."
+  "Hours aren't posted. Call before you go."
  ],
  "sources": [
   {
-   "t": "Truth Pharm — home page",
+   "t": "Truth Pharm",
    "url": "https://truthpharm.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Truth Pharm: Direct services",
+   "url": "https://truthpharm.org/direct-services/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Truth Pharm: Community outreach",
+   "url": "https://truthpharm.org/community-outreach/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
   }
+ ],
+ "partners_title": "Who else has free Narcan or treatment",
+ "partners_intro": "**You can use more than one.**",
+ "partners": [
+  {
+   "name": "Southern Tier AIDS Program",
+   "text": "Narcan, clean supplies and testing. 607-237-0497.",
+   "org": "southern-tier-aids-program"
+  },
+  {
+   "name": "Addiction Center of Broome County",
+   "text": "treatment.",
+   "org": "addiction-center-of-broome-county"
+  },
+  {
+   "name": "UHS New Horizons",
+   "text": "detox and treatment. 607-762-2257.",
+   "org": "uhs-new-horizons"
+  },
+  {
+   "name": "Fairview Recovery Services",
+   "text": "a place to stay while you recover. 607-722-8987.",
+   "org": "fairview-recovery-services"
+  },
+  {
+   "name": "Broome County Health Department",
+   "text": "Narcan training and tests.",
+   "org": "broome-county-health-department"
+  }
+ ],
+ "listing_ids": [
+  "P-264",
+  "P-3163",
+  "P-4241",
+  "P-6508",
+  "P-18482",
+  "P-1524"
  ]
 }

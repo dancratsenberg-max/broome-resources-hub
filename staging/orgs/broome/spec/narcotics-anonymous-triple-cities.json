@@ -1,81 +1,134 @@
 {
- "name": "Narcotics Anonymous — Triple Cities Area",
- "aka": "TCANA",
+ "name": "Narcotics Anonymous, Triple Cities",
  "area": "Recovery and mental health",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-780"
- ],
- "related_ids": [
-  "P-1210"
- ],
- "lead": "Narcotics Anonymous is a **free fellowship of people in recovery** who meet regularly to help each other stay clean. NA makes no distinction between drugs, including alcohol, and has no dues or fees. The Triple Cities Area holds meetings around Binghamton.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**People who used to use, helping each other stay clean.** It's free. You don't sign up, and you don't have to talk. To find a meeting, call **315-847-3842**.[s1]",
  "infobox": [
   [
    "Type",
-   "Mutual support groups"
+   "Support group"
   ],
   [
-   "Local line",
-   "(315) 847-3842"
+   "Phone",
+   "315-847-3842"
   ],
   [
-   "Also listed",
-   "607-774-4907 (Broome County Mental Health)"
+   "Meetings",
+   "na.org/meetingsearch"
+  ],
+  [
+   "Local list",
+   "nny-na.org/tcana"
+  ],
+  [
+   "Who",
+   "Anyone who wants to stop"
   ],
   [
    "Cost",
    "Free"
-  ],
-  [
-   "Find a meeting",
-   "https://www.na.org/meetingsearch/"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Local meetings",
-   "text": "In-person meetings around Binghamton, plus online meetings.",
-   "ids": [
-    "P-780"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** get [this month's list](https://nny-na.org/tcana), or call 315-847-3842. Pick a meeting today.",
+    "**Just go.** Say, \"I'm new.\" Or say nothing and sit in the back.",
+    "**Scared to go alone?** Call and ask if someone can meet you at the door."
    ]
   },
   {
-   "name": "Online meetings",
-   "text": "The county has listed NA Zoom meetings hosted with the Addiction Center of Broome County.[s3]"
+   "id": "know",
+   "h": "Good to know",
+   "items": [
+    "**It doesn't matter what you used,** or if alcohol was it.",
+    "**First names only.**",
+    "**You don't have to be clean to go.** You have to want to stop.",
+    "**\"Open\" meetings** let anyone in. **\"Closed\"** ones are for people with a drug problem.",
+    "**Tried one and didn't like it? Try another.** They're all different."
+   ]
+  },
+  {
+   "id": "med",
+   "h": "On medicine like buprenorphine or methadone?",
+   "items": [
+    "**Stay on it.** It saves lives. Some people in meetings may not agree. Talk to your doctor, not the group, about your medicine."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You want a meeting tonight](https://broome.resourcehubs.org/situations/guide/meeting-tonight.html): where to go.",
+    "[You want to stop using](https://broome.resourcehubs.org/situations/guide/start-mat.html): medicine that helps.",
+    "[You relapsed](https://broome.resourcehubs.org/situations/guide/relapsed.html): you can start again today.",
+    "[You want fun without using](https://broome.resourcehubs.org/situations/guide/sober-fun.html): places to go.",
+    "[You want to talk to someone who's been there](https://broome.resourcehubs.org/situations/guide/talk-to-peer.html): free."
+   ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Local meetings",
+   "text": "Call or look online.[s1]",
+   "ids": [
+    "P-780"
+   ],
+   "phone": "315-847-3842"
+  },
+  {
+   "name": "NA World Services",
+   "text": "Finds meetings anywhere.",
+   "ids": [
+    "P-1210"
+   ]
+  }
+ ],
+ "locations": [],
  "help": [
-  "Use the NA meeting search, or call the local line at (315) 847-3842.[s1][s2]",
-  "Broome County Mental Health also lists 607-774-4907 for NA.[s4]"
+  "Call 315-847-3842, or look online."
  ],
  "call_ahead": [
-  "Two local phone numbers are published. Meeting times change, so check before you go."
+  "Many groups meet on Christmas and New Year's. Check the list."
  ],
  "sources": [
   {
-   "t": "Mental Health America — Narcotics Anonymous",
-   "url": "https://screening.mhanational.org/content/narcotics-anonymous",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "NYS OMH — Central NY Broome resource guide",
-   "url": "https://omh.ny.gov/omhweb/Regional Resource Guides/cny-broome-resource-guide.pdf",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Broome County Mental Health — virtual self-help meetings",
-   "url": "https://broomecountyny.gov/sites/default/files/dept/mh/pdfs/Virtual%20Self%20Help%20SUD.pdf",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
-  },
-  {
-   "t": "Broome County Mental Health — alcohol and substance use services",
-   "url": "https://broomecountyny.gov/mh/alcohol&substanceuseservices",
-   "kind": "public",
-   "checked": "Dec 17, 2026"
+   "t": "Northern New York Region of NA: Triple Cities",
+   "url": "https://nny-na.org/tcana",
+   "kind": "org",
+   "checked": "Dec 23, 2026"
   }
- ]
+ ],
+ "partners_title": "Other groups and help",
+ "partners_intro": "**Use as many as you want.**",
+ "partners": [
+  {
+   "name": "Alcoholics Anonymous",
+   "text": "for drinking.",
+   "org": "aa-triple-cities-intergroup"
+  },
+  {
+   "name": "Al-Anon",
+   "text": "for family and friends.",
+   "org": "al-anon-binghamton"
+  },
+  {
+   "name": "Addiction Center of Broome County",
+   "text": "counseling and treatment.",
+   "org": "addiction-center-of-broome-county"
+  },
+  {
+   "name": "Truth Pharm",
+   "text": "Narcan, support and people who've been there.",
+   "org": "truth-pharm"
+  }
+ ],
+ "listing_ids": [
+  "P-780",
+  "P-1210"
+ ],
+ "aka": "TCANA"
 }

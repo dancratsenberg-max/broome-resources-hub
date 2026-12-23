@@ -1,106 +1,204 @@
 {
  "name": "Broome County Health Department",
- "area": "Health care and medical costs",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-463",
-  "P-21367",
-  "P-23062",
-  "P-8335",
-  "P-3164",
-  "P-1449",
-  "P-20375",
-  "P-21332",
-  "P-21350",
-  "P-21351",
-  "P-3158",
-  "P-9460",
-  "P-20464",
-  "P-380",
-  "P-1452",
-  "P-22724",
-  "P-896",
-  "P-27244"
+ "aka": [
+  "BCHD",
+  "Public Health"
  ],
- "lead": "The Broome County Health Department protects public health in the county. It runs clinics and screenings, immunizations, WIC, early intervention for young children, environmental health and lead programs, and overdose prevention.[s1]",
+ "area": "Health care and medical costs",
+ "checked": "Dec 22, 2026",
+ "lead": "Low-cost **vaccines, STI and HIV testing, cancer screening, WIC, lead and home safety checks, and help for young children with delays**. At the clinics, **no one is turned away because they can't pay**.[s1]",
  "infobox": [
   [
    "Type",
-   "County government agency"
+   "County health department"
   ],
   [
    "Address",
    "225 Front St, Binghamton, NY 13905"
   ],
   [
-   "Phone",
+   "Main phone",
    "607-778-3930"
   ],
   [
-   "Email",
-   "BCHealth@broomecountyny.gov"
+   "Vaccines, STI, HIV and TB",
+   "607-778-2839"
   ],
   [
-   "Website",
-   "https://broomecountyny.gov/hd"
+   "WIC",
+   "607-778-2881"
+  ],
+  [
+   "Lead, animal bites, home safety",
+   "607-778-2847"
+  ],
+  [
+   "Office hours",
+   "Mon to Fri, 8 AM to 4 PM"
+  ],
+  [
+   "After-hours emergencies",
+   "607-778-1911"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Clinics and screenings",
-   "text": "Public health clinics.[s1]",
-   "ids": [
-    "P-26020",
-    "P-26033",
-    "P-490",
-    "P-25750",
-    "P-25777"
+   "id": "start",
+   "h": "Which number do I call?",
+   "items": [
+    "**An animal bit or scratched you:** wash the wound right away and get medical care. Then report it to 607-778-2847. Nights and weekends, call county dispatch, 607-778-1911, and they'll reach the Health Department.[s2]",
+    "**You may have been exposed to HIV in the last 3 days:** go to an emergency room or your doctor now. Medicine called PEP can keep you from getting HIV, but you must start within 72 hours.[s1]",
+    "**Testing for an STI or HIV, or a vaccine:** 607-778-2839.[s1]",
+    "**A free mammogram, Pap test or colon cancer test:** 607-778-3900.[s1]",
+    "**Food help while pregnant or with a child under 5:** WIC, 607-778-2881.[s3]",
+    "**Your baby or toddler isn't talking, walking or playing like others:** 607-778-2851.[s4]",
+    "**Peeling paint, mold, falls or pests at home:** 607-778-2847.[s5]",
+    "**You need a car seat:** 607-778-2807.[s6]"
    ]
   },
   {
-   "name": "Cancer Services Program of the Southern Tier",
-   "text": "Free breast, cervical and colorectal cancer screenings for people with no insurance or not enough insurance, plus free follow-up testing after an abnormal result. Serves Broome, Tioga, Chemung, Chenango and Schuyler counties. Call 607-778-3900 to check eligibility.[s2]",
+   "id": "clinics",
+   "h": "The clinics",
+   "items": [
+    "**STI and HIV clinic:** Tuesdays, 8:30 AM to 4 PM. Make an appointment, or walk in and wait for an opening. It's confidential. If you test positive, they give you medicine or a prescription.[s1]",
+    "**Under 18?** You can go to the STI clinic without a parent. You don't need their permission.[s1]",
+    "**Vaccine clinic:** Thursdays, 8:30 AM to 4 PM, by appointment. All ages. They don't give flu shots or travel vaccines.[s1]",
+    "**TB clinic:** testing and treatment, by appointment.[s1]",
+    "**Who can go:** the clinics are for people who live in Broome County.[s1]",
+    "**What it costs:** they bill insurance if you have it. If you don't, the fee depends on your income.[s1]"
+   ]
+  },
+  {
+   "id": "cancer",
+   "h": "Free cancer screening",
+   "items": [
+    "**Who it's for:** people with no insurance, or whose insurance doesn't cover enough, in Broome, Tioga, Chemung, Chenango and Schuyler counties.[s1]",
+    "**Breast and cervical:** women 40 and older. Younger women at high risk can ask about mammograms.[s1]",
+    "**Colon:** men and women 45 and older. There's a kit you do at home.[s1]",
+    "**If something is found:** follow-up tests are free, and they can help you apply for Medicaid to cover treatment.[s1]"
+   ]
+  },
+  {
+   "id": "kids",
+   "h": "Pregnancy, babies and children",
+   "items": [
+    "**WIC in Binghamton:** 225 Front St, Monday to Friday, and the 4th Saturday of the month. You can also meet by phone or video.[s3]",
+    "**WIC in other towns:** Endicott, 17 Nanticoke Ave, 3rd Monday. Johnson City, 24 Cherry St, 2nd Thursday. Whitney Point, 51 Keibel Rd, 1st Thursday. Call first for a time.[s3]",
+    "**Early Intervention:** free testing for children under 3 who may have a delay, and a plan for help.[s4]",
+    "**Children 3 to 5 with delays:** preschool special education, at no cost to you.[s4]",
+    "**Children and teens with a long-term health condition,** up to age 21: call 607-778-2851 to get connected to care.[s4]",
+    "**Healthy Families Broome:** free home visits. Join any time from pregnancy until your baby is 3 months old.[s4]",
+    "**Free car seat:** if you get WIC, Medicaid or other public help. You need an appointment, a car, and your child with you, unless you're expecting. Call around your 7th month.[s6]"
+   ]
+  },
+  {
+   "id": "home",
+   "h": "Your home",
+   "items": [
+    "**Free home safety visit:** they check for hazards and give you safety supplies if you qualify. Renters and owners can ask.[s5]",
+    "**Lead paint:** free checks in homes that qualify, and free advice. There's grant money to fix lead paint in homes built before 1978. If you rent, it goes by your income, not your landlord's.[s5]",
+    "**You rent in 13901 or 13905:** your landlord must register buildings built before 1980 with 2 or more apartments and have them checked for lead.[s7]",
+    "**Children should have a lead test at age 1 and again at age 2.**[s7]",
+    "**Bed bugs:** the Health Department doesn't handle them. Call your city, town or village code office.[s5]",
+    "**Ticks:** ask for a free tick removal kit, 607-778-2847.[s2]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**STI clinic:** photo ID, and your insurance card if you have one.[s1]",
+    "**Vaccines:** photo ID, insurance card, a list of your medicines, any letter from school or work, and vaccine records from another state or country.[s1]",
+    "**To pay less:** pay stubs or a tax return.[s1]",
+    "**WIC:** proof of who you are, where you live and what you earn.[s3]",
+    "**Children** need a parent or guardian at every clinic except the STI clinic.[s1]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need HIV or hepatitis testing](https://broome.resourcehubs.org/situations/guide/hiv-hep-test.html): the Tuesday clinic.",
+    "[You need shots or screenings](https://broome.resourcehubs.org/situations/guide/shots-screenings.html): the Thursday clinic and the cancer program.",
+    "[You need birth control or STI care](https://broome.resourcehubs.org/situations/guide/birth-control-sti.html): STI testing and treatment here. For birth control, use the guide.",
+    "[You're pregnant](https://broome.resourcehubs.org/situations/guide/pregnancy.html): WIC and Healthy Families Broome.",
+    "[Your child may have a delay](https://broome.resourcehubs.org/situations/guide/early-intervention.html): Early Intervention.",
+    "[You need a car seat](https://broome.resourcehubs.org/situations/guide/car-seat.html): the free car seat program.",
+    "[Your home has lead, mold or other hazards](https://broome.resourcehubs.org/situations/guide/home-hazards.html): a free home visit.",
+    "[Your landlord won't make repairs](https://broome.resourcehubs.org/situations/guide/repairs-landlord.html): ask about lead rules.",
+    "[You need food for a baby](https://broome.resourcehubs.org/situations/guide/baby-supplies.html): WIC."
+   ]
+  }
+ ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Main office",
+   "text": "For anything not listed here.[s8]",
+   "ids": [
+    "P-463",
+    "P-27244",
+    "P-8335"
+   ],
+   "phone": "607-778-3930"
+  },
+  {
+   "name": "Vaccines, STI, HIV and TB",
+   "text": "Clinics by appointment.[s1]",
+   "ids": [
+    "P-9460",
+    "P-26020",
+    "P-26033",
+    "P-490",
+    "P-26043",
+    "P-26170"
+   ],
+   "phone": "607-778-2839"
+  },
+  {
+   "name": "Cancer screening",
+   "text": "Free tests for people without enough insurance.[s1]",
    "ids": [
     "P-1838",
     "P-15056",
     "P-26423",
     "P-903"
-   ]
-  },
-  {
-   "name": "Immunizations",
-   "text": "Vaccines, plus a list of doctors in the Vaccines for Children program.[s1]",
-   "ids": [
-    "P-26043"
-   ]
+   ],
+   "phone": "607-778-3900"
   },
   {
    "name": "WIC",
-   "text": "Food and nutrition help for pregnant people, new mothers, babies and young children.[s1]",
+   "text": "Healthy food and help for pregnant women, new mothers and children under 5.[s3]",
    "ids": [
+    "P-20464",
     "P-21270",
     "P-25862"
-   ]
+   ],
+   "phone": "607-778-2881"
   },
   {
-   "name": "Early intervention and children with special health care needs",
-   "text": "Help for babies and toddlers with delays or disabilities.[s1]",
-   "phone": "607-778-2851",
+   "name": "Babies and children",
+   "text": "Early Intervention, special health needs and lead tests.[s4]",
    "ids": [
     "P-23062",
     "P-20375",
-    "P-22724"
-   ]
+    "P-22724",
+    "P-25750",
+    "P-25777"
+   ],
+   "phone": "607-778-2851"
   },
   {
-   "name": "Environmental health and Healthy Neighborhoods",
-   "text": "Food service permits, the Lead Rental Registry, lead poisoning prevention, and free home-safety visits.[s1]",
-   "phone": "607-778-2847",
+   "name": "Home, lead and environmental health",
+   "text": "Lead, home safety, water, septic, food and nuisance complaints.[s5] [s9]",
    "ids": [
     "P-21367",
     "P-1449",
+    "P-380",
     "P-21350",
     "P-21351",
+    "P-4770",
+    "P-1452",
     "P-25740",
     "P-25786",
     "P-25791",
@@ -109,63 +207,182 @@
     "P-25932",
     "P-25933",
     "P-25936",
-    "P-26045",
-    "P-4770"
-   ]
+    "P-26045"
+   ],
+   "phone": "607-778-2847"
   },
   {
-   "name": "Overdose prevention",
-   "text": "The Overdose Prevention Program, including walk-in Narcan trainings and sharps collection.[s1]",
-   "ids": [
-    "P-3158",
-    "P-3164"
-   ]
-  },
-  {
-   "name": "Safety and injury prevention",
-   "text": "Including the child passenger safety (car seat) station.",
+   "name": "Car seats",
+   "text": "Free seats and safety checks, by appointment.[s6]",
    "ids": [
     "P-21332",
     "P-23011"
-   ]
+   ],
+   "phone": "607-778-2807"
   },
   {
-   "name": "Disease prevention, tobacco-free programs and emergency preparedness",
-   "text": "Education and prevention programs.[s1]",
+   "name": "Overdose prevention, sharps and healthy living",
+   "text": "Our listings show Narcan training, a drop box for used needles, quit-smoking help and volunteering. **Call the main number.**",
    "ids": [
-    "P-26170",
+    "P-896",
+    "P-3158",
+    "P-3164",
     "P-25935",
     "P-23541",
     "P-26025"
-   ]
-  }
- ],
- "locations": [
-  {
-   "name": "Health Department",
-   "address": "225 Front St, Binghamton, NY 13905",
-   "phone": "607-778-3930",
-   "id": "P-463"
+   ],
+   "phone": "607-778-3930"
   }
  ],
  "help": [
-  "Call 607-778-3930 and ask for the program you need.[s1]"
+  "Call the number for the program you need. Not sure? Call 607-778-3930.",
+  "Ask for an appointment, and ask what it will cost you.",
+  "If you need an interpreter, say so when you call."
  ],
  "call_ahead": [
-  "The Health Department page doesn't list hours, and our listing had a second number (607-778-2805). Call before you go."
+  "Clinics run one day a week. Call before you go, above all near a holiday.",
+  "The Health Department no longer runs rabies clinics for pets. Call the Humane Society or your vet.[s1]"
  ],
  "sources": [
   {
-   "t": "Broome County Health Department",
-   "url": "https://broomecountyny.gov/hd",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
+   "t": "Broome County Health Department: Clinics and screenings",
+   "url": "https://broomecountyny.gov/hd/clinics-and-screenings/",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
   },
   {
-   "t": "Broome County Health Department \u2014 Clinics and screenings",
-   "url": "https://broomecountyny.gov/hd/clinics-and-screenings",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
+   "t": "Broome County Health Department: Disease prevention",
+   "url": "https://broomecountyny.gov/hd/disease-prevention-education/",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County WIC",
+   "url": "https://broomecountyny.gov/wic/",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Health Department: Youth and family services",
+   "url": "https://broomecountyny.gov/hd/youth-and-family-services",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Health Department: Healthy Homes",
+   "url": "https://broomecountyny.gov/eh/healthyhomes",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Health Department: Safety and injury prevention",
+   "url": "https://broomecountyny.gov/hd/safety-and-injury-prevention/",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Health Department: Lead Rental Registry",
+   "url": "https://broomecountyny.gov/hd/rentalregistry/",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Health Department: Contact",
+   "url": "https://broomecountyny.gov/hd/contact",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Environmental Health",
+   "url": "https://broomecountyny.gov/eh/",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "P-463",
+  "P-27244",
+  "P-8335",
+  "P-9460",
+  "P-26020",
+  "P-26033",
+  "P-490",
+  "P-26043",
+  "P-26170",
+  "P-1838",
+  "P-15056",
+  "P-26423",
+  "P-903",
+  "P-20464",
+  "P-21270",
+  "P-25862",
+  "P-23062",
+  "P-20375",
+  "P-22724",
+  "P-25750",
+  "P-25777",
+  "P-21367",
+  "P-1449",
+  "P-380",
+  "P-21350",
+  "P-21351",
+  "P-4770",
+  "P-1452",
+  "P-25740",
+  "P-25786",
+  "P-25791",
+  "P-25830",
+  "P-25922",
+  "P-25932",
+  "P-25933",
+  "P-25936",
+  "P-26045",
+  "P-21332",
+  "P-23011",
+  "P-896",
+  "P-3158",
+  "P-3164",
+  "P-25935",
+  "P-23541",
+  "P-26025"
+ ],
+ "partners_title": "Who else offers this help",
+ "partners_intro": "**WIC, shots and family planning are state and federal programs. More than one place runs them here.**",
+ "partners": [
+  {
+   "name": "Mothers and Babies Perinatal Network",
+   "text": "help while you're pregnant and with a new baby. 607-772-0517.",
+   "org": "mothers-and-babies-perinatal-network"
+  },
+  {
+   "name": "Healthy Families Broome",
+   "text": "home visits for new parents. 607-778-2851.",
+   "org": "healthy-families-broome"
+  },
+  {
+   "name": "Family Planning of South Central New York",
+   "text": "birth control, testing and exams. 607-723-8306.",
+   "org": "family-planning-of-south-central-new-york"
+  },
+  {
+   "name": "Southern Tier AIDS Program",
+   "text": "HIV testing and support. 607-798-1706.",
+   "org": "southern-tier-aids-program"
+  },
+  {
+   "name": "United Health Services",
+   "text": "doctors and clinics. 607-762-2200.",
+   "org": "united-health-services"
+  },
+  {
+   "name": "Guthrie Lourdes",
+   "text": "doctors and clinics. 607-798-5111.",
+   "org": "guthrie-lourdes-hospital"
+  },
+  {
+   "name": "Broome County DSS",
+   "text": "SNAP, Medicaid, HEAP and emergency help. 607-778-1100.",
+   "org": "broome-county-dss"
   }
  ]
 }

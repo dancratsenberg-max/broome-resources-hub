@@ -1,154 +1,331 @@
 {
  "name": "Mental Health Association of the Southern Tier",
- "aka": "MHAST",
- "area": "Recovery and mental health",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-161",
-  "P-21268",
-  "P-165",
-  "P-166",
-  "P-21269",
-  "P-20402",
-  "P-20414",
-  "P-1527",
-  "P-23052",
-  "P-23553",
-  "P-251",
-  "P-6498",
-  "P-27677",
-  "P-395",
-  "P-394",
-  "P-6541",
-  "P-6537"
+ "aka": [
+  "MHAST"
  ],
- "lead": "The Mental Health Association of the Southern Tier (MHAST) has run mental health programs in the region since 1927, built around empathy, support, information and hope. Its **Peer Warm Line answers 24/7** for anyone who needs someone to talk to.[s1]",
+ "area": "Recovery and mental health",
+ "checked": "Dec 22, 2026",
+ "lead": "**In a mental health or drug crisis, you can walk into 34 West State St, Binghamton, any time, day or night.** It's for all ages. You won't get a bill. You can also call **607-526-7272**. MHAST has a 24-hour line for talking too, and free groups.[s1] [s2] [s3]",
  "infobox": [
   [
-   "Type",
-   "Nonprofit"
+   "Walk-in crisis center",
+   "34 W State St, Binghamton. Always open. 607-526-7272"
+  ],
+  [
+   "Someone to talk to",
+   "607-240-7291, 24 hours"
+  ],
+  [
+   "Crisis team that comes to you",
+   "607-766-1369, 10 AM to 10 PM"
+  ],
+  [
+   "Groups",
+   "607-644-2557, call or text"
   ],
   [
    "Main office",
-   "47 Broad Ave, Binghamton, NY 13904"
+   "47 Broad Ave, Binghamton. 607-771-8888"
   ],
   [
-   "Phone",
-   "(607) 771-8888"
-  ],
-  [
-   "Peer Warm Line",
-   "607-240-7291 (24/7)"
-  ],
-  [
-   "Hours",
-   "Mon\u2013Fri 8:30 AM\u20134:30 PM"
-  ],
-  [
-   "Website",
-   "https://mhast.org"
+   "Office hours",
+   "Mon to Fri, 8:30 AM to 4:30 PM"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Peer Warm Line",
-   "text": "Talk with a peer any time, day or night. For anyone who needs support.[s1]",
-   "phone": "607-240-7291",
-   "ids": [
-    "P-165"
+   "id": "start",
+   "h": "What do you need right now?",
+   "items": [
+    "**Someone has hurt themselves, took too much, or is in danger this minute:** go to an emergency room or use the crisis guide below. Don't wait for these programs.",
+    "**You're in crisis and want to go somewhere:** the walk-in center, 34 West State St. No appointment.[s2]",
+    "**You can't get there:** call the crisis team, 607-766-1369. They can talk with you or come to you, anywhere in Broome County.[s4]",
+    "**You just need to talk:** call the Warm Line, 607-240-7291. The person who answers has been through it too.[s5]",
+    "**You want to feel less alone:** try a free group.[s6]"
    ]
   },
   {
+   "id": "center",
+   "h": "The walk-in crisis center",
+   "items": [
+    "**Who:** adults, teens, children and families.[s2]",
+    "**For:** mental health, alcohol or drug problems.[s2]",
+    "**What happens:** you talk with people who can help. There are nurses, social workers, drug counselors, and people who've had their own struggles. You make a plan to stay safe.[s2]",
+    "**You can stay up to 24 hours,** and leave when you want. It's your choice to be there.[s2]",
+    "**They don't give** medicine, detox or a hospital bed.[s3] If you could be in withdrawal from alcohol or pills, go to an emergency room."
+   ]
+  },
+  {
+   "id": "mobile",
+   "h": "The crisis team that comes to you",
+   "items": [
+    "**Any age, anywhere in Broome County.** Family can call too.[s4]",
+    "**10 AM to 10 PM every day,** except New Year's Day, Memorial Day, July 4, Labor Day, Thanksgiving and Christmas Day.[s1] [s4]",
+    "**They check on you for 30 days after,** if you want.[s4]",
+    "**No insurance? No charge.**[s4]"
+   ]
+  },
+  {
+   "id": "stay",
+   "h": "A place to stay for a few weeks",
+   "items": [
+    "**Supportive Crisis Residence:** a house with private bedrooms, for adults 18 and older. You can stay up to 28 days.[s7]",
+    "**You can ask for yourself.** Call 607-644-4131, or 607-771-8888 and press 2. They ask some questions first.[s1] [s7]",
+    "**You need to have** a home to go back to, be able to take your own medicine, and not be using drugs or alcohol.[s7]"
+   ]
+  },
+  {
+   "id": "groups",
+   "h": "Free groups for adults",
+   "items": [
+    "**Peer support, art, walking, games, grief and more.** Monday to Friday at 47 Broad Ave.[s6]",
+    "**Sign up first.** Call or text 607-644-2557.[s6]",
+    "**Open peer support:** Tuesdays, 2 to 3:30 PM.[s8]"
+   ]
+  },
+  {
+   "id": "know",
+   "h": "Good to know",
+   "items": [
+    "**You'll never get a bill.** They may bill your insurance.[s3]",
+    "**They don't do therapy.** Ask them to help you find a counselor.[s3]",
+    "**They can't give you a ride.**[s3]",
+    "**Schools and groups** can ask for a free talk about mental health: 607-771-8888, press 0.[s9]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You're in crisis](https://broome.resourcehubs.org/situations/guide/crisis.html): every number, day or night.",
+    "[You want to talk to someone who's been there](https://broome.resourcehubs.org/situations/guide/talk-to-peer.html): the Warm Line.",
+    "[You need counseling](https://broome.resourcehubs.org/situations/guide/counseling.html): where to find a therapist.",
+    "[You have anxiety or panic attacks](https://broome.resourcehubs.org/situations/guide/anxiety-panic.html): free groups and the Warm Line.",
+    "[You have mental health and drug problems](https://broome.resourcehubs.org/situations/guide/mental-health-and-substance.html): the walk-in center helps with both.",
+    "[You care for someone with a mental illness](https://broome.resourcehubs.org/situations/guide/mental-illness-caregiver.html): you can call the crisis team too.",
+    "[Someone you love is using](https://broome.resourcehubs.org/situations/guide/loved-one-using.html): ask the center what to do."
+   ]
+  }
+ ],
+ "programs_title": "Programs and listings",
+ "programs": [
+  {
+   "name": "Walk-in crisis center",
+   "text": "Open 24 hours, every day.[s2]",
+   "ids": [
+    "P-166",
+    "P-21269"
+   ],
+   "phone": "607-526-7272"
+  },
+  {
+   "name": "Warm Line",
+   "text": "Someone to talk to, 24 hours.[s5]",
+   "ids": [
+    "P-165"
+   ],
+   "phone": "607-240-7291"
+  },
+  {
+   "name": "Mobile crisis",
+   "text": "10 AM to 10 PM.[s4]",
+   "ids": [
+    "P-394"
+   ],
+   "phone": "607-766-1369"
+  },
+  {
    "name": "Supportive Crisis Residence",
-   "text": "A short-term residence for people in a mental health crisis who don't need a hospital.[s1]",
+   "text": "Call to ask for a bed. The address isn't listed.[s7]",
    "ids": [
     "P-20402",
     "P-395"
-   ]
+   ],
+   "phone": "607-644-4131"
   },
   {
-   "name": "Mobile Crisis Response",
-   "text": "Crisis outreach in the community, including a mobile outreach van with posted stops.[s1]",
+   "name": "Sunrise Wellness groups",
+   "text": "Free, for adults.[s6]",
    "ids": [
-    "P-1527",
-    "P-394"
-   ]
-  },
-  {
-   "name": "Sunrise Wellness Program",
-   "text": "Wellness and peer support at the Broad Avenue office.[s1]",
-   "ids": [
+    "P-251",
     "P-20414",
     "P-27806"
-   ]
+   ],
+   "phone": "607-644-2557"
   },
   {
-   "name": "Crisis Stabilization Center",
-   "text": "MHAST's website describes the center as being developed through a 2026 capital campaign. Our listing shows it at 34 W State St with a 24/7 line, (607) 526-7272. Call to confirm it's open.[s1]",
-   "ids": [
-    "P-166"
-   ]
-  },
-  {
-   "name": "Training and education",
-   "text": "Community training on mental health, and chemical dependency prevention.[s1]",
+   "name": "Training",
+   "text": "Classes and talks.[s9]",
    "ids": [
     "P-23052",
     "P-25735"
-   ]
+   ],
+   "phone": "607-771-8888"
   },
   {
-   "name": "Youth programs (Compeer and Rural Bear)",
-   "text": "Compeer youth mentoring and the Rural Bear program (see our listings).",
+   "name": "Youth and rural programs",
+   "text": "Call to ask if these are still running.",
    "ids": [
     "P-6541",
     "P-6537"
-   ]
+   ],
+   "phone": "607-771-8888"
   },
   {
-   "name": "Peer support",
-   "text": "Peer advocates and peer specialists, plus family peer support. Call (607) 771-8888 to ask.",
+   "name": "Peer and family support",
+   "text": "Call and ask who can help you.",
    "ids": [
     "P-17029",
     "P-25779",
-    "P-26583"
-   ]
-  }
- ],
- "locations": [
+    "P-26583",
+    "P-6498",
+    "P-23553"
+   ],
+   "phone": "607-771-8888"
+  },
   {
    "name": "Main office",
-   "address": "47 Broad Ave, Binghamton, NY 13904",
-   "phone": "(607) 771-8888",
-   "hours": "Mon\u2013Fri 8:30 AM\u20134:30 PM",
-   "id": "P-21268"
-  },
-  {
-   "name": "Supportive Crisis Residence",
-   "address": "295 Clinton St, Binghamton, NY",
-   "phone": "(607) 771-8888",
-   "id": "P-20402"
-  },
-  {
-   "name": "Crisis Stabilization Center",
-   "address": "34 W State St, Binghamton, NY 13901",
-   "phone": "(607) 526-7272",
-   "id": "P-166"
+   "text": "General questions.",
+   "ids": [
+    "P-161",
+    "P-21268",
+    "P-27677"
+   ],
+   "phone": "607-771-8888"
   }
  ],
  "help": [
-  "To talk with a peer now, call the warm line at 607-240-7291. It's open 24/7.[s1]",
-  "For programs, call the office at (607) 771-8888, weekdays 8:30\u20134:30.[s1]"
+  "In crisis: go to 34 West State St, or call 607-526-7272.",
+  "For anything else, call 607-771-8888."
  ],
  "call_ahead": [
-  "The Crisis Stabilization Center status differs between MHAST's site and our listing. Call (607) 526-7272 or the main office to confirm."
+  "The mobile team is off on December 25 and January 1. The walk-in center and Warm Line stay open."
+ ],
+ "locations": [
+  {
+   "name": "Walk-in crisis center",
+   "address": "34 W State St, Binghamton, NY 13901",
+   "phone": "607-526-7272",
+   "hours": "Open 24 hours, every day"
+  },
+  {
+   "name": "Main office and Sunrise Wellness",
+   "address": "47 Broad Ave, Binghamton, NY 13904",
+   "phone": "607-771-8888",
+   "hours": "Mon to Fri, 8:30 AM to 4:30 PM"
+  }
  ],
  "sources": [
   {
-   "t": "MHAST \u2014 home page",
-   "url": "https://mhast.org/",
+   "t": "MHAST: Programs and services",
+   "url": "https://mhast.org/programs-and-services/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Crisis Stabilization Center",
+   "url": "https://mhast.org/programs-and-services/supportive-crisis-stabilization-center/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Questions and answers",
+   "url": "https://mhast.org/news-and-information/faq/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Mobile crisis",
+   "url": "https://mhast.org/programs-and-services/mobile-crisis-services/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Warm Line",
+   "url": "https://mhast.org/programs-and-services/warm-line/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Sunrise Wellness",
+   "url": "https://mhast.org/programs-and-services/sunrise-wellness-center/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Supportive Crisis Residence",
+   "url": "https://mhast.org/programs-and-services/crisis-respite-supportive-residence/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Calendar",
+   "url": "https://mhast.org/news-and-information/calendar-events/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "MHAST: Training",
+   "url": "https://mhast.org/programs-and-services/training-and-education/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  }
+ ],
+ "listing_ids": [
+  "P-166",
+  "P-21269",
+  "P-165",
+  "P-394",
+  "P-20402",
+  "P-395",
+  "P-251",
+  "P-20414",
+  "P-27806",
+  "P-23052",
+  "P-25735",
+  "P-6541",
+  "P-6537",
+  "P-17029",
+  "P-25779",
+  "P-26583",
+  "P-6498",
+  "P-23553",
+  "P-161",
+  "P-21268",
+  "P-27677"
+ ],
+ "partners_title": "Other places for support",
+ "partners_intro": "**You can go to more than one.**",
+ "partners": [
+  {
+   "name": "Broome County Mental Health Department",
+   "text": "where to start if you don't know who to call. 607-778-2351.",
+   "org": "broome-county-mental-health-department"
+  },
+  {
+   "name": "Family and Children's Counseling Services",
+   "text": "counseling for adults, kids and families. 607-729-6206.",
+   "org": "family-and-childrens-counseling-services"
+  },
+  {
+   "name": "Catholic Charities of Broome County",
+   "text": "support programs. 607-729-9166.",
+   "org": "catholic-charities-of-broome-county"
+  },
+  {
+   "name": "Greater Binghamton Health Center",
+   "text": "state-run mental health care. 607-724-1391.",
+   "org": "greater-binghamton-health-center"
+  },
+  {
+   "name": "Truth Pharm",
+   "text": "support for families hit by addiction. 607-296-3016.",
+   "org": "truth-pharm"
+  },
+  {
+   "name": "Southern Tier Independence Center",
+   "text": "help for people with any disability. 607-724-2111.",
+   "org": "southern-tier-independence-center"
   }
  ]
 }

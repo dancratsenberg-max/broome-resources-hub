@@ -1,62 +1,131 @@
 {
- "name": "CHAMP — Community Health Access to Addiction and Mental Healthcare Project",
- "aka": "CHAMP",
+ "name": "CHAMP: help when insurance won't pay for mental health or addiction care",
  "area": "Recovery and mental health",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-061"
- ],
- "related_ids": [
-  "P-23548"
- ],
- "lead": "CHAMP gives **free help with health insurance for mental health or substance use care** to every New Yorker: learning your rights, finding treatment your plan covers, and fighting coverage denials.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Your insurance said no to counseling, rehab or a mental health stay? Call. They fight it with you, for free.** **888-614-5400**.[s1]",
  "infobox": [
   [
    "Type",
-   "Statewide helpline (ombudsman program)"
+   "State help line"
   ],
   [
-   "Helpline",
+   "Phone",
    "888-614-5400"
   ],
   [
-   "Cost",
-   "Free and confidential"
+   "For Broome",
+   "607-753-0234"
   ],
   [
-   "Website",
-   "https://champny.org"
+   "Cost",
+   "Free and private"
+  ],
+  [
+   "For",
+   "You, or your child"
   ]
  ],
- "programs": [
+ "sections": [
   {
-   "name": "Insurance help for mental health and substance use care",
-   "text": "Get the most from your insurance, learn your rights, find covered treatment, and fight denials.[s1]",
-   "ids": [
-    "P-061"
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call 888-614-5400. Say, \"My insurance won't pay for treatment.\"",
+    "**In the hospital or rehab, and they want to stop paying now?** Say that first. There's a faster appeal, and you can often stay while it's decided.",
+    "**Keep the letter.** The deadline is on it.",
+    "**In danger of hurting yourself?** Don't wait on insurance. Go to the emergency room. They have to see you."
    ]
   },
   {
-   "name": "Local partner",
-   "text": "Family & Children's Counseling Services is a local CHAMP partner.",
-   "ids": [
-    "P-23548"
+   "id": "what",
+   "h": "What they do",
+   "items": [
+    "**Tell you your rights.** Insurance has to treat mental health like any other health.",
+    "**Find a place your plan covers.**[s1]",
+    "**Fight a \"no.\"**[s1]"
+   ]
+  },
+  {
+   "id": "local",
+   "h": "Someone closer",
+   "items": [
+    "**Family Counseling Services of Cortland County** works on this for people in Broome and Tioga: 607-753-0234.[s1]"
+   ]
+  },
+  {
+   "id": "ready",
+   "h": "What to have ready",
+   "items": [
+    "Your insurance card.",
+    "The letter that says no.",
+    "Your doctor or counselor's name and phone.",
+    "Dates of treatment."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Your insurance said no](https://broome.resourcehubs.org/situations/guide/insurance-appeal.html): how to fight it.",
+    "[You need counseling](https://broome.resourcehubs.org/situations/guide/counseling.html): where to go.",
+    "[You need health insurance](https://broome.resourcehubs.org/situations/guide/insurance.html): how to get it.",
+    "[You're in a psychiatric hospital](https://broome.resourcehubs.org/situations/guide/psychiatric-rights.html): your rights.",
+    "[You want to stop using](https://broome.resourcehubs.org/situations/guide/start-mat.html): medicine that helps."
    ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "CHAMP help line",
+   "text": "For anyone in New York.[s1]",
+   "ids": [
+    "P-061"
+   ],
+   "phone": "888-614-5400"
+  }
+ ],
+ "locations": [],
  "help": [
-  "Call the free, confidential helpline at 888-614-5400.[s1]",
-  "Have your insurance card and any denial letter ready."
+  "Call 888-614-5400."
  ],
  "call_ahead": [
-  "The CHAMP site doesn't list helpline hours."
+  "Closed on holidays. Leave a message with your deadline."
  ],
  "sources": [
   {
-   "t": "CHAMP — home page",
+   "t": "CHAMP",
    "url": "https://champny.org/",
    "kind": "org",
-   "checked": "Dec 17, 2026"
+   "checked": "Dec 23, 2026"
   }
- ]
+ ],
+ "partners_title": "Care you can get now",
+ "partners_intro": "**While you fight the bill, don't wait for care.**",
+ "partners": [
+  {
+   "name": "Broome County Mental Health",
+   "text": "counseling, whatever you can pay.",
+   "org": "broome-county-mental-health-department"
+  },
+  {
+   "name": "Greater Binghamton Health Center",
+   "text": "mental health care from the state.",
+   "org": "greater-binghamton-health-center"
+  },
+  {
+   "name": "Addiction Center of Broome County",
+   "text": "counseling and treatment.",
+   "org": "addiction-center-of-broome-county"
+  },
+  {
+   "name": "Community Health Advocates",
+   "text": "same phone, for any other insurance problem.",
+   "org": "community-health-advocates"
+  }
+ ],
+ "listing_ids": [
+  "P-061"
+ ],
+ "aka": "CHAMP"
 }

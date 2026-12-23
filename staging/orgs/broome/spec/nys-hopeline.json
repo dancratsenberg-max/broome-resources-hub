@@ -1,66 +1,132 @@
 {
  "name": "NYS HOPEline",
  "area": "Recovery and mental health",
- "checked": "Dec 17, 2026",
- "listing_ids": [
-  "P-185"
- ],
- "lead": "The New York State HOPEline is a **free, confidential helpline, open 24/7**, for substance use and gambling problems, run by the state Office of Addiction Services and Supports (OASAS). You reach a professional trained in addiction, mental health and crisis support.[s1]",
+ "checked": "Dec 23, 2026",
+ "lead": "**Worried about your drinking, drug use or gambling, or someone else's? Call and talk to a person, any time.** It's free and private. **877-846-7369**. Or text **467369**.[s1]",
  "infobox": [
   [
    "Type",
-   "New York State helpline (OASAS)"
+   "State help line"
   ],
   [
    "Call",
-   "1-877-8-HOPENY (1-877-846-7369)"
+   "877-846-7369"
   ],
   [
    "Text",
-   "HOPENY (467369)"
+   "467369"
   ],
   [
    "Hours",
-   "24/7, every day"
+   "Day and night, every day"
+  ],
+  [
+   "Languages",
+   "Almost any"
   ],
   [
    "Cost",
-   "Free and confidential"
-  ],
-  [
-   "Website",
-   "https://oasas.ny.gov/hopeline"
+   "Free"
   ]
  ],
  "sections": [
   {
-   "id": "what",
-   "h": "What they can help with",
+   "id": "start",
+   "h": "Where to start",
    "items": [
-    "Finding treatment programs near you.[s1]",
-    "Help with gambling problems.[s1]",
-    "Recovery support groups and recovery centers.[s1]",
-    "Peer support, and help for family members.[s1]",
-    "You can ask to talk with someone who has lived experience with substance use or gambling.[s1]"
+    "**First step:** call or text. You can say, \"I don't know what to do.\" That's enough.",
+    "**You don't have to give your name,** or answer every question.[s1]",
+    "**Want someone who's been there?** Ask for that. They have people.[s1]",
+    "**Someone won't wake up, or is barely breathing?** That's an emergency. Give Narcan if you have it, and call for an ambulance first."
    ]
   },
   {
-   "id": "lang",
-   "h": "Languages",
-   "paras": [
-    "Staff speak English, Spanish, Bengali, Traditional Chinese, Haitian Creole, Korean and Russian, and interpreters cover more than 170 other languages.[s1]"
+   "id": "what",
+   "h": "What they can do",
+   "items": [
+    "**Listen,** and help you figure out what's next.[s1]",
+    "**Find treatment** near you.[s1]",
+    "**Find groups,** and help for your family.[s1]"
+   ]
+  },
+  {
+   "id": "ask",
+   "h": "Good to ask",
+   "items": [
+    "\"Who has an opening in Broome County today?\"",
+    "\"Who takes Medicaid, or no insurance?\"",
+    "\"Can you help me call them?\"",
+    "\"Where can I get free Narcan?\""
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Your drinking worries you](https://broome.resourcehubs.org/situations/guide/alcohol.html): help that works.",
+    "[You want to stop using](https://broome.resourcehubs.org/situations/guide/start-mat.html): medicine that helps.",
+    "[Gambling is a problem](https://broome.resourcehubs.org/situations/guide/gambling.html): free help.",
+    "[Someone you love is using](https://broome.resourcehubs.org/situations/guide/loved-one-using.html): what you can do.",
+    "[You relapsed](https://broome.resourcehubs.org/situations/guide/relapsed.html): you can start again today."
    ]
   }
  ],
+ "programs_title": "Listings",
+ "programs": [
+  {
+   "name": "Help line",
+   "text": "Call or text.[s1]",
+   "ids": [
+    "P-185"
+   ],
+   "phone": "877-846-7369"
+  }
+ ],
+ "locations": [],
  "help": [
-  "Call 1-877-846-7369 or text 467369, any time.[s1]"
+  "Call 877-846-7369, or text 467369."
+ ],
+ "call_ahead": [
+  "It's open on every holiday."
  ],
  "sources": [
   {
-   "t": "OASAS — HOPEline",
+   "t": "NYS OASAS: HOPEline",
    "url": "https://oasas.ny.gov/hopeline",
-   "kind": "org",
-   "checked": "Dec 17, 2026"
+   "kind": "public",
+   "checked": "Dec 23, 2026"
   }
+ ],
+ "partners_title": "Places in Broome",
+ "partners_intro": "**The line is run by the state. These are the people here who do the work.**",
+ "partners": [
+  {
+   "name": "Addiction Center of Broome County",
+   "text": "counseling and treatment.",
+   "org": "addiction-center-of-broome-county"
+  },
+  {
+   "name": "UHS New Horizons",
+   "text": "detox and treatment.",
+   "org": "uhs-new-horizons"
+  },
+  {
+   "name": "Fairview Recovery Services",
+   "text": "crisis help and recovery homes.",
+   "org": "fairview-recovery-services"
+  },
+  {
+   "name": "Truth Pharm",
+   "text": "Narcan, support and people who've been there.",
+   "org": "truth-pharm"
+  },
+  {
+   "name": "Helio Health",
+   "text": "treatment in Binghamton.",
+   "org": "helio-health"
+  }
+ ],
+ "listing_ids": [
+  "P-185"
  ]
 }
