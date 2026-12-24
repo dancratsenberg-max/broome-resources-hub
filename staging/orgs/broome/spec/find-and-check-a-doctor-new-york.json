@@ -1,0 +1,169 @@
+{
+ "name": "Find a doctor who takes your insurance, and check their record",
+ "area": "Health and chronic illness",
+ "checked": "Dec 23, 2026",
+ "lead": "**Two free state websites. One shows which doctors take your plan.[s1] The other shows if a doctor has been sued or in trouble.[s2]**",
+ "infobox": [
+  [
+   "Who takes my plan?",
+   "pndslookup.health.ny.gov"
+  ],
+  [
+   "Check a doctor",
+   "nydoctorprofile.com"
+  ],
+  [
+   "Complain about a doctor",
+   "800-663-6114"
+  ],
+  [
+   "Cost",
+   "Free"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** open the [plan search](https://pndslookup.health.ny.gov). Type your insurance and it lists the doctors.[s1]",
+    "**Then call the office.** Ask, \"Do you take my plan, and are you taking new patients?\" The list can be out of date.",
+    "**Want to check someone?** Type their name into the [doctor profile site](https://www.nydoctorprofile.com)."
+   ]
+  },
+  {
+   "id": "profile",
+   "h": "What a doctor's profile shows",
+   "items": [
+    "Where they went to school.[s2]",
+    "What hospitals they work with.[s2]",
+    "Lawsuits and legal trouble.[s2]",
+    "If they have someone to translate.[s2]"
+   ]
+  },
+  {
+   "id": "more",
+   "h": "More ways to search",
+   "items": [
+    "**Have Medicaid?** Medicaid has its own [list of doctors](https://health.data.ny.gov/Health/Medicaid-Enrolled-Provider-Listing/keti-qx5t).",
+    "**Excellus or UnitedHealthcare?** Use the search on their own website.",
+    "**No internet?** Call 888-338-6999. A paper copy of a profile is $2.[s2]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need a doctor](https://broome.resourcehubs.org/situations/guide/find-doctor.html): low-cost clinics.",
+    "[You need insurance](https://broome.resourcehubs.org/situations/guide/insurance.html): how to sign up.",
+    "[Your tooth hurts](https://broome.resourcehubs.org/situations/guide/dental-emergency.html): where to go."
+   ]
+  }
+ ],
+ "programs_title": "What's in our listings",
+ "programs": [
+  {
+   "name": "Which doctors take my plan",
+   "text": "[s1]",
+   "ids": [
+    "P-1574"
+   ]
+  },
+  {
+   "name": "Check a doctor",
+   "text": "[s2]",
+   "ids": [
+    "P-1578"
+   ],
+   "phone": "888-338-6999"
+  },
+  {
+   "name": "Medicaid's list of doctors",
+   "text": "The state's list.",
+   "ids": [
+    "P-1573"
+   ]
+  },
+  {
+   "name": "Medicaid dental clinics",
+   "text": "The state's list.",
+   "ids": [
+    "P-1667"
+   ]
+  },
+  {
+   "name": "Excellus doctor search",
+   "text": "For Excellus members.",
+   "ids": [
+    "P-1575"
+   ]
+  },
+  {
+   "name": "UnitedHealthcare doctor search",
+   "text": "For members.",
+   "ids": [
+    "P-1577"
+   ]
+  }
+ ],
+ "locations": [
+  {
+   "name": "Online",
+   "address": "Works from anywhere",
+   "hours": "Any time"
+  },
+  {
+   "name": "Complaints about a doctor",
+   "address": "Works from anywhere",
+   "phone": "800-663-6114",
+   "hours": "Mon to Fri, 8 AM to 4:45 PM"
+  }
+ ],
+ "help": [
+  "Use the websites."
+ ],
+ "call_ahead": [
+  "The profile site only has medical doctors. It won't show dentists or nurses."
+ ],
+ "sources": [
+  {
+   "t": "NYS Provider and Health Plan Look-Up",
+   "url": "https://pndslookup.health.ny.gov/",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "New York Health Department: know more about your doctor",
+   "url": "https://healthweb-back.health.ny.gov/publications/1414/",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  }
+ ],
+ "partners_title": "If you're stuck",
+ "partners_intro": "**Free help.**",
+ "partners": [
+  {
+   "name": "Community Health Advocates",
+   "text": "fights insurance and hospital bills for you, free. 888-614-5400.",
+   "org": "community-health-advocates"
+  },
+  {
+   "name": "Excellus",
+   "text": "call the number on your card.",
+   "org": "excellus-bluecross-blueshield"
+  },
+  {
+   "name": "UnitedHealthcare",
+   "text": "call the number on your card.",
+   "org": "unitedhealthcare"
+  }
+ ],
+ "listing_ids": [
+  "P-1574",
+  "P-1578",
+  "P-1573",
+  "P-1667",
+  "P-1575",
+  "P-1577"
+ ]
+}
