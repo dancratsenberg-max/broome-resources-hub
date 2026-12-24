@@ -132,3 +132,14 @@ details.lrow>summary b,details.lrow>summary::after{color:inherit!important}
 
 /* Dec 17 Sarge (Dan): topic rail buttons now show the topic in the middle, so no accordion arrow */
 .shelf>button.topic>i{display:none!important}
+
+/* Dec 24 audit F-012/F-013/F-014 (Tally): readable text in the urgent, shelter-tonight, food-today and HEAP boxes */
+.brh-urgent-search{background:#7a0f2e!important;color:#fff8e7!important}
+.brh-urgent-search *:not(a){color:#fff8e7!important}
+.brh-urgent-search a{color:#ffffff!important;text-decoration:underline}
+.sh49,.sh49 h2,.sh49 li,.sh49 b,.sh49 p,.sh49 small,.sh49 span{color:#111!important}
+.sh49 a:not(.sh49-call){color:#14406e!important}
+.food-today-pointer,.food-today-pointer *:not(a){color:#2a1a0e!important}
+.food-today-pointer a{color:#7a2e0a!important}
+#heap-walk-h1,#heap-walk-h1 *:not(a){color:#14213d!important}
+#heap-walk-h1 a{color:#7a4a00!important}

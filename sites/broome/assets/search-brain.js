@@ -34,7 +34,8 @@
     for(var L=w.length-max;L<=w.length+max;L++){(B.byLen[L]||[]).forEach(function(v){ if(v[0]!==w[0]) return; var d=ed(w,v,max); if(d>max) return;
       var sc=(max+1-d)*100+(B.dom[v]?60:0)+Math.min(40,Math.log(1+(B.fq[v]||1))*8); if(sc>bs){bs=sc;best=v;} });}
     return best; }
-  function fix(q){ var words=norm(q).split(' '), out=words.map(fixWord); return out.join(' '); }
+  function fix(q){ /* Dec 24 audit F-001: never respell a search the danger check matches */ try{ if(window.BRHUrgent&&window.BRHUrgent.kind&&window.BRHUrgent.kind(q)) return norm(q); }catch(e){}
+    var words=norm(q).split(' '), out=words.map(fixWord); return out.join(' '); }
   function orgHits(q){ var qt=norm(q).split(' ').filter(function(w){return w.length>1;}); if(!qt.length||!B||!B.orgs) return [];
     return B.orgs.filter(function(o){var ws=norm(o[1]+' '+o[2]).split(' '); return qt.every(function(w){return ws.some(function(x){return x.indexOf(w)===0;});});}); }
   function match(q){ // best situations for a query
