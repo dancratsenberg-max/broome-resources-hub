@@ -175,3 +175,7 @@ if PUBLISH:
         open(f'sites/{county}/org/{s}.html', 'w', encoding='utf-8').write(unlink_missing(open(f'{out_dir}/{s}.html', encoding='utf-8').read()))
     json.dump(mp, open(f'sites/{county}/data/org-pages-{county}.json', 'w'), indent=0)
 print(json.dumps({'built': len(done), 'held': len(held), 'refused': refused, 'listing_links': len(mp), 'published': PUBLISH}))
+
+# Dec 24: disclaimer line on every wiki page (Dan's rule)
+import subprocess as _sp, sys as _sys
+_sp.run([_sys.executable, __import__('os').path.join(ROOT, 'tools', 'wiki_disclaimer.py')] + ([county] if 'county' in dir() and isinstance(globals().get('county'), str) else []), check=False)

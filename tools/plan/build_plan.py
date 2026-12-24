@@ -148,3 +148,7 @@ load();draw()})();</script>''' % (json.dumps(data, ensure_ascii=False), c)
 
 for c in (NAMES if sys.argv[1:] in ([], ['all']) else sys.argv[1:]):
     print(json.dumps(build(c)))
+
+# Dec 24: disclaimer line on every wiki page (Dan's rule)
+import subprocess as _sp, sys as _sys
+_sp.run([_sys.executable, __import__('os').path.join(ROOT, 'tools', 'wiki_disclaimer.py')] + ([county] if 'county' in dir() and isinstance(globals().get('county'), str) else []), check=False)
