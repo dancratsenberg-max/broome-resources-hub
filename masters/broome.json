@@ -1106,7 +1106,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--affordable-housing"
+"housing--affordable-housing",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -1122,7 +1123,11 @@
 "source_was": "https://binghamtonha.org",
 "date_checked_was": "2026-12-14",
 "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | Homepage pile B (Frank fill) Dec 20 Sarge | R2 Vouchers lane",
-"overview_was": "The Binghamton Housing Authority manages housing and rental assistance programs for low-to-moderate income individuals and families."
+"overview_was": "The Binghamton Housing Authority manages housing and rental assistance programs for low-to-moderate income individuals and families.",
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "P-025",
@@ -1865,13 +1870,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"veterans--va-claims-and-disability-compensation"
+"veterans--va-claims-and-disability-compensation",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "website_parent": "https://broomecountyny.gov/veterans",
 "overview": "Broome County has a Veterans Discount Program. The page identifies the Broome County Veterans Center and provides its contact details.",
-"checked_url": "https://broomecountyny.gov/veterans/veterans-discount-program/"
+"checked_url": "https://broomecountyny.gov/veterans/veterans-discount-program/",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-041",
@@ -2503,13 +2513,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"transportation-and-getting-around--discount-fares"
+"transportation-and-getting-around--discount-fares",
+"vouchers-and-discounts--rides-and-gas-vouchers"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.catholiccharitiesbc.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers--rides-and-gas-vouchers",
+"vouchers-and-discounts--rides-and-gas-vouchers"
+]
 },
 {
 "id": "P-056",
@@ -2744,7 +2759,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"child-care-children-and-youth--childcare-subsidies"
+"child-care-children-and-youth--childcare-subsidies",
+"vouchers-and-discounts--child-care-vouchers"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -2755,7 +2771,11 @@
 "source_was": "https://broomecountyny.gov/dss",
 "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | R2 Vouchers lane",
 "overview": "The Child Care Assistance Program (CCAP) pays part or all of a child's care costs directly to the provider so a parent can work or go to school or training. Broome families at or below 85% of State Median Income with children 6 weeks to 13 years may qualify. Apply through the Broome County DSS Day Care Unit, 501 Reynolds Road, Johnson City, 607-778-2628. For help finding a provider, call Family Enrichment Network at 607-723-8313 ext. 829. Checked 2026-12-18.",
-"date_checked_was": "2026-12-18"
+"date_checked_was": "2026-12-18",
+"cross_shelved": [
+"vouchers--child-care-vouchers",
+"vouchers-and-discounts--child-care-vouchers"
+]
 },
 {
 "id": "P-063",
@@ -3372,14 +3392,19 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--emergency-cash",
-"money-bills-and-benefits--emergency-vouchers"
+"money-bills-and-benefits--emergency-vouchers",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "filing pass Dec 14 (unverified)",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "https://mybenefits.gov",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/dss/assistance/ta/"
+"website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/dss/assistance/ta/",
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-078",
@@ -30941,7 +30966,8 @@
 "shelves": [
 "food-assistance--snap-and-wic",
 "food-assistance--food-vouchers",
-"state-programs--food"
+"state-programs--food",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -30956,7 +30982,9 @@
 ],
 "entry_note": "Placements merged into master (Maxine audit, Dec 18)",
 "cross_shelved": [
-"state-programs--food"
+"state-programs--food",
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ]
 },
 {
@@ -31439,7 +31467,8 @@
 "shelves": [
 "groceries-and-food-stores--farmers-markets",
 "food-assistance--food-vouchers",
-"state-programs--food"
+"state-programs--food",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -31454,7 +31483,9 @@
 ],
 "entry_note": "Placements merged into master (Maxine audit, Dec 18)",
 "cross_shelved": [
-"state-programs--food"
+"state-programs--food",
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ]
 },
 {
@@ -31968,7 +31999,8 @@
 "shelves": [
 "housing--affordable-housing",
 "housing-vouchers-and-application-help--other-rental-assistance-programs",
-"state-programs--housing-and-rent"
+"state-programs--housing-and-rent",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -31984,7 +32016,9 @@
 ],
 "entry_note": "Placements merged into master (Maxine audit, Dec 18)",
 "cross_shelved": [
-"state-programs--housing-and-rent"
+"state-programs--housing-and-rent",
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ]
 },
 {
@@ -107111,7 +107145,8 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help",
-"state-programs--cash-bills-and-taxes"
+"state-programs--cash-bills-and-taxes",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "Dec 20 Otis: department mailbox from the department's own page",
@@ -107119,7 +107154,9 @@
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the agency's own page",
 "refresh_card": true,
 "cross_shelved": [
-"state-programs--cash-bills-and-taxes"
+"state-programs--cash-bills-and-taxes",
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "what_was": "Federal heating help: one regular benefit per household per season; emergency benefit for a heating emergency (fuel out, shutoff, shutoff notice); Cooling Assistance (AC/fan with medical need); Heating Equipment Repair/Replacement. The 2026-27 regular benefit opens November 2, 2026. Household-of-one monthly gross income limit: $3,563. Apply online through myBenefits (mybenefits.ny.gov), or in person through Broome County DSS.",
 "who_was": "Low-income New York State households that pay for heat directly or through rent, including households receiving SNAP or Temporary Assistance (those households auto-qualify).",
@@ -154314,13 +154351,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--discount-programs-and-memberships"
+"seniors-and-veterans-discounts--discount-programs-and-memberships",
+"vouchers-and-discounts--discount-programs-and-memberships"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "Dollar General’s website.",
 "checked_url": "https://www.dollargeneral.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--discount-programs-and-memberships"
+]
 },
 {
 "id": "P-13510",
@@ -161514,13 +161555,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--parks-and-outdoor-places"
+"parks-and-outdoor-places--parks-and-outdoor-places",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "Broome County Parks events page.",
 "checked_url": "https://broomecountyny.gov/parks/events/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-13691",
@@ -178634,12 +178680,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--free-and-reduced-admission"
+"seniors-and-veterans-discounts--free-and-reduced-admission",
+"vouchers-and-discounts--free-and-reduced-admission"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://museums4all.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--free-and-reduced-admission"
+]
 },
 {
 "id": "P-14102",
@@ -183243,7 +183293,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--free-and-reduced-admission"
+"seniors-and-veterans-discounts--free-and-reduced-admission",
+"vouchers-and-discounts--free-and-reduced-admission"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -183252,7 +183303,10 @@
 "Museums for All admission: $3 per person"
 ],
 "checked_url": "https://www.rossparkzoo.org/admission",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--free-and-reduced-admission"
+]
 },
 {
 "id": "P-14210",
@@ -211835,7 +211889,9 @@
 "fallbackFor": "",
 "shelves": [
 "arts-culture-and-hands-on--museums",
-"landmarks-and-historic-places--museums"
+"landmarks-and-historic-places--museums",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -211844,7 +211900,8 @@
 "town_was": "City Of Binghamton",
 "refresh_card": true,
 "cross_shelved": [
-"landmarks-and-historic-places--museums"
+"landmarks-and-historic-places--museums",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ]
 },
 {
@@ -363943,14 +364000,19 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help",
-"money-bills-and-benefits--emergency-vouchers"
+"money-bills-and-benefits--emergency-vouchers",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
 "overview": "This is Broome County’s HEAP page. The supplied site text does not provide further details about the program.",
 "checked_url": "https://broomecountyny.gov/dss/assistance/heap/",
 "fill_note": "detail read from the org's own site",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-18407",
@@ -371730,7 +371792,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "Dec 20 Otis: department mailbox from the department's own page",
@@ -371745,7 +371808,11 @@
 "search_refresh": true,
 "overview_was": "The page is titled “HEAP - Broome County.”",
 "date_checked_was": "2026-12-17",
-"entry_note": "R2 State Programs lane (HEAP)"
+"entry_note": "R2 State Programs lane (HEAP)",
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-18607",
@@ -396184,13 +396251,16 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help",
-"who-do-i-call--power-and-gas-outages"
+"who-do-i-call--power-and-gas-outages",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
 "cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help",
 "who-do-i-call--power-and-gas-outages"
 ]
 },
@@ -397977,13 +398047,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"indoor-fun-and-entertainment--bowling"
+"indoor-fun-and-entertainment--bowling",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_parent": "http://www.midwaylanes1.com/",
-"checked_url": "https://www.midwaylanes1.com/open-bowling"
+"checked_url": "https://www.midwaylanes1.com/open-bowling",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-19351",
@@ -429750,7 +429825,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--furniture"
+"shopping-and-retail--furniture",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -429772,7 +429849,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 2012-08-09 (DOS ID 4281480; listed as “REFABULOUS FURNISHINGS INC.”)."
 ]
-}
+},
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-20270",
@@ -437502,14 +437582,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_was": "https://www.gobroomecounty.com/seni",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-20463",
@@ -437575,7 +437660,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--snap-and-wic"
+"food-assistance--snap-and-wic",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "Dec 20 Otis: department mailbox from the department's own page",
@@ -437594,7 +437680,11 @@
 "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | R2 Vouchers lane",
 "email_source": "https://broomecountyny.gov/hd",
 "search_refresh": true,
-"overview_was": "Broome County WIC is the county’s Women, Infants & Children program."
+"overview_was": "Broome County WIC is the county’s Women, Infants & Children program.",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-20465",
@@ -459376,13 +459466,16 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help",
-"who-do-i-call--power-and-gas-outages"
+"who-do-i-call--power-and-gas-outages",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
 "cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help",
 "who-do-i-call--power-and-gas-outages"
 ]
 },
@@ -463001,14 +463094,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--snap-and-wic"
+"food-assistance--snap-and-wic",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
 "refresh_card": true,
-"town_was": "Village Of Windsor"
+"town_was": "Village Of Windsor",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-21247",
@@ -464034,14 +464132,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--snap-and-wic"
+"food-assistance--snap-and-wic",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-21271",
@@ -467690,7 +467793,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"arts-culture-and-hands-on--live-music"
+"arts-culture-and-hands-on--live-music",
+"education-and-learning--student-discounts",
+"vouchers-and-discounts--student-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -467710,7 +467815,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1975-12-03 (DOS ID 385813; listed as “BINGHAMTON PHILHARMONIC, INC.”)."
 ]
-}
+},
+"cross_shelved": [
+"vouchers-and-discounts--student-discounts"
+]
 },
 {
 "id": "P-21355",
@@ -542814,7 +542922,8 @@
 "fallbackFor": "",
 "shelves": [
 "personal-care--hair-salons",
-"pets-and-animals--low-cost-vet-care"
+"pets-and-animals--low-cost-vet-care",
+"vouchers-and-discounts--pet-vouchers"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -542831,7 +542940,11 @@
 "personal-care--hair-salons"
 ],
 "what_was": "Spay/neuter assistance: Low-cost spay/neuter clinics run in partnership with Shelter Outreach Services for area residents who cannot afford regular veterinary fees due to financial hardship. 2026 fees: dog spay $145, dog neuter $125, cat spay $115, cat neuter $95; rabies or distemper vaccine $17 each at surgery; microchip $25 for cats, free for dogs. Clinics generally held on Thursdays plus additional dates; there is a waitlist and the shelter is currently accepting cat applications only. Scheduler: (607) 724-3709 ext. 106.",
-"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+"cross_shelved": [
+"vouchers--pet-vouchers",
+"vouchers-and-discounts--pet-vouchers"
+]
 },
 {
 "id": "P-23049",
@@ -542938,13 +543051,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--hair-salons",
+"vouchers-and-discounts--pet-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.animalcarecouncil.org/clinic",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers--pet-vouchers",
+"vouchers-and-discounts--pet-vouchers"
+]
 },
 {
 "id": "P-23052",
@@ -603544,7 +603662,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--home-inspections"
+"home-property-and-trades--home-inspections",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -603571,7 +603691,10 @@
 "Registered with the NYS Department of State as a domestic business corporation since 1990-11-19 (DOS ID 1489561; listed as “PROFESSIONAL HOME INSPECTION SERVICE, INC.”)."
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-24560",
@@ -612610,7 +612733,8 @@
 "shelves": [
 "food-assistance--school-and-summer-meals",
 "food-assistance--food-vouchers",
-"state-programs--food"
+"state-programs--food",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -612620,7 +612744,9 @@
 ],
 "entry_note": "Placements merged into master (Maxine audit, Dec 18) | R2 Vouchers lane",
 "cross_shelved": [
-"state-programs--food"
+"state-programs--food",
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "overview": "Summer EBT (SUN Bucks) gives a one-time $120 per eligible child summer food benefit on an EBT card. Most children on SNAP, Temporary Assistance or Medicaid, or certified for free or reduced school meals, get it automatically. The 2026 application closed in September; the next cycle is summer 2027 (otda.ny.gov/programs/summer-ebt). Questions: Broome DSS 607-778-1100. Checked 2026-12-18.",
 "phone_was": "607-778-1100",
@@ -652280,11 +652406,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing-vouchers-and-application-help--housing-choice-vouchers"
+"housing-vouchers-and-application-help--housing-choice-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "P-25804",
@@ -654916,14 +655047,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--benefits-appeals"
+"legal-help-and-rights--benefits-appeals",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The site identifies the Women, Infants, and Children Program (WIC) as a Broome County program. The provided site text does not describe its services or how to access them.",
 "checked_url": "https://www.gobroomecounty.com/wic/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-25863",
@@ -657814,14 +657950,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "phone_was": "(800) 572-1111 (Main)",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-25927",
@@ -660249,11 +660390,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing-vouchers-and-application-help--housing-choice-vouchers"
+"housing-vouchers-and-application-help--housing-choice-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "P-25983",
@@ -662568,11 +662714,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing-vouchers-and-application-help--housing-choice-vouchers"
+"housing-vouchers-and-application-help--housing-choice-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "P-26039",
@@ -673769,7 +673920,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing--affordable-housing"
+"housing--affordable-housing",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -673782,7 +673934,11 @@
 "town_source": "read from the listing address (Dec 14)",
 "phone_was": "211",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "P-2630",
@@ -680225,12 +680381,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"transportation-and-getting-around--medical-rides"
+"transportation-and-getting-around--medical-rides",
+"vouchers-and-discounts--rides-and-gas-vouchers"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/dss"
+"website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/dss",
+"cross_shelved": [
+"vouchers--rides-and-gas-vouchers",
+"vouchers-and-discounts--rides-and-gas-vouchers"
+]
 },
 {
 "id": "P-26456",
@@ -680331,12 +680492,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/dss"
+"website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/dss",
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-26459",
@@ -697780,13 +697946,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "town_source": "read from the listing address (Dec 14)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-26898",
@@ -714245,7 +714416,8 @@
 "fallbackFor": "",
 "shelves": [
 "pregnancy-and-new-parents--lactation-support",
-"state-programs--children-and-families"
+"state-programs--children-and-families",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-20",
 "placed_by": "Dec 20 Otis batch 3 (HUB INTAKE 1220): county door, clinic sites and documents from broomecountyny.gov/health/wic",
@@ -714259,7 +714431,9 @@
 "phone_was": "800-522-5006",
 "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
 "cross_shelved": [
-"state-programs--children-and-families"
+"state-programs--children-and-families",
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "links": [
 {
@@ -716009,7 +716183,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--money-bills-and-benefits"
+"money-bills-and-benefits--money-bills-and-benefits",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -716021,7 +716197,10 @@
 ],
 "checked_url": "https://ymcabroome.org/main/financial-assistance/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2832",
@@ -721189,7 +721368,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -721200,7 +721381,10 @@
 "Accessories"
 ],
 "checked_url": "https://stores.advanceautoparts.com/ny/binghamton/244-252-main-st",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2942",
@@ -721266,7 +721450,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -721277,7 +721463,10 @@
 "Accessories"
 ],
 "checked_url": "https://stores.advanceautoparts.com/ny/binghamton/75-robinson-st",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2943",
@@ -721343,7 +721532,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -721354,7 +721545,10 @@
 "Accessories"
 ],
 "checked_url": "https://stores.advanceautoparts.com/ny/binghamton/1426-upper-front-st",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2944",
@@ -721420,7 +721614,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -721431,7 +721627,10 @@
 "Accessories"
 ],
 "checked_url": "https://stores.advanceautoparts.com/ny/endwell/2802-e-main-st",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2945",
@@ -721497,7 +721696,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -721508,7 +721709,10 @@
 "Accessories"
 ],
 "checked_url": "https://stores.advanceautoparts.com/ny/vestal/200-n-main-st",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2946",
@@ -721538,13 +721742,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2947",
@@ -721574,13 +721783,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2948",
@@ -721610,13 +721824,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-2949",
@@ -734445,12 +734664,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-369",
@@ -734506,12 +734730,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-370",
@@ -734864,7 +735093,8 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help",
-"state-programs--cash-bills-and-taxes"
+"state-programs--cash-bills-and-taxes",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -734872,7 +735102,9 @@
 "website_status": "the agency's page was read in a browser Dec 15, 2026",
 "refresh_card": true,
 "cross_shelved": [
-"state-programs--cash-bills-and-taxes"
+"state-programs--cash-bills-and-taxes",
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "search_refresh": true
 },
@@ -746670,7 +746902,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"technology-and-communications--computer-support"
+"technology-and-communications--computer-support",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -746685,7 +746919,10 @@
 "At-home service"
 ],
 "checked_url": "https://www.onestopitrepair.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-434",
@@ -753626,12 +753863,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--storage"
+"home-property-and-trades--storage",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://www.1stchoiceforstorage.com/locations/endicott-ny-13760/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-4462",
@@ -753859,12 +754101,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--hardware"
+"shopping-and-retail--hardware",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-4465",
@@ -753930,12 +754177,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--hardware"
+"shopping-and-retail--hardware",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-4466",
@@ -753996,7 +754248,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--hardware"
+"shopping-and-retail--hardware",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -754011,7 +754265,10 @@
 "Registered with the NYS Department of State as a domestic business corporation since 1956-02-21 (DOS ID 101767; listed as “BELKNAP LUMBER, INC.”)."
 ]
 },
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the page loaded but had too little readable text); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the page loaded but had too little readable text); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-4467",
@@ -754395,13 +754652,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--hobby-shops"
+"shopping-and-retail--hobby-shops",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-4473",
@@ -769157,10 +769419,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--cleaning"
+"home-property-and-trades--cleaning",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-4787",
@@ -775842,10 +776109,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--driver-education"
+"automotive-and-vehicles--driver-education",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-499",
@@ -780232,14 +780504,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"veterans--military-childcare"
+"veterans--military-childcare",
+"vouchers-and-discounts--child-care-vouchers"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "phone_was": "800.424.2246",
 "website_was": "https://www.childcareaware.org",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--child-care-vouchers",
+"vouchers-and-discounts--child-care-vouchers"
+]
 },
 {
 "id": "P-5094",
@@ -780512,7 +780789,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--storage"
+"home-property-and-trades--storage",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -780526,7 +780805,10 @@
 "Veteran discount"
 ],
 "checked_url": "https://cpstorageunits.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-510",
@@ -781798,7 +782080,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"medication-and-coverage--pharmacies"
+"medication-and-coverage--pharmacies",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -781807,7 +782091,10 @@
 "Savings for guests 60+"
 ],
 "checked_url": "https://www.topsmarkets.com/YoungAtHeart",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-513",
@@ -781906,12 +782193,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--senior-discounts"
+"seniors-and-veterans-discounts--senior-discounts",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-5132",
@@ -781978,12 +782270,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-parts"
+"automotive-and-vehicles--auto-parts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-5134",
@@ -782925,7 +783222,8 @@
 "fallbackFor": "",
 "shelves": [
 "housing-vouchers-and-application-help--other-rental-assistance-programs",
-"housing-vouchers-and-application-help--housing-choice-vouchers"
+"housing-vouchers-and-application-help--housing-choice-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -782936,7 +783234,11 @@
 "shelves_was": [
 "housing-vouchers-and-application-help--other-rental-assistance-programs"
 ],
-"entry_note": "Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "P-5155",
@@ -783761,7 +784063,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors--lifelong-learning"
+"seniors--lifelong-learning",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -783776,7 +784080,10 @@
 "Online learning"
 ],
 "checked_url": "https://sunybroome.edu",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-5175",
@@ -783847,7 +784154,10 @@
 "fallbackFor": "",
 "shelves": [
 "seniors-and-veterans-discounts--discount-programs-and-memberships",
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"seniors--senior-discounts",
+"vouchers-and-discounts--discount-programs-and-memberships",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -783855,7 +784165,9 @@
 "checked_url": "https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/free-reduced-fee",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--discount-programs-and-memberships",
+"vouchers-and-discounts--senior-discounts"
 ]
 },
 {
@@ -783886,7 +784198,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--driver-education"
+"automotive-and-vehicles--driver-education",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -783897,7 +784211,10 @@
 "Insurance premium reduction for eligible principal operators"
 ],
 "checked_url": "https://dmv.ny.gov/point-insurance-reduction-program",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-5178",
@@ -785821,7 +786138,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"public-facilities-and-utilities--gas-utilities"
+"public-facilities-and-utilities--gas-utilities",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -785834,7 +786153,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1978-02-03 (DOS ID 470446; listed as “WARNER'S GAS SERVICE, INC.”)."
 ]
-}
+},
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-5223",
@@ -785954,7 +786276,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--windows-and-doors"
+"home-property-and-trades--windows-and-doors",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -785976,7 +786300,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-5226",
@@ -788783,7 +789110,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--shopping-and-retail"
+"shopping-and-retail--shopping-and-retail",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -788797,7 +789126,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 2001-06-22 (DOS ID 2653303; listed as “A FRAME SHOPPE, INC.”)."
 ]
-}
+},
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-529",
@@ -806762,7 +807094,8 @@
 "fallbackFor": "",
 "shelves": [
 "housing--affordable-housing",
-"state-programs--housing-and-rent"
+"state-programs--housing-and-rent",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -806774,7 +807107,9 @@
 "checked_url": "https://hcr.ny.gov/",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--housing-and-rent"
+"state-programs--housing-and-rent",
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "what_was": "HCR home page, Rental Housing Resources: Learn how to apply for the Section 8 Housing Choice Voucher (HCV) Program. The collection already holds two local administrators — Binghamton Housing Authority (BHA) Public Housing and Housing Choice Voucher (Section 8) and Town of Union Section 8 (Housing Choice Voucher). Filed as a candidate because it is a separately listed program on the state source; desk decides whether the state listing adds anything over the two local entries.",
 "date_checked_was": "2026-12-14",
@@ -834213,7 +834548,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--veteran-discounts"
+"seniors-and-veterans-discounts--veteran-discounts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -834226,7 +834563,10 @@
 "Military discounts"
 ],
 "checked_url": "https://www.verizon.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-6364",
@@ -849409,7 +849749,8 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help",
-"state-programs--cash-bills-and-taxes"
+"state-programs--cash-bills-and-taxes",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -849417,7 +849758,9 @@
 "checked_url": "https://dps.ny.gov/energy-affordability-program",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--cash-bills-and-taxes"
+"state-programs--cash-bills-and-taxes",
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "phone_was": "800-325-9920",
 "refresh_card": true,
@@ -862283,10 +862626,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-7060",
@@ -871312,10 +871660,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--snap-and-wic"
+"food-assistance--snap-and-wic",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-728",
@@ -880025,10 +880378,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"restaurants-and-dining--restaurants",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-7499",
@@ -880058,7 +880416,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--senior-discounts"
+"seniors-and-veterans-discounts--senior-discounts",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -880068,6 +880428,9 @@
 "overview": "Kopernik Observatory & Science Center is an observatory and science center. Its website has visitor information.",
 "services": [
 "Visitor information"
+],
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
 ]
 },
 {
@@ -884179,7 +884542,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"pets-and-animals--veterinary-clinics"
+"pets-and-animals--veterinary-clinics",
+"vouchers-and-discounts--pet-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -884193,7 +884557,11 @@
 "Pet PCS program"
 ],
 "checked_url": "https://www.dogsondeployment.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers--pet-vouchers",
+"vouchers-and-discounts--pet-vouchers"
+]
 },
 {
 "id": "P-7596",
@@ -885322,10 +885690,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"veterans--military-childcare"
+"veterans--military-childcare",
+"vouchers-and-discounts--child-care-vouchers"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"vouchers--child-care-vouchers",
+"vouchers-and-discounts--child-care-vouchers"
+]
 },
 {
 "id": "P-7623",
@@ -890734,13 +891107,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--home-property-and-trades"
+"home-property-and-trades--home-property-and-trades",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-7751",
@@ -891236,7 +891614,8 @@
 "fallbackFor": "",
 "shelves": [
 "housing-vouchers-and-application-help--housing-choice-vouchers",
-"federal-programs--housing-and-rent"
+"federal-programs--housing-and-rent",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -891244,7 +891623,9 @@
 "checked_url": "https://department.va.gov/homeless/hud-vash/",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"federal-programs--housing-and-rent"
+"federal-programs--housing-and-rent",
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ]
 },
 {
@@ -891624,11 +892005,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "P-7771",
@@ -894410,12 +894796,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--veteran-discounts"
+"seniors-and-veterans-discounts--veteran-discounts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
-"website_check": "found Dec 2026 no-website pass, own source: https://cpstorageunits.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://cpstorageunits.com/",
+"cross_shelved": [
+"vouchers-and-discounts--veteran-and-military-discounts"
+]
 },
 {
 "id": "P-7843",
@@ -916889,7 +917280,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--snap-and-wic"
+"food-assistance--snap-and-wic",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Dec 20 Otis: department mailbox from the department's own page",
@@ -916898,7 +917290,11 @@
 "fill_note": "detail read from the org's own site",
 "email_source": "https://broomecountyny.gov/hd",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-8363",
@@ -917625,7 +918021,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--snap-and-wic"
+"food-assistance--snap-and-wic",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Dec 20 Otis: department mailbox from the department's own page",
@@ -917634,7 +918031,11 @@
 "fill_note": "detail read from the org's own site",
 "email_source": "https://broomecountyny.gov/hd",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-8375",
@@ -928109,7 +928510,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--free-and-reduced-admission"
+"seniors-and-veterans-discounts--free-and-reduced-admission",
+"vouchers-and-discounts--free-and-reduced-admission"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -928124,7 +928526,10 @@
 "Accessibility initiatives"
 ],
 "checked_url": "https://binghamtonphilharmonic.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--free-and-reduced-admission"
+]
 },
 {
 "id": "P-8595",
@@ -932984,13 +933389,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--senior-discounts"
+"seniors-and-veterans-discounts--senior-discounts",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The page provides information about AT&T phone plans for seniors.",
 "checked_url": "https://www.att.com/wireless/best-cell-phone-plan-for-seniors/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-874",
@@ -945488,7 +945898,8 @@
 "fallbackFor": "",
 "shelves": [
 "food-assistance--snap-and-wic",
-"food-assistance--food-vouchers"
+"food-assistance--food-vouchers",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-17",
 "placed_by": "",
@@ -945503,7 +945914,11 @@
 "shelves_was": [
 "food-assistance--snap-and-wic"
 ],
-"entry_note": "Placements merged into master (Maxine audit, Dec 18)"
+"entry_note": "Placements merged into master (Maxine audit, Dec 18)",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-9290",
@@ -947136,7 +947551,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--senior-discounts"
+"seniors-and-veterans-discounts--senior-discounts",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -947147,7 +947564,10 @@
 "Routes"
 ],
 "checked_url": "https://www.amtrak.com/home",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-9322",
@@ -949781,14 +950201,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--scholarships"
+"education-and-learning--scholarships",
+"vouchers-and-discounts--school-and-training-vouchers"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "https://www.childwelfare.gov/state-resources/new-york/foster-youth-transitions/educational-supports-youth-foster-care/",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://ocfs.ny.gov/programs/youth/etv.php"
+"website_check": "found Dec 2026 no-website pass, own source: https://ocfs.ny.gov/programs/youth/etv.php",
+"cross_shelved": [
+"vouchers--school-and-training-vouchers",
+"vouchers-and-discounts--school-and-training-vouchers"
+]
 },
 {
 "id": "P-9390",
@@ -956283,7 +956708,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--general-contractors"
+"home-property-and-trades--general-contractors",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -956299,7 +956726,10 @@
 ]
 },
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "P-9549",
@@ -965974,7 +966404,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--free-and-reduced-admission"
+"seniors-and-veterans-discounts--free-and-reduced-admission",
+"vouchers-and-discounts--free-and-reduced-admission"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -965984,7 +966415,10 @@
 "Free entrance to eligible national parks"
 ],
 "checked_url": "https://www.nps.gov/aboutus/accessibility.htm",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers-and-discounts--free-and-reduced-admission"
+]
 },
 {
 "id": "P-9760",
@@ -972958,7 +973392,8 @@
 "fallbackFor": "",
 "shelves": [
 "seniors-and-veterans-discounts--free-and-reduced-admission",
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--free-and-reduced-admission"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -972966,7 +973401,8 @@
 "checked_url": "https://parks.ny.gov/visit/passes",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--free-and-reduced-admission"
 ]
 },
 {
@@ -975734,7 +976170,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"pets-and-animals--rescue"
+"pets-and-animals--rescue",
+"vouchers-and-discounts--pet-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -975749,7 +976186,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 2024-01-02 (DOS ID 7245266; listed as “LAVA'S LOST & FORGOTTEN FELINES, LTD.”)."
 ]
-}
+},
+"cross_shelved": [
+"vouchers--pet-vouchers",
+"vouchers-and-discounts--pet-vouchers"
+]
 },
 {
 "id": "P-27222",
@@ -976972,7 +977413,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--snap-and-wic"
+"food-assistance--snap-and-wic",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Dec 20 Otis: department mailbox from the department's own page",
@@ -976981,7 +977423,11 @@
 "fill_note": "detail read from the org's own site",
 "email_source": "https://broomecountyny.gov/hd",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "P-27253",
@@ -991041,7 +991487,8 @@
 "fallbackFor": "",
 "shelves": [
 "food-assistance--food-vouchers",
-"state-programs--food"
+"state-programs--food",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -991052,7 +991499,9 @@
 "checked_url": "https://agriculture.ny.gov/consumer-benefits-farmers-markets",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--food"
+"state-programs--food",
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ]
 },
 {

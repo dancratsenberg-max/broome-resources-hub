@@ -1,0 +1,136 @@
+{
+ "categories": [
+  {
+   "slug": "vouchers-and-discounts",
+   "name": "Vouchers & Discounts",
+   "no": "65",
+   "home_group": "today",
+   "tile": "Vouchers & Discounts",
+   "tile_img": "money-bills-and-benefits.jpg",
+   "blurb": "Vouchers and discounts of every kind: housing, food, heat, child care, rides, health, school, pets, plus discounts for veterans, seniors and students.",
+   "topics": [
+    {
+     "slug": "housing-vouchers",
+     "label": "Housing vouchers (Section 8 and more)",
+     "feed": {
+      "shelves": [
+       "housing-vouchers-and-application-help--housing-choice-vouchers",
+       "housing-vouchers-and-application-help--voucher-application-help",
+       "housing-vouchers-and-application-help--waitlist-help",
+       "housing-vouchers-and-application-help--landlord-participation"
+      ],
+      "kw": "section 8|housing choice|housing voucher|emergency housing voucher|\\bHAVP\\b|\\bVASH\\b|rental voucher"
+     }
+    },
+    {
+     "slug": "food-vouchers-and-coupons",
+     "label": "Food vouchers & coupons",
+     "feed": {
+      "kw": "farmers.? market nutrition|\\bFMNP\\b|freshconnect|double up|\\bWIC\\b|food voucher|food coupon|milk voucher|meal voucher|summer ebt|sun bucks",
+      "kw_not": "wicks|wick\\b"
+     }
+    },
+    {
+     "slug": "heat-and-utility-help",
+     "label": "Heat & utility help",
+     "feed": {
+      "kw": "\\bHEAP\\b|home energy assistance|heating fund|project share|hope (?:&|and) warmth|energy affordability|utility voucher|fuel voucher"
+     }
+    },
+    {
+     "slug": "child-care-vouchers",
+     "label": "Child care vouchers & subsidies",
+     "feed": {
+      "shelves": [
+       "child-care-children-and-youth--childcare-subsidies"
+      ],
+      "kw": "child ?care (subsid|assistance|voucher)|\\bCCAP\\b|child care fee assistance"
+     }
+    },
+    {
+     "slug": "rides-and-gas-vouchers",
+     "label": "Rides & gas vouchers",
+     "feed": {
+      "kw": "gas (card|voucher)|bus pass|transportation voucher|taxi voucher|ride voucher|medicaid transportation|fuel card"
+     }
+    },
+    {
+     "slug": "health-and-medicine-vouchers",
+     "label": "Health & medicine vouchers",
+     "feed": {
+      "kw": "(prescription|eyeglass|glasses|dental|hearing aid|vision) voucher|voucher.{0,20}(prescription|eyeglass|glasses|dental)"
+     }
+    },
+    {
+     "slug": "clothing-and-household-vouchers",
+     "label": "Clothing & household vouchers",
+     "feed": {
+      "kw": "(clothing|furniture|household|thrift) voucher|voucher.{0,20}(clothing|furniture)"
+     }
+    },
+    {
+     "slug": "school-and-training-vouchers",
+     "label": "School & training vouchers",
+     "feed": {
+      "kw": "(training|tuition|education|career) voucher|individual training account|\\bETV\\b|education and training voucher"
+     }
+    },
+    {
+     "slug": "pet-vouchers",
+     "label": "Pet vouchers (spay, neuter, vet)",
+     "feed": {
+      "kw": "spay|neuter|vet(erinary)? voucher|pet voucher",
+      "kw_not": "clinic hours"
+     }
+    },
+    {
+     "slug": "veteran-and-military-discounts",
+     "label": "Veteran & military discounts",
+     "feed": {
+      "shelves": [
+       "seniors-and-veterans-discounts--veteran-discounts",
+       "veterans--veteran-and-military-discounts"
+      ]
+     }
+    },
+    {
+     "slug": "senior-discounts",
+     "label": "Senior discounts",
+     "feed": {
+      "shelves": [
+       "seniors-and-veterans-discounts--senior-discounts",
+       "seniors--senior-discounts"
+      ]
+     }
+    },
+    {
+     "slug": "student-discounts",
+     "label": "Student discounts",
+     "feed": {
+      "shelves": [
+       "education-and-learning--student-discounts"
+      ]
+     }
+    },
+    {
+     "slug": "free-and-reduced-admission",
+     "label": "Free & reduced admission",
+     "feed": {
+      "shelves": [
+       "seniors-and-veterans-discounts--free-and-reduced-admission"
+      ]
+     }
+    },
+    {
+     "slug": "discount-programs-and-memberships",
+     "label": "Discount programs & memberships",
+     "feed": {
+      "shelves": [
+       "seniors-and-veterans-discounts--discount-programs-and-memberships"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "shelves": [
+  {
+   "category": "veterans",
+   "slug": "veteran-and-military-discounts",
+   "label": "Veteran & military discounts",
+   "feed": {
+    "shelves": [
+     "seniors-and-veterans-discounts--veteran-discounts"
+    ],
+    "kw": "(veteran|military|service member).{0,25}(discount|free admission|perk)|(discount|free admission).{0,25}(veteran|military)",
+    "kw_text": "(veteran|military)( and military)? discount|discount(s)? (for|to) (veterans|military|active.duty)|free (admission|entry) (for|to) (veterans|military)"
+   }
+  },
+  {
+   "category": "seniors",
+   "slug": "senior-discounts",
+   "label": "Senior discounts",
+   "feed": {
+    "shelves": [
+     "seniors-and-veterans-discounts--senior-discounts"
+    ],
+    "kw": "(senior|older adult|55\\+|60\\+|65\\+).{0,25}(discount|free admission|reduced)|(discount|reduced fare).{0,25}(senior|older)",
+    "kw_text": "senior (citizen )?discount|discount(s)? (for|to) (seniors|older adults|those 6[025]\\+)|senior day|golden age pass|senior (rate|pricing|fare)"
+   }
+  },
+  {
+   "category": "education-and-learning",
+   "slug": "student-discounts",
+   "label": "Student discounts",
+   "feed": {
+    "kw": "student.{0,25}(discount|perk|free|reduced|price)|(discount|free admission).{0,25}student",
+    "kw_text": "student discount|discount(s)? (for|to) (college |university )?students|student (rate|pricing|price|perk)|with (a |your )?student id",
+    "kw_not": "hope center|pantry"
+   }
+  }
+ ]
+}

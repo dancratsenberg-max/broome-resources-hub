@@ -193769,7 +193769,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"transportation-and-getting-around--medical-rides"
+"transportation-and-getting-around--medical-rides",
+"vouchers-and-discounts--rides-and-gas-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -193792,7 +193793,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1993-12-20 (DOS ID 1780794; listed as “VOLUNTEER TRANSPORTATION CENTER, INC.”)."
 ]
-}
+},
+"cross_shelved": [
+"vouchers--rides-and-gas-vouchers",
+"vouchers-and-discounts--rides-and-gas-vouchers"
+]
 },
 {
 "id": "JE-4592",
@@ -194159,7 +194164,8 @@
 "fallbackFor": "",
 "shelves": [
 "child-care-children-and-youth--daycare",
-"child-care-children-and-youth--childcare-subsidies"
+"child-care-children-and-youth--childcare-subsidies",
+"vouchers-and-discounts--child-care-vouchers"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -194181,7 +194187,11 @@
 "shelves_was": [
 "child-care-children-and-youth--daycare"
 ],
-"phone_was": "(315) 785-3324"
+"phone_was": "(315) 785-3324",
+"cross_shelved": [
+"vouchers--child-care-vouchers",
+"vouchers-and-discounts--child-care-vouchers"
+]
 },
 {
 "id": "JE-4599",
@@ -196237,11 +196247,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"pregnancy-and-new-parents--lactation-support"
+"pregnancy-and-new-parents--lactation-support",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "JE-4656",
@@ -197399,7 +197414,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -197414,7 +197430,11 @@
 "source_was": "https://www.jeffersoncountyny.gov/departments/socialservices/home-energy-assistance-program",
 "date_checked_was": "2026-12-14",
 "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | R2 State Programs lane (HEAP)",
-"overview_was": "This is Jefferson County’s page for the Home Energy Assistance Program (HEAP). The site identifies the program but the provided text does not describe its services."
+"overview_was": "This is Jefferson County’s page for the Home Energy Assistance Program (HEAP). The site identifies the program but the provided text does not describe its services.",
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "JE-4684",
@@ -197509,13 +197529,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"food-assistance--food-vouchers"
+"food-assistance--food-vouchers",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "The Senior Farmers' Market Nutrition Program gives adults 60+ with income at or below 185% of poverty a $25 booklet of coupons for fresh local fruits and vegetables at participating farmers' markets and farm stands. Ask the Jefferson County Office for the Aging, (315) 785-3191, at the start of the season; the 2026 season is over and the next one starts July 1, 2027. Checked 2026-12-18.",
-"entry_note": "R2 Vouchers lane"
+"entry_note": "R2 Vouchers lane",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "JE-4686",
@@ -198433,7 +198458,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing-vouchers-and-application-help--housing-choice-vouchers"
+"housing-vouchers-and-application-help--housing-choice-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -198442,7 +198468,11 @@
 "fill_note": "detail read from the org's own site",
 "phone_was": "(315) 788-0193",
 "date_checked_was": "2026-12-14",
-"entry_note": "Fax org-match Dec 22"
+"entry_note": "Fax org-match Dec 22",
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "JE-4711",
@@ -200840,14 +200870,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"pets-and-animals--veterinary-clinics"
+"pets-and-animals--veterinary-clinics",
+"vouchers-and-discounts--pet-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "The Jefferson County SPCA provides veterinary services.",
 "checked_url": "https://jeffersoncountyspca.org/veterinary-services/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"cross_shelved": [
+"vouchers--pet-vouchers",
+"vouchers-and-discounts--pet-vouchers"
+]
 },
 {
 "id": "JE-4783",
@@ -201089,7 +201124,8 @@
 "shelves": [
 "housing-vouchers-and-application-help--other-rental-assistance-programs",
 "housing-vouchers-and-application-help--housing-choice-vouchers",
-"housing-vouchers-and-application-help--voucher-application-help"
+"housing-vouchers-and-application-help--voucher-application-help",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-18",
 "placed_by": "",
@@ -201102,6 +201138,10 @@
 "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | Homepage pile B (Frank fill) Dec 20 Sarge",
 "shelves_was": [
 "housing-vouchers-and-application-help--other-rental-assistance-programs"
+],
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
 ]
 },
 {
@@ -202648,7 +202688,8 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--utility-and-heating-help",
-"who-do-i-call--power-and-gas-outages"
+"who-do-i-call--power-and-gas-outages",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "Dec 15, 2026",
 "placed_by": "",
@@ -202660,6 +202701,8 @@
 "refresh_card": true,
 "verification": "nationalgridus.com Upstate call-us page (checked Dec 15, 2026; Maxine filing).",
 "cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help",
 "who-do-i-call--power-and-gas-outages"
 ]
 },
@@ -310684,7 +310727,8 @@
 "fallbackFor": "",
 "shelves": [
 "child-care-children-and-youth--daycare",
-"child-care-children-and-youth--childcare-subsidies"
+"child-care-children-and-youth--childcare-subsidies",
+"vouchers-and-discounts--child-care-vouchers"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -310702,7 +310746,11 @@
 "child-care-children-and-youth--daycare"
 ],
 "refresh_card": true,
-"entry_note": "R4 held shelf additions (Jefferson) Dec 22"
+"entry_note": "R4 held shelf additions (Jefferson) Dec 22",
+"cross_shelved": [
+"vouchers--child-care-vouchers",
+"vouchers-and-discounts--child-care-vouchers"
+]
 },
 {
 "id": "JE-7400",
@@ -357723,7 +357771,8 @@
 "fallbackFor": "",
 "shelves": [
 "housing-vouchers-and-application-help--waitlist-help",
-"housing--rental-applications-and-waiting-lists"
+"housing--rental-applications-and-waiting-lists",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",
@@ -357739,7 +357788,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1969-10-27 (DOS ID 283986; listed as “NEIGHBORS OF WATERTOWN, INC.”)."
 ]
-}
+},
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "JE-8723",
@@ -357769,7 +357822,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing-vouchers-and-application-help--landlord-participation"
+"housing-vouchers-and-application-help--landlord-participation",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -357785,7 +357839,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1969-10-27 (DOS ID 283986; listed as “NEIGHBORS OF WATERTOWN, INC.”)."
 ]
-}
+},
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "JE-8724",
@@ -357815,7 +357873,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"housing-vouchers-and-application-help--landlord-participation"
+"housing-vouchers-and-application-help--landlord-participation",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -357823,7 +357882,11 @@
 "fill_note": "detail read from the org's own site",
 "hours_note": "From the organization's website (https://northjeffersonia.com), read 2026-12-18. Call ahead.",
 "hours_source": "https://northjeffersonia.com",
-"entry_note": "Watcher farm hours (Runt's method, Dan Dec 17)"
+"entry_note": "Watcher farm hours (Runt's method, Dan Dec 17)",
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "JE-8725",
@@ -357854,7 +357917,9 @@
 "fallbackFor": "",
 "shelves": [
 "seniors-and-veterans-discounts--senior-discounts",
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -357862,7 +357927,8 @@
 "checked_url": "https://parks.ny.gov/visit/passes",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--senior-discounts"
 ]
 },
 {
@@ -357894,7 +357960,8 @@
 "fallbackFor": "",
 "shelves": [
 "seniors-and-veterans-discounts--discount-programs-and-memberships",
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--discount-programs-and-memberships"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -357902,7 +357969,8 @@
 "checked_url": "https://parks.ny.gov/visit/passes",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--discount-programs-and-memberships"
 ]
 },
 {
@@ -357934,7 +358002,8 @@
 "fallbackFor": "",
 "shelves": [
 "seniors-and-veterans-discounts--free-and-reduced-admission",
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--free-and-reduced-admission"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -357942,7 +358011,8 @@
 "checked_url": "https://parks.ny.gov/visit/passes",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--free-and-reduced-admission"
 ]
 },
 {
@@ -357974,7 +358044,9 @@
 "fallbackFor": "",
 "shelves": [
 "seniors-and-veterans-discounts--veteran-discounts",
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"veterans--veteran-and-military-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -357982,7 +358054,8 @@
 "checked_url": "https://parks.ny.gov/visit/passes",
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
-"state-programs--passes-and-discounts"
+"state-programs--passes-and-discounts",
+"vouchers-and-discounts--veteran-and-military-discounts"
 ]
 },
 {
@@ -358013,14 +358086,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"seniors-and-veterans-discounts--senior-discounts"
+"seniors-and-veterans-discounts--senior-discounts",
+"seniors--senior-discounts",
+"vouchers-and-discounts--senior-discounts"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.watertown-ny.gov/departments/citibus/HalfFareProgram",
 "fill_note": "detail read from the org's own site",
-"overview": "This is the City of Watertown’s Half Fare Program page. The text does not give program details."
+"overview": "This is the City of Watertown’s Half Fare Program page. The text does not give program details.",
+"cross_shelved": [
+"vouchers-and-discounts--senior-discounts"
+]
 },
 {
 "id": "JE-8730",
@@ -385787,7 +385865,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"pregnancy-and-new-parents--lactation-support"
+"pregnancy-and-new-parents--lactation-support",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -385795,7 +385874,11 @@
 "what_was": "Wic service for children and youth, pregnant people",
 "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | R2 Vouchers lane",
 "fill_note": "Dec 21 Otis (Maxine pass row 703): WIC appointment/apply action per corrected draft.",
-"overview": "North Country Family Health Center's WIC program (238 Arsenal Street, Watertown, plus a LeRay site at 26908 Independence Way, Evans Mills, and outlying clinic days) gives monthly food benefits on an eWIC card, nutrition education and breastfeeding support for people who are pregnant, breastfeeding or recently gave birth, and children under 5, within WIC income limits. Call 315-782-9222 to apply. Checked 2026-12-18."
+"overview": "North Country Family Health Center's WIC program (238 Arsenal Street, Watertown, plus a LeRay site at 26908 Independence Way, Evans Mills, and outlying clinic days) gives monthly food benefits on an eWIC card, nutrition education and breastfeeding support for people who are pregnant, breastfeeding or recently gave birth, and children under 5, within WIC income limits. Call 315-782-9222 to apply. Checked 2026-12-18.",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "JE-9465",
@@ -395547,14 +395630,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--utility-and-heating-help"
+"money-bills-and-benefits--utility-and-heating-help",
+"vouchers-and-discounts--heat-and-utility-help"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
 "overview": "HEAP (Home Energy Assistance Program) helps pay home heating costs (electric, gas, oil, propane, wood, pellets, coal, kerosene, corn) and handles heating emergencies. For 2026-27, Regular HEAP opened November 2, 2026; Emergency HEAP is scheduled to open January 4, 2027; furnace and boiler repair or replacement (HERR, homeowners) and Clean and Tune opened October 1, 2026. You may qualify by income (for example, up to $3,563 a month for one person) or by receiving SNAP, Temporary Assistance or Code A SSI. Apply online at myBenefits.ny.gov, in person, or by mail (form LDSS-3421). State HEAP hotline 1-800-342-3009. In Jefferson County, adults 60+ can ask the Office for the Aging (315-785-3191); applications also go through DSS, 250 Arsenal Street, Watertown, 315-785-3229. Checked 2026-12-18.",
-"entry_note": "R2 State Programs lane (HEAP)"
+"entry_note": "R2 State Programs lane (HEAP)",
+"cross_shelved": [
+"vouchers--heat-and-utility-help",
+"vouchers-and-discounts--heat-and-utility-help"
+]
 },
 {
 "id": "JE-9773",
@@ -405174,10 +405262,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"pregnancy-and-new-parents--lactation-support"
+"pregnancy-and-new-parents--lactation-support",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "JE-10491",
@@ -409058,7 +409151,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"pregnancy-and-new-parents--lactation-support"
+"pregnancy-and-new-parents--lactation-support",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -409071,7 +409165,11 @@
 "facts": [
 "Licensed by the NYS Department of Health as a diagnostic and treatment center; operator: North Country Family Health Center, Inc.."
 ]
-}
+},
+"cross_shelved": [
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
+]
 },
 {
 "id": "JE-10575",
@@ -430826,13 +430924,18 @@
 "housing-vouchers-and-application-help--housing-choice-vouchers",
 "housing--rental-applications-and-waiting-lists",
 "housing-vouchers-and-application-help--other-rental-assistance-programs",
-"state-programs--housing-and-rent"
+"state-programs--housing-and-rent",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "Otis Dec 21 per Deeds ruling 2 (HAVP)",
 "added": "2026-12-21",
 "entry_note": "Built Dec 21 Otis per Deeds ruling 2; HCR program page checked Dec 21",
-"fill_note": "Dec 21 Otis per Deeds ruling (HAVP): closed-window wording, Local Administrator door, HCR program page source."
+"fill_note": "Dec 21 Otis per Deeds ruling (HAVP): closed-window wording, Local Administrator door, HCR program page source.",
+"cross_shelved": [
+"vouchers--housing-vouchers",
+"vouchers-and-discounts--housing-vouchers"
+]
 },
 {
 "id": "JE-11331",
@@ -436964,7 +437067,8 @@
 "fallbackFor": "",
 "shelves": [
 "food-assistance--food-vouchers",
-"state-programs--food"
+"state-programs--food",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "placed_by": "Sarge Dec 22 (program sweep, verified Dec 18-19)",
 "overview": "FreshConnect Checks are coupons available through the New York State program for veterans, service members, and their immediate family members. The checks provide a $2 incentive for every $5 of SNAP benefits used at participating markets, helping recipients buy food while supporting local farmers.",
@@ -436976,7 +437080,9 @@
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
 "refresh_card": true,
 "cross_shelved": [
-"state-programs--food"
+"state-programs--food",
+"vouchers--food-vouchers-and-coupons",
+"vouchers-and-discounts--food-vouchers-and-coupons"
 ],
 "date_checked": "2026-12-18",
 "source_note": "Copied from TI-4581 (statewide/federal program missing in Jefferson); Program Builder Packet #sweep#111",
