@@ -82,6 +82,9 @@ def build(c):
     i, j = s.find('<main>'), s.find('</main>')
     head = re.sub(r'<title>.*?</title>', f'<title>Plan your day · {NAMES[c]} Resources Hub</title>', s[:i], count=1, flags=re.S)
     head = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="Plan a day, a week or a night out in {NAMES[c]} County: movies, dinner, a haircut, a walk in the park, errands. Real places, lined up for you.">', head, count=1)
+    head = re.sub(r'<p class="crumbline">.*?</p>', '<p class="crumbline"><a href="/index.html">Home</a> › Plan your day</p>', head, count=1, flags=re.S)
+    head = re.sub(r'<nav class="toc"[^>]*>.*?</nav>', '', head, count=1, flags=re.S)
+    head = head.replace('<a href="/situations/index.html">Find My Situation</a>', '<a href="/situations/index.html">Find My Situation</a><a href="/plan-your-day/">Plan Your Day</a>', 1)
     head = re.sub(r'<link rel="canonical"[^>]*>', f'<link rel="canonical" href="https://{c}.resourcehubs.org/plan-your-day/">', head, count=1)
     body = [f'<main class="pyd"><h1>Plan your day</h1><p class="sub">{NAMES[c]} County · everyday things to do, and the places to do them</p>',
             '<p class="lead">Pick what you want to do. We line it up into a morning, afternoon and evening, with real places for each. '
@@ -105,9 +108,9 @@ def build(c):
         body.append('</div></section>')
     body.append('<p class="pyd-note">Places change. We check each one against its own website, but call ahead before you go.</p></main>')
     data = {a['t']: {'l': a['l'], 's': a['s'], 'go': a['go'][0][1], 'gl': a['go'][0][0]} for a in acts}
-    css = '''<style>.pyd{max-width:1100px;margin:0 auto;padding:18px}.pyd .lead{font-size:1.08rem}.pyd-search{margin:16px 0}.pyd-search input{width:100%;font-size:1.1rem;padding:12px 14px;border-radius:12px;border:2px solid #14406e}
+    css = '''<style>.pyd{grid-column:1/-1;max-width:1100px;margin:0 auto;padding:18px}.pyd .lead{font-size:1.08rem}.pyd-search{margin:16px 0}.pyd-search input{width:100%;font-size:1.1rem;padding:12px 14px;border-radius:12px;border:2px solid #14406e}
 .pyd-search label{display:block;font-weight:700;margin-bottom:6px}#pyd-hits a{display:inline-block;margin:6px 8px 0 0;padding:6px 12px;border-radius:999px;background:#14406e;color:#fff;text-decoration:none}
-.pyd-my{border:2px solid #b8860b;border-radius:14px;padding:12px 16px;background:#fffaf0;color:#14213d;margin:18px 0}.pyd-my h2{margin-top:0}.pyd-slot h3{margin:.6em 0 .2em;font-size:1rem;text-transform:uppercase;letter-spacing:.05em;color:#7a4a00}
+.pyd-my{border:2px solid #b8860b;border-radius:14px;padding:12px 16px;background:#fffaf0;color:#14213d;margin:18px 0}.pyd-my h2{margin-top:0;color:#14213d!important;text-shadow:none!important}.pyd-my p,.pyd-my li,.pyd-my small{color:#14213d!important}.pyd-tools button{min-height:40px;padding:6px 12px;border-radius:10px}.pyd-slot h3{margin:.6em 0 .2em;font-size:1rem;text-transform:uppercase;letter-spacing:.05em;color:#7a4a00}
 .pyd-slot li{margin:4px 0}.pyd-slot button{margin-left:8px;font-size:.85rem}.pyd-my a{color:#14406e}.pyd-ready{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .pyd-rd{text-align:left;padding:12px;border-radius:12px;border:1px solid #14406e;background:#fff;color:#14213d;cursor:pointer;min-height:44px}.pyd-rd small{display:block;color:#444;margin-top:4px}
 .pyd-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}.pyd-a{border:1px solid rgba(20,64,110,.35);border-radius:12px;padding:10px 12px;background:#fff;color:#14213d}
