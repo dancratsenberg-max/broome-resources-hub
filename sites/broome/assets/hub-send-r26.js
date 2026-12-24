@@ -1,6 +1,6 @@
 /* hub-send-r26.js (Sarge, Dec 13) - Hub forms send INSIDE the page instead of opening the visitor's email app.
    HubSend.go(url) replaces `location.href = 'mailto:...'` in Hub forms. If the address is the Hub's own inbox
-   (any @resourcehubs.org or broomeresourceshub@gmail.com) the message goes to /api/hub-send (the Hub review queue).
+   (any @resourcehubs.org or broome@resourcehubs.org) the message goes to /api/hub-send (the Hub review queue).
    Any other address (a message to an organisation) still opens the email app, as before. No storage, no tracking. */
 (function () {
   'use strict';

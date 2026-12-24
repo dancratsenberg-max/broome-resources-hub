@@ -29,7 +29,8 @@
   function ed(a,b,max){ // Levenshtein with early exit
     if(Math.abs(a.length-b.length)>max) return max+1; var p=[],i,j; for(j=0;j<=b.length;j++)p[j]=j;
     for(i=1;i<=a.length;i++){var c=[i],m=i; for(j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1)); if(c[j]<m)m=c[j];} if(m>max) return max+1; p=c;} return p[b.length]; }
-  function fixWord(w){ if(!B||w.length<4||/\d/.test(w)) return w; if(B.tmap[w]) return B.tmap[w]; if(B.vset[w]) return w;
+  var KEEP={abortion:1,abortions:1,hate:1,hated:1,didnt:1,doesnt:1,wasnt:1,cant:1,wont:1,isnt:1,arent:1,rape:1,raped:1,rapist:1,unpaid:1,wages:1,stalker:1,stalking:1,stalked:1,groomed:1,trafficked:1,trafficking:1,evicted:1,eviction:1,overdose:1,overdosed:1,narcan:1,suboxone:1,methadone:1,detox:1,sober:1,relapse:1,relapsed:1,transgender:1,trans:1,queer:1,lgbtq:1,asylum:1,deported:1,deportation:1,miscarriage:1,pregnant:1,contraception:1,condoms:1,plumber:1,haircut:1,barber:1,movies:1}; /* Dec 24 audit F-020: real words are never respelled */
+  function fixWord(w){ if(!B||w.length<4||/\d/.test(w)||KEEP[w]) return w; if(B.tmap[w]) return B.tmap[w]; if(B.vset[w]) return w;
     var max=w.length>=6?2:1, best=w, bs=-1;
     for(var L=w.length-max;L<=w.length+max;L++){(B.byLen[L]||[]).forEach(function(v){ if(v[0]!==w[0]) return; var d=ed(w,v,max); if(d>max) return;
       var sc=(max+1-d)*100+(B.dom[v]?60:0)+Math.min(40,Math.log(1+(B.fq[v]||1))*8); if(sc>bs){bs=sc;best=v;} });}
@@ -100,6 +101,8 @@
       var ms=match(q), out=document.getElementById('results'), anchor=out&&out.parentNode?out:null; if(!anchor) return;
       var wrap=document.createElement('div');
       if(was) wrap.innerHTML+='<p class="bb-fix">Showing results for <b>'+esc(q)+'</b>. <a href="/search.html?q='+encodeURIComponent(was)+'&fix=0">Search for “'+esc(was)+'” instead</a></p>';
+      /* Dec 24 audit F-021: sexual assault words go straight to the sexual assault shelf */
+      if(/\b(rape|raped|raping|rapist|sexual(ly)? assault(ed)?|sexually abused|molested)\b/i.test(q)) wrap.innerHTML+='<section class="bb-best" aria-label="Best match"><h2>Sexual assault support</h2><p>Free, confidential help after a sexual assault, any time it happened.</p><div class="bb-row"><a class="bb-first" href="/sub/safety-and-crisis-help--sexual-assault-support.html">Open sexual assault support ›</a></div></section>';
       var os=orgHits(q); if(os.length) wrap.innerHTML+='<section class="bb-best" aria-label="Organization"><h2>'+esc(os[0][1])+'</h2><p>Every program they run, how to reach them, and where they are.</p><div class="bb-row"><a class="bb-first" href="'+os[0][0]+'">Open the '+esc(os[0][2]||os[0][1])+' page ›</a></div></section>';
       if(ms.length){ var s=ms[0];
         wrap.innerHTML+='<section class="bb-best" aria-label="Best match"><h2>'+esc(s.label)+'</h2>'+

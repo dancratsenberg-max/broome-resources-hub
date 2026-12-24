@@ -183789,14 +183789,14 @@
 "address": "Theresa, NY 13691",
 "phone": "",
 "source": "",
-"description": "Child care center",
+"description": "NYS OCFS lists this program's registration as SUSPENDED and removed from the referral list (checked Dec 24, 2026). Do not count on it; check the OCFS child care search before calling. Child care center",
 "hours": "",
 "schedule": null,
 "lane": "Child Care, Children & Youth",
 "sub": "Daycare",
 "delivery": null,
 "title": "Little People Daycare",
-"what": "Child care center",
+"what": "NYS OCFS lists this program's registration as SUSPENDED and removed from the referral list (checked Dec 24, 2026). Do not count on it; check the OCFS child care search before calling. Child care center",
 "who": "",
 "website": "",
 "email": "",
@@ -183810,12 +183810,13 @@
 "shelves": [
 "child-care-children-and-youth--daycare"
 ],
-"date_checked": "",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "This licensed group family day care home is in Theresa. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Jefferson County DSS Child Care Assistance Program.",
 "hide_street": true,
-"entry_note": "R1 Batches 083-086"
+"entry_note": "R1 Batches 083-086",
+"fix_note": "Dec 24 audit (Tally): https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/13733; was {}"
 },
 {
 "id": "JE-4332",
@@ -316977,7 +316978,7 @@
 "county": "Jefferson",
 "town": "Carthage",
 "address": "21957 COLE RD, CARTHAGE, NY 13619",
-"phone": "315-519-7246",
+"phone": "(315) 519-1246",
 "source": "https://www.carthagehospital.com/location/meadowbrook/",
 "description": "Assisted Living Facility",
 "hours": "",
@@ -317000,7 +317001,7 @@
 "shelves": [
 "seniors--assisted-living"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "Meadowbrook Terrace is a 60-bed assisted living facility in a quiet country setting. It offers residents independence, freedom, privacy, and 24-hour supervision from staff.",
 "services": [
@@ -317021,7 +317022,8 @@
 },
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"fix_note": "Dec 24 audit (Tally): https://www.carthagehospital.com/locations/meadowbrook/; was {'phone': '315-519-7246'}"
 },
 {
 "id": "JE-7535",
@@ -338295,7 +338297,7 @@
 "county": "Jefferson",
 "town": "Carthage",
 "address": "22075 Constitution Drive, Carthage, NY 13619",
-"phone": "(315) 519-5872",
+"phone": "315-519-5830",
 "source": "https://www.carthagehospital.com/locations/carthage-walk-in-clinic/",
 "description": "Health care facility (state health facility record).",
 "hours": "Monday – Friday: 7 a.m. to 7 p.m.; Saturday – Sunday: 9 a.m. to 3 p.m.",
@@ -338318,7 +338320,7 @@
 "shelves": [
 "healthcare--urgent-care"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "Carthage Walk-In Clinic is a walk-in clinic of Carthage Area Hospital. It offers an option for health issues when a regular doctor is not available on short notice and an emergency room visit may not be needed.",
 "checked_url": "https://www.carthagehospital.com/locations/carthage-walk-in-clinic/",
@@ -338332,7 +338334,8 @@
 "facts": [
 "Licensed by the NYS Department of Health as a primary care hospital - critical access hospital extension clinic; operator: Carthage Area Hospital Inc."
 ]
-}
+},
+"fix_note": "Dec 24 audit (Tally): https://www.carthagehospital.com/about/contact/; was {'phone': '(315) 519-5872'}"
 },
 {
 "id": "JE-8191",
@@ -383619,7 +383622,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "611 West Main Street, Watertown, NY 13601",
-"phone": "315-376-5450",
+"phone": "(315) 788-1530",
 "source": "https://thrivenny.com/outpatient/",
 "description": "Behavioral Health and Wellness Center (BHWC): cognitive behavioral therapy service",
 "hours": "Lewis Location: Monday - Wednesday and Friday, 8 AM - 5 PM; Thursday, 8 AM - 6 PM Watertown Location: Monday, Wednesday, and Friday, 8 AM - 5 PM; Tuesday and Thursday, 8 AM - 7 PM",
@@ -383642,7 +383645,7 @@
 "shelves": [
 "mental-health--counseling"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "THRIVE Wellness and Recovery provides outpatient behavioral health services in Jefferson and Lewis Counties. Its Watertown location offers comprehensive community behavioral health care, including mental health and substance use services for people of all ages.",
@@ -383657,7 +383660,8 @@
 "Crisis support"
 ],
 "checked_url": "https://thrivenny.com/outpatient/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"fix_note": "Dec 24 audit (Tally): https://thrivenny.com/outpatient/; was {'phone': '315-376-5450'}"
 },
 {
 "id": "JE-9404",

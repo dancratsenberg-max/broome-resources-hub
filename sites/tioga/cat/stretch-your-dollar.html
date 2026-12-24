@@ -308,7 +308,7 @@ main.brh5-workspace{max-width:1480px!important;display:grid!important;grid-templ
 </div>
 
 <button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button>
-<script>document.getElementById('brh-quick-exit').addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script>
+<script>(document.getElementById('brh-quick-exit')||{addEventListener:function(){}}).addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script>
 <script src="../page-translate.js" defer></script>
 <script>
 (function(){var b=document.getElementById('speakBtn'),q=document.getElementById('hq');

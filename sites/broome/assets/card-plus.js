@@ -174,8 +174,8 @@
     try { var hh = decodeURIComponent(location.hash.slice(1)); if (/^r-[A-Za-z0-9_-]+$/.test(hh) && !window.__cpScrolled) { var te = document.getElementById(hh); if (te) { window.__cpScrolled = 1; te.scrollIntoView({ block: 'start' }); } } } catch (e) {}
     // filter bar
     var first = cards[0];
-    if (cards.length >= 3 && !document.getElementById('cp-bar')) {
-      var known = cards.filter(function (c) { return c.getAttribute('data-cp-state') !== 'unknown'; }).length;
+    var known = cards.filter(function (c) { return c.getAttribute('data-cp-state') !== 'unknown'; }).length; /* Dec 24 audit F-035: no Open-now control when no hours can be read (search page) */
+    if (cards.length >= 3 && known > 0 && !document.getElementById('cp-bar')) {
       var bar = document.createElement('div'); bar.className = 'cp-bar'; bar.id = 'cp-bar';
       bar.innerHTML = '<label><input type="checkbox" id="cp-open"> Open right now</label><span class="cp-note" id="cp-note" role="status" aria-live="polite">Hours can be read for ' + known + ' of ' + cards.length + ' places here. For the rest, call ahead.</span>';
       first.parentNode.insertBefore(bar, first);

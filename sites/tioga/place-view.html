@@ -32,7 +32,7 @@ body:has(#brh-quick-exit){padding-bottom:76px}
 </script>
 </head><body>
 <main class="wk"><div class="wk-page" id="top"><p class="crumb"><a href="/">← Home</a> · <a href="/search.html">Search</a></p><div id="wk-out"><p>Loading…</p></div></div></main>
-<button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button><script>document.getElementById('brh-quick-exit').addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script>
+<button type="button" id="brh-quick-exit" aria-label="Quick exit — leave this site immediately">✕ Quick Exit</button><script>(document.getElementById('brh-quick-exit')||{addEventListener:function(){}}).addEventListener('click',function(){try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_e){}location.replace('https://weather.com/');});</script>
 <script>
 (function(){
 var COUNTY='Tioga';
