@@ -7,6 +7,11 @@
     const t = String(value || '').toLowerCase().replace(/[’]/g, "'")
       .normalize('NFD').replace(/[̀-ͯ]/g, '')
       .replace(/[^a-z0-9']/g, ' ').replace(/\s+/g, ' ').trim();
+    /* Dec 24 Tally urgent: more real emergencies, typed the way people type them */
+    const u = t.replace(/'/g, '');
+    const notEvent = /\b(support group|support groups|group|awareness|walk|run|prevention|class|classes|training|recovery|rehab|rehabilitation|survivors?|program|cpr|first aid|month|education|foundation|association)\b/;
+    if (/\b(poison(?:ed|ing)?|drank|drink|drinking|ate|eaten|swallowed|swallow|licked|chewed|ingested)\b[a-z ]{0,25}\b(bleach|poison|drain cleaner|antifreeze|anti freeze|detergent|laundry pod|tide pod|pods?|battery|button battery|pills|medicine|meds|rat poison|chemicals?|cleaner|lighter fluid|gasoline|lamp oil|windshield fluid|mushrooms?)\b/.test(u) || /\bpoison control\b/.test(u) || /\b(my |our )?(kid|kids|baby|child|toddler|son|daughter|dog)\b[a-z ]{0,20}\b(drank|ate|swallowed|got into)\b/.test(u) && /\b(bleach|poison|pills|medicine|cleaner|chemical|battery|pod|antifreeze)\b/.test(u)) return 'poison';
+    if (!notEvent.test(u) && /\b(heart attack|having a heart attack|cardiac arrest|stroke|having a stroke|face drooping|seizure|seizures|having a seizure|convulsing|cant breathe|can t breathe|cannot breathe|cant breath|trouble breathing|hard to breathe|not breathing|stopped breathing|turning blue|passed out|wont wake up|won t wake up|cant wake (?:him|her|them|up)|unresponsive|anaphylaxis|anaphylactic|allergic reaction|throat (?:is )?closing|bleeding (?:a lot|badly|heavily|wont stop)|wont stop bleeding|gunshot|been shot|got shot|stabbed|car (?:crash|accident)|hit by a car|drowning|choking|overdosing|od ing|od d)\b/.test(u)) return 'emergency';
     const e = t.replace(/\boverdose (?:prevention|training|awareness|kits?)\b/g, ' ');
     if (/\b(chest pain|can't breathe|cannot breathe|can not breathe|difficulty breathing|not breathing|unconscious|choking|stopped breathing|swallowed (?:bleach|poison|drain cleaner)|(?:been |got |was )?poisoned|cut my wrists?|severe bleeding|severe injury|overdos(?:e|ed|ing)|active shooter|(?:my )?(?:house|home|apartment) (?:is )?on fire|fire in my (?:house|home|apartment)|being attacked|someone is attacking me|immediate danger|no puedo respirar|no respira|dolor de pecho|sobredosis)\b/.test(e) || /^(?:(?:call|text|dial) )?911$/.test(t)) return 'emergency';
     if (/\b(suicid(?:e|al)|kill myself|end my life|self harm|hurt myself|want to die|crisis help|mental health crisis|don'?t want to (?:be alive|live)|do not want to (?:be alive|live)|need help right now|end it all|(?:don'?t|do not) want to be here anymore|no reason to live|better off dead|take all (?:of )?my pills|cutting myself|killing myself|hurting myself|suicidio|suicidarme|suicidarse|quiero morir(?:me)?|me quiero morir|me quiero matar|quiero matarme|no quiero vivir|quitarme la vida|hacerme dano|wish i (?:was|were) (?:dead|never born)|better off without me|no point (?:in|to) (?:living|life)|(?:ready|going|about) to end it(?! with| my| the| a)|end(?:ing)? it tonight|(?:don'?t|do not) want to wake up|nobody would miss me|want to disappear forever|(?:can'?t|cannot|can not) go on$|(?:painless|easy|quick|best) ways? to (?:die|kill myself)|ways to die|how many pills (?:would|does it|to take)|(?:took|taken|swallowed) (?:too many|a bunch of|all (?:of )?my) pills|wants? to (?:kill|hurt) (?:himself|herself|themselves)(?! (?:less|more|at |in |on ))|going to (?:kill|hurt) (?:himself|herself|themselves)|quiero acabar con mi vida|me voy a matar)\b/.test(t) || /^(?:(?:call|text|dial|text home to) )?(?:988|741741)$/.test(t)) return 'crisis';
@@ -17,7 +22,7 @@
   }
   function classify(value) {
     const k = kind(value);
-    return k === 'emergency' || k === 'crisis' ? k : '';
+    return k === 'emergency' || k === 'crisis' || k === 'poison' ? k : '';
   }
   if (typeof module !== 'undefined') module.exports = { classify, kind };
   if (typeof document === 'undefined') return;
@@ -26,6 +31,7 @@
   const fields = 'input[type="search"], input[name="q"], #p11-query, #sit-search-input';
   const messages = {
     emergency: 'For immediate danger or a medical emergency, use the emergency call option.',
+    poison: 'Possible poisoning: call Poison Control at 1-800-222-1222 (free, any time). If the person collapses, has a seizure, has trouble breathing or can\u2019t be woken, call 911 now.',
     crisis: 'If you or someone else needs crisis support, open the call and text options.',
     safety: 'If you are in immediate danger and it is safe to call, use the emergency call option.',
     shelter: 'If exposure is life-threatening, use the emergency call option.',
@@ -33,9 +39,9 @@
   };
   const panels = new WeakMap();
 
-  function numbers() {
+  function numbers(found) {
     const row = document.createElement('p');
-    [['tel:911', 'Call 911'], ['tel:988', 'Call or text 988'], ['sms:741741?&body=HOME', 'Text HOME to 741741'], ['tel:211', 'Call 211']].forEach((pair, i) => {
+    [['tel:911', 'Call 911']].concat(found === 'poison' ? [['tel:18002221222', 'Poison Control 1-800-222-1222']] : []).concat([ ['tel:988', 'Call or text 988'], ['sms:741741?&body=HOME', 'Text HOME to 741741'], ['tel:211', 'Call 211']]).forEach((pair, i) => {
       const a = document.createElement('a');
       a.href = pair[0];
       a.textContent = pair[1];
@@ -72,7 +78,7 @@
     const link = document.createElement('a');
     link.href = home;
     link.textContent = 'Open immediate help and crisis contacts';
-    panel.append(heading, description, numbers(), link);
+    panel.append(heading, description, numbers(found), link);
     if (found === 'heat') {
       [['/sub/emergency-shelter--warming-and-cooling-centers.html', 'Warming centers'], ['/sub/emergency-shelter--shelters-tonight.html', 'Shelter tonight'], ['/sub/money-bills-and-benefits--utility-and-heating-help.html', 'Help getting the heat back on']].forEach(([h, txt]) => {
         const row = document.createElement('p'); const a = document.createElement('a'); a.href = h; a.textContent = txt; row.append(a); panel.append(row);

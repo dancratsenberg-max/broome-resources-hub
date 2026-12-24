@@ -138,10 +138,10 @@ else if(b.hasAttribute('data-mv')){var t=b.getAttribute('data-mv'),o=['morning',
 else if(b.id==='pyd-clear'){day={morning:[],afternoon:[],evening:[]};save();draw()}
 else if(b.id==='pyd-print')window.print()});
 var q=document.getElementById('pyd-q'),hits=document.getElementById('pyd-hits'),cards=[].slice.call(document.querySelectorAll('.pyd-a'));
-q.addEventListener('input',function(){var w=q.value.toLowerCase().split(/[^a-z]+/).filter(function(x){return x.length>2});if(!w.length){hits.innerHTML='';return}
+q.addEventListener('input',function(){if(window.BRHUrgent){var uk=window.BRHUrgent.kind(q.value);if(uk&&uk!=='heat'&&uk!=='shelter'){hits.innerHTML='';window.BRHUrgent.update&&window.BRHUrgent.update(q);return}}var w=q.value.toLowerCase().split(/[^a-z]+/).filter(function(x){return x.length>2});if(!w.length){hits.innerHTML='';return}
 var r=cards.map(function(c){var k=c.getAttribute('data-kw')+' '+c.querySelector('h3').textContent.toLowerCase(),s=0;w.forEach(function(x){if(k.indexOf(x)>=0)s++});return[s,c]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,8);
 hits.innerHTML=r.length?r.map(function(x){return '<a href="#'+x[1].id+'">'+esc(x[1].querySelector('h3').textContent)+'</a>'}).join(''):'<p>Nothing matched. Try another word, or <a href="/search.html?q='+encodeURIComponent(q.value)+'">search the whole Hub</a>.</p>'});
-load();draw()})();</script>''' % (json.dumps(data, ensure_ascii=False), c)
+load();draw()})();</script><script defer src="/urgent66.js?v=20261224t"></script>''' % (json.dumps(data, ensure_ascii=False), c)
     out = head + css + '\n'.join(body) + js + s[j + len('</main>'):]
     os.makedirs(f'{ROOT}/sites/{c}/plan-your-day', exist_ok=True)
     open(f'{ROOT}/sites/{c}/plan-your-day/index.html', 'w', encoding='utf-8').write(out)

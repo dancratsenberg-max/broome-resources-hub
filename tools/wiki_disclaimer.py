@@ -54,7 +54,7 @@ def stamp(c):
     for d in DIRS:
         for f in glob.glob(f'{ROOT}/sites/{c}/{d}/**/*.html', recursive=True):
             s = open(f, encoding='utf-8').read()
-            if MARK in s: continue
+            if MARK in s or ('/disclaimer.html' in s and 'Read our disclaimer' in s): continue
             if '</main>' in s: s = s.replace('</main>', L + '</main>', 1)
             elif '</body>' in s: s = s.replace('</body>', L + '</body>', 1)
             else: continue
