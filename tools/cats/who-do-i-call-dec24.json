@@ -1,0 +1,121 @@
+{
+ "categories": [
+  {
+   "slug": "who-do-i-call",
+   "name": "Who Do I Call?",
+   "no": "64",
+   "home_group": "today",
+   "tile": "Who Do I Call?",
+   "tile_img": "government-and-public-services.jpg",
+   "blurb": "Something's wrong or a job needs doing and you don't know who handles it: potholes and plowing, water and sewer, outages, trash pickup, a stray dog, an unsafe building, a spill, a dumpster, a hall to rent.",
+   "topics": [
+    {
+     "slug": "roads-potholes-and-plowing",
+     "label": "Roads, potholes & plowing",
+     "feed": {
+      "kw": "highway (?:dep|sup|garage|dept)|highway superintendent|public works|\\bdpw\\b|street dep|department of transportation|\\bnysdot\\b",
+      "kw_not": "museum|historic|motel|inn\\b|\\bBIN\\b|\\bPIN \\d|bridge"
+     }
+    },
+    {
+     "slug": "police-non-emergency-and-sheriff",
+     "label": "Police non-emergency & sheriff",
+     "feed": {
+      "kw": "police dep|police station|sheriff|state police|barracks|\\btroop [a-z]\\b",
+      "kw_not": "athletic|league|benevolent|association|museum|foundation|explorer|rugby|inn\\b|camp|drop box|fitting|crime laboratory|passenger safety|chenango|norwich|afton|bainbridge"
+     }
+    },
+    {
+     "slug": "animal-and-dog-control",
+     "label": "Animal & dog control",
+     "feed": {
+      "shelves": [
+       "pets-and-animals--animal-control"
+      ],
+      "kw": "animal control|dog control|dog warden"
+     }
+    },
+    {
+     "slug": "water-and-sewer",
+     "label": "Water & sewer",
+     "feed": {
+      "kw": "water (?:dep|dist|auth|works|board|bureau|treatment)|sewer|wastewater",
+      "kw_not": "well|drill|bottled|ice|park|sports|ski|MS4|overflow|\\bPIN \\d|roto|clearflow|h2ahh|heating|improvements|landfill|rest area"
+     }
+    },
+    {
+     "slug": "code-enforcement-and-unsafe-buildings",
+     "label": "Code enforcement & unsafe buildings",
+     "feed": {
+      "kw": "code enforcement|building (?:dep|inspector|code)|code officer"
+     }
+    },
+    {
+     "slug": "power-and-gas-outages",
+     "label": "Power & gas outages",
+     "feed": {
+      "kw": "\\bnyseg\\b|national grid|electric co-?op|municipal electric|electric (?:dep|light)",
+      "kw_not": "MGP|substation|ash site|noyes island|apparel"
+     }
+    },
+    {
+     "slug": "trash-recycling-and-missed-pickup",
+     "label": "Trash, recycling & missed pickup",
+     "feed": {
+      "kw": "solid waste|landfill|transfer station|recycling cent|sanitation dep",
+      "kw_not": "\\bPIN \\d|closure|post-closure"
+     }
+    },
+    {
+     "slug": "flooding-and-emergency-management",
+     "label": "Flooding & emergency management",
+     "feed": {
+      "kw": "emergency management|emergency services office|office of emergency"
+     }
+    },
+    {
+     "slug": "spills-dumping-and-pollution",
+     "label": "Spills, dumping & pollution",
+     "feed": {
+      "kw": "environmental conservation|\\bdec region|spill",
+      "kw_not": "\\bsite\\b|\\bPIN \\d"
+     }
+    },
+    {
+     "slug": "dumpsters-junk-hauling-and-cleanouts",
+     "label": "Dumpsters, junk hauling & cleanouts",
+     "feed": {
+      "kw": "dumpster|roll-?off|junk|hauling|clean-?out",
+      "kw_not": "chimney|carpet|gutter|antique|market|daughter|pickleball|junky|freight|salvage|junk car|trunk|roto|plumbing"
+     }
+    },
+    {
+     "slug": "halls-and-rooms-to-rent",
+     "label": "Halls & rooms to rent",
+     "feed": {
+      "shelves": [
+       "event-venues-and-services--event-halls"
+      ]
+     }
+    },
+    {
+     "slug": "towing-and-lockouts",
+     "label": "Towing & lockouts",
+     "feed": {
+      "shelves": [
+       "automotive-and-vehicles--towing"
+      ],
+      "kw": "locksmith"
+     }
+    },
+    {
+     "slug": "call-before-you-dig",
+     "label": "Call before you dig",
+     "feed": {
+      "kw": "dig safely|call before you dig|\\b811\\b"
+     }
+    }
+   ]
+  }
+ ]
+}
