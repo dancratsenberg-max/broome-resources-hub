@@ -21,7 +21,7 @@ var TILE_LINKS={
  food:[['Emergency food','/sub/food-assistance--emergency-food.html']],
  somewhere:[['Warming and cooling places','/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html'],['Libraries and drop-in places','/search.html?q=library']],
  mind:[['Talk to someone now','#CRISIS'],['Recovery help today','{R}/cat/addiction-and-recovery.html']]};
-var D,C,view={f:-1,door:'',tile:'',q:''},shown=12,ready=[];
+var D,C,view={f:-1,door:'',tile:'',q:''},shown=12,ready=[];var G={},TID={};
 function crisisLink(u){return u==='#CRISIS'?R+'/index.html#crisis-help':u.replace('{R}',R)}
 function save(id,btn){if(window.BRHMyList){if(BRHMyList.add(id))btn.textContent='★ Saved'}else if(window.BRH_SHELL)BRH_SHELL.note('Saving works on the Hub itself. This preview cannot save.')}
 function opt(o){var tel=o.p?'<a class="brhg-pill" href="tel:'+esc(brhTel67(o.p))+'">Call '+esc(o.p)+'</a>':'';
@@ -76,10 +76,10 @@ function tiles(){var h=D.tiles.map(function(t){return '<div class="tile"><b>'+es
  $('#hrn-tiles').innerHTML=h}
 window.FMS={data:function(){return D},refine:function(o){var exf=(o.exfNames||[]).map(function(n){return D.folders.map(function(f){return f.name}).indexOf(n)}).filter(function(i){return i>=0});view.rf={ex:o.ex||[],boost:o.boost||[],exf:exf,kw:o.kw||[],lab:o.lab||[]};apply()},view:function(){return view},folders:function(){return D?D.folders.map(function(f){return f.name}):[]}};
 function apply(){shown=(view.q||view.f>=0||view.door||view.tile)?24:12;render()}
-Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-tioga.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null}),fetch(R+'/data/everyday-situations.json?v=20261217w').then(function(r){return r.ok?r.json():null}).catch(function(){return null})])
+Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json()}),fetch(R+'/data/situations-tioga.json').then(function(r){return r.json()}).catch(function(){return {situations:[]}}),fetch(R+'/data/catalog.json').then(function(r){return r.json()}).catch(function(){return null}),fetch(R+'/data/situation-guides-tioga.json').then(function(r){return r.json()}).catch(function(){return {}}),fetch(R+'/data/everyday-situations.json?v=20261217w').then(function(r){return r.ok?r.json():null}).catch(function(){return null})])
 .then(function(a){D=a[0];C=a[2];
  /* Dec 17 (Dan): every listing is a situation. Maxine + Annabelle's everyday situations go into Everyday Life, each linked to its shelf of places */
- (function(EV){if(EV&&EV.items){var efi=-1;D.folders.forEach(function(f,i){if(f.name===EV.f)efi=i});if(efi>=0){EV.items.forEach(function(x){D.items.push([x[0],x[1],efi,[],[],0,x[2],x[3]])});D.folders[efi].count=(D.folders[efi].count||0)+EV.items.length}}})(a[a.length-1]);ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
+ (function(EV){if(EV&&EV.items){var efi=-1;D.folders.forEach(function(f,i){if(f.name===EV.f)efi=i});if(efi>=0){EV.items.forEach(function(x){D.items.push([x[0],x[1],efi,[],[],0,x[2],x[3]])});D.folders[efi].count=(D.folders[efi].count||0)+EV.items.length}}})(a[a.length-1]);G=a[3]||{};D.items.forEach(function(it){TID[it[1].toLowerCase()]=it[0]});ready=a[1].situations.map(function(s){s.fi=LIVEF[s.folder]!=null?LIVEF[s.folder]:-1;return s});
  tiles();
  $('#doors').innerHTML=D.doors.map(function(d){return '<button type="button" class="brhg-pill" data-door="'+d.slug+'" aria-pressed="false">'+esc(d.name)+'</button>'}).join('');
  $('#folders').innerHTML='<button type="button" class="brhg-pill" data-f="-1" aria-pressed="true">All</button>'+D.folders.map(function(f,i){return '<button type="button" class="brhg-pill" data-f="'+i+'" aria-pressed="false">'+esc(f.name)+'</button>'}).join('');

@@ -15207,10 +15207,11 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"travel-and-local-attractions--hotels"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-0444",
@@ -27067,11 +27068,12 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"travel-and-local-attractions--hotels"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-0743",
@@ -37426,7 +37428,7 @@
 "county": "Jefferson",
 "town": "Canton",
 "address": "4 Commerce Ln, Canton, NY 13617",
-"phone": "315-386-8191 (Main)",
+"phone": "315-379-9667",
 "source": "http://www.cpnorthcountry.org",
 "description": "Program types: Respite Care",
 "hours": "",
@@ -37449,11 +37451,13 @@
 "shelves": [
 "disability-and-accessibility--developmental-disability-services"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "http://www.cpnorthcountry.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"phone_was": "315-386-8191 (Main)",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): cpnorthcountry.org/contact"
 },
 {
 "id": "JE-10003",
@@ -37496,7 +37500,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1704 State Street, Watertown, NY 13601",
-"phone": "(315) 788-7430",
+"phone": "315-777-9617",
 "source": "https://www.chjc.org",
 "description": "Program types: Mental Health Support Services",
 "hours": "",
@@ -37519,7 +37523,7 @@
 "shelves": [
 "mental-health--counseling"
 ],
-"date_checked": "2026-12-22",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "CHJC is a human services organization serving youth, adults, and families. Its programs include Single Point of Access for Adults, and its adult health and wellness services offer behavioral health care and coordination of supportive community resources.",
@@ -37532,7 +37536,9 @@
 "fill_note": "detail read from the org's own site",
 "checked_url_was": "https://www.chjc.org",
 "date_checked_was": "2026-12-15",
-"entry_note": "Job 5 phone fixes Dec 22"
+"entry_note": "Job 5 phone fixes Dec 22",
+"phone_was": "(315) 788-7430",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): chjc.org SPOA"
 },
 {
 "id": "JE-10005",
@@ -63827,7 +63833,7 @@
 "title": "Citizens Bank of Cape Vincent",
 "what": "Listed website resolves to the national Citizens Bank (Citizens Financial Group, Providence RI), offering retail and commercial banking, student loans and retirement products; it is not a Cape Vincent local bank site.",
 "who": "",
-"website": "http://www.citizensbank.com/",
+"website": "https://www.gouverneurbank.com/",
 "email": "",
 "apply": "",
 "cost": "",
@@ -63839,10 +63845,12 @@
 "shelves": [
 "banking-and-personal-finance--banks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"website_was": "http://www.citizensbank.com/",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): old link went to a different bank"
 },
 {
 "id": "JE-1263",
@@ -65511,7 +65519,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"travel-and-local-attractions--hotels"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -65521,7 +65529,8 @@
 "Seaway Trail Discovery Center"
 ],
 "checked_url": "https://en.wikipedia.org/wiki/Union_Hotel_(Sackets_Harbor,_New_York)",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-1310",
@@ -71747,6 +71756,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"home-property-and-trades--apartment-rentals",
 "parks-and-outdoor-places--public-parks"
 ],
 "date_checked": "2026-12-14",
@@ -71763,7 +71773,8 @@
 "Fishing accessories"
 ],
 "checked_url": "http://www.gpmarina.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-1472",
@@ -72299,7 +72310,8 @@
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Bedford Creek Bridge is a historic stone arch bridge in Hounsfield, Jefferson County, New York. Built in 1825, it spans Bedford Creek and was listed on the National Register of Historic Places in 1989.",
 "checked_url": "https://en.wikipedia.org/wiki/index.html?curid=25473339",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"fix_note": ""
 },
 {
 "id": "JE-1487",
@@ -81818,7 +81830,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "144 Eastern Blvd, Watertown, NY 13601-3126",
-"phone": "+13159556720",
+"phone": "315-425-8240 (main) or 315-425-3463 (mental health)",
 "source": "https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic",
 "description": "Watertown VA Clinic (VA outpatient clinic) providing primary care and specialty health services including mental health care, women's health care, radiology, laboratory and pathology services, cardiology, gastroenterology, nutrition care, orthopedics and pharmacy; DAV van transportation is coordinated for veterans' scheduled medical appointments.",
 "hours": "Mon-Fri 8:00 a.m.-4:30 p.m.; Sat-Sun closed.",
@@ -81867,7 +81879,7 @@
 "shelves": [
 "veterans--va-healthcare"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "Watertown VA Clinic is an outpatient clinic providing primary care and specialty health services. Services include mental health care, women’s health care, radiology, and laboratory and pathology services.",
 "services": [
@@ -81880,7 +81892,9 @@
 "Cardiology"
 ],
 "checked_url": "https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"phone_was": "+13159556720",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): va.gov Watertown VA clinic"
 },
 {
 "id": "JE-1726",
@@ -84373,7 +84387,7 @@
 "title": "Thousand Islands Area Habitat For Humanity Inc",
 "what": "Construction or contracting business in Watertown",
 "who": "",
-"website": "https://www.tiahabitat.org",
+"website": "",
 "email": "",
 "apply": "",
 "cost": "",
@@ -84385,7 +84399,7 @@
 "shelves": [
 "housing--affordable-housing"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -84396,7 +84410,9 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1994-09-26 (DOS ID 1854772; listed as “THOUSAND ISLANDS AREA HABITAT FOR HUMANITY, INC.”)."
 ]
-}
+},
+"website_was": "https://www.tiahabitat.org",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): tiahabitat.org redirects to a gambling site; link removed"
 },
 {
 "id": "JE-1787",
@@ -87395,7 +87411,7 @@
 "category": "Colleges & universities",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "1220 State St, Watertown, NY 13601-4567",
+"address": "1220 Coffeen St, Watertown, NY 13601",
 "phone": "+13157862482",
 "source": "https://sunyjefferson.edu/academics/support-services/library/about-library.php",
 "description": "Jefferson Community College Library (Melvil Dewey Library) at SUNY Jefferson in Watertown.",
@@ -87419,7 +87435,7 @@
 "shelves": [
 "education-and-learning--colleges-and-universities"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "The JCC Library offers resources and assistance to support the academic pursuits and personal aspirations of the JCC community.",
 "services": [
@@ -87431,7 +87447,9 @@
 "Study rooms"
 ],
 "checked_url": "https://sunyjefferson.edu/academics/support-services/library/about-library.php",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"address_was": "1220 State St, Watertown, NY 13601-4567",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): sunyjefferson.edu"
 },
 {
 "id": "JE-1860",
@@ -117361,7 +117379,7 @@
 "category": "Healthcare",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "428 Washington St, Watertown, NY 13601-3700",
+"address": "826 Washington St, Suite 106, Watertown, NY 13601",
 "phone": "+13157821505",
 "source": "http://www.samaritanhealth.com",
 "description": "Specialty medical practice in Watertown",
@@ -117385,8 +117403,10 @@
 "shelves": [
 "healthcare--healthcare"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-24",
+"placed_by": "",
+"address_was": "428 Washington St, Watertown, NY 13601-3700",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): samaritanhealth.com/locations"
 },
 {
 "id": "JE-2561",
@@ -120616,7 +120636,8 @@
 "parks-and-outdoor-places--public-parks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"fix_note": ""
 },
 {
 "id": "JE-2639",
@@ -142878,12 +142899,12 @@
 },
 {
 "id": "JE-3187",
-"name": "Association for the Blind and Visually Impaired of Northern New York (ABVINNY)",
+"name": "CABVI (Central Association for the Blind and Visually Impaired) — Watertown",
 "category": "Nonprofits",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "131 Washington St, Suite 300, Watertown, NY 13601",
-"phone": "315-782-2451",
+"address": "131 Washington St, Suite 302, Watertown, NY 13601",
+"phone": "315-797-2233 or toll free 877-719-9996",
 "source": "http://abvinny.org",
 "description": "Watertown nonprofit serving people who are blind or have low vision since 1918: support groups, information and referral. Call for current services.",
 "hours": "",
@@ -142891,7 +142912,7 @@
 "lane": "Community Organizations, Leaders & Groups",
 "sub": "Nonprofits",
 "delivery": null,
-"title": "Association for the Blind and Visually Impaired of Northern New York (ABVINNY)",
+"title": "CABVI — Watertown",
 "what": "Nonprofit organization in Watertown",
 "who": "",
 "website": "",
@@ -142906,11 +142927,16 @@
 "shelves": [
 "community-organizations-leaders-and-groups--nonprofits"
 ],
-"date_checked": "2026-12-19",
+"date_checked": "2026-12-24",
 "placed_by": " | Dec 19 Sarge: phone filled (APH ConnectCenter + NNLM directory agree).",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://abvinny.org",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "Association for the Blind and Visually Impaired of Northern New York (ABVINNY)",
+"title_was": "Association for the Blind and Visually Impaired of Northern New York (ABVINNY)",
+"phone_was": "315-782-2451",
+"address_was": "131 Washington St, Suite 300, Watertown, NY 13601",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): nnycf.org; tri-cap.org (old association closed 2021, CABVI took over)"
 },
 {
 "id": "JE-3188",
@@ -143046,7 +143072,7 @@
 "category": "Gyms",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "119 Washington St, Watertown, NY 13601",
+"address": "146 Arsenal St, Watertown, NY 13601",
 "phone": "+13157823100",
 "source": "http://www.watertownymca.org",
 "description": "Sports facility in Watertown",
@@ -143070,11 +143096,13 @@
 "shelves": [
 "sports-and-active-recreation--gyms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientResponseError)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the organization's own site",
-"refresh_card": true
+"refresh_card": true,
+"address_was": "119 Washington St, Watertown, NY 13601",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownymca.org/locations"
 },
 {
 "id": "JE-3192",
@@ -161285,7 +161313,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "420 Gaffney Dr, Watertown, NY 13601",
-"phone": "(315) 788-2730; 315-836-1329; 315-836-1242",
+"phone": "315-836-1242",
 "source": "https://www.thearcjslc.org/residential-services",
 "description": "Bright Beginnings Early Learning Center (The Arc Jefferson - St. Lawrence), 420 Gaffney Drive, Watertown, is licensed by NYS OCFS to provide quality childcare for children 18 months to 5 years, with full and half day slots and 2, 3 and 5 day options; it operates integrated preschool classrooms (NYSED/OCFS) for typically developing children and students with disabilities, offers Universal Pre-K for 3 and 4 year-olds through the Watertown City School District, and is an approved evaluator and provider for Early Intervention and Preschool Services.",
 "hours": "",
@@ -161308,13 +161336,14 @@
 "shelves": [
 "child-care-children-and-youth--preschool"
 ],
-"date_checked": "2026-12-22",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_parent": "https://www.thearcjslc.org/residential-services",
 "checked_url": "https://www.thearcjslc.org/bright-beginnings-early-learning-center",
-"phone_was": "+13157882730",
+"phone_was": "(315) 788-2730; 315-836-1329; 315-836-1242",
 "date_checked_was": "2026-12-14",
-"entry_note": "READY lane RL4 Dec 22"
+"entry_note": "READY lane RL4 Dec 22",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): thearcjslc.org"
 },
 {
 "id": "JE-3703",
@@ -183206,7 +183235,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "420 Gaffney Dr, Watertown, NY 13601",
-"phone": "(315) 836-1329; 315-788-2730; 315-836-1242",
+"phone": "315-836-1242",
 "source": "https://www.thearcjslc.org/bright-beginnings-preschool",
 "description": "Bright Beginnings Early Learning Center (The Arc Jefferson - St. Lawrence), 420 Gaffney Drive, Watertown, is licensed by NYS OCFS to provide quality childcare for children 18 months to 5 years, with full and half day slots and 2, 3 and 5 day options; it operates integrated preschool classrooms (NYSED/OCFS) for typically developing children and students with disabilities, offers Universal Pre-K for 3 and 4 year-olds through the Watertown City School District, and is an approved evaluator and provider for Early Intervention and Preschool Services.",
 "hours": "",
@@ -183229,7 +183258,7 @@
 "shelves": [
 "child-care-children-and-youth--preschool"
 ],
-"date_checked": "2026-12-22",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "Bright Beginnings Early Learning Center provides licensed childcare for children ages 18 months to 5 years. It offers integrated preschool classrooms and supports children’s social skills, development, and age-appropriate self-help abilities.",
 "services": [
@@ -183253,10 +183282,11 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"phone_was": "(315)836-1329",
+"phone_was": "(315) 836-1329; 315-788-2730; 315-836-1242",
 "address_was": "Watertown, NY 13601",
 "date_checked_was": "2026-12-14",
-"entry_note": "READY lane RL4 Dec 22"
+"entry_note": "READY lane RL4 Dec 22",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): thearcjslc.org"
 },
 {
 "id": "JE-4316",
@@ -183816,7 +183846,9 @@
 "overview": "This licensed group family day care home is in Theresa. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Jefferson County DSS Child Care Assistance Program.",
 "hide_street": true,
 "entry_note": "R1 Batches 083-086",
-"fix_note": "Dec 24 audit (Tally): https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/13733; was {}"
+"fix_note": "Dec 24 audit (Tally): https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/13733; was {}",
+"pulled": true,
+"pulled_note": "Dec 24: NYS OCFS lists registration SUSPENDED, removed from referral list (https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/13733). Pulled per Dan ('fix whatever we can'). Restore if OCFS reinstates."
 },
 {
 "id": "JE-4332",
@@ -184821,7 +184853,7 @@
 "county": "Jefferson",
 "town": "Carthage",
 "address": "Carthage, NY 13619",
-"phone": "(315)493-1570",
+"phone": "315-493-3286",
 "source": "https://www.watertownymca.org/",
 "description": "Watertown Family YMCA youth development programs include childcare (SACC, Daycare, and Pre-K), sports, camps, and leadership opportunities in safe, encouraging environments where kids learn skills, build confidence, and form friendships; the YMCA has 3 Watertown-area branches.",
 "hours": "",
@@ -184844,7 +184876,7 @@
 "shelves": [
 "child-care-children-and-youth--daycare"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS OCFS child care registry",
@@ -184859,7 +184891,9 @@
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientResponseError)",
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "read in a browser Dec 15, 2026; this phone number was not found on the organization's main pages",
-"refresh_card": true
+"refresh_card": true,
+"phone_was": "(315)493-1570",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownymca.org"
 },
 {
 "id": "JE-4360",
@@ -186341,7 +186375,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "146 Arsenal Street, Watertown, NY",
-"phone": "315-755-9622",
+"phone": "315-782-3100",
 "source": "https://www.watertownymca.org/locations/downtown-ymca-community-center",
 "description": "Exact-address occupant. Youth book club affiliation unconfirmed.",
 "hours": "Mon-Fri: 5:00 AM - 9:00 PM; Sat: 6:00 AM - 5:00 PM; Sun: 8:00 AM - 5:00 PM",
@@ -186364,12 +186398,14 @@
 "shelves": [
 "clubs-and-shared-interests--community-centers"
 ],
-"date_checked": "",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientResponseError)",
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the organization's own site",
-"refresh_card": true
+"refresh_card": true,
+"phone_was": "315-755-9622",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownymca.org"
 },
 {
 "id": "JE-4414",
@@ -189461,7 +189497,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "830 Washington St, Watertown, NY 13601",
-"phone": "(315) 785-3000",
+"phone": "(315) 785-4000",
 "source": "https://www.samaritanhealth.com",
 "description": "Sharps disposal: free community collection of home medical waste and sharps through a sharps kiosk at the main medical center (two other Samaritan Watertown locations also accept household medical waste); containers up to about one gallon.",
 "hours": "",
@@ -189484,11 +189520,13 @@
 "shelves": [
 "healthcare--public-health-and-screenings"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "The site identifies Samaritan Health and describes it as providing inpatient and outpatient healthcare services. The text does not describe the Household Medical Waste & Sharps Disposal Program.",
 "checked_url": "https://samaritanhealth.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"phone_was": "(315) 785-3000",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): samaritanhealth.com contact"
 },
 {
 "id": "JE-4491",
@@ -189813,7 +189851,7 @@
 "phone": "315-779-5074",
 "source": "https://samaritanhealth.com",
 "description": "Court-approved substance abuse evaluation: outpatient addiction services with walk-in intake, part of Samaritan Behavioral Health Services",
-"hours": "",
+"hours": "Walk in Mon-Fri from 7:30 AM",
 "schedule": null,
 "lane": "Addiction & Recovery",
 "sub": "Outpatient treatment",
@@ -189833,7 +189871,7 @@
 "shelves": [
 "addiction-and-recovery--outpatient-treatment"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -189844,7 +189882,9 @@
 "facts": [
 "Licensed by the NYS Department of Health as a hospital extension clinic; operator: Samaritan Medical Center."
 ]
-}
+},
+"hours_was": "",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): samaritanhealth.com/addiction-services"
 },
 {
 "id": "JE-4500",
@@ -191979,10 +192019,10 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1575 Washington St, Watertown, NY 13601",
-"phone": "315-786-7332",
+"phone": "315-779-5074",
 "source": "https://www.samaritanhealth.com/",
 "description": "OASAS-certified substance use disorder treatment program — Outpatient Services (Part 822 Outpatient Program). Provider: Samaritan Medical Center. Designations: Telehealth Services.",
-"hours": "",
+"hours": "Walk in Mon-Fri from 7:30 AM",
 "schedule": null,
 "lane": "Addiction & Recovery",
 "sub": "Outpatient treatment",
@@ -192002,7 +192042,7 @@
 "shelves": [
 "addiction-and-recovery--outpatient-treatment"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS Office of Mental Health program directory",
@@ -192013,7 +192053,10 @@
 "facts": [
 "NYS Office of Mental Health program: Mental Health Outpatient Treatment and Rehabilitative Services (MHOTRS); agency: Samaritan Medical Center."
 ]
-}
+},
+"phone_was": "315-786-7332",
+"hours_was": "",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): samaritanhealth.com/addiction-services"
 },
 {
 "id": "JE-4553",
@@ -194143,7 +194186,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "Day Care Unit, Jefferson County DSS, 250 Arsenal Street, Watertown, NY 13601",
-"phone": "(315) 785-3324; child-care resource staff 315-785-5024",
+"phone": "(315) 785-3324; finding care: 315-782-8475",
 "source": "https://jeffersoncountyny.gov/departments/socialservices/child-care",
 "description": "Childcare financial assistance: the Child Care Assistance Program (subsidy program) helps eligible parents/caretakers pay for some or all of the cost of child care; applications available online (OCFS-6025 / state CCAP portal) or by calling 315-785-3324, and may be mailed, faxed (315-785-3346), emailed or dropped off at 250 Arsenal Street, Watertown.",
 "hours": "DSS office — September–June Mon–Fri 8:30 a.m.–5:00 p.m.; July–August Mon–Fri 8:30 a.m.–4:00 p.m.",
@@ -194168,7 +194211,7 @@
 "child-care-children-and-youth--childcare-subsidies",
 "vouchers-and-discounts--child-care-vouchers"
 ],
-"date_checked": "2026-12-22",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "The county's child care subsidy. CCAP (the \"Subsidy Program\") can help parents/caretakers pay for some or all of the cost of child care services. In general, families who meet the state's low-income guidelines and need child care to work, look for work, attend employment training, or attend an education program. Checked December 2026.",
 "services": [
@@ -194188,11 +194231,12 @@
 "shelves_was": [
 "child-care-children-and-youth--daycare"
 ],
-"phone_was": "(315) 785-3324",
+"phone_was": "(315) 785-3324; child-care resource staff 315-785-5024",
 "cross_shelved": [
 "vouchers--child-care-vouchers",
 "vouchers-and-discounts--child-care-vouchers"
-]
+],
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): jeffersoncountyny.gov DSS"
 },
 {
 "id": "JE-4599",
@@ -197728,7 +197772,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "531 Meade Street, Watertown, NY 13601",
-"phone": "(315) 786-3720",
+"phone": "315-786-3700",
 "source": "https://www.jeffersoncountyny.gov/departments/publichealth",
 "description": "Home health care - certified home health care agency (Medicare certified); also listed for nursing care at home.",
 "hours": "September-June: Mon-Fri 8am-4:30pm; July-August: Mon-Fri 8am-4:00pm",
@@ -197751,7 +197795,7 @@
 "shelves": [
 "rehabilitation-and-daily-care--home-health"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -197771,7 +197815,9 @@
 "Physical and occupational therapy",
 "Case management"
 ],
-"entry_note": "R1 Batch 103"
+"entry_note": "R1 Batch 103",
+"phone_was": "(315) 786-3720",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): jeffersoncountyny.gov home health"
 },
 {
 "id": "JE-4692",
@@ -197780,7 +197826,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "531 Meade Street, Watertown, NY 13601",
-"phone": "(315) 786-3773",
+"phone": "315-786-3700",
 "source": "https://www.jeffersoncountyny.gov/departments/publichealth",
 "description": "Home health care - Long Term Health Care program, Jefferson County Public Health.",
 "hours": "September-June: Mon-Fri 8am-4:30pm; July-August: Mon-Fri 8am-4:00pm",
@@ -197803,7 +197849,7 @@
 "shelves": [
 "rehabilitation-and-daily-care--home-health"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -197821,7 +197867,9 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"phone_was": "(315) 786-3773",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): jeffersoncountyny.gov home health"
 },
 {
 "id": "JE-4694",
@@ -202714,7 +202762,7 @@
 "county": "Jefferson",
 "town": null,
 "address": "",
-"phone": "518-891-6200 ext. 108",
+"phone": "315-788-8450",
 "source": "https://www.northcountrycleanenergyhub.org",
 "description": "Energy program navigation: the North Country Clean Energy Hub is the NYSERDA Regional Clean Energy Hub serving Jefferson County (plus Clinton, Essex, Franklin, Hamilton, Lewis and St. Lawrence counties), led by the Adirondack North Country Association (ANCA) with Cornell Cooperative Extension of Jefferson County, CCE of St. Lawrence County and SUNY Canton. Free Community Energy Advisors help residents, small businesses, affordable housing providers and nonprofits find and apply for energy assistance and bill help, home energy assessments, EmPower+ and other efficiency incentives, heat pumps, s",
 "hours": "",
@@ -202737,11 +202785,13 @@
 "shelves": [
 "environmental-services--environmental-services"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "The North Country Clean Energy Hub.",
 "checked_url": "https://northcountrycleanenergyhub.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"phone_was": "518-891-6200 ext. 108",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): cce.cornell.edu/jefferson"
 },
 {
 "id": "JE-4828",
@@ -209285,7 +209335,8 @@
 "After-hours check-in"
 ],
 "checked_url": "https://koa.com/campgrounds/watertown/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"fix_note": ""
 },
 {
 "id": "JE-4987",
@@ -284765,7 +284816,7 @@
 "category": "Associations",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "119 WASHINGTON ST, WATERTOWN, NY 13601",
+"address": "146 Arsenal St, Watertown, NY 13601",
 "phone": "315-782-3100",
 "source": "http://www.watertownymca.org/",
 "description": "Health Educator",
@@ -284789,7 +284840,7 @@
 "shelves": [
 "community-organizations-leaders-and-groups--associations"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientResponseError)",
@@ -284810,7 +284861,9 @@
 ]
 },
 "website_status": "read in a browser Dec 15, 2026; the phone number is shown on the organization's own site",
-"refresh_card": true
+"refresh_card": true,
+"address_was": "119 WASHINGTON ST, WATERTOWN, NY 13601",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownymca.org/locations"
 },
 {
 "id": "JE-6703",
@@ -295718,7 +295771,8 @@
 "Primitive cabin"
 ],
 "checked_url": "https://koa.com/campgrounds/watertown/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"fix_note": ""
 },
 {
 "id": "JE-6991",
@@ -296104,7 +296158,7 @@
 "title": "TIA HABITAT FOR HUMANITY, INC.",
 "what": "Category: Civic Organizations. TIA HABITAT FOR HUMANITY, INC. 259 J B Wise Place · Suite 104 · Watertown, NY 13601 · 315-785-0308 · https://tiahabitat.org/",
 "who": "",
-"website": "https://tiahabitat.org/",
+"website": "",
 "email": "",
 "apply": "",
 "cost": "",
@@ -296116,8 +296170,10 @@
 "shelves": [
 "housing--affordable-housing"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-24",
+"placed_by": "",
+"website_was": "https://tiahabitat.org/",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): tiahabitat.org redirects to a gambling site; link removed"
 },
 {
 "id": "JE-7005",
@@ -335169,7 +335225,7 @@
 "phone": "(315) 782-4470",
 "source": "Salvation Army Watertown post Dec 18, 2026 (desk capture)",
 "description": "Overnight warming center with cots, 7 nights a week.",
-"hours": "Opens 8 PM daily (operator post Dec 18, 2026)",
+"hours": "Every night, 8 PM to 8 AM (in season; call 315-782-4470 to confirm)",
 "schedule": null,
 "lane": "Emergency Shelter",
 "sub": "Warming & cooling centers",
@@ -335189,16 +335245,17 @@
 "shelves": [
 "emergency-shelter--warming-and-cooling-centers"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"hours_was": "Nov 1, 2026 – Apr 30, 2027: 8:00 PM – 8:00 AM daily (winter season)",
+"hours_was": "Opens 8 PM daily (operator post Dec 18, 2026)",
 "what_was": "Overnight warming center with cots, 7 nights a week — one of Jefferson County's three county-funded warming/cooling centers.",
 "source_url": "https://newlifenny.com/warmingcenter",
 "entry_note": "Maxine audit — Jefferson warming hours (Sarge, Dec 18) | Maxine audit — Jefferson warming hours (Sarge, Dec 18) | Homepage pile B (Frank fill) Dec 20 Sarge",
 "description_was": "Overnight warming center with cots, 7 nights a week — one of Jefferson County's three county-funded warming/cooling centers.",
 "source_was": "New Life Church — Warming Center page (lists Salvation Army partner hours)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.salvationarmyusa.org/ny/watertown/state-street-corps/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.salvationarmyusa.org/ny/watertown/state-street-corps/",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): easternusa.salvationarmy.org watertown"
 },
 {
 "id": "JE-8023",
@@ -335285,7 +335342,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "247 Factory Street, Watertown, NY 13601",
-"phone": "(315) 782-0090",
+"phone": "(315) 782-8440",
 "source": "https://www.watertownurbanmission.org/housing-assistance",
 "description": "ESG rental assistance run with Jefferson County DSS for people homeless or at risk, housing-specialist help, and a Coordinated Entry staff person on site Thursdays 10 AM – 2 PM.",
 "hours": "Mon–Fri 8:30 AM – 4:30 PM",
@@ -335334,7 +335391,7 @@
 "shelves": [
 "housing--rent-arrears-help"
 ],
-"date_checked": "Dec 15, 2026",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_was": "https://www.watertownurbanmission.org/housing-assistance",
 "official": {
@@ -335348,7 +335405,9 @@
 ]
 },
 "refresh_card": true,
-"verification": "Program page per provider (checked Dec 15, 2026; Maxine filing)."
+"verification": "Program page per provider (checked Dec 15, 2026; Maxine filing).",
+"phone_was": "(315) 782-0090",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownurbanmission.org"
 },
 {
 "id": "JE-8026",
@@ -338008,7 +338067,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1220 Coffeen Street, Building #17, Watertown, NY 13601",
-"phone": "(315) 408-1624; 315-786-1042 (second published number — unconfirmed)",
+"phone": "315-786-1042",
 "source": "https://www.nocofamilyhealth.org/",
 "description": "Health care facility (state health facility record).",
 "hours": "Monday through Thursday 8:00-5:00 pm and Fridays 8:00-4:00 pm",
@@ -338031,7 +338090,7 @@
 "shelves": [
 "healthcare--primary-care"
 ],
-"date_checked": "2026-12-22",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -338043,9 +338102,10 @@
 "Licensed by the NYS Department of Health as a diagnostic and treatment center extension clinic; operator: North Country Family Health Center, Inc.."
 ]
 },
-"phone_was": "(315) 408-1624",
+"phone_was": "(315) 408-1624; 315-786-1042 (second published number — unconfirmed)",
 "date_checked_was": "2026-12-14",
-"entry_note": "READY lane RL4 Dec 22"
+"entry_note": "READY lane RL4 Dec 22",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): sunyjefferson.edu"
 },
 {
 "id": "JE-8185",
@@ -342521,6 +342581,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"home-property-and-trades--apartment-rentals",
 "parks-and-outdoor-places--public-parks"
 ],
 "date_checked": "",
@@ -342528,7 +342589,8 @@
 "town_was": "CHAMPION",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019447847; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019447847; EPA programs: FIS",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-8307",
@@ -346367,14 +346429,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"manufacturing-and-industry--industrial-parks"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019220804; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019220804; EPA programs: FIS",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-8403",
@@ -346552,14 +346615,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"manufacturing-and-industry--industrial-parks"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110055275081; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110055275081; EPA programs: FIS",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-8408",
@@ -347805,14 +347869,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"home-property-and-trades--apartment-rentals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019337957; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019337957; EPA programs: FIS",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-8438",
@@ -350354,14 +350419,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"home-property-and-trades--apartment-rentals"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "ORLEANS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019281490; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019281490; EPA programs: FIS",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-8508",
@@ -353558,6 +353624,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"home-property-and-trades--apartment-rentals",
 "parks-and-outdoor-places--public-parks"
 ],
 "date_checked": "",
@@ -353565,7 +353632,8 @@
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019061058; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019061058; EPA programs: FIS",
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
 },
 {
 "id": "JE-8591",
@@ -355388,7 +355456,7 @@
 "category": "Gyms",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "119 Washington St, Watertown",
+"address": "146 Arsenal St, Watertown, NY 13601",
 "phone": "",
 "source": "https://www.watertownymca.org/",
 "description": "VOLUNTEER OPPORTUNITY: Lead fitness classes for community members, promoting healthy living and wellness. Volunteers should have a passion for fitness and the ability to motivate and guide participants. Listed on Samaritan Scout 0 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownymca.org/volunteer",
@@ -355412,11 +355480,13 @@
 "shelves": [
 "sports-and-active-recreation--gyms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientResponseError)",
 "website_status": "read in a browser Dec 15, 2026",
-"refresh_card": true
+"refresh_card": true,
+"address_was": "119 Washington St, Watertown",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownymca.org/locations"
 },
 {
 "id": "JE-8651",
@@ -360825,10 +360895,10 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "531 Meade Street, Watertown, NY 13601",
-"phone": "315-786-3720",
+"phone": "315-786-3700",
 "source": "",
 "description": "STD assessment, diagnosis and treatment; clinic services without charge during Tuesday clinics",
-"hours": "Tue 12:30 PM - 3:30 PM",
+"hours": "Tue 12:30-3:30 PM, by appointment",
 "schedule": null,
 "lane": "Healthcare",
 "sub": "Public health & screenings",
@@ -360848,7 +360918,7 @@
 "shelves": [
 "healthcare--public-health-and-screenings"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -360861,7 +360931,10 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/SexuallyTransmittedInfection(STI)Clinic"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/SexuallyTransmittedInfection(STI)Clinic",
+"phone_was": "315-786-3720",
+"hours_was": "Tue 12:30 PM - 3:30 PM",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): jeffersoncountyny.gov 2026 calendar"
 },
 {
 "id": "JE-8812",
@@ -361076,7 +361149,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1575 Washington Street, Watertown, NY",
-"phone": "",
+"phone": "315-779-5074",
 "source": "",
 "description": "Substance use treatment location listed by SAMHSA in Watertown",
 "hours": "",
@@ -361099,7 +361172,7 @@
 "shelves": [
 "addiction-and-recovery--outpatient-treatment"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -361111,7 +361184,9 @@
 "Licensed by the NYS Department of Health as a hospital extension clinic; operator: Samaritan Medical Center."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"phone_was": "",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): samaritanhealth.com/addiction-services"
 },
 {
 "id": "JE-8821",
@@ -372949,7 +373024,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "420 Gaffney Drive, Watertown, NY 13601",
-"phone": "315-788-2730",
+"phone": "315-836-1242",
 "source": "https://www.thearcjslc.org",
 "description": "Bright Beginnings Early Learning Center Integrated Preschool Program: inclusive preschools service for children and youth",
 "hours": "Administrative hours: Monday - Friday, 7:30 AM - 4:30 PM Daycare: Monday - Friday, 7:30 AM - 4:30 PM Preschool: Monday - Friday, 8:45 AM - 2:15 PM (full and half day options)",
@@ -372972,9 +373047,11 @@
 "shelves": [
 "education-and-learning--public-and-private-schools"
 ],
-"date_checked": "",
+"date_checked": "2026-12-24",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"phone_was": "315-788-2730",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): thearcjslc.org"
 },
 {
 "id": "JE-9122",
@@ -375465,7 +375542,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "380 Gaffney Drive, Watertown, NY 13601",
-"phone": "315-836-1421",
+"phone": "315-836-1420",
 "source": "https://www.thearcjslc.org",
 "description": "Career Solutions: comprehensive disability related employment programs service for people with disabilities",
 "hours": "Monday - Friday, 7:30 AM - 4 PM",
@@ -375488,11 +375565,13 @@
 "shelves": [
 "employment-and-careers--job-boards-and-centers"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_parent": "https://www.thearcjslc.org",
-"checked_url": "https://www.thearcjslc.org/career-solutions"
+"checked_url": "https://www.thearcjslc.org/career-solutions",
+"phone_was": "315-836-1421",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): thearcjslc.org"
 },
 {
 "id": "JE-9188",
@@ -382851,7 +382930,7 @@
 "category": "Chronic disease programs",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "104 Paddock Street, Watertown, NY 13601",
+"address": "165 Coleman Ave, Watertown, NY 13601",
 "phone": "315-755-2024",
 "source": "https://www.samaritanhealth.com/",
 "description": "Samaritan Wound Care Center: registered home nursing service",
@@ -382875,7 +382954,7 @@
 "shelves": [
 "healthcare--chronic-disease-programs"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_parent": "https://www.samaritanhealth.com/",
 "overview": "Samaritan Health has a Wound Care Center.",
@@ -382890,7 +382969,9 @@
 "Licensed by the NYS Department of Health as a certified home health agency; operator: Samaritan Home Health, Inc.."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "104 Paddock Street, Watertown, NY 13601",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): samaritanhealth.com/locations"
 },
 {
 "id": "JE-9384",
@@ -385622,7 +385703,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1704 State Street, Watertown, NY 13601",
-"phone": "315-777-9706",
+"phone": "315-777-9607",
 "source": "https://www.chjc.org/programs-services/youth-health-wellness/single-point-of-access-spoa-for-children/",
 "description": "Single Point of Access for Children (C-SPOA): central intake/assessment for mental health services service for children and youth, families",
 "hours": "Monday - Friday, 8 AM - 4 PM",
@@ -385645,12 +385726,14 @@
 "shelves": [
 "peer-advocates-care-managers-and-navigators--care-managers"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "overview": "CHJC lists Single Point of Access for Children on its Youth Health & Wellness programs page. The provided site text does not describe the program's services.",
 "checked_url": "https://www.chjc.org/programs-services/youth-health-wellness/single-point-of-access-spoa-for-children/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"phone_was": "315-777-9706",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): chjc.org C-SPOA page"
 },
 {
 "id": "JE-9459",
@@ -387170,7 +387253,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1222 Arsenal Street, Watertown, NY 13601",
-"phone": "315-425-4400;ext=53463",
+"phone": "315-425-3463",
 "source": "https://www.syracuse.va.gov",
 "description": "Syracuse VA Behavioral Health Outpatient Clinic: group counseling service for veterans, families, people with disabilities",
 "hours": "Monday - Friday, 8 AM - 4:30 PM",
@@ -387193,13 +387276,15 @@
 "shelves": [
 "healthcare--primary-care"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "town_source": "read from the listing address (Dec 14)",
 "website_dead": "https://www.syracuse.va.gov",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/",
+"phone_was": "315-425-4400;ext=53463",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): va.gov Watertown VA clinic"
 },
 {
 "id": "JE-9498",
@@ -387208,7 +387293,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1222 Arsenal Street, Watertown, NY 13601",
-"phone": "315-425-6510",
+"phone": "315-425-8240",
 "source": "https://www.syracuse.va.gov/",
 "description": "Syracuse VA Outpatient Treatment: veteran outpatient clinics service for veterans",
 "hours": "Monday - Friday, 8 AM - 4 PM",
@@ -387231,13 +387316,15 @@
 "shelves": [
 "veterans--va-healthcare"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "town_source": "read from the listing address (Dec 14)",
 "website_dead": "https://www.syracuse.va.gov/",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic",
+"phone_was": "315-425-6510",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): va.gov Watertown VA clinic"
 },
 {
 "id": "JE-9499",
@@ -400869,7 +400956,7 @@
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1704 State Street, Watertown, NY 13601",
-"phone": "",
+"phone": "315-777-9607",
 "source": "https://www.chjc.org",
 "description": "Program types: Mental Health Support Services",
 "hours": "",
@@ -400892,7 +400979,7 @@
 "shelves": [
 "mental-health--counseling"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-24",
 "placed_by": "",
 "website_parent": "https://www.chjc.org",
 "overview": "Single Point of Access for Children (C-SPOA) connects children and families with services that best meet their needs. It serves individuals age 17 or younger experiencing severe mental or behavioral difficulties.",
@@ -400901,7 +400988,9 @@
 "Assistance for children and families in meeting their needs"
 ],
 "checked_url": "https://www.chjc.org/programs-services/youth-health-wellness/single-point-of-access-spoa-for-children/",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"phone_was": "",
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): chjc.org C-SPOA"
 },
 {
 "id": "JE-9926",
