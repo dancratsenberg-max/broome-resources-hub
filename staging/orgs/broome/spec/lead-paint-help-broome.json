@@ -52,7 +52,17 @@
    "id": "free",
    "h": "Free stuff too",
    "items": [
-    "Ask about a free home safety visit. They bring free safety supplies.[s2]"
+    "Ask about a free home safety visit. They bring free safety supplies.[s2]",
+    "**A lead check of your home.** Renters and owners can both ask.[s3]",
+    "**Primer, brushes, cleaning supplies and safety gear,** if your home qualifies.[s3]"
+   ]
+  },
+  {
+   "id": "rent",
+   "h": "If you rent in 13901 or 13905",
+   "items": [
+    "Your landlord has to sign up with the county, and the place gets checked for lead every 3 years.[s4] The check is free. The landlord pays for repairs.[s4]",
+    "Not sure it was done? Call 607-778-2847."
    ]
   },
   {
@@ -75,6 +85,19 @@
     "P-26446"
    ],
    "phone": "607-778-2847"
+  },
+  {
+   "name": "More lead help",
+   "text": "Other listings we have for this. Call first.",
+   "ids": [
+    "P-21350",
+    "P-25750",
+    "P-4770",
+    "P-1105",
+    "P-1177",
+    "P-21366",
+    "P-25637"
+   ]
   }
  ],
  "locations": [
@@ -102,6 +125,18 @@
    "url": "https://broomecountyny.gov/wp-json/wp/v2/pages/2812",
    "kind": "public",
    "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Broome County: Lead inspections",
+   "url": "https://broomecountyny.gov/eh/hhsvc_lead_inspections",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Pipe Dream: Lead rental registry",
+   "url": "https://www.bupipedream.com/?p=173040",
+   "kind": "news",
+   "checked": "Dec 23, 2026"
   }
  ],
  "aka": [
@@ -122,6 +157,13 @@
   }
  ],
  "listing_ids": [
-  "P-26446"
+  "P-26446",
+  "P-21350",
+  "P-25750",
+  "P-4770",
+  "P-1105",
+  "P-1177",
+  "P-21366",
+  "P-25637"
  ]
 }
