@@ -50,6 +50,15 @@
     var strong=qt.filter(function(w){return !WEAK[w];});
     return B.gt.map(function(g){var gt=g.tk.map(stem),hw=qt.filter(function(w){return gt.some(function(x){return x===w||(w.length>3&&x.indexOf(w)===0);});}); if(strong.length&&!hw.some(function(w){return !WEAK[w];})) return [0,g]; var n=qt.filter(function(w){return gt.some(function(x){return x===w||(w.length>3&&x.indexOf(w)===0);});}).length; return [n/qt.length,g];})
       .filter(function(x){return x[0]>=0.6;}).sort(function(a,b){return b[0]-a[0];}).slice(0,4).map(function(x){return x[1];}); }
+
+  /* Dec 24 Sarge: trigger words for every shelf (data/trigger-words.json, tools/search/build_triggers.py) */
+  var TW=null,twL=null; function loadTW(){ if(TW) return Promise.resolve(TW); if(twL) return twL;
+    twL=fetch('/data/trigger-words.json?v=20261224a').then(function(r){return r.json();}).then(function(d){TW=(d.s||[]).map(function(x){var w=x[4].split(' '),pos={};w.forEach(function(y,i){if(!(y in pos))pos[y]=i;});return {u:x[0],l:x[1],c:x[2],n:x[3],pos:pos,w:w};});return TW;}).catch(function(){TW=[];return TW;}); return twL; }
+  function shelfHits(q,k){ if(!TW||!TW.length) return []; var qt=toks(q).filter(function(w){return w.length>2;}); if(!qt.length) return [];
+    return TW.map(function(s){ var sc=0,hit=0; qt.forEach(function(w){ var p=s.pos[w]; if(p===undefined&&w.length>4){ var st=w.replace(/(ings|ing|ies|es|s|ed)$/,''); for(var i=0;i<s.w.length&&i<60;i++){ if(s.w[i].indexOf(st)===0){p=i;break;} } }
+        if(p!==undefined){hit++; sc+=3-Math.min(2,p/20);} });
+      if(!hit) return [0,s]; sc=sc*(hit/qt.length)+Math.log(1+s.n)*0.15; return [sc,s]; })
+      .filter(function(x){return x[0]>=2;}).sort(function(a,b){return b[0]-a[0];}).slice(0,k||3).map(function(x){return x[1];}); }
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function sitHref(s){ if(s.u) return s.u; return s.guides.length?'/situations/guide/'+s.guides[0][0]+'.html':'/search.html?q='+encodeURIComponent(s.q); }
 
@@ -78,9 +87,10 @@
       if(fq!==norm(q)) h+='<div class="bb-h">Did you mean</div><a href="/search.html?q='+encodeURIComponent(fq)+'">'+esc(fq)+'</a>';
       if(ms.length){h+='<div class="bb-h">Best matches</div>'+ms.map(function(s){return '<a class="'+(s.urgent?'bb-urg':'')+'" href="'+sitHref(s)+'">'+esc(s.label)+'<small>'+(s.guides.length?'Step-by-step guide: '+esc(s.guides[0][1]):'Places that help')+'</small></a>';}).join('');}
       if(gs.length){h+='<div class="bb-h">Guides</div>'+gs.map(function(g){return '<a href="/situations/guide/'+g.s+'.html">'+esc(g.t)+'</a>';}).join('');}
+      var ph=shelfHits(fq,3); if(ph.length){h+='<div class="bb-h">Places for this</div>'+ph.map(function(x){return '<a href="'+x.u+'">'+esc(x.l)+'<small>'+esc(x.c)+' · '+x.n+' places</small></a>';}).join('');}
       h+='<div class="bb-h">Search</div><a href="/search.html?q='+encodeURIComponent(q)+'">Search all places for “'+esc(q)+'”</a>';
       box.innerHTML=h; box.hidden=false; sel=-1; }
-    inp.addEventListener('input',function(){clearTimeout(t); t=setTimeout(function(){load().then(render);},90);});
+    inp.addEventListener('input',function(){clearTimeout(t); t=setTimeout(function(){Promise.all([load(),loadTW()]).then(render);},90);});
     inp.addEventListener('focus',function(){load(); if(inp.value) load().then(render);});
     inp.addEventListener('keydown',function(e){ var a=box.querySelectorAll('a'); if(box.hidden||!a.length) return;
       if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault(); sel=(sel+(e.key==='ArrowDown'?1:-1)+a.length)%a.length; [].forEach.call(a,function(x,i){x.classList.toggle('on',i===sel);}); a[sel].scrollIntoView({block:'nearest'});}
@@ -95,7 +105,7 @@
   var onSearch=/\/search(\.html)?$/.test(location.pathname);
   if(onSearch){
     var p=new URLSearchParams(location.search), q=p.get('q')||'', was=p.get('was');
-    if(q) load().then(function(){ if(!B) return;
+    if(q) Promise.all([load(),loadTW()]).then(function(){ if(!B) return;
       var fq=fix(q);
       if(fq!==norm(q)&&!was&&!orgHits(q).length&&p.get('fix')!=='0'){ (window.BRH_GO||function(u){location.replace(u)})('/search.html?q='+encodeURIComponent(fq)+'&was='+encodeURIComponent(q),true); return; }
       var ms=match(q), out=document.getElementById('results'), anchor=out&&out.parentNode?out:null; if(!anchor) return;
@@ -103,6 +113,7 @@
       if(was) wrap.innerHTML+='<p class="bb-fix">Showing results for <b>'+esc(q)+'</b>. <a href="/search.html?q='+encodeURIComponent(was)+'&fix=0">Search for “'+esc(was)+'” instead</a></p>';
       /* Dec 24 audit F-021: sexual assault words go straight to the sexual assault shelf */
       if(/\b(rape|raped|raping|rapist|sexual(ly)? assault(ed)?|sexually abused|molested)\b/i.test(q)) wrap.innerHTML+='<section class="bb-best" aria-label="Best match"><h2>Sexual assault support</h2><p>Free, confidential help after a sexual assault, any time it happened.</p><div class="bb-row"><a class="bb-first" href="/sub/safety-and-crisis-help--sexual-assault-support.html">Open sexual assault support ›</a></div></section>';
+      var ph2=shelfHits(q,4); if(ph2.length) wrap.innerHTML+='<section class="bb-best" aria-label="Places for this"><h2>Places for this</h2><div class="bb-row">'+ph2.map(function(x){return '<a class="bb-first" href="'+x.u+'">'+esc(x.l)+' ('+x.n+') ›</a>';}).join(' ')+'</div></section>';
       var os=orgHits(q); if(os.length) wrap.innerHTML+='<section class="bb-best" aria-label="Organization"><h2>'+esc(os[0][1])+'</h2><p>Every program they run, how to reach them, and where they are.</p><div class="bb-row"><a class="bb-first" href="'+os[0][0]+'">Open the '+esc(os[0][2]||os[0][1])+' page ›</a></div></section>';
       if(ms.length){ var s=ms[0];
         wrap.innerHTML+='<section class="bb-best" aria-label="Best match"><h2>'+esc(s.label)+'</h2>'+
