@@ -200387,7 +200387,9 @@
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1950-12-15 (DOS ID 75743; listed as “VESTAL HILLS COUNTRY CLUB, INC.”)."
 ]
 },
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"pulled": true,
+"source_note": "2026-12-25 Vinny/Sarge: closed for good (golfpass, manta, golfjerks)"
 },
 {
 "id": "P-14598",
@@ -430678,7 +430680,9 @@
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://dec.ny.gov/places/oakley-corners-state-forest",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"source_note": " | 2026-12-25: state forest is in Tioga County; listed on the Tioga site"
 },
 {
 "id": "P-20253",
@@ -464139,7 +464143,9 @@
 "placed_by": "",
 "overview": "NYSDEC page for Andersen Hill State Forest.",
 "checked_url": "https://dec.ny.gov/places/andersen-hill-state-forest",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"source_note": " | 2026-12-25: state forest is in Tioga County; listed on the Tioga site"
 },
 {
 "id": "P-21217",
@@ -464175,7 +464181,9 @@
 "placed_by": "",
 "overview": "NYSDEC page for Beaver Dam State Forest in Tioga County.",
 "checked_url": "https://dec.ny.gov/places/beaver-dam-state-forest-tioga-county",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"source_note": " | 2026-12-25: state forest is in Tioga County; listed on the Tioga site"
 },
 {
 "id": "P-2122",
@@ -561214,7 +561222,7 @@
 },
 {
 "id": "P-2347",
-"name": "Christ Church, Deposit (Episcopal) — county placement PENDING",
+"name": "Christ Church, Deposit (Episcopal)",
 "category": "Senior centers",
 "county": "Broome",
 "town": null,
@@ -562794,9 +562802,8 @@
 "source": "https://rescuemissionalliance.org",
 "description": "Permanent supportive housing for single individuals (Not a shelter)",
 "hours": "Residence, not a walk-in shelter. Call 607-201-1030 about referrals.",
-"schedule": null,
-"lane": "Emergency Shelter",
-"sub": "Shelters tonight",
+"lane": "Housing",
+"sub": "Supportive housing",
 "delivery": null,
 "title": "Binghamton/Whitney Place Rescue Mission",
 "what": "Permanent supportive housing for single individuals (Not a shelter)",
@@ -562811,7 +562818,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"emergency-shelter--shelters-tonight"
+"housing--supportive-housing"
 ],
 "date_checked": "2026-12-17",
 "placed_by": "",
@@ -717420,7 +717427,7 @@
 "category": "Public parks",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "Francis Street (between Route 17 and Crescent Drive), Kirkwood, NY",
 "phone": "",
 "source": "https://townofkirkwood.gov/parks",
 "description": "Town park on Francis Street between Route 17 and Crescent Drive, Kirkwood",
@@ -717446,7 +717453,8 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://townofkirkwood.gov/parks"
+"website_was": "https://townofkirkwood.gov/parks",
+"source_note": "2026-12-25 Vinny/Sarge: townofkirkwood.org/parks.php"
 },
 {
 "id": "P-281",
@@ -717642,7 +717650,7 @@
 "category": "Walking trails",
 "county": "Broome",
 "town": "Endicott",
-"address": "1395 Robinson Hill Rd, Endicott, NY",
+"address": "1250 Robinson Hill Rd, Endicott, NY",
 "phone": "",
 "source": "https://watermancenter.org/ibm-glen",
 "description": "Waterman Center preserve — 205 acres, gorge and waterfall trails, dogs leashed (in-county door of the Tioga-County-based Waterman Center)",
@@ -717670,7 +717678,8 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.watermancenter.org/ibm-glen",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"source_note": "2026-12-25 Vinny/Sarge: owner Waterman Center page"
 },
 {
 "id": "P-2815",
@@ -737326,45 +737335,8 @@
 "source": "https://rescuemissionalliance.org",
 "description": "Provides housing for men experiencing houselessness, as well as case management, employment resources, transportation to appointments, and other needed support services.",
 "hours": "Residence, not a walk-in shelter. Call 607-201-1030 about referrals.",
-"schedule": [
-{
-"day": 0,
-"start": "00:00",
-"end": "23:59"
-},
-{
-"day": 1,
-"start": "00:00",
-"end": "23:59"
-},
-{
-"day": 2,
-"start": "00:00",
-"end": "23:59"
-},
-{
-"day": 3,
-"start": "00:00",
-"end": "23:59"
-},
-{
-"day": 4,
-"start": "00:00",
-"end": "23:59"
-},
-{
-"day": 5,
-"start": "00:00",
-"end": "23:59"
-},
-{
-"day": 6,
-"start": "00:00",
-"end": "23:59"
-}
-],
-"lane": "Emergency Shelter",
-"sub": "Shelters tonight",
+"lane": "Housing",
+"sub": "Supportive housing",
 "delivery": null,
 "title": "Binghamton Rescue Mission",
 "what": "Provides housing for men experiencing houselessness, as well as case management, employment resources, transportation to appointments, and other needed support services.",
@@ -737379,7 +737351,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"emergency-shelter--shelters-tonight"
+"housing--supportive-housing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -951411,9 +951383,8 @@
 "source": "https://rescuemissionalliance.org",
 "description": "A three-bedroom single-family home (opened August 2021) where women who have experienced or are at risk of homelessness live with guidance and care management from Rescue Mission staff, peer support, and referrals to job training, employment, life skills, and legal counsel. Run by the Binghamton Rescue Mission (Rescue Mission Alliance).",
 "hours": "Residence, not a walk-in shelter. Call 607-201-1030 about referrals.",
-"schedule": null,
-"lane": "Emergency Shelter",
-"sub": "Shelters tonight",
+"lane": "Housing",
+"sub": "Supportive housing",
 "delivery": null,
 "title": "Whitney House — Binghamton Rescue Mission",
 "what": "A three-bedroom single-family home (opened August 2021) where women who have experienced or are at risk of homelessness live with guidance and care management from Rescue Mission staff, peer support, and referrals to job training, employment, life skills, and legal counsel. Run by the Binghamton Rescue Mission (Rescue Mission Alliance).",
@@ -951428,7 +951399,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"emergency-shelter--shelters-tonight"
+"housing--supportive-housing"
 ],
 "date_checked": "2026-12-17",
 "placed_by": "",
