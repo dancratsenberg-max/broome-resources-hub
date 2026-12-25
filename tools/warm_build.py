@@ -32,7 +32,7 @@ for c in ['broome', 'tioga', 'jefferson']:
             sc = [[x['day'], x.get('start', ''), x.get('end', '')] for x in (sc or []) if isinstance(x, dict) and 'day' in x]
             seen.add(r['id'])
             out.append({'id': r['id'], 'k': k, 'n': nm, 't': r.get('town') or '', 'a': '' if r.get('hide_street') else (r.get('address') or ''),
-                        'p': r.get('phone') or '', 'h': str(r.get('hours') or '')[:140], 'd': sc})
+                        'p': r.get('phone') or '', 'h': str(r.get('hours') or '')[:140], 'd': ([] if (k == 'night' and not re.search(r'\d', str(r.get('address') or ''))) else sc)})  # phone lines are never 'open right now' beds (Tally Dec 25)
     json.dump({'kinds': [[k, l] for k, l, _, _ in KINDS], 'items': out}, open(os.path.join(ROOT, 'sites', c, 'data/warm-places.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     import collections
     print(c, dict(collections.Counter(x['k'] for x in out)), 'with times', sum(1 for x in out if x['d']))

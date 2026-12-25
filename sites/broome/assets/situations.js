@@ -1,4 +1,4 @@
-/*r67*/var brhTel67=(s)=>{const m=String(s||'').match(/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/);if(m)return '+1'+m[1]+m[2]+m[3];const d=String(s||'').replace(/\D/g,'');return /^[2-9]11$/.test(d)?d:''};
+/*r67*/var brhTel67=(s)=>{const m=String(s||'').match(/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/);if(m)return '+1'+m[1]+m[2]+m[3];const d=String(s||'').replace(/\D/g,'');return /^([2-9]11|988)$/.test(d)?d:''};
 /* situations.js: Find My Situation page. Data: data/situations-all.json (desk ledger v11, Broome)
    + data/situations-broome.json (the 138 hand-checked live situations with their places).
    Saving goes only through window.BRHMyList. Crisis words in the search box go to the homepage block. */
