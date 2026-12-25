@@ -302,15 +302,20 @@ def search_add(c, M):
             else: D2 = [d for d in D if not (isinstance(d, dict) and d.get('id') in pulled)]
             if D2 != D: json.dump(D2, open(extra, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     def _shelf(r):
-        if r.get('lane'): return f"{r.get('lane','')} / {r.get('sub','')}"
+        # Dec 24 (audit desk): the shelf a card is on decides its search label, not an old lane/sub left from import
         s0 = (r.get('shelves') or [''])[0].split('--')
-        return ' / '.join(w.replace('-', ' ').title() for w in s0 if w)
-    byid = {r['id']: r for r in M if r.get('search_refresh') and not r.get('pulled')}
-    for x in X:  # Dec 20 Otis: records flagged search_refresh get their search title/text from the master
+        _sl = lambda t: re.sub(r'[^a-z0-9]+', '-', str(t or '').lower().replace('&', 'and')).strip('-')
+        if r.get('lane') and len(s0) > 1 and _sl(r.get('lane')) == s0[0] and _sl(r.get('sub')) == s0[1]: return f"{r.get('lane','')} / {r.get('sub','')}"
+        if s0 and s0[0]: return ' / '.join(w.replace('-', ' ').replace(' and ', ' & ').title().replace(' & ', ' & ') for w in s0 if w)
+        if r.get('lane'): return f"{r.get('lane','')} / {r.get('sub','')}"
+        return ''
+    byid = {r['id']: r for r in M if not r.get('pulled')}
+    for x in X:  # Dec 24: every entry takes its title, shelf and link from the master; text too when the card was refreshed
         r = byid.get(x.get('id'))
         if r and not x.get('_added'):
             r = public(r); x['title'] = r.get('name') or r['id']
-            x['text'] = ' '.join(v for v in [r.get('what'), r.get('who'), r.get('address')] if v)
+            if r.get('search_refresh') or r.get('date_checked') == '2026-12-24':
+                x['text'] = ' '.join(v for v in [r.get('what'), r.get('who'), r.get('address')] if v)
             if r.get('shelves'): x['shelf'] = _shelf(r); x['href'] = f"sub/{r['shelves'][0]}.html#r-{r['id']}"
     have = {x['id'] for x in X}; n = 0
     for r0 in M:
