@@ -43,6 +43,9 @@ NAMES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 def slug(s): return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', str(s).lower().replace('&', 'and'))).strip('-')
 def e(s): return html.escape(str(s or '').strip())
 def tel(p):
+    # Dec 25 Sarge (Tally U4): three-digit lines like 988 and 211 dial as themselves
+    s3 = re.match(r'\s*(988|211|711)\b', str(p or ''))
+    if s3: return s3.group(1)
     m = re.search(r'(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)', str(p or ''))
     return '+1' + ''.join(m.groups()) if m else ''
 def shard(i):

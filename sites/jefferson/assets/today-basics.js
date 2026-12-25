@@ -27,6 +27,9 @@
   var SEL_OFF = 0, TOWN = '';
   function selDow() { return (NOW.dow + SEL_OFF) % 7; }
   function townOk(t) { return !TOWN || String(t || '').toLowerCase().indexOf(TOWN.toLowerCase()) >= 0; }
+  // Dec 25 Sarge (Tally U1): on holidays weekly hours are not proof a place is open
+  var HOLIDAY_DAYS = { '12-24': 'Christmas Eve', '12-25': 'Christmas Day', '12-26': 'the day after Christmas', '12-31': "New Year's Eve", '01-01': "New Year's Day", '07-04': 'the Fourth of July' };
+  function holi(iso) { return HOLIDAY_DAYS[String(iso).slice(5, 10)] || ''; }
   function todayRows(D, cat) {
     var out = [];
     (D.weekly || []).forEach(function (w) {
@@ -44,10 +47,11 @@
         if (allday) { s = null; e = null; }
         if (s != null && e != null) st = SEL_OFF ? 'later' : (NOW.min >= e ? 'done' : (NOW.min >= s ? 'now' : 'later'));
         else if (s == null) st = 'unknown';
+        if (holi(iso) && (st === 'now' || st === 'later')) st = 'holiday';
         out.push({ w: w, x: x, st: st, s: s == null ? 9999 : s });
       });
     });
-    var rank = { now: 0, later: 1, unknown: 2, done: 3 };
+    var rank = { now: 0, later: 1, holiday: 2, unknown: 2, done: 3 };
     out.sort(function (a, b) { return rank[a.st] - rank[b.st] || a.s - b.s; });
     var seen = {};
     // same meal filed twice (same street address, same start): show it once
@@ -55,6 +59,7 @@
   }
   function badge(st) {
     if (st === 'tmr') return '<span class="tb-badge">Tomorrow</span>';
+    if (st === 'holiday') return '<span class="tb-badge">Holiday: call first</span>';
     return st === 'now' ? '<span class="tb-badge tb-now">Open now</span>' : st === 'later' ? '<span class="tb-badge">' + (SEL_OFF ? esc(dayName(addDays(NOW.iso, SEL_OFF)).split(',')[0]) : 'Later today') + '</span>' :
       st === 'done' ? '<span class="tb-badge tb-done">Done for today</span>' : '<span class="tb-badge">Call for times</span>';
   }
@@ -99,8 +104,8 @@
     LAST = [D, free];
     var dayIso = addDays(NOW.iso, SEL_OFF), dayLbl = SEL_OFF ? esc(dayName(dayIso)) : 'today';
     var food = todayRows(D, 'Food & meals'), basics = todayRows(D, 'Clothing & basics');
-    var soon = (D.events || []).filter(function (e) { return e.cat === 'Food & meals' && e.date >= NOW.iso && e.date <= addDays(NOW.iso, 14); });
-    var evToday = (D.events || []).filter(function (e) { return e.cat !== 'Food & meals' && e.date <= NOW.iso && (e.end_date || e.date) >= NOW.iso; });
+    var soon = (D.events || []).filter(function (e) { return /^Food/.test(e.cat || '') && e.date >= NOW.iso && e.date <= addDays(NOW.iso, 14); });
+    var evToday = (D.events || []).filter(function (e) { return !/^Food/.test(e.cat || '') && e.date <= NOW.iso && (e.end_date || e.date) >= NOW.iso; });
     var openNow = food.filter(function (r) { return r.st === 'now'; }).length;
     var laterN = food.filter(function (r) { return r.st === 'later'; }).length;
     var towns = {}; (D.weekly || []).concat(D.nohours || []).forEach(function (w) { var t = String(w.town || '').replace(/\s*\d{5}(-\d{4})?$/, '').replace(/,?\s*(NY|PA)$/i, '').trim(); if (t && t.length < 30) towns[t] = 1; });
@@ -110,6 +115,7 @@
     var tl = Object.keys(towns).sort();
     if (tl.length > 1) h += '<label class="tb-town">Town: <select id="tb-town"><option value="">All towns</option>' + tl.map(function (t) { return '<option' + (t === TOWN ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join('') + '</select></label>';
     h += '<p class="tb-date">' + esc(dayName(dayIso)) + ' · ' + (SEL_OFF ? food.length + ' food place' + (food.length === 1 ? '' : 's') + ' with hours that day' : openNow ? openNow + ' food place' + (openNow > 1 ? 's' : '') + ' open right now' : laterN ? 'Nothing open this minute; ' + laterN + ' open later today' : 'Times below are for today') + '</p>';
+    if (holi(dayIso)) h += '<p class="tb-date" style="font-weight:700">' + esc(holi(dayIso)) + ': many places are closed or keep different hours. Regular weekly hours are shown as "Holiday: call first", so call before you go. Holiday meals are listed first. For help finding food or a warm place, call 2-1-1.</p>';
     if (!SEL_OFF && !openNow && !laterN) {
       // Dec 17 Sarge (Dan, looking at Jefferson at 9 PM): when today is over, show tomorrow right here instead of an empty page
       SEL_OFF = 1; var tmr = todayRows(D, 'Food & meals'); SEL_OFF = 0;

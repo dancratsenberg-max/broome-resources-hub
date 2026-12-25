@@ -12,7 +12,15 @@
   var NOW = ny(), WINTER = NOW.month >= 11 || NOW.month <= 3, DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var ORDER = ['warm', 'drop', 'library', 'meal', 'transit', 'mall', 'night'];
   var st = { day: NOW.dow, at: NOW.min, town: '' };
-  function slot(x, day, at) { var hit = null; (x.d || []).forEach(function (s) { if (s[0] !== day) return; var a = mins(s[1]), b = mins(s[2]); if (a == null || b == null) return; if (b <= a && !(a === 0)) return; if (at >= a && at < b) hit = [a, b]; }); return hit; }
+  /* OVERNIGHT_FIX (Dec 25 Sarge, Tally U5): hours that run past midnight count on both sides of it, and nightly
+     hours written only in words ("8:00 PM - 8:00 AM every night", "check-in from 5 PM, checkout by 9 AM") are read too */
+  function hm(s) { var x = /(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m/i.exec(s); if (!x) return null; var h = +x[1] % 12 + (/p/i.test(x[3]) ? 12 : 0); return (h < 10 ? '0' : '') + h + ':' + (x[2] || '00'); }
+  function nightly(x) { if ((x.d || []).length) return x.d; var h = String(x.h || ''); if (!/every night|nightly|7 nights|each night|seven nights/i.test(h)) return [];
+    var ts = h.match(/\d{1,2}(?::\d{2})?\s*[ap]\.?m/ig) || []; if (ts.length < 2) return []; var a = hm(ts[0]), b = hm(ts[1]); if (!a || !b) return [];
+    return [0, 1, 2, 3, 4, 5, 6].map(function (d) { return [d, a, b]; }); }
+  function slot(x, day, at) { var hit = null; nightly(x).forEach(function (s) { var a = mins(s[1]), b = mins(s[2]); if (a == null || b == null) return;
+      if (b <= a && a !== 0) { if (s[0] === day && at >= a) hit = [a, b + 1440]; else if (s[0] === (day + 6) % 7 && at < b) hit = [a - 1440, b]; return; }
+      if (s[0] !== day) return; if (at >= a && at < b) hit = [a, b]; }); return hit; }
   function render(D) {
     var off = (st.day - NOW.dow + 7) % 7, hd = (function () { var o = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', month: 'numeric', day: 'numeric' }).formatToParts(new Date(Date.now() + off * 864e5)).forEach(function (q) { o[q.type] = q.value; }); return o.month + '-' + o.day; })();
     /* HOLI (Dec 24, Tally ALL-20): on these days libraries, malls, drop-in centers and offices are usually closed; never call them open */
@@ -38,7 +46,7 @@
       : '<p class="wm-empty">No listed warm place shows hours for this time. Try another hour above, or call 2-1-1. If it\'s dangerously cold and you have nowhere to go, use the after-hours line on the <a href="/door/help-right-now--shelter-tonight-and-extreme-weather-shelter.html">Shelter &amp; warming</a> page.</p>';
     h += '</section>';
     // places with no listed hours, by kind
-    var noh = items.filter(function (x) { return inTown(x) && !(x.d && x.d.length); });
+    var noh = items.filter(function (x) { return inTown(x) && !nightly(x).length; });
     h += '<section class="wm-sec"><h2>Also warm, but call first</h2><p class="wm-sub">These don\'t list hours we can read. Many are open most days: call before you walk.</p>' + ORDER.map(function (k) {
       var g = noh.filter(function (x) { return x.k === k; }); if (!g.length) return '';
       return '<details class="wm-grp"><summary>' + esc(KL[k]) + ' (' + g.length + ')</summary><ul class="wm-list">' + g.map(function (x) { var t = tel(x.p);
