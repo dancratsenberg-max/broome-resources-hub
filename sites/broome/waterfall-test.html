@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Waterfall background test · Broome Resources Hub</title>
+<style>
+:root{--gold:#f0c869}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff}
+/* ---------- the backdrop: sky, falls, plunge pool ---------- */
+.wf{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#0b2a6b}
+/* sky + clouds */
+.wf-sky{position:absolute;left:0;right:0;top:0;height:22vh;
+ background:linear-gradient(#5f8fd8 0%,#8fb6ea 55%,#c7dcf5 100%)}
+.wf-cloud{position:absolute;border-radius:999px;background:#fff;opacity:.85;filter:blur(6px)}
+.wf-cloud::before,.wf-cloud::after{content:"";position:absolute;background:#fff;border-radius:999px}
+.c1{width:220px;height:60px;top:5vh;left:8%}.c1::before{width:110px;height:90px;left:30px;top:-40px}.c1::after{width:90px;height:70px;left:110px;top:-28px}
+.c2{width:300px;height:70px;top:9vh;left:55%;opacity:.75}.c2::before{width:140px;height:110px;left:50px;top:-55px}.c2::after{width:120px;height:90px;left:150px;top:-38px}
+.c3{width:160px;height:46px;top:2vh;left:82%;opacity:.7}.c3::before{width:80px;height:66px;left:24px;top:-30px}.c3::after{width:70px;height:54px;left:80px;top:-20px}
+.wf-cloud{animation:drift 90s linear infinite alternate}
+.c2{animation-duration:120s}.c3{animation-duration:75s}
+@keyframes drift{from{transform:translateX(-4vw)}to{transform:translateX(4vw)}}
+/* the lip where water pours over */
+.wf-lip{position:absolute;left:-5%;right:-5%;top:20vh;height:6vh;opacity:.9;
+ background:linear-gradient(#e9f4ff,#9cc7f2 40%,#3d78d4);border-radius:0 0 50% 50%/0 0 100% 100%;filter:blur(4px)}
+/* the falling water: layered streaks that slide downward */
+.wf-water{position:absolute;left:0;right:0;top:23vh;bottom:12vh}
+.wf-water i{position:absolute;inset:0;display:block}
+.w1{background:
+  linear-gradient(90deg,rgba(255,255,255,.10),rgba(255,255,255,.02) 7%,rgba(255,255,255,.16) 13%,rgba(255,255,255,.04) 21%,rgba(255,255,255,.20) 29%,rgba(255,255,255,.05) 36%,rgba(255,255,255,.14) 44%,rgba(255,255,255,.03) 52%,rgba(255,255,255,.18) 61%,rgba(255,255,255,.04) 69%,rgba(255,255,255,.15) 78%,rgba(255,255,255,.03) 86%,rgba(255,255,255,.17) 94%,rgba(255,255,255,.06)),
+  linear-gradient(#3a78d6,#2259bd 45%,#1a46a0);filter:blur(2px)}
+.w2,.w3,.w4{background-repeat:repeat;filter:blur(1.6px);opacity:.9}
+.w2{background-image:
+  radial-gradient(1.5px 34px at 6% 10%,rgba(255,255,255,.55),transparent),radial-gradient(2px 50px at 17% 60%,rgba(255,255,255,.5),transparent),
+  radial-gradient(1.5px 28px at 29% 30%,rgba(255,255,255,.5),transparent),radial-gradient(2.5px 60px at 41% 80%,rgba(255,255,255,.45),transparent),
+  radial-gradient(1.5px 40px at 53% 20%,rgba(255,255,255,.55),transparent),radial-gradient(2px 46px at 66% 55%,rgba(255,255,255,.5),transparent),
+  radial-gradient(1.5px 30px at 78% 35%,rgba(255,255,255,.5),transparent),radial-gradient(2.5px 56px at 91% 75%,rgba(255,255,255,.45),transparent);
+  background-size:420px 300px;animation:fall 1.8s linear infinite}
+.w3{background-image:
+  radial-gradient(2px 70px at 11% 40%,rgba(225,240,255,.45),transparent),radial-gradient(1.5px 52px at 34% 70%,rgba(225,240,255,.4),transparent),
+  radial-gradient(2px 64px at 58% 15%,rgba(225,240,255,.45),transparent),radial-gradient(1.5px 48px at 83% 50%,rgba(225,240,255,.4),transparent);
+  background-size:310px 420px;animation:fall2 2.9s linear infinite}
+.w4{background:linear-gradient(90deg,rgba(9,22,60,.55),transparent 9%,transparent 91%,rgba(9,22,60,.55));animation:none;filter:none}
+@keyframes fall2{from{background-position:0 0}to{background-position:0 420px}}
+@keyframes fall{from{background-position:0 0}to{background-position:0 300px}}
+/* plunge pool: mist + foam + bubbles */
+.wf-pool{position:absolute;left:0;right:0;bottom:0;height:16vh;
+ background:linear-gradient(rgba(255,255,255,.0),rgba(235,246,255,.55) 25%,#3a6fc4 60%,#16408f)}
+.wf-mist{position:absolute;left:-10%;right:-10%;bottom:9vh;height:12vh;
+ background:radial-gradient(ellipse at 50% 60%,rgba(255,255,255,.75),rgba(255,255,255,0) 70%);filter:blur(10px);
+ animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{transform:scaleY(1.15);opacity:.8}}
+.wf-bub{position:absolute;bottom:2vh;width:10px;height:10px;border-radius:50%;
+ background:radial-gradient(circle at 30% 30%,#fff,rgba(255,255,255,.2));opacity:0;animation:rise 4s ease-in infinite}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:.9}100%{transform:translateY(-10vh) scale(1.1);opacity:0}}
+/* stay still for anyone who asks for less motion */
+@media (prefers-reduced-motion:reduce){.wf *{animation:none!important}}
+/* ---------- sample content on top ---------- */
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.bar{display:flex;align-items:center;gap:12px;padding:10px 0}
+.bar b{font-size:24px;text-shadow:0 2px 6px rgba(0,0,0,.6)}
+.hero{margin:8vh 0 20px;padding:22px;border-radius:24px;background:rgba(9,22,44,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18)}
+.hero h1{margin:0 0 6px;font-size:40px;color:#fff7e6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;align-items:start}
+.card{padding:16px 18px;border-radius:22px;background:rgba(9,22,44,.74);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.card h2{margin:0 0 4px;font-size:20px;color:#fff7e6}.card p{margin:0 0 10px;color:#e8eefc}
+.pill{display:inline-block;margin:3px 4px 3px 0;padding:6px 12px;border-radius:999px;background:#0d2a6e;border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.pill.g{background:var(--gold);color:#1b1b1b}
+.note{margin:24px 0 18vh;padding:12px 16px;border-radius:16px;background:rgba(0,0,0,.45);font-size:14px}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WT2FMTV0E5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
+  gtag('js', new Date());
+  gtag('config', 'G-WT2FMTV0E5', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
+</script>
+</head>
+<body>
+<div class="wf" aria-hidden="true">
+ <div class="wf-sky"><span class="wf-cloud c1"></span><span class="wf-cloud c2"></span><span class="wf-cloud c3"></span></div>
+ <div class="wf-water"><i class="w1"></i><i class="w2"></i><i class="w3"></i><i class="w4"></i></div>
+ <div class="wf-lip"></div>
+ <div class="wf-pool"></div>
+ <div class="wf-mist"></div>
+ <span class="wf-bub" style="left:12%;animation-delay:0s"></span>
+ <span class="wf-bub" style="left:24%;animation-delay:1.3s;width:7px;height:7px"></span>
+ <span class="wf-bub" style="left:37%;animation-delay:2.1s"></span>
+ <span class="wf-bub" style="left:49%;animation-delay:.6s;width:13px;height:13px"></span>
+ <span class="wf-bub" style="left:61%;animation-delay:2.8s;width:8px;height:8px"></span>
+ <span class="wf-bub" style="left:73%;animation-delay:1.7s"></span>
+ <span class="wf-bub" style="left:86%;animation-delay:3.3s;width:6px;height:6px"></span>
+</div>
+<div class="wrap">
+ <div class="bar"><b>Broome Resources Hub</b></div>
+ <div class="hero"><h1>Waterfall background — test page</h1><p>Clouds up top, water pouring over the lip and down the whole screen, mist and bubbles where it lands. Content sits on dark glass so it stays easy to read.</p><a class="pill g" href="#">Sample gold button</a><a class="pill" href="#">Sample button</a></div>
+ <div class="grid">
+  <div class="card"><h2>Food pantries</h2><p>Free groceries to take home.</p><a class="pill" href="#">Open now</a><a class="pill" href="#">Mobile pantries</a></div>
+  <div class="card"><h2>Shelter &amp; warming</h2><p>A warm place tonight and during the day.</p><a class="pill" href="#">Warm places</a></div>
+  <div class="card"><h2>Bills &amp; heat</h2><p>HEAP, utility help and shutoff protection.</p><a class="pill" href="#">HEAP</a><a class="pill" href="#">Utility help</a></div>
+  <div class="card"><h2>Rides</h2><p>Buses, Medicaid rides and more.</p><a class="pill" href="#">Find a bus</a></div>
+  <div class="card"><h2>Health care</h2><p>Clinics, dentists and mental health.</p><a class="pill" href="#">Clinics</a></div>
+  <div class="card"><h2>Things to do</h2><p>Parks, trails and free fun.</p><a class="pill" href="#">Parks</a></div>
+ </div>
+ <p class="note">Test page only, not linked from the Hub. No pictures, just code, so it stays light on phones. The water and clouds stop moving for anyone who has "reduce motion" turned on.</p>
+</div>
+</body>
+</html>
