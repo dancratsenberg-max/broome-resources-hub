@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="/assets/private-search.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Plan your day · Tioga Resources Hub</title>
@@ -17,14 +16,6 @@ h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:
 a{color:var(--hub)}html{scroll-padding-top:72px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-52WVE4LZ5S"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
-  gtag('js', new Date());
-  gtag('config', 'G-52WVE4LZ5S', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
-</script>
 </head>
 <body>
 <style>
@@ -297,5 +288,5 @@ var q=document.getElementById('pyd-q'),hits=document.getElementById('pyd-hits'),
 q.addEventListener('input',function(){if(window.BRHUrgent){var uk=window.BRHUrgent.kind(q.value);if(uk&&uk!=='heat'&&uk!=='shelter'){hits.innerHTML='';window.BRHUrgent.update&&window.BRHUrgent.update(q);return}}var w=q.value.toLowerCase().split(/[^a-z]+/).filter(function(x){return x.length>2});if(!w.length){hits.innerHTML='';return}
 var r=cards.map(function(c){var k=c.getAttribute('data-kw')+' '+c.querySelector('h3').textContent.toLowerCase(),s=0;w.forEach(function(x){if(k.indexOf(x)>=0)s++});return[s,c]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,8);
 hits.innerHTML=r.length?r.map(function(x){return '<a href="#'+x[1].id+'">'+esc(x[1].querySelector('h3').textContent)+'</a>'}).join(''):'<p>Nothing matched. Try another word, or <a href="/search.html?q='+encodeURIComponent(q.value)+'">search the whole Hub</a>.</p>'});
-load();draw()})();</script><script defer src="/urgent66.js?v=20261224t"></script></div><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/guide-hub.css?v=20261217af">
-<script defer src="/assets/guide-fallbacks.js?v=20261217a"></script><script defer src="/assets/fms-places.js?v=20261217ad"></script><script defer src="/assets/guide-places.js?v=20261217ab"></script></body></html>
+load();draw()})();</script><script defer src="/urgent66.js?v=20261224t"></script><script defer src="/assets/crisis_tiers.browser.js"></script><script defer src="/assets/crisis-seat.js?v=20261224t"></script></div><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/guide-hub.css?v=20261217af">
+<script defer src="/assets/guide-fallbacks.js?v=20261217a"></script><script defer src="/assets/fms-places.js?v=20261217ad"></script><script defer src="/assets/guide-places.js?v=20261224g"></script></body></html>

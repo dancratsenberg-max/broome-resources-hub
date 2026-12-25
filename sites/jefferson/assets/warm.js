@@ -14,7 +14,12 @@
   var st = { day: NOW.dow, at: NOW.min, town: '' };
   function slot(x, day, at) { var hit = null; (x.d || []).forEach(function (s) { if (s[0] !== day) return; var a = mins(s[1]), b = mins(s[2]); if (a == null || b == null) return; if (b <= a && !(a === 0)) return; if (at >= a && at < b) hit = [a, b]; }); return hit; }
   function render(D) {
-    var items = D.items.filter(function (x) { return !(WINTER && /cooling cent/i.test(x.n) && !/warming/i.test(x.n)); });
+    var off = (st.day - NOW.dow + 7) % 7, hd = (function () { var o = {}; new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', month: 'numeric', day: 'numeric' }).formatToParts(new Date(Date.now() + off * 864e5)).forEach(function (q) { o[q.type] = q.value; }); return o.month + '-' + o.day; })();
+    /* HOLI (Dec 24, Tally ALL-20): on these days libraries, malls, drop-in centers and offices are usually closed; never call them open */
+    var HOLI = { '12-24': 'Christmas Eve', '12-25': 'Christmas Day', '12-26': 'the day after Christmas', '12-31': "New Year's Eve", '1-1': "New Year's Day", '11-26': 'Thanksgiving', '7-4': 'the Fourth of July' }[hd];
+    var items = D.items.filter(function (x) { return !(WINTER && /cooling cent/i.test(x.n) && !/warming/i.test(x.n)) && !/resid(ential)? ?tr(ea)?t|treatment unit|\bcredo\b|detox|inpatient/i.test(x.n); });
+    var held = [];
+    if (HOLI) { items = items.filter(function (x) { if (/^(library|mall|drop|transit)$/.test(x.k)) { held.push(x); return false; } return true; }); }
     var KL = {}; D.kinds.forEach(function (k) { KL[k[0]] = k[1]; });
     var towns = {}; items.forEach(function (x) { var t = String(x.t || '').replace(/\s*\d{5}.*$/, '').replace(/[.,\s]+$/, ''); if (t.length > 2 && !/phone|statewide|other|online/i.test(t)) towns[t] = 1; });
     var inTown = function (x) { return !st.town || (x.t || '').indexOf(st.town) === 0; };
@@ -26,6 +31,7 @@
     h += '<div class="wm-strip" aria-label="Open places through the day">' + [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22].map(function (hr) {
       var n = items.filter(function (x) { return inTown(x) && x.k !== 'night' && slot(x, st.day, hr * 60); }).length;
       return '<button type="button" data-at="' + hr * 60 + '" class="' + (Math.floor(st.at / 60) === hr ? 'on' : '') + (n ? '' : ' none') + '"><b>' + clock(hr * 60).replace(':00', '') + '</b><span>' + n + ' open</span></button>'; }).join('') + '</div>';
+    if (HOLI) h += '<p class="wm-empty" style="font-weight:600">Holiday hours (' + esc(HOLI) + '): libraries, malls, drop-in centers and many offices are closed or close early, so they are not shown as open. Call first before you go. If it is dangerously cold and you have nowhere to go, call 2-1-1 or use the after-hours shelter line below.</p>';
     h += '<section class="wm-sec"><h2>Open ' + (st.day === NOW.dow && st.at === NOW.min ? 'right now' : 'at ' + clock(st.at) + ' ' + (st.day === NOW.dow ? 'today' : 'tomorrow')) + '</h2>';
     h += open.length ? '<ul class="wm-list">' + open.map(function (x) { var s = slot(x, st.day, st.at), t = tel(x.p);
       return '<li class="wm-item"><span class="wm-k">' + esc(KL[x.k]) + '</span><b>' + esc(x.n) + '</b><span class="wm-loc">' + esc(x.a || x.t) + '</span><span class="wm-time">Open until ' + clock(s[1]) + '</span><span class="wm-acts">' + (t ? '<a href="tel:' + t + '">Call</a>' : '') + '<a href="/place/' + esc(x.id) + '">Full page</a></span></li>'; }).join('') + '</ul>'

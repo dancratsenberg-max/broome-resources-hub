@@ -42,9 +42,9 @@
     safety: 'If you are in immediate danger and it is safe to call, use the emergency call option. Local safety support is listed below.',
     support: 'Help is available if you or someone you know needs it. You can call or text any time.'
   };
-  function numbers() {
+  function numbers(poison) {
     var row = document.createElement('p');
-    [['tel:911', 'Call 911'], ['tel:211', 'Call 211']].forEach(function (pair, i) {
+    [['tel:911', 'Call 911']].concat(poison ? [['tel:18002221222', 'Poison Control 1-800-222-1222']] : []).concat([['tel:211', 'Call 211']]).forEach(function (pair, i) {
       var a = document.createElement('a'); a.href = pair[0]; a.textContent = pair[1];
       if (i) row.append(' · ');
       row.append(a);
@@ -56,7 +56,7 @@
   function oneSpot(panel) {
     if (!panel) return;
     var hit = panel.querySelector('a[href^="tel:988"], a[href^="sms:741741"]');
-    if (hit && hit.parentElement) hit.parentElement.replaceWith(numbers());
+    if (hit && hit.parentElement) hit.parentElement.replaceWith(numbers(panel.dataset.kind === 'poison' || !!panel.querySelector('a[href="tel:18002221222"]')));
   }
   function anchorOf(field) {
     var form = field.form;
@@ -85,6 +85,14 @@
     if (!a) return;
     var anchor = anchorOf(field), p = panelsAfter(anchor, field);
     var tier = a.tier;
+    /* Dec 24 Tally urgent: medical emergencies and poisonings always keep urgent66's own box (911, and Poison Control for poisonings) */
+    var lk = kind(field.value);
+    if (lk === 'poison' || lk === 'emergency') {
+      if (p.own) p.own.remove();
+      if (p.live) { p.live.hidden = false; p.live.removeAttribute('data-tier'); oneSpot(p.live); }
+      else if (liveUpdate) { liveUpdate(field); var q2 = panelsAfter(anchor, field); if (q2.live) { q2.live.hidden = false; oneSpot(q2.live); } }
+      return;
+    }
     if (tier === 'none' && (a.deployedKind === 'shelter' || a.deployedKind === 'heat')) {
       // the live shelter panel stays exactly as urgent66 drew it
       if (p.own) p.own.remove();

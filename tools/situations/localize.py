@@ -220,7 +220,7 @@ def localize(c, slug, F):
     old = p['sources']; keep = sorted(x for x in g.cites if 1 <= x <= len(old) and not LOCAL.search(old[x - 1]))
     new = [old[k - 1] for k in keep]; renum = {k: i + 1 for i, k in enumerate(keep)}
     for f in offices:
-        new.append(f"{f['name']}: official page {f['url']}. Read {f['date'] or 'Dec 17, 2026'} (Frank; county office facts sheet)."); f['src'] = len(new)
+        new.append(f"{f['name']}: official page {f['url']}. Read {f['date'] or 'Dec 17, 2026'} (county office facts sheet)."); f['src'] = len(new)
     def fix(s):
         if not isinstance(s, str): return s
         s = s.replace('https://broome.resourcehubs.org/', f'https://{c}.resourcehubs.org/')

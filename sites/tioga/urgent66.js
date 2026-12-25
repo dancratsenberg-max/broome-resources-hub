@@ -10,6 +10,12 @@
     /* Dec 24 Tally urgent: more real emergencies, typed the way people type them */
     const u = t.replace(/'/g, '');
     const notEvent = /\b(support group|support groups|group|awareness|walk|run|prevention|class|classes|training|recovery|rehab|rehabilitation|survivors?|program|cpr|first aid|month|education|foundation|association)\b/;
+    /* Dec 24 Tally retest: the 35 phrases that still missed */
+    if (/^poison$/.test(u)) return 'poison';
+    if (/\b(someone is breaking in|someone breaking in|break in in progress|house fire|my house is on fire|carbon monoxide|co alarm|co detector going off|pregnant and bleeding|bleeding and pregnant|water broke|fell and cant get up|fell and can t get up|cant get up|electrocuted|electric shock|someone took my child|someone took my kid|missing child|my child is missing|kid is missing|stop breathing|stopped breathing|burned badly|bad burn|dog attack|attacked by a dog|shooting(?! range| club| sports| lessons| ranges)|shots fired|frostbite)\b/.test(u) && !/\b(detectors?|smoke detector|free|install|buy|program|prevention|class|training|safety tips)\b/.test(u)) return 'emergency';
+    if (/\b(suiside|sucide|suicde|sucidal|suisidal|kil myself|kill my self|life isnt worth living|life is not worth living|not worth living|hearing voices|mental breakdown|nervous breakdown|panic attack|having a panic attack)\b/.test(u)) return 'crisis';
+    if (/\b(child abuse|abused child|elder abuse|abusing my (?:mom|dad|grandma|grandpa|mother|father)|human trafficking|being trafficked|stalker|my (?:son|daughter|kid|child) ran away|runaway (?:child|teen|kid))\b/.test(u)) return 'safety';
+    if (/\b(i am freezing|im freezing|kicked out tonight|got kicked out|stranded)\b/.test(u)) return 'shelter';
     if (/\b(poison(?:ed|ing)?|drank|drink|drinking|ate|eaten|swallowed|swallow|licked|chewed|ingested)\b[a-z ]{0,25}\b(bleach|poison|drain cleaner|antifreeze|anti freeze|detergent|laundry pod|tide pod|pods?|battery|button battery|pills|medicine|meds|rat poison|chemicals?|cleaner|lighter fluid|gasoline|lamp oil|windshield fluid|mushrooms?)\b/.test(u) || /\bpoison control\b/.test(u) || /\b(my |our )?(kid|kids|baby|child|toddler|son|daughter|dog)\b[a-z ]{0,20}\b(drank|ate|swallowed|got into)\b/.test(u) && /\b(bleach|poison|pills|medicine|cleaner|chemical|battery|pod|antifreeze)\b/.test(u)) return 'poison';
     if (!notEvent.test(u) && /\b(heart attack|having a heart attack|cardiac arrest|stroke|having a stroke|face drooping|seizure|seizures|having a seizure|convulsing|cant breathe|can t breathe|cannot breathe|cant breath|trouble breathing|hard to breathe|not breathing|stopped breathing|turning blue|passed out|wont wake up|won t wake up|cant wake (?:him|her|them|up)|unresponsive|anaphylaxis|anaphylactic|allergic reaction|throat (?:is )?closing|bleeding (?:a lot|badly|heavily|wont stop)|wont stop bleeding|gunshot|been shot|got shot|stabbed|car (?:crash|accident)|hit by a car|drowning|choking|overdosing|od ing|od d)\b/.test(u)) return 'emergency';
     const e = t.replace(/\boverdose (?:prevention|training|awareness|kits?)\b/g, ' ');
@@ -30,7 +36,7 @@
 
   const fields = 'input[type="search"], input[name="q"], #p11-query, #sit-search-input';
   const messages = {
-    emergency: 'For immediate danger or a medical emergency, use the emergency call option.',
+    emergency: 'This may be an emergency. Call 911 now.',
     poison: 'Possible poisoning: call Poison Control at 1-800-222-1222 (free, any time). If the person collapses, has a seizure, has trouble breathing or can\u2019t be woken, call 911 now.',
     crisis: 'If you or someone else needs crisis support, open the call and text options.',
     safety: 'If you are in immediate danger and it is safe to call, use the emergency call option.',

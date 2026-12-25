@@ -82,7 +82,7 @@ def convert(t, slug, held):
     if 'guide-fallbacks.js' not in t:  # If it doesn't work out + Don't forget (main-thread Sarge, Dec 17)
         t = t.replace('</body>', '<script defer src="/assets/guide-fallbacks.js?v=20261217a"></script></body>', 1)
     if 'guide-places.js' not in t:  # Places that fit you (main-thread Sarge, Dec 17)
-        t = t.replace('</body>', '<script defer src="/assets/fms-places.js?v=20261217ad"></script><script defer src="/assets/guide-places.js?v=20261217ab"></script></body>', 1)
+        t = t.replace('</body>', '<script defer src="/assets/fms-places.js?v=20261217ad"></script><script defer src="/assets/guide-places.js?v=20261224g"></script></body>', 1)
     return t
 
 

@@ -65,3 +65,15 @@ if __name__ == '__main__':
     for c in (NAMES if sys.argv[1:] in ([], ['all']) else sys.argv[1:]):
         disclaimer_page(c)
         print(c, 'pages stamped:', stamp(c))
+
+
+QE = '<script defer src="/assets/quick-exit.js"></script>'
+def quick_exit(c):
+    """Dec 24 (Tally ALL-25): Quick Exit on every guide, org, health topic, answers and Plan Your Day page."""
+    n = 0
+    for d in ['org', 'situations', 'guides', 'answers', 'health-topics', 'programs', 'plan-your-day', 'topics', 'warm']:
+        for f in glob.glob(f'{ROOT}/sites/{c}/{d}/**/*.html', recursive=True):
+            s = open(f, encoding='utf-8').read()
+            if 'quick-exit.js' in s or 'id="brh-quick-exit"' in s or '</body>' not in s: continue
+            s = s.replace('</body>', QE + '</body>', 1); open(f, 'w', encoding='utf-8').write(s); n += 1
+    print(c, 'quick exit added:', n)

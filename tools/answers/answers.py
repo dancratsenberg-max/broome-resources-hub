@@ -73,7 +73,7 @@ def page(c, a, places=None, shelves=None):
         b.append('<p><small>Picked by type of service from the Hub\'s listings, not checked for this exact problem. Call first and ask if they handle it. More on the shelf: ' + ' · '.join(f'<a href="/sub/{e(s)}.html">{e(shelf_name(s))}</a>' for s in (shelves or [])) + '</small></p>')
     if a.get('caution'): b.append(f'<p><small>{md(a["caution"])}</small></p>')
     if a.get('sources'): b.append('<details class="nav"><summary>Sources</summary><ol class="refs">' + ''.join(f'<li><a href="{e(u)}" rel="nofollow noopener">{e(u)}</a></li>' for u in a['sources']) + '</ol></details>')
-    b.append(f'<p><small>Researched by Maxine for the Hub crew · checked {e(a.get("checked"))} · published routes are not a promise of a result; call ahead.</small></p></div></main>')
+    b.append(f'<p><small>Checked {e(a.get("checked"))} · published routes are not a promise of a result; call ahead.</small></p></div></main>')
     st = '<style>.wk ol.steps{padding-left:1.2rem}.wk ol.steps h2{font-family:Georgia,serif;font-size:1.2rem;margin:.8rem 0 .2rem}.wk ul.con li{margin:.3rem 0}</style>'
     return head.replace('</head>', st + '</head>') + '<body>' + ''.join(b) + news.TAIL
 def build(c):
