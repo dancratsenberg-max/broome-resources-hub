@@ -6,7 +6,7 @@
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(x){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x];});};
   var tel=function(s){var m=/(?:\+?1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*(\d{3})[\s.-]*(\d{4})(?!\d)/.exec(String(s||''));return m?'+1'+m[1]+m[2]+m[3]:'';};
   fetch('/data/'+c+'/listings.json').then(function(r){return r.json();}).then(function(L){
-    var hits=L.filter(function(x){return x.lane&&x.sub&&want.indexOf((x.lane+'|'+x.sub).toLowerCase())>=0&&!x.pulled;});
+    var hits=L.filter(function(x){return x.lane&&(want.indexOf((x.lane+'|'+x.sub).toLowerCase())>=0||want.indexOf((x.lane+'|*').toLowerCase())>=0)&&!x.pulled;});
     var towns=Array.from(new Set(hits.map(function(x){return x.town||'';}).filter(Boolean))).sort();
     var sel=document.getElementById('finder-town');
     sel.innerHTML='<option value="">Every town</option>'+towns.map(function(t){return '<option>'+esc(t)+'</option>';}).join('');
