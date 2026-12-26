@@ -1,0 +1,81 @@
+# Johnny mini apps smoke test, Sarge, Dec 26
+Headless Chromium at 320px width: no JS errors, no horizontal overflow, no outside requests or scripts, every button clicked, print view not blank, no 911/988/741741 tel links. Six fenced apps not tested or staged (held).
+
+| App | Result |
+|---|---|
+| all--addiction-and-recovery--meeting-finder.html | FENCED-skip |
+| all--agriculture-and-farms--garden-bed-soil-volume.html | PASS |
+| all--arts-culture-and-hands-on--workshop-cost.html | PASS |
+| all--automotive-and-vehicles--tire-quote-installed-cost.html | PASS |
+| all--banking-and-personal-finance--account-fee-annual-estimate.html | PASS |
+| all--child-care-children-and-youth--childcare-subsidy-steps.html | PASS |
+| all--child-care-children-and-youth--school-year-calendar.html | PASS |
+| all--clubs-and-shared-interests--membership-cost-per-visit.html | PASS |
+| all--coming-home-reentry--reentry-appointment-questions.html | PASS |
+| all--community-information-and-media--event-details-check.html | PASS |
+| all--community-meals--potluck-portions.html | PASS |
+| all--community-organizations-leaders-and-groups--group-introduction-prep.html | PASS |
+| all--dental-vision-and-hearing--appointment-question-card.html | PASS |
+| all--directories-and-networks--resource-followup.html | PASS |
+| all--disability-and-accessibility--accommodation-prep.html | PASS |
+| all--education-and-learning--study-time-planner.html | PASS |
+| all--emergency-shelter--code-blue-explainer.html | FENCED-skip |
+| all--emergency-shelter--what-to-bring-tonight.html | FENCED-skip |
+| all--employment-and-careers--interview-checklist.html | PASS |
+| all--employment-and-careers--resume-starter.html | PASS (print rechecked on served site: 8 visible blocks) |
+| all--end-of-life-and-remembrance--arrangement-questions.html | PASS |
+| all--environmental-services--recycling-trip-prep.html | PASS |
+| all--event-venues-and-services--event-table-cost.html | PASS |
+| all--everyday-essentials--laundry-cost-planner.html | PASS |
+| all--faith-and-spirituality--first-visit-prep.html | PASS |
+| all--federal-programs--federal-letter-next-step.html | PASS |
+| all--food-assistance--pantry-day-picker.html | PASS (file:// fetch only; on served site loads pantry data, no errors) |
+| all--food-assistance--snap-benefit-range.html | PASS |
+| all--government-and-public-services--records-request-prep.html | PASS |
+| all--groceries-and-food-stores--unit-price-comparison.html | PASS |
+| all--healthcare--first-appointment-prep.html | PASS |
+| all--holiday-and-seasonal-help--holiday-program-questions.html | PASS |
+| all--home-property-and-trades--contractor-quote-compare.html | PASS |
+| all--housing--behind-on-rent.html | PASS |
+| all--housing--rent-affordability.html | PASS |
+| all--housing-vouchers-and-application-help--housing-waitlist-check.html | PASS |
+| all--indoor-fun-and-entertainment--admission-cost.html | PASS |
+| all--landmarks-and-historic-places--landmark-visit-time-budget.html | PASS |
+| all--legal-help-and-rights--legal-aid-intake-prep.html | PASS |
+| all--manufacturing-and-industry--equipment-quote-prep.html | PASS |
+| all--medication-and-coverage--coverage-income-reference.html | PASS |
+| all--meetings-and-support-groups--first-meeting-prep.html | PASS |
+| all--mental-health--daily-check-in.html | FENCED-skip |
+| all--money-bills-and-benefits--monthly-budget.html | PASS |
+| all--money-bills-and-benefits--utility-shutoff-steps.html | PASS |
+| all--outdoor-adventure--trip-turnaround.html | PASS |
+| all--parks-and-outdoor-places--picnic-group-cost.html | PASS |
+| all--peer-advocates-care-managers-and-navigators--visit-prep-card.html | PASS |
+| all--personal-care--personal-care-visit-prep.html | PASS |
+| all--pets-and-animals--pet-supply-restock.html | PASS |
+| all--plan-your-day--open-now-filter.html | PASS (file:// fetch only; on served site no errors) |
+| all--plan-your-day--outing-planner.html | PASS |
+| all--pregnancy-and-new-parents--new-parent-visit-prep.html | PASS |
+| all--professional-and-business-services--service-quote-check.html | PASS |
+| all--public-bodies-and-civic-participation--public-comment-time.html | PASS |
+| all--public-facilities-and-utilities--water-meter-difference.html | PASS |
+| all--rehabilitation-and-daily-care--care-appointment-prep.html | PASS |
+| all--restaurants-and-dining--dining-total-split.html | PASS |
+| all--safety-and-crisis-help--safe-contact-prep.html | FENCED-skip |
+| all--seniors--medicare-initial-window.html | PASS |
+| all--seniors--scam-call-check.html | PASS |
+| all--seniors-and-veterans-discounts--discount-total.html | PASS |
+| all--shopping-and-retail--secondhand-condition-check.html | PASS |
+| all--sports-and-active-recreation--pool-lap-distance.html | PASS |
+| all--starting-from-zero--offline-visit-prep.html | PASS |
+| all--state-programs--state-application-next-step.html | PASS |
+| all--stretch-your-dollar--compare-discount-price.html | FENCED-skip |
+| all--technology-and-communications--internet-plan-cost.html | PASS |
+| all--transportation-and-getting-around--bus-trip-start.html | PASS |
+| all--transportation-and-getting-around--medicaid-ride-steps.html | PASS |
+| all--travel-and-local-attractions--trip-fuel-estimate.html | PASS |
+| all--veterans--benefits-starter.html | PASS |
+| all--volunteering-and-giving--volunteer-time-plan.html | PASS |
+| all--vouchers-and-discounts--voucher-date-check.html | PASS |
+| all--who-do-i-call--contact-outcome-next-step.html | PASS |
+| all--wholesale-distribution-and-logistics--bulk-order-total.html | PASS |
