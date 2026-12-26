@@ -10,7 +10,7 @@ import glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAMES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 MARK = 'data-hub-disclaimer'
-DIRS = ['org', 'situation', 'situations/guide', 'guides', 'answers', 'health-topics', 'programs', 'plan-your-day', 'topics']
+DIRS = ['org', 'finders', 'situation', 'situations/guide', 'guides', 'answers', 'health-topics', 'programs', 'plan-your-day', 'topics']
 
 def line(c):
     return (f'<p class="hub-disclaimer" {MARK} style="margin:28px auto 8px;max-width:1100px;padding:10px 14px;border-radius:10px;'
