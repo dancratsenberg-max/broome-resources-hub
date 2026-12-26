@@ -35,7 +35,7 @@ def fix(html):
 
 def main(c, dry):
     pages = total = 0
-    for f in sorted(glob.glob(f'sites/{c}/sub/*.html') + glob.glob(f'sites/{c}/cat/*.html') + glob.glob(f'sites/{c}/topics/*.html')):
+    for f in sorted(glob.glob(f'sites/{c}/**/*.html', recursive=True)):  # Dec 25 (Deeds ruling C-6): whole site, not just sub/cat/topics
         t = open(f, encoding='utf-8').read()
         new, n = fix(t)
         if new != t:
