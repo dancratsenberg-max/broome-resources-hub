@@ -4470,9 +4470,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--service-clubs"
+"community-organizations-leaders-and-groups--service-clubs",
+"professional-and-business-services--chambers-of-commerce"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "overview": "The Greater Valley Chamber serves Athens, Sayre, and Waverly, connecting the Finger Lakes region of New York with the Endless Mountains of Pennsylvania.",
 "services": [
@@ -4499,7 +4500,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"community-organizations-leaders-and-groups--service-clubs"
+],
+"search_refresh": true
 },
 {
 "id": "TI-0118",
@@ -37317,7 +37322,7 @@
 "county": "Tioga",
 "town": "Owego",
 "address": "1 Sheldon Guile Blvd, Owego, NY 13827-1062",
-"phone": "607-687-7335",
+"phone": "607-687-7335 or 607-687-2020",
 "source": "http://www.tiogachamber.com/",
 "description": "Service club / community organization in Owego, Tioga County.",
 "hours": "",
@@ -37338,9 +37343,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--service-clubs"
+"community-organizations-leaders-and-groups--service-clubs",
+"professional-and-business-services--chambers-of-commerce"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "overview": "The Tioga County Chamber of Commerce provides information about Tioga County for residents and visitors.",
 "services": [
@@ -37350,7 +37356,7 @@
 "News and resources",
 "Membership"
 ],
-"checked_url": "https://www.tiogachamber.com/",
+"checked_url": "https://tiogachamber.com/contact-us/",
 "fill_note": "detail read from the org's own site",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -37367,7 +37373,14 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"community-organizations-leaders-and-groups--service-clubs"
+],
+"search_refresh": true,
+"phone_was": "607-687-7335",
+"verification": "verified",
+"fix_note": "Verified Dec 26: own contact page lists 1 Sheldon Guile Blvd, Owego, (607) 687-7335; Greater Binghamton Chamber directory lists (607) 687-2020 for the same office. Both shown. Moved to chambers of commerce."
 },
 {
 "id": "TI-0956",
@@ -58200,7 +58213,7 @@
 "county": "Tioga",
 "town": "Newark Valley",
 "address": "9 Park St, Newark Valley, NY 13811-9998",
-"phone": "",
+"phone": "607-725-0580",
 "source": "http://www.NorthernTiogaChamber.org/",
 "description": "Service club / community organization in Newark Valley, Tioga County.",
 "hours": "",
@@ -58221,12 +58234,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--service-clubs"
+"community-organizations-leaders-and-groups--service-clubs",
+"professional-and-business-services--chambers-of-commerce"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"shelves_was": [
+"community-organizations-leaders-and-groups--service-clubs"
+],
+"search_refresh": true,
+"phone_was": "",
+"verification": "verified",
+"checked_url": "https://northerntiogachamber.org/contact-us/",
+"fix_note": "Verified Dec 26: own contact page lists 9 Park St (PO Box 295), Newark Valley, (607) 725-0580. Moved to chambers of commerce."
 },
 {
 "id": "TI-1488",
@@ -84928,9 +84950,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--associations"
+"community-organizations-leaders-and-groups--associations",
+"professional-and-business-services--chambers-of-commerce"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -84947,7 +84970,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"community-organizations-leaders-and-groups--associations"
+],
+"search_refresh": true
 },
 {
 "id": "TI-2263",
@@ -102457,7 +102484,9 @@
 "Economic development and planning"
 ],
 "checked_url": "https://www.tiogachamber.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"pull_reason": "Outdated duplicate of TI-0955 Tioga County Chamber of Commerce: the chamber is now at 1 Sheldon Guile Blvd per its own site (this card said 188 Front St). Dec 26."
 },
 {
 "id": "TI-2707",
