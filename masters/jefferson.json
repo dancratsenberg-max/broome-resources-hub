@@ -160887,7 +160887,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"dental-vision-and-hearing--dentists"
+"dental-vision-and-hearing--dentists",
+"healthcare--primary-care"
 ],
 "date_checked": "2026-12-24",
 "placed_by": "",
@@ -161389,7 +161390,9 @@
 }
 ]
 },
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "exact duplicate of JE-3687 (same name, address, phone and shelf; Sarge data-quality sweep Dec 26)"
 },
 {
 "id": "JE-3701",
@@ -296932,7 +296935,9 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "name_was": "STORINO GEOMATRICS",
 "date_checked_was": "2026-12-14",
-"entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)"
+"entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
+"pulled": true,
+"pull_reason": "exact duplicate of JE-2542 (same name, address, phone and shelf; Sarge data-quality sweep Dec 26)"
 },
 {
 "id": "JE-7017",
@@ -418603,7 +418608,9 @@
 },
 "name_was": "Shawn Signor",
 "address_was": "128 W Main St, Watertown, NY 13601-1989",
-"fix_note": "Dec 24 safety batch (Otis parts 5-13 + Maxine readback): NPPES: phone 315-782-5961 is Bolton's Pharmacy; no personal name on cards"
+"fix_note": "Dec 24 safety batch (Otis parts 5-13 + Maxine readback): NPPES: phone 315-782-5961 is Bolton's Pharmacy; no personal name on cards",
+"pulled": true,
+"pull_reason": "exact duplicate of JE-2909 (same name, address, phone and shelf; Sarge data-quality sweep Dec 26)"
 },
 {
 "id": "JE-11041",

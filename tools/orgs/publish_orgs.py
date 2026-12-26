@@ -12,7 +12,7 @@ CN = NAMES[county]
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.chdir(ROOT)
 BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-?4256|725-?8196')
-CREW = re.compile(r'(?i:Draft for Dan|\bdraft\b|crew note|for the desk|\bTODO\b)|\b(?:Sarge|Maxine|Sally|Juno|Vinny|Otis|Deeds)\b|\bPENDING\b')
+CREW = re.compile(r'(?i:Draft for Dan|DAN APPROVED|crew packet|\bdraft\b|crew note|for the desk|\bTODO\b)|\b(?:Sarge|Maxine|Sally|Juno|Vinny|Otis|Deeds|Benny|Runt|Gus)\b|\bPENDING\b')
 HEDGE = re.compile(r"(?i)\bwe (?:did not|didn't|have not|haven't|could not|couldn't) (?:read|check|confirm|verify|find)|\bnot (?:yet )?(?:read|confirmed) by (?:us|the hub)")
 M = {r['id']: r for r in json.load(open(f'masters/{county}.json', encoding='utf-8'))}
 # head + styles borrowed from the situation guides so both kinds of page look the same
