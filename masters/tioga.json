@@ -53790,9 +53790,9 @@
 "category": "Hair salons",
 "county": "Tioga",
 "town": "Apalachin",
-"address": "6278 State Route 434, Apalachin, NY 13732-2423",
+"address": "6843 State Route 434, Apalachin, NY 13732",
 "phone": "607-625-3490",
-"source": "http://marionshairdesign.com/",
+"source": "NYS DOS salon license data (data.ny.gov y3u4-jbgh), Dec 26",
 "description": "Hair, beauty and personal care business in Apalachin, Tioga County.",
 "hours": "",
 "schedule": null,
@@ -53814,7 +53814,7 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "official": {
@@ -53833,7 +53833,9 @@
 ]
 },
 "website_dead": "http://marionshairdesign.com/",
-"refresh_card": true
+"refresh_card": true,
+"address_was": "6278 State Route 434, Apalachin, NY 13732-2423",
+"search_refresh": true
 },
 {
 "id": "TI-1380",
@@ -126445,13 +126447,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"shelf_source": "NPI 1144461633 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "TI-3403",
@@ -126481,13 +126488,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"shelf_source": "NPI 1568230175 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "TI-3405",
@@ -135950,11 +135962,13 @@
 "shelves": [
 "healthcare--primary-care"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "search_refresh": true,
 "hours_source": "own source per T-1 (Dec 20)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.guthrie.org/locations/athens-primary-care"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.guthrie.org/locations/athens-primary-care",
+"pulled": true,
+"pull_reason": "out of coverage: Guthrie Athens is in Athens, Pennsylvania — staged by Sarge Dec 26"
 },
 {
 "id": "TI-3664",

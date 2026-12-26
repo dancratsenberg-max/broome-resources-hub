@@ -6233,7 +6233,7 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State licensing (appearance enhancement and barber businesses)",
@@ -6249,7 +6249,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "out of coverage: PAIX is in Afton, Chenango County — staged by Sarge Dec 26",
+"search_refresh": true
 },
 {
 "id": "P-10045",
@@ -127887,9 +127890,9 @@
 "category": "Hair salons",
 "county": "Broome",
 "town": "Vestal",
-"address": "732 Vestal Pkwy E, NY",
+"address": "3216 E Main St, Endwell, NY 13760",
 "phone": "",
-"source": "",
+"source": "NYS DOS salon license data (data.ny.gov y3u4-jbgh), Dec 26",
 "description": "Hair salon.",
 "hours": "",
 "schedule": null,
@@ -127911,7 +127914,7 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -127923,7 +127926,9 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2021-10-10 (DOS ID 6300046; listed as “ELIXIR STUDIO LLC”)."
 ]
-}
+},
+"address_was": "732 Vestal Pkwy E, NY",
+"search_refresh": true
 },
 {
 "id": "P-12853",
@@ -564829,14 +564834,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"mental-health--counseling"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "https://www.evolutionmentalhealthco",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.evolutionmentalhealthcounseling.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.evolutionmentalhealthcounseling.com",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1447962329 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23565",
@@ -565794,9 +565804,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"rehabilitation-and-daily-care--physical-therapy"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -565811,7 +565821,12 @@
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.fyzical.com/riverside-ny"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.fyzical.com/riverside-ny",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1841895588 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23589",
@@ -566304,9 +566319,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -566321,7 +566336,12 @@
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://heartglow.massagetherapy.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://heartglow.massagetherapy.com",
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"shelf_source": "NPI 1023499670 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23601",
@@ -566741,9 +566761,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"rehabilitation-and-daily-care--physical-therapy"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -566758,7 +566778,12 @@
 "town_was": "ENDWELL",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: http://www.parkmanorpt.com/"
+"website_check": "found Dec 2026 no-website pass, own source: http://www.parkmanorpt.com/",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1730135344 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23611",
@@ -567087,9 +567112,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -567109,7 +567134,12 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1972670149 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-2362",
@@ -567234,9 +567264,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"child-care-children-and-youth--early-intervention"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -567256,7 +567286,12 @@
 },
 "town_was": "ENDWELL",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1548415946 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23622",
@@ -567286,9 +567321,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"rehabilitation-and-daily-care--physical-therapy"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -567307,7 +567342,12 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1467088815 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23623",
@@ -567912,9 +567952,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"mental-health--counseling"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -567933,7 +567973,12 @@
 },
 "town_was": "HARPURSVILLE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1801410402 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23635",
@@ -568363,9 +568408,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"mental-health--counseling"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -568386,7 +568431,12 @@
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.associatesofpsychotherapyllc.com/our-team/affiliate-practitioners/mark-cantalas/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.associatesofpsychotherapyllc.com/our-team/affiliate-practitioners/mark-cantalas/",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1164800553 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23644",
@@ -568528,13 +568578,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"rehabilitation-and-daily-care--medical-equipment"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"shelf_source": "NPI 1508819087 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23648",
@@ -569085,9 +569140,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"child-care-children-and-youth--early-intervention"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -569106,7 +569161,12 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1477783561 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-2366",
@@ -569272,9 +569332,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"child-care-children-and-youth--early-intervention"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -569293,7 +569353,12 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1962649467 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23663",
@@ -569395,13 +569460,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"mental-health--psychiatry"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1710282934 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23666",
@@ -569681,9 +569751,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"rehabilitation-and-daily-care--physical-therapy"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -569703,7 +569773,12 @@
 },
 "town_was": "JOHNSON CITY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1730343955 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23674",
@@ -569790,9 +569865,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--urology"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -569811,7 +569886,12 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1346531654 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23676",
@@ -569841,9 +569921,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"mental-health--counseling"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -569862,7 +569942,12 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1306479555 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23677",
@@ -570338,13 +570423,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"rehabilitation-and-daily-care--chiropractic"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1649456427 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23687",
@@ -571189,9 +571279,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"rehabilitation-and-daily-care--physical-therapy"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -571211,7 +571301,12 @@
 },
 "town_was": "WHITNEY POINT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1154768216 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-23702",
@@ -595314,9 +595409,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--podiatry"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "official": {
@@ -595335,7 +595430,12 @@
 ]
 },
 "website_dead": "http://www.georgetrachtenberg.com/",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"shelf_source": "NPI 1194733113 (Dec 26)",
+"search_refresh": true
 },
 {
 "id": "P-24296",
