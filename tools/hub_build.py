@@ -303,7 +303,17 @@ def search_add(c, M):
             D = json.load(open(extra, encoding='utf-8'))
             if isinstance(D, dict): D2 = {k: v for k, v in D.items() if k not in pulled}
             else: D2 = [d for d in D if not (isinstance(d, dict) and d.get('id') in pulled)]
-            if D2 != D: json.dump(D2, open(extra, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+            # Dec 26 (Maxine audit): contact entries follow the master's website/phone, and a bad link never shows in search
+            _ch = False
+            if isinstance(D2, dict):
+                _by = {r['id']: r for r in M if not r.get('pulled')}
+                for _k, _v in D2.items():
+                    _r = _by.get(_k)
+                    if not _r or not isinstance(_v, dict): continue
+                    if _r.get('website_status') and 'website' in _v: _v.pop('website'); _ch = True
+                    elif not _r.get('website_status') and _r.get('website') and _v.get('website') and _v['website'] != _r['website']: _v['website'] = _r['website']; _ch = True
+                    if _r.get('phone') and not _v.get('phone'): _v['phone'] = _r['phone']; _ch = True
+            if _ch or D2 != D: json.dump(D2, open(extra, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     def _shelf(r):
         # Dec 24 (audit desk): the shelf a card is on decides its search label, not an old lane/sub left from import
         s0 = (r.get('shelves') or [''])[0].split('--')
