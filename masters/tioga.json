@@ -21694,9 +21694,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"healthcare--primary-care"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -21716,7 +21716,10 @@
 },
 "search_refresh": true,
 "hours_source": "own source per T-1 (Dec 20)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/location-search/uhs-primary-care-candor"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/location-search/uhs-primary-care-candor",
+"shelves_was": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "TI-0563",
@@ -111939,7 +111942,7 @@
 "shelves": [
 "dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -111957,7 +111960,10 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: http://lalordental.com/"
+"website_check": "found Dec 2026 no-website pass, own source: http://lalordental.com/",
+"pulled": true,
+"pull_reason": "wrong county: Lalor dental at 2521 Vestal Pkwy W is in Vestal (Broome); already on Broome as P-16535 — staged by Sarge Dec 26",
+"search_refresh": true
 },
 {
 "id": "TI-2997",

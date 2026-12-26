@@ -137220,11 +137220,13 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--jewelry"
+"shopping-and-retail--jewelry",
+"personal-care--tattoo-and-piercing"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"search_refresh": true
 },
 {
 "id": "P-13075",
@@ -137306,7 +137308,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "https://stores.piercingpagoda.com/ny/johnson-city/601-635-harry-l--dr-.html",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "duplicate of P-13074: same phone and address (Runt 464 packet; masters compared Dec 26) — staged by Sarge"
 },
 {
 "id": "P-13077",
@@ -145101,7 +145105,8 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"search_refresh": true
 },
 {
 "id": "P-13263",
@@ -210043,7 +210048,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "duplicate of P-5740: same phone and address (Runt 464 packet; masters compared Dec 26) — staged by Sarge"
 },
 {
 "id": "P-14843",
@@ -213288,7 +213295,9 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "duplicate of P-5751: same phone and address (Runt 464 packet; masters compared Dec 26) — staged by Sarge"
 },
 {
 "id": "P-14928",
@@ -228349,9 +228358,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--hospitals"
+"rehabilitation-and-daily-care--medical-equipment"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -228368,7 +228377,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"healthcare--hospitals"
+],
+"search_refresh": true
 },
 {
 "id": "P-153",
@@ -235139,14 +235152,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"dental-vision-and-hearing--dentists"
+"dental-vision-and-hearing--dentists",
+"healthcare--primary-care"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "http://binghamtondentalanddenture.com/",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: http://binghamtondentalanddenture.com/"
+"website_check": "found Dec 2026 no-website pass, own source: http://binghamtondentalanddenture.com/",
+"search_refresh": true
 },
 {
 "id": "P-15460",
@@ -305794,7 +305809,7 @@
 "address": "110 Chenango Place, Binghamton, NY",
 "phone": "607-724-3774",
 "source": "",
-"description": "Community clinics & primary care in Binghamton.",
+"description": "",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
@@ -305813,9 +305828,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"seniors--assisted-living"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -305834,7 +305849,12 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://metrointerfaith.org/services/supportive-services/"
+"website_check": "found Dec 2026 no-website pass, own source: https://metrointerfaith.org/services/supportive-services/",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"description_was": "Community clinics & primary care in Binghamton.",
+"search_refresh": true
 },
 {
 "id": "P-17139",
@@ -306527,7 +306547,7 @@
 "address": "1715 Castle Gardens Road, Vestal, NY",
 "phone": "607-748-5700",
 "source": "",
-"description": "Community clinics & primary care in Vestal.",
+"description": "",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
@@ -306546,9 +306566,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"seniors--assisted-living"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -306566,7 +306586,12 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.brookdale.com/en/communities/brookdale-castle-gardens.html"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.brookdale.com/en/communities/brookdale-castle-gardens.html",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"description_was": "Community clinics & primary care in Vestal.",
+"search_refresh": true
 },
 {
 "id": "P-17153",
@@ -395155,8 +395180,11 @@
 "shelves": [
 "dental-vision-and-hearing--dentists"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-26",
+"placed_by": "",
+"pulled": true,
+"pull_reason": "wrong county: A Happy Smile Dental Office is in Carthage (Jefferson); Jefferson keeps JE-6629 — staged by Sarge Dec 26",
+"search_refresh": true
 },
 {
 "id": "P-19229",
@@ -493690,9 +493718,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"meetings-and-support-groups--meetings-and-support-groups"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "IRS Exempt Organizations Business Master File (New York)",
@@ -493711,7 +493739,12 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"healthcare--primary-care"
+],
+"description_was": "",
+"search_refresh": true
 },
 {
 "id": "P-21813",
@@ -565774,7 +565807,9 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://binghamtondentalanddenture.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://binghamtondentalanddenture.com",
+"pulled": true,
+"pull_reason": "duplicate of P-1546: same phone and address (Runt 464 packet; masters compared Dec 26) — staged by Sarge"
 },
 {
 "id": "P-23588",
@@ -602123,7 +602158,8 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "website_dead": "http://southerntierfootandankle.com/",
 "refresh_card": true,
-"town_was": "City Of Binghamton"
+"town_was": "City Of Binghamton",
+"search_refresh": true
 },
 {
 "id": "P-24469",
@@ -602171,7 +602207,9 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "website_dead": "http://southerntierfootandankle.com/",
 "refresh_card": true,
-"town_was": "City Of Binghamton"
+"town_was": "City Of Binghamton",
+"pulled": true,
+"pull_reason": "duplicate of P-24468: same phone and address (Runt 464 packet; masters compared Dec 26) — staged by Sarge"
 },
 {
 "id": "P-2447",
@@ -769924,7 +769962,7 @@
 "category": "Dialysis",
 "county": "Broome",
 "town": "Binghamton",
-"address": "27 Park Ave, Binghamton, NY 13903",
+"address": "65 Pennsylvania Ave, Binghamton, NY 13903",
 "phone": "(607) 762-2251",
 "source": "https://www.nyuhs.org/location-search/uhs-nephrology-binghamton",
 "description": "UHS home dialysis door — named on UHS's own nephrology pages: training and support for patients dialyzing at home. Untagged — rides the placement pass.",
@@ -769948,7 +769986,7 @@
 "shelves": [
 "healthcare--dialysis"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "UHS Nephrology Binghamton provides kidney (nephrology) services. Nutrition services are also listed at this location.",
@@ -769957,7 +769995,9 @@
 "Nutrition services"
 ],
 "checked_url": "https://www.nyuhs.org/location-search/uhs-nephrology-binghamton",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"address_was": "27 Park Ave, Binghamton, NY 13903",
+"search_refresh": true
 },
 {
 "id": "P-4746",
@@ -809138,7 +809178,8 @@
 "personal-care--hair-salons"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"search_refresh": true
 },
 {
 "id": "P-5741",
@@ -809470,7 +809511,8 @@
 "personal-care--hair-salons"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"search_refresh": true
 },
 {
 "id": "P-5752",
@@ -998619,7 +998661,9 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "website_dead": "https://www.lemontree.com/johnson-city",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://lemontree.com/johnson-city"
+"website_check": "found Dec 2026 no-website pass, own source: https://lemontree.com/johnson-city",
+"pulled": true,
+"pull_reason": "duplicate of P-13262: same phone and address (Runt 464 packet; masters compared Dec 26) — staged by Sarge"
 },
 {
 "id": "P-27657",

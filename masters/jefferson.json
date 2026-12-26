@@ -110867,7 +110867,8 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.treatingtheroot.com/?utm_source=bing-places&utm_medium=organic&utm_campaign=local&utm_content=website-button",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"search_refresh": true
 },
 {
 "id": "JE-2417",
@@ -114618,7 +114619,9 @@
 "healthcare--gastroenterology"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": true,
+"pull_reason": "duplicate of JE-2498: same phone and address (Runt 464 packet; masters compared Dec 26) — staged by Sarge"
 },
 {
 "id": "JE-2498",
@@ -114669,7 +114672,8 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"search_refresh": true
 },
 {
 "id": "JE-2499",
@@ -132465,7 +132469,7 @@
 "category": "Primary care",
 "county": "Jefferson",
 "town": "Watertown",
-"address": "320 W Lynde St, Watertown, NY 13601-1918",
+"address": "259 Thompson Blvd, Watertown, NY 13601",
 "phone": "315-782-5888",
 "source": "",
 "description": "Primary care practice in Watertown",
@@ -132487,9 +132491,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"peer-advocates-care-managers-and-navigators--care-managers"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -132511,7 +132515,12 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"shelves_was": [
+"healthcare--primary-care"
+],
+"address_was": "320 W Lynde St, Watertown, NY 13601-1918",
+"search_refresh": true
 },
 {
 "id": "JE-2923",
@@ -295204,7 +295213,7 @@
 "category": "Tattoo & piercing",
 "county": "Jefferson",
 "town": "Evans Mills",
-"address": "Evans Mills",
+"address": "8722 Noble St, Evans Mills, NY 13637",
 "phone": "(315) 629-7100",
 "source": "",
 "description": "Salon / barber / beauty",
@@ -295228,9 +295237,11 @@
 "shelves": [
 "personal-care--tattoo-and-piercing"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Evans Mills",
+"search_refresh": true
 },
 {
 "id": "JE-6965",
@@ -320302,7 +320313,9 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic professional service limited liability company since 2020-06-24 (DOS ID 5773806; listed as “TREATING THE ROOT ACUPUNCTURE AND MASSAGE THERAPY PLLC”)."
 ]
-}
+},
+"pulled": true,
+"pull_reason": "duplicate of JE-2416: same phone and address (Runt 464 packet; masters compared Dec 26) — staged by Sarge"
 },
 {
 "id": "JE-7600",
@@ -354648,7 +354661,7 @@
 "address": "500 Newell St, Watertown",
 "phone": "(520) 216-0378",
 "source": "",
-"description": "Meets the second Tuesday of the month at 1812 on the River, 500 Newell St.",
+"description": "",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
@@ -354667,10 +354680,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"clubs-and-shared-interests--fraternal-organizations"
+],
+"date_checked": "2026-12-26",
+"placed_by": "",
+"shelves_was": [
 "healthcare--primary-care"
 ],
-"date_checked": "",
-"placed_by": ""
+"description_was": "Meets the second Tuesday of the month at 1812 on the River, 500 Newell St.",
+"search_refresh": true
 },
 {
 "id": "JE-8609",
