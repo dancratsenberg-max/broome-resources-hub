@@ -4719,7 +4719,9 @@
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.carthagehospital.org"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.carthagehospital.org",
+"pulled": true,
+"pull_reason": "Duplicate of JE-0176 (same name and address; Runt 464 packet names JE-0176); merged by Sarge Dec 26"
 },
 {
 "id": "JE-0176",
@@ -4751,7 +4753,7 @@
 "shelves": [
 "healthcare--primary-care"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "website_parent": "https://www.samaritanhealth.com/",
 "overview": "Cape Vincent Family Health Center offers primary care and related services. Laboratory services are available by appointment.",
@@ -4780,7 +4782,8 @@
 }
 ]
 },
-"refresh_card": true
+"refresh_card": true,
+"search_refresh": true
 },
 {
 "id": "JE-0177",
@@ -32153,7 +32156,7 @@
 "shelves": [
 "rehabilitation-and-daily-care--physical-therapy"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "overview": "The site identifies itself as South Jefferson Physical Therapy.",
 "checked_url": "http://southjeff.com/",
@@ -32179,7 +32182,8 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"search_refresh": true
 },
 {
 "id": "JE-0869",
@@ -32213,7 +32217,9 @@
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.fyzical.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.fyzical.com",
+"pulled": true,
+"pull_reason": "Duplicate of JE-0868 (same name and address; Runt 464 packet names JE-0868); merged by Sarge Dec 26"
 },
 {
 "id": "JE-0870",
@@ -53357,7 +53363,9 @@
 ],
 "date_checked": "2026-12-23",
 "placed_by": "filing pass Dec 14 (unverified)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.bancroft.org/childrens-services/special-education/the-bancroft-school-at-voorhees-pediatric-facility/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.bancroft.org/childrens-services/special-education/the-bancroft-school-at-voorhees-pediatric-facility/",
+"pulled": true,
+"pull_reason": "Out of coverage: NJ Department of Education-approved school at 1304 Laurel Oak Rd, Voorhees NJ; service area NJ (bancroft.org, NJ 211). Sarge Dec 26"
 },
 {
 "id": "JE-10395",
@@ -458782,11 +458790,13 @@
 "website": "http://www.fna.usda.gov/csfp/commodity-supplemental-food-program-csfp",
 "what": "This program provides nutritious USDA Foods to help improve the health of people with low incomes who are at least 60 years old. Local agencies, such as food banks and community action organizations, distribute the food. States set income rules, and may have other eligibility rules.",
 "description": "This program provides nutritious USDA Foods to help improve the health of people with low incomes who are at least 60 years old. Local agencies, such as food banks and community action organizations, distribute the food. States set income rules, and may have other eligibility rules. Contact a local agency, such as a food bank or community action organization, to ask about applying.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/a03d2b6264664e97b0a28e10383eb964/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 10.565 (FOOD AND NUTRITION SERVICE, AGRICULTURE, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: NYSDOH: CSFP available in NYC and Long Island only (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0022",
@@ -459006,11 +459016,13 @@
 "website": "https://www.nrcs.usda.gov/programs-initiatives/glci-grazing-lands-conservation-initiative",
 "what": "GLCI is a competitive grant program that supports grazing plans, conservation work, farm demonstrations, education, and training. Private grazing land producers are its primary beneficiaries, and eligible applicants include farmer and rancher organizations and certain other groups and institutions.",
 "description": "GLCI is a competitive grant program that supports grazing plans, conservation work, farm demonstrations, education, and training. Private grazing land producers are its primary beneficiaries, and eligible applicants include farmer and rancher organizations and certain other groups and institutions. Start by visiting the program website to review the annual funding opportunity; the listing gives no local office.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/e7851b2bdd4c40778d053cf9805d9e4a/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 10.943 (NATURAL RESOURCES CONSERVATION SERVICE, AGRICULTURE, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: NRCS GLCI: cooperative agreements with organizations only (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0033",
@@ -459146,11 +459158,13 @@
 "website": "https://ngchallenge.org/",
 "what": "This program offers military-based training, supervised community service, and conservation work. It is for civilian youth ages 16–20 who are short on school credits or left secondary school before graduating, to help build life skills and job potential.",
 "description": "This program offers military-based training, supervised community service, and conservation work. It is for civilian youth ages 16–20 who are short on school credits or left secondary school before graduating, to help build life skills and job potential. Start at the program website to learn about the program; the listing does not name a local office.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/28dccbb8d5d949d4b43dfa15e3a948ea/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 12.404 (DEPT OF THE ARMY, DEPT OF DEFENSE); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: NGYCP academy list: no New York academy (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0040",
@@ -459373,11 +459387,13 @@
 "website": "http://portal.hud.gov/hudportal/HUD?src=/program_offices/housing/mfh/progdesc/eld202",
 "what": "This federal program helps expand housing with supportive services for people age 62 or older with very low incomes. Nonprofit groups and certain nonprofit partnerships can apply to develop the housing.",
 "description": "This federal program helps expand housing with supportive services for people age 62 or older with very low incomes. Nonprofit groups and certain nonprofit partnerships can apply to develop the housing. To find the HUD office for your area, use the listing’s Regional Assistance Locations information and look up the Multifamily Hub or local Multifamily Program Center.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/aa107e748a1944509b394492cb70136b/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 14.157 (ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER, HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: HUD Section 202: private nonprofits only (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0051",
@@ -459436,11 +459452,13 @@
 "website": "https://www.hud.gov/program_offices/housing/mfh/scp/scphome",
 "what": "This program helps eligible older adults and people with disabilities in certain assisted housing connect with support services in their community. It aims to help residents stay in the community longer and avoid unnecessary stays in institutions. Nearby community residents may also qualify.",
 "description": "This program helps eligible older adults and people with disabilities in certain assisted housing connect with support services in their community. It aims to help residents stay in the community longer and avoid unnecessary stays in institutions. Nearby community residents may also qualify. Contact the Multifamily Director at the nearest HUD Field Office to ask about the program.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/f820a1636c7a4a70b3454edf9dcc8883/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 14.191 (ASST SECRETARY FOR HOUSING--FEDERAL HOUSING COMMISSIONER, HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: HUD SCMF: only owners of eligible assisted housing may apply (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0054",
@@ -459603,11 +459621,13 @@
 "website": "https://www.hud.gov/program_offices/public_indian_housing/jpi",
 "what": "Jobs-Plus helps people and families who live in public housing build job skills, find work, and increase their earnings. It offers work-related services and community support, and may reduce rent for working residents through earned-income deductions.",
 "description": "Jobs-Plus helps people and families who live in public housing build job skills, find work, and increase their earnings. It offers work-related services and community support, and may reduce rent for working residents through earned-income deductions. Ask your Public Housing Authority whether it offers Jobs-Plus; public housing authorities are the only eligible applicants, and HUD posts grant notices on Grants.gov.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/6c48870dfa774de7bbc207056261ead2/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 14.895 (ASSISTANT SECRETARY FOR PUBLIC AND INDIAN HOUSING, HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: HUD Jobs Plus FY25 NOFO: PHAs only; individuals not eligible (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0062",
@@ -459709,11 +459729,13 @@
 "website": "http://www.usbr.gov/youth",
 "what": "This program supports youth conservation work and internships that help care for public resources and build job skills and citizenship. Conservation activities are limited to youth or conservation corps in 17 states west of the Mississippi River, so upstate New York is not listed as an eligible area.",
 "description": "This program supports youth conservation work and internships that help care for public resources and build job skills and citizenship. Conservation activities are limited to youth or conservation corps in 17 states west of the Mississippi River, so upstate New York is not listed as an eligible area. Visit the program website or see the listing’s Regional Assistance Locations for a local office.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/ce587b03b71c488dbc0609a8013d2df2/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 15.546 (BUREAU OF RECLAMATION, INTERIOR, DEPARTMENT OF THE); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: Reclamation: crews on Reclamation lands; partners are organizations (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0067",
@@ -459891,17 +459913,20 @@
 "federal-programs--jobs-school-and-training",
 "employment-and-careers--vocational-training"
 ],
-"phone": "",
+"phone": "585-340-3369",
 "address": "",
 "hours": "",
-"website": "https://www.dol.gov/agencies/eta/agriculture/",
+"website": "https://pathstone.org/?p=3431",
 "what": "NFJP helps low-income people who work mainly in farm or fish-farming jobs find and keep work or steady their work in agriculture. Services may include career help, training, housing services, and youth services for eligible workers and some of their dependents.",
-"description": "NFJP helps low-income people who work mainly in farm or fish-farming jobs find and keep work or steady their work in agriculture. Services may include career help, training, housing services, and youth services for eligible workers and some of their dependents. To find a local contact, see the regional assistance locations or agency offices; regional contact information is listed at https://www.dol.gov/sites/dolgov/files/ETA/Farmworker/pdfs/NFJP_directory.pdf.",
-"date_checked": "2026-12-24",
+"description": "Low income people who do most of their work on farms or fish farms. How to start: Call PathStone's farmworker job program line and ask which worker covers your county. Where to go: PathStone by phone, 585-340-3369. Call to confirm who covers Jefferson.",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/33947facfbbb494ca0db4ee96d475c83/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 17.264 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: dol.gov NFJP state contacts (PathStone NY) (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "NFJP helps low-income people who work mainly in farm or fish-farming jobs find and keep work or steady their work in agriculture. Services may include career help, training, housing services, and youth services for eligible workers and some of their dependents. To find a local contact, see the regional assistance locations or agency offices; regional contact information is listed at https://www.dol.gov/sites/dolgov/files/ETA/Farmworker/pdfs/NFJP_directory.pdf.",
+"website_was": "https://www.dol.gov/agencies/eta/agriculture/"
 },
 {
 "id": "JE-F0076",
@@ -459956,11 +459981,13 @@
 "website": "https://www.dol.gov/agencies/eta/youth/youthbuild",
 "what": "YouthBuild offers education, job training, and leadership opportunities for eligible young people ages 16 to 24. It serves youth who meet certain school and income or other eligibility rules, including some youth in foster care, youth offenders, and youth with disabilities.",
 "description": "YouthBuild offers education, job training, and leadership opportunities for eligible young people ages 16 to 24. It serves youth who meet certain school and income or other eligibility rules, including some youth in foster care, youth offenders, and youth with disabilities. To find a program, contact the nearest Employment and Training Administration regional office listed in Appendix IV of the Catalog.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/b8a71ff23e824e9fa0b131eab0a00b59/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 17.274 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: DOL YouthBuild 2024-2026 NY awards: none serving our counties (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0079",
@@ -460351,17 +460378,20 @@
 "federal-programs--farms-and-small-business",
 "banking-and-personal-finance--lending-institutions"
 ],
-"phone": "",
+"phone": "315-782-9262",
 "address": "",
 "hours": "",
-"website": "http://www.sba.gov/funding-programs/loans",
+"website": "https://www.sba.gov/loans/7a-loans/",
 "what": "The Small Business Administration backs loans from lenders for eligible small businesses. A business must be unable to get financing through regular private lenders and show it can repay the loan on time.",
-"description": "The Small Business Administration backs loans from lenders for eligible small businesses. A business must be unable to get financing through regular private lenders and show it can repay the loan on time. Start by contacting one of the SBA’s District Offices listed at https://www.sba.gov/tools/local-assistance/districtoffices.",
-"date_checked": "2026-12-24",
+"description": "For-profit small businesses that cannot get a fair loan elsewhere and can show they can repay. Up to $5 million. How to start: See your Small Business Development Center for free help with the plan and numbers. Then ask your bank if it does SBA 7(a) loans, or use Lender Match on the SBA site. Where to go: North Central Small Business Development Center (took over the old Watertown center). Main office 315-782-9262 (Watertown SBDC) or 315-755-0383 (SBDC advisor at Jefferson Community College). It keeps Jefferson County outreach at Jefferson Community College and a Watertown Outreach Center; call to set the meeting place.",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/cce48ca5052a4458a3a6d99a7fac2a5d/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 59.012 (SMALL BUSINESS ADMINISTRATION, SMALL BUSINESS ADMINISTRATION); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: nysbdc.org Watertown SBDC; onondagasbdc.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "The Small Business Administration backs loans from lenders for eligible small businesses. A business must be unable to get financing through regular private lenders and show it can repay the loan on time. Start by contacting one of the SBA’s District Offices listed at https://www.sba.gov/tools/local-assistance/districtoffices.",
+"website_was": "http://www.sba.gov/funding-programs/loans"
 },
 {
 "id": "JE-F0098",
@@ -460392,17 +460422,20 @@
 "federal-programs--farms-and-small-business",
 "federal-programs--farms-and-small-business"
 ],
-"phone": "",
+"phone": "315-782-9262",
 "address": "",
 "hours": "",
-"website": "http://www.sba.gov/sbdc",
+"website": "https://nysbdc.org",
 "what": "SBDCs provide management counseling, training, and technical help. They serve people who own or may start a small business.",
-"description": "SBDCs provide management counseling, training, and technical help. They serve people who own or may start a small business. Visit the SBA SBDC website or see the listing’s Regional Assistance Locations to find a local office.",
-"date_checked": "2026-12-24",
+"description": "Anyone who owns or wants to start a small business. How to start: Call or book online for a free meeting. Bring your idea, any plan you have and basic numbers. Where to go: North Central Small Business Development Center (took over the old Watertown center). Main office 315-782-9262 (Watertown SBDC) or 315-755-0383 (SBDC advisor at Jefferson Community College). It keeps Jefferson County outreach at Jefferson Community College and a Watertown Outreach Center; call to set the meeting place.",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/e736230c233046fe940d45a0a9d1a23c/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 59.037 (SMALL BUSINESS ADMINISTRATION, SMALL BUSINESS ADMINISTRATION); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: nysbdc.org; onondagasbdc.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "SBDCs provide management counseling, training, and technical help. They serve people who own or may start a small business. Visit the SBA SBDC website or see the listing’s Regional Assistance Locations to find a local office.",
+"website_was": "http://www.sba.gov/sbdc"
 },
 {
 "id": "JE-F0100",
@@ -460411,17 +460444,20 @@
 "federal-programs--farms-and-small-business",
 "banking-and-personal-finance--lending-institutions"
 ],
-"phone": "",
+"phone": "866-466-9232",
 "address": "",
 "hours": "",
-"website": "http://www.sba.gov/",
+"website": "https://www.sba.gov/loans/504-loans/",
 "what": "This Small Business Administration program offers long-term, fixed-rate financing for fixed assets. It helps small businesses that meet size standards based on employee count or annual receipts.",
-"description": "This Small Business Administration program offers long-term, fixed-rate financing for fixed assets. It helps small businesses that meet size standards based on employee count or annual receipts. To start, contact a local SBA District Office using the District Offices link in the listing.",
-"date_checked": "2026-12-24",
+"description": "For-profit small businesses buying a building, land or major equipment. Around $5 million top limit; ask for the current figure. How to start: Call Pursuit or your Small Business Development Center. Where to go: Pursuit, by phone, 866-466-9232. Or North Central Small Business Development Center (took over the old Watertown center). Main office 315-782-9262 (Watertown SBDC) or 315-755-0383 (SBDC advisor at Jefferson Community College). It keeps Jefferson County outreach at Jefferson Community College and a Watertown Outreach Center; call to set the meeting place.",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/61228f6e4c6446c389dd3ca1278155f3/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 59.041 (SMALL BUSINESS ADMINISTRATION, SMALL BUSINESS ADMINISTRATION); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: nysbdc.org; onondagasbdc.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "This Small Business Administration program offers long-term, fixed-rate financing for fixed assets. It helps small businesses that meet size standards based on employee count or annual receipts. To start, contact a local SBA District Office using the District Offices link in the listing.",
+"website_was": "http://www.sba.gov/"
 },
 {
 "id": "JE-F0101",
@@ -460449,17 +460485,20 @@
 "federal-programs--farms-and-small-business",
 "federal-programs--farms-and-small-business"
 ],
-"phone": "",
+"phone": "315-782-9262",
 "address": "",
 "hours": "",
-"website": "https://www.sba.gov/naa",
+"website": "https://www.sba.gov/about-sba/sba-locations/headquarters/office-of-native-american-affairs/",
 "what": "This Small Business Administration program funds economic development projects that create small business opportunities in Native American communities. It is meant to support Native American entrepreneurs who are starting or expanding a business.",
-"description": "This Small Business Administration program funds economic development projects that create small business opportunities in Native American communities. It is meant to support Native American entrepreneurs who are starting or expanding a business. To learn how to apply, see the SBA Regional Assistance Locations or Appendix IV of the Catalog of Federal Domestic Assistance, as the listing directs.",
-"date_checked": "2026-12-24",
+"description": "Native American, Alaska Native and Native Hawaiian business owners. How to start: Call the office, or start with your local Small Business Development Center. Where to go: same national door. Local help: North Central Small Business Development Center (took over the old Watertown center). Main office 315-782-9262 (Watertown SBDC) or 315-755-0383 (SBDC advisor at Jefferson Community College). It keeps Jefferson County outreach at Jefferson Community College and a Watertown Outreach Center; call to set the meeting place. 202-205-6411",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/12a039ae97594c3484e19ef85fd83517/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 59.052 (SMALL BUSINESS ADMINISTRATION, SMALL BUSINESS ADMINISTRATION); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: nysbdc.org; onondagasbdc.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "This Small Business Administration program funds economic development projects that create small business opportunities in Native American communities. It is meant to support Native American entrepreneurs who are starting or expanding a business. To learn how to apply, see the SBA Regional Assistance Locations or Appendix IV of the Catalog of Federal Domestic Assistance, as the listing directs.",
+"website_was": "https://www.sba.gov/naa"
 },
 {
 "id": "JE-F0103",
@@ -460536,11 +460575,13 @@
 "website": "https://www.va.gov/HEALTHBENEFITS/vtp/highly_rural_transportation_grants.asp",
 "what": "This VA program gives grants to eligible Veterans Service Organizations and State Veterans Service Agencies. The grants support transportation to VA medical centers and other transportation related to VA medical care for veterans who get VA health care and live in highly rural areas.",
 "description": "This VA program gives grants to eligible Veterans Service Organizations and State Veterans Service Agencies. The grants support transportation to VA medical centers and other transportation related to VA medical care for veterans who get VA health care and live in highly rural areas. Visit the VA program website to learn more; grants are for eligible Veterans Service Organizations and State Veterans Service Agencies.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/51794d27dd0a44a998220d9186946708/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 64.035 (VA HEALTH ADMINISTRATION CENTER, VETERANS AFFAIRS, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: VA HRTG: only counties under 7 people per sq mi (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0107",
@@ -460741,17 +460782,20 @@
 "federal-programs--jobs-school-and-training",
 "education-and-learning--colleges-and-universities"
 ],
-"phone": "",
+"phone": "607-777-5430",
 "address": "",
 "hours": "",
-"website": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/talent-search-program",
+"website": "https://www.binghamton.edu/trio/ets",
 "what": "This program helps young people prepare for education after high school. It serves people ages 11 to 27 who live in a project area or attend a target school and may benefit from its services. It encourages students to finish high school, apply for financial aid, and enroll in college or other postsecondary education.",
-"description": "This program helps young people prepare for education after high school. It serves people ages 11 to 27 who live in a project area or attend a target school and may benefit from its services. It encourages students to finish high school, apply for financial aid, and enroll in college or other postsecondary education. Visit the program website to learn more; the listing says to see Regional Assistance Locations for local office information.",
-"date_checked": "2026-12-24",
+"description": "Students at: Binghamton, Chenango Forks, Deposit, Harpursville, Johnson City, Newark Valley, Owego, Susquehanna Valley, Tioga, Union-Endicott, Vestal, Whitney Point, and Windsor. Also people who left school and want to go back. How to start: Ask your school guidance office for a referral, or call. Where to go: Not offered. We found no Talent Search for Jefferson County.",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/c585a069d0f440419b2beac7886ab301/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 84.044 (OFFICE OF POSTSECONDARY EDUCATION, EDUCATION, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: binghamton.edu/trio/ets (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "This program helps young people prepare for education after high school. It serves people ages 11 to 27 who live in a project area or attend a target school and may benefit from its services. It encourages students to finish high school, apply for financial aid, and enroll in college or other postsecondary education. Visit the program website to learn more; the listing says to see Regional Assistance Locations for local office information.",
+"website_was": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/talent-search-program"
 },
 {
 "id": "JE-F0117",
@@ -460760,17 +460804,20 @@
 "federal-programs--jobs-school-and-training",
 "education-and-learning--tutoring"
 ],
-"phone": "",
+"phone": "607-777-2021",
 "address": "",
 "hours": "",
-"website": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/upward-bound-program",
+"website": "https://www.binghamton.edu/trio/upward-bound/eligibility/apply.html",
 "what": "Upward Bound programs help eligible students get academic support to prepare for college. Most participants must be ages 13 to 19, have finished eighth grade, and not yet entered twelfth grade; veterans may be served at any age. Students must meet income, first-generation college, or academic-risk rules.",
-"description": "Upward Bound programs help eligible students get academic support to prepare for college. Most participants must be ages 13 to 19, have finished eighth grade, and not yet entered twelfth grade; veterans may be served at any age. Students must meet income, first-generation college, or academic-risk rules. To find a program, contact a Department of Education regional office through its Regional Assistance Locations.",
-"date_checked": "2026-12-24",
+"description": "High school students from income-eligible families, or whose parents do not have a bachelor's degree. Its page does not say which high schools it serves. How to start: Call and ask if your high school is covered, then send the online application with a report card and proof of family income and citizenship or residency. There is an interview with a parent. Where to go: None found in two searches",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/f99fc02fbc0b427980f0256cb79f8186/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 84.047 (OFFICE OF POSTSECONDARY EDUCATION, EDUCATION, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: binghamton.edu/trio/upward-bound (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "Upward Bound programs help eligible students get academic support to prepare for college. Most participants must be ages 13 to 19, have finished eighth grade, and not yet entered twelfth grade; veterans may be served at any age. Students must meet income, first-generation college, or academic-risk rules. To find a program, contact a Department of Education regional office through its Regional Assistance Locations.",
+"website_was": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/upward-bound-program"
 },
 {
 "id": "JE-F0118",
@@ -460785,11 +460832,13 @@
 "website": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/educational-opportunity-centers",
 "what": "This program helps adults in its target area learn about financial and academic help for college and apply for admission. Participants are generally at least 19; two-thirds must be low-income and potential first-generation college students.",
 "description": "This program helps adults in its target area learn about financial and academic help for college and apply for admission. Participants are generally at least 19; two-thirds must be low-income and potential first-generation college students. Visit the program website to learn more and find information about help in your area.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/1ca67a34c15c44a7a113bbc287d7a7ef/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 84.066 (OFFICE OF POSTSECONDARY EDUCATION, EDUCATION, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: SUNY UCAWD: 10 EOCs, none in Broome/Tioga/Jefferson (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0119",
@@ -460858,17 +460907,20 @@
 "federal-programs--disability",
 "disability-and-accessibility--advocacy"
 ],
-"phone": "",
+"phone": "800-993-8982",
 "address": "",
 "hours": "",
-"website": "https://rsa.ed.gov/about/programs/protection-and-advocacy-of-individual-rights",
+"website": "https://www.drny.org/page/pa-for-individual-rights-pair-22.html",
 "what": "This program gives grants to protection and advocacy systems. These systems help protect the legal and human rights of people with disabilities who cannot get help from other protection and advocacy programs or whose problems are outside the Client Assistance Program’s services.",
-"description": "This program gives grants to protection and advocacy systems. These systems help protect the legal and human rights of people with disabilities who cannot get help from other protection and advocacy programs or whose problems are outside the Client Assistance Program’s services. Visit the program website to learn about the protection and advocacy system for your state.",
-"date_checked": "2026-12-24",
+"description": "People with disabilities who do not fit Disability Rights New York's other programs, for problems with housing, jobs, school or access to public places. How to start: Call and ask for intake, or use the intake page on its website. Where to go: Disability Rights New York, 800-993-8982 or 518-432-7861 (statewide, by phone)",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/fc1a3b6f813548b78239a1655b893d2a/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 84.240 (OFFICE OF SPECIAL EDUCATION AND REHABILITATIVE SERVICES, EDUCATION, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: drny.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "This program gives grants to protection and advocacy systems. These systems help protect the legal and human rights of people with disabilities who cannot get help from other protection and advocacy programs or whose problems are outside the Client Assistance Program’s services. Visit the program website to learn about the protection and advocacy system for your state.",
+"website_was": "https://rsa.ed.gov/about/programs/protection-and-advocacy-of-individual-rights"
 },
 {
 "id": "JE-F0123",
@@ -460877,17 +460929,20 @@
 "federal-programs--disability",
 "disability-and-accessibility--special-education-support"
 ],
-"phone": "",
+"phone": "585-224-7359",
 "address": "",
 "hours": "",
-"website": "https://www.ed.gov/grants-and-programs/grants-special-populations/grants-individuals-disabilities/parent-training-and",
+"website": "https://starbridgeinc.org/services/education/",
 "what": "This program supports parent centers that provide training and information to families of children with disabilities. The goal is to help improve results for these children.",
-"description": "This program supports parent centers that provide training and information to families of children with disabilities. The goal is to help improve results for these children. Visit the program website to learn more; the listing does not name a local office or contact person.",
-"date_checked": "2026-12-24",
+"description": "Families of children with disabilities. How to start: Call and leave a message. An intake worker calls back and connects you with an education specialist. Where to go: Starbridge, 585-224-7359 (covers Jefferson through a North Country partner, partner's name not listed)",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/6902102fd3974d21974f81e129a69413/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 84.328 (OFFICE OF SPECIAL EDUCATION AND REHABILITATIVE SERVICES, EDUCATION, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: starbridgeinc.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "This program supports parent centers that provide training and information to families of children with disabilities. The goal is to help improve results for these children. Visit the program website to learn more; the listing does not name a local office or contact person.",
+"website_was": "https://www.ed.gov/grants-and-programs/grants-special-populations/grants-individuals-disabilities/parent-training-and"
 },
 {
 "id": "JE-F0124",
@@ -461167,11 +461222,13 @@
 "website": "http://www.hrsa.gov/ruralhealth/about/community/resepgrant.html",
 "what": "This program supports cancer screening and education about cancers and diseases linked to radiation. It helps people who meet the program’s eligibility rules get screening, referrals for medical care, and follow-up services.",
 "description": "This program supports cancer screening and education about cancers and diseases linked to radiation. It helps people who meet the program’s eligibility rules get screening, referrals for medical care, and follow-up services. Check the Department of Justice RECA website for eligible claimant categories, then email Program Coordinator Sachi Khushu at skhushu@hrsa.gov.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/6b4449f88d7341a6bcd671291328823a/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 93.257 (HEALTH RESOURCES AND SERVICES ADMINISTRATION, HEALTH AND HUMAN SERVICES, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: HRSA RESEP: clinics only in RECA states (AZ, CO, NM, NV, UT) (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0138",
@@ -461683,17 +461740,20 @@
 "federal-programs--disability",
 "disability-and-accessibility--assistive-technology"
 ],
-"phone": "",
+"phone": "800-993-8982",
 "address": "",
 "hours": "",
-"website": "http://www.acl.gov",
+"website": "https://www.drny.org/page/pa-for-assistive-technology-paat-23.html",
 "what": "This federal program supports state protection and advocacy agencies. These agencies help people with disabilities get, use, or maintain assistive technology and related services.",
-"description": "This federal program supports state protection and advocacy agencies. These agencies help people with disabilities get, use, or maintain assistive technology and related services. Contact your state’s designated protection and advocacy agency to ask about help with assistive technology.",
-"date_checked": "2026-12-24",
+"description": "New Yorkers with a disability who need help getting, using or keeping assistive technology. How to start: Call toll free 800-993-8982, email intake@drny.org, or fill out the intake form online. It is free. Say the problem and any deadline you face. Where to go: Disability Rights New York, statewide. Toll free 800-993-8982 or 518-432-7861. Intake Mon to Fri 9:00 to 5:00. Offices by appointment only",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/9a2257c054da48a9b90ecb5f70c5ea7c/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 93.843 (ADMINISTRATION FOR COMMUNITY LIVING (ACL), HEALTH AND HUMAN SERVICES, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: drny.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "This federal program supports state protection and advocacy agencies. These agencies help people with disabilities get, use, or maintain assistive technology and related services. Contact your state’s designated protection and advocacy agency to ask about help with assistive technology.",
+"website_was": "http://www.acl.gov"
 },
 {
 "id": "JE-F0163",
@@ -461724,17 +461784,20 @@
 "federal-programs--disability",
 "disability-and-accessibility--advocacy"
 ],
-"phone": "",
+"phone": "800-993-8982",
 "address": "",
 "hours": "",
-"website": "https://sam.gov/fal/06b5dab98ee54a19904d68ee099c0b76/view",
+"website": "https://www.drny.org/",
 "what": "This federal grant supports state Protection and Advocacy systems that help people with traumatic brain injuries. Help may include information and referrals, advocacy for individuals and families, legal representation, and support with self-advocacy.",
-"description": "This federal grant supports state Protection and Advocacy systems that help people with traumatic brain injuries. Help may include information and referrals, advocacy for individuals and families, legal representation, and support with self-advocacy. The listing says State Grant Agencies apply, but it does not name a public contact for residents; it says these services are provided through each state's Protection and Advocacy system.",
-"date_checked": "2026-12-24",
+"description": "New Yorkers with a traumatic brain injury. How to start: Call toll free 800-993-8982, email intake@drny.org, or fill out the intake form online. It is free. Say the problem and any deadline you face. Where to go: Disability Rights New York, statewide. Toll free 800-993-8982 or 518-432-7861. Intake Mon to Fri 9:00 to 5:00. Offices by appointment only",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/06b5dab98ee54a19904d68ee099c0b76/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 93.873 (ADMINISTRATION FOR COMMUNITY LIVING (ACL), HEALTH AND HUMAN SERVICES, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: drny.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "This federal grant supports state Protection and Advocacy systems that help people with traumatic brain injuries. Help may include information and referrals, advocacy for individuals and families, legal representation, and support with self-advocacy. The listing says State Grant Agencies apply, but it does not name a public contact for residents; it says these services are provided through each state's Protection and Advocacy system.",
+"website_was": "https://sam.gov/fal/06b5dab98ee54a19904d68ee099c0b76/view"
 },
 {
 "id": "JE-F0165",
@@ -461831,11 +461894,13 @@
 "website": "http://www.hrsa.gov",
 "what": "Healthy Start funds work in communities with high rates of infant death and other pregnancy and birth-related health problems. It aims to improve health before, during, and after pregnancy, especially for women and infants up to 18 months old in areas with health disparities.",
 "description": "Healthy Start funds work in communities with high rates of infant death and other pregnancy and birth-related health problems. It aims to improve health before, during, and after pregnancy, especially for women and infants up to 18 months old in areas with health disparities. The listing names no local office or resident application contact; visit the HRSA website to learn more.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/d76c9c901c7c4dd29725b6c4ca705c41/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 93.926 (HEALTH RESOURCES AND SERVICES ADMINISTRATION, HEALTH AND HUMAN SERVICES, DEPARTMENT OF); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: HRSA Healthy Start NY awards: NYC and Onondaga only (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0170",
@@ -461941,17 +462006,20 @@
 "federal-programs--disability",
 "disability-and-accessibility--advocacy"
 ],
-"phone": "",
+"phone": "800-993-8982",
 "address": "",
 "hours": "",
-"website": "https://www.ssa.gov/oag/grants/ssagrant_current.htm",
+"website": "https://www.drny.org/page/pa-for-beneficiaries-of-ss-pabss-24.html",
 "what": "This program supports state protection and advocacy systems. It offers legal support, advocacy, and information to help people with disabilities who get Social Security benefits address barriers to work.",
-"description": "This program supports state protection and advocacy systems. It offers legal support, advocacy, and information to help people with disabilities who get Social Security benefits address barriers to work. Visit the program website to learn more about the program and its state protection and advocacy systems.",
-"date_checked": "2026-12-24",
+"description": "People under 65 who get SSI or Social Security disability and are working or want to work. How to start: Call toll free 800-993-8982, email intake@drny.org, or fill out the intake form online. It is free. Say the problem and any deadline you face. Where to go: Disability Rights New York, statewide. Toll free 800-993-8982 or 518-432-7861. Intake Mon to Fri 9:00 to 5:00. Offices by appointment only",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/e7af3521be964a83bd2d8c125366a769/view",
 "county": "Jefferson",
-"fix_note": "Federal Assistance Listing 96.009 (SOCIAL SECURITY ADMINISTRATION, SOCIAL SECURITY ADMINISTRATION); statewide door, call ahead or start online",
-"search_refresh": true
+"fix_note": "Door phone checked on provider page: drny.org (Sarge Dec 26)",
+"search_refresh": true,
+"phone_was": "",
+"description_was": "This program supports state protection and advocacy systems. It offers legal support, advocacy, and information to help people with disabilities who get Social Security benefits address barriers to work. Visit the program website to learn more about the program and its state protection and advocacy systems.",
+"website_was": "https://www.ssa.gov/oag/grants/ssagrant_current.htm"
 },
 {
 "id": "JE-F0176",
@@ -461966,11 +462034,13 @@
 "website": "http://www.socialsecurity.gov",
 "what": "This Social Security program pays a special benefit to certain World War II veterans for months they live outside the United States. To qualify, a veteran must have been 65 or older on December 14, 1999, qualify for SSI for December 1999 and the month they apply, and meet income rules.",
 "description": "This Social Security program pays a special benefit to certain World War II veterans for months they live outside the United States. To qualify, a veteran must have been 65 or older on December 14, 1999, qualify for SSI for December 1999 and the month they apply, and meet income rules. Contact a Social Security regional assistance location; the listing says to see Regional Assistance Locations in Appendix IV of the Catalog.",
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "checked_url": "https://sam.gov/fal/5e2b8f7a1de742fd8fe683809e51e767/view",
 "county": "Jefferson",
 "fix_note": "Federal Assistance Listing 96.020 (SOCIAL SECURITY ADMINISTRATION, SOCIAL SECURITY ADMINISTRATION); statewide door, call ahead or start online",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "Federal program with no door for people in this county: SSA: paid only for months the veteran lives outside the U.S. (verified on current official source Dec 26, Sarge; pull approved by Dan)"
 },
 {
 "id": "JE-F0177",
