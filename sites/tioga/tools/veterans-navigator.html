@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Veterans help navigator · Tioga County Resources Hub</title><link rel="stylesheet" href="/assets/guide-hub.css?v=20261217af"><style>
+main{max-width:900px;margin:0 auto;padding:18px}.fbar{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.fbar select,.fbar input{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--rule)}
+#finder-list{list-style:none;padding:0}.fcard{border:1px solid var(--rule);border-radius:12px;padding:10px 14px;margin:10px 0;background:rgba(255,255,255,.06)}.fcard h3{margin:0 0 4px}.ft{color:var(--soft);margin:0}.fa a{margin-right:14px}.ck{list-style:none;padding:0}.ck li{margin:8px 0}.ck input{transform:scale(1.3);margin-right:8px}@media print{.hubbar,#brh-quick-exit,[data-county-line],.noprint{display:none}}</style><script async src="https://www.googletagmanager.com/gtag/js?id=G-52WVE4LZ5S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
+  gtag('js', new Date());
+  gtag('config', 'G-52WVE4LZ5S', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
+</script>
+</head>
+<body><div data-county-line role="note" style="background:#071a5c;color:#fff;font:600 13px/1.4 system-ui,sans-serif;padding:4px 12px;text-align:center">Showing resources in <b>Tioga County, NY</b> · Other counties: <a href="https://broome.resourcehubs.org/" style="color:#f2c96b">Broome</a> · <a href="https://jefferson.resourcehubs.org/" style="color:#f2c96b">Jefferson</a></div><script defer src="/assets/plain-words.js?v=20261226a"></script><nav class="hubbar" aria-label="Site"><a class="home" href="/index.html">Tioga Resources Hub</a><a href="/situations/index.html">Find My Situation</a><a href="/search.html">Search</a></nav>
+<main><h1>Veterans help navigator</h1><p class="lead">For veterans, service members and their families in Tioga County. Pick what you need and we'll point you to the right shelf. Nothing you pick is saved.</p>
+<form id="vn" onsubmit="return false"><fieldset><legend>What do you need help with?</legend><label><input type="radio" name="vn" value="claims"> File a VA claim or disability compensation</label><br><label><input type="radio" name="vn" value="health"> Get VA health care</label><br><label><input type="radio" name="vn" value="ride"> A ride to a VA appointment</label><br><label><input type="radio" name="vn" value="home"> Housing help for a veteran</label><br><label><input type="radio" name="vn" value="job"> Find a job</label><br><label><input type="radio" name="vn" value="school"> GI Bill and school</label><br><label><input type="radio" name="vn" value="legal"> Legal help</label><br><label><input type="radio" name="vn" value="family"> Help for military families</label><br><label><input type="radio" name="vn" value="posts"> Find a veterans post (VFW, Legion and others)</label><br><label><input type="radio" name="vn" value="memorial"> Burial or memorial services</label><br></fieldset></form>
+<div id="vn-out" aria-live="polite"></div>
+<p>Need more than one thing? Pick again. See <a href="/cat/veterans.html">everything for veterans</a>, or call 2-1-1 any time.</p>
+<p class="hub-disclaimer" data-hub-disclaimer style="margin:28px auto 8px;max-width:1100px;padding:10px 14px;border-radius:10px;background:#fffaf0;color:#14213d;border:1px solid #b8860b;font-size:.95rem">We check every place against its own website or official source, but places change and we make mistakes. <strong>Call ahead before you go.</strong> <a href="/disclaimer.html" style="color:#14406e">Read our disclaimer</a> · <a href="mailto:tioga@resourcehubs.org" style="color:#14406e">Tell us if something is wrong</a></p></main>
+<script>
+var VN={"claims":["va-claims-and-disability-compensation","VA claims and disability compensation"],"health":["va-healthcare","VA health care"],"ride":["rides-to-va-care","Rides to VA care"],"home":["veteran-housing","Veteran housing"],"job":["veteran-employment","Veteran employment"],"school":["gi-bill","GI Bill"],"legal":["military-legal-help","Military and veteran legal help"],"family":["family-readiness","Family readiness"],"posts":["veteran-posts","Veteran posts"],"memorial":["memorial-services","Memorial services"]};
+document.getElementById('vn').onchange=function(){var x=document.querySelector('input[name=vn]:checked');if(!x)return;var v=VN[x.value];
+document.getElementById('vn-out').innerHTML='<h2>Where to start</h2><ol><li><a href="/sub/veterans--'+v[0]+'.html">'+v[1]+'</a></li><li>Not sure where to begin? Your county veterans service office helps with VA paperwork. Find it on the <a href="/sub/veterans--va-claims-and-disability-compensation.html">VA claims</a> shelf.</li></ol>';};
+</script>
+<script>
+var LT={"housing":["tenant-rights","Tenant rights help"],"benefits":["benefits-appeals","Benefits appeals help"],"family":["family-law","Family law help"],"criminal":["criminal-defense-and-public-defenders","Public defenders and criminal defense"],"record":["record-sealing","Record sealing help"],"work":["worker-rights","Worker rights help"],"consumer":["consumer-rights","Consumer rights help"],"immigration":["immigration-and-citizenship","Immigration and citizenship help"],"disability":["disability-rights","Disability rights help"]};
+document.getElementById('lt').onchange=function(){var x=document.querySelector('input[name=lt]:checked');if(!x)return;var m=LT[x.value];
+document.getElementById('lt-out').innerHTML='<h2>Where to start</h2><ol><li><a href="/sub/legal-help-and-rights--'+m[0]+'.html">'+m[1]+'</a></li><li><a href="/sub/legal-help-and-rights--legal-aid.html">Free legal aid</a> handles many kinds of cases. Call and tell them what\'s going on.</li><li>Need it in another language? <a href="/sub/legal-help-and-rights--help-in-your-language.html">Legal help in your language</a>.</li></ol>';
+document.getElementById('clean-slate').style.display=x.value==='record'?'':'none';};
+function csGo(){var v=function(n){var x=document.querySelector('input[name='+n+']:checked');return x?x.value:'';};var a=v('cs1'),b=v('cs2'),s=v('cs3'),d=v('cs4'),o;
+if(!a||!b||!s||!d)o='Answer all four questions first.';
+else if(d==='y')o='<b>Probably not under Clean Slate.</b> Sex offenses and non-drug Class A felonies aren\'t sealed by this law. A lawyer can tell you if another option fits.';
+else if(s==='y')o='<b>Not yet.</b> The record can\'t be sealed while you\'re under supervision or have a case open. Check again once that\'s done.';
+else if(b==='0')o='<b>Not yet.</b> At least 3 years have to pass for a misdemeanor, and 8 for a felony.';
+else if(a==='f'&&b==='3')o='<b>Not yet.</b> A felony needs 8 years. A misdemeanor needs 3.';
+else if(a==='x'||d==='x')o='<b>Maybe.</b> It depends on the charge. A lawyer can look up your record.';
+else o='<b>It looks like it may qualify.</b> The court system is sealing older eligible convictions over the three years after November 16, 2024, so yours may not show as sealed yet. To check or speed it up, talk to <a href="/sub/legal-help-and-rights--record-sealing.html">record sealing help</a>.';
+document.getElementById('cs-out').innerHTML='<p>'+o+'</p>';}
+</script>
+<script defer src="/assets/quick-exit.js"></script></body></html>
