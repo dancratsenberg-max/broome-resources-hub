@@ -438483,9 +438483,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--libraries-and-library-programs"
+"education-and-learning--libraries-and-library-programs",
+"technology-and-communications--public-wi-fi"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "overview": "Deposit Free Library offers library resources and services.",
 "services": [
@@ -438497,11 +438498,17 @@
 "Transparent Language Online",
 "Four County resources"
 ],
-"checked_url": "https://depositfreelibrary.org",
+"checked_url": "https://depositfreelibrary.org/?page_id=1658",
 "fill_note": "detail read from the org's own site",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"education-and-learning--libraries-and-library-programs"
+],
+"verification": "verified",
+"search_refresh": true,
+"fix_note": "Dec 26: own page: free Wi-Fi limited to the two main rooms; five public computers, one-hour daily limit. Added to public Wi-Fi."
 },
 {
 "id": "P-20441",
@@ -1054343,5 +1054350,50 @@
 "overview": "",
 "checked_url": "",
 "fill_note": ""
+},
+{
+"id": "P-SA20",
+"name": "George F. Johnson Memorial Library",
+"category": "Libraries",
+"county": "Broome",
+"town": "Endicott",
+"address": "1001 Park St, Endicott, NY 13760",
+"phone": null,
+"source": "https://www.gfjlibrary.org/use-the-library",
+"description": "Public library in Endicott. Fine-free on most items. Lends Wi-Fi hotspots ($5 a day if late, $15 max) and museum passes. Programs include ESOL classes, a tech center, a hygiene pantry and AARP tax help.",
+"hours": null,
+"schedule": null,
+"lane": "Education and Learning",
+"sub": "Libraries",
+"delivery": null,
+"title": "George F. Johnson Memorial Library",
+"what": "Public library: books, computers, hotspot lending, programs.",
+"who": "Anyone",
+"website": "https://www.gfjlibrary.org/",
+"email": null,
+"apply": null,
+"cost": null,
+"cross": null,
+"cal": null,
+"connectorType": null,
+"fillsGapFor": null,
+"fallbackFor": null,
+"shelves": [
+"education-and-learning--libraries-and-library-programs"
+],
+"date_checked": "2026-12-26",
+"placed_by": "Sarge Dec 26 (main library had no card; only its programs did)",
+"overview": null,
+"services": null,
+"checked_url": "https://www.gfjlibrary.org/use-the-library",
+"fill_note": null,
+"town_source": null,
+"town_was": null,
+"refresh_card": null,
+"shelves_was": null,
+"verification": "verified",
+"search_refresh": true,
+"fix_note": "Dec 26: own Use the Library page (fines, hotspot and museum pass lending). Phone not confirmed on a current page yet; call ahead.",
+"pulled": null
 }
 ]
