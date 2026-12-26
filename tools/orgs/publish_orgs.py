@@ -107,7 +107,7 @@ def render(sp, slug=None):
         body = ''
         for l in sp['locations']:
             lk = f' · <a href="/place/{l["id"]}">listing</a>' if l.get('id') in M and not M[l['id']].get('pulled') else ''
-            body += (f'<div class="loc"><b>{e(l["name"])}</b><br>{rich(l["address"])}'
+            body += (f'<div class="loc"><b>{e(l["name"])}</b><br>{rich(l.get("address") or "")}'
                      + (f'<br>Phone: {rich(l["phone"])}' if l.get('phone') else '')
                      + (f'<br>Hours: {rich(l["hours"])}' if l.get('hours') else '') + lk + '</div>')
         add('locations', 'Locations and hours', body)
