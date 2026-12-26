@@ -33,8 +33,11 @@ for p in rows:
         r = M[i]
         if r.get('pulled'): skipped.append((i, 'pulled')); continue
         sh = list(r.get('shelves') or [])
-        if p['shelf_full'] not in sh:
-            E.append({'id': i, 'set': {'shelves': sh + [p['shelf_full']]}})
+        if p['shelf_full'] not in sh:  # merge into one set entry per id (Gus audit Dec 26: repeated ids emitted duplicate sets)
+            prev = next((e for e in E if e.get('id') == i and 'set' in e), None)
+            if prev:
+                if p['shelf_full'] not in prev['set']['shelves']: prev['set']['shelves'].append(p['shelf_full'])
+            else: E.append({'id': i, 'set': {'shelves': sh + [p['shelf_full']]}})
         continue
     if i in seen:   # same id placed on a second shelf
         for e in E:

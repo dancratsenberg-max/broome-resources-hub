@@ -21,7 +21,8 @@ for e in E:
             if k in r and f'{k}_was' not in r and r.get(k) not in (None, '', []): r[f'{k}_was'] = r[k]
             r[k] = v
     if e.get('pull'): r['pulled'] = e['pull']
-    r['entry_note'] = (r.get('entry_note', '') + ' | ' if r.get('entry_note') else '') + f'{label}'
+    if label not in (r.get('entry_note') or '').split(' | '):  # idempotent: re-running the same batch doesn't double-append (Gus audit Dec 26)
+        r['entry_note'] = (r.get('entry_note', '') + ' | ' if r.get('entry_note') else '') + f'{label}'
     done.append(('pull' if e.get('pull') else 'set', e['id']))
 orig = subprocess.run(['git', 'show', 'HEAD:' + p], capture_output=True, text=True).stdout
 open(p, 'w', encoding='utf-8').write(json.dumps(M, ensure_ascii=False, indent=0) + ('\n' if orig.endswith('\n') else ''))
