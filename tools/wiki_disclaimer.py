@@ -10,7 +10,7 @@ import glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAMES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 MARK = 'data-hub-disclaimer'
-DIRS = ['org', 'situations/guide', 'guides', 'answers', 'health-topics', 'programs', 'plan-your-day', 'topics']
+DIRS = ['org', 'situation', 'situations/guide', 'guides', 'answers', 'health-topics', 'programs', 'plan-your-day', 'topics']
 
 def line(c):
     return (f'<p class="hub-disclaimer" {MARK} style="margin:28px auto 8px;max-width:1100px;padding:10px 14px;border-radius:10px;'
@@ -52,7 +52,7 @@ def disclaimer_page(c):
 def stamp(c):
     L = line(c); n = 0
     for d in DIRS:
-        for f in glob.glob(f'{ROOT}/sites/{c}/{d}/**/*.html', recursive=True):
+        for f in glob.glob(f'{ROOT}/sites/{c}/{d}/**/*.html', recursive=True) + ([f'{ROOT}/sites/{c}/place-view.html'] if d == 'org' else []):
             s = open(f, encoding='utf-8').read()
             if MARK in s or ('/disclaimer.html' in s and 'Read our disclaimer' in s): continue
             if '</main>' in s: s = s.replace('</main>', L + '</main>', 1)
@@ -72,7 +72,7 @@ def quick_exit(c):
     """Dec 24 (Tally ALL-25): Quick Exit on every guide, org, health topic, answers and Plan Your Day page."""
     n = 0
     for d in ['org', 'situations', 'guides', 'answers', 'health-topics', 'programs', 'plan-your-day', 'topics', 'warm']:
-        for f in glob.glob(f'{ROOT}/sites/{c}/{d}/**/*.html', recursive=True):
+        for f in glob.glob(f'{ROOT}/sites/{c}/{d}/**/*.html', recursive=True) + ([f'{ROOT}/sites/{c}/place-view.html'] if d == 'org' else []):
             s = open(f, encoding='utf-8').read()
             if 'quick-exit.js' in s or 'id="brh-quick-exit"' in s or '</body>' not in s: continue
             s = s.replace('</body>', QE + '</body>', 1); open(f, 'w', encoding='utf-8').write(s); n += 1
