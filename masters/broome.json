@@ -11504,7 +11504,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"child-care-children-and-youth--before-and-after-school-care"
+"child-care-children-and-youth--before-and-after-school-care",
+"community-organizations-leaders-and-groups--charities"
 ],
 "date_checked": "2026-12-24",
 "placed_by": "",
@@ -11522,7 +11523,10 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "address_was": "261 Robinson Street, Binghamton, NY",
-"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): Urban League site"
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): Urban League site",
+"shelves_was": [
+"child-care-children-and-youth--before-and-after-school-care"
+]
 },
 {
 "id": "P-10176",
@@ -83694,7 +83698,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.riverhurst.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"pull_reason": "duplicate of P-12883 (same name, address and phone; shelves merged onto P-12883; Sarge Dec 26)"
 },
 {
 "id": "P-11864",
@@ -85410,7 +85416,9 @@
 },
 "what_was": "Hospital-based dental clinic (Ascension Lourdes, now in the Guthrie system): routine and emergency dental care. Accepts Medicaid.",
 "how": "By appointment. Call first; there may be a waiting list.",
-"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+"pulled": true,
+"pull_reason": "duplicate of P-28120 (same name, address and phone; shelves merged onto P-28120; Sarge Dec 26)"
 },
 {
 "id": "P-1190",
@@ -129222,7 +129230,7 @@
 "phone": "607-785-8118",
 "source": "http://www.riverhurst.com",
 "description": "Funeral service in Endicott.",
-"hours": "",
+"hours": "Winter: Sept. through March 8 a.m. – 5 p.m. daily; Summer: April through Aug 8 a.m. – 8 p.m. daily",
 "schedule": null,
 "lane": "End-of-Life & Remembrance",
 "sub": "Cemeteries",
@@ -129249,7 +129257,10 @@
 "fill_note": "detail read from the org's own site",
 "phone_was": "607-484-9752",
 "fix_note": "address corrected Dec 24 from Benny check against own source; call ahead",
-"address_was": "308 Louisiana Ave, Endicott, NY"
+"address_was": "308 Louisiana Ave, Endicott, NY",
+"shelves_was": [
+"end-of-life-and-remembrance--cemeteries"
+]
 },
 {
 "id": "P-12884",
@@ -137719,7 +137730,9 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_was": "https://restaurants.subway.com/united-states/ny/johnson-city/harry-l-dr-&-reynolds-rd"
+"website_was": "https://restaurants.subway.com/united-states/ny/johnson-city/harry-l-dr-&-reynolds-rd",
+"pulled": true,
+"pull_reason": "duplicate of P-22156 (same name, address and phone; shelves merged onto P-22156; Sarge Dec 26)"
 },
 {
 "id": "P-13089",
@@ -207719,7 +207732,9 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "address_was": "36 Exchange St, Binghamton, NY",
-"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): Urban League site"
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): Urban League site",
+"pulled": true,
+"pull_reason": "duplicate of P-10175 (same name, address and phone; shelves merged onto P-10175; Sarge Dec 26)"
 },
 {
 "id": "P-14785",
@@ -220608,14 +220623,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--hair-salons",
+"personal-care--barbers"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"shelves_was": [
+"personal-care--hair-salons"
+]
 },
 {
 "id": "P-15109",
@@ -259163,7 +259182,9 @@
 },
 "name_was": "Lourdes Hospital",
 "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.guthrie.org/locations/binghamton-robinson-street-family-medicine"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.guthrie.org/locations/binghamton-robinson-street-family-medicine",
+"pulled": true,
+"pull_reason": "duplicate of P-383 (same name, address and phone; shelves merged onto P-383; Sarge Dec 26)"
 },
 {
 "id": "P-16044",
@@ -358685,7 +358706,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "address_was": "477 State St, Binghamton, NY",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"pull_reason": "duplicate of P-464 (same name, address and phone; shelves merged onto P-464; Sarge Dec 26)"
 },
 {
 "id": "P-18254",
@@ -512063,11 +512086,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--fast-food"
+"restaurants-and-dining--fast-food",
+"groceries-and-food-stores--delis"
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://restaurants.subway.com/united-states/ny/johnson-city/harry-l-dr-&-reynolds-rd"
+"website_was": "https://restaurants.subway.com/united-states/ny/johnson-city/harry-l-dr-&-reynolds-rd",
+"shelves_was": [
+"restaurants-and-dining--fast-food"
+]
 },
 {
 "id": "P-22157",
@@ -519737,7 +519764,9 @@
 "Gift cards"
 ],
 "checked_url": "https://www.dillingersbing.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"pull_reason": "duplicate of P-8257 (same name, address and phone; shelves merged onto P-8257; Sarge Dec 26)"
 },
 {
 "id": "P-22365",
@@ -525988,12 +526017,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"restaurants-and-dining--restaurants",
+"restaurants-and-dining--caf-s"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (401)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"shelves_was": [
+"restaurants-and-dining--restaurants"
+]
 },
 {
 "id": "P-22548",
@@ -593207,7 +593240,9 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (401)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"pulled": true,
+"pull_reason": "duplicate of P-22546 (same name, address and phone; shelves merged onto P-22546; Sarge Dec 26)"
 },
 {
 "id": "P-2425",
@@ -737720,7 +737755,10 @@
 "website_was": "https://www.guthrie.org/locations/binghamton-robinson-street-walk-care",
 "name_was": "Lourdes Walk In Clinic",
 "phone_was": "(607) 771-7234",
-"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+"shelves_was": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-384",
@@ -765241,12 +765279,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--home-property-and-trades"
+"community-organizations-leaders-and-groups--charities"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://citizenactionny.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"home-property-and-trades--home-property-and-trades"
+]
 },
 {
 "id": "P-4640",
@@ -914993,7 +915034,7 @@
 "phone": "(607) 724-7779",
 "source": "http://www.dillingerspub.com/",
 "description": "Restaurant in Binghamton, NY — verified from the business's own website or official page (NYS DOH food-service registry). Call ahead for hours.",
-"hours": "",
+"hours": "Pub: Wednesday–Thursday, 9 PM–1 AM; Friday–Saturday, 9 PM–3 AM. Kitchen: Monday–Wednesday closed; Thursday–Saturday, 5 PM–1 AM (closing hours may vary).",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Restaurants",
@@ -915011,10 +915052,14 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"restaurants-and-dining--restaurants",
+"restaurants-and-dining--bars"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"restaurants-and-dining--restaurants"
+]
 },
 {
 "id": "P-8258",
@@ -977450,7 +977495,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"pulled": true,
+"pull_reason": "duplicate of P-15108 (same name, address and phone; shelves merged onto P-15108; Sarge Dec 26)"
 },
 {
 "id": "P-9966",
@@ -1012467,7 +1012514,11 @@
 "Pediatric dentistry",
 "Mobile dental vans for schools"
 ],
-"entry_note": "R1 Batch 099"
+"entry_note": "R1 Batch 099",
+"shelves_was": [
+"dental-vision-and-hearing--dentists"
+],
+"hours": "Not confirmed — call first; there may be a waiting list"
 },
 {
 "id": "P-28121",

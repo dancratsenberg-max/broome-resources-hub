@@ -13777,7 +13777,7 @@
 "sub_was": "Lending institutions",
 "lane_was": "Banking & Personal Finance",
 "shelves_was": [
-"banking-and-personal-finance--lending-institutions"
+"healthcare--pharmacies"
 ],
 "moved_from": [
 "lending-and-credit--lending-institutions"
@@ -200389,7 +200389,7 @@
 "phone": "(315) 786-1094",
 "source": "https://www.jeffersoncountyny.gov/departments/staff_directory/WeightsMeasures/",
 "description": "Consumer protection: Jefferson County Weights & Measures tests weighing and measuring devices used to price goods (scales, gas pumps) and handles consumer complaints and price-accuracy checks, under NYS Agriculture and Markets Law Article 16.",
-"hours": "",
+"hours": "Mon–Fri 7:30 a.m.–4:00 p.m.",
 "schedule": null,
 "lane": "Legal Help & Rights",
 "sub": "Consumer rights",
@@ -200398,7 +200398,7 @@
 "what": "Consumer protection: Jefferson County Weights & Measures tests weighing and measuring devices used to price goods (scales, gas pumps) and handles consumer complaints and price-accuracy checks, under NYS Agriculture and Markets Law Article 16.",
 "who": "",
 "website": "https://www.jeffersoncountyny.gov/departments/staff_directory/WeightsMeasures/",
-"email": "",
+"email": "bmooney@jeffersoncountyny.gov",
 "apply": "",
 "cost": "",
 "cross": "",
@@ -200407,7 +200407,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--consumer-rights"
+"legal-help-and-rights--consumer-rights",
+"government-and-public-services--county-offices"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -200426,7 +200427,10 @@
 "address_was": "175 Arsenal Street, Watertown, NY 13601",
 "phone_was": "(315)785-3283",
 "date_checked_was": "2026-12-14",
-"entry_note": "R4 held shelf additions (Jefferson) Dec 22"
+"entry_note": "R4 held shelf additions (Jefferson) Dec 22",
+"shelves_was": [
+"legal-help-and-rights--consumer-rights"
+]
 },
 {
 "id": "JE-4766",
@@ -209055,7 +209059,10 @@
 "Specialized land surveys"
 ],
 "checked_url": "https://lwmlspc.com/contact/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"professional-and-business-services--surveyors"
+]
 },
 {
 "id": "JE-4978",
@@ -310491,7 +310498,9 @@
 "title_was": "Weights & Measures",
 "what_was": "Jefferson County government department/office.",
 "refresh_card": true,
-"entry_note": "R4 held shelf additions (Jefferson) Dec 22"
+"entry_note": "R4 held shelf additions (Jefferson) Dec 22",
+"pulled": true,
+"pull_reason": "duplicate of JE-4765 (same name, address and phone; shelves merged onto JE-4765; Sarge Dec 26)"
 },
 {
 "id": "JE-7372",
@@ -409215,7 +409224,9 @@
 },
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientResponseError)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"pulled": true,
+"pull_reason": "duplicate of JE-0409 (same name, address and phone; shelves merged onto JE-0409; Sarge Dec 26)"
 },
 {
 "id": "JE-10567",
@@ -426062,7 +426073,9 @@
 "checked_url": "https://lwmlspc.com/contact/",
 "fill_note": "detail read from the org's own site",
 "moved_from_hub": "broome P-19417",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "duplicate of JE-4977 (same name, address and phone; shelves merged onto JE-4977; Sarge Dec 26)"
 },
 {
 "id": "JE-FROMB-19694",
