@@ -187604,18 +187604,23 @@
 "shelves": [
 "faith-and-spirituality--houses-of-worship",
 "community-meals--community-dinners",
-"holiday-and-seasonal-help--holiday-meals"
+"holiday-and-seasonal-help--holiday-meals",
+"community-meals--faith-community-meals"
 ],
-"date_checked": "2026-12-22",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "overview": "Covenant Church is a non-denominational church. The page lists Black River, Watertown, Fort Drum, and Carthage, New York.",
 "checked_url": "https://covenantchurchny.com/",
 "fill_note": "detail read from the org's own site",
 "shelves_was": [
-"faith-and-spirituality--houses-of-worship"
+"faith-and-spirituality--houses-of-worship",
+"community-meals--community-dinners",
+"holiday-and-seasonal-help--holiday-meals"
 ],
 "date_checked_was": "2026-12-15",
-"entry_note": "READY lane batch 1 Dec 22"
+"entry_note": "READY lane batch 1 Dec 22",
+"search_refresh": true,
+"fix_note": "Dec 26: cross-shelved to faith community meals (Covenant Church dinner)."
 },
 {
 "id": "JE-4446",
@@ -335468,11 +335473,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"community-meals--community-dinners",
+"community-meals--faith-community-meals"
+],
+"date_checked": "2026-12-26",
+"placed_by": "",
+"town_source": "read from the listing address (Dec 14)",
+"shelves_was": [
 "community-meals--community-dinners"
 ],
-"date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"search_refresh": true,
+"fix_note": "Dec 26: cross-shelved to faith community meals (rotating member churches (VEM))."
 },
 {
 "id": "JE-8019",
@@ -377121,9 +377132,10 @@
 "fallbackFor": "",
 "shelves": [
 "community-meals--soup-kitchens",
-"community-meals--community-dinners"
+"community-meals--community-dinners",
+"community-meals--faith-community-meals"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "town_source": "read from the listing address (Dec 14)",
@@ -377136,9 +377148,12 @@
 "what_was": "Salvation Army of Watertown Soup Kitchen: soup kitchens service",
 "entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026) | READY lane batch 1 Dec 22 | READY lane batch 1 Dec 22",
 "shelves_was": [
-"community-meals--soup-kitchens"
+"community-meals--soup-kitchens",
+"community-meals--community-dinners"
 ],
-"website_check": "found Dec 2026 no-website pass, own source: https://www.salvationarmyusa.org/ny/watertown/state-street-corps/hunger/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.salvationarmyusa.org/ny/watertown/state-street-corps/hunger/",
+"search_refresh": true,
+"fix_note": "Dec 26: cross-shelved to faith community meals (The Salvation Army is a church)."
 },
 {
 "id": "JE-9217",
@@ -427193,12 +427208,19 @@
 "sub": "Holiday meals",
 "shelves": [
 "holiday-and-seasonal-help--holiday-meals",
-"community-meals--community-dinners"
+"community-meals--community-dinners",
+"community-meals--faith-community-meals"
 ],
 "added": "2026-12-17",
-"date_checked": "2026-12-17",
+"date_checked": "2026-12-26",
 "internal_note": "Dated: pull after Dec 28, 2026",
-"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"shelves_was": [
+"holiday-and-seasonal-help--holiday-meals",
+"community-meals--community-dinners"
+],
+"search_refresh": true,
+"fix_note": "Dec 26: cross-shelved to faith community meals (Covenant Church dinner)."
 },
 {
 "id": "JE-11317",
