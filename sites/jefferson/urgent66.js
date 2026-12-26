@@ -109,4 +109,4 @@
   window.addEventListener('load', () => { recheck(); setTimeout(recheck, 900); });
 })();
 
-;(function(){/* Dec 17: search brain (suggestions, typo fixes, best match) */if(document.querySelector("script[src*=\"search-brain.js\"]"))return;var s=document.createElement("script");s.src="/assets/search-brain.js?v=20261224c";s.defer=true;(document.head||document.documentElement).appendChild(s);})();
+;(function(){/* Dec 17: search brain (suggestions, typo fixes, best match) */if(document.querySelector("script[src*=\"search-brain.js\"]"))return;var s=document.createElement("script");s.src="/assets/search-brain.js?v=20261226a";s.defer=true;(document.head||document.documentElement).appendChild(s);})();
