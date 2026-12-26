@@ -178,7 +178,17 @@
       document.documentElement.lang = 'en';
       restore();
       enBtn(false);
-      pill(err && err.message ? err.message + ' This page stays in English.' : 'Translation unavailable. This page stays in English.');
+      /* Dec 26 (Deeds ruling B-5): a picker that does nothing is a broken door. When our translator can't run,
+         offer the same page through Google Translate (free, no key) in the language picked. */
+      try {
+        var gl = target === 'zh' ? 'zh-CN' : target;
+        var host = location.hostname.replace(/-/g, '--').replace(/\./g, '-') + '.translate.goog';
+        var url = 'https://' + host + location.pathname + '?_x_tr_sl=en&_x_tr_tl=' + encodeURIComponent(gl) + '&_x_tr_hl=' + encodeURIComponent(gl);
+        pill('Our translator is busy.', true);
+        var el = document.getElementById('brh-i18n-pill');
+        if (el) { el.textContent = 'Our translator is busy. '; var a = document.createElement('a'); a.href = url; a.rel = 'noopener'; a.style.color = '#f2c96b'; a.textContent = 'Open this page translated by Google \u2192'; el.appendChild(a);
+          var x = document.createElement('button'); x.type = 'button'; x.textContent = '\u2715'; x.setAttribute('aria-label', 'Close'); x.style.cssText = 'margin-left:10px;background:none;border:0;color:#fff;cursor:pointer'; x.onclick = function () { el.remove(); }; el.appendChild(x); }
+      } catch (e2) { pill('Translation unavailable. This page stays in English.'); }
     });
   }
   function paint(nodes, target) {
