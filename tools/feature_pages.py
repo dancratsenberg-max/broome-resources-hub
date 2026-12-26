@@ -24,6 +24,7 @@ def build(c):
     pages = [(p, t) for p, t in pages if t]; idx = []
     for slug, name, lead, rx in FEATURES:
         hits = [(p, t) for p, t in pages if re.search(rx, t, re.I) and not re.search(SKIP, t + os.path.basename(p), re.I) and 'not yet sorted' not in t.lower()]
+        hits=[(p,t) for p,t in hits if '/sub/' not in p or re.search(r'/place/[A-Za-z]', open(p,encoding='utf-8',errors='ignore').read())]
         seen=set(); hits=[(p,t) for p,t in hits if not (t.lower() in seen or seen.add(t.lower()))]
         if not hits: continue
         li = ''.join(f'<li><a href="/{os.path.relpath(p, f"sites/{c}")}">{H.escape(t)}</a></li>' for p, t in hits[:80])
