@@ -187578,7 +187578,7 @@
 "phone": "315-783-5136",
 "source": "https://covenantchurchny.com/",
 "description": "Free spaghetti dinners on Mondays in December — December 7, 14, 21 and 28, 6:00–7:30 PM. Dine-in only, open to anyone.",
-"hours": "",
+"hours": "Mondays, 6:00 to 7:30 PM",
 "schedule": [
 {
 "day": 1,
@@ -187620,7 +187620,9 @@
 "date_checked_was": "2026-12-15",
 "entry_note": "READY lane batch 1 Dec 22",
 "search_refresh": true,
-"fix_note": "Dec 26: cross-shelved to faith community meals (Covenant Church dinner)."
+"fix_note": "Dec 26: cross-shelved to faith community meals (Covenant Church dinner).",
+"hours_was": "",
+"verification": "verified"
 },
 {
 "id": "JE-4446",
@@ -198838,10 +198840,10 @@
 "category": "Senior housing",
 "county": "Jefferson",
 "town": "Adams",
-"address": "31 S. Main St., Adams, NY 13605",
-"phone": "(315) 646-2458",
+"address": "31 S Main St, Adams, NY 13605",
+"phone": "315-203-4075",
 "source": "",
-"description": "Senior housing - designated senior citizen housing project listed in the Jefferson County Office for the Aging Guide to Services (housing list as of 4/17/26).",
+"description": "Affordable one- and two-bedroom apartments for families (USDA Rural Development housing, 32 units). Income limits apply. No age or disability requirement. Apply through the office; the rental application is on the property website. Managed by Two Plus Four Management. Call 315-203-4075 or email sheffield@twoplusfour.com.",
 "hours": "",
 "schedule": null,
 "lane": "Seniors",
@@ -198860,11 +198862,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"housing--affordable-housing",
+"home-property-and-trades--apartment-rentals"
+],
+"date_checked": "2026-12-26",
+"placed_by": "",
+"website_check": "found Dec 2026 no-website pass, own source: https://sheffieldapts.net/",
+"phone_was": "(315) 646-2458",
+"description_was": "Senior housing - designated senior citizen housing project listed in the Jefferson County Office for the Aging Guide to Services (housing list as of 4/17/26).",
+"shelves_was": [
 "seniors--senior-housing"
 ],
-"date_checked": "2026-12-23",
-"placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://sheffieldapts.net/"
+"verification": "verified",
+"checked_url": "https://www.sheffieldapts.net/",
+"search_refresh": true,
+"fix_note": "Dec 26 (Maxine noon receipt, re-checked): own site says family affordable apartments, 315-203-4075; United Helpers page confirms no age requirement. Old card said senior-only with 315-646-2458. Corrected; moved off senior housing."
 },
 {
 "id": "JE-4715",
@@ -335455,7 +335467,7 @@
 "phone": "(315) 493-1341",
 "source": "https://carthagevem.org",
 "description": "Stone Soup community suppers hosted by Village Ecumenical Ministries on Thursdays at rotating member churches in the Carthage area. Reservations are required, and the date and venue vary — check the VEM website or call before going.",
-"hours": "Thursdays — reservation required; venue varies",
+"hours": "Thursday afternoons, at member churches around Carthage, by reservation (take-out or dine-in). Call VEM at 315-493-1341.",
 "schedule": null,
 "lane": "Community Meals",
 "sub": "Community dinners",
@@ -335483,7 +335495,10 @@
 "community-meals--community-dinners"
 ],
 "search_refresh": true,
-"fix_note": "Dec 26: cross-shelved to faith community meals (rotating member churches (VEM))."
+"fix_note": "Dec 26: cross-shelved to faith community meals (rotating member churches (VEM)).",
+"hours_was": "Thursdays — reservation required; venue varies",
+"verification": "verified",
+"checked_url": "http://www.carthagevem.org/"
 },
 {
 "id": "JE-8019",
@@ -427186,7 +427201,8 @@
 ],
 "added": "2026-12-17",
 "date_checked": "2026-12-17",
-"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+"entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+"fix_note": " | Dec 26: own parish page shows only a free meal at French Festival and Heart to Heart Suppers in Clayton; a regular Comfort Food & Conversation schedule is unproven. Call ahead."
 },
 {
 "id": "JE-11316",
@@ -427196,13 +427212,13 @@
 "county": "Jefferson",
 "town": "Black River",
 "address": "28060 Leray St, Black River, NY 13612",
-"phone": "",
+"phone": "315-783-5136",
 "source": "https://covenantchurchny.com/community-spaghetti-dinner.html",
 "website": "https://covenantchurchny.com/community-spaghetti-dinner.html",
 "description": "Free dine-in spaghetti dinner on Mondays this fall and winter. Not a fundraiser. Last dinners: December 21 and 28, 2026.",
 "what": "Free dine-in spaghetti dinner on Mondays this fall and winter. Not a fundraiser. Last dinners: December 21 and 28, 2026.",
 "who": "Everyone",
-"hours": "Mondays 6:00-7:30 PM, Oct 19 - Dec 28, 2026 only",
+"hours": "Mondays, 6:00 to 7:30 PM",
 "schedule": null,
 "lane": "Holiday & Seasonal Help",
 "sub": "Holiday meals",
@@ -427220,7 +427236,10 @@
 "community-meals--community-dinners"
 ],
 "search_refresh": true,
-"fix_note": "Dec 26: cross-shelved to faith community meals (Covenant Church dinner)."
+"fix_note": "Dec 26: cross-shelved to faith community meals (Covenant Church dinner).",
+"hours_was": "Mondays 6:00-7:30 PM, Oct 19 - Dec 28, 2026 only",
+"verification": "verified",
+"checked_url": "https://covenantchurchny.com/"
 },
 {
 "id": "JE-11317",
@@ -466755,5 +466774,37 @@
 "county": "Jefferson",
 "fix_note": "SAMHSA 2025 National Directory (N-SUMHSS); call ahead",
 "search_refresh": true
+},
+{
+"id": "JE-SA06",
+"name": "Heart to Heart Suppers — Christ Episcopal Church, Clayton",
+"title": "Heart to Heart Suppers — Christ Episcopal Church, Clayton",
+"category": "Community meals",
+"county": "Jefferson",
+"town": "Clayton",
+"address": "235 John St, Clayton, NY 13624",
+"phone": "315-686-3703",
+"source": "https://www.episcopalriverparishes.org/community",
+"website": "https://www.episcopalriverparishes.org/community",
+"description": "Free community suppers at Christ Episcopal Church. All are welcome. Call ahead for the next date and time.",
+"what": "Free community suppers at Christ Episcopal Church. All are welcome. Call ahead for the next date and time.",
+"who": "Anyone",
+"hours": "Call ahead for dates",
+"schedule": null,
+"lane": "Community Meals",
+"sub": "Faith community meals",
+"shelves": [
+"community-meals--faith-community-meals",
+"community-meals--community-dinners"
+],
+"added": null,
+"date_checked": "2026-12-26",
+"entry_note": null,
+"verification": "verified",
+"checked_url": "https://www.episcopalriverparishes.org/community",
+"search_refresh": true,
+"placed_by": "Sarge Dec 26 (missed door found on parish page)",
+"fix_note": "Dec 26: Episcopal River Parishes page lists FREE Heart to Heart Suppers at Christ Episcopal, Clayton, all welcome; no schedule posted, so call ahead. Phone is the church number already on the Hub card JE-11318.",
+"pulled": null
 }
 ]
