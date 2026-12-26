@@ -43,7 +43,7 @@ for county in ['broome','tioga','jefferson']:
         sits.append({'k':key,'label':lab,'urgent':urg,'guides':gl,'q':q,'ph':sorted(set(fr['ph']))})
     # Dec 17: Sarge's recovery + mental health situations (tools/search/sarge_phrases.json)
     _H=os.path.dirname(os.path.abspath(__file__)); _extra={}
-    for _f in ('sarge_phrases.json','frank_more.json'):  # Frank's later lists merge into Sarge's situations by label
+    for _f in ('sarge_phrases.json','frank_more.json','trigger_bank_dec10.json'):  # Dec 26: the Dec 10 trigger bank (162 needs, 2,527 phrases), Deeds ruling D-16  # Frank's later lists merge into Sarge's situations by label
         if not os.path.exists(os.path.join(_H,_f)): continue
         for x in json.load(open(os.path.join(_H,_f))):
             if x['label'] in _extra: _extra[x['label']]['ph']=sorted(set(_extra[x['label']]['ph']+x['ph'])); continue
