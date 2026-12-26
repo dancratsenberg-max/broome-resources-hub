@@ -17,7 +17,7 @@ CHECKS = {
   'What is it about?', [
    ('Housing: eviction, landlord or repairs', ['eviction', 'repairs-landlord', 'legal'], 'Free civil legal help often covers housing cases.'),
    ('A court date I have to go to', ['going-to-court', 'legal'], 'Bring your papers and arrive early. Ask the clerk where to go and whether free help is in the building.'),
-   ('A past record that\'s holding me back (Clean Slate, sealing)', ['record-sealing', 'job-with-record'], 'New York\'s Clean Slate Act seals many older convictions automatically once the waiting period passes. Some records you can ask a court to seal sooner. The record-sealing page explains both.'),
+   ('A past record that\'s holding me back (Clean Slate, sealing)', ['record-sealing', 'job-with-record'], 'New York\'s Clean Slate Act seals many older convictions automatically once the waiting period passes. Some records you can ask a court to seal sooner. The record-sealing page explains both. <a href="/tools/legal-help-triage.html#clean-slate">Take the Clean Slate check</a> to see if yours may qualify.'),
    ('Benefits were cut or denied', ['benefits-appeal', 'benefits-cut', 'snap-cut', 'medicaid-lost'], 'You can usually ask for a fair hearing. There are deadlines, so act soon.'),
    ('Child support or custody', ['child-support', 'legal'], 'Family Court handles support and custody. Free help may be available depending on income.'),
    ('Something else', ['legal'], 'The legal help page lists the free and low-cost legal services in the county.')]),

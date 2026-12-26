@@ -32,6 +32,7 @@ var LT={"housing":["tenant-rights","Tenant rights help"],"benefits":["benefits-a
 document.getElementById('lt').onchange=function(){var x=document.querySelector('input[name=lt]:checked');if(!x)return;var m=LT[x.value];
 document.getElementById('lt-out').innerHTML='<h2>Where to start</h2><ol><li><a href="/sub/legal-help-and-rights--'+m[0]+'.html">'+m[1]+'</a></li><li><a href="/sub/legal-help-and-rights--legal-aid.html">Free legal aid</a> handles many kinds of cases. Call and tell them what\'s going on.</li><li>Need it in another language? <a href="/sub/legal-help-and-rights--help-in-your-language.html">Legal help in your language</a>.</li></ol>';
 document.getElementById('clean-slate').style.display=x.value==='record'?'':'none';};
+if(location.hash==='#clean-slate'){var _r=document.querySelector('input[name=lt][value=record]');if(_r){_r.checked=true;document.getElementById('lt').onchange();}}
 function csGo(){var v=function(n){var x=document.querySelector('input[name='+n+']:checked');return x?x.value:'';};var a=v('cs1'),b=v('cs2'),s=v('cs3'),d=v('cs4'),o;
 if(!a||!b||!s||!d)o='Answer all four questions first.';
 else if(d==='y')o='<b>Probably not under Clean Slate.</b> Sex offenses and non-drug Class A felonies aren\'t sealed by this law. A lawyer can tell you if another option fits.';
