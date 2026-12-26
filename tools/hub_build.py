@@ -443,5 +443,5 @@ if __name__ == '__main__':
         sys.path.insert(0, 'tools/news'); import news; news.build(c, sys.argv[3] if len(sys.argv) > 3 else None)
     else:
         init(c, sys.argv[3] if len(sys.argv) > 3 else None) if cmd == 'init' else build(c)
-    sys.path.insert(0, 'tools'); import ga_tag; ga_tag.stamp(c)   # each county's own Google Analytics tag on any page just written
+    sys.path.insert(0, 'tools'); import ga_tag; ga_tag.stamp(c); import county_line; county_line.stamp(c)   # GEM-3, Dec 26   # each county's own Google Analytics tag on any page just written
     import wiki_disclaimer; wiki_disclaimer.disclaimer_page(c); wiki_disclaimer.stamp(c); wiki_disclaimer.quick_exit(c); import unlink_pulled; unlink_pulled.run(c)   # Dec 24 (Dan): disclaimer link on every wiki page
