@@ -66,6 +66,19 @@ for f in g:
 
 # Two-way org links: a spec's "partners" list names other org pages by slug; each named page gets a backlink.
 ALLSPECS = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob(f'staging/orgs/{county}/spec/*.json')}
+# Dec 26: 'More in this area' links so every page is reachable from its neighbours, not only the index
+AREAS = {}
+for _k, _v in sorted(ALLSPECS.items(), key=lambda kv: kv[1].get('name', kv[0]).lower()):
+    if not _v.get('hold'): AREAS.setdefault(_v.get('area', 'Help and services'), []).append(_k)
+def area_neighbours(slug, n=4):
+    lst = AREAS.get(ALLSPECS[slug].get('area', 'Help and services'), [])
+    if slug not in lst or len(lst) < 2: return []
+    i = lst.index(slug); out = []
+    for d in range(1, len(lst)):
+        k = lst[(i + d) % len(lst)]
+        if k not in out: out.append(k)
+        if len(out) >= n: break
+    return out
 BACK = {}
 for _slug, _sp in ALLSPECS.items():
     for _pt in _sp.get('partners', []):
@@ -125,6 +138,10 @@ def render(sp, slug=None):
     if places:
         add('places', 'Hub listings for this organization',
             '<ul>' + ''.join(f'<li><a href="/place/{i}">{e(M[i]["name"])}</a></li>' for i in dict.fromkeys(places)) + '</ul>')
+    nb = area_neighbours(slug)
+    if nb:
+        add('more', f'More in {sp.get("area", "Help and services")}',
+            '<ul>' + ''.join(f'<li><a href="/org/{k}">{e(ALLSPECS[k]["name"])}</a></li>' for k in nb) + '</ul>')
     src = '<ol class="src">' + ''.join(
         f'<li id="s{n}">' + (f'<a href="{e(s["url"])}">{e(s["t"])}</a>' if s.get("url") else e(s["t"])) + ' <span class="k">— '
         + ('from the organization\'s website' if s['kind'] == 'org' else 'supplied by the organization' if s['kind'] == 'owner' else 'gathered from public sources') + f', checked {e(s["checked"])}</span></li>'
