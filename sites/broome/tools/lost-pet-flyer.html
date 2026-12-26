@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><script src="/assets/private-search.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lost pet flyer maker · Broome County Resources Hub</title><link rel="stylesheet" href="/assets/guide-hub.css?v=20261217af"><style>
+main{max-width:900px;margin:0 auto;padding:18px}.fbar{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.fbar select,.fbar input{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--rule)}
+#finder-list{list-style:none;padding:0}.fcard{border:1px solid var(--rule);border-radius:12px;padding:10px 14px;margin:10px 0;background:rgba(255,255,255,.06)}.fcard h3{margin:0 0 4px}.ft{color:var(--soft);margin:0}.fa a{margin-right:14px}.ck{list-style:none;padding:0}.ck li{margin:8px 0}.ck input{transform:scale(1.3);margin-right:8px}@media print{.hubbar,#brh-quick-exit,[data-county-line],.noprint{display:none}}#fly{border:3px solid #000;background:#fff;color:#000;padding:18px;max-width:640px;margin:16px 0;text-align:center}#fly h2{font-size:2.6em;margin:0;color:#b00000}#fly img{max-width:100%;max-height:340px;margin:8px 0}#fly .ph{font-size:1.8em;font-weight:700}.lf label{display:block;margin:8px 0}.lf input,.lf textarea{font:inherit;width:100%;max-width:520px}@media print{main>*{display:none}main>#fly{display:block!important;border:none;max-width:none}}</style><script async src="https://www.googletagmanager.com/gtag/js?id=G-WT2FMTV0E5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
+  gtag('js', new Date());
+  gtag('config', 'G-WT2FMTV0E5', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
+</script>
+</head>
+<body><div data-county-line role="note" style="background:#071a5c;color:#fff;font:600 13px/1.4 system-ui,sans-serif;padding:4px 12px;text-align:center">Showing resources in <b>Broome County, NY</b> · Other counties: <a href="https://tioga.resourcehubs.org/" style="color:#f2c96b">Tioga</a> · <a href="https://jefferson.resourcehubs.org/" style="color:#f2c96b">Jefferson</a></div><script defer src="/assets/plain-words.js?v=20261226a"></script><nav class="hubbar" aria-label="Site"><a class="home" href="/index.html">Broome Resources Hub</a><a href="/situations/index.html">Find My Situation</a><a href="/search.html">Search</a></nav>
+<main><h1>Lost pet flyer maker</h1><p class="lead">Fill this in and print a flyer. Your photo and details stay on your phone or computer. Nothing is uploaded or saved.</p>
+<form class="lf" onsubmit="return false" oninput="fl()">
+<label>Lost or found? <select id="f-k" onchange="fl()"><option>LOST</option><option>FOUND</option></select></label>
+<label>Pet's name (or "unknown") <input id="f-n" maxlength="40"></label>
+<label>What kind of animal, breed and color <input id="f-d" maxlength="120" placeholder="Brown and white beagle mix, red collar"></label>
+<label>Where and when last seen <input id="f-w" maxlength="120" placeholder="Near Main St and Oak Ave, Tuesday evening"></label>
+<label>Anything else (shy, needs medicine, reward) <textarea id="f-x" rows="2" maxlength="200"></textarea></label>
+<label>Phone to call <input id="f-p" maxlength="30" inputmode="tel"></label>
+<label>Photo <input id="f-i" type="file" accept="image/*" onchange="fi(this)"></label>
+<p><button type="button" onclick="window.print()">Print the flyer</button></p></form>
+<div id="fly"><h2 id="o-k">LOST</h2><p class="ph" id="o-n"></p><img id="o-i" alt="" hidden><p id="o-d"></p><p id="o-w"></p><p id="o-x"></p><p class="ph" id="o-p"></p></div>
+<h2>Also do this</h2><ul>
+<li>Call or visit the <a href="/sub/pets-and-animals--animal-shelters.html">animal shelters</a> and <a href="/sub/pets-and-animals--animal-control.html">animal control</a> in Broome County. Check back every few days, in person if you can.</li>
+<li>See the <a href="/sub/pets-and-animals--lost-and-found-pets.html">lost and found pets</a> shelf.</li>
+<li>Found a hurt animal? See <a href="/sub/pets-and-animals--emergency-vets.html">emergency vets</a>.</li></ul>
+<p class="hub-disclaimer" data-hub-disclaimer style="margin:28px auto 8px;max-width:1100px;padding:10px 14px;border-radius:10px;background:#fffaf0;color:#14213d;border:1px solid #b8860b;font-size:.95rem">We check every place against its own website or official source, but places change and we make mistakes. <strong>Call ahead before you go.</strong> <a href="/disclaimer.html" style="color:#14406e">Read our disclaimer</a> · <a href="mailto:broome@resourcehubs.org" style="color:#14406e">Tell us if something is wrong</a></p></main>
+<script>
+function g(i){return document.getElementById(i);}
+function fl(){var k=g('f-k').value;g('o-k').textContent=k+(k==='LOST'?' PET':' PET');var n=g('f-n').value.trim();g('o-n').textContent=n?(k==='LOST'?'Name: ':'')+n:'';
+g('o-d').textContent=g('f-d').value;var w=g('f-w').value;g('o-w').textContent=w?(k==='LOST'?'Last seen: ':'Found: ')+w:'';g('o-x').textContent=g('f-x').value;var p=g('f-p').value;g('o-p').textContent=p?'Call '+p:'';}
+function fi(el){var f=el.files&&el.files[0];if(!f)return;var r=new FileReader();r.onload=function(e){var im=g('o-i');im.src=e.target.result;im.hidden=false;im.alt='Photo of the pet';};r.readAsDataURL(f);}
+fl();
+</script>
+<script defer src="/assets/quick-exit.js"></script></body></html>
