@@ -86150,7 +86150,7 @@
 {
 "id": "JE-1815",
 "name": "Apple Optical",
-"category": "Accountants",
+"category": "Optometry & ophthalmology",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1622 State St, Watertown, NY 13601-3520",
@@ -86159,8 +86159,8 @@
 "description": "Accountant business in Watertown",
 "hours": "",
 "schedule": null,
-"lane": "Professional & Business Services",
-"sub": "Accountants",
+"lane": "Dental, Vision & Hearing",
+"sub": "Optometry & ophthalmology",
 "delivery": null,
 "title": "Apple Optical",
 "what": "Accountant business in Watertown",
@@ -86175,10 +86175,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"professional-and-business-services--accountants"
+"dental-vision-and-hearing--optometry-and-ophthalmology",
+"personal-care--optical-and-eyeglass-repair"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Professional & Business Services",
+"sub_was": "Accountants",
+"category_was": "Accountants",
+"shelves_was": [
+"professional-and-business-services--accountants"
+],
+"moved_from": "Accountants",
+"fix_note": "Dec 27 Sarge: optical shop was shelved under Accountants; moved to Optometry & ophthalmology."
 },
 {
 "id": "JE-1816",
@@ -98333,7 +98342,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--associations"
+"community-organizations-leaders-and-groups--associations",
+"clubs-and-shared-interests--cultural-groups"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -98360,7 +98370,11 @@
 ]
 },
 "checked_url": "https://iacawatertown.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"community-organizations-leaders-and-groups--associations"
+],
+"fix_note": "Dec 27 Sarge: also shelved on cultural-groups."
 },
 {
 "id": "JE-2102",
@@ -112224,13 +112238,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"dental-vision-and-hearing--optometry-and-ophthalmology"
+"dental-vision-and-hearing--optometry-and-ophthalmology",
+"personal-care--optical-and-eyeglass-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "Meade Optical is a family-owned optometry practice in Northern New York.",
 "checked_url": "https://meadeoptical.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"dental-vision-and-hearing--optometry-and-ophthalmology"
+],
+"fix_note": "Dec 27 Sarge: also shelved on optical-and-eyeglass-repair."
 },
 {
 "id": "JE-2433",
@@ -118541,7 +118560,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"dental-vision-and-hearing--optometry-and-ophthalmology"
+"dental-vision-and-hearing--optometry-and-ophthalmology",
+"personal-care--optical-and-eyeglass-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -118559,7 +118579,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"dental-vision-and-hearing--optometry-and-ophthalmology"
+],
+"fix_note": "Dec 27 Sarge: also shelved on optical-and-eyeglass-repair."
 },
 {
 "id": "JE-2571",
@@ -155705,9 +155729,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"dental-vision-and-hearing--optometry-and-ophthalmology"
+"dental-vision-and-hearing--optometry-and-ophthalmology",
+"personal-care--optical-and-eyeglass-repair"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientConnectorSSLError)",
 "official": {
@@ -155725,7 +155750,13 @@
 }
 ]
 },
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"shelves_was": [
+"dental-vision-and-hearing--optometry-and-ophthalmology"
+],
+"fix_note": "Dec 27 Sarge: also shelved on optical-and-eyeglass-repair.",
+"pulled": true,
+"pull_reason": "Closed: Sears Optical was inside the Watertown Sears at Salmon Run Mall, which closed in 2019 (replaced by Hobby Lobby in 2020; en.wikipedia.org/wiki/Salmon_Run_Mall). Dec 27 Sarge."
 },
 {
 "id": "JE-3493",
@@ -161843,7 +161874,7 @@
 {
 "id": "JE-3693",
 "name": "Perry Optical Vision Center II",
-"category": "Clothing",
+"category": "Optometry & ophthalmology",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1125 Arsenal St, Watertown, NY 13601-2184",
@@ -161852,8 +161883,8 @@
 "description": "Clothing store in Watertown",
 "hours": "Mon-Fri 9:00-5:00; Sat 9:00-12:00",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Clothing",
+"lane": "Dental, Vision & Hearing",
+"sub": "Optometry & ophthalmology",
 "delivery": null,
 "title": "Perry Optical Vision Center II",
 "what": "Clothing store in Watertown",
@@ -161868,7 +161899,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--clothing"
+"dental-vision-and-hearing--optometry-and-ophthalmology",
+"personal-care--optical-and-eyeglass-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -161880,7 +161912,15 @@
 "Care Credit"
 ],
 "checked_url": "https://perryopticalny.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Shopping & Retail",
+"sub_was": "Clothing",
+"category_was": "Clothing",
+"shelves_was": [
+"shopping-and-retail--clothing"
+],
+"moved_from": "Clothing",
+"fix_note": "Dec 27 Sarge: optical shop was shelved under Clothing; moved to Optometry & ophthalmology."
 },
 {
 "id": "JE-3694",
@@ -213245,7 +213285,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"dental-vision-and-hearing--optometry-and-ophthalmology"
+"dental-vision-and-hearing--optometry-and-ophthalmology",
+"personal-care--optical-and-eyeglass-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -213266,7 +213307,11 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"dental-vision-and-hearing--optometry-and-ophthalmology"
+],
+"fix_note": "Dec 27 Sarge: also shelved on optical-and-eyeglass-repair."
 },
 {
 "id": "JE-5065",
@@ -214676,7 +214721,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"outdoor-adventure--kayaking"
+"outdoor-adventure--kayaking",
+"outdoor-adventure--canoeing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -214692,7 +214738,11 @@
 },
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"outdoor-adventure--kayaking"
+],
+"fix_note": "Dec 27 Sarge: also shelved on canoeing."
 },
 {
 "id": "JE-5094",
@@ -289816,14 +289866,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"outdoor-adventure--kayaking"
+"outdoor-adventure--kayaking",
+"outdoor-adventure--canoeing"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.kdkayakrentals.com/",
 "fill_note": "detail read from the org's own site",
-"overview": "The page identifies the business as KD Kayak Rentals LLC. The provided text does not describe its services."
+"overview": "The page identifies the business as KD Kayak Rentals LLC. The provided text does not describe its services.",
+"shelves_was": [
+"outdoor-adventure--kayaking"
+],
+"fix_note": "Dec 27 Sarge: also shelved on canoeing."
 },
 {
 "id": "JE-6797",
@@ -329823,13 +329878,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"outdoor-adventure--kayaking"
+"outdoor-adventure--kayaking",
+"outdoor-adventure--canoeing"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.boomerangbikeandkayakrental.com",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"outdoor-adventure--kayaking"
+],
+"fix_note": "Dec 27 Sarge: also shelved on canoeing."
 },
 {
 "id": "JE-7842",
