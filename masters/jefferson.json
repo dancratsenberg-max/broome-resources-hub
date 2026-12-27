@@ -199017,7 +199017,7 @@
 "address": "544 Newell St, Watertown, NY 13601",
 "phone": "(315) 785-7772; 315-788-7772 (2026 guide — one digit differs, unconfirmed)",
 "source": "https://www.watertown-ny.gov/departments/citibus/CivilRights",
-"description": "Transportation - municipal bus service in Watertown.",
+"description": "Transportation - municipal bus service in Watertown. Learning to ride: CitiBus has run travel trainings on how to use the bus (City Transportation Commission minutes, 2023 and 2024). Call 315-785-7772 to ask about one.",
 "hours": "Mon-Fri 7:00 AM-5:40 PM; Sat 9:40 AM-5:00 PM",
 "schedule": null,
 "lane": "Transportation & Getting Around",
@@ -199037,7 +199037,8 @@
 "fallbackFor": "",
 "shelves": [
 "transportation-and-getting-around--public-buses-and-bus-stops",
-"food-assistance--grocery-shopping-assistance"
+"food-assistance--grocery-shopping-assistance",
+"transportation-and-getting-around--travel-training"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -199049,10 +199050,13 @@
 "refresh_card": true,
 "verification": "Phone checked against the City of Watertown's published CitiBus numbers (watertown-ny.gov/paratransit and /directory/citibus, checked Dec 15, 2026): paratransit (315) 755-PARA (7272), main (315) 785-7772.",
 "shelves_was": [
-"transportation-and-getting-around--public-buses-and-bus-stops"
+"transportation-and-getting-around--public-buses-and-bus-stops",
+"food-assistance--grocery-shopping-assistance"
 ],
 "date_checked_was": "Dec 15, 2026",
-"entry_note": "READY lane batch 1 Dec 22 | READY lane RL4 Dec 22"
+"entry_note": "READY lane batch 1 Dec 22 | READY lane RL4 Dec 22",
+"description_was": "Transportation - municipal bus service in Watertown.",
+"fix_note": " Dec 26: cross-shelved to Travel training (Sarge); source watertown-ny.gov Transportation Commission minutes 04-19-2023 and 02-21-2024; call-ahead wording."
 },
 {
 "id": "JE-4702",
@@ -467895,5 +467899,27 @@
 "source": "USPS (news.usps.com and usps.com locator glossary), read Dec 26, 2026",
 "added": "2026-12-26",
 "fix_note": "Dec 26: new listing (Sarge) — Jefferson mail-and-an-address shelf was empty. Which Watertown office handles General Delivery is not stated by an official source, so the card says to ask."
+},
+{
+"id": "JE-SA15",
+"name": "Free court interpreters — NYS Unified Court System (Office of Language Access)",
+"lane": "Legal Help & Rights",
+"sub": "Help in your language",
+"category": "Help in your language",
+"shelves": [
+"legal-help-and-rights--help-in-your-language"
+],
+"address": "",
+"town": "",
+"county": "Jefferson",
+"phone": "646-386-5670",
+"website": "https://www.nycourts.gov/help/representing-yourself-court/language-help-interpreters",
+"description": "If you don't speak English well, or are deaf or hard of hearing, New York courts give you an interpreter for free, in more than 100 languages. Ask as early as you can: tell the court clerk when you file papers, say so at your first court date, or call the court ahead of time. Questions: Office of Language Access, 646-386-5670 or courtinterpreter@nycourts.gov.",
+"verification": "verified",
+"checked_url": "https://www.nycourts.gov/help/representing-yourself-court/language-help-interpreters ; https://nycourts.gov/COURTINTERPRETER/contactus.shtml",
+"source": "https://www.nycourts.gov/help/representing-yourself-court/language-help-interpreters",
+"date_checked": "2026-12-26",
+"added": "2026-12-26",
+"fix_note": "Dec 26: new listing (Sarge). Statewide court rule (Part 217), applies in every county court. Help-in-your-language shelf was empty."
 }
 ]
