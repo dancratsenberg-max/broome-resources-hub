@@ -208451,7 +208451,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"healthcare--kidney-care-nephrology"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -221343,7 +221344,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"technology-and-communications--cable-providers"
+"technology-and-communications--cable-providers",
+"technology-and-communications--internet-providers"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -236914,7 +236916,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"professional-and-business-services--chambers-of-commerce"
+"professional-and-business-services--chambers-of-commerce",
+"community-organizations-leaders-and-groups--chambers-of-commerce"
 ],
 "date_checked": "2026-12-26",
 "placed_by": "",
@@ -253316,7 +253319,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"technology-and-communications--cable-providers"
+"technology-and-communications--cable-providers",
+"technology-and-communications--internet-providers"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -259823,7 +259827,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--healthcare"
+"healthcare--healthcare",
+"healthcare--kidney-care-nephrology"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -374065,7 +374070,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"clubs-and-shared-interests--outdoor-clubs"
+"clubs-and-shared-interests--outdoor-clubs",
+"outdoor-adventure--canoeing"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -549471,20 +549477,20 @@
 {
 "id": "P-23107",
 "name": "Binghamton University Lactation Space - Mamava Pod",
-"category": "Hair salons",
+"category": "Lactation support",
 "county": "Broome",
 "town": "Binghamton",
 "address": "University Union West, 2nd Floor, 4400 Vestal Parkway East, Binghamton",
 "phone": "607-777-3300",
 "source": "https://www.binghamton.edu/services/union/services/",
-"description": "Lactation facility for student parents: a private, reservable Mamava Pod lactation space in the University Union (Union West, 2nd floor, across from the Dean of Students Office) for nursing/pumping parents, listed on BU's Resources for Students who are Parents page. Reserve/access by emailing union@binghamton.edu or calling 607-777-3300.",
+"description": "Breastfeeding / lactation support.",
 "hours": "",
 "schedule": null,
-"lane": "Personal Care",
-"sub": "Hair salons",
+"lane": "Pregnancy & New Parents",
+"sub": "Lactation support",
 "delivery": null,
 "title": "Binghamton University Lactation Space - Mamava Pod",
-"what": "Lactation facility for student parents: a private, reservable Mamava Pod lactation space in the University Union (Union West, 2nd floor, across from the Dean of Students Office) for nursing/pumping parents, listed on BU's Resources for Students who are Parents page. Reserve/access by emailing union@binghamton.edu or calling 607-777-3300.",
+"what": "Breastfeeding / lactation support.",
 "who": "New mothers",
 "website": "https://www.binghamton.edu/services/union/services/",
 "email": "union@binghamton.edu",
@@ -549496,7 +549502,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"pregnancy-and-new-parents--lactation-support"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -549505,7 +549511,18 @@
 "Private lactation space"
 ],
 "checked_url": "https://www.binghamton.edu/services/union/services/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Personal Care",
+"sub_was": "Hair salons",
+"category_was": "Hair salons",
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"moved_from": [
+"personal-care--hair-salons"
+],
+"description_was": "Lactation facility for student parents: a private, reservable Mamava Pod lactation space in the University Union (Union West, 2nd floor, across from the Dean of Students Office) for nursing/pumping parents, listed on BU's Resources for Students who are Parents page. Reserve/access by emailing union@binghamton.edu or calling 607-777-3300.",
+"fix_note": "Dec 27 Sarge: was shelved under Hair salons; moved to pregnancy-and-new-parents--lactation-support."
 },
 {
 "id": "P-23108",
@@ -613112,20 +613129,20 @@
 {
 "id": "P-24690",
 "name": "Fresenius Kidney Care UHS Park Avenue",
-"category": "Primary care",
+"category": "Dialysis",
 "county": "Broome",
 "town": null,
 "address": "65 Pennsylvania Ave STE 207",
 "phone": "800-881-5101",
 "source": "https://www.freseniuskidneycare.com/",
-"description": "Kidney care and dialysis center — chronic kidney disease and dialysis treatment (Fresenius Kidney Care)",
+"description": "Kidney dialysis center.",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
-"sub": "Primary care",
+"sub": "Dialysis",
 "delivery": null,
 "title": "Fresenius Kidney Care UHS Park Avenue",
-"what": "Kidney care and dialysis center — chronic kidney disease and dialysis treatment (Fresenius Kidney Care)",
+"what": "Kidney dialysis center.",
 "who": "People with chronic kidney disease and end stage renal disease",
 "website": "https://www.freseniuskidneycare.com/",
 "email": "",
@@ -613137,12 +613154,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care",
-"parks-and-outdoor-places--public-parks"
+"healthcare--dialysis"
 ],
 "date_checked": "",
 "placed_by": "",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care",
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks",
+"healthcare--primary-care"
+],
+"description_was": "Kidney care and dialysis center — chronic kidney disease and dialysis treatment (Fresenius Kidney Care)",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to healthcare--dialysis."
 },
 {
 "id": "P-24691",
@@ -659437,7 +659466,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--fabric-and-sewing"
+"shopping-and-retail--fabric-and-sewing",
+"arts-culture-and-hands-on--craft-workshops"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -752231,7 +752261,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"professional-and-business-services--chambers-of-commerce"
+"professional-and-business-services--chambers-of-commerce",
+"community-organizations-leaders-and-groups--chambers-of-commerce"
 ],
 "date_checked": "",
 "placed_by": ""
@@ -764293,7 +764324,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"clubs-and-shared-interests--fraternal-organizations"
+"clubs-and-shared-interests--fraternal-organizations",
+"public-facilities-and-utilities--community-meeting-rooms"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -826801,7 +826833,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--charities"
+"community-organizations-leaders-and-groups--charities",
+"pregnancy-and-new-parents--lactation-support"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -957961,7 +957994,8 @@
 "fallbackFor": "",
 "shelves": [
 "outdoor-adventure--outdoor-adventure",
-"outdoor-adventure--kayaking"
+"outdoor-adventure--kayaking",
+"outdoor-adventure--canoeing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "filing pass Dec 14 (unverified)",

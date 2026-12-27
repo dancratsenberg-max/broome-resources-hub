@@ -3730,7 +3730,8 @@
 "fallbackFor": "",
 "shelves": [
 "event-venues-and-services--event-halls",
-"who-do-i-call--halls-and-rooms-to-rent"
+"who-do-i-call--halls-and-rooms-to-rent",
+"event-venues-and-services--event-venues-and-services"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -7983,7 +7984,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--appliances"
+"shopping-and-retail--appliances",
+"home-property-and-trades--appliance-repair"
 ],
 "date_checked": "",
 "placed_by": ""
@@ -11680,7 +11682,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--service-clubs"
+"community-organizations-leaders-and-groups--service-clubs",
+"public-facilities-and-utilities--community-meeting-rooms"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -16781,7 +16784,8 @@
 "fallbackFor": "",
 "shelves": [
 "event-venues-and-services--event-halls",
-"who-do-i-call--halls-and-rooms-to-rent"
+"who-do-i-call--halls-and-rooms-to-rent",
+"event-venues-and-services--event-venues-and-services"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -31094,20 +31098,20 @@
 {
 "id": "TI-0794",
 "name": "Teri's Handmade Crafts",
-"category": "Trucking & freight",
+"category": "Gifts",
 "county": "Tioga",
 "town": "Owego",
 "address": "58 North Ave, Owego, NY 13827",
 "phone": "",
 "source": "",
-"description": "Trucking / hauling business in Owego, Tioga County.",
+"description": "Handmade crafts and gifts.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Shopping & Retail",
+"sub": "Gifts",
 "delivery": null,
 "title": "Teri's Handmade Crafts",
-"what": "Trucking / hauling business in Owego, Tioga County.",
+"what": "Handmade crafts and gifts.",
 "who": "",
 "website": "",
 "email": "",
@@ -31119,10 +31123,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"shopping-and-retail--gifts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking / hauling business in Owego, Tioga County.",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to shopping-and-retail--gifts."
 },
 {
 "id": "TI-0795",
@@ -36916,20 +36931,20 @@
 {
 "id": "TI-0941",
 "name": "American Craft Furniture Inc.",
-"category": "Trucking & freight",
+"category": "Furniture",
 "county": "Tioga",
 "town": "Owego",
 "address": "30 Elm St, Owego, NY 13827-1314",
 "phone": "",
 "source": "https://thejoyofsox.org",
-"description": "Trucking / hauling business in Owego, Tioga County.",
+"description": "Furniture maker.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Shopping & Retail",
+"sub": "Furniture",
 "delivery": null,
 "title": "American Craft Furniture Inc.",
-"what": "Trucking / hauling business in Owego, Tioga County.",
+"what": "Furniture maker.",
 "who": "",
 "website": "https://thejoyofsox.org",
 "email": "",
@@ -36941,7 +36956,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"shopping-and-retail--furniture"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -36954,7 +36969,18 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1922-02-04 (DOS ID 16626; listed as “AMERICAN CRAFT FURNITURE INC.”)."
 ]
-}
+},
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking / hauling business in Owego, Tioga County.",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to shopping-and-retail--furniture."
 },
 {
 "id": "TI-0942",
@@ -39802,7 +39828,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--appliances"
+"shopping-and-retail--appliances",
+"home-property-and-trades--appliance-repair"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -52698,20 +52725,20 @@
 {
 "id": "TI-1338",
 "name": "A Crafty Night Out LLC",
-"category": "Trucking & freight",
+"category": "Craft workshops",
 "county": "Tioga",
 "town": "Apalachin",
 "address": "6793 NY-434, Apalachin, NY 13732",
 "phone": "607-689-2782",
 "source": "",
-"description": "Trucking / hauling business in Apalachin, Tioga County.",
+"description": "Craft workshops.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Arts Culture & Hands On",
+"sub": "Craft workshops",
 "delivery": null,
 "title": "A Crafty Night Out LLC",
-"what": "Trucking / hauling business in Apalachin, Tioga County.",
+"what": "Craft workshops.",
 "who": "",
 "website": "",
 "email": "",
@@ -52723,10 +52750,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"arts-culture-and-hands-on--craft-workshops"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking / hauling business in Apalachin, Tioga County.",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to arts-culture-and-hands-on--craft-workshops."
 },
 {
 "id": "TI-1339",
@@ -59967,20 +60005,20 @@
 {
 "id": "TI-1521",
 "name": "StitchedCrafts",
-"category": "Trucking & freight",
+"category": "Gifts",
 "county": "Tioga",
 "town": "Berkshire",
 "address": "27 Railroad Ave, Berkshire, NY 13736",
 "phone": "",
 "source": "https://www.stitch-crafts.com/",
-"description": "Trucking / hauling business in Berkshire, Tioga County.",
+"description": "Handmade crafts and gifts.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Shopping & Retail",
+"sub": "Gifts",
 "delivery": null,
 "title": "StitchedCrafts",
-"what": "Trucking / hauling business in Berkshire, Tioga County.",
+"what": "Handmade crafts and gifts.",
 "who": "",
 "website": "https://www.stitch-crafts.com/",
 "email": "",
@@ -59992,10 +60030,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"shopping-and-retail--gifts"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking / hauling business in Berkshire, Tioga County.",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to shopping-and-retail--gifts."
 },
 {
 "id": "TI-1522",
@@ -67895,7 +67944,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--foundations"
+"community-organizations-leaders-and-groups--foundations",
+"volunteering-and-giving--foundations-and-grantmakers"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -68274,7 +68324,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--foundations"
+"community-organizations-leaders-and-groups--foundations",
+"volunteering-and-giving--foundations-and-grantmakers"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -97396,7 +97447,8 @@
 "fallbackFor": "",
 "shelves": [
 "community-organizations-leaders-and-groups--associations",
-"public-bodies-and-civic-participation--civic-associations"
+"public-bodies-and-civic-participation--civic-associations",
+"public-facilities-and-utilities--community-meeting-rooms"
 ],
 "date_checked": "",
 "placed_by": "filing pass Dec 14 (unverified)"
@@ -108208,7 +108260,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--foundations"
+"community-organizations-leaders-and-groups--foundations",
+"volunteering-and-giving--foundations-and-grantmakers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -108243,7 +108296,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--foundations"
+"community-organizations-leaders-and-groups--foundations",
+"volunteering-and-giving--foundations-and-grantmakers"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -108313,7 +108367,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--foundations"
+"community-organizations-leaders-and-groups--foundations",
+"volunteering-and-giving--foundations-and-grantmakers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -108371,7 +108426,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--foundations"
+"community-organizations-leaders-and-groups--foundations",
+"volunteering-and-giving--foundations-and-grantmakers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -112578,7 +112634,12 @@
 "dental-vision-and-hearing--dentists"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — local place in Endicott (Broome County), not Tioga County.",
+"moved_from": [
+"dental-vision-and-hearing--dentists"
+]
 },
 {
 "id": "TI-2995",
@@ -137698,7 +137759,12 @@
 "date_checked": "2026-12-23",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.servpro.com/locations/ny/servpro-of-broome-cortland-chenango-tompkins-tioga-chemung-schuyler-counties"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.servpro.com/locations/ny/servpro-of-broome-cortland-chenango-tompkins-tioga-chemung-schuyler-counties",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — local place in Binghamton (Broome County), not Tioga County.",
+"moved_from": [
+"home-property-and-trades--mold-remediation"
+]
 },
 {
 "id": "TI-3686",
@@ -137773,7 +137839,12 @@
 "Fire damage repair and restoration"
 ],
 "checked_url": "https://www.servpro.com/locations/ny/servpro-of-broome-cortland-chenango-tompkins-tioga-chemung-schuyler-counties/services/fire-damage",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — local place in Binghamton (Broome County), not Tioga County.",
+"moved_from": [
+"home-property-and-trades--damage-restoration"
+]
 },
 {
 "id": "TI-3689",
@@ -138047,7 +138118,12 @@
 ],
 "checked_url": "https://www.nyuhs.org/care-treatment/dental",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — local place in Binghamton (Broome County), not Tioga County.",
+"moved_from": [
+"dental-vision-and-hearing--dentists"
+]
 },
 {
 "id": "TI-3697",
@@ -154554,7 +154630,12 @@
 "Free estimates"
 ],
 "checked_url": "https://gutterprony.com/contact.html",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — local place in Endwell (Broome County), not Tioga County.",
+"moved_from": [
+"home-property-and-trades--gutters"
+]
 },
 {
 "id": "TI-K057",
@@ -154785,7 +154866,12 @@
 "Custom guitar effects pedals"
 ],
 "checked_url": "https://davidrossmusicalinstruments.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — local place in Binghamton (Broome County), not Tioga County.",
+"moved_from": [
+"shopping-and-retail--books-and-music-stores"
+]
 },
 {
 "id": "TI-K062",
@@ -172288,7 +172374,12 @@
 "added": "2026-12-14",
 "hours": "Mon–Fri 8 AM–5 PM, by appointment",
 "search_refresh": true,
-"hours_source": "own source per T-1 (Dec 20)"
+"hours_source": "own source per T-1 (Dec 20)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — local place in Vestal (Broome County), not Tioga County.",
+"moved_from": [
+"healthcare--podiatry"
+]
 },
 {
 "id": "TI-4634",
@@ -177331,7 +177422,8 @@
 "sub": "Help starting or running a business",
 "category": "Help starting or running a business",
 "shelves": [
-"professional-and-business-services--help-starting-or-running-a-business"
+"professional-and-business-services--help-starting-or-running-a-business",
+"professional-and-business-services--bookkeeping-and-payroll"
 ],
 "source": "",
 "schedule": null,
@@ -177381,7 +177473,8 @@
 "sub": "Help starting or running a business",
 "category": "Help starting or running a business",
 "shelves": [
-"professional-and-business-services--help-starting-or-running-a-business"
+"professional-and-business-services--help-starting-or-running-a-business",
+"professional-and-business-services--bookkeeping-and-payroll"
 ],
 "source": "",
 "schedule": null,
@@ -180319,7 +180412,8 @@
 "fallbackFor": "",
 "shelves": [
 "employment-and-careers--vocational-training",
-"state-programs--jobs-school-and-training"
+"state-programs--jobs-school-and-training",
+"employment-and-careers--apprenticeships"
 ],
 "placed_by": "Sarge Dec 22 (program sweep, verified Dec 18-19)",
 "cross_shelved": [
