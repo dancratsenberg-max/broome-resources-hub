@@ -454,4 +454,8 @@ if __name__ == '__main__':
     else:
         init(c, sys.argv[3] if len(sys.argv) > 3 else None) if cmd == 'init' else build(c)
     sys.path.insert(0, 'tools'); import ga_tag; ga_tag.stamp(c); import county_line; county_line.stamp(c)   # GEM-3, Dec 26   # each county's own Google Analytics tag on any page just written
+    try:  # Dec 27 Sarge: shelf header counts refresh on every build (they went stale between builds)
+        import glob as _g, sub_universal as _su; _t, _f = _su.shell_parts(c)
+        for _p in sorted(_g.glob(f'sites/{c}/sub/*.html')): _su.convert(_p, _t, _f)
+    except Exception as _e: print('sub_universal recount failed:', _e)
     import wiki_disclaimer; wiki_disclaimer.disclaimer_page(c); wiki_disclaimer.stamp(c); wiki_disclaimer.quick_exit(c); import unlink_pulled; unlink_pulled.run(c)   # Dec 24 (Dan): disclaimer link on every wiki page
