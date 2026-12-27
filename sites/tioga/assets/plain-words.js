@@ -62,3 +62,29 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 })();
+
+/* tel-links (Sarge, Dec 26; Deeds ruling C-6: a number you can't tap is a broken door).
+   Turns plain 10-digit US phone numbers in page text into tap-to-call links. Skips existing links,
+   form fields, code and scripts. Only full 10-digit numbers match, so 3-digit lines are never touched. */
+(function(){
+  if(window.__telLinks)return;window.__telLinks=1;
+  var RE=/(^|[^\d])(\(?([2-9]\d{2})\)?[ .\u2011-]?([2-9]\d{2})[.\u2011-](\d{4}))(?!\d)/g;
+  var SKIP={A:1,SCRIPT:1,STYLE:1,TEXTAREA:1,INPUT:1,SELECT:1,OPTION:1,CODE:1,PRE:1,BUTTON:1,LABEL:1,TITLE:1};
+  function ok(n){for(var p=n.parentNode;p&&p.nodeType===1;p=p.parentNode){if(SKIP[p.nodeName]||p.isContentEditable||(p.hasAttribute&&p.hasAttribute('data-no-tel')))return false;}return true;}
+  function run(root){
+    var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),list=[],n;
+    while((n=w.nextNode())){if(/\d{3}.?\d{4}/.test(n.nodeValue)&&ok(n))list.push(n);}
+    list.forEach(function(t){
+      var s=t.nodeValue,last=0,f=document.createDocumentFragment(),m,hit=false;RE.lastIndex=0;
+      while((m=RE.exec(s))){
+        var start=m.index+m[1].length;hit=true;
+        f.appendChild(document.createTextNode(s.slice(last,start)));
+        var a=document.createElement('a');a.href='tel:+1'+m[3]+m[4]+m[5];a.textContent=m[2];f.appendChild(a);
+        last=start+m[2].length;
+      }
+      if(!hit)return;f.appendChild(document.createTextNode(s.slice(last)));t.parentNode.replaceChild(f,t);
+    });
+  }
+  function go(){try{run(document.body);}catch(e){}}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
