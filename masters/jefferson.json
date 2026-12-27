@@ -205190,10 +205190,12 @@
 "shelves": [
 "environmental-services--environmental-testing"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"pulled": true,
+"pull_reason": "Wrong county: Binghamton (Broome) firm, 58 Exchange St; no Jefferson office found (Greater Binghamton Chamber listing, Broome HNP guide). Dec 26 Sarge."
 },
 {
 "id": "JE-4866",
@@ -467932,5 +467934,47 @@
 "date_checked": "2026-12-26",
 "added": "2026-12-26",
 "fix_note": "Dec 26: new listing (Sarge). Statewide court rule (Part 217), applies in every county court. Help-in-your-language shelf was empty."
+},
+{
+"lane": "End-of-Life & Remembrance",
+"sub": "Cemeteries",
+"category": "Cemeteries",
+"shelves": [
+"end-of-life-and-remembrance--cemeteries"
+],
+"id": "JE-SA16",
+"name": "Clayton Cemetery",
+"address": "James St, Clayton, NY",
+"town": "Clayton",
+"county": "Jefferson",
+"phone": "",
+"website": "",
+"description": "Not-for-profit cemetery in the NYS Department of State cemetery directory (CEMID 23006). Town of Clayton. Village/city: Clayton. Coordinates: 44.22651501, -76.07781954.",
+"verification": "verified",
+"source": "NYS Department of State cemetery directory (same data set as the other Jefferson CEMID cards)",
+"date_checked": "2026-12-26",
+"added": "2026-12-26",
+"fix_note": "Dec 26: moved over from Broome P-18989 (pulled there as wrong county); Jefferson master was missing it (Sarge)."
+},
+{
+"lane": "End-of-Life & Remembrance",
+"sub": "Cemeteries",
+"category": "Cemeteries",
+"shelves": [
+"end-of-life-and-remembrance--cemeteries"
+],
+"id": "JE-SA17",
+"name": "Depauville Memorial Cemetery",
+"address": "Amelia St, Depauville, NY",
+"town": "Depauville",
+"county": "Jefferson",
+"phone": "",
+"website": "",
+"description": "Not-for-profit cemetery in the NYS Department of State cemetery directory (CEMID 23007). Town of Clayton. Coordinates: 44.13977993, -76.06460064.",
+"verification": "verified",
+"source": "NYS Department of State cemetery directory (same data set as the other Jefferson CEMID cards)",
+"date_checked": "2026-12-26",
+"added": "2026-12-26",
+"fix_note": "Dec 26: moved over from Broome P-18990 (pulled there as wrong county); Jefferson master was missing it (Sarge)."
 }
 ]
