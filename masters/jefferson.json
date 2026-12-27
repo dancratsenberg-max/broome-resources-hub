@@ -15018,7 +15018,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -15042,7 +15043,11 @@
 },
 "phone_was": "+13156865731",
 "date_checked_was": "2026-12-14",
-"entry_note": "Fax org-match Dec 22"
+"entry_note": "Fax org-match Dec 22",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-0435",
@@ -18194,14 +18199,19 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--public-and-private-schools",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "http://www.1000islandsschools.org/site/default.aspx?pageid=1",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.1000islandschools.org"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.1000islandschools.org",
+"shelves_was": [
+"education-and-learning--public-and-private-schools"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-0515",
@@ -25610,7 +25620,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--public-and-private-schools",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -25636,7 +25647,11 @@
 "Afterschool program"
 ],
 "checked_url": "https://www.gblions.org/about/index",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"education-and-learning--public-and-private-schools"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-0701",
@@ -27183,7 +27198,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -27199,7 +27215,11 @@
 },
 "overview": "The provided page is a Facebook login screen for the TBJFD page.",
 "checked_url": "https://www.facebook.com/login/?next=https://www.facebook.com/TBJFD",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-0740",
@@ -58415,7 +58435,7 @@
 "address": "100 Locke St, Dexter, NY 13634",
 "phone": "315-639-6271",
 "source": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FDexterVFD17",
-"description": "Home service or repair business in Dexter",
+"description": "Volunteer fire department in Dexter.",
 "hours": "",
 "schedule": null,
 "lane": "Government & Public Services",
@@ -58434,7 +58454,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -58455,7 +58476,12 @@
 ]
 },
 "checked_url": "https://www.facebook.com/login/?next=https://www.facebook.com/DexterVFD17",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name). Dec 27: description said \"home service or repair business\" (Sarge).",
+"description_was": "Home service or repair business in Dexter"
 },
 {
 "id": "JE-1114",
@@ -58466,7 +58492,7 @@
 "address": "100 Locke St, Dexter, NY 13634-3173",
 "phone": "315-639-3054",
 "source": "",
-"description": "Home service or repair business in Dexter",
+"description": "Fire department in Dexter.",
 "hours": "",
 "schedule": null,
 "lane": "Government & Public Services",
@@ -58489,7 +58515,9 @@
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.townofbrownville.org"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.townofbrownville.org",
+"description_was": "Home service or repair business in Dexter",
+"fix_note": " Dec 27: generic scrape description \"Home service or repair business in Dexte\" was wrong for a fire company (Sarge)."
 },
 {
 "id": "JE-1115",
@@ -68366,7 +68394,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -68388,7 +68417,11 @@
 },
 "overview": "The link points to a Facebook page identified as Chaumont Volunteer Fire Department. The page content is not available in the provided text.",
 "checked_url": "https://www.facebook.com/login/?next=https://www.facebook.com/Chaumont-Volunteer-FireDepartment-227911064000",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-1369",
@@ -79575,7 +79608,7 @@
 "address": "24527 County Route 138, Calcium, NY 13616-2114",
 "phone": "315-782-6575",
 "source": "http://calcium-fire-dept.tripod.com",
-"description": "Home service or repair business in Calcium",
+"description": "Fire department in Calcium.",
 "hours": "",
 "schedule": null,
 "lane": "Government & Public Services",
@@ -79601,7 +79634,9 @@
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://calcium-fire-dept.tripod.com",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.townofleray.gov/emergency-services"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.townofleray.gov/emergency-services",
+"description_was": "Home service or repair business in Calcium",
+"fix_note": " Dec 27: generic scrape description \"Home service or repair business in Calci\" was wrong for a fire company (Sarge)."
 },
 {
 "id": "JE-1657",
@@ -80781,7 +80816,7 @@
 "address": "25082 County Route 16, Evans Mills, NY 13637-4149",
 "phone": "315-629-6041",
 "source": "",
-"description": "Home service or repair business in Evans Mills",
+"description": "Volunteer fire department in Evans Mills.",
 "hours": "",
 "schedule": null,
 "lane": "Government & Public Services",
@@ -80800,11 +80835,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.211cny.com/resource/pamelia-fire-department"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.211cny.com/resource/pamelia-fire-department",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name). Dec 27: generic scrape description \"Home service or repair business in Evans\" was wrong for a fire company (Sarge).",
+"description_was": "Home service or repair business in Evans Mills"
 },
 {
 "id": "JE-1687",
@@ -104403,7 +104444,7 @@
 "address": "753 Waterman Dr, Watertown, NY 13601",
 "phone": "315-786-2654",
 "source": "http://www.jeffersoncountyny.gov/",
-"description": "Home service or repair business in Watertown",
+"description": "Jefferson County Fire Coordinator's office in Watertown.",
 "hours": "Monday through Friday, 8 am to 4:00 pm",
 "schedule": null,
 "lane": "Government & Public Services",
@@ -104425,7 +104466,9 @@
 "government-and-public-services--emergency-management"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"description_was": "Home service or repair business in Watertown",
+"fix_note": " Dec 27: generic scrape description \"Home service or repair business in Water\" was wrong for a fire company (Sarge)."
 },
 {
 "id": "JE-2253",
@@ -125994,7 +126037,7 @@
 "address": "224 S Massey St, Watertown, NY 13601-3204",
 "phone": "315-785-7800",
 "source": "https://www.watertown-ny.gov/departments/FireDepartment",
-"description": "Volunteer fire or EMS company in Watertown",
+"description": "City of Watertown Fire Department, Station 1.",
 "hours": "24 Hours / 7 Days",
 "schedule": null,
 "lane": "Government & Public Services",
@@ -126019,7 +126062,9 @@
 "placed_by": "",
 "overview": "The City of Watertown Fire Department.",
 "checked_url": "https://www.watertown-ny.gov/departments/FireDepartment",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"description_was": "Volunteer fire or EMS company in Watertown",
+"fix_note": " Dec 27: description said \"volunteer fire company\"; it is the city fire department (Sarge)."
 },
 {
 "id": "JE-2754",
@@ -148515,7 +148560,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--public-and-private-schools",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-19",
 "placed_by": " | Dec 19 Sarge: registration lines added from the district registration page.",
@@ -148535,7 +148581,11 @@
 }
 ]
 },
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"shelves_was": [
+"education-and-learning--public-and-private-schools"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-3309",
@@ -151618,12 +151668,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ServerDisconnectedError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-3383",
@@ -230063,7 +230118,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--public-and-private-schools",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -230072,7 +230128,11 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "PHILADELPHIA",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"education-and-learning--public-and-private-schools"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-5429",
@@ -231921,7 +231981,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--public-and-private-schools",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -231930,7 +231991,11 @@
 "fill_note": "detail read from the org's own site",
 "phone_was": "(315) 493-5000",
 "date_checked_was": "2026-12-14",
-"entry_note": "502 build pass Dec 22"
+"entry_note": "502 build pass Dec 22",
+"shelves_was": [
+"education-and-learning--public-and-private-schools"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-5467",
@@ -245833,7 +245898,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -245852,7 +245918,11 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5736",
@@ -245882,7 +245952,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -245895,7 +245966,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1958-06-20 (DOS ID 111759; listed as “CHAMPION VOLUNTEER FIRE COMPANY, INC.”)."
 ]
-}
+},
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5737",
@@ -245925,7 +246000,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -245944,7 +246020,11 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.dextervfd.org/contact-us"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.dextervfd.org/contact-us",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5738",
@@ -245974,7 +246054,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -245992,7 +246073,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5740",
@@ -246022,7 +246107,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -246035,7 +246121,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1960-11-10 (DOS ID 133022; listed as “PAMELIA VOLUNTEER FIRE DEPARTMENT, INC.”)."
 ]
-}
+},
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5741",
@@ -246201,7 +246291,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -246222,7 +246313,11 @@
 }
 ]
 },
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5749",
@@ -246285,7 +246380,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -246299,7 +246395,11 @@
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1956-03-05 (DOS ID 104908; listed as “NATURAL BRIDGE VOLUNTEER FIRE COMPANY, INC.”)."
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5752",
@@ -246329,11 +246429,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5753",
@@ -246397,10 +246502,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5756",
@@ -246582,11 +246692,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://villagewestcarthage.digitaltowpathny.gov:10087/content/Departments/View/3"
+"website_check": "found Dec 2026 no-website pass, own source: https://villagewestcarthage.digitaltowpathny.gov:10087/content/Departments/View/3",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5761",
@@ -254251,7 +254366,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--charities"
+"community-organizations-leaders-and-groups--charities",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -254270,7 +254386,11 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf",
+"shelves_was": [
+"community-organizations-leaders-and-groups--charities"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5939",
@@ -254970,7 +255090,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"public-bodies-and-civic-participation--civic-associations"
+"public-bodies-and-civic-participation--civic-associations",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -254991,7 +255112,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"public-bodies-and-civic-participation--civic-associations"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-5958",
@@ -260410,7 +260535,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--charities"
+"community-organizations-leaders-and-groups--charities",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -260423,7 +260549,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1987-05-21 (DOS ID 1172920; listed as “JEFFERSON COUNTY VOLUNTEER FIRECHIEFS AND FIREFIGHTERS ASSOCIATION, INC.”)."
 ]
-}
+},
+"shelves_was": [
+"community-organizations-leaders-and-groups--charities"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-6087",
@@ -262944,7 +263074,8 @@
 "fallbackFor": "",
 "shelves": [
 "safety-and-crisis-help--emergency-medical-services",
-"safety-and-crisis-help--emergency-transportation"
+"safety-and-crisis-help--emergency-transportation",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -262972,7 +263103,12 @@
 },
 "town_was": "NATURAL BRIDGE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"safety-and-crisis-help--emergency-medical-services",
+"safety-and-crisis-help--emergency-transportation"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-6151",
@@ -266279,7 +266415,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--charities"
+"community-organizations-leaders-and-groups--charities",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -266299,7 +266436,11 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/media/Emergency%20Management/2026-12%20Roster%20Report.pdf",
+"shelves_was": [
+"community-organizations-leaders-and-groups--charities"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-6233",
@@ -268719,7 +268860,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"public-bodies-and-civic-participation--civic-associations"
+"public-bodies-and-civic-participation--civic-associations",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -268739,7 +268881,11 @@
 ],
 "checked_url": "https://www.twfd46ny.com/junior-firefighter-program.html",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"shelves_was": [
+"public-bodies-and-civic-participation--civic-associations"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-6289",
@@ -287291,7 +287437,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"safety-and-crisis-help--emergency-medical-services"
+"safety-and-crisis-help--emergency-medical-services",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -287314,7 +287461,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"safety-and-crisis-help--emergency-medical-services"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-6740",
@@ -314289,7 +314440,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--public-and-private-schools",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -314306,7 +314458,11 @@
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Alexandria Central School District provides education in a positive and safe environment that promotes academic excellence.",
 "checked_url": "https://www.alexandriacentral.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"shelves_was": [
+"education-and-learning--public-and-private-schools"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-7453",
@@ -334740,7 +334896,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -334756,7 +334913,11 @@
 },
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-7976",
@@ -355602,7 +355763,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -355621,7 +355783,11 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-8610",
@@ -355651,7 +355817,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--fire-departments"
+"government-and-public-services--fire-departments",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -355665,7 +355832,11 @@
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1953-06-19 (DOS ID 87753; listed as “CLAYTON VOLUNTEER FIRE DEPARTMENT, INC.”)."
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.claytonfireny.gov/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.claytonfireny.gov/",
+"shelves_was": [
+"government-and-public-services--fire-departments"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-8612",
@@ -358255,7 +358426,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--public-and-private-schools",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -358264,7 +358436,11 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "ADAMS CENTER",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"shelves_was": [
+"education-and-learning--public-and-private-schools"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-8693",
@@ -365855,7 +366031,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--nonprofits"
+"community-organizations-leaders-and-groups--nonprofits",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -365880,7 +366057,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"shelves_was": [
+"community-organizations-leaders-and-groups--nonprofits"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-8924",
@@ -366607,7 +366788,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--public-and-private-schools",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -366622,7 +366804,11 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.bhpanthers.org/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.bhpanthers.org/",
+"shelves_was": [
+"education-and-learning--public-and-private-schools"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-8947",
@@ -413073,7 +413259,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--nonprofits"
+"community-organizations-leaders-and-groups--nonprofits",
+"public-bodies-and-civic-participation--school-boards"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -413087,7 +413274,11 @@
 "Holds a NYS Department of Health food service permit (school k-12 food service); last inspected 2026-11-04."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"shelves_was": [
+"community-organizations-leaders-and-groups--nonprofits"
+],
+"fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
 },
 {
 "id": "JE-10833",
@@ -443034,7 +443225,8 @@
 "fallbackFor": "",
 "shelves": [
 "money-bills-and-benefits--tax-credits",
-"state-programs--cash-bills-and-taxes"
+"state-programs--cash-bills-and-taxes",
+"volunteering-and-giving--volunteer-fire-and-ems"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "sarge-statewide-copy-dec24",
@@ -443048,7 +443240,12 @@
 "cross_shelved": [
 "state-programs--cash-bills-and-taxes"
 ],
-"copied_from": "P-1119"
+"copied_from": "P-1119",
+"shelves_was": [
+"money-bills-and-benefits--tax-credits",
+"state-programs--cash-bills-and-taxes"
+],
+"fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
 },
 {
 "id": "JE-B0049",
