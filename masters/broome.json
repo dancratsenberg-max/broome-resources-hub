@@ -1071,7 +1071,7 @@
 "address": "35 Exchange Street, Binghamton, NY 13902 (mailing: PO Box 1906, Binghamton, NY 13902)",
 "phone": "607-723-9491",
 "source": "BHA own Section 8 page",
-"description": "Public housing authority for the City of Binghamton: HUD public housing + Housing Choice Voucher (Section 8).",
+"description": "Public housing authority for the City of Binghamton: HUD public housing + Housing Choice Voucher (Section 8). Landlords: to rent to a tenant with a Section 8 voucher from BHA, call BHA at 607-723-9491. The housing authority inspects the unit and signs the rent agreement with you.",
 "hours": "Mon-Fri 8am-4:30pm",
 "schedule": [
 {
@@ -1117,7 +1117,8 @@
 "fallbackFor": "",
 "shelves": [
 "housing--affordable-housing",
-"vouchers-and-discounts--housing-vouchers"
+"vouchers-and-discounts--housing-vouchers",
+"housing-vouchers-and-application-help--landlord-participation"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -1137,7 +1138,13 @@
 "cross_shelved": [
 "vouchers--housing-vouchers",
 "vouchers-and-discounts--housing-vouchers"
-]
+],
+"shelves_was": [
+"housing--affordable-housing",
+"vouchers-and-discounts--housing-vouchers"
+],
+"description_was": "Public housing authority for the City of Binghamton: HUD public housing + Housing Choice Voucher (Section 8).",
+"fix_note": " Dec 26: cross-shelved to Landlord participation (Sarge). Local housing authority signs up voucher landlords (HUD HCV rule); BHA site was down, so call-ahead wording."
 },
 {
 "id": "P-025",
