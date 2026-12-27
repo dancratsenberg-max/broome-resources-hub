@@ -27,7 +27,16 @@ HEAD_ADD = ('<link rel="stylesheet" href="../assets/hub-glass.css">\n<link rel="
 
 def convert(p, top, foot):
     h = open(p, encoding='utf-8').read()
-    if MARK in h: return 'skip'
+    if MARK in h:
+        # Dec 27 (Sarge): counts were frozen at first conversion; refresh them on every run
+        cards = len(re.findall(r'<details class="lrow"', h))
+        timed = len(re.findall(r'<details class="lrow"[^>]*data-schedule="\[\{', h))
+        stats = (f'<div class="su-stats"><span><b>{cards}</b> listings</span>' +
+                 (f'<span><b>{timed}</b> with known hours</span>' if timed else '') + '</div>')
+        h2 = re.sub(r'<div class="su-stats">.*?</div>', stats, h, count=1, flags=re.S)
+        if h2 != h:
+            open(p, 'w', encoding='utf-8').write(h2); return 'recount'
+        return 'skip'
     hs = h.find('<header class="compact'); ms = h.find('<main class="brh5-workspace"')
     if hs < 0 or ms < 0 or hs > ms: return 'no-landmarks'
     old = h[hs:ms]
