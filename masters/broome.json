@@ -68808,7 +68808,7 @@
 "checked_url": "https://www.olums.com",
 "fill_note": "detail read from the org's own site",
 "pulled": true,
-"merged_into": "P-25544",
+"merged_into": "P-2021",
 "pull_reason": "Dec 27 Sarge: USDOT truck-registration row for OLUM'S OF BINGHAMTON INC, which already has its own verified card (P-25544) on the right shelf; merged.",
 "moved_from": [
 "wholesale-distribution-and-logistics--trucking-and-freight"
@@ -147018,7 +147018,13 @@
 "Appliances"
 ],
 "checked_url": "https://www.olums.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"merged_into": "P-2021",
+"pull_reason": "Dec 27 Sarge: duplicate of P-2021 Olum's Vestal (same address, same phone 607-729-5775); merged.",
+"moved_from": [
+"shopping-and-retail--furniture"
+]
 },
 {
 "id": "P-13225",
@@ -434262,7 +434268,11 @@
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Olum's sells furniture and appliances.",
 "checked_url": "https://www.olums.com/index.html",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"P-13224",
+"P-25544"
+]
 },
 {
 "id": "P-20210",
@@ -649032,10 +649042,13 @@
 "community-organizations-leaders-and-groups--nonprofits"
 ],
 "moved_from": [
-"community-organizations-leaders-and-groups--nonprofits"
+"shopping-and-retail--furniture"
 ],
 "description_was": "PAYING",
-"fix_note": "Dec 27 Sarge: furniture store was shelved under Nonprofits; moved to Furniture."
+"fix_note": "Dec 27 Sarge: furniture store was shelved under Nonprofits; moved to Furniture.",
+"pulled": true,
+"merged_into": "P-2021",
+"pull_reason": "Dec 27 Sarge: duplicate of P-2021 Olum's Vestal (same address, same phone 607-729-5775); merged."
 },
 {
 "id": "P-25545",
