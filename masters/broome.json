@@ -4795,7 +4795,7 @@
 {
 "id": "P-1001",
 "name": "Southern Tier Community Center — School-Age Child Care",
-"category": "Gyms",
+"category": "Before & after school care",
 "county": "Broome",
 "town": "Endicott",
 "address": "1 Clubhouse Rd, Endicott, NY",
@@ -4804,8 +4804,8 @@
 "description": "Before- and after-school school-age child care at the Southern Tier Community Center (a division of the Children's Home of Wyoming Conference; the center also offers a fitness center, gym, pool, and teen nights per the GHS FCU partners page), at STCC and at George F. Johnson, Charles F. Johnson Jr., Homer Brink, Maine Memorial, and Ann G. McGuinness elementary schools, for early-childhood/elementary ages in the Union-Endicott and Maine-Endwell districts (per the ICD directory).",
 "hours": "",
 "schedule": null,
-"lane": "Sports & Active Recreation",
-"sub": "Gyms",
+"lane": "Child Care, Children & Youth",
+"sub": "Before & after school care",
 "delivery": null,
 "title": "Southern Tier Community Center — School-Age Child Care",
 "what": "Before- and after-school school-age child care at the Southern Tier Community Center (a division of the Children's Home of Wyoming Conference; the center also offers a fitness center, gym, pool, and teen nights per the GHS FCU partners page), at STCC and at George F. Johnson, Charles F. Johnson Jr., Homer Brink, Maine Memorial, and Ann G. McGuinness elementary schools, for early-childhood/elementary ages in the Union-Endicott and Maine-Endwell districts (per the ICD directory).",
@@ -4820,9 +4820,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"sports-and-active-recreation--gyms"
+"child-care-children-and-youth--before-and-after-school-care"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -4840,7 +4840,17 @@
 "School-age child care"
 ],
 "checked_url": "https://thestcc.org/programs/school-age-child-care/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Sports & Active Recreation",
+"sub_was": "Gyms",
+"category_was": "Gyms",
+"shelves_was": [
+"sports-and-active-recreation--gyms"
+],
+"moved_from": [
+"sports-and-active-recreation--gyms"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Gyms; moved to Before & after school care."
 },
 {
 "id": "P-10011",
@@ -15948,11 +15958,13 @@
 "shelves": [
 "wholesale-distribution-and-logistics--trucking-and-freight"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (2536 STATE HIGHWAY 206, GREENE, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10291",
@@ -16561,11 +16573,13 @@
 "shelves": [
 "professional-and-business-services--professional-and-business-services"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (47 GENESEE ST, GREENE, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10301",
@@ -17983,11 +17997,13 @@
 "shelves": [
 "groceries-and-food-stores--convenience-stores"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (94 GENESEE ST, GREENE, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10328",
@@ -18561,11 +18577,13 @@
 "shelves": [
 "groceries-and-food-stores--convenience-stores"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (1113 RT 12 S, GREENE, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10338",
@@ -19800,14 +19818,16 @@
 "shelves": [
 "indoor-fun-and-entertainment--bowling"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.greenebowlodrome.com/",
 "fill_note": "detail read from the org's own site",
 "overview": "The page identifies Greene Bowlodrome. It does not state what the place offers.",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (93 S CHENANGO ST, GREENE, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10362",
@@ -20541,7 +20561,7 @@
 "shelves": [
 "sports-and-active-recreation--golf-courses"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Genegantslet Golf Course offers tee time booking.",
@@ -20551,7 +20571,9 @@
 "checked_url": "http://www.gennygolf.com/",
 "fill_note": "detail read from the org's own site",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (686 STATE HWY 12, GREENE, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10375",
@@ -21921,9 +21943,11 @@
 "shelves": [
 "professional-and-business-services--professional-and-business-services"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (562 B County Rd 32, Greene, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10420",
@@ -22008,11 +22032,13 @@
 "shelves": [
 "home-property-and-trades--electrical"
 ],
-"date_checked": "2026-12-21",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Aleut Electric, LLC (419 County Road 32, Greene) is a private, non-union commercial electrical contractor serving Central New York: building management, lighting, power and data, fire alarm and security systems, electrical construction and renovation, ductbanks, and parking-lot and landscape lighting. Phone 607-656-4173. Checked 2026-12-18.",
-"entry_note": "R1 Batch 002"
+"entry_note": "R1 Batch 002",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (419 County Road 32, Greene, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10423",
@@ -22648,9 +22674,11 @@
 "shelves": [
 "professional-and-business-services--professional-and-business-services"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (1590 County Road 9, Greene, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10436",
@@ -23625,12 +23653,14 @@
 "shelves": [
 "home-property-and-trades--carpentry"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Professional & licensed services.",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.iokfoam.com/webapp/p/794/concrete-leveling-and-spray-foam-insulation-in-endicott-ny?page"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.iokfoam.com/webapp/p/794/concrete-leveling-and-spray-foam-insulation-in-endicott-ny?page",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (148 MARTIN RD, GREENE, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10457",
@@ -23919,10 +23949,12 @@
 "shelves": [
 "home-property-and-trades--painting"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.kolbfamilypainting.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.kolbfamilypainting.com/",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (5 South Chenango Street, Greene, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10463",
@@ -24605,9 +24637,11 @@
 "shelves": [
 "professional-and-business-services--professional-and-business-services"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (1703 County Road 32, Greene, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-1048",
@@ -25602,9 +25636,11 @@
 "shelves": [
 "home-property-and-trades--home-property-and-trades"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (1590 County Road 9, Greene, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10499",
@@ -26382,10 +26418,12 @@
 "shelves": [
 "professional-and-business-services--professional-and-business-services"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://tkharrington.com/contact-us"
+"website_check": "found Dec 2026 no-website pass, own source: https://tkharrington.com/contact-us",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (1294 State Hwy 12, Greene, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-10517",
@@ -48815,7 +48853,7 @@
 "shelves": [
 "professional-and-business-services--professional-and-business-services"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -48835,7 +48873,9 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (3782 US HIGHWAY 11, MARATHON, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-1098",
@@ -87436,7 +87476,7 @@
 "shelves": [
 "wholesale-distribution-and-logistics--trucking-and-freight"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -87453,7 +87493,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Tioga County (668 TIONA ROAD, NEWARK VALLEY, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-11943",
@@ -92114,20 +92156,20 @@
 {
 "id": "P-12053",
 "name": "MR ROOTER PLUMBING",
-"category": "Trucking & freight",
+"category": "Plumbing",
 "county": "Broome",
 "town": "Binghamton",
 "address": "1636 NY RTE 12, BINGHAMTON, NY",
 "phone": "607-772-9837",
 "source": "https://www.mrrooter.com/",
-"description": "Trucking & hauling.",
+"description": "Plumbing company.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Home, Property & Trades",
+"sub": "Plumbing",
 "delivery": null,
 "title": "MR ROOTER PLUMBING",
-"what": "Trucking & hauling.",
+"what": "Plumbing company.",
 "who": "",
 "website": "https://www.mrrooter.com/",
 "email": "",
@@ -92139,13 +92181,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"home-property-and-trades--plumbing"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientResponseError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking & hauling.",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to Plumbing."
 },
 {
 "id": "P-12054",
@@ -100452,7 +100505,7 @@
 {
 "id": "P-1223",
 "name": "Whitney Point/Lisle Clothing Bank",
-"category": "Food pantries",
+"category": "Clothing closets",
 "county": "Broome",
 "town": "Lisle",
 "address": "59 Keibel Rd., Lisle, NY",
@@ -100467,8 +100520,8 @@
 "end": "12:00"
 }
 ],
-"lane": "Food Assistance",
-"sub": "Food pantries",
+"lane": "Everyday Essentials",
+"sub": "Clothing closets",
 "delivery": null,
 "title": "Whitney Point/Lisle Clothing Bank",
 "what": "Free clothing bank. It also appears at the same street address and phone as the Whitney Point Food Pantry, under a Lisle address — both versions are shown as published.",
@@ -100483,11 +100536,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"everyday-essentials--clothing-closets",
+"starting-from-zero--clothes"
+],
+"date_checked": "2026-12-27",
+"placed_by": "",
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Food Assistance",
+"sub_was": "Food pantries",
+"category_was": "Food pantries",
+"shelves_was": [
 "food-assistance--food-pantries"
 ],
-"date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"moved_from": [
+"food-assistance--food-pantries"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Food pantries; moved to Clothing closets."
 },
 {
 "id": "P-12230",
@@ -104554,20 +104618,20 @@
 {
 "id": "P-12320",
 "name": "PANKO ELECTRIC",
-"category": "Trucking & freight",
+"category": "Electrical",
 "county": "Broome",
 "town": "Binghamton",
 "address": "1080 CHENANGO ST, BINGHAMTON, NY",
 "phone": "607-722-6455",
 "source": "",
-"description": "Trucking & hauling.",
+"description": "Electrical contractor.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Home, Property & Trades",
+"sub": "Electrical",
 "delivery": null,
 "title": "PANKO ELECTRIC",
-"what": "Trucking & hauling.",
+"what": "Electrical contractor.",
 "who": "",
 "website": "https://pankoelectric.com/",
 "email": "",
@@ -104579,12 +104643,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"home-property-and-trades--electrical"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://pankoelectric.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://pankoelectric.com/",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking & hauling.",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to Electrical."
 },
 {
 "id": "P-12321",
@@ -104775,20 +104850,20 @@
 {
 "id": "P-12326",
 "name": "BLANDING ELECTRIC INC",
-"category": "Trucking & freight",
+"category": "Electrical",
 "county": "Broome",
 "town": "Vestal",
 "address": "429 COMMERCE RD, VESTAL, NY",
 "phone": "607-729-3545",
 "source": "http://www.blandingelectricinc.com/",
-"description": "Trucking & hauling.",
+"description": "Electrical contractor.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Home, Property & Trades",
+"sub": "Electrical",
 "delivery": null,
 "title": "BLANDING ELECTRIC INC",
-"what": "Trucking & hauling.",
+"what": "Electrical contractor.",
 "who": "",
 "website": "http://www.blandingelectricinc.com/",
 "email": "",
@@ -104800,9 +104875,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"home-property-and-trades--electrical"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.blandingelectricinc.com/",
@@ -104822,7 +104897,18 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking & hauling.",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to Electrical."
 },
 {
 "id": "P-12327",
@@ -131438,20 +131524,20 @@
 {
 "id": "P-12934",
 "name": "Timothy Lee Dds",
-"category": "Real estate agents",
+"category": "Dentists",
 "county": "Broome",
 "town": "Endicott",
 "address": "31 Adams Ave, Endicott, NY",
 "phone": "",
 "source": "",
-"description": "Real estate service in Endicott.",
+"description": "Dentist office.",
 "hours": "",
 "schedule": null,
-"lane": "Home, Property & Trades",
-"sub": "Real estate agents",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Timothy Lee Dds",
-"what": "Real estate service in Endicott.",
+"what": "Dentist office.",
 "who": "",
 "website": "https://timothylee06d.dr-leonardo.com/",
 "email": "",
@@ -131463,12 +131549,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--real-estate-agents"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://timothylee06d.dr-leonardo.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://timothylee06d.dr-leonardo.com/",
+"lane_was": "Home, Property & Trades",
+"sub_was": "Real estate agents",
+"category_was": "Real estate agents",
+"shelves_was": [
+"home-property-and-trades--real-estate-agents"
+],
+"moved_from": [
+"home-property-and-trades--real-estate-agents"
+],
+"description_was": "Real estate service in Endicott.",
+"fix_note": "Dec 27 Sarge: was shelved under Real estate agents; moved to Dentists."
 },
 {
 "id": "P-12935",
@@ -171239,20 +171336,20 @@
 {
 "id": "P-13897",
 "name": "Desantis James DDS MD",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Johnson City",
 "address": "535 Columbia Dr, Johnson City, NY",
 "phone": "607-729-5900",
 "source": "http://www.desantisoralsurgery.com",
-"description": "Doctors office.",
+"description": "Dentist office.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Desantis James DDS MD",
-"what": "Doctors office.",
+"what": "Dentist office.",
 "who": "Patients needing oral and maxillofacial surgery or prescribed CT imaging; the office also accepts imaging referrals from other health professionals.",
 "website": "http://www.desantisoralsurgery.com",
 "email": "",
@@ -171264,9 +171361,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "Mountain View Oral & Maxillofacial Surgery, PC provides oral and maxillofacial surgery in Johnson City. James L. DeSantis performs a range of procedures, and the office also provides cone beam CT scanning.",
 "services": [
@@ -171280,7 +171377,18 @@
 ],
 "checked_url": "https://www.desantisoralsurgery.com/",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Doctors office.",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-13898",
@@ -179598,20 +179706,20 @@
 {
 "id": "P-14094",
 "name": "Dr. Amar Bhandari DDS MD",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Vestal",
 "address": "112 Plaza Dr, Vestal, NY",
 "phone": "607-729-7600",
 "source": "",
-"description": "Doctors office in Vestal.",
+"description": "Dentist office.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Dr. Amar Bhandari DDS MD",
-"what": "Doctors office in Vestal.",
+"what": "Dentist office.",
 "who": "",
 "website": "https://www.vestaloms.com/",
 "email": "",
@@ -179623,12 +179731,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.vestaloms.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.vestaloms.com/",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Doctors office in Vestal.",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-14095",
@@ -310035,7 +310154,7 @@
 "shelves": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "Sarge Dec 15, 2026: food-service permit records were mislabeled \"Community clinics & primary care\" (same defect as P-17364 The Little Oak; Maxine filings \"Approval Names the Wrong Facility\", \"Field Trip\")",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -310062,7 +310181,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "healthcare--primary-care"
-]
+],
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Delaware County (150 FAULKENER ROAD, HANCOCK, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-17202",
@@ -326428,7 +326549,7 @@
 "shelves": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "Sarge Dec 15, 2026: food-service permit records were mislabeled \"Community clinics & primary care\" (same defect as P-17364 The Little Oak; Maxine filings \"Approval Names the Wrong Facility\", \"Field Trip\")",
 "overview": "Lighthouse Landing is a family-owned campground in Marathon along the Tioughnioga River. It offers tent and RV camping, boating rentals and event rentals.",
 "services": [
@@ -326462,7 +326583,9 @@
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
 "healthcare--primary-care"
-]
+],
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (3782 US ROUTE 11, MARATHON, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-17482",
@@ -346841,11 +346964,13 @@
 "shelves": [
 "environmental-services--environmental-services"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Employers & industry — environmental compliance.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Tioga County (60-62 W MAIN ST, OWEGO, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-17948",
@@ -351084,11 +351209,13 @@
 "shelves": [
 "public-facilities-and-utilities--electric-utilities"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Employers & industry — environmental compliance.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Delaware County (4071 SOUTH RIVER RD, WALTON, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-1805",
@@ -354439,7 +354566,7 @@
 "shelves": [
 "restaurants-and-dining--bars"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Tavern 1244 is a restaurant serving meals made with fresh, seasonal local ingredients in a cozy atmosphere.",
@@ -354451,7 +354578,9 @@
 "checked_url": "https://tavern1244.com/",
 "fill_note": "detail read from the org's own site",
 "description_was": "Employers & industry — environmental compliance.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (1244 STATE HWY. 12, GREENE, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-18135",
@@ -362813,6 +362942,9 @@
 "placed_by": "",
 "cross_shelved": [
 "starting-from-zero--clothes"
+],
+"merged_from": [
+"P-23534"
 ]
 },
 {
@@ -365266,7 +365398,7 @@
 {
 "id": "P-18395",
 "name": "Ross Memorial Church Medical Loan Closet",
-"category": "Houses of worship",
+"category": "Medical equipment",
 "county": "Broome",
 "town": null,
 "address": "6 Morris Ave",
@@ -365275,8 +365407,8 @@
 "description": "Medical equipment lending closet: church medical equipment loan closet.",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Rehabilitation & Daily Care",
+"sub": "Medical equipment",
 "delivery": null,
 "title": "Ross Memorial Church Medical Loan Closet",
 "what": "Medical equipment lending closet: church medical equipment loan closet.",
@@ -365291,10 +365423,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"rehabilitation-and-daily-care--medical-equipment",
+"disability-and-accessibility--mobility-services"
+],
+"date_checked": "2026-12-27",
+"placed_by": "",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
 "faith-and-spirituality--houses-of-worship"
 ],
-"date_checked": "",
-"placed_by": ""
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to Medical equipment."
 },
 {
 "id": "P-18396",
@@ -393582,7 +393725,7 @@
 {
 "id": "P-1917",
 "name": "GHS Federal Credit Union — Main Branch (Binghamton)",
-"category": "Counseling",
+"category": "Credit unions",
 "county": "Broome",
 "town": "Binghamton",
 "address": "910 Front Street, Binghamton, NY",
@@ -393627,8 +393770,8 @@
 "end": "23:59"
 }
 ],
-"lane": "Mental Health",
-"sub": "Counseling",
+"lane": "Banking & Personal Finance",
+"sub": "Credit unions",
 "delivery": null,
 "title": "GHS Federal Credit Union — Main Branch (Binghamton)",
 "what": "Credit union. Free, confidential one-on-one financial counseling with certified credit union counselors: budgeting, credit and debt.",
@@ -393643,11 +393786,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"mental-health--counseling",
 "banking-and-personal-finance--credit-unions",
-"banking-and-personal-finance--banks"
+"banking-and-personal-finance--fair-loans-and-credit-builders"
 ],
-"date_checked": "2026-12-18",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "The GHS FCU site identifies a Main Branch in Binghamton. The provided site text does not describe its services or give a street address.",
 "checked_url": "https://www.ghsfcu.com/front-street-location",
@@ -393656,11 +393798,21 @@
 "what_was": "A credit-union branch. WHO CAN JOIN (its own page): people who live, work, worship, attend school or volunteer in Broome, Chenango or Tioga counties, or who are related to a member meeting eligibility requirements. JOINING: government-issued ID, physical and mailing address, Social Security number, date of birth, $1 minimum deposit and $1 membership fee (published amounts — not the complete fee schedule for every account). Apply online or in a branch. Doors explicitly listed on the branch page: financial counseling, coin machine, notary, onsite loan applications (counseling cost and notary access for nonmembers are not stated). Lobby: Mon–Fri 9 AM–5 PM, Sat 9 AM–noon. Drive-up: Mon–Fri 8:30 AM–5 PM, Sat 9 AM–noon. ATM 24 hours; night drop available.",
 "how": "Stop into a branch or call to book a counseling session.",
 "shelves_was": [
-"mental-health--counseling"
+"mental-health--counseling",
+"banking-and-personal-finance--credit-unions",
+"banking-and-personal-finance--banks"
 ],
 "source_was": "https://www.ghsfcu.com/front-street-location",
 "date_checked_was": "2026-12-14",
-"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+"entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+"lane_was": "Mental Health",
+"sub_was": "Counseling",
+"category_was": "Counseling",
+"moved_from": [
+"banking-and-personal-finance--banks",
+"mental-health--counseling"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Counseling; moved to Credit unions."
 },
 {
 "id": "P-19170",
@@ -429803,6 +429955,9 @@
 "fill_note": "detail read from the org's own site",
 "cross_shelved": [
 "starting-from-zero--clothes"
+],
+"merged_from": [
+"P-27667"
 ]
 },
 {
@@ -434267,7 +434422,7 @@
 {
 "id": "P-20333",
 "name": "St. Patrick's Church - Whitney Point (clothing bank)",
-"category": "Houses of worship",
+"category": "Clothing closets",
 "county": "Broome",
 "town": "Whitney Point",
 "address": "59 Keibel Rd",
@@ -434276,8 +434431,8 @@
 "description": "Free clothing: St. Patrick's Church in Whitney Point is listed among the clothing banks in the Broome County Pocket Guide. Call the parish for current clothing outreach hours.",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Everyday Essentials",
+"sub": "Clothing closets",
 "delivery": null,
 "title": "St. Patrick's Church - Whitney Point (clothing bank)",
 "what": "Free clothing: St. Patrick's Church in Whitney Point is listed among the clothing banks in the Broome County Pocket Guide. Call the parish for current clothing outreach hours.",
@@ -434292,9 +434447,10 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"everyday-essentials--clothing-closets",
+"starting-from-zero--clothes"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "A Roman Catholic community that welcomes diversity and is committed to proclaiming the Kingdom of God through prayer, fellowship, and service.",
 "checked_url": "https://www.ccsssp.com",
@@ -434311,7 +434467,17 @@
 ]
 },
 "town_was": "Village Of Whitney Point",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to Clothing closets."
 },
 {
 "id": "P-20334",
@@ -463775,13 +463941,14 @@
 "shelves": [
 "agriculture-and-farms--agriculture-and-farms"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Maple Ridge Ranch is a place focused on being outside and unplugging. Its message is about growing closer to Christ and to each other.",
 "checked_url": "https://mapleridgeranch.org/",
 "fill_note": "detail read from the org's own site",
-"pulled": false
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Tioga County (2857 Montrose Turnpike, Owego, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-21159",
@@ -465362,13 +465529,15 @@
 "shelves": [
 "agriculture-and-farms--agriculture-and-farms"
 ],
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
 "phone_was": "",
-"fix_note": "phone corrected Dec 24 (Benny): checked Dec 24: own website, Grown in Broome farm list (Cornell Extension), or state license list"
+"fix_note": "phone corrected Dec 24 (Benny): checked Dec 24: own website, Grown in Broome farm list (Cornell Extension), or state license list",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Susquehanna County, PA (259 McAllister Rd), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-21241",
@@ -507594,20 +507763,20 @@
 {
 "id": "P-22057",
 "name": "Holiday Inn",
-"category": "Convenience stores",
+"category": "Hotels",
 "county": "Broome",
 "town": "Binghamton",
 "address": "2 8 Hawley St, Binghamton",
 "phone": "(607) 722-1212",
 "source": "https://www.ihg.com/holidayinn/hotels/us/en/binghamton/bgmar/hoteldetail",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Hotel.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Travel & Local Attractions",
+"sub": "Hotels",
 "delivery": null,
 "title": "Holiday Inn",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Hotel.",
 "who": "",
 "website": "https://www.ihg.com/holidayinn/hotels/us/en/binghamton/bgmar/hoteldetail",
 "email": "sales@holidayinnbinghamton.com",
@@ -507619,9 +507788,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"travel-and-local-attractions--hotels"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -507646,25 +507815,36 @@
 ]
 },
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Hotels."
 },
 {
 "id": "P-22058",
 "name": "Doubletree By Hilton Hotel Binghamton And The River Bistro Bar And Lounge",
-"category": "Convenience stores",
+"category": "Hotels",
 "county": "Broome",
 "town": "Binghamton",
 "address": "225 Water St, Binghamton",
 "phone": "(607) 722-7575",
 "source": "https://www.hilton.com/en/hotels/bgmwsdt-doubletree-binghamton/",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Hotel.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Travel & Local Attractions",
+"sub": "Hotels",
 "delivery": null,
 "title": "Doubletree By Hilton Hotel Binghamton And The River Bistro Bar And Lounge",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Hotel.",
 "who": "",
 "website": "https://www.hilton.com/en/hotels/bgmwsdt-doubletree-binghamton/",
 "email": "bgmws_dt_hotel@hilton.com",
@@ -507676,12 +507856,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"travel-and-local-attractions--hotels"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Hotels."
 },
 {
 "id": "P-22059",
@@ -508499,20 +508690,20 @@
 {
 "id": "P-22073",
 "name": "The Vestal Inn",
-"category": "Convenience stores",
+"category": "Hotels",
 "county": "Broome",
 "town": "Vestal",
 "address": "656 FRONT STREET, VESTAL",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Hotel.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Travel & Local Attractions",
+"sub": "Hotels",
 "delivery": null,
 "title": "The Vestal Inn",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Hotel.",
 "who": "",
 "website": "",
 "email": "",
@@ -508524,9 +508715,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"travel-and-local-attractions--hotels"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Liquor Authority active licenses",
@@ -508540,7 +508731,18 @@
 },
 "town_was": "VESTAL",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Hotels."
 },
 {
 "id": "P-22074",
@@ -510076,20 +510278,20 @@
 {
 "id": "P-22100",
 "name": "J&K Plumbing &",
-"category": "Convenience stores",
+"category": "Plumbing",
 "county": "Broome",
 "town": "Binghamton",
 "address": "24 THORP ST, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Plumbing company.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Home, Property & Trades",
+"sub": "Plumbing",
 "delivery": null,
 "title": "J&K Plumbing &",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Plumbing company.",
 "who": "",
 "website": "",
 "email": "",
@@ -510101,9 +510303,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"home-property-and-trades--plumbing"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS DMV licensed facilities list",
@@ -510117,7 +510319,18 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Plumbing."
 },
 {
 "id": "P-22101",
@@ -518373,7 +518586,8 @@
 "fill_note": "detail read from the org's own site",
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
-"food-assistance--community-fridges"
+"food-assistance--community-fridges",
+"food-assistance--emergency-food"
 ]
 },
 {
@@ -518628,7 +518842,8 @@
 "checked_url": "https://endicottny.gov",
 "fill_note": "detail read from the org's own site",
 "moved_from": [
-"food-assistance--community-fridges"
+"food-assistance--community-fridges",
+"food-assistance--emergency-food"
 ],
 "address_source": "per the Village of Endicott's own America 250 scavenger-hunt booklet and the society's Nov 2026 event flye"
 },
@@ -518778,7 +518993,9 @@
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
-"food-assistance--community-fridges"
+"food-assistance--community-fridges",
+"food-assistance--emergency-food",
+"holiday-and-seasonal-help--holiday-meals"
 ]
 },
 {
@@ -521447,7 +521664,7 @@
 {
 "id": "P-22398",
 "name": "Washington Family Dental PC",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Endicott",
 "address": "15 Washington Ave Ste 1, Endicott",
@@ -521456,8 +521673,8 @@
 "description": "A dentist in Endicott. Open Monday to Friday, 9 AM to noon and 2 to 5 PM. Call 607-785-1027 and ask if they take your insurance.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Washington Family Dental PC",
 "what": "A dentist in Endicott. Open Monday to Friday, 9 AM to noon and 2 to 5 PM. Call 607-785-1027 and ask if they take your insurance.",
@@ -521472,15 +521689,25 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "town_source": "read from the listing address (Dec 14)",
 "website_dead": "http://washingtonfamilydental.org/",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-22399",
@@ -521752,7 +521979,7 @@
 {
 "id": "P-22404",
 "name": "Southern Tier Dental Implants",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Endicott",
 "address": "205 Washington Ave, Endicott",
@@ -521761,8 +521988,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Southern Tier Dental Implants",
 "what": "",
@@ -521777,11 +522004,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"dental-vision-and-hearing--dentists"
+],
+"date_checked": "2026-12-27",
+"placed_by": "",
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
 "healthcare--primary-care"
 ],
-"date_checked": "",
-"placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-22406",
@@ -522058,7 +522295,7 @@
 {
 "id": "P-22415",
 "name": "Parkway Inn",
-"category": "Public parks",
+"category": "Hotels",
 "county": "Broome",
 "town": "Vestal",
 "address": "900 Vestal Pkwy E, Vestal",
@@ -522067,8 +522304,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Travel & Local Attractions",
+"sub": "Hotels",
 "delivery": null,
 "title": "Parkway Inn",
 "what": "Listed under Parks & Outdoor Places in Vestal. Its website could not be read when checked on Dec 15, 2026, so services and hours here are not confirmed — call +16077853311 to confirm before you go.",
@@ -522085,7 +522322,7 @@
 "shelves": [
 "travel-and-local-attractions--hotels"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "official": {
@@ -522105,7 +522342,14 @@
 },
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
 "refresh_card": true,
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
+"fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Hotels.",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"travel-and-local-attractions--hotels"
+],
+"moved_from": []
 },
 {
 "id": "P-22416",
@@ -525337,7 +525581,7 @@
 {
 "id": "P-22503",
 "name": "Gentle Dental Care",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Vestal",
 "address": "1809 Vestal Pkwy E, Vestal",
@@ -525346,8 +525590,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Gentle Dental Care",
 "what": "",
@@ -525362,13 +525606,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_was": "https://www.gentledentalnampa.com",
-"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): wrong link removed"
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists.",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-22504",
@@ -526847,7 +527100,7 @@
 {
 "id": "P-22540",
 "name": "Columbia Dental Group",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Johnson City",
 "address": "515 Columbia Dr, Johnson City",
@@ -526856,8 +527109,8 @@
 "description": "Dental practice formed in 2020 by the merger of two Johnson City practices, offering modern comprehensive dental care including 3-D Cone Beam CT, digital impressions, clear orthodontic aligners, dental implants, cosmetic dentistry and sleep apnea treatment",
 "hours": "Mon-Thu 8:00 AM-5:00 PM; Fri 7:30 AM-12:00 PM",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Columbia Dental Group",
 "what": "Dental practice formed in 2020 by the merger of two Johnson City practices, offering modern comprehensive dental care including 3-D Cone Beam CT, digital impressions, clear orthodontic aligners, dental implants, cosmetic dentistry and sleep apnea treatment",
@@ -526872,9 +527125,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "Columbia Dental Group offers modern dental care.",
 "services": [
@@ -526896,7 +527149,17 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-22541",
@@ -529750,7 +530013,7 @@
 {
 "id": "P-22621",
 "name": "Broadview Federal Credit Union - Broome Developmental Center (Automated Branch)",
-"category": "Auto repair",
+"category": "Credit unions",
 "county": "Broome",
 "town": "Binghamton",
 "address": "249 Glenwood Rd, Binghamton",
@@ -529759,8 +530022,8 @@
 "description": "A credit union branch at the Broome Developmental Center site. Call first to ask if it's open to the public.",
 "hours": "",
 "schedule": null,
-"lane": "Automotive & Vehicles",
-"sub": "Auto repair",
+"lane": "Banking & Personal Finance",
+"sub": "Credit unions",
 "delivery": null,
 "title": "Broadview Federal Credit Union - Broome Developmental Center (Automated Branch)",
 "what": "A credit union branch at the Broome Developmental Center site. Call first to ask if it's open to the public.",
@@ -529775,16 +530038,28 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair",
-"banking-and-personal-finance--banks"
+"banking-and-personal-finance--credit-unions",
+"banking-and-personal-finance--fair-loans-and-credit-builders"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "Broadview Federal Credit Union.",
 "checked_url": "https://www.broadviewfcu.com/",
 "fill_note": "detail read from the org's own site",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Automotive & Vehicles",
+"sub_was": "Auto repair",
+"category_was": "Auto repair",
+"shelves_was": [
+"automotive-and-vehicles--auto-repair",
+"banking-and-personal-finance--banks"
+],
+"moved_from": [
+"banking-and-personal-finance--banks",
+"automotive-and-vehicles--auto-repair"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Auto repair; moved to Credit unions."
 },
 {
 "id": "P-22622",
@@ -535833,7 +536108,7 @@
 {
 "id": "P-22783",
 "name": "Lalor Family Dental",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Binghamton",
 "address": "1216 Upper Front St, Binghamton",
@@ -535842,8 +536117,8 @@
 "description": "Family dental practice — family dentistry",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Lalor Family Dental",
 "what": "Family dental practice — family dentistry",
@@ -535858,9 +536133,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "Lalor Family Dental is a family dental practice with locations listed in Vestal, Binghamton, and Horseheads, New York.",
 "services": [
@@ -535889,7 +536164,17 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-22784",
@@ -537912,7 +538197,7 @@
 {
 "id": "P-22838",
 "name": "Joseph M Jaen, Dmd - Binghamton Ny Dentist",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Binghamton",
 "address": "1 Woodland Rd, Binghamton",
@@ -537921,8 +538206,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Joseph M Jaen, Dmd - Binghamton Ny Dentist",
 "what": "",
@@ -537937,12 +538222,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "website_was": "https://www.woodlanddentalcare.com",
-"fix_note": "website corrected Dec 24 from Benny check against own source; call ahead"
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists.",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-22839",
@@ -538194,7 +538488,7 @@
 {
 "id": "P-22846",
 "name": "Chenango Bridge Dental PLLC",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Chenango",
 "address": "528 Main St, Chenango",
@@ -538203,8 +538497,8 @@
 "description": "General and cosmetic dentistry — cleanings and prevention, dental implants, periodontal disease treatment, teeth whitening, porcelain restorations, composite fillings, orthodontic care, oral surgery and maxillofacial care",
 "hours": "Mon 8:00AM-5:00PM; Tue 8:00AM-6:00PM; Wed 8:00AM-1:00PM; Thu 8:00AM-5:00PM; Fri 7:15AM-12:00PM",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Chenango Bridge Dental PLLC",
 "what": "General and cosmetic dentistry — cleanings and prevention, dental implants, periodontal disease treatment, teeth whitening, porcelain restorations, composite fillings, orthodontic care, oral surgery and maxillofacial care",
@@ -538219,9 +538513,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "Chenango Bridge Dental PLLC is a dental practice in Chenango Bridge, New York. It provides a range of dental services to support oral health.",
 "services": [
@@ -538245,7 +538539,17 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic professional service limited liability company since 2001-04-12 (DOS ID 2627557; listed as “CHENANGO BRIDGE DENTAL, PLLC”)."
 ]
-}
+},
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-22847",
@@ -543851,7 +544155,9 @@
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.uek12.org/dining/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.uek12.org/dining/",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: school cafeteria health-permit row on Restaurants; not a public restaurant. The school itself is listed separately."
 },
 {
 "id": "P-22989",
@@ -543953,7 +544259,7 @@
 {
 "id": "P-22990",
 "name": "CONKLIN PRESBYTERIAN SCHOOL AGE PRO",
-"category": "Houses of worship",
+"category": "Before & after school care",
 "county": "Broome",
 "town": "Conkiln",
 "address": "1175 CONKLIN ROAD,  CONKILN",
@@ -543962,8 +544268,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Child Care, Children & Youth",
+"sub": "Before & after school care",
 "delivery": null,
 "title": "CONKLIN PRESBYTERIAN SCHOOL AGE PRO",
 "what": "",
@@ -543978,9 +544284,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"child-care-children-and-youth--before-and-after-school-care"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -544000,7 +544306,17 @@
 },
 "town_was": "CONKILN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to Before & after school care."
 },
 {
 "id": "P-22992",
@@ -544053,7 +544369,9 @@
 "town_was": "VESTAL",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.vestalcsd.org/85167_2"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.vestalcsd.org/85167_2",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: school cafeteria health-permit row on Restaurants; not a public restaurant. The school itself is listed separately."
 },
 {
 "id": "P-22993",
@@ -544111,7 +544429,9 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: school cafeteria health-permit row on Restaurants; not a public restaurant. The school itself is listed separately."
 },
 {
 "id": "P-22995",
@@ -544149,7 +544469,7 @@
 {
 "id": "P-22996",
 "name": "First Presbyterian Church of Johnson City Durable Medical Equipment Closet",
-"category": "Houses of worship",
+"category": "Medical equipment",
 "county": "Broome",
 "town": "Johnson City",
 "address": "2 Main St, Johnson City",
@@ -544158,8 +544478,8 @@
 "description": "Medical equipment lending closet: church durable medical equipment lending closet.",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Rehabilitation & Daily Care",
+"sub": "Medical equipment",
 "delivery": null,
 "title": "First Presbyterian Church of Johnson City Durable Medical Equipment Closet",
 "what": "Medical equipment lending closet: church durable medical equipment lending closet.",
@@ -544174,13 +544494,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"rehabilitation-and-daily-care--medical-equipment",
+"disability-and-accessibility--mobility-services"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "This is the home page for First Presbyterian Church of Johnson City.",
 "checked_url": "https://firstpresjc.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to Medical equipment."
 },
 {
 "id": "P-22997",
@@ -550328,11 +550659,13 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "AFTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (221 STILLSON ROAD, AFTON), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-23173",
@@ -550671,11 +551004,13 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "NEWARK VALLEY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Tioga County (368 TIONA RD, NEWARK VALLEY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-23183",
@@ -564722,7 +565057,7 @@
 {
 "id": "P-23532",
 "name": "Clothing Bank - First Presbyterian Church - JC - First Presbyterian Church of Johnson City",
-"category": "Houses of worship",
+"category": "Clothing closets",
 "county": "Broome",
 "town": "Johnson City",
 "address": "2 Main St, Johnson City",
@@ -564731,8 +565066,8 @@
 "description": "Clothing bank, includes pants, shirts, pjs, underwear, socks, coats, jackets, boots, scarves, hats a...",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Everyday Essentials",
+"sub": "Clothing closets",
 "delivery": null,
 "title": "Clothing Bank - First Presbyterian Church - JC - First Presbyterian Church of Johnson City",
 "what": "Clothing bank, includes pants, shirts, pjs, underwear, socks, coats, jackets, boots, scarves, hats a...",
@@ -564747,13 +565082,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"everyday-essentials--clothing-closets",
+"starting-from-zero--clothes"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "This is the website for First Presbyterian Church of Johnson City.",
 "checked_url": "https://firstpresjc.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to Clothing closets."
 },
 {
 "id": "P-23533",
@@ -564821,7 +565167,10 @@
 "personal-care--hair-salons"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": true,
+"merged_into": "P-18334",
+"pull_reason": "Dec 27 Sarge: duplicate of P-18334 (same clothing closet), merged."
 },
 {
 "id": "P-23535",
@@ -568295,7 +568644,7 @@
 {
 "id": "P-23619",
 "name": "FAMILY DENTAL PRACTICE OF BINGHAMTON PC",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Binghamton",
 "address": "23 ARTHUR ST, BINGHAMTON",
@@ -568304,8 +568653,8 @@
 "description": "Dentist",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "FAMILY DENTAL PRACTICE OF BINGHAMTON PC",
 "what": "Dentist",
@@ -568322,7 +568671,7 @@
 "shelves": [
 "dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-26",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -568344,10 +568693,15 @@
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "shelves_was": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
 "shelf_source": "NPI 1972670149 (Dec 26)",
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"moved_from": [],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-2362",
@@ -569958,7 +570312,7 @@
 {
 "id": "P-23650",
 "name": "NEW YORK DENTAL LLC",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Vestal",
 "address": "4501 VESTAL PKWY E, VESTAL",
@@ -569967,8 +570321,8 @@
 "description": "Dentist",
 "hours": "Mon-Fri 8:00 AM-5:00 PM, Sat-Sun closed",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "NEW YORK DENTAL LLC",
 "what": "Dentist",
@@ -569983,9 +570337,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -570006,7 +570360,17 @@
 "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
 "phone_was": "607-777-1340",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-23651",
@@ -570464,7 +570828,7 @@
 {
 "id": "P-23661",
 "name": "PROGRESSIVE DENTAL OF BINGHAMTON, PLLC",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Binghamton",
 "address": "51 FRONT ST, BINGHAMTON",
@@ -570473,8 +570837,8 @@
 "description": "Dentist, General Practice",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "PROGRESSIVE DENTAL OF BINGHAMTON, PLLC",
 "what": "Dentist, General Practice",
@@ -570489,9 +570853,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "Progressive Dental of Binghamton is a dentist office in Binghamton, New York. The site text does not provide further details about its services.",
 "checked_url": "https://progressivedentalny.com/",
@@ -570514,7 +570878,17 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-23662",
@@ -570817,7 +571191,7 @@
 {
 "id": "P-23669",
 "name": "SHAKUN SALOMONS & BRAY, DENTAL P.C.",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Binghamton",
 "address": "18 LEROY ST, BINGHAMTON",
@@ -570826,8 +571200,8 @@
 "description": "Dentist, General Practice",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "SHAKUN SALOMONS & BRAY, DENTAL P.C.",
 "what": "Dentist, General Practice",
@@ -570842,13 +571216,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR ClientResponseError)",
 "town_source": "read from the listing address (Dec 14)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-2367",
@@ -570893,7 +571277,7 @@
 {
 "id": "P-23670",
 "name": "SILVESTRI & COMFORT DENTAL PRACTICE, PLLC",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Vestal",
 "address": "501 PLAZA DR, VESTAL",
@@ -570902,8 +571286,8 @@
 "description": "Dentist, General Practice",
 "hours": "Mon-Thu 8:00 AM-5:00 PM, Fri by appointment, Sat-Sun closed",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "SILVESTRI & COMFORT DENTAL PRACTICE, PLLC",
 "what": "Dentist, General Practice",
@@ -570918,9 +571302,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -570938,7 +571322,17 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-23671",
@@ -572048,7 +572442,7 @@
 {
 "id": "P-23694",
 "name": "UPSTATE NEW YORK DENTAL PC",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Binghamton",
 "address": "30 W STATE ST, BINGHAMTON",
@@ -572057,8 +572451,8 @@
 "description": "Dentist",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "UPSTATE NEW YORK DENTAL PC",
 "what": "Dentist",
@@ -572073,9 +572467,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -572094,12 +572488,22 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-23695",
 "name": "VALLEY DENTAL GROUP, LLP",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Endicott",
 "address": "609 E MAIN ST, ENDICOTT",
@@ -572108,8 +572512,8 @@
 "description": "Dentist, General Practice",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "VALLEY DENTAL GROUP, LLP",
 "what": "Dentist, General Practice",
@@ -572124,9 +572528,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -572145,7 +572549,17 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-23696",
@@ -572544,7 +572958,7 @@
 {
 "id": "P-23702",
 "name": "WINDSOR DENTAL ASSOCIATES LLP",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Windsor",
 "address": "9 COLLEGE AVE BOX 347, WINDSOR",
@@ -572553,8 +572967,8 @@
 "description": "Dentist, General Practice",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "WINDSOR DENTAL ASSOCIATES LLP",
 "what": "Dentist, General Practice",
@@ -572569,9 +572983,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -572590,7 +573004,17 @@
 },
 "town_was": "WINDSOR",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-23703",
@@ -600680,7 +601104,7 @@
 {
 "id": "P-24397",
 "name": "Microtel Inn & Suites by Wyndham Binghamton",
-"category": "Resorts",
+"category": "Hotels",
 "county": "Broome",
 "town": "Binghamton",
 "address": "400 Prospect St",
@@ -600690,7 +601114,7 @@
 "hours": "24/7 front desk",
 "schedule": null,
 "lane": "Travel & Local Attractions",
-"sub": "Resorts",
+"sub": "Hotels",
 "delivery": null,
 "title": "Microtel Inn & Suites by Wyndham Binghamton",
 "what": "Hotel (Microtel Inn & Suites by Wyndham): guest rooms with free breakfast and WiFi, fitness center, business center, free parking and EV charging",
@@ -600705,9 +601129,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--resorts"
+"travel-and-local-attractions--hotels"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -600730,7 +601154,17 @@
 "fill_note": "detail read from the org's own site",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Travel & Local Attractions",
+"sub_was": "Resorts",
+"category_was": "Resorts",
+"shelves_was": [
+"travel-and-local-attractions--resorts"
+],
+"moved_from": [
+"travel-and-local-attractions--resorts"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Resorts; moved to Hotels."
 },
 {
 "id": "P-24398",
@@ -630077,7 +630511,7 @@
 "shelves": [
 "parks-and-outdoor-places--campgrounds"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Liquor Authority active licenses",
@@ -630094,7 +630528,9 @@
 "website_dead": "http://www.ilovecamping.com",
 "refresh_card": true,
 "search_refresh": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://lakesidecampgroundny.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://lakesidecampgroundny.com/",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Susquehanna County, PA (336 Hargrave Rd), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25163",
@@ -640858,10 +641294,12 @@
 "shelves": [
 "shopping-and-retail--sporting-goods"
 ],
-"date_checked": "Dec 15, 2026",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (107 Hilltop Dr, Afton, NY 13730), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-2546",
@@ -643335,7 +643773,7 @@
 "shelves": [
 "home-property-and-trades--manufactured-homes"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -643352,7 +643790,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (8-22 PARK AVENUE, AFTON, NY 13730), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25516",
@@ -643536,7 +643976,7 @@
 "shelves": [
 "home-property-and-trades--manufactured-homes"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -643553,7 +643993,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (1837 ROUTE 11, MARATHON, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25521",
@@ -643928,9 +644370,11 @@
 "shelves": [
 "home-property-and-trades--manufactured-homes"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (3474 PINE HILL ROAD, MARATHON, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-2553",
@@ -644175,9 +644619,11 @@
 "shelves": [
 "home-property-and-trades--manufactured-homes"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (251 CT RD 17, AFTON, NY 13730), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25535",
@@ -644809,9 +645255,11 @@
 "shelves": [
 "education-and-learning--public-and-private-schools"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (26 ALBRO ROAD, PO BOX 339, MARATHON, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25548",
@@ -645164,9 +645612,11 @@
 "shelves": [
 "education-and-learning--public-and-private-schools"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (29 ACADEMY STREET, PO BOX 5, AFTON, NY 13730), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25555",
@@ -646684,10 +647134,12 @@
 "shelves": [
 "community-organizations-leaders-and-groups--nonprofits"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_source": "Found Dec 15, 2026 by checking the org's likely domain; the page shows this listing's address"
+"website_source": "Found Dec 15, 2026 by checking the org's likely domain; the page shows this listing's address",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Chenango County (11 MILL STREET, AFTON, NY 13730), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25594",
@@ -647025,9 +647477,11 @@
 "shelves": [
 "manufacturing-and-industry--machinery"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (98 US HIGHWAY 11, MARATHON, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25601",
@@ -647059,10 +647513,12 @@
 "shelves": [
 "government-and-public-services--town-and-village-offices"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://marathonvillage.org/contact/"
+"website_check": "found Dec 2026 no-website pass, own source: https://marathonvillage.org/contact/",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (18 TANNERY ST., MARATHON, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-25602",
@@ -714319,7 +714775,7 @@
 {
 "id": "P-272",
 "name": "Visions Federal Credit Union — free financial counseling at the library",
-"category": "Libraries & library programs",
+"category": "Financial counseling",
 "county": "Broome",
 "town": "Binghamton",
 "address": "BCPL, 185 Court Street, Binghamton",
@@ -714328,8 +714784,8 @@
 "description": "Free one-on-one financial counseling (budgeting, debt, credit) by Visions FCU counselors at the Broome County Public Library.",
 "hours": "By session schedule",
 "schedule": null,
-"lane": "Education & Learning",
-"sub": "Libraries & library programs",
+"lane": "Money, Bills & Benefits",
+"sub": "Financial counseling",
 "delivery": null,
 "title": "Visions Federal Credit Union — free financial counseling at the library",
 "what": "Free one-on-one financial counseling (budgeting, debt, credit) by Visions FCU counselors at the Broome County Public Library.",
@@ -714344,13 +714800,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"education-and-learning--libraries-and-library-programs"
+"money-bills-and-benefits--financial-counseling",
+"state-programs--cash-bills-and-taxes"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.visionsfcu.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Education & Learning",
+"sub_was": "Libraries & library programs",
+"category_was": "Libraries & library programs",
+"shelves_was": [
+"education-and-learning--libraries-and-library-programs"
+],
+"moved_from": [
+"education-and-learning--libraries-and-library-programs"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Libraries & library programs; moved to Financial counseling."
 },
 {
 "id": "P-27200",
@@ -778538,7 +779005,7 @@
 {
 "id": "P-492",
 "name": "Consumer Fraud & Protection Bureau — NYS Attorney General (Binghamton)",
-"category": "Police",
+"category": "Consumer rights",
 "county": "Broome",
 "town": null,
 "address": "",
@@ -778547,8 +779014,8 @@
 "description": "Helps with landlord-tenant disputes, housing discrimination, auto complaints, and fraud (credit, mail/phone order, home improvement); consumer outreach and referrals for state agency-related problems; Auto Arbitration resolves disputes for car owners and suppliers. The directory also advises filing a police report with your local police department if you may have been the victim of a scam.",
 "hours": "",
 "schedule": null,
-"lane": "Government & Public Services",
-"sub": "Police",
+"lane": "Legal Help & Rights",
+"sub": "Consumer rights",
 "delivery": null,
 "title": "Consumer Fraud & Protection Bureau — NYS Attorney General (Binghamton)",
 "what": "Helps with landlord-tenant disputes, housing discrimination, auto complaints, and fraud (credit, mail/phone order, home improvement); consumer outreach and referrals for state agency-related problems; Auto Arbitration resolves disputes for car owners and suppliers. The directory also advises filing a police report with your local police department if you may have been the victim of a scam.",
@@ -778563,10 +779030,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"legal-help-and-rights--consumer-rights",
+"state-programs--rights-complaints-and-safety"
+],
+"date_checked": "2026-12-27",
+"placed_by": "",
+"lane_was": "Government & Public Services",
+"sub_was": "Police",
+"category_was": "Police",
+"shelves_was": [
 "government-and-public-services--police"
 ],
-"date_checked": "",
-"placed_by": ""
+"moved_from": [
+"government-and-public-services--police"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Police; moved to Consumer rights."
 },
 {
 "id": "P-4920",
@@ -815169,7 +815647,7 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -815186,7 +815664,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (28 Cortland St, Marathon, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-5854",
@@ -815218,7 +815698,7 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -815235,7 +815715,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (4072 Route 221 E, Marathon, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-5855",
@@ -815303,7 +815785,7 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -815320,7 +815802,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (5 Tannery St, Marathon, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-5857",
@@ -815352,7 +815836,7 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -815369,7 +815853,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (579 Jennings Creek Rd, Marathon, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-5858",
@@ -815401,7 +815887,7 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "official": {
@@ -815418,7 +815904,9 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (29 Mill St, Marathon, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-586",
@@ -819805,7 +820293,7 @@
 "shelves": [
 "home-property-and-trades--home-inspections"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -819817,7 +820305,9 @@
 "Registered with the NYS Department of State as a domestic limited liability company since 2023-12-07 (DOS ID 7200052; listed as “AJP HOME INSPECTIONS LLC”)."
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://ajphomeinspections.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://ajphomeinspections.com/",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Tioga County (98 Glann Rd, Apalachin, NY 13732), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-5952",
@@ -820467,9 +820957,11 @@
 "shelves": [
 "home-property-and-trades--appraisals"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (1416 Muckey Rd, Marathon, NY 13803), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-597",
@@ -853240,7 +853732,7 @@
 {
 "id": "P-6724",
 "name": "Roto-Rooter Plumbing & Water Cleanup",
-"category": "Excavation",
+"category": "Plumbing",
 "county": "Broome",
 "town": "Binghamton",
 "address": "635 Upper Court St, Binghamton, NY 13904",
@@ -853250,7 +853742,7 @@
 "hours": "Mon, Tue, Wed, Thu, Fri, Sat, Sun: 00:00-23:59",
 "schedule": null,
 "lane": "Home, Property & Trades",
-"sub": "Excavation",
+"sub": "Plumbing",
 "delivery": null,
 "title": "Roto-Rooter Plumbing & Water Cleanup",
 "what": "Excavation contracting.",
@@ -853265,16 +853757,26 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--excavation"
+"home-property-and-trades--plumbing"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "Roto-Rooter provides emergency plumbing services in Binghamton, NY.",
 "services": [
 "Emergency plumbing services"
 ],
 "checked_url": "https://www.rotorooter.com/binghamtonny/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Home, Property & Trades",
+"sub_was": "Excavation",
+"category_was": "Excavation",
+"shelves_was": [
+"home-property-and-trades--excavation"
+],
+"moved_from": [
+"home-property-and-trades--excavation"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Excavation; moved to Plumbing."
 },
 {
 "id": "P-6725",
@@ -896972,7 +897474,7 @@
 "shelves": [
 "professional-and-business-services--surveyors"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Williams & Edsall Land Surveyors provides professional land surveying services throughout the Southern Tier of New York. The firm offers personal assistance with boundary issues, subdivision planning, and site development.",
@@ -896987,7 +897489,9 @@
 "LOMA and ELOMA assistance"
 ],
 "checked_url": "https://williamsandedsall.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Tioga County (24 State Route 96, Ste 101, Owego, NY 13827), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-7788",
@@ -923898,13 +924402,15 @@
 "shelves": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-27",
+"placed_by": "",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Delaware County (150 Faulkener Road, Hancock, NY 13783 (Town of Sanford)), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-8403",
 "name": "Comfort Inn & Suites Johnson City - Binghamton",
-"category": "Gyms",
+"category": "Hotels",
 "county": "Broome",
 "town": "Johnson City",
 "address": "569 Harry L Drive, Johnson City, NY 13790",
@@ -923949,8 +924455,8 @@
 "end": "23:59"
 }
 ],
-"lane": "Sports & Active Recreation",
-"sub": "Gyms",
+"lane": "Travel & Local Attractions",
+"sub": "Hotels",
 "delivery": null,
 "title": "Comfort Inn & Suites Johnson City - Binghamton",
 "what": "Choice Hotels hotel in Johnson City — free hot breakfast, free WiFi, fitness center, free parking (including truck and bus parking), pet-friendly rooms, and meeting space. FEMA approved for government travelers.",
@@ -923965,12 +924471,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"sports-and-active-recreation--gyms"
+"travel-and-local-attractions--hotels"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"lane_was": "Sports & Active Recreation",
+"sub_was": "Gyms",
+"category_was": "Gyms",
+"shelves_was": [
+"sports-and-active-recreation--gyms"
+],
+"moved_from": [
+"sports-and-active-recreation--gyms"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Gyms; moved to Hotels."
 },
 {
 "id": "P-8404",
@@ -965541,7 +966057,7 @@
 "shelves": [
 "wholesale-distribution-and-logistics--trucking-and-freight"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -965555,7 +966071,9 @@
 },
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Tioga County (Newark Valley, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-9643",
@@ -967957,7 +968475,7 @@
 {
 "id": "P-9699",
 "name": "Visions Federal Credit Union – Owego and Broome branches",
-"category": "Court forms",
+"category": "Notaries",
 "county": "Broome",
 "town": null,
 "address": "",
@@ -967966,8 +968484,8 @@
 "description": "Notary services — complete your notarization in person at your local branch",
 "hours": "",
 "schedule": null,
-"lane": "Legal Help & Rights",
-"sub": "Court forms",
+"lane": "Professional & Business Services",
+"sub": "Notaries",
 "delivery": null,
 "title": "Visions Federal Credit Union – Owego and Broome branches",
 "what": "Notary services — complete your notarization in person at your local branch",
@@ -967982,14 +968500,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"legal-help-and-rights--notaries"
+"professional-and-business-services--notaries"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "moved_from": [
-"legal-help-and-rights--court-forms"
+"legal-help-and-rights--notaries"
 ],
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Legal Help & Rights",
+"sub_was": "Court forms",
+"category_was": "Court forms",
+"shelves_was": [
+"legal-help-and-rights--notaries"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Court forms; moved to Notaries."
 },
 {
 "id": "P-970",
@@ -999087,20 +999612,20 @@
 {
 "id": "P-27634",
 "name": "KARIKA PLUMBING HEATING AND ELECTRICAL INC",
-"category": "Trucking & freight",
+"category": "Plumbing",
 "county": "Broome",
 "town": "Whitney Point",
 "address": "5850 NY ROUTE 26, WHITNEY POINT, NY",
 "phone": "607-692-3216",
 "source": "",
-"description": "Trucking & hauling.",
+"description": "Plumbing company.",
 "hours": "",
 "schedule": [],
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Home, Property & Trades",
+"sub": "Plumbing",
 "delivery": null,
 "title": "KARIKA PLUMBING HEATING AND ELECTRICAL INC",
-"what": "Trucking & hauling.",
+"what": "Plumbing company.",
 "who": "",
 "website": "",
 "email": "",
@@ -999112,9 +999637,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"home-property-and-trades--plumbing"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of State active corporations",
@@ -999134,7 +999659,18 @@
 },
 "town_was": "WHITNEY POINT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking & hauling.",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to Plumbing."
 },
 {
 "id": "P-27635",
@@ -1000314,7 +1000850,7 @@
 {
 "id": "P-27662",
 "name": "Lourdes Mobile Dental Van 2",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Broome",
 "town": "Binghamton",
 "address": "219 Front Street, Binghamton, NY",
@@ -1000323,8 +1000859,8 @@
 "description": "Community clinics & primary care in Binghamton.",
 "hours": "",
 "schedule": [],
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Lourdes Mobile Dental Van 2",
 "what": "Community clinics & primary care in Binghamton.",
@@ -1000339,9 +1000875,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health facility list",
@@ -1000353,7 +1000889,17 @@
 "Licensed by the NYS Department of Health as a mobile hospital extension clinic; operator: Our Lady of Lourdes Memorial Hospital Inc."
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.health.ny.gov/regulations/hcra/provider/provaff0301001h.htm"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.health.ny.gov/regulations/hcra/provider/provaff0301001h.htm",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "P-27663",
@@ -1000571,7 +1001117,10 @@
 "website_dead": "https://mainefed.org",
 "refresh_card": true,
 "town_was": "Village Of Whitney Point",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.mainefed.org/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.mainefed.org/",
+"pulled": true,
+"merged_into": "P-2019",
+"pull_reason": "Dec 27 Sarge: duplicate of P-2019 (same clothing closet), merged."
 },
 {
 "id": "P-27668",
@@ -1003079,7 +1003628,7 @@
 "shelves": [
 "community-organizations-leaders-and-groups--service-clubs"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "The Kiwanis Club of Owego is a volunteer organization that carries out community service projects, including work serving children. New members are welcome.",
 "services": [
@@ -1003087,7 +1003636,9 @@
 "Projects serving children"
 ],
 "checked_url": "https://owegokiwanis.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Tioga County (145 Front St, Owego, NY), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-27725",
@@ -1009911,7 +1010462,7 @@
 "shelves": [
 "restaurants-and-dining--restaurants"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -1009945,7 +1010496,9 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "MARATHON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: wrong county — address is in Cortland County (3782 US ROUTE 11,  MARATHON), not Broome. Local storefront/place outside the Broome Hub area."
 },
 {
 "id": "P-27889",
