@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const home = '/#crisis-help';
+  const home = '/topics/safety-and-crisis-help.html';
   // kind(): what to show help for. classify(): only the kinds where search hides ordinary results.
   function kind(value) {
     const t = String(value || '').toLowerCase().replace(/[’]/g, "'")

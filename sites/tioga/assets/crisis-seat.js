@@ -15,7 +15,7 @@
   U.__tiers = true;
   var kind = U.kind, liveUpdate = U.update, liveClassify = U.classify;
   var fields = 'input[type="search"], input[name="q"], #p11-query, #sit-search-input';
-  var home = '/#crisis-help';
+  var home = '/topics/safety-and-crisis-help.html'; // Dec 27 Sarge (Deeds/Dan): panel points to the Safety & Crisis page, 988 restored in the panel row
   // r38 safety words - same list as the word library's safety group (ask/words.js). Whole-word phrases, apostrophes dropped.
   var SAFETY38 = ["not safe at home", "im not safe", "i am not safe", "i dont feel safe", "i do not feel safe", "unsafe at home", "in danger at home", "scared to go home", "afraid to go home", "im scared of him", "i am scared of him", "im afraid of him", "i am afraid of him", "im scared of her", "im afraid of her", "afraid of my husband", "afraid of my boyfriend", "afraid of my partner", "afraid of my wife", "afraid of my girlfriend", "afraid of my ex", "scared of my husband", "scared of my boyfriend", "scared of my partner", "scared of my wife", "scared of my girlfriend", "scared of my ex", "he hits me", "she hits me", "he beats me", "she beats me", "he hurts me", "she hurts me", "he hit me", "she hit me", "my husband hits me", "my boyfriend hits me", "my partner hits me", "my husband hurts me", "my boyfriend hurts me", "my partner hurts me", "he choked me", "he chokes me", "he strangled me", "he threatened me", "he threatens me", "she threatened me", "threatened to kill me", "threatening to kill me", "someone is hurting me", "being abused", "im being abused", "i am being abused", "abusive relationship", "abusive partner", "abusive husband", "abusive boyfriend", "domestic violence", "domestic abuse", "he is stalking me", "hes stalking me", "someone is stalking me", "being stalked", "he wont let me leave", "she wont let me leave", "locked me in", "need to get away from him", "need to get away from her", "fleeing abuse", "escape my abuser", "leave my abuser", "no estoy segura en casa", "no estoy seguro en casa", "no estoy segura en mi casa", "no estoy seguro en mi casa", "no estoy a salvo", "no me siento segura", "no me siento seguro", "tengo miedo de mi esposo", "tengo miedo de mi esposa", "tengo miedo de mi pareja", "tengo miedo de mi novio", "tengo miedo de mi marido", "tengo miedo de volver a casa", "tengo miedo de ir a casa", "me pega", "me golpea", "me maltrata", "me amenaza", "me amenazo", "me amenazó", "me quiere matar", "violencia domestica", "violencia doméstica", "me esta lastimando", "me está lastimando", "me ahorco", "me ahorcó"];
   function n38(s) { return ' ' + String(s || '').toLowerCase().replace(/[\u2019']/g, '').replace(/[^\p{L}\p{M}\p{N} ]+/gu, ' ').replace(/\s+/g, ' ').trim() + ' '; }
@@ -44,7 +44,7 @@
   };
   function numbers(poison) {
     var row = document.createElement('p');
-    [['tel:911', 'Call 911']].concat(poison ? [['tel:18002221222', 'Poison Control 1-800-222-1222']] : []).concat([['tel:211', 'Call 211']]).forEach(function (pair, i) {
+    [['tel:988', 'Call or text 988 (Suicide & Crisis Lifeline)'], ['tel:911', 'Call 911']].concat(poison ? [['tel:18002221222', 'Poison Control 1-800-222-1222']] : []).concat([['tel:211', 'Call 211']]).forEach(function (pair, i) {
       var a = document.createElement('a'); a.href = pair[0]; a.textContent = pair[1];
       if (i) row.append(' · ');
       row.append(a);
@@ -55,6 +55,7 @@
   // (911, 988, 741741, 211) is redrawn as 911 and 211; the homepage link stays in the panel.
   function oneSpot(panel) {
     if (!panel) return;
+    if (panel.querySelector('a[href="tel:988"]') && !panel.querySelector('a[href^="sms:741741"]')) return;
     var hit = panel.querySelector('a[href^="tel:988"], a[href^="sms:741741"]');
     if (hit && hit.parentElement) hit.parentElement.replaceWith(numbers(panel.dataset.kind === 'poison' || !!panel.querySelector('a[href="tel:18002221222"]')));
   }
@@ -119,7 +120,7 @@
     var h = document.createElement('h2'); h.className = 'brh-tier-h';
     h.textContent = tier === 'support' ? 'Support options' : 'Urgent help options';
     var d = document.createElement('p'); d.textContent = text[tier];
-    var link = document.createElement('a'); link.href = home; link.textContent = 'Open immediate help and crisis contacts';
+    var link = document.createElement('a'); link.href = home; link.textContent = 'Open the Safety & Crisis Help page';
     panel.append(h, d, numbers(), link);
     if (tier === 'safety' || a.deployedKind === 'shelter') {
       var r = document.createElement('p'), rel = document.createElement('a');
