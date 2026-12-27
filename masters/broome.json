@@ -34026,20 +34026,20 @@
 {
 "id": "P-10679",
 "name": "LA ISLA RESTAURANT",
-"category": "Wine & spirits",
+"category": "Restaurants",
 "county": "Broome",
 "town": "Endicott",
 "address": "1100 NORTH ST, ENDICOTT, NY",
 "phone": "(607) 348-8195",
 "source": "https://www.doordash.com/store/la-isla-restaurant-endicott-1362931/1916022/en-US/?preview=1",
-"description": "Liquor, wine & beer stores.",
+"description": "Restaurant.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Wine & spirits",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "LA ISLA RESTAURANT",
-"what": "Liquor, wine & beer stores.",
+"what": "Restaurant.",
 "who": "",
 "website": "https://www.doordash.com/store/la-isla-restaurant-endicott-1362931/1916022/en-US/?preview=1",
 "email": "",
@@ -34051,13 +34051,25 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--wine-and-spirits"
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Wine & spirits",
+"category_was": "Wine & spirits",
+"shelves_was": [
+"groceries-and-food-stores--wine-and-spirits"
+],
+"moved_from": [
+"groceries-and-food-stores--wine-and-spirits"
+],
+"description_was": "Liquor, wine & beer stores.",
+"what_was": "Liquor, wine & beer stores.",
+"fix_note": "Dec 27 Sarge: was shelved under Wine & spirits; moved to Restaurants."
 },
 {
 "id": "P-1068",
@@ -143781,7 +143793,9 @@
 "shelves_was": [
 "professional-and-business-services--accountants"
 ],
-"moved_from": "Accountants",
+"moved_from": [
+"professional-and-business-services--accountants"
+],
 "fix_note": "Dec 27 Sarge: church was shelved and described as an accountant."
 },
 {
@@ -199743,20 +199757,20 @@
 {
 "id": "P-14578",
 "name": "Christopher Shadduck Licensed Real Estate Salesperson",
-"category": "Restaurants",
+"category": "Real estate agents",
 "county": "Broome",
 "town": null,
 "address": "",
 "phone": "607-760-2961",
 "source": "https://www.warrenhomes.com/",
-"description": "Pizza restaurant.",
+"description": "Licensed real estate agent.",
 "hours": "",
 "schedule": null,
-"lane": "Restaurants & Dining",
-"sub": "Restaurants",
+"lane": "Home, Property & Trades",
+"sub": "Real estate agents",
 "delivery": null,
 "title": "Christopher Shadduck Licensed Real Estate Salesperson",
-"what": "Pizza restaurant.",
+"what": "Licensed real estate agent.",
 "who": "",
 "website": "https://www.warrenhomes.com/",
 "email": "",
@@ -199768,10 +199782,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"home-property-and-trades--real-estate-agents"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Restaurants & Dining",
+"sub_was": "Restaurants",
+"category_was": "Restaurants",
+"shelves_was": [
+"restaurants-and-dining--restaurants"
+],
+"moved_from": [
+"restaurants-and-dining--restaurants"
+],
+"description_was": "Pizza restaurant.",
+"what_was": "Pizza restaurant.",
+"fix_note": "Dec 27 Sarge: was shelved under Restaurants; moved to Real estate agents."
 },
 {
 "id": "P-14579",
@@ -208222,20 +208248,20 @@
 {
 "id": "P-14793",
 "name": "First Presbyertian Church Inc",
-"category": "Supermarkets",
+"category": "Houses of worship",
 "county": "Broome",
 "town": "Binghamton",
 "address": "42 Chenango St, Binghamton, NY",
 "phone": "(607) 797-0836",
 "source": "https://firstpresjc.com",
-"description": "Grocery store in Binghamton.",
+"description": "Presbyterian church in Binghamton. Call ahead for service times.",
 "hours": "Sunday: 10:00 AM (worship)",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Supermarkets",
+"lane": "Faith & Spirituality",
+"sub": "Houses of worship",
 "delivery": null,
 "title": "First Presbyertian Church Inc",
-"what": "Grocery store in Binghamton.",
+"what": "Presbyterian church in Binghamton. Call ahead for service times.",
 "who": "",
 "website": "https://firstpresjc.com",
 "email": "",
@@ -208247,7 +208273,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--supermarkets"
+"faith-and-spirituality--houses-of-worship"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -208267,7 +208293,19 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Supermarkets",
+"category_was": "Supermarkets",
+"shelves_was": [
+"groceries-and-food-stores--supermarkets"
+],
+"moved_from": [
+"groceries-and-food-stores--supermarkets"
+],
+"description_was": "Grocery store in Binghamton.",
+"what_was": "Grocery store in Binghamton.",
+"fix_note": "Dec 27 Sarge: was shelved under Supermarkets; moved to Houses of worship."
 },
 {
 "id": "P-14794",
@@ -312716,14 +312754,14 @@
 "address": "1185 VESTAL AVENUE, BINGHAMTON, NY",
 "phone": "",
 "source": "",
-"description": "Community clinics & primary care.",
+"description": "Donut shop and diner.",
 "hours": "",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Diners",
 "delivery": null,
 "title": "MANNIS DONUTS & DINER",
-"what": "Community clinics & primary care.",
+"what": "Donut shop and diner.",
 "who": "",
 "website": "",
 "email": "",
@@ -312757,7 +312795,11 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "website_source": "OpenStreetMap (name + location match), 2026-12-15",
-"source_note": " | 2026-12-25 Runt (Verified), landed by Sarge: dead site"
+"source_note": " | 2026-12-25 Runt (Verified), landed by Sarge: dead site",
+"description_was": "Community clinics & primary care.",
+"what_was": "Community clinics & primary care.",
+"fix_note": "Dec 27 Sarge: description wrongly said community clinic / primary care.",
+"refresh_card": true
 },
 {
 "id": "P-17252",
@@ -312856,20 +312898,20 @@
 {
 "id": "P-17253",
 "name": "ROSSI'S PIZZA & MARKET",
-"category": "Primary care",
+"category": "Restaurants",
 "county": "Broome",
 "town": "Endicott",
 "address": "322 OAK HILL AVENUE, Endicott, NY",
 "phone": "",
 "source": "http://rossispizza607.com/",
-"description": "Community clinics & primary care in Endicott.",
+"description": "Pizza restaurant and market.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "ROSSI'S PIZZA & MARKET",
-"what": "Community clinics & primary care in Endicott.",
+"what": "Pizza restaurant and market.",
 "who": "",
 "website": "http://rossispizza607.com/",
 "email": "",
@@ -312910,7 +312952,18 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"fix_note": "Moved off Primary care Dec 24 (Tally audit): a pizza shop"
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Restaurants.",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"restaurants-and-dining--restaurants"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Community clinics & primary care in Endicott.",
+"what_was": "Community clinics & primary care in Endicott."
 },
 {
 "id": "P-17255",
@@ -315225,14 +315278,14 @@
 "address": "2640 NY Route 26, MAINE, NY",
 "phone": "(607) 862-4929",
 "source": "",
-"description": "Community clinics & primary care.",
+"description": "Diner.",
 "hours": "",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Diners",
 "delivery": null,
 "title": "FRIENDS DINER",
-"what": "Community clinics & primary care.",
+"what": "Diner.",
 "who": "",
 "website": "",
 "email": "",
@@ -315264,7 +315317,11 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"description_was": "Community clinics & primary care.",
+"what_was": "Community clinics & primary care.",
+"fix_note": "Dec 27 Sarge: description wrongly said community clinic / primary care.",
+"refresh_card": true
 },
 {
 "id": "P-173",
@@ -323429,14 +323486,14 @@
 "address": "140 COURT STREET, BINGHAMTON, NY",
 "phone": "",
 "source": "",
-"description": "Community clinics & primary care.",
+"description": "Diner.",
 "hours": "",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Diners",
 "delivery": null,
 "title": "ROLANDOS DINER",
-"what": "Community clinics & primary care.",
+"what": "Diner.",
 "who": "",
 "website": "",
 "email": "",
@@ -323467,7 +323524,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"description_was": "Community clinics & primary care.",
+"what_was": "Community clinics & primary care.",
+"fix_note": "Dec 27 Sarge: description wrongly said community clinic / primary care.",
+"refresh_card": true
 },
 {
 "id": "P-17432",
@@ -325237,14 +325298,14 @@
 "address": "591 CONKLIN ROAD, BINGHAMTON, NY",
 "phone": "(607) 722-3350",
 "source": "http://janesdiner.food-pi.com",
-"description": "Community clinics & primary care.",
+"description": "Diner.",
 "hours": "",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Diners",
 "delivery": null,
 "title": "JANES DINER",
-"what": "Community clinics & primary care.",
+"what": "Diner.",
 "who": "",
 "website": "http://janesdiner.food-pi.com",
 "email": "",
@@ -325280,7 +325341,11 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "overview": "This is a listing for Jane's Diner in Binghamton, New York. The page title identifies it as a menu and reviews page.",
 "checked_url": "https://foodeist.com/place/janes-diner",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"description_was": "Community clinics & primary care.",
+"what_was": "Community clinics & primary care.",
+"fix_note": "Dec 27 Sarge: description wrongly said community clinic / primary care.",
+"refresh_card": true
 },
 {
 "id": "P-17461",
@@ -385132,20 +385197,20 @@
 {
 "id": "P-18938",
 "name": "Church Street Real Estate LLC",
-"category": "Houses of worship",
+"category": "Real estate agents",
 "county": "Broome",
 "town": null,
 "address": "",
 "phone": "",
 "source": "",
-"description": "Real estate / property holding",
+"description": "Real estate / property company.",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Home, Property & Trades",
+"sub": "Real estate agents",
 "delivery": null,
 "title": "Church Street Real Estate LLC",
-"what": "Real estate / property holding",
+"what": "Real estate / property company.",
 "who": "",
 "website": "",
 "email": "",
@@ -385157,14 +385222,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--property-management"
+"home-property-and-trades--real-estate-agents"
 ],
 "date_checked": "",
 "placed_by": "",
 "moved_from": [
-"faith-and-spirituality--houses-of-worship"
+"home-property-and-trades--property-management"
 ],
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"home-property-and-trades--property-management"
+],
+"description_was": "Real estate / property holding",
+"what_was": "Real estate / property holding",
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to Real estate agents."
 },
 {
 "id": "P-18939",
@@ -507612,20 +507686,20 @@
 {
 "id": "P-22059",
 "name": "The Olive Garden Italian Restaurant 1167",
-"category": "Convenience stores",
+"category": "Restaurants",
 "county": "Broome",
 "town": "Vestal",
 "address": "1112 VESTAL PARKWAY EAST",
 "phone": "(607) 748-5840",
 "source": "https://www.olivegarden.com/locations/ny/vestal/vestal/1167",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Restaurant.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "The Olive Garden Italian Restaurant 1167",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Restaurant.",
 "who": "",
 "website": "https://www.olivegarden.com/locations/ny/vestal/vestal/1167",
 "email": "",
@@ -507637,7 +507711,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -507658,7 +507732,19 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Restaurants."
 },
 {
 "id": "P-2206",
@@ -508459,20 +508545,20 @@
 {
 "id": "P-22074",
 "name": "Lost Dog Cafe Coffee House",
-"category": "Convenience stores",
+"category": "Restaurants",
 "county": "Broome",
 "town": "Binghamton",
 "address": "222 WATER ST, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Cafe and coffee house.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "Lost Dog Cafe Coffee House",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Cafe and coffee house.",
 "who": "",
 "website": "https://www.lostdogcafe.net/menu/dessert_geishawithchocolateraspberryandcaramelsauces/",
 "email": "",
@@ -508484,7 +508570,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -508501,7 +508587,19 @@
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.lostdogcafe.net/menu/dessert_geishawithchocolateraspberryandcaramelsauces/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.lostdogcafe.net/menu/dessert_geishawithchocolateraspberryandcaramelsauces/",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Restaurants."
 },
 {
 "id": "P-22075",
@@ -508872,20 +508970,20 @@
 {
 "id": "P-22082",
 "name": "Absolute Auto Llc",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
 "address": "472 COURT STREET, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Absolute Auto Llc",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -508897,7 +508995,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -508913,25 +509011,37 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22083",
 "name": "Airborne Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Endicott",
 "address": "206 S LIBERTY AVE, ENDICOTT",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Airborne Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -508943,7 +509053,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -508965,25 +509075,37 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22084",
 "name": "Allstar Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Vestal",
 "address": "2850 VESTAL PKY WEST",
 "phone": "(607) 786-2434",
 "source": "http://www.allstarvestal.com/",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Allstar Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "http://www.allstarvestal.com/",
 "email": "",
@@ -508995,7 +509117,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -509027,7 +509149,19 @@
 "Vehicle locating"
 ],
 "checked_url": "https://www.allstarvestal.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22085",
@@ -509078,20 +509212,20 @@
 {
 "id": "P-22086",
 "name": "Bc Automotive Repair",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Endicott",
 "address": "209 WEST MAIN STREET, ENDICOTT",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Bc Automotive Repair",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -509103,7 +509237,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -509125,25 +509259,37 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22087",
 "name": "Binghamton Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Vestal",
 "address": "209 VESTAL PKWY W",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Binghamton Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "https://binghamtonauto.com/",
 "email": "",
@@ -509155,7 +509301,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -509176,7 +509322,19 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "found Dec 2026 no-website pass, own source: https://binghamtonauto.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://binghamtonauto.com/",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22088",
@@ -509459,20 +509617,20 @@
 {
 "id": "P-22093",
 "name": "Clements Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
 "address": "757 UPPER COURT ST, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Clements Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -509484,7 +509642,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -509500,25 +509658,37 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22094",
 "name": "Dependable Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
 "address": "1055 FRONT ST, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Dependable Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "https://www.dependableautosales.com/",
 "email": "",
@@ -509530,7 +509700,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -509547,7 +509717,19 @@
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.dependableautosales.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.dependableautosales.com/",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22095",
@@ -509940,20 +510122,20 @@
 {
 "id": "P-22101",
 "name": "Jim Spears Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
 "address": "298 MAIN ST, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Jim Spears Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "https://www.jimspearsautosales.com/",
 "email": "",
@@ -509965,7 +510147,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -509982,7 +510164,19 @@
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.jimspearsautosales.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.jimspearsautosales.com/",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22102",
@@ -510088,20 +510282,20 @@
 {
 "id": "P-22104",
 "name": "Nu Look Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
 "address": "1036 FRONT ST, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Nu Look Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "http://www.nu-lookcollision.com/",
 "email": "",
@@ -510113,7 +510307,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -510130,25 +510324,37 @@
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: http://www.nu-lookcollision.com/"
+"website_check": "found Dec 2026 no-website pass, own source: http://www.nu-lookcollision.com/",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22105",
 "name": "Precision Automotive",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Endicott",
 "address": "200 W MAIN ST, ENDICOTT",
 "phone": "(607) 754-7777",
 "source": "https://precisionautomotiveny.com/",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "Mon-Fri 8:00 AM - 5:00 PM",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Precision Automotive",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "Owners of cars, vans, SUVs, and trucks of all makes and models.",
 "website": "https://precisionautomotiveny.com/",
 "email": "",
@@ -510160,7 +510366,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -510193,25 +510399,37 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22106",
 "name": "Priceline Autos Llc",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
 "address": "138 BURR AVE, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Priceline Autos Llc",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "https://www.pricelikeauto.com/",
 "email": "",
@@ -510223,7 +510441,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -510240,25 +510458,37 @@
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.pricelikeauto.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.pricelikeauto.com/",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22107",
 "name": "Price Rite Autos Llc",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Conklin",
 "address": "9 SHAW ROAD, CONKLIN",
 "phone": "(607) 372-6722",
 "source": "https://www.priceriteautosny.com/",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "Mon-Fri 9:00 AM-5:00 PM; Sat-Sun by appointment",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Price Rite Autos Llc",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "https://www.priceriteautosny.com/",
 "email": "verbitskiy20@gmail.com",
@@ -510270,7 +510500,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -510296,7 +510526,19 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "CONKLIN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22108",
@@ -510550,20 +510792,20 @@
 {
 "id": "P-22112",
 "name": "Southside Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
 "address": "241 CONKLIN AVE, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Southside Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -510575,7 +510817,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -510591,25 +510833,37 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22113",
 "name": "Southern Tier Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Johnson City",
 "address": "51 MAIN ST STE 2, JOHNSON CITY",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Southern Tier Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -510621,7 +510875,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -510643,25 +510897,37 @@
 },
 "town_was": "JOHNSON CITY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22114",
 "name": "Southern Tier Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Vestal",
 "address": "2813 VESTAL RD",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Southern Tier Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -510673,7 +510939,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -510693,25 +510959,37 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22115",
 "name": "Superior Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
 "address": "866 CHENANGO ST, BINGHAMTON",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Superior Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -510723,7 +511001,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -510739,25 +511017,37 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22116",
 "name": "Tim Voorhees Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Endicott",
 "address": "501 DAY HOLLOW RD, ENDICOTT",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Tim Voorhees Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "https://www.timvoorheesautorepair.com/",
 "email": "",
@@ -510769,7 +511059,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -510792,7 +511082,19 @@
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://www.timvoorheesautorepair.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.timvoorheesautorepair.com/",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22117",
@@ -510894,20 +511196,20 @@
 {
 "id": "P-22119",
 "name": "Union Auto Repair",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Endicott",
 "address": "306 NORTH ST, ENDICOTT",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Union Auto Repair",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -510919,7 +511221,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -510940,7 +511242,19 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-2212",
@@ -511004,20 +511318,20 @@
 {
 "id": "P-22120",
 "name": "Valley Automotive",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Endicott",
 "address": "7 N NANTICOKE AVENUE, ENDICOTT",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Valley Automotive",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "",
 "email": "",
@@ -511029,7 +511343,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -511051,25 +511365,37 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22121",
 "name": "Valu Auto Of Vestal",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Vestal",
 "address": "100 VESTAL ROAD",
 "phone": "(607) 754-8702",
 "source": "https://val-uauto.com/",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Valu Auto Of Vestal",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "https://val-uauto.com/",
 "email": "",
@@ -511081,7 +511407,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -511102,7 +511428,19 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22122",
@@ -511316,20 +511654,20 @@
 {
 "id": "P-22126",
 "name": "Vitali Auto Exchange",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Johnson City",
 "address": "236 MAIN ST, JOHNSON CITY",
 "phone": "(607) 797-7900",
 "source": "http://www.vitalisauto.com/",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "Sunday: closed; Monday–Wednesday: 9:00 AM–5:00 PM; Thursday: 9:00 AM–7:00 PM; Friday: 9:00 AM–5:00 PM; Saturday: 10:00 AM–3:00 PM",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "Vitali Auto Exchange",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "http://www.vitalisauto.com/",
 "email": "",
@@ -511341,7 +511679,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -511372,7 +511710,19 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "JOHNSON CITY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22127",
@@ -511625,20 +511975,20 @@
 {
 "id": "P-22131",
 "name": "1St Choice Auto",
-"category": "Convenience stores",
+"category": "Auto repair",
 "county": "Broome",
 "town": "Endwell",
 "address": "3009 WATSON BLVD, ENDWELL",
 "phone": "(607) 621-2621",
 "source": "http://1stchoiceautorepairny.com/",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Auto business (repair or sales). Call ahead.",
 "hours": "Mon-Fri 8:00 AM - 5:00 PM; Sat-Sun closed",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "1St Choice Auto",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Auto business (repair or sales). Call ahead.",
 "who": "",
 "website": "http://1stchoiceautorepairny.com/",
 "email": "",
@@ -511650,7 +512000,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -511680,7 +512030,19 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "ENDWELL",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Auto repair."
 },
 {
 "id": "P-22132",
@@ -512367,20 +512729,20 @@
 {
 "id": "P-22148",
 "name": "Nelli's Bar and Grill LLC",
-"category": "Convenience stores",
+"category": "Restaurants",
 "county": "Broome",
 "town": "Windsor",
 "address": "1083 Old Route 17, Windsor",
 "phone": "",
 "source": "",
-"description": "Business in a New York State registry (lottery / license records).",
+"description": "Bar and grill.",
 "hours": "",
 "schedule": null,
-"lane": "Groceries & Food Stores",
-"sub": "Convenience stores",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "Nelli's Bar and Grill LLC",
-"what": "Business in a New York State registry (lottery / license records).",
+"what": "Bar and grill.",
 "who": "",
 "website": "",
 "email": "",
@@ -512392,7 +512754,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -512417,7 +512779,19 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Groceries & Food Stores",
+"sub_was": "Convenience stores",
+"category_was": "Convenience stores",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+],
+"description_was": "Business in a New York State registry (lottery / license records).",
+"what_was": "Business in a New York State registry (lottery / license records).",
+"fix_note": "Dec 27 Sarge: was shelved under Convenience stores; moved to Restaurants."
 },
 {
 "id": "P-22149",
@@ -520655,7 +521029,7 @@
 {
 "id": "P-22372",
 "name": "Thrive - A Northside Salon",
-"category": "Personal care aides",
+"category": "Hair salons",
 "county": "Broome",
 "town": "Endicott",
 "address": "128 Oak Hill Ave, Endicott, NY",
@@ -520664,8 +521038,8 @@
 "description": "Hair salon in Endicott.",
 "hours": "",
 "schedule": null,
-"lane": "Rehabilitation & Daily Care",
-"sub": "Personal care aides",
+"lane": "Personal Care",
+"sub": "Hair salons",
 "delivery": null,
 "title": "Thrive - A Northside Salon",
 "what": "Hair salon in Endicott.",
@@ -520680,7 +521054,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"rehabilitation-and-daily-care--personal-care-aides"
+"personal-care--hair-salons"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -520699,7 +521073,17 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Rehabilitation & Daily Care",
+"sub_was": "Personal care aides",
+"category_was": "Personal care aides",
+"shelves_was": [
+"rehabilitation-and-daily-care--personal-care-aides"
+],
+"moved_from": [
+"rehabilitation-and-daily-care--personal-care-aides"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Personal care aides; moved to Hair salons."
 },
 {
 "id": "P-22373",
@@ -522346,7 +522730,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "refresh_card": true,
 "search_refresh": true,
 "lane_was": "Parks & Outdoor Places",
@@ -522399,7 +522783,9 @@
 "shelves_was": [
 "parks-and-outdoor-places--public-parks"
 ],
-"moved_from": "Public parks"
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+]
 },
 {
 "id": "P-22436",
@@ -525422,7 +525808,7 @@
 }
 ]
 },
-"moved_from": "Public parks",
+"moved_from": [],
 "refresh_card": true,
 "search_refresh": true,
 "website_check": "found Dec 2026 no-website pass, own source: https://stewarts-park.edan.io/",
@@ -535850,7 +536236,9 @@
 "shelves_was": [
 "veterans--veteran-posts"
 ],
-"moved_from": "Veteran posts",
+"moved_from": [
+"veterans--veteran-posts"
+],
 "fix_note": "Dec 27 Sarge: was shelved under Veteran posts; moved to Swimming pools."
 },
 {
@@ -536054,7 +536442,7 @@
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "overview": "Pride Manor Mobile Home Park is a mobile home park in Conklin, New York. The site mentions available lots.",
 "services": [
 "Mobile home park",
@@ -537794,7 +538182,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "lane_was": "Parks & Outdoor Places",
 "sub_was": "Public parks",
 "category_was": "Manufactured homes",
@@ -538217,7 +538605,7 @@
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"moved_from": "Public parks",
+"moved_from": [],
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
 "refresh_card": true,
 "lane_was": "Parks & Outdoor Places",
@@ -540147,7 +540535,9 @@
 "shelves_was": [
 "parks-and-outdoor-places--public-parks"
 ],
-"moved_from": "Public parks",
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
 "fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Campgrounds."
 },
 {
@@ -540794,20 +541184,20 @@
 {
 "id": "P-22917",
 "name": "Brian Mather - State Farm Insurance Agent",
-"category": "Vegetable farms",
+"category": "Insurance agents",
 "county": "Broome",
 "town": "Vestal",
 "address": "134 Front St, Vestal",
 "phone": "607-748-1557",
 "source": "http://www.matheragency.com",
-"description": "",
+"description": "State Farm insurance agent.",
 "hours": "",
 "schedule": null,
-"lane": "Agriculture & Farms",
-"sub": "Vegetable farms",
+"lane": "Banking & Personal Finance",
+"sub": "Insurance agents",
 "delivery": null,
 "title": "Brian Mather - State Farm Insurance Agent",
-"what": "",
+"what": "State Farm insurance agent.",
 "who": "",
 "website": "",
 "email": "",
@@ -540826,7 +541216,16 @@
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.matheragency.com",
 "refresh_card": true,
-"fix_note": "Re-shelved Dec 24 (Benny): wrong shelf from a word match"
+"fix_note": "Dec 27 Sarge: was shelved under Vegetable farms; moved to Insurance agents.",
+"lane_was": "Agriculture & Farms",
+"sub_was": "Vegetable farms",
+"category_was": "Vegetable farms",
+"shelves_was": [
+"banking-and-personal-finance--insurance-agents"
+],
+"moved_from": [],
+"description_was": "",
+"what_was": ""
 },
 {
 "id": "P-22918",
@@ -551683,7 +552082,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "CONKLIN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -551738,7 +552137,9 @@
 "shelves_was": [
 "shopping-and-retail--discount-stores"
 ],
-"moved_from": "Discount stores",
+"moved_from": [
+"shopping-and-retail--discount-stores"
+],
 "fix_note": "Dec 27 Sarge: was shelved under Discount stores; moved to Auto body."
 },
 {
@@ -553669,7 +554070,7 @@
 }
 ]
 },
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "HARPURSVILLE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -553921,7 +554322,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "HARPURSVILLE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -554313,7 +554714,9 @@
 "shelves_was": [
 "shopping-and-retail--discount-stores"
 ],
-"moved_from": "Discount stores",
+"moved_from": [
+"shopping-and-retail--discount-stores"
+],
 "fix_note": "Dec 27 Sarge: was shelved under Discount stores; moved to Auto body."
 },
 {
@@ -554603,7 +555006,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "TRIANGLE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -554852,7 +555255,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "description_was": "EPA FRS Registry ID 110019685786; EPA programs: FIS",
 "refresh_card": true,
 "lane_was": "Parks & Outdoor Places",
@@ -556741,7 +557144,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "KIRKWOOD",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -557191,7 +557594,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -557330,7 +557733,9 @@
 "shelves_was": [
 "parks-and-outdoor-places--public-parks"
 ],
-"moved_from": "Public parks",
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
 "fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Auto dealerships."
 },
 {
@@ -557570,7 +557975,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "KIRKWOOD",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -557615,7 +558020,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "VESTAL",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -558693,7 +559098,9 @@
 "shelves_was": [
 "shopping-and-retail--discount-stores"
 ],
-"moved_from": "Discount stores",
+"moved_from": [
+"shopping-and-retail--discount-stores"
+],
 "fix_note": "Dec 27 Sarge: was shelved under Discount stores; moved to Auto body."
 },
 {
@@ -559430,7 +559837,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -560116,7 +560523,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "town_was": "WINDSOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
@@ -570889,7 +571296,9 @@
 "shelves_was": [
 "parks-and-outdoor-places--public-parks"
 ],
-"moved_from": "Public parks",
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
 "fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Nursing & rehabilitation centers."
 },
 {
@@ -582319,7 +582728,7 @@
 {
 "id": "P-23954",
 "name": "Comparion Insurance Agency",
-"category": "Apartment rentals",
+"category": "Insurance agents",
 "county": "Broome",
 "town": "Vestal",
 "address": "3951 Vestal Pkwy E",
@@ -582328,8 +582737,8 @@
 "description": "Insurance agency offering personalized advice and quotes on auto, home, life, pet and other insurance",
 "hours": "Mon-Fri 08:30-17:00",
 "schedule": null,
-"lane": "Home, Property & Trades",
-"sub": "Apartment rentals",
+"lane": "Banking & Personal Finance",
+"sub": "Insurance agents",
 "delivery": null,
 "title": "Comparion Insurance Agency",
 "what": "Insurance agency offering personalized advice and quotes on auto, home, life, pet and other insurance",
@@ -582344,7 +582753,6 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--apartment-rentals",
 "banking-and-personal-finance--insurance-agents"
 ],
 "date_checked": "",
@@ -582352,7 +582760,18 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "refresh_card": true,
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"lane_was": "Home, Property & Trades",
+"sub_was": "Apartment rentals",
+"category_was": "Apartment rentals",
+"shelves_was": [
+"home-property-and-trades--apartment-rentals",
+"banking-and-personal-finance--insurance-agents"
+],
+"moved_from": [
+"home-property-and-trades--apartment-rentals"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Apartment rentals; moved to Insurance agents."
 },
 {
 "id": "P-23955",
@@ -603464,20 +603883,20 @@
 {
 "id": "P-24480",
 "name": "Mikes Grill",
-"category": "General contractors",
+"category": "Restaurants",
 "county": "Broome",
 "town": "Binghamton",
 "address": "33 Glenwood Ave",
 "phone": "",
 "source": "",
-"description": "",
+"description": "Restaurant.",
 "hours": "",
 "schedule": null,
-"lane": "Home, Property & Trades",
-"sub": "General contractors",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "Mikes Grill",
-"what": "",
+"what": "Restaurant.",
 "who": "",
 "website": "",
 "email": "",
@@ -603489,13 +603908,25 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--general-contractors"
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Home, Property & Trades",
+"sub_was": "General contractors",
+"category_was": "General contractors",
+"shelves_was": [
+"home-property-and-trades--general-contractors"
+],
+"moved_from": [
+"home-property-and-trades--general-contractors"
+],
+"description_was": "",
+"what_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under General contractors; moved to Restaurants."
 },
 {
 "id": "P-24481",
@@ -1008143,7 +1008574,7 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": "Public parks",
+"moved_from": [],
 "description_was": "EPA FRS Registry ID 110019352920; EPA programs: FIS",
 "refresh_card": true,
 "lane_was": "Parks & Outdoor Places",
