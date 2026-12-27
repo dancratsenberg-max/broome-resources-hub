@@ -143743,20 +143743,20 @@
 {
 "id": "P-13228",
 "name": "Twin Orchards Baptist Church",
-"category": "Accountants",
+"category": "Houses of worship",
 "county": "Broome",
 "town": "Vestal",
 "address": "3701 Old Vestal Rd, NY",
 "phone": "",
 "source": "",
-"description": "Accountant.",
+"description": "Baptist church in Vestal. Call ahead for service times.",
 "hours": "",
 "schedule": null,
-"lane": "Professional & Business Services",
-"sub": "Accountants",
+"lane": "Faith & Spirituality",
+"sub": "Houses of worship",
 "delivery": null,
 "title": "Twin Orchards Baptist Church",
-"what": "Accountant.",
+"what": "Baptist church in Vestal. Call ahead for service times.",
 "who": "",
 "website": "",
 "email": "",
@@ -143768,11 +143768,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"professional-and-business-services--accountants"
+"faith-and-spirituality--houses-of-worship"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Professional & Business Services",
+"sub_was": "Accountants",
+"category_was": "Accountants",
+"description_was": "Accountant.",
+"what_was": "Accountant.",
+"shelves_was": [
+"professional-and-business-services--accountants"
+],
+"moved_from": "Accountants",
+"fix_note": "Dec 27 Sarge: church was shelved and described as an accountant."
 },
 {
 "id": "P-13229",
@@ -144053,9 +144063,11 @@
 "shelves": [
 "professional-and-business-services--accountants"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Not a real listing: unnamed \"Commerce Office\" shelved as an accountant, no phone or source. Dec 27 Sarge."
 },
 {
 "id": "P-13238",
@@ -214536,9 +214548,12 @@
 "shelves": [
 "professional-and-business-services--accountants"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Duplicate of P-14969 Number 5 Restaurant (same address); this \"office\" row was shelved as an accountant. Dec 27 Sarge.",
+"merged_into": "P-14969"
 },
 {
 "id": "P-14961",
@@ -290770,9 +290785,11 @@
 "shelves": [
 "professional-and-business-services--accountants"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Not a real listing: generic name \"Elder Law Attorneys or Lawyers\" shelved as an accountant, with an out-of-area (315) phone at a Vestal address. Dec 27 Sarge."
 },
 {
 "id": "P-16792",
