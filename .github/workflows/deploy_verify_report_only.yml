@@ -1,0 +1,222 @@
+# DRAFT — REPORT-ONLY WORKFLOW FOR REPO REVIEW (DO NOT AUTO-PUBLISH)
+# Lane C — Gus overnight build (Dec 27, 2026) for Dan & Deeds.
+#
+# STATUS: DRAFT YAML ONLY. Not committed to GitHub, not enabled, and NOT run
+# against any live repository or deployment.
+#
+# PURPOSE:
+#   Capture the pre-deploy live commit baseline (40-char SHA), compute the exact
+#   sites/<county>/ change manifest, and invoke:
+#     1. route_config_checker.py  (_redirects, _headers, _routes.json, functions/)
+#     2. deploy_receipt_validator.py (receipt schema, county isolation, fences,
+#        and read-only live byte readback)
+#
+# SAFETY GUARANTEES:
+#   - Strictly read-only permissions (`contents: read`).
+#   - Manual `workflow_dispatch` only — no push/PR auto-deploys.
+#   - Never modifies live deployments, triggers rollbacks, or publishes.
+#   - Fails closed (exit 1 or 2) and uploads JSON reports as review artifacts.
+
+name: Deploy Verify (Report-Only Draft)
+
+on:
+  workflow_dispatch:
+    inputs:
+      county:
+        description: "County site to verify"
+        required: true
+        type: choice
+        options:
+          - broome
+          - tioga
+          - jefferson
+      target:
+        description: "Deployment target"
+        required: true
+        type: choice
+        options:
+          - proof
+          - preview
+          - production
+      live_base_url:
+        description: "Canonical HTTPS base URL (e.g. https://resourcehubs.org)"
+        required: true
+        type: string
+      baseline_commit_sha:
+        description: "Optional pre-deploy 40-char live commit SHA (leave blank to read from build-info.json)"
+        required: false
+        type: string
+        default: ""
+      receipt_path:
+        description: "Path to deployment receipt JSON artifact"
+        required: false
+        type: string
+        default: "artifacts/deploy_receipt.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-verify-report-${{ inputs.county }}-${{ inputs.target }}
+  cancel-in-progress: false
+
+jobs:
+  verify-report-only:
+    name: Report-Only Verify (${{ inputs.county }} / ${{ inputs.target }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: ${{ inputs.target }}-report-only
+
+    steps:
+      - name: Checkout repository (full history for exact git diff)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Set up Python 3.11 (stdlib only — no pip installs)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Capture pre-deploy live commit baseline (read-only)
+        id: baseline
+        env:
+          INPUT_BASELINE: ${{ inputs.baseline_commit_sha }}
+          LIVE_BASE_URL: ${{ inputs.live_base_url }}
+        run: |
+          set -euo pipefail
+          if [ -n "${INPUT_BASELINE}" ]; then
+            BASE_SHA="${INPUT_BASELINE}"
+          else
+            # Read-only fetch of live build-info.json to discover what is currently deployed.
+            BASE_SHA="$(curl -fsSL "${LIVE_BASE_URL%/}/build-info.json" | python3 -c 'import json,sys; print(json.load(sys.stdin)["commit_sha"])')"
+          fi
+          if [[ ! "${BASE_SHA}" =~ ^[0-9a-fA-F]{40}$ ]]; then
+            echo "::error::Pre-deploy baseline commit SHA is not a valid 40-char hex string: ${BASE_SHA}"
+            exit 2
+          fi
+          HEAD_SHA="$(git rev-parse HEAD)"
+          echo "baseline_commit_sha=${BASE_SHA}" >> "$GITHUB_OUTPUT"
+          echo "head_commit_sha=${HEAD_SHA}" >> "$GITHUB_OUTPUT"
+          echo "Captured baseline=${BASE_SHA} head=${HEAD_SHA}"
+
+      - name: Compute exact sites/<county>/ change manifest
+        env:
+          COUNTY: ${{ inputs.county }}
+          BASE_SHA: ${{ steps.baseline.outputs.baseline_commit_sha }}
+          HEAD_SHA: ${{ steps.baseline.outputs.head_commit_sha }}
+        run: |
+          set -euo pipefail
+          mkdir -p reports
+          python3 - <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          sys.path.insert(0, "tools/validators")
+          import deploy_receipt_validator as drv
+
+          county = os.environ["COUNTY"]
+          base_sha = os.environ["BASE_SHA"]
+          head_sha = os.environ["HEAD_SHA"]
+          changed, removed = drv.diff_manifest(Path("."), county, base_sha, head_sha)
+          out = {
+              "county": county,
+              "baseline_commit_sha": base_sha,
+              "head_commit_sha": head_sha,
+              "changed_paths": changed,
+              "removed_paths": removed,
+          }
+          Path("reports/change_manifest.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
+          print(f"Manifest computed: {len(changed)} changed, {len(removed)} removed")
+          PY
+
+      - name: Run route_config_checker.py (_redirects, _headers, _routes.json, functions/)
+        id: config_check
+        continue-on-error: true
+        env:
+          COUNTY: ${{ inputs.county }}
+        run: |
+          set -uo pipefail
+          SITE_DIR="sites/${COUNTY}"
+          ARGS=(--county "${COUNTY}" --manifest reports/change_manifest.json --output reports/route_config_report.json)
+          [ -f "${SITE_DIR}/_redirects" ] && ARGS+=(--redirects "${SITE_DIR}/_redirects")
+          [ -f "${SITE_DIR}/_headers" ] && ARGS+=(--headers "${SITE_DIR}/_headers")
+          [ -f "${SITE_DIR}/_routes.json" ] && ARGS+=(--routes-json "${SITE_DIR}/_routes.json")
+          python3 tools/validators/route_config_checker.py "${ARGS[@]}"
+          RC=$?
+          echo "exit_code=${RC}" >> "$GITHUB_OUTPUT"
+          exit "${RC}"
+
+      - name: Run deploy_receipt_validator.py (report-only, no rollback/publish)
+        id: receipt_check
+        continue-on-error: true
+        env:
+          COUNTY: ${{ inputs.county }}
+          RECEIPT_PATH: ${{ inputs.receipt_path }}
+        run: |
+          set -uo pipefail
+          python3 - <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          from urllib.request import urlopen
+          from urllib.error import HTTPError
+          sys.path.insert(0, "tools/validators")
+          import deploy_receipt_validator as drv
+
+          receipt_path = Path(os.environ["RECEIPT_PATH"])
+          if not receipt_path.is_file():
+              Path("reports/receipt_validation_report.json").write_text(
+                  json.dumps({"status": "NOT_VERIFIED", "exit_code": 2, "error": f"Missing receipt: {receipt_path}"}, indent=2) + "\n",
+                  encoding="utf-8",
+              )
+              sys.exit(2)
+
+          receipt = json.loads(receipt_path.read_text(encoding="utf-8"))
+          site_root = Path("sites") / os.environ["COUNTY"]
+
+          def readonly_fetch(url: str) -> drv.FetchResponse:
+              try:
+                  with urlopen(url, timeout=15) as resp:
+                      return drv.FetchResponse(body=resp.read(), final_url=resp.geturl(), status_code=resp.status)
+              except HTTPError as exc:
+                  raise drv.HttpFetchError(url, exc.code, str(exc.reason)) from exc
+
+          report = drv.validate_deployment(receipt, site_root, readonly_fetch)
+          Path("reports/receipt_validation_report.json").write_text(
+              json.dumps(report.__dict__, indent=2, default=str) + "\n",
+              encoding="utf-8",
+          )
+          print(f"Receipt validation status={report.status} exit_code={report.exit_code}")
+          sys.exit(report.exit_code)
+          PY
+          RC=$?
+          echo "exit_code=${RC}" >> "$GITHUB_OUTPUT"
+          exit "${RC}"
+
+      - name: Upload report-only artifacts for human review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: deploy-verify-report-${{ inputs.county }}-${{ inputs.target }}
+          path: reports/
+          retention-days: 30
+
+      - name: Write job summary (strictly report-only)
+        if: always()
+        run: |
+          {
+            echo "## Deploy Verify (Report-Only Draft)"
+            echo "- County: \`${{ inputs.county }}\` | Target: \`${{ inputs.target }}\`"
+            echo "- Baseline commit: \`${{ steps.baseline.outputs.baseline_commit_sha }}\`"
+            echo "- Head commit: \`${{ steps.baseline.outputs.head_commit_sha }}\`"
+            echo "- Route & config check exit code: \`${{ steps.config_check.outputs.exit_code }}\`"
+            echo "- Receipt readback check exit code: \`${{ steps.receipt_check.outputs.exit_code }}\`"
+            echo "- Live deployment modified: **NO (report-only)**"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Fail closed if either check did not PASS (exit 0)
+        if: steps.config_check.outputs.exit_code != '0' || steps.receipt_check.outputs.exit_code != '0'
+        run: |
+          echo "::error::Report-only verification did not pass (config=${{ steps.config_check.outputs.exit_code }}, receipt=${{ steps.receipt_check.outputs.exit_code }}). Review uploaded artifacts; nothing was modified or published."
+          exit 1
