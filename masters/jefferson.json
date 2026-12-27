@@ -364098,7 +364098,8 @@
 "fallbackFor": "",
 "shelves": [
 "government-and-public-services--county-offices",
-"coming-home-reentry--public-defenders"
+"coming-home-reentry--public-defenders",
+"legal-help-and-rights--criminal-defense-and-public-defenders"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -364108,9 +364109,10 @@
 "refresh_card": true,
 "entry_note": "R4 held shelf additions (Jefferson) Dec 22",
 "shelves_was": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"coming-home-reentry--public-defenders"
 ],
-"fix_note": " | Dec 26: cross-shelved to coming-home-reentry--public-defenders (that shelf was empty; this card fits it)."
+"fix_note": " | Dec 26: cross-shelved to coming-home-reentry--public-defenders (that shelf was empty; this card fits it). | Dec 26: cross-shelved to legal-help-and-rights--criminal-defense-and-public-defenders (that shelf was empty; this card fits it)."
 },
 {
 "id": "JE-8877",
@@ -364219,7 +364221,8 @@
 "fallbackFor": "",
 "shelves": [
 "government-and-public-services--county-offices",
-"coming-home-reentry--public-defenders"
+"coming-home-reentry--public-defenders",
+"legal-help-and-rights--criminal-defense-and-public-defenders"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -364242,9 +364245,10 @@
 "refresh_card": true,
 "entry_note": "R4 held shelf additions (Jefferson) Dec 22 | Fax recovery seating Dec 22",
 "shelves_was": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"coming-home-reentry--public-defenders"
 ],
-"fix_note": " | Dec 26: cross-shelved to coming-home-reentry--public-defenders (that shelf was empty; this card fits it)."
+"fix_note": " | Dec 26: cross-shelved to coming-home-reentry--public-defenders (that shelf was empty; this card fits it). | Dec 26: cross-shelved to legal-help-and-rights--criminal-defense-and-public-defenders (that shelf was empty; this card fits it)."
 },
 {
 "id": "JE-8881",
@@ -439454,7 +439458,8 @@
 "description": "Federally funded TRIO program at SUNY Jefferson for full-time students who are first-generation college students, have a documented disability, or meet income guidelines (U.S. citizen or permanent resident). Free tutoring in English, reading and math, academic advising, career, transfer and personal counseling, financial aid counseling, need-based scholarships and a free summer program for new students. Apply online and meet with a TRIO counselor.",
 "shelves": [
 "federal-programs--jobs-school-and-training",
-"education-and-learning--scholarships"
+"education-and-learning--scholarships",
+"education-and-learning--college-help-for-low-income-students"
 ],
 "website": "https://sunyjefferson.edu/academics/support-services/opportunity-programs/trio.php",
 "what": "Federally funded TRIO program at SUNY Jefferson for full-time students who are first-generation college students, have a documented disability, or meet income guidelines (U.S. citizen or permanent resident). Free tutoring in English, reading and math, academic advising, career, transfer and personal counseling, financial aid counseling, need-based scholarships and a free summer program for new students. Apply online and meet with a TRIO counselor.",
@@ -439463,7 +439468,12 @@
 "who": "",
 "cost": "",
 "hours": "",
-"entry_note": "Added from Program sweep ready entries (Sarge, verified Dec 18-19, seated Dec 22)"
+"entry_note": "Added from Program sweep ready entries (Sarge, verified Dec 18-19, seated Dec 22)",
+"shelves_was": [
+"federal-programs--jobs-school-and-training",
+"education-and-learning--scholarships"
+],
+"fix_note": " | Dec 26: cross-shelved to education-and-learning--college-help-for-low-income-students (that shelf was empty; this card fits it)."
 },
 {
 "name": "Low Income Household Water Assistance Program (LIHWAP)",
@@ -447002,12 +447012,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "2026-12-15",
+"date_checked": "2026-12-26",
 "placed_by": "sarge-statewide-copy-dec24",
 "overview": "This is the Tioga County government page for the Public Defender. The provided text does not describe its services or role.",
 "checked_url": "https://www.tiogacountyny.gov/departments/public-defender/",
 "fill_note": "detail read from the org's own site",
-"copied_from": "P-20239"
+"copied_from": "P-20239",
+"pulled": true,
+"pull_reason": "Wrong county: this is Tioga County's Public Defender (607-687-8273, tiogacountyny.gov), already on the Tioga Hub as TI-0799. Dec 26."
 },
 {
 "id": "JE-B0137",
@@ -447211,7 +447223,7 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-26",
 "placed_by": "sarge-statewide-copy-dec24",
 "overview": "The Tioga County Assigned Counsel office administers the Indigent Legal Services program, grants, and payments for assigned counsel services in Tioga County.",
 "services": [
@@ -447221,7 +447233,9 @@
 ],
 "checked_url": "https://www.tiogacountyny.gov/programs-agencies/assigned-counsel/",
 "fill_note": "detail read from the org's own site",
-"copied_from": "P-20256"
+"copied_from": "P-20256",
+"pulled": true,
+"pull_reason": "Wrong county: this is Tioga County's Assigned Counsel (607-687-8281, tiogacountyny.gov), already on the Tioga Hub as TI-3093. Dec 26."
 },
 {
 "id": "JE-B0142",
@@ -461729,7 +461743,9 @@
 "search_refresh": true,
 "phone_was": "",
 "description_was": "This program helps young people prepare for education after high school. It serves people ages 11 to 27 who live in a project area or attend a target school and may benefit from its services. It encourages students to finish high school, apply for financial aid, and enroll in college or other postsecondary education. Visit the program website to learn more; the listing says to see Regional Assistance Locations for local office information.",
-"website_was": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/talent-search-program"
+"website_was": "https://www.ed.gov/grants-and-programs/grants-higher-education/trio/talent-search-program",
+"pulled": true,
+"pull_reason": "Wrong county: Binghamton University's TRIO Talent Search serves only Broome/Tioga districts (its own listed schools: Binghamton, Chenango Forks, Deposit, Harpursville, Johnson City, Newark Valley, Owego, Susquehanna Valley, Tioga, Union-Endicott, Vestal, Whitney Point, Windsor). Dec 26."
 },
 {
 "id": "JE-F0117",

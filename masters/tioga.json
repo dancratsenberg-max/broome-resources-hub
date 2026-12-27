@@ -31167,14 +31167,15 @@
 "fallbackFor": "",
 "shelves": [
 "legal-help-and-rights--criminal-defense-and-public-defenders",
-"coming-home-reentry--public-defenders"
+"coming-home-reentry--public-defenders",
+"government-and-public-services--county-offices"
 ],
 "date_checked": "2026-12-24",
 "placed_by": "",
 "cross_shelved": [
 "coming-home-reentry--public-defenders"
 ],
-"fix_note": "Dec 24 audit (Tally): https://www.tiogacountyny.com/departments/public-defender/; was {'phone': '+16076871000'}"
+"fix_note": "Dec 24 audit (Tally): https://www.tiogacountyny.com/departments/public-defender/; was {'phone': '+16076871000'} | Dec 26: merge — TI-2890 duplicate folded in."
 },
 {
 "id": "TI-0800",
@@ -108795,13 +108796,15 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "2026-12-24",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "overview": "This is the Tioga County Public Defender department. The page text does not say what it does.",
 "checked_url": "https://www.tiogacountyny.gov/departments/public-defender/",
 "fill_note": "detail read from the org's own site",
 "phone_was": "607-687-8273",
-"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): tiogacountyny.gov public defender"
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 88-119)): tiogacountyny.gov public defender",
+"pulled": true,
+"pull_reason": "Duplicate of TI-0799 Tioga County Public Defender (same phone 607-687-8273). Merged. Dec 26."
 },
 {
 "id": "TI-2891",
@@ -127589,7 +127592,8 @@
 "housing-vouchers-and-application-help--voucher-application-help",
 "housing-vouchers-and-application-help--housing-choice-vouchers",
 "state-programs--housing-and-rent",
-"vouchers-and-discounts--housing-vouchers"
+"vouchers-and-discounts--housing-vouchers",
+"housing-vouchers-and-application-help--waitlist-help"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -127604,7 +127608,10 @@
 "checked_url": "https://hcr.ny.gov",
 "fill_note": "detail read from the org's own site",
 "shelves_was": [
-"housing-vouchers-and-application-help--voucher-application-help"
+"housing-vouchers-and-application-help--voucher-application-help",
+"housing-vouchers-and-application-help--housing-choice-vouchers",
+"state-programs--housing-and-rent",
+"vouchers-and-discounts--housing-vouchers"
 ],
 "entry_note": "Placements merged into master (Maxine audit, Dec 18)",
 "cross_shelved": [
@@ -127613,7 +127620,8 @@
 "vouchers-and-discounts--housing-vouchers"
 ],
 "search_refresh": true,
-"hours_source": "own source per T-1 (Dec 20)"
+"hours_source": "own source per T-1 (Dec 20)",
+"fix_note": " | Dec 26: cross-shelved to housing-vouchers-and-application-help--waitlist-help (that shelf was empty; this card fits it)."
 },
 {
 "id": "TI-3424",
@@ -175397,7 +175405,8 @@
 "sub": "Housing vouchers",
 "shelves": [
 "housing--housing-navigation",
-"vouchers-and-discounts--housing-vouchers"
+"vouchers-and-discounts--housing-vouchers",
+"housing-vouchers-and-application-help--waitlist-help"
 ],
 "added": "2026-12-17",
 "entry_note": "Added from Runt Tioga gap fill (Dan approved Dec 17 2026) | Homepage pile B (Frank fill) Dec 20 Sarge | Homepage pile B (Frank fill) Dec 20 Sarge | READY lane Dec 22 pass 2 (rows 1846-2857)",
@@ -175413,7 +175422,12 @@
 "cross_shelved": [
 "vouchers--housing-vouchers",
 "vouchers-and-discounts--housing-vouchers"
-]
+],
+"shelves_was": [
+"housing--housing-navigation",
+"vouchers-and-discounts--housing-vouchers"
+],
+"fix_note": " | Dec 26: cross-shelved to housing-vouchers-and-application-help--waitlist-help (that shelf was empty; this card fits it)."
 },
 {
 "id": "TI-4705",

@@ -487468,14 +487468,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"money-bills-and-benefits--financial-counseling"
+"money-bills-and-benefits--financial-counseling",
+"money-bills-and-benefits--payees-guardians-and-money-managers"
 ],
 "date_checked": "2026-12-17",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "phone_was": "(607) 723-9991",
 "address_was": "290 Front Street, Binghamton, NY 13905",
-"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+"shelves_was": [
+"money-bills-and-benefits--financial-counseling"
+],
+"aka": [
+"Catholic Charities of Broome County — Representative Payee Services"
+],
+"fix_note": " | Dec 26: merge — kept this card (verified Dec 17); P-23005 and P-23075 pulled as duplicates; payee shelf moved here."
 },
 {
 "id": "P-2170",
@@ -543698,12 +543706,14 @@
 "government-and-public-services--county-offices",
 "money-bills-and-benefits--payees-guardians-and-money-managers"
 ],
-"date_checked": "",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "shelves_was": [
 "government-and-public-services--county-offices"
 ],
-"fix_note": " | Dec 26: cross-shelved to money-bills-and-benefits--payees-guardians-and-money-managers (that shelf was empty; this card fits it)."
+"fix_note": " | Dec 26: cross-shelved to money-bills-and-benefits--payees-guardians-and-money-managers (that shelf was empty; this card fits it).",
+"pulled": true,
+"pull_reason": "Duplicate of P-217 (Catholic Charities representative payee program, same address and website). Merged into P-217. Dec 26."
 },
 {
 "id": "P-23006",
@@ -546385,7 +546395,7 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "2026-12-17",
+"date_checked": "2026-12-26",
 "placed_by": "",
 "official": {
 "registry": "NYS Office of Mental Health program directory",
@@ -546401,7 +546411,9 @@
 "fill_note": "detail read from the org's own site",
 "phone_was": "607-723-9991",
 "address_was": "290 Front St, Binghamton",
-"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+"pulled": true,
+"pull_reason": "Duplicate of P-217 (Catholic Charities representative payee program, same address and website). Merged into P-217. Dec 26."
 },
 {
 "id": "P-23076",
