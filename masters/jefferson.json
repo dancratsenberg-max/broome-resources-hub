@@ -342342,7 +342342,7 @@
 {
 "id": "JE-8262",
 "name": "DEVITOS BODY SHOP",
-"category": "Discount stores",
+"category": "Auto body",
 "county": "Jefferson",
 "town": "Dexter",
 "address": "25888 NYS RT 180, DEXTER",
@@ -342351,8 +342351,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Discount stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto body",
 "delivery": null,
 "title": "DEVITOS BODY SHOP",
 "what": "; EPA programs: AIRS/AFS",
@@ -342367,7 +342367,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"automotive-and-vehicles--auto-body"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -342384,7 +342384,15 @@
 "town_was": "DEXTER",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110042331615; EPA programs: AIRS/AFS"
+"description_was": "EPA FRS Registry ID 110042331615; EPA programs: AIRS/AFS",
+"lane_was": "Shopping & Retail",
+"sub_was": "Discount stores",
+"category_was": "Discount stores",
+"shelves_was": [
+"shopping-and-retail--discount-stores"
+],
+"moved_from": "Discount stores",
+"fix_note": "Dec 27 Sarge: body shop was shelved as a discount store; moved to Auto body."
 },
 {
 "id": "JE-8265",
@@ -342728,12 +342736,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ADAMS CENTER",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110008103505; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110008103505; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8274",
@@ -343156,12 +343166,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "DEXTERNA",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019484388; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019484388; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8286",
@@ -343193,12 +343205,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ADAMS CENTER",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019686641; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019686641; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8287",
@@ -343920,7 +343934,7 @@
 {
 "id": "JE-8306",
 "name": "CAMPING GROUNDS AND TRAILER PARK",
-"category": "Public parks",
+"category": "Manufactured homes",
 "county": "Jefferson",
 "town": "Champion",
 "address": "8 MILES EAST OF WATERTOWN ON RTE 3, CHAMPION",
@@ -343929,8 +343943,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "CAMPING GROUNDS AND TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -343945,8 +343959,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--apartment-rentals",
-"parks-and-outdoor-places--public-parks"
+"home-property-and-trades--manufactured-homes"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -343954,7 +343967,15 @@
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110019447847; EPA programs: FIS",
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes.",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"home-property-and-trades--apartment-rentals",
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": "Public parks"
 },
 {
 "id": "JE-8307",
@@ -344348,12 +344369,14 @@
 "shelves": [
 "faith-and-spirituality--houses-of-worship"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "PIERREPONT MANOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110045398324; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110045398324; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8317",
@@ -344422,12 +344445,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019345699; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019345699; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8319",
@@ -344636,12 +344661,14 @@
 "shelves": [
 "community-organizations-leaders-and-groups--associations"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110042298135; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110042298135; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8324",
@@ -344673,12 +344700,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ANTWERP",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110070127991; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110070127991; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8325",
@@ -344710,12 +344739,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "PT SALUBRIOUS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019250889; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019250889; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8326",
@@ -344784,12 +344815,14 @@
 "shelves": [
 "banking-and-personal-finance--banks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110055278658; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110055278658; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8328",
@@ -344858,12 +344891,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "DEFERIET",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110008096611; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110008096611; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8331",
@@ -344998,8 +345033,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "DEXTER ESTATES MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -345018,13 +345053,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "DEXTER",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019325586; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019325586; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8335",
@@ -345770,17 +345810,19 @@
 "shelves": [
 "government-and-public-services--fire-departments"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ELLISBURG",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019255731; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019255731; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8350",
 "name": "DUFFANY S PAINT AND BODY SHOP",
-"category": "Discount stores",
+"category": "Auto body",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1910 STATE STREET, WATERTOWN",
@@ -345789,8 +345831,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Discount stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto body",
 "delivery": null,
 "title": "DUFFANY S PAINT AND BODY SHOP",
 "what": "; EPA programs: FIS",
@@ -345805,7 +345847,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"automotive-and-vehicles--auto-body"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -345822,12 +345864,20 @@
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019249268; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019249268; EPA programs: FIS",
+"lane_was": "Shopping & Retail",
+"sub_was": "Discount stores",
+"category_was": "Discount stores",
+"shelves_was": [
+"shopping-and-retail--discount-stores"
+],
+"moved_from": "Discount stores",
+"fix_note": "Dec 27 Sarge: body shop was shelved as a discount store; moved to Auto body."
 },
 {
 "id": "JE-8351",
 "name": "DUFFANY S PAINT AND BODY SHOP INC",
-"category": "Discount stores",
+"category": "Auto body",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "24888 STATE RTE 126, WATERTOWN",
@@ -345836,8 +345886,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Discount stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto body",
 "delivery": null,
 "title": "DUFFANY S PAINT AND BODY SHOP INC",
 "what": "; EPA programs: AIRS/AFS",
@@ -345852,7 +345902,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"automotive-and-vehicles--auto-body"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -345869,7 +345919,15 @@
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110041348976; EPA programs: AIRS/AFS"
+"description_was": "EPA FRS Registry ID 110041348976; EPA programs: AIRS/AFS",
+"lane_was": "Shopping & Retail",
+"sub_was": "Discount stores",
+"category_was": "Discount stores",
+"shelves_was": [
+"shopping-and-retail--discount-stores"
+],
+"moved_from": "Discount stores",
+"fix_note": "Dec 27 Sarge: body shop was shelved as a discount store; moved to Auto body."
 },
 {
 "id": "JE-8352",
@@ -346104,12 +346162,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "EVANS MILLS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110008081994; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110008081994; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8358",
@@ -346470,12 +346530,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019112155; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019112155; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8369",
@@ -346692,12 +346754,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "GLEN PARK",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019152619; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019152619; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8375",
@@ -346979,7 +347043,7 @@
 {
 "id": "JE-8382",
 "name": "GROFFS BODY SHOP",
-"category": "Discount stores",
+"category": "Auto body",
 "county": "Jefferson",
 "town": "Pierrepont Manor",
 "address": "RTE 11, PIERREPONT MANOR",
@@ -346988,8 +347052,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Discount stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto body",
 "delivery": null,
 "title": "GROFFS BODY SHOP",
 "what": "; EPA programs: RCRAINFO",
@@ -347004,14 +347068,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"automotive-and-vehicles--auto-body"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "PIERREPONT MANOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110008042199; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110008042199; EPA programs: RCRAINFO",
+"lane_was": "Shopping & Retail",
+"sub_was": "Discount stores",
+"category_was": "Discount stores",
+"shelves_was": [
+"shopping-and-retail--discount-stores"
+],
+"moved_from": "Discount stores",
+"fix_note": "Dec 27 Sarge: body shop was shelved as a discount store; moved to Auto body."
 },
 {
 "id": "JE-8383",
@@ -347591,12 +347663,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "HOUNSFIELD",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110043828132; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110043828132; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8398",
@@ -348019,12 +348093,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ADAMS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019743875; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019743875; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8409",
@@ -348056,12 +348132,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019743991; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019743991; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8410",
@@ -348134,12 +348212,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "RODMAN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110037434700; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110037434700; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8412",
@@ -348171,12 +348251,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "RODMAN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110037434693; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110037434693; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8413",
@@ -348208,12 +348290,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "RODMAN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110008032486; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110008032486; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8414",
@@ -348245,12 +348329,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "SOUTH RUTLAND",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110037434719; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110037434719; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8415",
@@ -348282,12 +348368,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "PHILADELPHIA",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110037434684; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110037434684; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8416",
@@ -348403,12 +348491,14 @@
 "shelves": [
 "home-property-and-trades--general-contractors"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ADAMS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019653855; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019653855; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8419",
@@ -348760,8 +348850,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "KRING POINT TRAILER PARK",
 "what": "; EPA programs: FIS, NPDES",
@@ -348795,13 +348885,18 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "REDWOOD",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019624959; EPA programs: FIS, NPDES"
+"description_was": "EPA FRS Registry ID 110019624959; EPA programs: FIS, NPDES",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8427",
@@ -348852,8 +348947,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "LAZY ACRES MOBILE HOME PARK",
 "what": "; EPA programs: FIS, NPDES",
@@ -348872,13 +348967,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019565371; EPA programs: FIS, NPDES"
+"description_was": "EPA FRS Registry ID 110019565371; EPA programs: FIS, NPDES",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8429",
@@ -348892,8 +348992,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "LENNOX TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -348912,13 +349012,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019560535; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019560535; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8430",
@@ -349080,8 +349185,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "LYELLTON DRIVE TRAILER PARK INC",
 "what": "; EPA programs: FIS",
@@ -349116,13 +349221,18 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019372310; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019372310; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8435",
@@ -349177,8 +349287,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "MALLARD SHORES MOBILE HOME PARK INC",
 "what": "; EPA programs: FIS",
@@ -349197,18 +349307,23 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CHAUMONT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019486812; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019486812; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8437",
 "name": "MALONEYS COTTAGE TRAILER PARK",
-"category": "Public parks",
+"category": "Manufactured homes",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "36329 ST RTE 12E, CLAYTON",
@@ -349217,8 +349332,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "MALONEYS COTTAGE TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -349233,7 +349348,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--apartment-rentals"
+"home-property-and-trades--manufactured-homes"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -349241,7 +349356,14 @@
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110019337957; EPA programs: FIS",
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes.",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"home-property-and-trades--apartment-rentals"
+],
+"moved_from": "Public parks"
 },
 {
 "id": "JE-8438",
@@ -349447,8 +349569,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "MOONLIGHT BAY MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -349467,13 +349589,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019680629; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019680629; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8444",
@@ -349589,12 +349716,14 @@
 "shelves": [
 "community-organizations-leaders-and-groups--nonprofits"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN TO SYRACUSE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019020227; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019020227; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8447",
@@ -349663,12 +349792,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110028027374; EPA programs: EGRID, EIA-860, RCRAINFO"
+"description_was": "EPA FRS Registry ID 110028027374; EPA programs: EGRID, EIA-860, RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8449",
@@ -350027,12 +350158,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019622176; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019622176; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8460",
@@ -350120,8 +350253,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "ONTARIO SHORES TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -350140,13 +350273,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019281702; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019281702; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8463",
@@ -350215,12 +350353,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "THOUSAND IS PARK",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019771772; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019771772; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8466",
@@ -350234,8 +350374,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "OVERTON S TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -350270,13 +350410,18 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "ADAMS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110055296772; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110055296772; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8467",
@@ -350647,12 +350792,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "PHILADELPHIA",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110058405079; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110058405079; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8477",
@@ -350835,12 +350982,14 @@
 "shelves": [
 "travel-and-local-attractions--hotels"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110072081065; EPA programs: ICIS"
+"description_was": "EPA FRS Registry ID 110072081065; EPA programs: ICIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8481",
@@ -350872,12 +351021,14 @@
 "shelves": [
 "shopping-and-retail--discount-stores"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019624085; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019624085; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8482",
@@ -350946,12 +351097,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "PIERREPONT MANOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019619910; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019619910; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8484",
@@ -351057,12 +351210,14 @@
 "shelves": [
 "home-property-and-trades--general-contractors"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ADAMS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019615120; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019615120; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8488",
@@ -351094,12 +351249,14 @@
 "shelves": [
 "home-property-and-trades--general-contractors"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ELLISBURG",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019718322; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019718322; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8489",
@@ -351215,12 +351372,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019584074; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019584074; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8492",
@@ -351616,8 +351775,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "SAND BAY TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -351636,13 +351795,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019506934; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019506934; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8503",
@@ -351674,12 +351838,14 @@
 "shelves": [
 "banking-and-personal-finance--banks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "RODMAN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110055315172; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110055315172; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8505",
@@ -351711,12 +351877,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "RUTLAND",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110027996505; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110027996505; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8506",
@@ -351758,7 +351926,7 @@
 {
 "id": "JE-8507",
 "name": "SHAWS COTTAGES TRAILER PARK",
-"category": "Public parks",
+"category": "Manufactured homes",
 "county": "Jefferson",
 "town": "Orleans",
 "address": "SEAWAY AVE, ORLEANS",
@@ -351767,8 +351935,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "SHAWS COTTAGES TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -351783,7 +351951,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--apartment-rentals"
+"home-property-and-trades--manufactured-homes"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -351791,7 +351959,14 @@
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110019281490; EPA programs: FIS",
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes.",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"home-property-and-trades--apartment-rentals"
+],
+"moved_from": "Public parks"
 },
 {
 "id": "JE-8508",
@@ -352068,12 +352243,14 @@
 "shelves": [
 "community-organizations-leaders-and-groups--nonprofits"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019135256; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019135256; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8515",
@@ -352140,8 +352317,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "SUNNY BANK MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -352175,13 +352352,18 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019344146; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019344146; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8517",
@@ -352469,7 +352651,7 @@
 "community-organizations-leaders-and-groups--associations",
 "who-do-i-call--water-and-sewer"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
@@ -352477,7 +352659,9 @@
 "description_was": "EPA FRS Registry ID 110019843525; EPA programs: FIS, NPDES",
 "cross_shelved": [
 "who-do-i-call--water-and-sewer"
-]
+],
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8523",
@@ -352546,12 +352730,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ORLEANS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019841215; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019841215; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8526",
@@ -352688,8 +352874,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "THOUSAND ISLAND TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -352723,13 +352909,18 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019840092; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019840092; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8530",
@@ -353033,12 +353224,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ADAMS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110070710577; EPA programs: NPDES"
+"description_was": "EPA FRS Registry ID 110070710577; EPA programs: NPDES",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8539",
@@ -353070,12 +353263,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019304670; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019304670; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8540",
@@ -353151,12 +353346,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110041889169; EPA programs: ICIS"
+"description_was": "EPA FRS Registry ID 110041889169; EPA programs: ICIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8542",
@@ -353188,12 +353385,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ANTWERP",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019304821; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019304821; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8543",
@@ -353281,12 +353480,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019310930; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019310930; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8545",
@@ -353396,12 +353597,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "BLACK RIVER TO CALCIUM",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019296402; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019296402; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8548",
@@ -353433,12 +353636,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "EVANS MILLS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019296439; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019296439; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8549",
@@ -353470,12 +353675,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "THREE MILE BAY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019298767; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019298767; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8550",
@@ -353507,12 +353714,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "LAFARGEVILLE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110069449591; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110069449591; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8551",
@@ -353544,12 +353753,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "FELTS MILLS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019291782; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019291782; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8552",
@@ -353618,12 +353829,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "BLACK RIVER",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019315392; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019315392; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8554",
@@ -353655,12 +353868,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019313599; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019313599; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8555",
@@ -353692,12 +353907,14 @@
 "shelves": [
 "personal-care--hair-salons"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019201610; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019201610; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8556",
@@ -353803,12 +354020,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110063388258; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110063388258; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8559",
@@ -353840,12 +354059,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ANTWERP",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110027994419; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110027994419; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8560",
@@ -353877,12 +354098,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ANTWERP",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110055317722; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110055317722; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8561",
@@ -353914,12 +354137,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ANTWERP",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019194566; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019194566; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8562",
@@ -353951,12 +354176,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019191550; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019191550; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8563",
@@ -353988,12 +354215,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110072198971; EPA programs: NPDES"
+"description_was": "EPA FRS Registry ID 110072198971; EPA programs: NPDES",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8564",
@@ -354062,12 +354291,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "DEXTER",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019187244; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019187244; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8566",
@@ -354192,8 +354423,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "VINCENTS LANDING MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -354212,13 +354443,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019179994; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019179994; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8570",
@@ -354371,8 +354607,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "WARREN S TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -354391,13 +354627,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019144326; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019144326; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8574",
@@ -354429,12 +354670,14 @@
 "shelves": [
 "travel-and-local-attractions--inns"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "MANNSVILLE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019140516; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019140516; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8575",
@@ -354503,12 +354746,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110008090378; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110008090378; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8577",
@@ -354540,12 +354785,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110071843190; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110071843190; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8578",
@@ -354778,12 +355025,14 @@
 "shelves": [
 "home-property-and-trades--electrical"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110028049671; EPA programs: EGRID, EIA-860"
+"description_was": "EPA FRS Registry ID 110028049671; EPA programs: EGRID, EIA-860",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8585",
@@ -354889,12 +355138,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "ALEXANDRIA BAY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019093005; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019093005; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "JE-8588",
@@ -354973,7 +355224,7 @@
 {
 "id": "JE-8590",
 "name": "WILLOW SHORES TRAILER PARK AND MARINA",
-"category": "Public parks",
+"category": "Manufactured homes",
 "county": "Jefferson",
 "town": "Cape Vincent",
 "address": "33247 ST RTE 12E, CAPE VINCENT",
@@ -354982,8 +355233,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "WILLOW SHORES TRAILER PARK AND MARINA",
 "what": "; EPA programs: FIS",
@@ -354998,8 +355249,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--apartment-rentals",
-"parks-and-outdoor-places--public-parks"
+"home-property-and-trades--manufactured-homes"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -355007,7 +355257,15 @@
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110019061058; EPA programs: FIS",
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes.",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"home-property-and-trades--apartment-rentals",
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": "Public parks"
 },
 {
 "id": "JE-8591",
@@ -447743,7 +448001,7 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "sarge-statewide-copy-dec24",
 "overview": "Oquaga Creek State Park offers outdoor recreation and camping in New York State.",
 "services": [
@@ -447762,7 +448020,9 @@
 "description_was": "EPA FRS Registry ID 110019827669; EPA programs: FIS",
 "address_was": "N SANFORD RD CO RTE 20, SANFORD",
 "search_refresh": true,
-"copied_from": "P-23340"
+"copied_from": "P-23340",
+"pulled": true,
+"pull_reason": "Out of county: Oquaga Creek State Park / Ouaquaga Bridge launch are in Broome/Delaware counties, not here. Dec 27 Sarge."
 },
 {
 "id": "JE-B0149",
@@ -454538,11 +454798,13 @@
 "outdoor-adventure--boat-launches",
 "outdoor-adventure--kayaking"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "sarge-statewide-copy-dec24",
 "checked_url": "https://dec.ny.gov/things-to-do/boating/launch-sites/broome-county",
 "fill_note": "detail read from the org's own site",
-"copied_from": "P-8447"
+"copied_from": "P-8447",
+"pulled": true,
+"pull_reason": "Out of county: Oquaga Creek State Park / Ouaquaga Bridge launch are in Broome/Delaware counties, not here. Dec 27 Sarge."
 },
 {
 "id": "JE-B0310",

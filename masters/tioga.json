@@ -120985,7 +120985,7 @@
 {
 "id": "TI-3253",
 "name": "DAVES BODY SHOP",
-"category": "Discount stores",
+"category": "Auto body",
 "county": "Tioga",
 "town": "Owego",
 "address": "1384 GLENMARY DR, OWEGO",
@@ -120994,8 +120994,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Discount stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto body",
 "delivery": null,
 "title": "DAVES BODY SHOP",
 "what": "; EPA programs: RCRAINFO",
@@ -121010,7 +121010,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"automotive-and-vehicles--auto-body"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -121018,7 +121018,15 @@
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110004456286; EPA programs: RCRAINFO",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.davesbodyshopowego.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.davesbodyshopowego.com",
+"lane_was": "Shopping & Retail",
+"sub_was": "Discount stores",
+"category_was": "Discount stores",
+"shelves_was": [
+"shopping-and-retail--discount-stores"
+],
+"moved_from": "Discount stores",
+"fix_note": "Dec 27 Sarge: body shop was shelved as a discount store; moved to Auto body."
 },
 {
 "id": "TI-3254",
@@ -121984,8 +121992,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "AUSTIN S MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -122004,13 +122012,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019726778; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019726778; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3274",
@@ -122213,8 +122226,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "BROOKSIDE MOBILE HOME PARK",
 "what": "; EPA programs: ICIS",
@@ -122233,13 +122246,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110010788184; EPA programs: ICIS"
+"description_was": "EPA FRS Registry ID 110010788184; EPA programs: ICIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3280",
@@ -122394,8 +122412,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "CEDAR TERRACE TRAILER PARK",
 "what": "; EPA programs: ICIS",
@@ -122414,13 +122432,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110010634965; EPA programs: ICIS"
+"description_was": "EPA FRS Registry ID 110010634965; EPA programs: ICIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3285",
@@ -122452,12 +122475,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019255492; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019255492; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3286",
@@ -122471,8 +122496,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "CRIMSON COURT TRAILER PARK",
 "what": "; EPA programs: FIS",
@@ -122506,13 +122531,18 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "CANDOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019231213; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019231213; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3287",
@@ -122860,12 +122890,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "BARTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019048804; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019048804; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3294",
@@ -122897,12 +122929,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "RICHFORD",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110062876909; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110062876909; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3295",
@@ -122934,13 +122968,15 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "NICHOLS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110070128618; EPA programs: FIS",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.engelbertfarms.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.engelbertfarms.com",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3296",
@@ -123073,8 +123109,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "FRAYLEYS MOBILE HOME PARK",
 "what": "; EPA programs: ICIS",
@@ -123108,13 +123144,18 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110010763263; EPA programs: ICIS"
+"description_was": "EPA FRS Registry ID 110010763263; EPA programs: ICIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3301",
@@ -123156,7 +123197,7 @@
 {
 "id": "TI-3302",
 "name": "GARYS BODY SHOP",
-"category": "Discount stores",
+"category": "Auto body",
 "county": "Tioga",
 "town": "Owego",
 "address": "78 S DEPOT ST, OWEGO",
@@ -123165,8 +123206,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Discount stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto body",
 "delivery": null,
 "title": "GARYS BODY SHOP",
 "what": "; EPA programs: RCRAINFO",
@@ -123181,14 +123222,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"automotive-and-vehicles--auto-body"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110004358374; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110004358374; EPA programs: RCRAINFO",
+"lane_was": "Shopping & Retail",
+"sub_was": "Discount stores",
+"category_was": "Discount stores",
+"shelves_was": [
+"shopping-and-retail--discount-stores"
+],
+"moved_from": "Discount stores",
+"fix_note": "Dec 27 Sarge: body shop was shelved as a discount store; moved to Auto body."
 },
 {
 "id": "TI-3303",
@@ -123360,8 +123409,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "HIDDEN LAKE MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -123380,13 +123429,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "BARTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019819071; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019819071; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3308",
@@ -123400,8 +123454,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "HILLVIEW MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -123435,13 +123489,18 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "SPENCER",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019197652; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019197652; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3310",
@@ -123492,8 +123551,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "HOWDEN MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -123512,13 +123571,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "RICHFORD",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110055299190; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110055299190; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3312",
@@ -123550,12 +123614,14 @@
 "shelves": [
 "home-property-and-trades--general-contractors"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "APALACHIN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019795471; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019795471; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3313",
@@ -123835,12 +123901,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019273980; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019273980; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3321",
@@ -124028,8 +124096,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "MAPLE SHADE TRAILER PARK 1",
 "what": "; EPA programs: ICIS",
@@ -124048,13 +124116,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110010635269; EPA programs: ICIS"
+"description_was": "EPA FRS Registry ID 110010635269; EPA programs: ICIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3326",
@@ -124143,7 +124216,7 @@
 {
 "id": "TI-3328",
 "name": "MILL STREET BODY SHOP",
-"category": "Discount stores",
+"category": "Auto body",
 "county": "Tioga",
 "town": "Newark Valley",
 "address": "12 MILL ST, NEWARK VALLEY",
@@ -124152,8 +124225,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Discount stores",
+"lane": "Automotive & Vehicles",
+"sub": "Auto body",
 "delivery": null,
 "title": "MILL STREET BODY SHOP",
 "what": "; EPA programs: AIRS/AFS",
@@ -124168,14 +124241,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"automotive-and-vehicles--auto-body"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "NEWARK VALLEY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110040630430; EPA programs: AIRS/AFS"
+"description_was": "EPA FRS Registry ID 110040630430; EPA programs: AIRS/AFS",
+"lane_was": "Shopping & Retail",
+"sub_was": "Discount stores",
+"category_was": "Discount stores",
+"shelves_was": [
+"shopping-and-retail--discount-stores"
+],
+"moved_from": "Discount stores",
+"fix_note": "Dec 27 Sarge: body shop was shelved as a discount store; moved to Auto body."
 },
 {
 "id": "TI-3329",
@@ -124189,8 +124270,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "MOUNTAIN VIEW MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -124209,13 +124290,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019400502; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019400502; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3330",
@@ -124502,8 +124588,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "OWEGO HEIGHTS MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -124522,13 +124608,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019658725; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019658725; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3339",
@@ -124597,12 +124688,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110012232789; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110012232789; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3341",
@@ -124634,13 +124727,15 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110045957611; EPA programs: FIS",
-"fix_note": ""
+"fix_note": "",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3342",
@@ -124672,12 +124767,14 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110046278229; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110046278229; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3343",
@@ -124738,8 +124835,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "POST MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -124758,13 +124855,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019652650; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019652650; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3345",
@@ -124815,8 +124917,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "QUICK MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -124835,13 +124937,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "NEWARK VALLEY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110069476720; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110069476720; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3347",
@@ -125036,12 +125143,14 @@
 "shelves": [
 "agriculture-and-farms--vegetable-farms"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110042399437; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110042399437; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3352",
@@ -125325,13 +125434,15 @@
 "shelves": [
 "home-property-and-trades--apartment-rentals"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110055278211; EPA programs: FIS",
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
+"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3360",
@@ -125382,8 +125493,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "SUNSET MOBILE HOME PARK",
 "what": "; EPA programs: FIS",
@@ -125402,13 +125513,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "BARTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110040761841; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110040761841; EPA programs: FIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3362",
@@ -125570,12 +125686,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CANDOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110070245232; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110070245232; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3366",
@@ -125607,12 +125725,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "BARTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110070122275; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110070122275; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3367",
@@ -125644,12 +125764,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110008084410; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110008084410; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3368",
@@ -125724,12 +125846,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "BARTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110070124223; EPA programs: BR, RCRAINFO"
+"description_was": "EPA FRS Registry ID 110070124223; EPA programs: BR, RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3370",
@@ -125761,12 +125885,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "NEWARK VALLEY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110064675775; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110064675775; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3371",
@@ -125798,12 +125924,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "NICHOLS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110037434381; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110037434381; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3372",
@@ -125835,12 +125963,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "NICHOLS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110037434390; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110037434390; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3373",
@@ -125910,12 +126040,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110018888266; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110018888266; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3376",
@@ -125947,12 +126079,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "CANDOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110033162716; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110033162716; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3377",
@@ -125984,13 +126118,15 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "NICHOLS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "description_was": "EPA FRS Registry ID 110070913204; EPA programs: RCRAINFO",
-"fix_note": ""
+"fix_note": "",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3378",
@@ -126096,12 +126232,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019310351; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019310351; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3381",
@@ -126134,12 +126272,14 @@
 "government-and-public-services--county-offices",
 "public-facilities-and-utilities--drinking-water"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_was": "WAVERLY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019305205; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019305205; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3382",
@@ -126171,12 +126311,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "BERKSHIRE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019311895; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019311895; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3384",
@@ -126208,12 +126350,14 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019295831; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019295831; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3385",
@@ -126335,12 +126479,14 @@
 "government-and-public-services--county-offices",
 "public-facilities-and-utilities--drinking-water"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_was": "CANDOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019191319; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019191319; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3388",
@@ -126354,8 +126500,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "WAGON WHEEL TRAILER PARK",
 "what": "; EPA programs: ICIS",
@@ -126374,13 +126520,18 @@
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "town_was": "BARTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110010763254; EPA programs: ICIS"
+"description_was": "EPA FRS Registry ID 110010763254; EPA programs: ICIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "TI-3389",
@@ -126512,7 +126663,7 @@
 "shelves": [
 "government-and-public-services--county-offices"
 ],
-"date_checked": "2026-12-22",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "The Village of Waverly is a municipal government in Tioga County, New York. Its website lists a Water / Sewer / Streets department and a Sewer Board, but does not provide details about the wastewater plant.",
 "services": [
@@ -126527,7 +126678,9 @@
 "description_was": "EPA FRS Registry ID 110004319906; EPA programs: FIS, NPDES, RCRAINFO",
 "checked_url_was": "https://villageofwaverly.gov/",
 "date_checked_was": "2026-12-15",
-"entry_note": "Job 5 phone fixes Dec 22"
+"entry_note": "Job 5 phone fixes Dec 22",
+"pulled": true,
+"pull_reason": "Not a place for the public: an EPA/state environmental-permit record (bridge or road project, water/sewer works, intake, outfall, hydrant, pit/mine, dam, utility line, or out-of-area importer) imported as a listing. Dec 27 Sarge sweep (batch 93)."
 },
 {
 "id": "TI-3392",
@@ -189014,7 +189167,7 @@
 "shelves": [
 "parks-and-outdoor-places--public-parks"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "sarge-statewide-copy-dec24",
 "overview": "Oquaga Creek State Park offers outdoor recreation and camping in New York State.",
 "services": [
@@ -189033,7 +189186,9 @@
 "description_was": "EPA FRS Registry ID 110019827669; EPA programs: FIS",
 "address_was": "N SANFORD RD CO RTE 20, SANFORD",
 "search_refresh": true,
-"copied_from": "P-23340"
+"copied_from": "P-23340",
+"pulled": true,
+"pull_reason": "Out of county: Oquaga Creek State Park / Ouaquaga Bridge launch are in Broome/Delaware counties, not here. Dec 27 Sarge."
 },
 {
 "id": "TI-B0148",
@@ -196127,11 +196282,13 @@
 "outdoor-adventure--boat-launches",
 "outdoor-adventure--kayaking"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "sarge-statewide-copy-dec24",
 "checked_url": "https://dec.ny.gov/things-to-do/boating/launch-sites/broome-county",
 "fill_note": "detail read from the org's own site",
-"copied_from": "P-8447"
+"copied_from": "P-8447",
+"pulled": true,
+"pull_reason": "Out of county: Oquaga Creek State Park / Ouaquaga Bridge launch are in Broome/Delaware counties, not here. Dec 27 Sarge."
 },
 {
 "id": "TI-B0317",
