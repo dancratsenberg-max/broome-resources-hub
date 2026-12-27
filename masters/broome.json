@@ -373769,7 +373769,7 @@
 "shelves": [
 "end-of-life-and-remembrance--cemeteries"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "official": {
@@ -373788,7 +373788,10 @@
 ]
 },
 "town_was": "Village Of Johnson City",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-2930",
+"pull_reason": "Duplicate merged into P-2930: same cemetery and phone; the 150 Floral Ave address is wrong (office is 51 Mygatt St). Dec 27 Sarge."
 },
 {
 "id": "P-18611",
@@ -482069,7 +482072,7 @@
 "shelves": [
 "community-organizations-leaders-and-groups--nonprofits"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "IRS Exempt Organizations Business Master File (New York)",
@@ -482088,7 +482091,10 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-2930",
+"pull_reason": "Duplicate merged into P-2930: cemetery association row at the same 51 Mygatt St address, no phone. Dec 27 Sarge."
 },
 {
 "id": "P-21596",
@@ -724278,7 +724284,11 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"P-18610",
+"P-21595"
+]
 },
 {
 "id": "P-2931",
