@@ -154244,13 +154244,13 @@
 {
 "id": "P-13399",
 "name": "Hearinglife Of Endwell Ny",
-"category": "Primary care",
+"category": "Hearing aids",
 "county": "Broome",
 "town": "Endwell",
 "address": "800 Hooper Rd  Ste 370, Endwell, NY",
 "phone": "607-235-2412",
 "source": "https://hearinglife.com",
-"description": "Doctors office in Endwell.",
+"description": "Hearing aid provider.",
 "hours": "Tue–Fri 9:00 AM–5:00 PM",
 "schedule": [
 {
@@ -154274,11 +154274,11 @@
 "end": "17:00"
 }
 ],
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Hearing aids",
 "delivery": null,
 "title": "Hearinglife Of Endwell Ny",
-"what": "Doctors office in Endwell.",
+"what": "Hearing aid provider.",
 "who": "",
 "website": "https://hearinglife.com",
 "email": "",
@@ -154290,14 +154290,25 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--hearing-aids"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "phone_was": "607-953-5114",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Doctors office in Endwell.",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Hearing aids."
 },
 {
 "id": "P-134",
@@ -263025,20 +263036,20 @@
 {
 "id": "P-16044",
 "name": "Joseph Hogan, DPM, BA",
-"category": "Primary care",
+"category": "Podiatry",
 "county": "Broome",
 "town": "Binghamton",
 "address": "276-280 Robinson St, Binghamton, NY",
 "phone": "607-722-2769",
 "source": "https://e.guthrie.org/mychart/openscheduling/standalone?id=10875",
-"description": "Doctors office in Binghamton.",
+"description": "Podiatrist (foot doctor).",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
-"sub": "Primary care",
+"sub": "Podiatry",
 "delivery": null,
 "title": "Joseph Hogan, DPM, BA",
-"what": "Doctors office in Binghamton.",
+"what": "Podiatrist (foot doctor).",
 "who": "",
 "website": "https://e.guthrie.org/mychart/openscheduling/standalone?id=10875",
 "email": "",
@@ -263050,11 +263061,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--podiatry"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Doctors office in Binghamton.",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Podiatry."
 },
 {
 "id": "P-16045",
@@ -374523,7 +374545,7 @@
 {
 "id": "P-18532",
 "name": "Gifted Elegance LLC",
-"category": "Veteran posts",
+"category": "Catering",
 "county": "Broome",
 "town": null,
 "address": "81 Clinton St Suite 2",
@@ -374532,8 +374554,8 @@
 "description": "Gifted Elegance LLC offers soul food and Cajun-influenced catering, including fried chicken, fried fish, mac and cheese, cornbread, desserts, and pop-up brunches. Catering is available by booking; call (607) 323-1576.",
 "hours": "",
 "schedule": null,
-"lane": "Veterans",
-"sub": "Veteran posts",
+"lane": "Restaurants & Dining",
+"sub": "Catering",
 "delivery": null,
 "title": "Gifted Elegance LLC",
 "what": "Gifted Elegance LLC offers soul food and Cajun-influenced catering, including fried chicken, fried fish, mac and cheese, cornbread, desserts, and pop-up brunches. Catering is available by booking; call (607) 323-1576.",
@@ -374548,7 +374570,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"veterans--veteran-posts"
+"restaurants-and-dining--catering"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -374561,7 +374583,17 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2025-03-28 (DOS ID 7572450; listed as “GIFTED ELEGANCE LLC”)."
 ]
-}
+},
+"lane_was": "Veterans",
+"sub_was": "Veteran posts",
+"category_was": "Veteran posts",
+"shelves_was": [
+"veterans--veteran-posts"
+],
+"moved_from": [
+"veterans--veteran-posts"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Veteran posts; moved to restaurants-and-dining--catering."
 },
 {
 "id": "P-18533",
@@ -374750,7 +374782,7 @@
 {
 "id": "P-18536",
 "name": "Madrigal Choir of Binghamton",
-"category": "Houses of worship",
+"category": "Ensembles",
 "county": "Broome",
 "town": null,
 "address": "Trinity Memorial, 44 Main St",
@@ -374759,8 +374791,8 @@
 "description": "Church concerts, Lessons & Carols Hours: Concerts vary.",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Ensembles",
 "delivery": null,
 "title": "Madrigal Choir of Binghamton",
 "what": "Church concerts, Lessons & Carols Hours: Concerts vary.",
@@ -374775,7 +374807,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"arts-culture-and-hands-on--ensembles"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -374790,7 +374822,17 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1985-10-08 (DOS ID 1030987; listed as “THE MADRIGAL CHOIR OF BINGHAMTON, INC.”)."
 ]
-}
+},
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to arts-culture-and-hands-on--ensembles."
 },
 {
 "id": "P-18537",
@@ -399138,7 +399180,10 @@
 "shelves_was": [
 "shopping-and-retail--shopping-and-retail"
 ],
-"fix_note": "Dec 27 Sarge: also shelved on licensed-cannabis-stores."
+"fix_note": "Dec 27 Sarge: also shelved on licensed-cannabis-stores.",
+"merged_from": [
+"P-24625"
+]
 },
 {
 "id": "P-19221",
@@ -487611,7 +487656,7 @@
 {
 "id": "P-21623",
 "name": "Union Volunteer Emergency Squad Inc",
-"category": "Primary care",
+"category": "Emergency medical services",
 "county": "Broome",
 "town": "Endwell",
 "address": "8 S AVENUE B, ENDWELL",
@@ -487620,8 +487665,8 @@
 "description": "The ambulance squad for the Town of Union. They also teach CPR, check car seats, and help older adults avoid falls. Call the office for classes.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Safety & Crisis Help",
+"sub": "Emergency medical services",
 "delivery": null,
 "title": "Union Volunteer Emergency Squad Inc",
 "what": "The ambulance squad for the Town of Union. They also teach CPR, check car seats, and help older adults avoid falls. Call the office for classes.",
@@ -487636,7 +487681,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"safety-and-crisis-help--emergency-medical-services"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -487677,7 +487722,17 @@
 "town_was": "ENDWELL",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Emergency medical services."
 },
 {
 "id": "P-21624",
@@ -504672,20 +504727,20 @@
 {
 "id": "P-21929",
 "name": "Fluidmotion Chiropractic",
-"category": "Primary care",
+"category": "Chiropractic",
 "county": "Broome",
 "town": "Endicott",
 "address": "412 E MAIN ST, ENDICOTT",
 "phone": "",
 "source": "",
-"description": "",
+"description": "Chiropractor.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Rehabilitation & Daily Care",
+"sub": "Chiropractic",
 "delivery": null,
 "title": "Fluidmotion Chiropractic",
-"what": "",
+"what": "Chiropractor.",
 "who": "",
 "website": "",
 "email": "",
@@ -504697,7 +504752,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"rehabilitation-and-daily-care--chiropractic"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -504718,7 +504773,18 @@
 },
 "town_was": "ENDICOTT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Chiropractic."
 },
 {
 "id": "P-2193",
@@ -525520,7 +525586,7 @@
 {
 "id": "P-22400",
 "name": "Visions Wealth Management",
-"category": "Primary care",
+"category": "Investment services",
 "county": "Broome",
 "town": "Endicott",
 "address": "24 McKinley Ave, Endicott",
@@ -525529,8 +525595,8 @@
 "description": "Investment and retirement planning tied to Visions Federal Credit Union. Ask about fees before you sign up.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Banking & Personal Finance",
+"sub": "Investment services",
 "delivery": null,
 "title": "Visions Wealth Management",
 "what": "Investment and retirement planning tied to Visions Federal Credit Union. Ask about fees before you sign up.",
@@ -525545,7 +525611,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"banking-and-personal-finance--investment-services"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -525553,7 +525619,17 @@
 "checked_url": "https://visionswealthmanagement.com/",
 "fill_note": "detail read from the org's own site",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Investment services."
 },
 {
 "id": "P-22402",
@@ -525787,20 +525863,20 @@
 {
 "id": "P-22408",
 "name": "WhiteFlower Massage Therapy",
-"category": "Hair salons",
+"category": "Massage",
 "county": "Broome",
 "town": "Endicott",
 "address": "217 Jefferson Ave, Endicott",
 "phone": "607-642-8600",
 "source": "http://styledjustright.com/",
-"description": "",
+"description": "Massage therapy.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
-"sub": "Hair salons",
+"sub": "Massage",
 "delivery": null,
 "title": "WhiteFlower Massage Therapy",
-"what": "",
+"what": "Massage therapy.",
 "who": "",
 "website": "",
 "email": "",
@@ -525812,13 +525888,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://styledjustright.com/",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Personal Care",
+"sub_was": "Hair salons",
+"category_was": "Hair salons",
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"moved_from": [
+"personal-care--hair-salons"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Hair salons; moved to personal-care--massage."
 },
 {
 "id": "P-2241",
@@ -527223,7 +527310,7 @@
 {
 "id": "P-22452",
 "name": "Empire Visionworks",
-"category": "Primary care",
+"category": "Optometry & ophthalmology",
 "county": "Broome",
 "town": "Vestal",
 "address": "3900 Vestal Pkwy E, Vestal",
@@ -527232,8 +527319,8 @@
 "description": "An eyeglass store in Vestal. Open Monday to Friday 9 AM to 7 PM, Saturday 9 to 6, Sunday 11 to 5. Call 607-729-1212 and ask if they take your insurance.",
 "hours": "Mon-Fri 9:00 AM-7:00 PM; Sat 9:00 AM-6:00 PM; Sun Closed",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Optometry & ophthalmology",
 "delivery": null,
 "title": "Empire Visionworks",
 "what": "An eyeglass store in Vestal. Open Monday to Friday 9 AM to 7 PM, Saturday 9 to 6, Sunday 11 to 5. Call 607-729-1212 and ask if they take your insurance.",
@@ -527248,13 +527335,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--optometry-and-ophthalmology"
 ],
 "date_checked": "",
 "placed_by": "",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Optometry & ophthalmology."
 },
 {
 "id": "P-22453",
@@ -529649,7 +529746,7 @@
 {
 "id": "P-22511",
 "name": "Essential Therapeutic Massage",
-"category": "Hair salons",
+"category": "Massage",
 "county": "Broome",
 "town": "Endicott",
 "address": "609 Lowell Dr, Endicott",
@@ -529659,7 +529756,7 @@
 "hours": "Mon-Fri 11:00 AM-4:00 PM; Sat 9:30 AM-3:00 PM; Sun Closed",
 "schedule": null,
 "lane": "Personal Care",
-"sub": "Hair salons",
+"sub": "Massage",
 "delivery": null,
 "title": "Essential Therapeutic Massage",
 "what": "Therapeutic massage and health coaching sessions custom-built to each client's needs",
@@ -529674,7 +529771,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -529685,7 +529782,17 @@
 "FireLight Sauna"
 ],
 "checked_url": "https://kimsprosperityhealth.com/about",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Personal Care",
+"sub_was": "Hair salons",
+"category_was": "Hair salons",
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"moved_from": [
+"personal-care--hair-salons"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Hair salons; moved to personal-care--massage."
 },
 {
 "id": "P-22512",
@@ -534230,7 +534337,7 @@
 {
 "id": "P-22636",
 "name": "Visions Wealth Management-33 Riverside Drive Group",
-"category": "Primary care",
+"category": "Investment services",
 "county": "Broome",
 "town": "Binghamton",
 "address": "33 Riverside Dr, Binghamton",
@@ -534239,8 +534346,8 @@
 "description": "Financial advisory firm (The O'Connor Group / O'Connor Investments) offering goals-based financial planning, investment management, retirement planning, wealth management and education planning",
 "hours": "Mon-Fri 8:00 AM-4:00 PM",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Banking & Personal Finance",
+"sub": "Investment services",
 "delivery": null,
 "title": "Visions Wealth Management-33 Riverside Drive Group",
 "what": "Financial advisory firm (The O'Connor Group / O'Connor Investments) offering goals-based financial planning, investment management, retirement planning, wealth management and education planning",
@@ -534255,11 +534362,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"banking-and-personal-finance--investment-services"
+],
+"date_checked": "",
+"placed_by": "filing pass Dec 14 (unverified)",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
 "healthcare--primary-care",
 "banking-and-personal-finance--retirement-planning"
 ],
-"date_checked": "",
-"placed_by": "filing pass Dec 14 (unverified)"
+"moved_from": [
+"healthcare--primary-care",
+"banking-and-personal-finance--retirement-planning"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Investment services."
 },
 {
 "id": "P-22638",
@@ -535863,7 +535981,7 @@
 {
 "id": "P-22679",
 "name": "Broome County Government Security Division",
-"category": "Primary care",
+"category": "County offices",
 "county": "Broome",
 "town": "Binghamton",
 "address": "60 Hawley St, Binghamton",
@@ -535872,8 +535990,8 @@
 "description": "Broome County Government Security Division: provides security services ensuring the safety of county employees and the public entering county facilities and attending county events, through uniformed security operations, administrative services, case integrity investigations and dog shelter services; its officers are designated Peace Officers",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Government & Public Services",
+"sub": "County offices",
 "delivery": null,
 "title": "Broome County Government Security Division",
 "what": "Broome County Government Security Division: provides security services ensuring the safety of county employees and the public entering county facilities and attending county events, through uniformed security operations, administrative services, case integrity investigations and dog shelter services; its officers are designated Peace Officers",
@@ -535888,7 +536006,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"government-and-public-services--county-offices"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -535901,7 +536019,17 @@
 "Security officer recruitment"
 ],
 "checked_url": "http://www.gobroomecounty.com/security/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to County offices."
 },
 {
 "id": "P-2268",
@@ -542281,20 +542409,20 @@
 {
 "id": "P-22847",
 "name": "Julie Stover Massage Therapy",
-"category": "Hair salons",
+"category": "Massage",
 "county": "Broome",
 "town": "Chenango",
 "address": "1 Kattelville Rd, Chenango",
 "phone": "607-205-7621",
 "source": "https://remediesmassage.com/",
-"description": "",
+"description": "Massage therapy.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
-"sub": "Hair salons",
+"sub": "Massage",
 "delivery": null,
 "title": "Julie Stover Massage Therapy",
-"what": "Listed under Personal Care in Chenango. Its website could not be read when checked on Dec 15, 2026, so services and hours here are not confirmed — call +16072057621 to confirm before you go.",
+"what": "Massage therapy.",
 "who": "",
 "website": "https://remediesmassage.com/",
 "email": "",
@@ -542306,13 +542434,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Personal Care",
+"sub_was": "Hair salons",
+"category_was": "Hair salons",
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"moved_from": [
+"personal-care--hair-salons"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Hair salons; moved to personal-care--massage."
 },
 {
 "id": "P-22848",
@@ -545563,7 +545702,7 @@
 {
 "id": "P-22925",
 "name": "Muench Orthodontics",
-"category": "Primary care",
+"category": "Orthodontics",
 "county": "Broome",
 "town": "Vestal",
 "address": "301 N Main St, Vestal",
@@ -545572,8 +545711,8 @@
 "description": "Orthodontics: extraction-free orthodontics, early interceptive orthodontics, clear aligner therapy, digital smile design",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Orthodontics",
 "delivery": null,
 "title": "Muench Orthodontics",
 "what": "Orthodontics: extraction-free orthodontics, early interceptive orthodontics, clear aligner therapy, digital smile design",
@@ -545588,7 +545727,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--orthodontics"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -545597,7 +545736,17 @@
 "fill_note": "detail read from the org's own site",
 "phone_was": "+16077853005",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Orthodontics."
 },
 {
 "id": "P-22926",
@@ -545841,20 +545990,20 @@
 {
 "id": "P-22931",
 "name": "Therapeutic Massage Center",
-"category": "Hair salons",
+"category": "Massage",
 "county": "Broome",
 "town": "Endicott",
 "address": "421 E Main St, Endicott",
 "phone": "607-972-9209",
 "source": "",
-"description": "",
+"description": "Massage therapy.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
-"sub": "Hair salons",
+"sub": "Massage",
 "delivery": null,
 "title": "Therapeutic Massage Center",
-"what": "",
+"what": "Massage therapy.",
 "who": "",
 "website": "",
 "email": "",
@@ -545866,10 +546015,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Personal Care",
+"sub_was": "Hair salons",
+"category_was": "Hair salons",
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"moved_from": [
+"personal-care--hair-salons"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Hair salons; moved to personal-care--massage."
 },
 {
 "id": "P-22933",
@@ -549862,7 +550022,7 @@
 {
 "id": "P-23042",
 "name": "Binghamton Television (BTV6)",
-"category": "Primary care",
+"category": "Local television",
 "county": "Broome",
 "town": "Vestal",
 "address": "Binghamton University, 4400 Vestal Parkway East, Vestal",
@@ -549871,8 +550031,8 @@
 "description": "Media production studio: student-run television studio at Binghamton University offering students and Binghamton community members the chance to build filmmaking and videography skills while operating a 24-hour studio.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Community Information & Media",
+"sub": "Local television",
 "delivery": null,
 "title": "Binghamton Television (BTV6)",
 "what": "Media production studio: student-run television studio at Binghamton University offering students and Binghamton community members the chance to build filmmaking and videography skills while operating a 24-hour studio.",
@@ -549887,12 +550047,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"community-information-and-media--local-television"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "checked_url": "https://careertools.binghamton.edu/organizations/binghamton-television-btv6/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Local television."
 },
 {
 "id": "P-23043",
@@ -555511,7 +555681,12 @@
 "town_was": "JOHNSON CITY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110004496153; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110004496153; EPA programs: RCRAINFO",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: environmental/water-permit registry row (a subdivision or industrial site), not a place people go for help; was on Primary care.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-23201",
@@ -558104,7 +558279,12 @@
 "town_was": "UNION",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019260011; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019260011; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: environmental/water-permit registry row (a subdivision or industrial site), not a place people go for help; was on Primary care.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-23266",
@@ -562151,7 +562331,12 @@
 "town_was": "WINDSOR",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019602875; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019602875; EPA programs: FIS",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: environmental/water-permit registry row (a subdivision or industrial site), not a place people go for help; was on Primary care.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-23357",
@@ -570701,20 +570886,20 @@
 {
 "id": "P-23579",
 "name": "ALPACA HEARING - NEW YORK INC",
-"category": "Primary care",
+"category": "Hearing aids",
 "county": "Broome",
 "town": "Vestal",
 "address": "2548 VESTAL PKWY E, VESTAL",
 "phone": "607-797-9020",
 "source": "https://www.alpacaaudiology.com",
-"description": "Hearing Aid Equipment",
+"description": "Hearing aid provider.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Hearing aids",
 "delivery": null,
 "title": "ALPACA HEARING - NEW YORK INC",
-"what": "Hearing Aid Equipment",
+"what": "Hearing aid provider.",
 "who": "People needing hearing aids and hearing care",
 "website": "https://www.alpacaaudiology.com",
 "email": "",
@@ -570726,7 +570911,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--hearing-aids"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -570734,7 +570919,18 @@
 "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
 "town_was": "VESTAL",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Hearing Aid Equipment",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Hearing aids."
 },
 {
 "id": "P-2358",
@@ -571602,20 +571798,20 @@
 {
 "id": "P-23600",
 "name": "CAROL A SCHNEIDER THERAPEUTIC MASSAGE PLLC",
-"category": "Hair salons",
+"category": "Massage",
 "county": "Broome",
 "town": "Endicott",
 "address": "15 NOTTINGHAM DR, ENDICOTT",
 "phone": "607-341-1395",
 "source": "",
-"description": "Massage Therapist",
+"description": "Massage therapy.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
-"sub": "Hair salons",
+"sub": "Massage",
 "delivery": null,
 "title": "CAROL A SCHNEIDER THERAPEUTIC MASSAGE PLLC",
-"what": "Massage Therapist",
+"what": "Massage therapy.",
 "who": "",
 "website": "https://heartglow.massagetherapy.com",
 "email": "",
@@ -571646,10 +571842,16 @@
 "refresh_card": true,
 "website_check": "found Dec 2026 no-website pass, own source: https://heartglow.massagetherapy.com",
 "shelves_was": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
 "shelf_source": "NPI 1023499670 (Dec 26)",
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Personal Care",
+"sub_was": "Hair salons",
+"category_was": "Hair salons",
+"moved_from": [],
+"description_was": "Massage Therapist",
+"fix_note": "Dec 27 Sarge: was shelved under Hair salons; moved to personal-care--massage."
 },
 {
 "id": "P-23601",
@@ -573817,20 +574019,20 @@
 {
 "id": "P-23645",
 "name": "MCNAMARA'S HEARING SOLUTIONS LLC",
-"category": "Primary care",
+"category": "Hearing aids",
 "county": "Broome",
 "town": "Johnson City",
 "address": "312 REYNOLDS RD, JOHNSON CITY",
 "phone": "607-797-7272",
 "source": "https://www.miracle-ear.com/stores-near-me/hearing-aids-johnson-city-ny/miracle-ear-hearing-aid-center-reynolds-rd-s11020",
-"description": "Hearing Aid Equipment",
+"description": "Hearing aid provider.",
 "hours": "Mon 9:00 AM-5:00 PM, Tue 8:00 AM-7:00 PM, Wed 9:00 AM-5:00 PM, Thu 9:00 AM-6:00 PM, Fri 9:00 AM-4:00 PM",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Hearing aids",
 "delivery": null,
 "title": "MCNAMARA'S HEARING SOLUTIONS LLC",
-"what": "Hearing Aid Equipment",
+"what": "Hearing aid provider.",
 "who": "People with hearing loss; hearing aid patients",
 "website": "https://www.miracle-ear.com/stores-near-me/hearing-aids-johnson-city-ny/miracle-ear-hearing-aid-center-reynolds-rd-s11020",
 "email": "",
@@ -573842,7 +574044,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--hearing-aids"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -573871,7 +574073,18 @@
 },
 "town_was": "JOHNSON CITY",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Hearing Aid Equipment",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Hearing aids."
 },
 {
 "id": "P-23647",
@@ -574132,7 +574345,7 @@
 {
 "id": "P-23651",
 "name": "NEW YORK OPTOMETRY PROFESSIONAL PLLC",
-"category": "Primary care",
+"category": "Optometry & ophthalmology",
 "county": "Broome",
 "town": "Vestal",
 "address": "3455 VESTAL PKWY E, VESTAL",
@@ -574141,8 +574354,8 @@
 "description": "Optometrist",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Optometry & ophthalmology",
 "delivery": null,
 "title": "NEW YORK OPTOMETRY PROFESSIONAL PLLC",
 "what": "Optometrist",
@@ -574157,7 +574370,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--optometry-and-ophthalmology"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -574179,7 +574392,17 @@
 },
 "overview": "The site identifies Roberts Eyecare Associates as eye doctors in Vestal.",
 "checked_url": "https://www.robertseyecare-vestal.net",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Optometry & ophthalmology."
 },
 {
 "id": "P-23652",
@@ -574876,20 +575099,20 @@
 {
 "id": "P-23667",
 "name": "SARAH LYNN COTCAMP, Licensed Massage The",
-"category": "Hair salons",
+"category": "Massage",
 "county": "Broome",
 "town": "Whitney Point",
 "address": "2586 MAIN ST., WHITNEY POINT",
 "phone": "607-321-5334",
 "source": "",
-"description": "Massage Therapist",
+"description": "Massage therapy.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
-"sub": "Hair salons",
+"sub": "Massage",
 "delivery": null,
 "title": "SARAH LYNN COTCAMP, Licensed Massage The",
-"what": "Massage Therapist",
+"what": "Massage therapy.",
 "who": "",
 "website": "",
 "email": "",
@@ -574901,13 +575124,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"personal-care--hair-salons"
+"personal-care--massage"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "WHITNEY POINT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Personal Care",
+"sub_was": "Hair salons",
+"category_was": "Hair salons",
+"shelves_was": [
+"personal-care--hair-salons"
+],
+"moved_from": [
+"personal-care--hair-salons"
+],
+"description_was": "Massage Therapist",
+"fix_note": "Dec 27 Sarge: was shelved under Hair salons; moved to personal-care--massage."
 },
 {
 "id": "P-23668",
@@ -575782,7 +576016,7 @@
 {
 "id": "P-23686",
 "name": "THOMPSON CHIROPRACTIC SERVICES, P.C.",
-"category": "Primary care",
+"category": "Chiropractic",
 "county": "Broome",
 "town": "Endicott",
 "address": "701 CIERI DR, ENDICOTT",
@@ -575791,8 +576025,8 @@
 "description": "Chiropractor",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Rehabilitation & Daily Care",
+"sub": "Chiropractic",
 "delivery": null,
 "title": "THOMPSON CHIROPRACTIC SERVICES, P.C.",
 "what": "Chiropractor",
@@ -575815,10 +576049,15 @@
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
 "shelves_was": [
-"healthcare--primary-care"
+"rehabilitation-and-daily-care--chiropractic"
 ],
 "shelf_source": "NPI 1649456427 (Dec 26)",
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"moved_from": [],
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Chiropractic."
 },
 {
 "id": "P-23687",
@@ -595455,7 +595694,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"shopping-and-retail--licensed-cannabis-stores"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -595470,7 +595709,14 @@
 ],
 "checked_url": "https://skalz.store/dispensary/vestal-ny-13850-skalz/menu",
 "fill_note": "detail read from the org's own site",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"fix_note": "Dec 27 Sarge: cannabis dispensary was on Primary care; moved to Licensed cannabis stores."
 },
 {
 "id": "P-24168",
@@ -596450,20 +596696,20 @@
 {
 "id": "P-24189",
 "name": "Bradley Hart, DPM",
-"category": "Primary care",
+"category": "Podiatry",
 "county": "Broome",
 "town": "Vestal",
 "address": "4433 Vestal Pkwy E",
 "phone": "607-772-8772",
 "source": "https://www.nyuhs.org/find-a-provider/profile/bradley-hart",
-"description": "",
+"description": "Podiatrist (foot doctor).",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
-"sub": "Primary care",
+"sub": "Podiatry",
 "delivery": null,
 "title": "Bradley Hart, DPM",
-"what": "",
+"what": "Podiatrist (foot doctor).",
 "who": "",
 "website": "https://www.nyuhs.org/",
 "email": "",
@@ -596475,12 +596721,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--podiatry"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_was": "https://www.nyuhs.org/find-a-provider/profile/bradley-hart",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Podiatry."
 },
 {
 "id": "P-2419",
@@ -596843,20 +597100,20 @@
 {
 "id": "P-24196",
 "name": "Elvis Danne, DPM",
-"category": "Primary care",
+"category": "Podiatry",
 "county": "Broome",
 "town": "Vestal",
 "address": "4433 Vestal Pkwy E",
 "phone": "607-772-8772",
 "source": "https://www.nyuhs.org/choose-a-provider/elvis-danne-dpm",
-"description": "",
+"description": "Podiatrist (foot doctor).",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
-"sub": "Primary care",
+"sub": "Podiatry",
 "delivery": null,
 "title": "Elvis Danne, DPM",
-"what": "",
+"what": "Podiatrist (foot doctor).",
 "who": "",
 "website": "https://www.nyuhs.org/",
 "email": "",
@@ -596868,12 +597125,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--podiatry"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_was": "https://www.nyuhs.org/choose-a-provider/elvis-danne-dpm",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Podiatry."
 },
 {
 "id": "P-24197",
@@ -600501,20 +600769,20 @@
 {
 "id": "P-24288",
 "name": "Emeritus at Woodland Manor",
-"category": "Primary care",
+"category": "Assisted living",
 "county": "Broome",
 "town": "Vestal",
 "address": "505 Clubhouse Rd",
 "phone": "607-722-3422",
 "source": "http://www.emeritus.com/new-york/vestal/emeritus-woodland-manor",
-"description": "",
+"description": "Senior living community.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Seniors",
+"sub": "Assisted living",
 "delivery": null,
 "title": "Emeritus at Woodland Manor",
-"what": "",
+"what": "Senior living community.",
 "who": "",
 "website": "https://elderwood.com",
 "email": "",
@@ -600526,7 +600794,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"seniors--assisted-living"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -600535,7 +600803,18 @@
 "website_dead": "http://www.emeritus.com/new-york/vestal/emeritus-woodland-manor",
 "refresh_card": true,
 "town_was": "Town Of Vestal",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.seniorcare.com/assisted-living/ny/vestal/elderwood-village-at-vestal/34570/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.seniorcare.com/assisted-living/ny/vestal/elderwood-village-at-vestal/34570/",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Assisted living."
 },
 {
 "id": "P-24289",
@@ -600637,20 +600916,20 @@
 {
 "id": "P-24290",
 "name": "Emeritus At Woodland Place",
-"category": "Primary care",
+"category": "Assisted living",
 "county": "Broome",
 "town": "Vestal",
 "address": "421 Plaza Dr",
 "phone": "607-249-5029",
 "source": "https://www.brookdale.com",
-"description": "",
+"description": "Senior living community.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Seniors",
+"sub": "Assisted living",
 "delivery": null,
 "title": "Emeritus At Woodland Place",
-"what": "",
+"what": "Senior living community.",
 "who": "",
 "website": "https://www.brookdale.com",
 "email": "",
@@ -600662,13 +600941,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"seniors--assisted-living"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Town Of Vestal",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Assisted living."
 },
 {
 "id": "P-24291",
@@ -607419,20 +607709,20 @@
 {
 "id": "P-24464",
 "name": "John C. Donovan, Dpm",
-"category": "Primary care",
+"category": "Podiatry",
 "county": "Broome",
 "town": null,
 "address": "161 Riverside Dr  Ste M08",
 "phone": "607-723-7454",
 "source": "",
-"description": "",
+"description": "Podiatrist (foot doctor).",
 "hours": "",
 "schedule": null,
 "lane": "Healthcare",
-"sub": "Primary care",
+"sub": "Podiatry",
 "delivery": null,
 "title": "John C. Donovan, Dpm",
-"what": "",
+"what": "Podiatrist (foot doctor).",
 "who": "",
 "website": "",
 "email": "",
@@ -607444,10 +607734,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--podiatry"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Podiatry."
 },
 {
 "id": "P-24465",
@@ -613869,7 +614170,13 @@
 "fill_note": "detail read from the org's own site",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-1922",
+"pull_reason": "Dec 27 Sarge: duplicate of P-1922 Just Breathe (same dispensary); merged.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-24626",
@@ -725152,7 +725459,7 @@
 {
 "id": "P-2845",
 "name": "Binghamton Downtown Singers",
-"category": "Houses of worship",
+"category": "Ensembles",
 "county": "Broome",
 "town": "Binghamton",
 "address": "Rehearsals at United Presbyterian Church, 42 Chenango Street, Binghamton, NY",
@@ -725167,8 +725474,8 @@
 "end": "20:45"
 }
 ],
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Ensembles",
 "delivery": null,
 "title": "Binghamton Downtown Singers",
 "what": "No-audition community choir; concerts at little to no cost",
@@ -725183,7 +725490,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"arts-culture-and-hands-on--ensembles"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -725213,7 +725520,17 @@
 "Annual Messiah performance"
 ],
 "checked_url": "https://www.downtownsingers.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to arts-culture-and-hands-on--ensembles."
 },
 {
 "id": "P-2846",
@@ -769654,7 +769971,7 @@
 {
 "id": "P-4606",
 "name": "Southern Tier Singers' Collective",
-"category": "Houses of worship",
+"category": "Ensembles",
 "county": "Broome",
 "town": null,
 "address": "",
@@ -769663,8 +769980,8 @@
 "description": "Binghamton-based chamber choir, founded fall 2018 by William Culverhouse; concerts free / by donation (e.g., at St. Patrick's Church, 9 Leroy St, Binghamton)",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Ensembles",
 "delivery": null,
 "title": "Southern Tier Singers' Collective",
 "what": "Binghamton-based chamber choir, founded fall 2018 by William Culverhouse; concerts free / by donation (e.g., at St. Patrick's Church, 9 Leroy St, Binghamton)",
@@ -769679,7 +769996,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"arts-culture-and-hands-on--ensembles"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -769694,7 +770011,17 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 2019-06-26 (DOS ID 5577988; listed as “SOUTHERN TIER SINGERS' COLLECTIVE, INC.”)."
 ]
-}
+},
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to arts-culture-and-hands-on--ensembles."
 },
 {
 "id": "P-4607",
@@ -863015,7 +863342,7 @@
 {
 "id": "P-6853",
 "name": "Simple Solutions Cleaning & Organizing",
-"category": "Houses of worship",
+"category": "Cleaning",
 "county": "Broome",
 "town": "Vestal",
 "address": "Vestal, NY",
@@ -863024,8 +863351,8 @@
 "description": "House cleaning, apartments, move-in/move-out, church and office cleaning.",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Home, Property & Trades",
+"sub": "Cleaning",
 "delivery": null,
 "title": "Simple Solutions Cleaning & Organizing",
 "what": "House cleaning, apartments, move-in/move-out, church and office cleaning.",
@@ -863040,11 +863367,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"home-property-and-trades--cleaning"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to home-property-and-trades--cleaning."
 },
 {
 "id": "P-6854",
@@ -903881,7 +904218,7 @@
 {
 "id": "P-7852",
 "name": "Butts Concrete Products",
-"category": "Houses of worship",
+"category": "Concrete",
 "county": "Broome",
 "town": null,
 "address": "",
@@ -903890,8 +904227,8 @@
 "description": "49. Butts Concrete Products Inc | 109 Church St, Masonville, NY 13804 | (607) 265-2887 | Harpursville · website: www.buttsconcrete.com",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Home, Property & Trades",
+"sub": "Concrete",
 "delivery": null,
 "title": "Butts Concrete Products",
 "what": "49. Butts Concrete Products Inc | 109 Church St, Masonville, NY 13804 | (607) 265-2887 | Harpursville · website: www.buttsconcrete.com",
@@ -903906,10 +904243,20 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"home-property-and-trades--concrete"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to home-property-and-trades--concrete."
 },
 {
 "id": "P-7853",
@@ -944819,23 +945166,23 @@
 },
 {
 "id": "P-8944",
-"name": "E01",
+"name": "Church",
 "category": "Houses of worship",
 "county": "Broome",
 "town": "Endicott",
 "address": "200 Hill Ave, Endicott, NY 13760-2906",
 "phone": "607-785-4479",
 "source": "https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION",
-"description": "E01,Church,SS. Peter & Paul Orthodox Church,Orthodox Church in America parish publishing worship and parish contacts.,Church: 200 Hill Ave; mail: 210 Hill Ave,Office 607-785-4479; parish priest 607-759-1833,,https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION + OWN,Endicott core / immediate village area,Distinct from the Byzantine Catholic church on Watson Avenue; church and mailing addresses differ.",
+"description": "Orthodox Church in America parish publishing worship and parish contacts.",
 "hours": "Sat 5:00 PM Vespers; Sun 8:00 AM Matins, 9:30 AM Divine Liturgy; Wed 6:00 PM Healing Service",
 "schedule": null,
 "lane": "Faith & Spirituality",
 "sub": "Houses of worship",
 "delivery": null,
 "title": "E01",
-"what": "E01,Church,SS. Peter & Paul Orthodox Church,Orthodox Church in America parish publishing worship and parish contacts.,Church: 200 Hill Ave; mail: 210 Hill Ave,Office 607-785-4479; parish priest 607-759-1833,,https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION + OWN,Endicott core / immediate village area,Distinct from the Byzantine Catholic church on Watson Avenue; church and mailing addresses differ.",
+"what": "Orthodox Church in America parish publishing worship and parish contacts.",
 "who": "",
-"website": "https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION",
+"website": "https://www.oca.org/parishes/oca-ny-endspp",
 "email": "",
 "apply": "",
 "cost": "",
@@ -944850,7 +945197,12 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_check": "could not check from our checker 2026-12-14 (400)"
+"website_check": "could not check from our checker 2026-12-14 (400)",
+"name_was": "E01",
+"description_was": "E01,Church,SS. Peter & Paul Orthodox Church,Orthodox Church in America parish publishing worship and parish contacts.,Church: 200 Hill Ave; mail: 210 Hill Ave,Office 607-785-4479; parish priest 607-759-1833,,https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION + OWN,Endicott core / immediate village area,Distinct from the Byzantine Catholic church on Watson Avenue; church and mailing addresses differ.",
+"website_was": "https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION",
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
 },
 {
 "id": "P-8945",
@@ -945405,23 +945757,23 @@
 },
 {
 "id": "P-8964",
-"name": "E75",
+"name": "HAIRTOPIA mind body soul",
 "category": "Hair salons",
 "county": "Broome",
 "town": "Endicott",
 "address": "106 Washington Ave, Endicott, NY",
 "phone": "607-361-1461",
 "source": "https://gmail.com",
-"description": "E75,HAIRTOPIA mind body soul,Hair/nail salon,\"Salon advertising hair care, nail care and body waxing.\",106 Washington Ave,607-361-1461,hairtopiasalonspa@gmail.com,https://www.hairtopiasalonspa.com/,web:9387,2026-11-14,OWN,Endicott core / immediate area,Own published phone preferred over MapQuest’s different 607-621-3683.",
+"description": "Salon advertising hair care, nail care and body waxing.",
 "hours": "By appointment; walk-ins welcome as available",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E75",
-"what": "E75,HAIRTOPIA mind body soul,Hair/nail salon,\"Salon advertising hair care, nail care and body waxing.\",106 Washington Ave,607-361-1461,hairtopiasalonspa@gmail.com,https://www.hairtopiasalonspa.com/,web:9387,2026-11-14,OWN,Endicott core / immediate area,Own published phone preferred over MapQuest’s different 607-621-3683.",
+"what": "Salon advertising hair care, nail care and body waxing.",
 "who": "Heather Raymond (owner/stylist)",
-"website": "https://gmail.com",
+"website": "https://www.hairtopiasalonspa.com/",
 "email": "",
 "apply": "",
 "cost": "",
@@ -945435,27 +945787,32 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"name_was": "E75",
+"description_was": "E75,HAIRTOPIA mind body soul,Hair/nail salon,\"Salon advertising hair care, nail care and body waxing.\",106 Washington Ave,607-361-1461,hairtopiasalonspa@gmail.com,https://www.hairtopiasalonspa.com/,web:9387,2026-11-14,OWN,Endicott core / immediate area,Own published phone preferred over MapQuest’s different 607-621-3683.",
+"website_was": "https://gmail.com",
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
 },
 {
 "id": "P-8968",
-"name": "E79",
+"name": "Designing Women Salon",
 "category": "Hair salons",
 "county": "Broome",
 "town": "Endicott",
 "address": "120 Washington Ave, Endicott, NY 13760",
 "phone": "607-748-4207",
 "source": "https://rroscoe5.wixsite.com/designingwomensalon,web:9461;web:9390,2026-11-14,OWN",
-"description": "E79,Designing Women Salon,Hair salon,Hair salon advertising local salon services.,120 Washington Ave,607-748-4207 (directory),,https://rroscoe5.wixsite.com/designingwomensalon,web:9461;web:9390,2026-11-14,OWN + SECONDARY PHONE,Endicott core / immediate area,\"Own Wix site publishes identity and address; phone from Yelp area listing, not response-tested.\"",
+"description": "Hair salon advertising local salon services.",
 "hours": "Wed-Fri 12:00-7:00 PM; Sat 10:00 AM-6:00 PM; Sun Closed",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E79",
-"what": "E79,Designing Women Salon,Hair salon,Hair salon advertising local salon services.,120 Washington Ave,607-748-4207 (directory),,https://rroscoe5.wixsite.com/designingwomensalon,web:9461;web:9390,2026-11-14,OWN + SECONDARY PHONE,Endicott core / immediate area,\"Own Wix site publishes identity and address; phone from Yelp area listing, not response-tested.\"",
+"what": "Hair salon advertising local salon services.",
 "who": "Kim Roscoe (hairstylist/colorist)",
-"website": "",
+"website": "https://rroscoe5.wixsite.com/designingwomensalon",
 "email": "",
 "apply": "",
 "cost": "",
@@ -945472,7 +945829,11 @@
 "town_source": "read from the listing address (Dec 14)",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
 "website_dead": "https://rroscoe5.wixsite.com/designingwomensalon,web:9461;web:9390,2026-11-14,OWN",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "E79",
+"description_was": "E79,Designing Women Salon,Hair salon,Hair salon advertising local salon services.,120 Washington Ave,607-748-4207 (directory),,https://rroscoe5.wixsite.com/designingwomensalon,web:9461;web:9390,2026-11-14,OWN + SECONDARY PHONE,Endicott core / immediate area,\"Own Wix site publishes identity and address; phone from Yelp area listing, not response-tested.\"",
+"website_was": "",
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
 },
 {
 "id": "P-897",
@@ -945510,23 +945871,23 @@
 },
 {
 "id": "P-8970",
-"name": "E87",
+"name": "Our Saviour Lutheran Church",
 "category": "Houses of worship",
 "county": "Broome",
 "town": "Endwell",
 "address": "731 Hooper Rd, Endwell, NY 13760",
 "phone": "607-748-3683",
 "source": "https://gmail.com",
-"description": "E87,Our Saviour Lutheran Church,Church,Lutheran congregation publishing worship and office contacts.,\"731 Hooper Rd,Endwell\",607-748-3683,oslcendwelloffice@gmail.com,https://www.oslcendwell.org/,web:9417,2026-11-14,OWN,Endwell / West Corners / Union Center / outer Endicott postal address,",
+"description": "Lutheran congregation publishing worship and office contacts.",
 "hours": "",
 "schedule": null,
 "lane": "Faith & Spirituality",
 "sub": "Houses of worship",
 "delivery": null,
 "title": "E87",
-"what": "E87,Our Saviour Lutheran Church,Church,Lutheran congregation publishing worship and office contacts.,\"731 Hooper Rd,Endwell\",607-748-3683,oslcendwelloffice@gmail.com,https://www.oslcendwell.org/,web:9417,2026-11-14,OWN,Endwell / West Corners / Union Center / outer Endicott postal address,",
+"what": "Lutheran congregation publishing worship and office contacts.",
 "who": "",
-"website": "https://gmail.com",
+"website": "https://www.oslcendwell.org/",
 "email": "oslcendwelloffice@gmail.com",
 "apply": "",
 "cost": "",
@@ -945540,7 +945901,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"name_was": "E87",
+"description_was": "E87,Our Saviour Lutheran Church,Church,Lutheran congregation publishing worship and office contacts.,\"731 Hooper Rd,Endwell\",607-748-3683,oslcendwelloffice@gmail.com,https://www.oslcendwell.org/,web:9417,2026-11-14,OWN,Endwell / West Corners / Union Center / outer Endicott postal address,",
+"website_was": "https://gmail.com",
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
 },
 {
 "id": "P-8971",
@@ -945696,21 +946062,21 @@
 },
 {
 "id": "P-8975",
-"name": "E100",
+"name": "Casa Di Bella Salon",
 "category": "Hair salons",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "1504 Pine St, Endicott, NY",
 "phone": "607-757-3333",
 "source": "https://www.casadibellasalon.com/,web:9626;web:9697,2026-11-14,OWN",
-"description": "E100,Casa Di Bella Salon,Salon,\"Salon offering hair, nail and other beauty services.\",1504 Pine St (secondary address),607-757-3333,,https://www.casadibellasalon.com/,web:9626;web:9697,2026-11-14,OWN + SECONDARY ADDRESS,Endicott core / immediate area,Owner site publishes contact; street address corroborated by Yelp. Duplicate MapQuest spelling variants not counted as extra shops.",
+"description": "Salon offering hair, nail and other beauty services.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E100",
-"what": "E100,Casa Di Bella Salon,Salon,\"Salon offering hair, nail and other beauty services.\",1504 Pine St (secondary address),607-757-3333,,https://www.casadibellasalon.com/,web:9626;web:9697,2026-11-14,OWN + SECONDARY ADDRESS,Endicott core / immediate area,Owner site publishes contact; street address corroborated by Yelp. Duplicate MapQuest spelling variants not counted as extra shops.",
+"what": "Salon offering hair, nail and other beauty services.",
 "who": "",
 "website": "https://www.casadibellasalon.com/",
 "email": "casadibellaendicott@gmail.com",
@@ -945726,7 +946092,11 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://www.casadibellasalon.com/,web:9626;web:9697,2026-11-14,OWN"
+"website_was": "https://www.casadibellasalon.com/",
+"name_was": "E100",
+"description_was": "E100,Casa Di Bella Salon,Salon,\"Salon offering hair, nail and other beauty services.\",1504 Pine St (secondary address),607-757-3333,,https://www.casadibellasalon.com/,web:9626;web:9697,2026-11-14,OWN + SECONDARY ADDRESS,Endicott core / immediate area,Owner site publishes contact; street address corroborated by Yelp. Duplicate MapQuest spelling variants not counted as extra shops.",
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
 },
 {
 "id": "P-8976",
@@ -945842,23 +946212,23 @@
 },
 {
 "id": "P-8979",
-"name": "E107",
+"name": "Al-Di-La Hair Designs",
 "category": "Hair salons",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "100 Lee Ave, Endicott, NY",
 "phone": "607-748-9440",
 "source": "https://www.chamberofcommerce.com/business-directory/new-york/endicott/beauty-salon/12068594-al-di-la-hair-designs,web:9771;web:9607,2026-11-14,DIRECTORY",
-"description": "Al-Di-La Hair Designs is a hair salon at 100 Lee Ave. Call 607-748-9440.",
+"description": "Hair salon.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E107",
-"what": "Al-Di-La Hair Designs is a hair salon at 100 Lee Ave. Call 607-748-9440.",
+"what": "Hair salon.",
 "who": "",
-"website": "https://www.chamberofcommerce.com/business-directory/new-york/endicott/beauty-salon/12068594-al-di-la-hair-designs,web:9771;web:9607,2026-11-14,DIRECTORY",
+"website": "",
 "email": "",
 "apply": "",
 "cost": "",
@@ -945873,7 +946243,12 @@
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"name_was": "E107",
+"description_was": "Al-Di-La Hair Designs is a hair salon at 100 Lee Ave. Call 607-748-9440.",
+"website_was": "https://www.chamberofcommerce.com/business-directory/new-york/endicott/beauty-salon/12068594-al-di-la-hair-designs,web:9771;web:9607,2026-11-14,DIRECTORY",
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name; name set from its own website/description."
 },
 {
 "id": "P-898",
@@ -945912,21 +946287,21 @@
 },
 {
 "id": "P-8980",
-"name": "E111",
+"name": "Gabriella Polednak — hair stylist",
 "category": "Hair salons",
 "county": "Broome",
 "town": null,
 "address": "",
 "phone": "607-972-5120",
 "source": "https://gabriellapolednak.glossgenius.com/,web:9625;web:9699,2026-11-14,BUSINESS",
-"description": "",
+"description": "Hair stylist (books online).",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E111",
-"what": "",
+"what": "Hair stylist (books online).",
 "who": "",
 "website": "https://www.gabriellapolednak.glossgenius.com",
 "email": "",
@@ -945942,25 +946317,29 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"website_was": "https://gabriellapolednak.glossgenius.com/,web:9625;web:9699,2026-11-14,BUSINESS"
+"website_was": "https://gabriellapolednak.glossgenius.com/,web:9625;web:9699,2026-11-14,BUSINESS",
+"name_was": "E111",
+"description_was": "",
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name; name set from its own website/description."
 },
 {
 "id": "P-8981",
-"name": "E112",
+"name": "Diane Testani Hair Salon",
 "category": "Hair salons",
 "county": "Broome",
 "town": "Endwell",
 "address": "conflict note: the sweep reports the salon's own page pointing to a new location and a directory printing 3523 Country Club Rd, Suite 1, Endwell; held 235 Vesta",
 "phone": "607-786-9182",
 "source": "http://www.dianetestanihairsalon.com/,web:9772;web:9606,2026-11-14,OWN",
-"description": "Hair salon",
+"description": "Hair salon. Call ahead to confirm the current location.",
 "hours": "Tue 10:00 AM-7:00 PM; Wed-Fri 9:00 AM-5:00 PM; Sat 8:00 AM-1:00 PM",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E112",
-"what": "Hair salon",
+"what": "Hair salon. Call ahead to confirm the current location.",
 "who": "",
 "website": "https://www.dianetestanihairsalon.com/",
 "email": "",
@@ -945977,27 +946356,31 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"website_was": "http://www.dianetestanihairsalon.com/,web:9772;web:9606,2026-11-14,OWN"
+"website_was": "http://www.dianetestanihairsalon.com/,web:9772;web:9606,2026-11-14,OWN",
+"name_was": "E112",
+"description_was": "Hair salon",
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name; name set from its own website/description."
 },
 {
 "id": "P-8982",
-"name": "E113",
+"name": "New Wave Salon",
 "category": "Hair salons",
 "county": "Broome",
 "town": null,
 "address": "",
 "phone": "607-748-0086",
 "source": "https://newwave-salon.com/,web:9757,2026-11-14,OWN,Endwell",
-"description": "",
+"description": "Hair salon in Endwell.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E113",
-"what": "Listed under Personal Care. Its website could not be read when checked on Dec 15, 2026, so services and hours here are not confirmed — call 607-748-0086 to confirm before you go.",
+"what": "Hair salon in Endwell.",
 "who": "",
-"website": "https://newwave-salon.com/,web:9757,2026-11-14,OWN,Endwell",
+"website": "https://newwave-salon.com/",
 "email": "",
 "apply": "",
 "cost": "",
@@ -946013,7 +946396,11 @@
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
 "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "E113",
+"description_was": "",
+"website_was": "https://newwave-salon.com/,web:9757,2026-11-14,OWN,Endwell",
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name; name set from its own website/description."
 },
 {
 "id": "P-8983",
