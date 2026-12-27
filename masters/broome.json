@@ -6892,7 +6892,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--breweries"
+"restaurants-and-dining--breweries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -17284,7 +17285,13 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-10658",
+"pull_reason": "Dec 27 Sarge: duplicate of P-10658 (JAYS ONE STOP INC, same address); merged.",
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+]
 },
 {
 "id": "P-10314",
@@ -22576,7 +22583,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"professional-and-business-services--professional-and-business-services"
+"professional-and-business-services--professional-and-business-services",
+"home-property-and-trades--excavation"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -22598,7 +22606,11 @@
 "phone_was": "607-343-2639",
 "overview": "Boland's Excavating & Topsoil Inc. at 1403 Millburn Drive, Conklin, does excavating and sells topsoil. Phone 607-775-5030; Fax 607-775-5078. Website bolandstopsoil.com. Checked 2026-12-21.",
 "date_checked_was": "2026-12-14",
-"entry_note": "Deeds sweep Dec 22 (rows 2090, 2091, P-10433)"
+"entry_note": "Deeds sweep Dec 22 (rows 2090, 2091, P-10433)",
+"merged_from": [
+"P-27456",
+"P-11531"
+]
 },
 {
 "id": "P-10434",
@@ -23231,7 +23243,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic professional service corporation since 1987-02-20 (DOS ID 1146547; listed as “DELTA ENGINEERS, ARCHITECTS, LAND SURVEYORS, & LANDSCAPE ARCHITECTS, D.P.C.”)."
 ]
-}
+},
+"merged_from": [
+"P-27893"
+]
 },
 {
 "id": "P-10448",
@@ -31402,7 +31417,13 @@
 ],
 "checked_url": "https://www.loves.com/locations/ny/binghamton/loves-travel-stop-binghamton-403",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-22035",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22035 (Love'S Travel Stop #403, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--fuel-stations"
+]
 },
 {
 "id": "P-10626",
@@ -33105,7 +33126,10 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"merged_from": [
+"P-10313"
+]
 },
 {
 "id": "P-10659",
@@ -47505,7 +47529,13 @@
 "website_check": "found Dec 2026 no-website pass, own source: https://www.joelegacyauto.com/",
 "phone_was": "",
 "fix_note": "address corrected Dec 24 from Benny check against own source; call ahead",
-"address_was": "3132 EAST MAIN ST, ENDWELL, NY"
+"address_was": "3132 EAST MAIN ST, ENDWELL, NY",
+"pulled": true,
+"merged_into": "P-24080",
+"pull_reason": "Dec 27 Sarge: duplicate of P-24080 (Joe's Legacy Auto, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--automotive-and-vehicles"
+]
 },
 {
 "id": "P-1095",
@@ -50719,7 +50749,13 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "description_was": "Professional & licensed services.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-16834",
+"pull_reason": "Dec 27 Sarge: duplicate of P-16834 (Northern Auto, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--automotive-and-vehicles"
+]
 },
 {
 "id": "P-11014",
@@ -69385,7 +69421,13 @@
 ]
 },
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.bolandstopsoil.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.bolandstopsoil.com",
+"pulled": true,
+"merged_into": "P-10433",
+"pull_reason": "Dec 27 Sarge: duplicate of P-10433 (Boland's Excavating & Topsoil Inc., same address); merged.",
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+]
 },
 {
 "id": "P-11532",
@@ -69604,7 +69646,13 @@
 "Registered with the NYS Department of State as a domestic business corporation since 1969-12-31 (DOS ID 286750; listed as “BATES TROY, INC.”)."
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-24454",
+"pull_reason": "Dec 27 Sarge: duplicate of P-24454 (Batestroy, same address); merged.",
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+]
 },
 {
 "id": "P-11539",
@@ -76679,7 +76727,13 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2014-12-29 (DOS ID 4685486; listed as “CENTS-ABLE SOLUTIONS, LLC”)."
 ]
-}
+},
+"pulled": true,
+"merged_into": "P-9154",
+"pull_reason": "Dec 27 Sarge: duplicate of P-9154 (CENTS-ABLE SOLUTIONS, LLC, same address); merged.",
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+]
 },
 {
 "id": "P-11707",
@@ -95152,7 +95206,13 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.smalltownpartytents.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.smalltownpartytents.com/",
+"pulled": true,
+"merged_into": "P-25202",
+"pull_reason": "Dec 27 Sarge: duplicate of P-25202 (Small Town Party Tents, same address); merged.",
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+]
 },
 {
 "id": "P-12113",
@@ -96449,7 +96509,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"wholesale-distribution-and-logistics--trucking-and-freight",
+"home-property-and-trades--paving"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -96466,7 +96527,10 @@
 "Registered with the NYS Department of State as a domestic business corporation since 1978-04-12 (DOS ID 482772; listed as “G. DEVINCENTIS & SON CONSTRUCTION CO., INC.”)."
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-27580"
+]
 },
 {
 "id": "P-12144",
@@ -128085,7 +128149,13 @@
 ]
 },
 "address_was": "732 Vestal Pkwy E, NY",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "P-13480",
+"pull_reason": "Dec 27 Sarge: duplicate of P-13480 (Elixir Studio, same address); merged.",
+"moved_from": [
+"personal-care--hair-salons"
+]
 },
 {
 "id": "P-12853",
@@ -132921,7 +132991,10 @@
 }
 ]
 },
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"merged_from": [
+"P-7932"
+]
 },
 {
 "id": "P-1297",
@@ -136831,7 +136904,10 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"merged_from": [
+"P-16622"
+]
 },
 {
 "id": "P-13062",
@@ -148851,7 +148927,13 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2006-09-06 (DOS ID 3408695; listed as “CK'S LASERWASH, LLC”)."
 ]
-}
+},
+"pulled": true,
+"merged_into": "P-13365",
+"pull_reason": "Dec 27 Sarge: duplicate of P-13365 (CK's Laserwash, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--detailing"
+]
 },
 {
 "id": "P-13349",
@@ -149637,7 +149719,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2006-09-06 (DOS ID 3408695; listed as “CK'S LASERWASH, LLC”)."
 ]
-}
+},
+"merged_from": [
+"P-13348"
+]
 },
 {
 "id": "P-13367",
@@ -154205,7 +154290,10 @@
 ]
 },
 "refresh_card": true,
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"merged_from": [
+"P-12852"
+]
 },
 {
 "id": "P-13481",
@@ -160282,7 +160370,13 @@
 "website_was": "http://www.meineke.com/locations/ny/vestal-1256/",
 "name_was": "Meineke Car Care Center",
 "title_was": "Meineke Car Care Center",
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "P-4200",
+"pull_reason": "Dec 27 Sarge: duplicate of P-4200 (Big E Tire & Auto Service — Vestal, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--tires"
+]
 },
 {
 "id": "P-13625",
@@ -177682,7 +177776,13 @@
 ],
 "checked_url": "https://www.tullysgoodtimes.com",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-18281",
+"pull_reason": "Dec 27 Sarge: duplicate of P-18281 (TULLY'S GOOD TIMES, same address); merged.",
+"moved_from": [
+"restaurants-and-dining--bars"
+]
 },
 {
 "id": "P-14042",
@@ -178326,7 +178426,13 @@
 "overview": "Chipotle Mexican Grill in Vestal, NY.",
 "checked_url": "https://locations.chipotle.com/ny/vestal/4698-vestal-pkwy-e?utm_source=facebook&utm_medium=yext&utm_campaign=yext_listings?restaurant%3D1869",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-17261",
+"pull_reason": "Dec 27 Sarge: duplicate of P-17261 (CHIPOTLE MEXICAN GRILL, same address); merged.",
+"moved_from": [
+"restaurants-and-dining--restaurants"
+]
 },
 {
 "id": "P-14057",
@@ -191538,7 +191644,13 @@
 "address_was": "47 Riverside Dr, Johnson City, NY",
 "phone_was": "607-798-5256",
 "website_was": "https://premierradiology.com",
-"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+"pulled": true,
+"merged_into": "P-382",
+"pull_reason": "Dec 27 Sarge: duplicate of P-382 (Guthrie Lourdes Hospital, same address); merged.",
+"moved_from": [
+"healthcare--hospitals"
+]
 },
 {
 "id": "P-14376",
@@ -196337,7 +196449,13 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2021-12-15 (DOS ID 6350409; listed as “PLATINUM ROOFING AND CONSTRUCTION LLC”)."
 ]
-}
+},
+"pulled": true,
+"merged_into": "P-6843",
+"pull_reason": "Dec 27 Sarge: duplicate of P-6843 (Platinum Roofing and Construction LLC, same address); merged.",
+"moved_from": [
+"home-property-and-trades--roofing"
+]
 },
 {
 "id": "P-14488",
@@ -201854,7 +201972,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"merged_from": [
+"P-27441"
+]
 },
 {
 "id": "P-14622",
@@ -218152,7 +218273,10 @@
 },
 "address_was": "297 Front St, Binghamton, NY",
 "fix_note": "hours corrected Dec 24 from Benny check against own source; call ahead",
-"hours_was": "Monday–Friday, 9:00 AM–5:30 PM; Saturday–Sunday closed"
+"hours_was": "Monday–Friday, 9:00 AM–5:30 PM; Saturday–Sunday closed",
+"merged_from": [
+"P-6996"
+]
 },
 {
 "id": "P-15041",
@@ -234642,7 +234766,9 @@
 "shelves": [
 "arts-culture-and-hands-on--museums",
 "landmarks-and-historic-places--museums",
-"landmarks-and-historic-places--historical-societies-and-archives"
+"landmarks-and-historic-places--historical-societies-and-archives",
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
 ],
 "date_checked": "2026-12-17",
 "placed_by": "",
@@ -234670,6 +234796,9 @@
 "cross_shelved": [
 "landmarks-and-historic-places--historical-societies-and-archives",
 "landmarks-and-historic-places--museums"
+],
+"merged_from": [
+"P-18485"
 ]
 },
 {
@@ -234897,7 +235026,13 @@
 "town_source": "read from the listing address (Dec 14)",
 "overview": "KLAW Industries invites visitors to enhance their supply chain.",
 "checked_url": "https://klawindustries.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"merged_into": "P-27642",
+"pull_reason": "Dec 27 Sarge: duplicate of P-27642 (KLAW Industries LLC, same address); merged.",
+"moved_from": [
+"shopping-and-retail--hardware"
+]
 },
 {
 "id": "P-15448",
@@ -240954,7 +241089,13 @@
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.pasqualesdeliplus.com",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://pasqualesdeliplus-com.3dcartstores.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://pasqualesdeliplus-com.3dcartstores.com/",
+"pulled": true,
+"merged_into": "P-2427",
+"pull_reason": "Dec 27 Sarge: duplicate of P-2427 (Pasquale's Deli-Plus, same address); merged.",
+"moved_from": [
+"groceries-and-food-stores--delis"
+]
 },
 {
 "id": "P-15595",
@@ -244199,7 +244340,13 @@
 "fill_note": "detail read from the org's own site",
 "name_was": "Chenango Bridge Dental / Stanley Romanowski, DDS",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "P-22846",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22846 (Chenango Bridge Dental PLLC, same address); merged.",
+"moved_from": [
+"dental-vision-and-hearing--dentists"
+]
 },
 {
 "id": "P-15670",
@@ -283684,7 +283831,13 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"merged_into": "P-13061",
+"pull_reason": "Dec 27 Sarge: duplicate of P-13061 (CVS pharmacy, same address); merged.",
+"moved_from": [
+"medication-and-coverage--pharmacies"
+]
 },
 {
 "id": "P-16623",
@@ -292783,7 +292936,10 @@
 "title_was": "Farleys Northern Autmotive",
 "overview": "Northern Auto at 12 North Nanticoke Avenue, Endicott, is a state-licensed repair shop and inspection station. It does vehicle repair and NY State inspections. Phone (607) 748-1899. Checked 2026-12-18.",
 "date_checked_was": "2026-12-14",
-"entry_note": "R1 Batch 028"
+"entry_note": "R1 Batch 028",
+"merged_from": [
+"P-11013"
+]
 },
 {
 "id": "P-16835",
@@ -309584,7 +309740,10 @@
 "moved_from": [
 "healthcare--primary-care"
 ],
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-2564"
+]
 },
 {
 "id": "P-17194",
@@ -313534,7 +313693,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--fast-food"
+"restaurants-and-dining--fast-food",
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15, 2026: food-service permit records were mislabeled \"Community clinics & primary care\" (same defect as P-17364 The Little Oak; Maxine filings \"Approval Names the Wrong Facility\", \"Field Trip\")",
@@ -313561,7 +313721,10 @@
 "moved_from": [
 "healthcare--primary-care"
 ],
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-14056"
+]
 },
 {
 "id": "P-17262",
@@ -323649,7 +323812,13 @@
 "description_was": "Community clinics & primary care.",
 "what_was": "Community clinics & primary care.",
 "fix_note": "Dec 27 Sarge: description wrongly said community clinic / primary care.",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-6753",
+"pull_reason": "Dec 27 Sarge: duplicate of P-6753 (Rolando's Diner, same address); merged.",
+"moved_from": [
+"restaurants-and-dining--diners"
+]
 },
 {
 "id": "P-17432",
@@ -352155,7 +352324,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--breweries"
+"restaurants-and-dining--breweries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -358027,7 +358197,13 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"merged_into": "P-2551",
+"pull_reason": "Dec 27 Sarge: duplicate of P-2551 (Indian Bazaar Vestal, same address); merged.",
+"moved_from": [
+"groceries-and-food-stores--supermarkets"
+]
 },
 {
 "id": "P-18221",
@@ -359940,7 +360116,13 @@
 },
 "address_was": "609 E Main St Ste 1, Endicott, NY",
 "fix_note": "hours corrected Dec 24 from Benny check against own source; call ahead",
-"hours_was": ""
+"hours_was": "",
+"pulled": true,
+"merged_into": "P-8228",
+"pull_reason": "Dec 27 Sarge: duplicate of P-8228 (Whole Health Nutrition Center, LLC, same address); merged.",
+"moved_from": [
+"home-property-and-trades--real-estate-agents"
+]
 },
 {
 "id": "P-1827",
@@ -360553,7 +360735,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"restaurants-and-dining--restaurants",
+"restaurants-and-dining--bars"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -360581,7 +360764,10 @@
 ],
 "checked_url": "https://www.tullysgoodtimes.com",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-14041"
+]
 },
 {
 "id": "P-18282",
@@ -360759,7 +360945,13 @@
 ],
 "checked_url": "https://www.spiedieandribpit.com/",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-8319",
+"pull_reason": "Dec 27 Sarge: duplicate of P-8319 (Spiedie & Rib Pit (Vestal), same address); merged.",
+"moved_from": [
+"restaurants-and-dining--restaurants"
+]
 },
 {
 "id": "P-18285",
@@ -365026,7 +365218,10 @@
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Village Of Windsor",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-7934"
+]
 },
 {
 "id": "P-18386",
@@ -366154,7 +366349,13 @@
 "fill_note": "detail read from the org's own site",
 "phone_was": "(800) 403-3433",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "P-5108",
+"pull_reason": "Dec 27 Sarge: duplicate of P-5108 (Cambridge Credit Counseling, same address); merged.",
+"moved_from": [
+"money-bills-and-benefits--financial-counseling"
+]
 },
 {
 "id": "P-1841",
@@ -369367,7 +369568,15 @@
 "address_was": "Robertson Center for the Arts and Sciences, 30 Front Street",
 "phone_was": "(607) 772-0660",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "P-15438",
+"pull_reason": "Dec 27 Sarge: duplicate of P-15438 (Broome County Historical Society, same address); merged.",
+"moved_from": [
+"arts-culture-and-hands-on--historical-sites",
+"landmarks-and-historic-places--historical-societies-and-archives",
+"landmarks-and-historic-places--historic-sites-and-landmarks"
+]
 },
 {
 "id": "P-18487",
@@ -427574,7 +427783,13 @@
 "government-and-public-services--fire-departments"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": true,
+"merged_into": "P-20191",
+"pull_reason": "Dec 27 Sarge: duplicate of P-20191 (SOUTHSIDE FIRE COMPANY, same address); merged.",
+"moved_from": [
+"government-and-public-services--fire-departments"
+]
 },
 {
 "id": "P-20134",
@@ -430027,7 +430242,10 @@
 "government-and-public-services--fire-departments"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"merged_from": [
+"P-20132"
+]
 },
 {
 "id": "P-20192",
@@ -435570,7 +435788,7 @@
 "phone": "(607) 729-6206",
 "source": "https://familycs.org",
 "description": "Community-based services (listed in NYSED's immigrant CBO guide): affordable mental health counseling, home care services, sexual abuse treatment, school-based services and case management. Per the guide, has access to interpretation for most languages.",
-"hours": "",
+"hours": "Mon–Fri 8 AM–5 PM; walk-in Mon–Fri 8 AM–3 PM (per OMH guide)",
 "schedule": null,
 "lane": "Mental Health",
 "sub": "Counseling",
@@ -435612,7 +435830,10 @@
 "town_was": "City Of Binghamton",
 "refresh_card": true,
 "address_was": "237 Main Street",
-"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+"merged_from": [
+"P-399"
+]
 },
 {
 "id": "P-2036",
@@ -439008,7 +439229,10 @@
 "child-care-children-and-youth--youth-leadership"
 ],
 "date_checked_was": "2026-12-14",
-"entry_note": "Scott/desk Ready rows 3687-3819 (Dec 22 Otis)"
+"entry_note": "Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
+"merged_from": [
+"P-25198"
+]
 },
 {
 "id": "P-20439",
@@ -440841,7 +441065,10 @@
 "cross_shelved": [
 "starting-from-zero--computers-printing-and-charging"
 ],
-"search_refresh": true
+"search_refresh": true,
+"merged_from": [
+"P-27586"
+]
 },
 {
 "id": "P-20486",
@@ -476179,7 +476406,10 @@
 }
 ]
 },
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+"merged_from": [
+"P-2157"
+]
 },
 {
 "id": "P-2147",
@@ -481037,7 +481267,13 @@
 "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
 "address_was": "520 Columbia Drive, Suite 100, Johnson City, NY 13790",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "P-21469",
+"pull_reason": "Dec 27 Sarge: duplicate of P-21469 (Community Foundation for South Central New York, same address); merged.",
+"moved_from": [
+"community-organizations-leaders-and-groups--foundations"
+]
 },
 {
 "id": "P-21570",
@@ -506659,7 +506895,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"groceries-and-food-stores--convenience-stores",
+"automotive-and-vehicles--fuel-stations"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -506701,7 +506938,10 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-10624"
+]
 },
 {
 "id": "P-22036",
@@ -508080,7 +508320,13 @@
 },
 "town_was": "PORT CRANE",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-27891",
+"pull_reason": "Dec 27 Sarge: duplicate of P-27891 (Beer Tree Brew Co., same address); merged.",
+"moved_from": [
+"groceries-and-food-stores--wine-and-spirits"
+]
 },
 {
 "id": "P-22062",
@@ -525811,7 +526057,10 @@
 },
 "overview": "Shank Bros provides nationwide auto transport.",
 "checked_url": "https://shankbros.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"P-27786"
+]
 },
 {
 "id": "P-22508",
@@ -526387,7 +526636,10 @@
 "overview": "Vestal Fire Station #2 is a Vestal Fire Department station with 37 active members.",
 "checked_url": "https://locations.tropicalsmoothiecafe.com/ny/vestal/2540-vestal-pkwy-e?y_source=1_MjA0NTIxOTA2My01NTktbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-24169"
+]
 },
 {
 "id": "P-22521",
@@ -527159,7 +527411,10 @@
 "moved_from": [
 "healthcare--primary-care"
 ],
-"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists.",
+"merged_from": [
+"P-28175"
+]
 },
 {
 "id": "P-22541",
@@ -528882,7 +529137,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"rehabilitation-and-daily-care--physical-therapy"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -528907,7 +529163,10 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-24390"
+]
 },
 {
 "id": "P-2259",
@@ -530127,7 +530386,13 @@
 "restaurants-and-dining--restaurants"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"pulled": true,
+"merged_into": "P-24480",
+"pull_reason": "Dec 27 Sarge: duplicate of P-24480 (Mikes Grill, same address); merged.",
+"moved_from": [
+"restaurants-and-dining--restaurants"
+]
 },
 {
 "id": "P-22624",
@@ -531776,7 +532041,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"restaurants-and-dining--restaurants",
+"restaurants-and-dining--caf-s"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -531799,7 +532065,10 @@
 ],
 "checked_url": "https://alexanderscafe34.com/",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-24575"
+]
 },
 {
 "id": "P-2267",
@@ -532292,7 +532561,13 @@
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "website_status": "the court system's page was read in a browser Dec 15, 2026",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-24590",
+"pull_reason": "Dec 27 Sarge: duplicate of P-24590 (Broome County Court Clerks, same address); merged.",
+"moved_from": [
+"government-and-public-services--county-offices"
+]
 },
 {
 "id": "P-22683",
@@ -534165,7 +534440,13 @@
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.xtasylounge.com/",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-24717",
+"pull_reason": "Dec 27 Sarge: duplicate of P-24717 (XTASY - Restaurant & Lounge, same address); merged.",
+"moved_from": [
+"restaurants-and-dining--restaurants"
+]
 },
 {
 "id": "P-2273",
@@ -534411,7 +534692,7 @@
 "phone": "607-772-0357",
 "source": "https://townofbinghamton.gov/",
 "description": "Town of Binghamton Town Hall — town government, Town Board meetings and work sessions, Town Clerk and department services",
-"hours": "",
+"hours": "Town Clerk's Office Hours: Tuesday thru Thursday — 9 a.m. to 4 p.m.",
 "schedule": null,
 "lane": "Government & Public Services",
 "sub": "County offices",
@@ -534429,14 +534710,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--county-offices"
+"government-and-public-services--county-offices",
+"government-and-public-services--town-and-village-offices"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "overview": "The website is for the Town of Binghamton, New York.",
 "checked_url": "https://townofbinghamton.gov/",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-24744"
+]
 },
 {
 "id": "P-22737",
@@ -538334,11 +538619,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"rehabilitation-and-daily-care--physical-therapy"
 ],
 "date_checked": "",
 "placed_by": "",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-25057"
+]
 },
 {
 "id": "P-22841",
@@ -538401,14 +538690,18 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"healthcare--primary-care",
+"rehabilitation-and-daily-care--physical-therapy"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-25059"
+]
 },
 {
 "id": "P-22843",
@@ -538483,7 +538776,10 @@
 "shelves_was": [
 "home-property-and-trades--manufactured-homes"
 ],
-"fix_note": "Dec 27 Sarge: mobile home park was shelved as a public park; moved to Manufactured homes."
+"fix_note": "Dec 27 Sarge: mobile home park was shelved as a public park; moved to Manufactured homes.",
+"merged_from": [
+"P-25064"
+]
 },
 {
 "id": "P-22846",
@@ -538549,7 +538845,10 @@
 "moved_from": [
 "healthcare--primary-care"
 ],
-"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists.",
+"merged_from": [
+"P-1567"
+]
 },
 {
 "id": "P-22847",
@@ -539938,7 +540237,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"agriculture-and-farms--vegetable-farms"
+"agriculture-and-farms--vegetable-farms",
+"groceries-and-food-stores--farmers-markets"
 ],
 "date_checked": "2026-12-24",
 "placed_by": "",
@@ -539946,7 +540246,10 @@
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
 "refresh_card": true,
 "phone_was": "",
-"fix_note": "phone corrected Dec 24 (Benny): checked Dec 24: own website, Grown in Broome farm list (Cornell Extension), or state license list"
+"fix_note": "phone corrected Dec 24 (Benny): checked Dec 24: own website, Grown in Broome farm list (Cornell Extension), or state license list",
+"merged_from": [
+"P-25152"
+]
 },
 {
 "id": "P-22882",
@@ -540842,7 +541145,10 @@
 "moved_from": [
 "parks-and-outdoor-places--public-parks"
 ],
-"fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Campgrounds."
+"fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Campgrounds.",
+"merged_from": [
+"P-25201"
+]
 },
 {
 "id": "P-22903",
@@ -542353,7 +542659,10 @@
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-25303"
+]
 },
 {
 "id": "P-2294",
@@ -567436,7 +567745,10 @@
 },
 "town_was": "VESTAL",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-23590"
+]
 },
 {
 "id": "P-2359",
@@ -567530,7 +567842,13 @@
 },
 "town_was": "BINGHAMTON",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-23589",
+"pull_reason": "Dec 27 Sarge: duplicate of P-23589 (BINGHAMTON UNIVERSITY HEALTH SERVICES, same address); merged.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-23594",
@@ -576902,7 +577220,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--breweries"
+"restaurants-and-dining--breweries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -579816,7 +580135,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--breweries"
+"restaurants-and-dining--breweries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -588278,7 +588598,10 @@
 "fill_note": "detail read from the org's own site",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Village Of Endicott",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-10949"
+]
 },
 {
 "id": "P-24081",
@@ -591780,7 +592103,13 @@
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://locations.tropicalsmoothiecafe.com/ny/vestal/2540-vestal-pkwy-e?y_source=1_MjA0NTIxOTA2My01NTktbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-22520",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22520 (Tropical Smoothie Cafe, same address); merged.",
+"moved_from": [
+"restaurants-and-dining--specialty-drinks"
+]
 },
 {
 "id": "P-2417",
@@ -596014,7 +596343,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--takeout"
+"restaurants-and-dining--takeout",
+"groceries-and-food-stores--delis"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -596035,7 +596365,10 @@
 ]
 },
 "town_source": "read from the listing address (Dec 14)",
-"website_source": "OpenStreetMap (name + location match), 2026-12-15"
+"website_source": "OpenStreetMap (name + location match), 2026-12-15",
+"merged_from": [
+"P-15593"
+]
 },
 {
 "id": "P-24270",
@@ -596503,7 +596836,10 @@
 "town_was": "Village Of Johnson City",
 "refresh_card": true,
 "address_was": "27 Jennison Ave",
-"fix_note": "address corrected Dec 24 from Benny check against own source; call ahead"
+"fix_note": "address corrected Dec 24 from Benny check against own source; call ahead",
+"merged_from": [
+"P-25344"
+]
 },
 {
 "id": "P-24283",
@@ -600893,7 +601229,13 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-22589",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22589 (Southern Tier Physical Therapy, same address); merged.",
+"moved_from": [
+"rehabilitation-and-daily-care--physical-therapy"
+]
 },
 {
 "id": "P-24391",
@@ -603236,7 +603578,10 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-11538"
+]
 },
 {
 "id": "P-24455",
@@ -604360,7 +604705,10 @@
 ],
 "description_was": "",
 "what_was": "",
-"fix_note": "Dec 27 Sarge: was shelved under General contractors; moved to Restaurants."
+"fix_note": "Dec 27 Sarge: was shelved under General contractors; moved to Restaurants.",
+"merged_from": [
+"P-22623"
+]
 },
 {
 "id": "P-24481",
@@ -608212,7 +608560,13 @@
 ],
 "checked_url": "https://alexanderscafe34.com/",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-22669",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22669 (Alexander's Cafe, same address); merged.",
+"moved_from": [
+"restaurants-and-dining--caf-s"
+]
 },
 {
 "id": "P-24576",
@@ -608708,7 +609062,10 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "website_status": "the court system's page was read in a browser Dec 15, 2026",
 "refresh_card": true,
-"town_was": "City Of Binghamton"
+"town_was": "City Of Binghamton",
+"merged_from": [
+"P-22681"
+]
 },
 {
 "id": "P-24591",
@@ -613603,7 +613960,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--specialty-drinks"
+"restaurants-and-dining--specialty-drinks",
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -613612,7 +613970,10 @@
 "website_dead": "http://www.xtasylounge.com/",
 "refresh_card": true,
 "town_was": "City Of Binghamton",
-"website_check": "found Dec 2026 no-website pass, own source: https://visitbinghamton.org/listings/xtasy-restaurant-lounge/"
+"website_check": "found Dec 2026 no-website pass, own source: https://visitbinghamton.org/listings/xtasy-restaurant-lounge/",
+"merged_from": [
+"P-22727"
+]
 },
 {
 "id": "P-24718",
@@ -614803,7 +615164,13 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-22735",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22735 (Town Of Binghamton Town Hall, same address); merged.",
+"moved_from": [
+"government-and-public-services--town-and-village-offices"
+]
 },
 {
 "id": "P-24745",
@@ -618034,13 +618401,17 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--pet-stores"
+"shopping-and-retail--pet-stores",
+"pets-and-animals--grooming"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-7260"
+]
 },
 {
 "id": "P-2483",
@@ -626667,7 +627038,13 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-22840",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22840 (UHS Physical Therapy and Rehabilitation Chenango Bridge, same address); merged.",
+"moved_from": [
+"rehabilitation-and-daily-care--physical-therapy"
+]
 },
 {
 "id": "P-25059",
@@ -626704,7 +627081,13 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-22842",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22842 (Uhs Physical Therapy Chenango Bridge, same address); merged.",
+"moved_from": [
+"rehabilitation-and-daily-care--physical-therapy"
+]
 },
 {
 "id": "P-2506",
@@ -626837,7 +627220,13 @@
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-22845",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22845 (Niles Mobile Home Park, same address); merged.",
+"moved_from": [
+"home-property-and-trades--property-management"
+]
 },
 {
 "id": "P-25065",
@@ -630133,7 +630522,13 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified",
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "P-22881",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22881 (Heckman Family Blueberry Farm, same address); merged.",
+"moved_from": [
+"groceries-and-food-stores--farmers-markets"
+]
 },
 {
 "id": "P-25154",
@@ -631616,7 +632011,13 @@
 "fill_note": "detail read from the org's own site",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Town Of Sanford",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-20438",
+"pull_reason": "Dec 27 Sarge: duplicate of P-20438 (Girl Scouts of NYPENN Pathways — Camp Amahami, same address); merged.",
+"moved_from": [
+"community-organizations-leaders-and-groups--associations"
+]
 },
 {
 "id": "P-25199",
@@ -631802,7 +632203,13 @@
 "fill_note": "detail read from the org's own site",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Town Of Sanford",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-22902",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22902 (Kellystone Park Campground, same address); merged.",
+"moved_from": [
+"parks-and-outdoor-places--campgrounds"
+]
 },
 {
 "id": "P-25202",
@@ -631864,7 +632271,10 @@
 "Yard games"
 ],
 "checked_url": "https://www.smalltownpartytents.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"P-12112"
+]
 },
 {
 "id": "P-25203",
@@ -635496,7 +635906,13 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
 "refresh_card": true,
-"town_was": "Village Of Endicott"
+"town_was": "Village Of Endicott",
+"pulled": true,
+"merged_into": "P-22939",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22939 (George W. Johnson Park Carousel, same address); merged.",
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+]
 },
 {
 "id": "P-25305",
@@ -636822,7 +637238,13 @@
 "placed_by": "",
 "overview": "The website identifies itself as Complementary Medicine & Healing Arts.",
 "checked_url": "https://www.naturallywell.us/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"merged_into": "P-24281",
+"pull_reason": "Dec 27 Sarge: duplicate of P-24281 (Complementary Medicine & Healing Arts, same address); merged.",
+"moved_from": [
+"rehabilitation-and-daily-care--wellness-and-prevention-classes"
+]
 },
 {
 "id": "P-25347",
@@ -643488,7 +643910,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--international-groceries"
+"groceries-and-food-stores--international-groceries",
+"groceries-and-food-stores--supermarkets"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -643510,7 +643933,10 @@
 },
 "hours_was": "Open 7 days, 10:00 AM–9:00 PM per the owner (WNBF, Oct 8, 2026) and the store's own Facebook flyer (Oct 23, 2026) — CONFLICT: the place record prints 10:00 AM–1",
 "date_checked_was": "2026-12-14",
-"entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)"
+"entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
+"merged_from": [
+"P-18220"
+]
 },
 {
 "id": "P-25510",
@@ -647659,7 +648085,13 @@
 "name_was": "WINDSOR EMERGENCY SERVICES, INC",
 "fix_note": "address corrected Dec 24 from Benny check against own source; call ahead",
 "phone_was": "",
-"address_was": "4 ACADEMY ST, PO BOX 434, WINDSOR, NY 13865"
+"address_was": "4 ACADEMY ST, PO BOX 434, WINDSOR, NY 13865",
+"pulled": true,
+"merged_into": "P-2899",
+"pull_reason": "Dec 27 Sarge: duplicate of P-2899 (Eastern Broome Emergency Services, same address); merged.",
+"moved_from": [
+"safety-and-crisis-help--emergency-medical-services"
+]
 },
 {
 "id": "P-25606",
@@ -649331,7 +649763,13 @@
 "hours_was": "Mon 8:00 AM-5:00 PM, Tue 8:00 AM-5:00 PM, Wed 8:00 AM-5:00 PM, Thu 8:00 AM-7:00 PM, Fri 8:00 AM-7:00 PM, Sat 10:00 AM-7:00 PM, Sun Closed",
 "overview": "Alexander's Cafe & Sweet Endings is a cafe and bakery at 34 Chenango Street in downtown Binghamton. It serves coffee and espresso, breakfast items, paninis and wraps, homemade soups, desserts from its Sweet Endings bakery case, and shakes and smoothies. Walk in, or order ahead on its own website for pickup. Phone (607) 296-4388. Open Monday to Friday 8 AM to 5 PM and Saturday 10 AM to 4 PM; closed Sunday. Checked 2026-12-19.",
 "date_checked_was": "2026-12-14",
-"entry_note": "R1 Batch 061"
+"entry_note": "R1 Batch 061",
+"pulled": true,
+"merged_into": "P-17193",
+"pull_reason": "Dec 27 Sarge: duplicate of P-17193 (ALEXANDERS CAFE & SWEET ENDINGS, same address); merged.",
+"moved_from": [
+"restaurants-and-dining--caf-s"
+]
 },
 {
 "id": "P-25640",
@@ -657390,7 +657828,10 @@
 "website_parent": "https://www.lasmny.org",
 "checked_url": "https://www.lasmny.org/services/domestic-violence/",
 "town_source": "read from the listing address (Dec 14)",
-"moved_from": []
+"moved_from": [],
+"merged_from": [
+"P-26369"
+]
 },
 {
 "id": "P-25822",
@@ -681018,10 +681459,16 @@
 "checked_url": "https://www.lasmny.org/services/domestic-violence/",
 "fill_note": "detail read from the org's own site",
 "town_source": "read from the listing address (Dec 14)",
-"moved_from": [],
+"moved_from": [
+"safety-and-crisis-help--domestic-violence-services",
+"safety-and-crisis-help--sexual-assault-support"
+],
 "address_was": "120 Bleeker Street, Utica, NY 13502",
 "phone_was": "315-793-7000 (Main)",
-"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+"verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+"pulled": true,
+"merged_into": "P-25821",
+"pull_reason": "Dec 27 Sarge: duplicate of P-25821 (Domestic Violence, Sexual Assault & Stalking, same address); merged."
 },
 {
 "id": "P-2637",
@@ -681317,7 +681764,13 @@
 "town_source": "read from the listing address (Dec 14)",
 "name_was": "Enhanced Assisted Living",
 "fix_note": "phone corrected Dec 24 from Benny check against own source; call ahead",
-"phone_was": "607-771-1600 (Main)"
+"phone_was": "607-771-1600 (Main)",
+"pulled": true,
+"merged_into": "P-2733",
+"pull_reason": "Dec 27 Sarge: duplicate of P-2733 (Brookdale Vestal West, same address); merged.",
+"moved_from": [
+"seniors--assisted-living"
+]
 },
 {
 "id": "P-26377",
@@ -715962,7 +716415,10 @@
 }
 ]
 },
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"merged_from": [
+"P-26376"
+]
 },
 {
 "id": "P-2735",
@@ -720744,7 +721200,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--breweries"
+"restaurants-and-dining--breweries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -723578,7 +724035,10 @@
 "date_checked_was": "2026-12-14",
 "entry_note": "READY lane batch 1 Dec 22",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"merged_from": [
+"P-25604"
+]
 },
 {
 "id": "P-290",
@@ -739649,7 +740109,10 @@
 },
 "phone_was": "(607) 798-5111",
 "date_checked_was": "2026-12-14",
-"entry_note": "Dedupe survivor fix Dec 22"
+"entry_note": "Dedupe survivor fix Dec 22",
+"merged_from": [
+"P-14375"
+]
 },
 {
 "id": "P-383",
@@ -740627,7 +741090,13 @@
 },
 "overview": "The site is titled “Family & Children's Counseling Services.” It also uses the phrase “Cultivating Resilience.”",
 "checked_url": "https://familycs.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"merged_into": "P-20359",
+"pull_reason": "Dec 27 Sarge: duplicate of P-20359 (The Family and Children's Society, same address); merged.",
+"moved_from": [
+"mental-health--counseling"
+]
 },
 {
 "id": "P-400",
@@ -741687,7 +742156,10 @@
 ]
 },
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"merged_from": [
+"P-27810"
+]
 },
 {
 "id": "P-4170",
@@ -743699,7 +744171,10 @@
 ],
 "checked_url": "https://www.bigetire.com/",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-13624"
+]
 },
 {
 "id": "P-4201",
@@ -744204,7 +744679,10 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-27868"
+]
 },
 {
 "id": "P-4208",
@@ -745651,7 +746129,10 @@
 "fix_note": "what corrected Dec 24 from Benny check against own source; call ahead",
 "phone_was": "(607) 748-7468; (607) 754-6130",
 "address_was": "",
-"what_was": "Pain medicine / physical medicine & rehabilitation practice — a Southern NY Neurosurgical Group practice; DISTINCT from UHS Spine Care Address: 200 Front St, Suite C, Vestal, NY 13850"
+"what_was": "Pain medicine / physical medicine & rehabilitation practice — a Southern NY Neurosurgical Group practice; DISTINCT from UHS Spine Care Address: 200 Front St, Suite C, Vestal, NY 13850",
+"merged_from": [
+"P-27842"
+]
 },
 {
 "id": "P-4237",
@@ -785613,7 +786094,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"mental-health--counseling"
+"mental-health--counseling",
+"money-bills-and-benefits--financial-counseling"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -785626,7 +786108,10 @@
 "Bankruptcy education courses"
 ],
 "checked_url": "https://www.cambridge-credit.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"P-18409"
+]
 },
 {
 "id": "P-5109",
@@ -795733,7 +796218,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-dealerships"
+"automotive-and-vehicles--auto-dealerships",
+"automotive-and-vehicles--tires"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -795755,7 +796241,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"P-27671"
+]
 },
 {
 "id": "P-5334",
@@ -835073,7 +835562,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--charities"
+"community-organizations-leaders-and-groups--charities",
+"parks-and-outdoor-places--public-parks"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -835092,7 +835582,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"merged_from": [
+"P-27749"
+]
 },
 {
 "id": "P-6275",
@@ -839894,7 +840387,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--wineries"
+"restaurants-and-dining--wineries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -854888,7 +855382,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"P-17431"
+]
 },
 {
 "id": "P-6754",
@@ -858509,7 +859006,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2021-12-15 (DOS ID 6350409; listed as “PLATINUM ROOFING AND CONSTRUCTION LLC”)."
 ]
-}
+},
+"merged_from": [
+"P-14487"
+]
 },
 {
 "id": "P-6844",
@@ -861812,7 +862312,10 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-27514"
+]
 },
 {
 "id": "P-6923",
@@ -862218,7 +862721,13 @@
 "Registered with the NYS Department of State as a domestic limited liability company since 2018-09-25 (DOS ID 5415512; listed as “CREST CONSTRUCTION, LLC”)."
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=3243712"
+"website_check": "found Dec 2026 no-website pass, own source: https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=3243712",
+"pulled": true,
+"merged_into": "P-27507",
+"pull_reason": "Dec 27 Sarge: duplicate of P-27507 (Crest Construction, LLC, same address); merged.",
+"moved_from": [
+"home-property-and-trades--septic-services"
+]
 },
 {
 "id": "P-6933",
@@ -864675,7 +865184,13 @@
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Proficient Automotive, LLC is an independent auto repair shop at 1444 Upper Front Street, Binghamton, licensed for repair, inspection and used-car sales. Phone (607) 217-4739. Open Monday to Friday 9 AM to 5:30 PM; closed weekends. Checked 2026-12-18.",
 "date_checked_was": "2026-12-14",
-"entry_note": "R1 Batch 042"
+"entry_note": "R1 Batch 042",
+"pulled": true,
+"merged_into": "P-15040",
+"pull_reason": "Dec 27 Sarge: duplicate of P-15040 (Proficient Automotive, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+]
 },
 {
 "id": "P-6997",
@@ -875580,7 +876095,13 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-24829",
+"pull_reason": "Dec 27 Sarge: duplicate of P-24829 (Penny's Petpourri, same address); merged.",
+"moved_from": [
+"pets-and-animals--grooming"
+]
 },
 {
 "id": "P-7261",
@@ -903024,7 +903545,13 @@
 "town_source": "read from the listing address (Dec 14)",
 "address_was": "307 Port Rd Binghamton",
 "fix_note": "phone corrected Dec 24 (Benny): checked Dec 24: own website, Grown in Broome farm list (Cornell Extension), or state license list",
-"phone_was": "607-849-3020"
+"phone_was": "607-849-3020",
+"pulled": true,
+"merged_into": "P-12968",
+"pull_reason": "Dec 27 Sarge: duplicate of P-12968 (Kimberly's Greenhouses Inc., same address); merged.",
+"moved_from": [
+"shopping-and-retail--shopping-and-retail"
+]
 },
 {
 "id": "P-7933",
@@ -903097,7 +903624,13 @@
 "address_was": "307 Port Rd Binghamton",
 "fix_note": "website corrected Dec 24 (Benny): wrong business's website",
 "phone_was": "607-849-3020",
-"website_was": "https://growing-gardens.com"
+"website_was": "https://growing-gardens.com",
+"pulled": true,
+"merged_into": "P-18385",
+"pull_reason": "Dec 27 Sarge: duplicate of P-18385 (URDA GARDENS, same address); merged.",
+"moved_from": [
+"agriculture-and-farms--agriculture-and-farms"
+]
 },
 {
 "id": "P-7935",
@@ -915700,7 +916233,7 @@
 "phone": "607-239-5773",
 "source": "https://whncenter.com",
 "description": "Nutrition and natural health center.",
-"hours": "",
+"hours": "Tue-Fri 9-6",
 "schedule": null,
 "lane": "Healthcare",
 "sub": "",
@@ -915733,7 +916266,10 @@
 ]
 },
 "checked_url": "https://www.whncenter.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"P-18269"
+]
 },
 {
 "id": "P-8229",
@@ -920264,7 +920800,7 @@
 "phone": "(607) 729-2679",
 "source": "",
 "description": "Restaurant in Vestal, NY — verified from the business's own website or official page (NYS DOH food-service registry). Call ahead for hours.",
-"hours": "",
+"hours": "Tuesday - Friday 10:30am-7:00pm; Saturday 11:00 am-7:00 pm; Sunday & Monday - Closed",
 "schedule": null,
 "lane": "Restaurants & Dining",
 "sub": "Restaurants",
@@ -920303,7 +920839,10 @@
 ]
 },
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_check": "found Dec 2026 no-website pass, own source: http://www.spiedieandribpit.com/"
+"website_check": "found Dec 2026 no-website pass, own source: http://www.spiedieandribpit.com/",
+"merged_from": [
+"P-18284"
+]
 },
 {
 "id": "P-832",
@@ -921727,7 +922266,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--automotive-and-vehicles"
+"automotive-and-vehicles--automotive-and-vehicles",
+"automotive-and-vehicles--auto-parts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -921743,7 +922283,10 @@
 },
 "checked_url": "https://www.binghamtontruckbody.com/",
 "fill_note": "detail read from the org's own site",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"merged_from": [
+"P-27451"
+]
 },
 {
 "id": "P-8356",
@@ -927860,7 +928403,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--healthcare"
+"healthcare--healthcare",
+"rehabilitation-and-daily-care--medical-equipment"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -927885,7 +928429,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"P-28396"
+]
 },
 {
 "id": "P-848",
@@ -946158,7 +946705,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2014-12-29 (DOS ID 4685486; listed as “CENTS-ABLE SOLUTIONS, LLC”)."
 ]
-}
+},
+"merged_from": [
+"P-11705"
+]
 },
 {
 "id": "P-9156",
@@ -982057,7 +982607,10 @@
 "placed_by": "",
 "overview": "Broome County Humane Society.",
 "checked_url": "https://bchumanesoc.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"P-G010"
+]
 },
 {
 "id": "P-27246",
@@ -990802,7 +991355,13 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "P-14621",
+"pull_reason": "Dec 27 Sarge: duplicate of P-14621 (The Beloved Community, same address); merged.",
+"moved_from": [
+"community-organizations-leaders-and-groups--charities"
+]
 },
 {
 "id": "P-27442",
@@ -991286,7 +991845,13 @@
 ]
 },
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.binghamtontruckbody.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.binghamtontruckbody.com/",
+"pulled": true,
+"merged_into": "P-8354",
+"pull_reason": "Dec 27 Sarge: duplicate of P-8354 (Binghamton Truck Body & Equipment, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--auto-parts"
+]
 },
 {
 "id": "P-27452",
@@ -991518,7 +992083,13 @@
 ]
 },
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.bolandstopsoil.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.bolandstopsoil.com",
+"pulled": true,
+"merged_into": "P-10433",
+"pull_reason": "Dec 27 Sarge: duplicate of P-10433 (Boland's Excavating & Topsoil Inc., same address); merged.",
+"moved_from": [
+"home-property-and-trades--excavation"
+]
 },
 {
 "id": "P-27457",
@@ -993836,7 +994407,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--general-contractors"
+"home-property-and-trades--general-contractors",
+"home-property-and-trades--septic-services"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -993850,7 +994422,10 @@
 "Registered with the NYS Department of State as a domestic limited liability company since 2018-09-25 (DOS ID 5415512; listed as “CREST CONSTRUCTION, LLC”)."
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=3243712"
+"website_check": "found Dec 2026 no-website pass, own source: https://safer.fmcsa.dot.gov/query.asp?searchtype=ANY&query_type=queryCarrierSnapshot&query_param=USDOT&query_string=3243712",
+"merged_from": [
+"P-6932"
+]
 },
 {
 "id": "P-27508",
@@ -994174,7 +994749,13 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-6922",
+"pull_reason": "Dec 27 Sarge: duplicate of P-6922 (De Nini's Construction, same address); merged.",
+"moved_from": [
+"home-property-and-trades--general-contractors"
+]
 },
 {
 "id": "P-27515",
@@ -997269,7 +997850,13 @@
 "Registered with the NYS Department of State as a domestic business corporation since 1978-04-12 (DOS ID 482772; listed as “G. DEVINCENTIS & SON CONSTRUCTION CO., INC.”)."
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-12143",
+"pull_reason": "Dec 27 Sarge: duplicate of P-12143 (G DEVINCENTIS & SON CONSTRUCTION CO INC, same address); merged.",
+"moved_from": [
+"home-property-and-trades--paving"
+]
 },
 {
 "id": "P-27581",
@@ -997546,7 +998133,13 @@
 "town_was": "JOHNSON CITY",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "P-20484",
+"pull_reason": "Dec 27 Sarge: duplicate of P-20484 (Gigi's Playhouse, same address); merged.",
+"moved_from": [
+"community-organizations-leaders-and-groups--nonprofits"
+]
 },
 {
 "id": "P-27587",
@@ -997667,7 +998260,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"shopping-and-retail--discount-stores",
+"shopping-and-retail--thrift-stores"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -997675,7 +998269,10 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "website_dead": "https://locations.goodwillnynj.org/goodwill-nynj-store-and-donation-center-b4c8a7f9a2f8",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"merged_from": [
+"P-27590"
+]
 },
 {
 "id": "P-27590",
@@ -997713,7 +998310,13 @@
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "website_dead": "https://locations.goodwillnynj.org/goodwill-nynj-store-and-donation-center-b4c8a7f9a2f8",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-27589",
+"pull_reason": "Dec 27 Sarge: duplicate of P-27589 (Goodwill NYNJ Store and Donation Center, same address); merged.",
+"moved_from": [
+"shopping-and-retail--thrift-stores"
+]
 },
 {
 "id": "P-27591",
@@ -999995,10 +1000598,15 @@
 "connectorType": "",
 "fillsGapFor": "",
 "fallbackFor": "",
-"shelves": [],
+"shelves": [
+"shopping-and-retail--hardware"
+],
 "date_checked": "2026-12-23",
 "placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.sbir.gov/awards/208400"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.sbir.gov/awards/208400",
+"merged_from": [
+"P-15446"
+]
 },
 {
 "id": "P-27643",
@@ -1001333,7 +1001941,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "P-5333",
+"pull_reason": "Dec 27 Sarge: duplicate of P-5333 (Matthews Chevrolet, Inc., same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--tires"
+]
 },
 {
 "id": "P-27672",
@@ -1001857,7 +1002471,10 @@
 "phone_was": "607-237-7623",
 "overview": "Mike Shara's Auto Repair at 2900 Watson Boulevard, Endwell, is a state-licensed auto repair shop. Call 607-237-7623 or 607-748-8662. Listed hours are Monday to Friday 7 AM to 6 PM. Checked 2026-12-18.",
 "date_checked_was": "2026-12-14",
-"entry_note": "R1 Batch 010"
+"entry_note": "R1 Batch 010",
+"merged_from": [
+"P-27683"
+]
 },
 {
 "id": "P-27683",
@@ -1001908,7 +1002525,13 @@
 ]
 },
 "website_source": "OpenStreetMap (name + location match), 2026-12-15",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-27682",
+"pull_reason": "Dec 27 Sarge: duplicate of P-27682 (MIKE SHARA'S AUTO REPAIR, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+]
 },
 {
 "id": "P-27684",
@@ -1004580,7 +1005203,13 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "P-6273",
+"pull_reason": "Dec 27 Sarge: duplicate of P-6273 (Punch Out Parkinsons, same address); merged.",
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+]
 },
 {
 "id": "P-27750",
@@ -1006118,7 +1006747,13 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://shankbros.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://shankbros.com/",
+"pulled": true,
+"merged_into": "P-22507",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22507 (Shank Bros AutoTransport, same address); merged.",
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+]
 },
 {
 "id": "P-27787",
@@ -1007072,7 +1007707,13 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "P-4169",
+"pull_reason": "Dec 27 Sarge: duplicate of P-4169 (S.W.A.T. Stings Wings and Things LLC, same address); merged.",
+"moved_from": [
+"home-property-and-trades--pest-control"
+]
 },
 {
 "id": "P-27811",
@@ -1008467,7 +1009108,13 @@
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "Village Of Johnson City",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-4236",
+"pull_reason": "Dec 27 Sarge: duplicate of P-4236 (UHS Spine Care & Pain Relief, same address); merged.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "P-27843",
@@ -1009672,7 +1010319,13 @@
 "town_was": "DEPOSIT",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://wheelerscollision.com"
+"website_check": "found Dec 2026 no-website pass, own source: https://wheelerscollision.com",
+"pulled": true,
+"merged_into": "P-4207",
+"pull_reason": "Dec 27 Sarge: duplicate of P-4207 (Wheeler's Collision Service, same address); merged.",
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+]
 },
 {
 "id": "P-27869",
@@ -1010631,7 +1011284,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"P-22061"
+]
 },
 {
 "id": "P-27892",
@@ -1010708,7 +1011364,13 @@
 "Registered with the NYS Department of State as a domestic professional service corporation since 1987-02-20 (DOS ID 1146547; listed as “DELTA ENGINEERS, ARCHITECTS, LAND SURVEYORS, & LANDSCAPE ARCHITECTS, D.P.C.”)."
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://delta-eas.com/contact"
+"website_check": "found Dec 2026 no-website pass, own source: https://delta-eas.com/contact",
+"pulled": true,
+"merged_into": "P-10447",
+"pull_reason": "Dec 27 Sarge: duplicate of P-10447 (Delta Engineers, Architects, Land Surveyors, & Landscape Architects, D.P.C., same address); merged.",
+"moved_from": [
+"professional-and-business-services--engineers"
+]
 },
 {
 "id": "P-27894",
@@ -1016515,6 +1017177,12 @@
 "Cosmetic dentistry and whitening",
 "Clear aligners",
 "Sleep apnea treatment"
+],
+"pulled": true,
+"merged_into": "P-22540",
+"pull_reason": "Dec 27 Sarge: duplicate of P-22540 (Columbia Dental Group, same address); merged.",
+"moved_from": [
+"dental-vision-and-hearing--dentists"
 ]
 },
 {
@@ -1023799,7 +1024467,13 @@
 "website_check": "found Dec 2026 no-website pass, own source: https://madelinerosemastectomy.com/",
 "name_was": "Jamie Walck",
 "fix_note": "what corrected Dec 24 from Benny check against own source; call ahead",
-"what_was": "Board-certified mastectomy fitter and owner of Madeline Rose Mastectomy Boutique."
+"what_was": "Board-certified mastectomy fitter and owner of Madeline Rose Mastectomy Boutique.",
+"pulled": true,
+"merged_into": "P-8479",
+"pull_reason": "Dec 27 Sarge: duplicate of P-8479 (Madeline Rose Mastectomy Boutique, LLC, same address); merged.",
+"moved_from": [
+"rehabilitation-and-daily-care--medical-equipment"
+]
 },
 {
 "id": "P-28397",
@@ -1046711,7 +1047385,13 @@
 "description": "Offers dog and cat euthanasia by appointment for pets who are suffering or terminally ill, as well as pet cremation services.",
 "date_checked": "2026-12-24",
 "checked_url": "https://bchumanesoc.com/services/euthanasia-and-cremation/",
-"fix_note": "Door hunt Dec 24: found on its own page; call ahead"
+"fix_note": "Door hunt Dec 24: found on its own page; call ahead",
+"pulled": true,
+"merged_into": "P-27245",
+"pull_reason": "Dec 27 Sarge: duplicate of P-27245 (Broome County Humane Society, same address); merged.",
+"moved_from": [
+"pets-and-animals--animal-shelters"
+]
 },
 {
 "id": "P-G011",

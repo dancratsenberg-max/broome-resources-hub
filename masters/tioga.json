@@ -5731,7 +5731,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "TI-2411",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-2411 (Parker's Produce & Meat Market, same address); merged.",
+"moved_from": [
+"groceries-and-food-stores--butchers-and-seafood-markets"
+]
 },
 {
 "id": "TI-0148",
@@ -12924,7 +12930,13 @@
 "phone_was": "(607) 565-2859 (shelter); (607) 792-1101 (clinic / pet food pantry line)",
 "date_checked_was": "2026-12-14",
 "entry_note": "READY lane RL2 Dec 22",
-"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): strayhavenspca.org"
+"fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): strayhavenspca.org",
+"pulled": true,
+"merged_into": "TI-3409",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-3409 (Stray Haven Humane Society, same address); merged.",
+"moved_from": [
+"pets-and-animals--animal-shelters"
+]
 },
 {
 "id": "TI-0329",
@@ -32859,7 +32871,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--breweries"
+"restaurants-and-dining--breweries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -33845,7 +33858,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--breweries"
+"restaurants-and-dining--breweries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -67431,7 +67445,8 @@
 "fallbackFor": "",
 "shelves": [
 "community-organizations-leaders-and-groups--associations",
-"clubs-and-shared-interests--fishing-clubs"
+"clubs-and-shared-interests--fishing-clubs",
+"public-bodies-and-civic-participation--civic-associations"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -67464,7 +67479,10 @@
 "shelves_was": [
 "community-organizations-leaders-and-groups--associations"
 ],
-"fix_note": "Dec 27 Sarge: also shelved on fishing-clubs."
+"fix_note": "Dec 27 Sarge: also shelved on fishing-clubs.",
+"merged_from": [
+"TI-4141"
+]
 },
 {
 "id": "TI-1732",
@@ -68209,7 +68227,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "TI-2581",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-2581 (SOUTHSIDE FIRE COMPANY, same address); merged.",
+"moved_from": [
+"government-and-public-services--fire-departments"
+]
 },
 {
 "id": "TI-1824",
@@ -72079,7 +72103,10 @@
 "phone_was": "607-687-1114",
 "date_checked_was": "2026-12-14",
 "entry_note": "READY lane RL2 Dec 22",
-"website_check": "found Dec 2026 no-website pass, own source: https://lopkestone.com/contact-us/"
+"website_check": "found Dec 2026 no-website pass, own source: https://lopkestone.com/contact-us/",
+"merged_from": [
+"TI-2336"
+]
 },
 {
 "id": "TI-1914",
@@ -84091,7 +84118,13 @@
 }
 ]
 },
-"search_refresh": true
+"search_refresh": true,
+"pulled": true,
+"merged_into": "TI-3000",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-3000 (HEAHEA, same address); merged.",
+"moved_from": [
+"mental-health--counseling"
+]
 },
 {
 "id": "TI-2235",
@@ -88056,7 +88089,13 @@
 "town_was": "APALACHIN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://lopkestone.com/contact-us/"
+"website_check": "found Dec 2026 no-website pass, own source: https://lopkestone.com/contact-us/",
+"pulled": true,
+"merged_into": "TI-1913",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-1913 (F.S. Lopke Contracting, same address); merged.",
+"moved_from": [
+"automotive-and-vehicles--motorcycle-rv-and-powersports"
+]
 },
 {
 "id": "TI-2337",
@@ -91431,7 +91470,7 @@
 "phone": "570-886-1087",
 "source": "",
 "description": "Combined Nursery and Greenhouse; owner: DANIEL MANN AND KELSEY ERVIN; nursery size: 10 Acres or Less; greenhouse size: 2,001-20,000 SqFt of Glass",
-"hours": "",
+"hours": "Daily 9am-7pm (Year-round)",
 "schedule": null,
 "lane": "Agriculture & Farms",
 "sub": "",
@@ -91449,7 +91488,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"agriculture-and-farms--agriculture-and-farms"
+"agriculture-and-farms--agriculture-and-farms",
+"groceries-and-food-stores--butchers-and-seafood-markets"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -91481,7 +91521,10 @@
 "address_was": "468 CAYUTA AVE, WAVERLY 14892",
 "overview": "Parker's Produce & Meat Market is a year-round farm store and butcher on Cayuta Avenue, Waverly, selling fresh produce, meats and prepared foods such as pizza. State market data lists it open daily 9 AM to 7 PM year-round; call ahead to confirm. Phone 570-886-1087 (another listing for the store uses (607) 565-5075). Checked 2026-12-19.",
 "date_checked_was": "2026-12-14",
-"entry_note": "R1 Batch 064"
+"entry_note": "R1 Batch 064",
+"merged_from": [
+"TI-0147"
+]
 },
 {
 "id": "TI-2412",
@@ -94397,7 +94440,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--wineries"
+"restaurants-and-dining--wineries",
+"manufacturing-and-industry--beverage-manufacturing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -97702,7 +97746,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"TI-1823"
+]
 },
 {
 "id": "TI-2582",
@@ -112545,7 +112592,10 @@
 ]
 },
 "search_refresh": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://heahearetreat.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://heahearetreat.com/",
+"merged_from": [
+"TI-2234"
+]
 },
 {
 "id": "TI-3001",
@@ -127271,6 +127321,9 @@
 "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): strayhavenspca.org",
 "moved_from": [
 "pets-and-animals--veterinary-clinics"
+],
+"merged_from": [
+"TI-0328"
 ]
 },
 {
@@ -156296,7 +156349,14 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "TI-1730",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-1730 (The Tioga County Sportsmens Association, same address); merged.",
+"moved_from": [
+"community-organizations-leaders-and-groups--associations",
+"public-bodies-and-civic-participation--civic-associations"
+]
 },
 {
 "id": "TI-4142",
@@ -175431,7 +175491,13 @@
 "date_checked": "",
 "placed_by": "Sarge Dec 16 (moved from the Broome Hub; Tioga place)",
 "moved_from_hub": "broome P-20287",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "TI-4715",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-4715 (North Avenue Barbershop, same address); merged.",
+"moved_from": [
+"personal-care--barbers"
+]
 },
 {
 "id": "TI-FROMB-20294",
@@ -177933,7 +177999,10 @@
 "overview": "North Avenue Barbershop is a state-licensed barbershop at 416 Waverly Street, Waverly. No phone number or hours are published for this shop, so the way to reach it is to visit. It is a different shop from Mikey's North Avenue Barber Shop in Owego.",
 "date_checked": "2026-12-20",
 "added": "2026-12-21",
-"entry_note": "Added from R1 Batch 079"
+"entry_note": "Added from R1 Batch 079",
+"merged_from": [
+"TI-FROMB-20287"
+]
 },
 {
 "id": "TI-4716",
