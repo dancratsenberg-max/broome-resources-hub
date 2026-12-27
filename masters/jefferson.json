@@ -956,20 +956,20 @@
 {
 "id": "JE-0078",
 "name": "Harbor's End Marina",
-"category": "Trucking & freight",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Henderson",
 "address": "8043 County Route 178, Henderson, NY 13650-2163",
 "phone": "315-938-5425",
 "source": "http://www.harborsendmarina.com/",
-"description": "Trucking and hauling service in Henderson",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Harbor's End Marina",
-"what": "Trucking and hauling service in Henderson",
+"what": "Marina.",
 "who": "",
 "website": "http://www.harborsendmarina.com/",
 "email": "",
@@ -981,7 +981,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -1003,12 +1003,23 @@
 },
 "overview": "Harbor's End Marina is located on Lake Ontario in Henderson, New York.",
 "checked_url": "https://www.harborsendmarina.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking and hauling service in Henderson",
+"fix_note": "Dec 27 Sarge: marina was shelved under Trucking & freight; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0079",
 "name": "South bay Marina , Henderson Harbor",
-"category": "Gyms",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Henderson",
 "address": "Henderson",
@@ -1017,8 +1028,8 @@
 "description": "Fitness center in Henderson",
 "hours": "",
 "schedule": null,
-"lane": "Sports & Active Recreation",
-"sub": "Gyms",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "South bay Marina , Henderson Harbor",
 "what": "Fitness center in Henderson",
@@ -1033,11 +1044,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"sports-and-active-recreation--gyms"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Sports & Active Recreation",
+"sub_was": "Gyms",
+"category_was": "Gyms",
+"shelves_was": [
+"sports-and-active-recreation--gyms"
+],
+"moved_from": [
+"sports-and-active-recreation--gyms"
+],
+"fix_note": "Dec 27 Sarge: marina was shelved under Gyms; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0080",
@@ -3340,20 +3361,20 @@
 {
 "id": "JE-0139",
 "name": "Pond's Marina and Park Inc.",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Cape Vincent",
 "address": "Pond's Marina Dr, Cape Vincent, NY 13618",
 "phone": "315-654-2186",
 "source": "",
-"description": "Park and picnic area in Cape Vincent",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Pond's Marina and Park Inc.",
-"what": "Park and picnic area in Cape Vincent",
+"what": "Marina.",
 "who": "",
 "website": "",
 "email": "",
@@ -3365,7 +3386,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -3378,7 +3399,18 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 2008-06-04 (DOS ID 3680255; listed as “POND'S MARINA & PARK INC.”)."
 ]
-}
+},
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Cape Vincent",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0140",
@@ -3583,20 +3615,20 @@
 {
 "id": "JE-0145",
 "name": "Benny’s Baits at Snug Harbor Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Cape Vincent",
 "address": "28549 Snug Harbor Dr, Cape Vincent, NY 13618",
 "phone": "315-778-4988",
 "source": "",
-"description": "Park and picnic area in Cape Vincent",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Benny’s Baits at Snug Harbor Marina",
-"what": "Park and picnic area in Cape Vincent",
+"what": "Marina.",
 "who": "",
 "website": "",
 "email": "",
@@ -3608,10 +3640,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Cape Vincent",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0146",
@@ -3844,20 +3887,20 @@
 {
 "id": "JE-0151",
 "name": "Martin's Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Cape Vincent",
 "address": "28491 County Rd 6, Cape Vincent, NY 13618",
 "phone": "315-654-3104",
 "source": "http://www.martinsmarina.com",
-"description": "Park and picnic area in Cape Vincent",
+"description": "Marina.",
 "hours": "Winter season: November 20–April 1, by appointment only. Summer season: April 1–November 20; Monday–Friday 9:00am–4:30pm; Saturday and Sunday closed.",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Martin's Marina",
-"what": "Park and picnic area in Cape Vincent",
+"what": "Marina.",
 "who": "Boaters",
 "website": "http://www.martinsmarina.com",
 "email": "martinsmarina@tds.net",
@@ -3869,7 +3912,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -3907,7 +3950,18 @@
 "Indoor storage"
 ],
 "checked_url": "https://martinsmarina.com/services/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Cape Vincent",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0152",
@@ -5016,20 +5070,20 @@
 {
 "id": "JE-0180",
 "name": "Anchor Marina & River Marine",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Cape Vincent",
 "address": "583 Broadway, Cape Vincent, NY 13618-4152",
 "phone": "315-654-2300",
 "source": "http://www.anchormarinany.com",
-"description": "Park and picnic area in Cape Vincent",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Anchor Marina & River Marine",
-"what": "Park and picnic area in Cape Vincent",
+"what": "Marina.",
 "who": "",
 "website": "http://www.anchormarinany.com",
 "email": "",
@@ -5041,12 +5095,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "http://www.anchormarinany.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Cape Vincent",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0181",
@@ -9142,20 +9207,20 @@
 {
 "id": "JE-0295",
 "name": "French Bay Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "530 Theresa St, Clayton, NY 13624",
 "phone": "315-686-5574",
 "source": "http://www.frenchbay.com/",
-"description": "Park and picnic area in Clayton",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "French Bay Marina",
-"what": "Park and picnic area in Clayton",
+"what": "Marina.",
 "who": "",
 "website": "http://www.frenchbay.com/",
 "email": "",
@@ -9167,13 +9232,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
 "checked_url": "https://frenchbay.com/",
 "fill_note": "detail read from the org's own site",
-"overview": "The website is for French Bay Marina. The page does not say what services it offers."
+"overview": "The website is for French Bay Marina. The page does not say what services it offers.",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Clayton",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0296",
@@ -9221,20 +9297,20 @@
 {
 "id": "JE-0297",
 "name": "French Creek Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "250 Wahl Dr, Clayton, NY 13624-1408",
 "phone": "315-686-3621",
 "source": "http://frenchcreekmarina.com/",
-"description": "Park and picnic area in Clayton",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "French Creek Marina",
-"what": "Park and picnic area in Clayton",
+"what": "Marina.",
 "who": "",
 "website": "http://frenchcreekmarina.com/",
 "email": "",
@@ -9246,7 +9322,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -9274,25 +9350,36 @@
 "Repower packages"
 ],
 "checked_url": "http://frenchcreekmarina.com/services.html",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Clayton",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0298",
 "name": "House by the Bay in the Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "840 Union St, Clayton, NY 13624-1226",
 "phone": "315-777-1179",
 "source": "http://RiverRatDoc.Posterous.com/",
-"description": "Park and picnic area in Clayton",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "House by the Bay in the Marina",
-"what": "Park and picnic area in Clayton",
+"what": "Marina.",
 "who": "",
 "website": "",
 "email": "",
@@ -9304,13 +9391,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://RiverRatDoc.Posterous.com/",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Clayton",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0299",
@@ -9625,20 +9723,20 @@
 {
 "id": "JE-0306",
 "name": "Islander Marina & Lodge",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "500 Theresa St, Clayton, NY 13624-1212",
 "phone": "315-686-5574",
 "source": "https://islandermarina.com",
-"description": "Park and picnic area in Clayton",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Islander Marina & Lodge",
-"what": "Park and picnic area in Clayton",
+"what": "Marina.",
 "who": "",
 "website": "https://islandermarina.com",
 "email": "",
@@ -9650,7 +9748,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -9676,7 +9774,18 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Clayton",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0307",
@@ -12835,20 +12944,20 @@
 {
 "id": "JE-0381",
 "name": "Bayside Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "1044 State St, Clayton, NY 13624",
 "phone": "315-686-2121",
 "source": "http://bayside-marina.com",
-"description": "Park and picnic area in Clayton",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Bayside Marina",
-"what": "Park and picnic area in Clayton",
+"what": "Marina.",
 "who": "",
 "website": "http://bayside-marina.com",
 "email": "info@bayside-marina.com",
@@ -12860,7 +12969,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -12870,7 +12979,18 @@
 "Boating"
 ],
 "checked_url": "http://bayside-marina.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Clayton",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0382",
@@ -14680,20 +14800,20 @@
 {
 "id": "JE-0427",
 "name": "Clayton Harbor Municipal Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "301 Webb St, Clayton, NY 13624",
 "phone": "315-686-6010",
 "source": "https://townofclaytonny.gov/visitors/docks/",
-"description": "Park and picnic area in Clayton",
+"description": "Marina.",
 "hours": "May 1–October 15, weather dependent; 7:30am–8pm. Check-in at 1pm; check-out at 11am.",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Clayton Harbor Municipal Marina",
-"what": "Park and picnic area in Clayton",
+"what": "Marina.",
 "who": "Boaters and marina visitors.",
 "website": "https://townofclaytonny.gov/visitors/docks/",
 "email": "",
@@ -14705,7 +14825,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -14721,7 +14841,18 @@
 "Pumpout"
 ],
 "checked_url": "https://townofclaytonny.gov/visitors/docks/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Clayton",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0428",
@@ -19614,20 +19745,20 @@
 {
 "id": "JE-0548",
 "name": "Clayton Marina Sales & Service",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "50 State St, Clayton, NY 13624",
 "phone": "315-686-3378",
 "source": "https://www.claytonmarina.com/",
-"description": "Park and picnic area in Clayton",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Clayton Marina Sales & Service",
-"what": "Park and picnic area in Clayton",
+"what": "Marina.",
 "who": "",
 "website": "https://www.claytonmarina.com/",
 "email": "sales@claytonmarina.com",
@@ -19639,13 +19770,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Clayton",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0549",
@@ -21583,20 +21725,20 @@
 {
 "id": "JE-0595",
 "name": "Bill & Jack's Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Fishers Landing",
 "address": "42088 Fishers Landing Rd, Fishers Landing, NY 13641",
 "phone": "315-686-3592",
 "source": "http://billandjacks.com/",
-"description": "Park and picnic area in Fishers Landing",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Bill & Jack's Marina",
-"what": "Park and picnic area in Fishers Landing",
+"what": "Marina.",
 "who": "",
 "website": "http://billandjacks.com/",
 "email": "",
@@ -21608,7 +21750,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -21630,25 +21772,36 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Fishers Landing",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-0596",
 "name": "Chalk's Marina & Boat Sales",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Fishers Landing",
 "address": "18221 Reed Point Rd, Fishers Landing, NY 13641",
 "phone": "315-686-5622",
 "source": "http://www.chalksmarina.com/",
-"description": "Park and picnic area in Fishers Landing",
+"description": "Marina.",
 "hours": "Monday–Friday 8am–5pm; Saturday 9am–3pm; Sunday closed.",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Chalk's Marina & Boat Sales",
-"what": "Park and picnic area in Fishers Landing",
+"what": "Marina.",
 "who": "",
 "website": "http://www.chalksmarina.com/",
 "email": "chalksmarina@yahoo.com",
@@ -21660,7 +21813,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -21686,7 +21839,21 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2009-04-15 (DOS ID 3798963; listed as “CHALK'S MARINA AND BOAT SALES LLC”)."
 ]
-}
+},
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Fishers Landing",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf.",
+"merged_from": [
+"JE-11216"
+]
 },
 {
 "id": "JE-0597",
@@ -62392,20 +62559,20 @@
 {
 "id": "JE-1212",
 "name": "Madison Barracks Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Sackets Harbor",
 "address": "125 Pike Rd, Sackets Harbor, NY 13685",
 "phone": "315-646-3374",
 "source": "http://Barracksmarina.com/",
-"description": "Park and picnic area in Sackets Harbor",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Madison Barracks Marina",
-"what": "Park and picnic area in Sackets Harbor",
+"what": "Marina.",
 "who": "",
 "website": "https://madisonbarracks.com/",
 "email": "",
@@ -62417,8 +62584,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks",
-"who-do-i-call--police-non-emergency-and-sheriff"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -62438,7 +62604,20 @@
 "website_check": "found Dec 2026 no-website pass, own source: https://madisonbarracks.com/",
 "cross_shelved": [
 "who-do-i-call--police-non-emergency-and-sheriff"
-]
+],
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks",
+"who-do-i-call--police-non-emergency-and-sheriff"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks",
+"who-do-i-call--police-non-emergency-and-sheriff"
+],
+"description_was": "Park and picnic area in Sackets Harbor",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-1213",
@@ -68624,20 +68803,20 @@
 {
 "id": "JE-1370",
 "name": "Chaumont Bay Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Chaumont",
 "address": "11599 Circle Dr, Chaumont, NY 13622",
 "phone": "315-649-5050",
 "source": "http://www.chaumontbaymarina.net/",
-"description": "Park and picnic area in Chaumont",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Chaumont Bay Marina",
-"what": "Park and picnic area in Chaumont",
+"what": "Marina.",
 "who": "",
 "website": "",
 "email": "",
@@ -68649,7 +68828,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -68671,7 +68850,18 @@
 ]
 },
 "website_dead": "http://www.chaumontbaymarina.net/",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Chaumont",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-1371",
@@ -70275,20 +70465,20 @@
 {
 "id": "JE-1414",
 "name": "Kitto's Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Dexter",
 "address": "23173 Kitto Marina Dr, Dexter, NY 13634",
 "phone": "315-639-4755",
 "source": "",
-"description": "Park and picnic area in Dexter",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Kitto's Marina",
-"what": "Park and picnic area in Dexter",
+"what": "Marina.",
 "who": "",
 "website": "https://visit1000islands.com/listing/kittos-marina",
 "email": "",
@@ -70300,11 +70490,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.iloveny.com/listing/kittos-marina/130050"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.iloveny.com/listing/kittos-marina/130050",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Dexter",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-1415",
@@ -71305,20 +71506,20 @@
 {
 "id": "JE-1439",
 "name": "Henderson Harbor Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Henderson",
 "address": "12715 County Route 123, Henderson, NY 13650-3018",
 "phone": "315-938-5311",
 "source": "http://harbormarinany.com/",
-"description": "Park and picnic area in Henderson",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Henderson Harbor Marina",
-"what": "Park and picnic area in Henderson",
+"what": "Marina.",
 "who": "",
 "website": "http://harbormarinany.com/",
 "email": "eglaser44@msn.com",
@@ -71330,7 +71531,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -71343,7 +71544,18 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1988-03-21 (DOS ID 1245248; listed as “HENDERSON HARBOR MARINA, INC.”)."
 ]
-}
+},
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Henderson",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-1441",
@@ -72436,8 +72648,7 @@
 "Fishing accessories"
 ],
 "checked_url": "http://www.gpmarina.com",
-"fill_note": "detail read from the org's own site",
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
+"fill_note": "detail read from the org's own site"
 },
 {
 "id": "JE-1472",
@@ -128814,7 +129025,7 @@
 "town": "Watertown",
 "address": "247 Factory St, Watertown, NY 13601",
 "phone": "315-782-8440",
-"source": "http://www.watertownurbanmission.org/",
+"source": "https://www.watertownurbanmission.org/",
 "description": "Watertown Urban Mission, 247 Factory Street, Watertown, NY 13601, (315) 782-8440. 'The Urban Mission is dedicated to improving the standard of living in Jefferson County, New York and surrounding areas. We provide essential services such as food, recovery assistance, and support to those facing poverty, food and housing insecurity, and mental health challenges. Through strong community partnerships and advocacy, the Mission collaborates with social service organizations to help individuals build resources and achieve a higher quality of life.' Its reported reach last year: '324 people received",
 "hours": "",
 "schedule": [
@@ -128850,7 +129061,7 @@
 "title": "Watertown Urban Mission",
 "what": "Watertown Urban Mission, 247 Factory Street, Watertown, NY 13601, (315) 782-8440. 'The Urban Mission is dedicated to improving the standard of living in Jefferson County, New York and surrounding areas. We provide essential services such as food, recovery assistance, and support to those facing poverty, food and housing insecurity, and mental health challenges. Through strong community partnerships and advocacy, the Mission collaborates with social service organizations to help individuals build resources and achieve a higher quality of life.' Its reported reach last year: '324 people received housing assistance; 1,971 people obtained assistance with basic household needs; 6,466 people benefitted from our food pantry (more than 50% were children).' Programs: 'HOUSING ASSISTANCE — Support for those unhoused or experiencing housing instability. FOOD ASSISTANCE — Our food pantry and Food Sense programs provide meals to individuals and families. CRITICAL NEEDS ASSISTANCE — Funded by donations, these services help meet needs not covered by traditional assistance programs. RECOVERY ASSISTANCE — Support services and resources to pave the road to recovery. MEALS ON WHEELS — Enabling seniors to live safely and independently with daily meal delivery. CARE CENTER — A collaborative location bringing together local, non-profit agencies to aid those in need.' 'We rely upon the support of those who can donate money, necessary items, or their time.'",
 "who": "People 'facing poverty, food and housing insecurity, and mental health challenges' in Jefferson County, New York and surrounding areas",
-"website": "http://www.watertownurbanmission.org/",
+"website": "https://www.watertownurbanmission.org/",
 "email": "",
 "apply": "",
 "cost": "",
@@ -130112,7 +130323,7 @@
 "town": "Watertown",
 "address": "Watertown",
 "phone": "315-782-8440",
-"source": "http://www.watertownurbanmission.org/impossible-dream-thrift-store",
+"source": "https://www.watertownurbanmission.org/impossible-dream-thrift-store",
 "description": "Discount or dollar store in Watertown",
 "hours": "",
 "schedule": null,
@@ -130147,7 +130358,7 @@
 "town": "Watertown",
 "address": "247 Factory St, Watertown, NY 13601",
 "phone": "315-782-8440",
-"source": "http://www.watertownurbanmission.org/impossible-dream-thrift-store",
+"source": "https://www.watertownurbanmission.org/impossible-dream-thrift-store",
 "description": "Antique, thrift or vintage shop in Watertown",
 "hours": "",
 "schedule": null,
@@ -171037,20 +171248,20 @@
 {
 "id": "JE-3914",
 "name": "Keewaydin Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "Alexandria Bay, NY 13607",
 "phone": "315-482-3720",
 "source": "https://parks.ny.gov/visit/state-parks/keewaydin-state-park",
-"description": "Park and picnic area",
+"description": "Marina.",
 "hours": "Marina open May 15 - October 15; park open year round",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Keewaydin Marina",
-"what": "Park and picnic area",
+"what": "Marina.",
 "who": "",
 "website": "https://parks.ny.gov/visit/state-parks/keewaydin-state-park",
 "email": "",
@@ -171062,14 +171273,26 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks",
-"parks-and-outdoor-places--picnic-shelters"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks",
+"parks-and-outdoor-places--picnic-shelters"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks",
+"parks-and-outdoor-places--picnic-shelters"
+],
+"description_was": "Park and picnic area",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-3916",
@@ -172316,20 +172539,20 @@
 {
 "id": "JE-3948",
 "name": "Carnegie Bay Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "46642 Anthony St, Alexandria Bay, NY 13607",
 "phone": "315-778-2574",
 "source": "http://www.carnegiebaymarina.com/",
-"description": "Park and picnic area in Alexandria Bay",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Carnegie Bay Marina",
-"what": "Park and picnic area in Alexandria Bay",
+"what": "Marina.",
 "who": "",
 "website": "http://www.carnegiebaymarina.com/",
 "email": "",
@@ -172341,7 +172564,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -172360,7 +172583,18 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2016-01-22 (DOS ID 4883697; listed as “CARNEGIE BAY MARINA, LLC”)."
 ]
-}
+},
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Alexandria Bay",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-3949",
@@ -172511,20 +172745,20 @@
 {
 "id": "JE-3952",
 "name": "The Ledges Resort And Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "71 Anthony St, Alexandria Bay, NY 13607",
 "phone": "315-783-8605",
 "source": "https://ledgesresort.com/",
-"description": "Park and picnic area in Alexandria Bay",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "The Ledges Resort And Marina",
-"what": "Park and picnic area in Alexandria Bay",
+"what": "Marina.",
 "who": "",
 "website": "https://ledgesresort.com/",
 "email": "ledgesresort@gmail.com",
@@ -172536,7 +172770,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -172557,7 +172791,18 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Alexandria Bay",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-3953",
@@ -173534,20 +173779,20 @@
 {
 "id": "JE-3978",
 "name": "Bonnie Castle Marina & Boat Sales",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "31 Holland St, Alexandria Bay, NY 13607-1000",
 "phone": "315-482-2526",
 "source": "http://www.bonniecastle.com/",
-"description": "Park and picnic area in Alexandria Bay",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Bonnie Castle Marina & Boat Sales",
-"what": "Park and picnic area in Alexandria Bay",
+"what": "Marina.",
 "who": "Visitors arriving by boat.",
 "website": "http://www.bonniecastle.com/",
 "email": "info@bonniecastle.com",
@@ -173559,7 +173804,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -173590,7 +173835,18 @@
 "Full-service marina"
 ],
 "checked_url": "https://bonniecastle.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Alexandria Bay",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-3979",
@@ -174054,20 +174310,20 @@
 {
 "id": "JE-3991",
 "name": "Bonnie Castle Resort & Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "31 Holland St, Alexandria Bay, NY 13607",
 "phone": "315-482-4511",
 "source": "http://www.bonniecastle.com",
-"description": "Park and picnic area in Alexandria Bay",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Bonnie Castle Resort & Marina",
-"what": "Park and picnic area in Alexandria Bay",
+"what": "Marina.",
 "who": "Families, couples, boaters, and people planning weddings or events.",
 "website": "http://www.bonniecastle.com",
 "email": "info@bonniecastle.com",
@@ -174079,7 +174335,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -174124,7 +174380,18 @@
 "Live entertainment"
 ],
 "checked_url": "https://bonniecastle.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Alexandria Bay",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-3993",
@@ -178227,20 +178494,20 @@
 {
 "id": "JE-4099",
 "name": "Rogers Marina Inc",
-"category": "Trucking & freight",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "16 Bethune St, Alexandria Bay, NY 13607-1804",
 "phone": "315-482-9461",
 "source": "https://www.rogerscitymarina.com",
-"description": "Trucking and hauling service in Alexandria Bay",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Rogers Marina Inc",
-"what": "Trucking and hauling service in Alexandria Bay",
+"what": "Marina.",
 "who": "",
 "website": "https://www.rogerscitymarina.com",
 "email": "",
@@ -178252,7 +178519,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -178268,7 +178535,18 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1963-03-25 (DOS ID 155650; listed as “ROGERS MARINA, INC.”)."
 ]
-}
+},
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking and hauling service in Alexandria Bay",
+"fix_note": "Dec 27 Sarge: marina was shelved under Trucking & freight; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-4100",
@@ -178667,20 +178945,20 @@
 {
 "id": "JE-4109",
 "name": "Horizon Marina",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "22 Sisson St, Alexandria Bay, NY 13607",
 "phone": "315-482-9956",
 "source": "http://www.horizonmarina.com/",
-"description": "Park and picnic area in Alexandria Bay",
+"description": "Marina.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Horizon Marina",
-"what": "Park and picnic area in Alexandria Bay",
+"what": "Marina.",
 "who": "",
 "website": "http://www.horizonmarina.com/",
 "email": "",
@@ -178692,7 +178970,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -178714,7 +178992,18 @@
 },
 "overview": "Horizon Marina & Thousand Islands Club is in Alexandria Bay.",
 "checked_url": "https://www.horizonmarina.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Alexandria Bay",
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-4110",
@@ -188070,7 +188359,7 @@
 {
 "id": "JE-4426",
 "name": "Swan Bay Resort & Marina",
-"category": "Trucking & freight",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "43615 NY Route 12, Alexandria Bay, NY 13607",
@@ -188079,8 +188368,8 @@
 "description": "RV resort / marina — Alexandria Bay.",
 "hours": "Main office: 8:00am–4:30pm.",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Swan Bay Resort & Marina",
 "what": "RV resort / marina — Alexandria Bay.",
@@ -188095,7 +188384,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -188111,7 +188400,17 @@
 "Tiki bar"
 ],
 "checked_url": "https://www.swanbayresort.com/contact-us",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"fix_note": "Dec 27 Sarge: marina was shelved under Trucking & freight; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-4428",
@@ -188702,7 +189001,7 @@
 "town": "Watertown",
 "address": "247 Factory St, Watertown, NY 13601",
 "phone": "315-782-8440",
-"source": "http://www.watertownurbanmission.org/",
+"source": "https://www.watertownurbanmission.org/",
 "description": "Watertown Urban Mission is dedicated to improving the standard of living in Jefferson County and surrounding areas, providing food (food pantry and Food Sense), housing assistance, critical needs assistance, recovery assistance, Meals on Wheels and a Care Center. The fetched homepage does not state Christmas Gift Assistance specifically.",
 "hours": "Monday - Friday: 8:30AM - 4:30PM",
 "schedule": null,
@@ -188712,7 +189011,7 @@
 "title": "Watertown Urban Mission — Christmas Gift Assistance",
 "what": "Watertown Urban Mission is dedicated to improving the standard of living in Jefferson County and surrounding areas, providing food (food pantry and Food Sense), housing assistance, critical needs assistance, recovery assistance, Meals on Wheels and a Care Center. The fetched homepage does not state Christmas Gift Assistance specifically.",
 "who": "Those facing poverty, food and housing insecurity, and mental health challenges",
-"website": "http://www.watertownurbanmission.org/",
+"website": "https://www.watertownurbanmission.org/",
 "email": "website@watertownurbanmission.org",
 "apply": "",
 "cost": "",
@@ -199229,7 +199528,7 @@
 "category": "Nursing & rehabilitation centers",
 "county": "Jefferson",
 "town": "Carthage",
-"address": "Carthage",
+"address": "1045 West Street, Carthage, NY 13619",
 "phone": "(315) 493-3220",
 "source": "https://carthage-center.facilities.centershealthcare.org/",
 "description": "Skilled nursing facility - Carthage Center for Rehabilitation & Nursing.",
@@ -199268,7 +199567,13 @@
 "Licensed by the NYS Department of Health as a residential health care facility - snf; operator: CLR Carthage LLC."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"address_was": "Carthage",
+"refresh_card": true,
+"merged_from": [
+"JE-6627",
+"JE-7474"
+]
 },
 {
 "id": "JE-4698",
@@ -283473,7 +283778,13 @@
 "checked_url": "https://carthage-center.facilities.centershealthcare.org/",
 "fill_note": "detail read from the org's own site",
 "town_source": "read from the listing address (Dec 14)",
-"sarge_note": "Provider site (centershealthcare.com, Dec 26) lists 1045 West Street, Carthage; site phone 800-305-9151; card 315-493-3220; NPPES -3221. Attached to nursing-homes roundup."
+"sarge_note": "Provider site (centershealthcare.com, Dec 26) lists 1045 West Street, Carthage; site phone 800-305-9151; card 315-493-3220; NPPES -3221. Attached to nursing-homes roundup.",
+"pulled": true,
+"merged_into": "JE-4697",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-4697 Carthage Center for Rehabilitation & Nursing (same address, phone and website); merged.",
+"moved_from": [
+"healthcare--healthcare"
+]
 },
 {
 "id": "JE-6629",
@@ -315960,7 +316271,13 @@
 "Short-term rehabilitation"
 ],
 "entry_note": "R1 Batch 101",
-"website_check": "found Dec 2026 no-website pass, own source: https://carthage-center.facilities.centershealthcare.org/"
+"website_check": "found Dec 2026 no-website pass, own source: https://carthage-center.facilities.centershealthcare.org/",
+"pulled": true,
+"merged_into": "JE-4697",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-4697 Carthage Center for Rehabilitation & Nursing (same address, phone and website); merged.",
+"moved_from": [
+"rehabilitation-and-daily-care--nursing-and-rehabilitation-centers"
+]
 },
 {
 "id": "JE-7475",
@@ -331290,7 +331607,7 @@
 {
 "id": "JE-7871",
 "name": "Henchen Marina & Fishing Camp",
-"category": "Gifts",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Henderson Harbor",
 "address": "13442 Co. Rt. 123, Henderson Harbor, NY 13651",
@@ -331299,8 +331616,8 @@
 "description": "A sportsman’s destination since 1938 – located in the Golden Crescent of Eastern Lake Ontario. Furnished cottages with double beds and free dockage. Also, four-bedroom apartment and housekeeping trailer. Marine store with specialty foods, tackle, live bait, gas, diesel, ice, licenses, cold beer, gift shop featuring lighthouse and nautical gifts, pump out, grocery store, ATM. Located in the Golden Crescent of Lake Ontario. Deep water easily accessible. Fuel docks, gas, diesel and pumpouts. Marine store with extensive tackle, live bait, licenses, ice, basic groceries and beer. Gift shop featuring lighthouses and nautical gifts. ATM, cottage rentals, bed and breakfast rentals and four-bedroom apartment over the water.",
 "hours": "",
 "schedule": null,
-"lane": "Shopping & Retail",
-"sub": "Gifts",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Henchen Marina & Fishing Camp",
 "what": "A sportsman’s destination since 1938 – located in the Golden Crescent of Eastern Lake Ontario. Furnished cottages with double beds and free dockage. Also, four-bedroom apartment and housekeeping trailer. Marine store with specialty foods, tackle, live bait, gas, diesel, ice, licenses, cold beer, gift shop featuring lighthouse and nautical gifts, pump out, grocery store, ATM. Located in the Golden Crescent of Lake Ontario. Deep water easily accessible. Fuel docks, gas, diesel and pumpouts. Marine store with extensive tackle, live bait, licenses, ice, basic groceries and beer. Gift shop featuring lighthouses and nautical gifts. ATM, cottage rentals, bed and breakfast rentals and four-bedroom apartment over the water.",
@@ -331315,11 +331632,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--gifts"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "",
 "placed_by": "",
-"website_check": "could not check from our checker 2026-12-14 (444)"
+"website_check": "could not check from our checker 2026-12-14 (444)",
+"lane_was": "Shopping & Retail",
+"sub_was": "Gifts",
+"category_was": "Gifts",
+"shelves_was": [
+"shopping-and-retail--gifts"
+],
+"moved_from": [
+"shopping-and-retail--gifts"
+],
+"fix_note": "Dec 27 Sarge: marina was shelved under Gifts; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-7872",
@@ -353293,7 +353620,7 @@
 {
 "id": "JE-8527",
 "name": "THOUSAND ISLAND PARK MARINA",
-"category": "Public parks",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Orleans",
 "address": "ST LAWRENCE AVENUE, ORLEANS",
@@ -353302,8 +353629,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "THOUSAND ISLAND PARK MARINA",
 "what": "; EPA programs: ICIS",
@@ -353318,14 +353645,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "ORLEANS",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110045470726; EPA programs: ICIS"
+"description_was": "EPA FRS Registry ID 110045470726; EPA programs: ICIS",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"fix_note": "Dec 27 Sarge: marina was shelved under Public parks; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-8528",
@@ -355752,14 +356089,14 @@
 "address": "33247 ST RTE 12E, CAPE VINCENT",
 "phone": "",
 "source": "",
-"description": "",
+"description": "EPA FRS Registry ID 110019061058; EPA programs: FIS",
 "hours": "",
 "schedule": null,
 "lane": "Home, Property & Trades",
 "sub": "Manufactured homes",
 "delivery": null,
 "title": "WILLOW SHORES TRAILER PARK AND MARINA",
-"what": "; EPA programs: FIS",
+"what": "EPA FRS Registry ID 110019061058; EPA programs: FIS",
 "who": "",
 "website": "",
 "email": "",
@@ -355777,17 +356114,7 @@
 "placed_by": "",
 "town_was": "CAPE VINCENT",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019061058; EPA programs: FIS",
-"fix_note": "Dec 27 Sarge: mobile home/trailer park was shelved as a public park; moved to Manufactured homes.",
-"lane_was": "Parks & Outdoor Places",
-"sub_was": "Public parks",
-"category_was": "Public parks",
-"shelves_was": [
-"home-property-and-trades--apartment-rentals",
-"parks-and-outdoor-places--public-parks"
-],
-"moved_from": []
+"refresh_card": true
 },
 {
 "id": "JE-8591",
@@ -359834,7 +360161,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"parks-and-outdoor-places--public-parks",
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -364112,7 +364440,7 @@
 {
 "id": "JE-8841",
 "name": "Carbones Waterside Marina",
-"category": "Nonprofits",
+"category": "Boat launches",
 "county": "Jefferson",
 "town": "Henderson",
 "address": "13437 County Route 123, Henderson, NY 13651",
@@ -364121,8 +364449,8 @@
 "description": "Sporting License Issuing Agent",
 "hours": "",
 "schedule": null,
-"lane": "Community Organizations, Leaders & Groups",
-"sub": "Nonprofits",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
 "delivery": null,
 "title": "Carbones Waterside Marina",
 "what": "Sporting License Issuing Agent",
@@ -364137,11 +364465,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--nonprofits"
+"outdoor-adventure--boat-launches"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Community Organizations, Leaders & Groups",
+"sub_was": "Nonprofits",
+"category_was": "Nonprofits",
+"shelves_was": [
+"community-organizations-leaders-and-groups--nonprofits"
+],
+"moved_from": [
+"community-organizations-leaders-and-groups--nonprofits"
+],
+"fix_note": "Dec 27 Sarge: marina was shelved under Nonprofits; moved to Boat launches & marinas shelf."
 },
 {
 "id": "JE-8842",
@@ -396117,7 +396455,7 @@
 "town": null,
 "address": "3210 SE Corporate Woods Drive, Arkeny, IA 50021",
 "phone": "877-508-6667 (Main)",
-"source": "http://www.momsmeals.com",
+"source": "https://www.momsmeals.com",
 "description": "Home Delivered Meals. Out-of-area listing.",
 "hours": "Hours of Operation: Monday - Friday: 7:00 AM - 6:00 PM CT",
 "schedule": null,
@@ -396127,7 +396465,7 @@
 "title": "Home-delivered Meals",
 "what": "Home Delivered Meals. Out-of-area listing.",
 "who": "Mom's Meals",
-"website": "http://www.momsmeals.com",
+"website": "https://www.momsmeals.com",
 "email": "",
 "apply": "Use the “See If You Qualify” quiz or contact Mom’s Meals to find a program.",
 "cost": "",
@@ -400746,7 +401084,7 @@
 "town": "Copenhagen",
 "address": "River of Life Fellowship Church, 9871 Number Three Rd, Copenhagen, NY 13626",
 "phone": "680-222-5183",
-"source": "http://www.lewiscountyopportunities.com/food-pantry-network",
+"source": "https://www.lewiscountyopportunities.com/food-pantry-network",
 "description": "Food Pantries",
 "hours": "3rd Wednesday 3:30-5:00 PM",
 "schedule": null,
@@ -400756,7 +401094,7 @@
 "title": "Copenhagen food pantry",
 "what": "Food Pantries",
 "who": "River of Life Fellowship Church",
-"website": "http://www.lewiscountyopportunities.com/food-pantry-network",
+"website": "https://www.lewiscountyopportunities.com/food-pantry-network",
 "email": "",
 "apply": "",
 "cost": "",
@@ -427195,12 +427533,12 @@
 "website": "https://www.chalksmarina.com/",
 "what": "Chalks Marina&Boat is a DMV service.",
 "description": "Chalks Marina&Boat is a DMV service.",
-"lane": "Automotive & Vehicles",
-"sub": "Registration & inspection",
-"category": "Automotive & Vehicles",
+"lane": "Outdoor Adventure",
+"sub": "Boat launches",
+"category": "Boat launches",
 "source": "https://data.ny.gov/d/nhjr-rpi2",
 "shelves": [
-"automotive-and-vehicles--registration-and-inspection"
+"outdoor-adventure--boat-launches"
 ],
 "checked_url": "https://data.ny.gov/d/nhjr-rpi2",
 "date_checked": "2026-12-23",
@@ -427222,7 +427560,20 @@
 }
 ]
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.chalksmarina.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.chalksmarina.com/",
+"lane_was": "Automotive & Vehicles",
+"sub_was": "Registration & inspection",
+"category_was": "Automotive & Vehicles",
+"shelves_was": [
+"automotive-and-vehicles--registration-and-inspection"
+],
+"moved_from": [
+"outdoor-adventure--boat-launches"
+],
+"fix_note": "Dec 27 Sarge: marina was shelved under Registration & inspection; moved to Boat launches & marinas shelf.",
+"pulled": true,
+"merged_into": "JE-0596",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-0596 Chalk's Marina & Boat Sales (DMV registry row, PO box address); merged."
 },
 {
 "id": "JE-11217",
