@@ -1738,7 +1738,8 @@
 "fallbackFor": "",
 "shelves": [
 "housing--affordable-housing",
-"seniors--senior-housing"
+"seniors--senior-housing",
+"home-property-and-trades--apartment-rentals"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
@@ -6877,7 +6878,8 @@
 "shelves": [
 "arts-culture-and-hands-on--museums",
 "landmarks-and-historic-places--museums",
-"landmarks-and-historic-places--historical-societies-and-archives"
+"landmarks-and-historic-places--historical-societies-and-archives",
+"arts-culture-and-hands-on--genealogy-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -7855,7 +7857,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--detailing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -9735,7 +9738,8 @@
 "fallbackFor": "",
 "shelves": [
 "housing--affordable-housing",
-"seniors--senior-housing"
+"seniors--senior-housing",
+"home-property-and-trades--apartment-rentals"
 ],
 "date_checked": "",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
@@ -13590,7 +13594,8 @@
 "shelves": [
 "arts-culture-and-hands-on--museums",
 "landmarks-and-historic-places--museums",
-"landmarks-and-historic-places--historical-societies-and-archives"
+"landmarks-and-historic-places--historical-societies-and-archives",
+"arts-culture-and-hands-on--genealogy-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -19398,7 +19403,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--auto-parts"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -21505,7 +21511,8 @@
 "fallbackFor": "",
 "shelves": [
 "community-organizations-leaders-and-groups--service-clubs",
-"landmarks-and-historic-places--historical-societies-and-archives"
+"landmarks-and-historic-places--historical-societies-and-archives",
+"arts-culture-and-hands-on--genealogy-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -28251,7 +28258,8 @@
 "shelves": [
 "arts-culture-and-hands-on--museums",
 "landmarks-and-historic-places--museums",
-"landmarks-and-historic-places--historical-societies-and-archives"
+"landmarks-and-historic-places--historical-societies-and-archives",
+"arts-culture-and-hands-on--genealogy-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -29235,7 +29243,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "TI-2283",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-2283 (Ward and VanScoy Inc.; same name and phone); merged.",
+"moved_from": [
+"agriculture-and-farms--agriculture-and-farms"
+]
 },
 {
 "id": "TI-0749",
@@ -30718,7 +30732,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--auto-parts"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -45755,7 +45770,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--auto-parts"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -58612,10 +58628,13 @@
 "education-and-learning--public-and-private-schools"
 ],
 "moved_from": [
-"education-and-learning--public-and-private-schools"
+"education-and-learning--libraries-and-library-programs"
 ],
 "description_was": "Public school / school district in Newark Valley, Tioga County.",
-"fix_note": "Dec 27 Sarge: was shelved under Public & private schools; moved to Libraries & library programs."
+"fix_note": "Dec 27 Sarge: was shelved under Public & private schools; moved to Libraries & library programs.",
+"pulled": true,
+"merged_into": "TI-1729",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-1729 (Tappan Spaulding Memorial Library; same name and phone); merged."
 },
 {
 "id": "TI-1487",
@@ -66992,7 +67011,13 @@
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 2015-11-20 (DOS ID 4853391; listed as “OWEGO HOSE TEAMS, INC.”)."
 ]
 },
-"internal_note": "Town filled from name (Dec 17 Sarge)."
+"internal_note": "Town filled from name (Dec 17 Sarge).",
+"pulled": true,
+"merged_into": "TI-4129",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-4129 (Owego Hose Teams, Inc.; same name and phone); merged.",
+"moved_from": [
+"clubs-and-shared-interests--clubs-and-shared-interests"
+]
 },
 {
 "id": "TI-1714",
@@ -67614,7 +67639,10 @@
 ]
 },
 "internal_note": "what: No master record. | description: No master record.",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"TI-1486"
+]
 },
 {
 "id": "TI-1730",
@@ -82816,7 +82844,8 @@
 "fallbackFor": "",
 "shelves": [
 "community-information-and-media--local-history",
-"landmarks-and-historic-places--historical-societies-and-archives"
+"landmarks-and-historic-places--historical-societies-and-archives",
+"arts-culture-and-hands-on--genealogy-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -82921,7 +82950,8 @@
 "fallbackFor": "",
 "shelves": [
 "community-information-and-media--local-history",
-"landmarks-and-historic-places--historical-societies-and-archives"
+"landmarks-and-historic-places--historical-societies-and-archives",
+"arts-culture-and-hands-on--genealogy-archives"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -86196,7 +86226,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"TI-0747"
+]
 },
 {
 "id": "TI-2285",
@@ -92792,7 +92825,8 @@
 "fallbackFor": "",
 "shelves": [
 "community-information-and-media--local-history",
-"landmarks-and-historic-places--historical-societies-and-archives"
+"landmarks-and-historic-places--historical-societies-and-archives",
+"arts-culture-and-hands-on--genealogy-archives"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -111959,7 +111993,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"parks-and-outdoor-places--public-parks",
+"parks-and-outdoor-places--dog-parks"
 ],
 "date_checked": "",
 "placed_by": ""
@@ -124018,7 +124053,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--auto-parts"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -125134,7 +125170,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--auto-parts"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -156016,7 +156053,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"merged_from": [
+"TI-1713"
+]
 },
 {
 "id": "TI-4130",
@@ -177499,7 +177539,8 @@
 "category": "Pawn, thrift & resale",
 "shelves": [
 "shopping-and-retail--pawn-thrift-and-resale",
-"shopping-and-retail--jewelry"
+"shopping-and-retail--jewelry",
+"shopping-and-retail--collectibles"
 ],
 "source": "",
 "schedule": null,
@@ -178713,7 +178754,8 @@
 "address": "5 Browns Ln, Owego, NY 13827",
 "phone": "(607) 687-5554",
 "shelves": [
-"housing--affordable-housing"
+"housing--affordable-housing",
+"home-property-and-trades--apartment-rentals"
 ],
 "lane": "Housing",
 "sub": "Affordable housing",

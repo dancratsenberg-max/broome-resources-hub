@@ -1142,7 +1142,13 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic not-for-profit corporation since 2016-11-01 (DOS ID 5031801; listed as “HENDERSON FISH & GAME CLUB INC.”)."
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-FROMB-20641",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-FROMB-20641 (Henderson Fish & Game Club Inc.; same name and phone); merged.",
+"moved_from": [
+"sports-and-active-recreation--gyms"
+]
 },
 {
 "id": "JE-0082",
@@ -8847,20 +8853,20 @@
 {
 "id": "JE-0286",
 "name": "Fabric and Sew Much More",
-"category": "Trucking & freight",
+"category": "Fabric & sewing",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "38648 State Route 12E, Clayton, NY 13624-2210",
 "phone": "315-686-3006",
 "source": "",
-"description": "Trucking and hauling service in Clayton",
+"description": "Fabric and sewing store.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Shopping & Retail",
+"sub": "Fabric & sewing",
 "delivery": null,
 "title": "Fabric and Sew Much More",
-"what": "Trucking and hauling service in Clayton",
+"what": "Fabric and sewing store.",
 "who": "",
 "website": "",
 "email": "",
@@ -8872,10 +8878,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"shopping-and-retail--fabric-and-sewing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking and hauling service in Clayton",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to Fabric & sewing."
 },
 {
 "id": "JE-0287",
@@ -23874,7 +23891,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"groceries-and-food-stores--convenience-stores",
+"groceries-and-food-stores--supermarkets"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -23902,7 +23920,10 @@
 },
 "overview": "Wellesley Island Market.",
 "checked_url": "https://www.wellesleyislandmarket.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"JE-10626"
+]
 },
 {
 "id": "JE-0650",
@@ -85279,7 +85300,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"JE-FROMB-19747"
+]
 },
 {
 "id": "JE-1785",
@@ -86954,20 +86978,20 @@
 {
 "id": "JE-1825",
 "name": "The Quilt Shop on State Street",
-"category": "Trucking & freight",
+"category": "Fabric & sewing",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1625 State St, Watertown, NY 13601",
 "phone": "315-661-6023",
 "source": "http://www.thequiltshopny.com/",
-"description": "Trucking and hauling service in Watertown",
+"description": "Fabric and sewing store.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Shopping & Retail",
+"sub": "Fabric & sewing",
 "delivery": null,
 "title": "The Quilt Shop on State Street",
-"what": "Trucking and hauling service in Watertown",
+"what": "Fabric and sewing store.",
 "who": "",
 "website": "http://www.thequiltshopny.com/",
 "email": "",
@@ -86979,7 +87003,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"shopping-and-retail--fabric-and-sewing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -86988,7 +87012,18 @@
 "Quilt shop"
 ],
 "checked_url": "https://www.thequiltshopny.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking and hauling service in Watertown",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to Fabric & sewing."
 },
 {
 "id": "JE-1826",
@@ -90908,7 +90943,7 @@
 {
 "id": "JE-1917",
 "name": "Seaway Lanes",
-"category": "Gyms",
+"category": "Bowling",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "22116 US-11, Watertown, NY 13601",
@@ -90917,8 +90952,8 @@
 "description": "Fitness center in Watertown",
 "hours": "Monday - Thursday: Closed; Friday: 5 PM - 12 AM; Saturday: 2 PM - 12 AM; Sunday: 1 PM - 11 PM",
 "schedule": null,
-"lane": "Sports & Active Recreation",
-"sub": "Gyms",
+"lane": "Indoor Fun & Entertainment",
+"sub": "Bowling",
 "delivery": null,
 "title": "Seaway Lanes",
 "what": "Fitness center in Watertown",
@@ -90933,7 +90968,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"sports-and-active-recreation--gyms"
+"indoor-fun-and-entertainment--bowling"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -90951,7 +90986,17 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Sports & Active Recreation",
+"sub_was": "Gyms",
+"category_was": "Gyms",
+"shelves_was": [
+"sports-and-active-recreation--gyms"
+],
+"moved_from": [
+"sports-and-active-recreation--gyms"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Gyms; moved to Bowling."
 },
 {
 "id": "JE-1918",
@@ -93536,7 +93581,7 @@
 {
 "id": "JE-1980",
 "name": "Pla-Mor Lanes",
-"category": "Gyms",
+"category": "Bowling",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "577 State St, Watertown, NY 13601",
@@ -93545,8 +93590,8 @@
 "description": "Fitness center in Watertown",
 "hours": "Open bowling is available only at the dates and times listed on its hours calendar; hours may change without notice.",
 "schedule": null,
-"lane": "Sports & Active Recreation",
-"sub": "Gyms",
+"lane": "Indoor Fun & Entertainment",
+"sub": "Bowling",
 "delivery": null,
 "title": "Pla-Mor Lanes",
 "what": "Fitness center in Watertown",
@@ -93561,7 +93606,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"sports-and-active-recreation--gyms"
+"indoor-fun-and-entertainment--bowling"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -93590,7 +93635,17 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Sports & Active Recreation",
+"sub_was": "Gyms",
+"category_was": "Gyms",
+"shelves_was": [
+"sports-and-active-recreation--gyms"
+],
+"moved_from": [
+"sports-and-active-recreation--gyms"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Gyms; moved to Bowling."
 },
 {
 "id": "JE-1981",
@@ -100635,7 +100690,13 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1991-09-05 (DOS ID 1573356; listed as “MORGIA'S PASTA, INC.”)."
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-3713",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-3713 (Morgia's Pasta; same name and phone); merged.",
+"moved_from": [
+"restaurants-and-dining--restaurants"
+]
 },
 {
 "id": "JE-2145",
@@ -104176,7 +104237,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-8785",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-8785 (The Lodge at Ives Hill, Inc.; same name and phone); merged.",
+"moved_from": [
+"healthcare--healthcare"
+]
 },
 {
 "id": "JE-2233",
@@ -122755,7 +122822,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"restaurants-and-dining--restaurants"
+"restaurants-and-dining--restaurants",
+"groceries-and-food-stores--international-groceries"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -122780,7 +122848,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"JE-4231"
+]
 },
 {
 "id": "JE-2662",
@@ -123926,7 +123997,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--antiques"
+"shopping-and-retail--antiques",
+"shopping-and-retail--collectibles"
 ],
 "date_checked": "",
 "placed_by": ""
@@ -160089,20 +160161,20 @@
 {
 "id": "JE-3637",
 "name": "Joann Fabric And Crafts",
-"category": "Trucking & freight",
+"category": "Fabric & sewing",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1283 Arsenal St, Watertown, NY 13601-2252",
 "phone": "315-786-6323",
 "source": "https://www.joann.com",
-"description": "Trucking and hauling service in Watertown",
+"description": "Fabric and sewing store.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Shopping & Retail",
+"sub": "Fabric & sewing",
 "delivery": null,
 "title": "Joann Fabric And Crafts",
-"what": "Trucking and hauling service in Watertown",
+"what": "Fabric and sewing store.",
 "who": "JOANN shoppers.",
 "website": "https://www.joann.com",
 "email": "",
@@ -160114,7 +160186,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"shopping-and-retail--fabric-and-sewing"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -160124,7 +160196,18 @@
 "Custom framing"
 ],
 "checked_url": "https://www.michaels.com/lp/welcome-joann?joannweb",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"description_was": "Trucking and hauling service in Watertown",
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to Fabric & sewing."
 },
 {
 "id": "JE-3638",
@@ -160959,7 +161042,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--discount-stores"
+"shopping-and-retail--discount-stores",
+"groceries-and-food-stores--supermarkets"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -160985,7 +161069,10 @@
 "Pickup"
 ],
 "checked_url": "https://www.aldi.us/store/aldi/pages/locator/l/ny/watertown/1165-arsenal-st/f806",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"JE-4308"
+]
 },
 {
 "id": "JE-3661",
@@ -163189,7 +163276,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1991-09-05 (DOS ID 1573356; listed as “MORGIA'S PASTA, INC.”)."
 ]
-}
+},
+"merged_from": [
+"JE-2144"
+]
 },
 {
 "id": "JE-3714",
@@ -165621,7 +165711,10 @@
 ]
 },
 "checked_url": "https://www.joeskwikmart.com",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"JE-10565"
+]
 },
 {
 "id": "JE-3774",
@@ -176784,7 +176877,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--visitor-information"
+"travel-and-local-attractions--visitor-information",
+"community-organizations-leaders-and-groups--chambers-of-commerce"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -176806,7 +176900,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"merged_from": [
+"JE-10605"
+]
 },
 {
 "id": "JE-4053",
@@ -181134,7 +181231,13 @@
 }
 ]
 },
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"pulled": true,
+"merged_into": "JE-10607",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-10607 (The Cheese Store of Northern NY; same name and phone); merged.",
+"moved_from": [
+"groceries-and-food-stores--groceries-and-food-stores"
+]
 },
 {
 "id": "JE-4210",
@@ -181883,7 +181986,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-2661",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-2661 (Alteri's Italian American Market; same name and phone); merged.",
+"moved_from": [
+"groceries-and-food-stores--international-groceries"
+]
 },
 {
 "id": "JE-4232",
@@ -182778,7 +182887,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-11203",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-11203 (Sharp's Bulk Foods; same name and phone); merged.",
+"moved_from": [
+"groceries-and-food-stores--groceries-and-food-stores"
+]
 },
 {
 "id": "JE-4263",
@@ -184518,7 +184633,13 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-3660",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-3660 (Aldi; same name and phone); merged.",
+"moved_from": [
+"groceries-and-food-stores--supermarkets"
+]
 },
 {
 "id": "JE-4310",
@@ -184622,7 +184743,13 @@
 "Locally crafted items"
 ],
 "checked_url": "http://burrvillecidermill.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"merged_into": "JE-8731",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-8731 (Burrville Cider Mill; same name and phone); merged.",
+"moved_from": [
+"groceries-and-food-stores--specialty-food-producers"
+]
 },
 {
 "id": "JE-4312",
@@ -189358,7 +189485,10 @@
 "Licensed by the NYS Department of Health as a adult home; operator: Meadowbrook Terrace Inc.."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"merged_from": [
+"JE-7534"
+]
 },
 {
 "id": "JE-4455",
@@ -211210,7 +211340,13 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2023-09-06 (DOS ID 7072293; listed as “PERRYDISE PERMITTING, LLC”)."
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-10581",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-10581 (Perrydise Permitting, LLC; same name and phone); merged.",
+"moved_from": [
+"professional-and-business-services--professional-and-business-services"
+]
 },
 {
 "id": "JE-4995",
@@ -230683,7 +230819,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"JE-6828"
+]
 },
 {
 "id": "JE-5425",
@@ -273079,7 +273218,13 @@
 ]
 },
 "checked_url": "https://www.3csales.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"merged_into": "JE-10616",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-10616 (THREE C’S SALES; same name and phone); merged.",
+"moved_from": [
+"automotive-and-vehicles--auto-repair"
+]
 },
 {
 "id": "JE-6379",
@@ -287882,7 +288027,13 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-10600",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-10600 (SPIRIT & TRUTH DISTRIBUTION CENTER; same name and phone); merged.",
+"moved_from": [
+"faith-and-spirituality--faith-based-services"
+]
 },
 {
 "id": "JE-6734",
@@ -291805,7 +291956,13 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 1986-05-20 (DOS ID 1084064; listed as “AQUA-MANIA INC.”)."
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-5424",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-5424 (Aqua-Mania; same name and phone); merged.",
+"moved_from": [
+"shopping-and-retail--shopping-and-retail"
+]
 },
 {
 "id": "JE-6829",
@@ -319148,7 +319305,13 @@
 "town_was": "CARTHAGE",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"fix_note": "Dec 24 audit (Tally): https://www.carthagehospital.com/locations/meadowbrook/; was {'phone': '315-519-7246'}"
+"fix_note": "Dec 24 audit (Tally): https://www.carthagehospital.com/locations/meadowbrook/; was {'phone': '315-519-7246'}",
+"pulled": true,
+"merged_into": "JE-4454",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-4454 (Meadowbrook Terrace; same name and phone); merged.",
+"moved_from": [
+"seniors--assisted-living"
+]
 },
 {
 "id": "JE-7535",
@@ -360892,7 +361055,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--seasonal-farms"
+"travel-and-local-attractions--seasonal-farms",
+"groceries-and-food-stores--specialty-food-producers"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -360928,7 +361092,10 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"merged_from": [
+"JE-4311"
+]
 },
 {
 "id": "JE-8732",
@@ -362714,7 +362881,10 @@
 }
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"merged_from": [
+"JE-2232"
+]
 },
 {
 "id": "JE-8786",
@@ -411617,7 +411787,13 @@
 },
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "JE-3773",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-3773 (Joe's Kwik Marts; same name and phone); merged.",
+"moved_from": [
+"groceries-and-food-stores--convenience-stores"
+]
 },
 {
 "id": "JE-10566",
@@ -412350,7 +412526,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2023-09-06 (DOS ID 7072293; listed as “PERRYDISE PERMITTING, LLC”)."
 ]
-}
+},
+"merged_from": [
+"JE-4993"
+]
 },
 {
 "id": "JE-10582",
@@ -413142,7 +413321,13 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"merged_into": "JE-10599",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-10599 (South Jeff Auto, Inc.; same name and phone); merged.",
+"moved_from": [
+"automotive-and-vehicles--registration-and-inspection"
+]
 },
 {
 "id": "JE-10599",
@@ -413154,7 +413339,7 @@
 "phone": "(315) 232-4564",
 "source": "http://www.southjeffautocare.com/",
 "description": "Categories: Auto / mechanic / repair. NY DOS · 2016 · State licence. WBA directory: https://wbaconsulting.org/directory/b/5016382",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM-5:00 PM",
 "schedule": [],
 "lane": "Automotive & Vehicles",
 "sub": "Auto repair",
@@ -413188,7 +413373,10 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic business corporation since 2016-09-29 (DOS ID 5016382; listed as “SOUTH JEFF AUTO, INC.”)."
 ]
-}
+},
+"merged_from": [
+"JE-10598"
+]
 },
 {
 "id": "JE-10600",
@@ -413218,7 +413406,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"faith-and-spirituality--houses-of-worship",
+"faith-and-spirituality--faith-based-services"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -413237,7 +413426,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"merged_from": [
+"JE-6733"
+]
 },
 {
 "id": "JE-10601",
@@ -413490,7 +413682,13 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-4052",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-4052 (Alexandria Bay Chamber Of Commerce; same name and phone); merged.",
+"moved_from": [
+"community-organizations-leaders-and-groups--chambers-of-commerce"
+]
 },
 {
 "id": "JE-10606",
@@ -413536,7 +413734,7 @@
 "phone": "315-788-1122",
 "source": "http://nylovescheese.com",
 "description": "Grocery or convenience store in Watertown",
-"hours": "",
+"hours": "Mon-Fri 8:00 AM-7:00 PM; Sat 9:00 AM-5:00 PM; Sun 9:00 AM-4:00 PM",
 "schedule": [],
 "lane": "Groceries & Food Stores",
 "sub": "Specialty food producers",
@@ -413582,7 +413780,10 @@
 },
 "website_dead": "http://nylovescheese.com",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://thecheesestorenny.com/pages/contact-us"
+"website_check": "found Dec 2026 no-website pass, own source: https://thecheesestorenny.com/pages/contact-us",
+"merged_from": [
+"JE-4209"
+]
 },
 {
 "id": "JE-10608",
@@ -413944,7 +414145,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-dealerships"
+"automotive-and-vehicles--auto-dealerships",
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -413965,7 +414167,10 @@
 ]
 },
 "checked_url": "https://www.3csales.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"JE-6378"
+]
 },
 {
 "id": "JE-10617",
@@ -414375,7 +414580,13 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "WELLESLEY ISLAND",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "JE-0649",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-0649 (Wellesley Island Market; same name and phone); merged.",
+"moved_from": [
+"groceries-and-food-stores--supermarkets"
+]
 },
 {
 "id": "JE-10627",
@@ -426947,7 +427158,10 @@
 "hours": "Mon-Thu 8:30 AM - 5:00 PM; Fri 8:30 AM - 6:00 PM; Sat 8:30 AM - 5:00 PM; closed Sunday (call ahead to confirm)",
 "overview": "Sharp's Bulk Foods is a family-owned bulk-foods and deli country store on Route 289 in Belleville, run by the Sharp family since 1993. It sells bulk dry goods and staples by weight, deli meats and cheeses, Grandpa Sharp's aged cheddar and Grandma Sharp's homemade jams and canned goods, and it ships the cheddar and jams anywhere in the U.S. Phone (315) 846-5337. Listed hours are Monday to Thursday 8:30 AM to 5 PM, Friday to 6 PM, Saturday to 5 PM, closed Sunday; call ahead to confirm. Checked 2026-12-20.",
 "date_checked_was": "2026-12-14",
-"entry_note": "R1 Batch 071"
+"entry_note": "R1 Batch 071",
+"merged_from": [
+"JE-4262"
+]
 },
 {
 "id": "JE-11204",
@@ -428699,7 +428913,13 @@
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
 "refresh_card": true,
-"moved_from_hub": "broome P-19747"
+"moved_from_hub": "broome P-19747",
+"pulled": true,
+"merged_into": "JE-1784",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-1784 (P & T Supply & Services Inc; same name and phone); merged.",
+"moved_from": [
+"home-property-and-trades--general-contractors"
+]
 },
 {
 "id": "JE-FROMB-19868",
@@ -428843,7 +429063,10 @@
 "checked_url": "https://www.hendersonfishandgameclub.com/",
 "fill_note": "detail read from the org's own site",
 "moved_from_hub": "broome P-20641",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"JE-0081"
+]
 },
 {
 "id": "JE-FROMB-20652",
