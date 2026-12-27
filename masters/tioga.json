@@ -1922,7 +1922,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--clothing"
+"shopping-and-retail--clothing",
+"shopping-and-retail--tobacco-and-vape-shops"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -1935,7 +1936,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2024-07-30 (DOS ID 7384815; listed as “YOUR NEIGHBORHOOD SMOKE SHOP LLC”)."
 ]
-}
+},
+"shelves_was": [
+"shopping-and-retail--clothing"
+],
+"fix_note": "Dec 27 Sarge: also shelved on tobacco-and-vape-shops."
 },
 {
 "id": "TI-0052",
@@ -2206,10 +2211,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"groceries-and-food-stores--convenience-stores"
+"groceries-and-food-stores--convenience-stores",
+"shopping-and-retail--tobacco-and-vape-shops"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"groceries-and-food-stores--convenience-stores"
+],
+"fix_note": "Dec 27 Sarge: also shelved on tobacco-and-vape-shops."
 },
 {
 "id": "TI-0059",
@@ -11589,10 +11599,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"clubs-and-shared-interests--sports-clubs"
+"clubs-and-shared-interests--sports-clubs",
+"clubs-and-shared-interests--fishing-clubs"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"clubs-and-shared-interests--sports-clubs"
+],
+"fix_note": "Dec 27 Sarge: also shelved on fishing-clubs."
 },
 {
 "id": "TI-0294",
@@ -35211,17 +35226,17 @@
 {
 "id": "TI-0903",
 "name": "Tioga Theater",
-"category": "Primary care",
+"category": "Movie theaters",
 "county": "Tioga",
 "town": "Owego",
 "address": "208 Main St, Owego, NY 13827",
 "phone": "607-687-5401",
 "source": "https://square.link/u/InyfFA6l",
-"description": "Community clinic / primary care provider in Owego, Tioga County.",
+"description": "Historic movie theater in downtown Owego, open since 1908, showing current films on 3 screens.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Indoor Fun & Entertainment",
+"sub": "Movie theaters",
 "delivery": null,
 "title": "Tioga Theater",
 "what": "Community clinic / primary care provider in Owego, Tioga County.",
@@ -35236,9 +35251,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"indoor-fun-and-entertainment--movie-theaters"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS Department of Health food service permits",
@@ -35249,7 +35264,17 @@
 "facts": [
 "Holds a NYS Department of Health food service permit (food service establishment); last inspected 2026-09-09."
 ]
-}
+},
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"description_was": "Community clinic / primary care provider in Owego, Tioga County.",
+"moved_from": "Primary care",
+"verification": "Tioga Theatre, 208 Main St, Owego — open 3-screen movie theater (cinematreasures.org, tiogatheater.com); box office 607-687-5401.",
+"checked_url": "https://cinematreasures.org/theaters/20924"
 },
 {
 "id": "TI-0904",
@@ -67390,7 +67415,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-organizations-leaders-and-groups--associations"
+"community-organizations-leaders-and-groups--associations",
+"clubs-and-shared-interests--fishing-clubs"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -67419,7 +67445,11 @@
 }
 ]
 },
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"shelves_was": [
+"community-organizations-leaders-and-groups--associations"
+],
+"fix_note": "Dec 27 Sarge: also shelved on fishing-clubs."
 },
 {
 "id": "TI-1732",
@@ -74754,7 +74784,8 @@
 "fallbackFor": "",
 "shelves": [
 "pets-and-animals--veterinary-clinics",
-"vouchers-and-discounts--pet-vouchers"
+"vouchers-and-discounts--pet-vouchers",
+"pets-and-animals--low-cost-vet-care"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -74782,7 +74813,12 @@
 "cross_shelved": [
 "vouchers--pet-vouchers",
 "vouchers-and-discounts--pet-vouchers"
-]
+],
+"shelves_was": [
+"pets-and-animals--veterinary-clinics",
+"vouchers-and-discounts--pet-vouchers"
+],
+"fix_note": "Dec 27 Sarge: also shelved on low-cost-vet-care."
 },
 {
 "id": "TI-1995",

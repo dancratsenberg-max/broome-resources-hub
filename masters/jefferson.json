@@ -91585,10 +91585,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--shopping-and-retail"
+"shopping-and-retail--shopping-and-retail",
+"shopping-and-retail--tobacco-and-vape-shops"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"shopping-and-retail--shopping-and-retail"
+],
+"fix_note": "Dec 27 Sarge: also shelved on tobacco-and-vape-shops."
 },
 {
 "id": "JE-1944",
@@ -131381,10 +131386,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--shopping-and-retail"
+"shopping-and-retail--shopping-and-retail",
+"shopping-and-retail--tobacco-and-vape-shops"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"shopping-and-retail--shopping-and-retail"
+],
+"fix_note": "Dec 27 Sarge: also shelved on tobacco-and-vape-shops."
 },
 {
 "id": "JE-2882",
@@ -146396,10 +146406,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--clothing"
+"shopping-and-retail--clothing",
+"shopping-and-retail--consignment"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"shopping-and-retail--clothing"
+],
+"fix_note": "Dec 27 Sarge: also shelved on consignment."
 },
 {
 "id": "JE-3256",
@@ -291933,11 +291948,16 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--shopping-and-retail"
+"shopping-and-retail--shopping-and-retail",
+"shopping-and-retail--tobacco-and-vape-shops"
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"shelves_was": [
+"shopping-and-retail--shopping-and-retail"
+],
+"fix_note": "Dec 27 Sarge: also shelved on tobacco-and-vape-shops."
 },
 {
 "id": "JE-6853",
@@ -294326,7 +294346,8 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"shopping-and-retail--shopping-and-retail"
+"shopping-and-retail--shopping-and-retail",
+"shopping-and-retail--tobacco-and-vape-shops"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -294340,7 +294361,11 @@
 "facts": [
 "Registered with the NYS Department of State as a domestic limited liability company since 2015-09-04 (DOS ID 4815968; listed as “INTERSTATE VAPE, LLC”)."
 ]
-}
+},
+"shelves_was": [
+"shopping-and-retail--shopping-and-retail"
+],
+"fix_note": "Dec 27 Sarge: also shelved on tobacco-and-vape-shops."
 },
 {
 "id": "JE-6917",
@@ -349065,7 +349090,7 @@
 {
 "id": "JE-8431",
 "name": "LIMERICK VETERINARY CLINIC",
-"category": "Primary care",
+"category": "Veterinary clinics",
 "county": "Jefferson",
 "town": "Dexter",
 "address": "16253 ST RTE 12E, DEXTER",
@@ -349074,8 +349099,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Pets & Animals",
+"sub": "Veterinary clinics",
 "delivery": null,
 "title": "LIMERICK VETERINARY CLINIC",
 "what": "; EPA programs: FIS",
@@ -349090,14 +349115,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"pets-and-animals--veterinary-clinics"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "DEXTER",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019550859; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019550859; EPA programs: FIS",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": "Primary care",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Veterinary clinics."
 },
 {
 "id": "JE-8432",
@@ -349804,7 +349837,7 @@
 {
 "id": "JE-8449",
 "name": "NORTH COUNTRY ANIMAL HEALTH CENTER",
-"category": "Primary care",
+"category": "Veterinary clinics",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "16760 ST RTE 3, WATERTOWN",
@@ -349813,8 +349846,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Pets & Animals",
+"sub": "Veterinary clinics",
 "delivery": null,
 "title": "NORTH COUNTRY ANIMAL HEALTH CENTER",
 "what": "; EPA programs: FIS",
@@ -349829,7 +349862,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"pets-and-animals--veterinary-clinics"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -349851,7 +349884,15 @@
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019732583; EPA programs: FIS"
+"description_was": "EPA FRS Registry ID 110019732583; EPA programs: FIS",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": "Primary care",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Veterinary clinics."
 },
 {
 "id": "JE-8450",
@@ -350648,7 +350689,7 @@
 {
 "id": "JE-8473",
 "name": "PARKVIEW AUTO SALES",
-"category": "Public parks",
+"category": "Auto dealerships",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "OUTER WASHINGTON STREET, WATERTOWN",
@@ -350657,8 +350698,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Automotive & Vehicles",
+"sub": "Auto dealerships",
 "delivery": null,
 "title": "PARKVIEW AUTO SALES",
 "what": "; EPA programs: FIS, RCRAINFO",
@@ -350673,14 +350714,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"automotive-and-vehicles--auto-dealerships"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110019750170; EPA programs: FIS, RCRAINFO"
+"description_was": "EPA FRS Registry ID 110019750170; EPA programs: FIS, RCRAINFO",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"moved_from": "Public parks",
+"fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Auto dealerships."
 },
 {
 "id": "JE-8474",
@@ -350866,7 +350915,7 @@
 {
 "id": "JE-8478",
 "name": "PHINNEYS CHEVROLET OLDS INC",
-"category": "Inns",
+"category": "Auto dealerships",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "JAMES ST PO BOX 458, CLAYTON",
@@ -350875,8 +350924,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Travel & Local Attractions",
-"sub": "Inns",
+"lane": "Automotive & Vehicles",
+"sub": "Auto dealerships",
 "delivery": null,
 "title": "PHINNEYS CHEVROLET OLDS INC",
 "what": "; EPA programs: RCRAINFO",
@@ -350891,7 +350940,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--inns"
+"automotive-and-vehicles--auto-dealerships"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -350913,7 +350962,15 @@
 "town_was": "CLAYTON",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110007999504; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110007999504; EPA programs: RCRAINFO",
+"lane_was": "Travel & Local Attractions",
+"sub_was": "Inns",
+"category_was": "Inns",
+"shelves_was": [
+"travel-and-local-attractions--inns"
+],
+"moved_from": "Inns",
+"fix_note": "Dec 27 Sarge: was shelved under Inns; moved to Auto dealerships."
 },
 {
 "id": "JE-8479",
@@ -354834,7 +354891,7 @@
 {
 "id": "JE-8579",
 "name": "WATERTOWN CITY OF YELLOW CAB TAXI",
-"category": "County offices",
+"category": "Taxis",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "219 FRANKLIN ST, WATERTOWN",
@@ -354843,8 +354900,8 @@
 "description": "",
 "hours": "",
 "schedule": null,
-"lane": "Government & Public Services",
-"sub": "County offices",
+"lane": "Transportation & Getting Around",
+"sub": "Taxis",
 "delivery": null,
 "title": "WATERTOWN CITY OF YELLOW CAB TAXI",
 "what": "; EPA programs: RCRAINFO",
@@ -354859,14 +354916,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"government-and-public-services--county-offices"
+"transportation-and-getting-around--taxis"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_was": "WATERTOWN",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"description_was": "EPA FRS Registry ID 110004458408; EPA programs: RCRAINFO"
+"description_was": "EPA FRS Registry ID 110004458408; EPA programs: RCRAINFO",
+"lane_was": "Government & Public Services",
+"sub_was": "County offices",
+"category_was": "County offices",
+"shelves_was": [
+"government-and-public-services--county-offices"
+],
+"moved_from": "County offices",
+"fix_note": "Dec 27 Sarge: was shelved under County offices; moved to Taxis."
 },
 {
 "id": "JE-8581",
@@ -356786,10 +356851,15 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"parks-and-outdoor-places--public-parks"
+"parks-and-outdoor-places--public-parks",
+"parks-and-outdoor-places--dog-parks"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"shelves_was": [
+"parks-and-outdoor-places--public-parks"
+],
+"fix_note": "Dec 27 Sarge: also shelved on dog-parks."
 },
 {
 "id": "JE-8637",
@@ -365663,8 +365733,8 @@
 "description": "Manufactured Home Park",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Home, Property & Trades",
+"sub": "Manufactured homes",
 "delivery": null,
 "title": "SANDY PINES MOBILE HOME PARK",
 "what": "Manufactured Home Park",
@@ -365699,9 +365769,14 @@
 }
 ]
 },
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-]
+"moved_from": "Public parks",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Manufactured homes",
+"shelves_was": [
+"home-property-and-trades--manufactured-homes"
+],
+"fix_note": "Dec 27 Sarge: mobile home park was shelved as a public park; moved to Manufactured homes."
 },
 {
 "id": "JE-8906",
@@ -468404,7 +468479,8 @@
 "sub": "Help in your language",
 "category": "Help in your language",
 "shelves": [
-"legal-help-and-rights--help-in-your-language"
+"legal-help-and-rights--help-in-your-language",
+"professional-and-business-services--interpreters-and-translators"
 ],
 "address": "",
 "town": "",
@@ -468417,7 +468493,10 @@
 "source": "https://www.nycourts.gov/help/representing-yourself-court/language-help-interpreters",
 "date_checked": "2026-12-26",
 "added": "2026-12-26",
-"fix_note": "Dec 26: new listing (Sarge). Statewide court rule (Part 217), applies in every county court. Help-in-your-language shelf was empty."
+"fix_note": "Dec 26: new listing (Sarge). Statewide court rule (Part 217), applies in every county court. Help-in-your-language shelf was empty. | Dec 27 Sarge: also shelved on interpreters-and-translators.",
+"shelves_was": [
+"legal-help-and-rights--help-in-your-language"
+]
 },
 {
 "lane": "End-of-Life & Remembrance",
