@@ -7747,20 +7747,20 @@
 {
 "id": "TI-0197",
 "name": "Greater Valley Limousine Co",
-"category": "Trucking & freight",
+"category": "Taxis",
 "county": "Tioga",
 "town": "Waverly",
 "address": "241 Erie St, Waverly, NY 14892-1525",
 "phone": "570-888-5466",
 "source": "http://www.greatervalleylimousine.com",
-"description": "Trucking / hauling business in Waverly, Tioga County.",
+"description": "Limousine service.",
 "hours": "Available 24/7 for scheduled transfers",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Trucking & freight",
+"lane": "Transportation & Getting Around",
+"sub": "Taxis",
 "delivery": null,
 "title": "Greater Valley Limousine Co",
-"what": "Trucking / hauling business in Waverly, Tioga County.",
+"what": "Limousine service.",
 "who": "",
 "website": "http://www.greatervalleylimousine.com",
 "email": "dispatch@greatervalleylimo.com",
@@ -7772,12 +7772,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--trucking-and-freight"
+"transportation-and-getting-around--taxis"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "checked_url": "https://www.greatervalleylimousine.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Trucking & freight",
+"category_was": "Trucking & freight",
+"shelves_was": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--trucking-and-freight"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Trucking & freight; moved to Taxis.",
+"description_was": "Trucking / hauling business in Waverly, Tioga County."
 },
 {
 "id": "TI-0198",
@@ -47660,7 +47671,9 @@
 "fallbackFor": "",
 "shelves": [
 "automotive-and-vehicles--auto-repair",
-"automotive-and-vehicles--roadside-assistance"
+"automotive-and-vehicles--roadside-assistance",
+"automotive-and-vehicles--towing",
+"who-do-i-call--towing-and-lockouts"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -76108,7 +76121,10 @@
 },
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "checked_url": "https://www.tiogabgca.org",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"merged_from": [
+"TI-4136"
+]
 },
 {
 "id": "TI-2024",
@@ -83516,7 +83532,9 @@
 "fallbackFor": "",
 "shelves": [
 "automotive-and-vehicles--auto-repair",
-"automotive-and-vehicles--roadside-assistance"
+"automotive-and-vehicles--roadside-assistance",
+"automotive-and-vehicles--towing",
+"who-do-i-call--towing-and-lockouts"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -90677,20 +90695,20 @@
 {
 "id": "TI-2385",
 "name": "607 AUTOMOTIVE",
-"category": "Wholesale supplies",
+"category": "Auto repair",
 "county": "Tioga",
 "town": "Owego",
 "address": "141 SPAULDING HILL, OWEGO 13827",
 "phone": "",
 "source": "",
-"description": "DLW;",
+"description": "Auto repair shop.",
 "hours": "",
 "schedule": null,
-"lane": "Wholesale, Distribution & Logistics",
-"sub": "Wholesale supplies",
+"lane": "Automotive & Vehicles",
+"sub": "Auto repair",
 "delivery": null,
 "title": "607 AUTOMOTIVE",
-"what": "DLW;",
+"what": "Auto repair shop.",
 "who": "",
 "website": "",
 "email": "",
@@ -90702,7 +90720,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"wholesale-distribution-and-logistics--wholesale-supplies"
+"automotive-and-vehicles--auto-repair"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -90718,7 +90736,18 @@
 },
 "town_was": "OWEGO",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Wholesale, Distribution & Logistics",
+"sub_was": "Wholesale supplies",
+"category_was": "Wholesale supplies",
+"shelves_was": [
+"wholesale-distribution-and-logistics--wholesale-supplies"
+],
+"moved_from": [
+"wholesale-distribution-and-logistics--wholesale-supplies"
+],
+"description_was": "DLW;",
+"fix_note": "Dec 27 Sarge: was shelved under Wholesale supplies; moved to Auto repair."
 },
 {
 "id": "TI-2386",
@@ -127758,20 +127787,20 @@
 {
 "id": "TI-3417",
 "name": "Owego Dentist",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Tioga",
 "town": "Owego",
 "address": "230 Front Street, Owego, NY 13827, D. Christian Aumock, DDS",
 "phone": "(607) 689-9040",
 "source": "",
-"description": "Listing from the Tioga County Resource Guide 2021 edition (older edition; superseded by the 2025 guide). Section: Dental Care.",
+"description": "Dental care.",
 "hours": "Hours not published — call ahead",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Owego Dentist",
-"what": "Listing from the Tioga County Resource Guide 2021 edition (older edition; superseded by the 2025 guide). Section: Dental Care.",
+"what": "Dental care.",
 "who": "",
 "website": "",
 "email": "",
@@ -127783,11 +127812,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
 "date_checked": "",
 "placed_by": "",
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Listing from the Tioga County Resource Guide 2021 edition (older edition; superseded by the 2025 guide). Section: Dental Care.",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "TI-3418",
@@ -156316,7 +156356,11 @@
 },
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "checked_url": "https://www.tiogabgca.org/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"pulled": true,
+"merged_into": "TI-2023",
+"pull_reason": "Dec 27 Sarge: duplicate of TI-2023 (Tioga County Boys & Girls Club); same club, same address and phone; merged.",
+"moved_from": []
 },
 {
 "id": "TI-4137",

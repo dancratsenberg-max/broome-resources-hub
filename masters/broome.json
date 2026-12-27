@@ -297973,7 +297973,10 @@
 "placed_by": "",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "town_was": "Town Of Maine",
-"refresh_card": true
+"refresh_card": true,
+"merged_from": [
+"P-17383"
+]
 },
 {
 "id": "P-16944",
@@ -321280,8 +321283,11 @@
 },
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
-"healthcare--primary-care"
-]
+"restaurants-and-dining--restaurants"
+],
+"pulled": true,
+"merged_into": "P-16943",
+"pull_reason": "Dec 27 Sarge: duplicate of P-16943 (American Legion Post 1390); same American Legion post (food-permit row); merged."
 },
 {
 "id": "P-17384",
@@ -457212,7 +457218,7 @@
 {
 "id": "P-2093",
 "name": "Catholic Schools of Broome County — admissions (Seton · St. James · St. John the Evangelist)",
-"category": "Houses of worship",
+"category": "Public & private schools",
 "county": "Broome",
 "town": "Binghamton",
 "address": "The network's own pages conflict — its main-office block prints 68 Seminary Ave and its site footer prints 70 Seminary Ave, Binghamton. Both as published; the schools' office will confirm",
@@ -457221,8 +457227,8 @@
 "description": "One admissions door for the county's Catholic schools: Seton Catholic Central (Binghamton), St. James (Johnson City) and St. John the Evangelist. Admissions contact: Annie Ramil, aramil@syrdiocese.org; network phone 607-231-4149. A financial-aid page exists on the network site; no award amounts are published in what was read — ask admissions what aid looks like for your family.",
 "hours": "",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Education & Learning",
+"sub": "Public & private schools",
 "delivery": null,
 "title": "Catholic Schools of Broome County — admissions (Seton · St. James · St. John the Evangelist)",
 "what": "One admissions door for the county's Catholic schools: Seton Catholic Central (Binghamton), St. James (Johnson City) and St. John the Evangelist. Admissions contact: Annie Ramil, aramil@syrdiocese.org; network phone 607-231-4149. A financial-aid page exists on the network site; no award amounts are published in what was read — ask admissions what aid looks like for your family.",
@@ -457237,14 +457243,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"education-and-learning--public-and-private-schools"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Catholic Schools of Broome County provides an admissions process.",
 "checked_url": "https://csbcsaints.org/admissions/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Houses of worship; moved to Public & private schools."
 },
 {
 "id": "P-20930",
@@ -939077,11 +939093,11 @@
 },
 {
 "id": "P-8748",
-"name": "DOMINICK'S PIZZA & PASTA PARLOR, INC. · 465 Court Street, Binghamton 13904",
+"name": "DOMINICK'S PIZZA & PASTA PARLOR, INC.",
 "category": "Restaurants",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "465 Court Street, Binghamton 13904",
 "phone": "(607) 723-1234",
 "source": "https://www.dominickspizza.net/dining-menu/",
 "description": "A pizza and pasta restaurant offering pizza, pasta specialties, dinners, and catering. Call (607) 723-1234.",
@@ -939109,15 +939125,17 @@
 "placed_by": "",
 "overview": "The page is titled “Dining Menu” for Dominick's Pizza.",
 "checked_url": "https://www.dominickspizza.net/dining-menu/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "DOMINICK'S PIZZA & PASTA PARLOR, INC. · 465 Court Street, Binghamton 13904",
+"refresh_card": true
 },
 {
 "id": "P-8749",
-"name": "DOT TOOL CO. INC. · 131 Nowlan Road, Binghamton 13901",
+"name": "DOT TOOL CO. INC.",
 "category": "Machinery",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "131 Nowlan Road, Binghamton 13901",
 "phone": "(607) 724-7001",
 "source": "http://www.reddottool.com/",
 "description": "A machine shop and tool-and-die company. Call (607) 724-7001.",
@@ -939142,7 +939160,9 @@
 "manufacturing-and-industry--machinery"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"name_was": "DOT TOOL CO. INC. · 131 Nowlan Road, Binghamton 13901",
+"refresh_card": true
 },
 {
 "id": "P-875",
@@ -939192,7 +939212,7 @@
 },
 {
 "id": "P-8752",
-"name": "E.W. GORMAN ELECTRICAL CONTRACTING, INC. · 76 Ballyhack Road, Port Crane 13833",
+"name": "E.W. GORMAN ELECTRICAL CONTRACTING, INC.",
 "category": "Electrical",
 "county": "Broome",
 "town": "Port Crane",
@@ -939233,7 +939253,9 @@
 "Free project estimates"
 ],
 "checked_url": "https://gormanelectricalcontracting.electricalpro.net/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "E.W. GORMAN ELECTRICAL CONTRACTING, INC. · 76 Ballyhack Road, Port Crane 13833",
+"refresh_card": true
 },
 {
 "id": "P-8754",
@@ -939275,7 +939297,7 @@
 },
 {
 "id": "P-8755",
-"name": "EBE OFFICESOURCE OF ITHACA, INC. · 70 Travis Avenue, Binghamton 13904",
+"name": "EBE OFFICESOURCE OF ITHACA, INC.",
 "category": "Printing & copying",
 "county": "Broome",
 "town": "Binghamton",
@@ -939318,15 +939340,20 @@
 "Drivers and manuals"
 ],
 "checked_url": "https://ebe-cms.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "EBE OFFICESOURCE OF ITHACA, INC. · 70 Travis Avenue, Binghamton 13904",
+"refresh_card": true,
+"merged_from": [
+"P-27536"
+]
 },
 {
 "id": "P-8758",
-"name": "ELECTRO FORM CORP. · 128 Bevier St, Binghamton 13904",
+"name": "ELECTRO FORM CORP.",
 "category": "Machinery",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "128 Bevier St, Binghamton 13904",
 "phone": "(607) 722-6404",
 "source": "https://www.electroform.net/",
 "description": "Electro Form provides contract tooling and precision CNC machining, including EDM, prototyping, and production. Call 607-722-6404.",
@@ -939361,15 +939388,17 @@
 "EDM machining"
 ],
 "checked_url": "https://www.electroform.net/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "ELECTRO FORM CORP. · 128 Bevier St, Binghamton 13904",
+"refresh_card": true
 },
 {
 "id": "P-8759",
-"name": "ELECTRONIC LINKS INTERNATIONAL, INC. · 5 Riverside Drive, Apt 202, Binghamton 13905 (DOS process: 700 Security Mutual Bl",
+"name": "ELECTRONIC LINKS INTERNATIONAL, INC.",
 "category": "Electronics manufacturing",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "5 Riverside Drive, Apt 202, Binghamton 13905",
 "phone": "607.761.6886",
 "source": "http://www.electronic-links.com/",
 "description": "Electronic Links International designs, manufactures, and sells electrical connectors and copper- and fiber-optic cable assemblies, as well as machine vision and automation products. Call 607-761-6886.",
@@ -939394,7 +939423,9 @@
 "manufacturing-and-industry--electronics-manufacturing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"name_was": "ELECTRONIC LINKS INTERNATIONAL, INC. · 5 Riverside Drive, Apt 202, Binghamton 13905 (DOS process: 700 Security Mutual Bl",
+"refresh_card": true
 },
 {
 "id": "P-876",
@@ -939439,11 +939470,11 @@
 },
 {
 "id": "P-8760",
-"name": "ELLIS REFRIGERATION, LTD. · 101 Lester Avenue, Johnson City 13790",
+"name": "ELLIS REFRIGERATION, LTD.",
 "category": "HVAC",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "101 Lester Avenue, Johnson City 13790",
 "phone": "(607) 797-6152",
 "source": "http://tomellisrefrigeration.com",
 "description": "Ellis Refrigeration provides commercial and residential refrigeration, heating, and air-conditioning installation, repair, and maintenance. Call 607-797-6152.",
@@ -939479,7 +939510,9 @@
 "Energy-efficient equipment"
 ],
 "checked_url": "https://www.tomellisrefrigeration.com/about",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "ELLIS REFRIGERATION, LTD. · 101 Lester Avenue, Johnson City 13790",
+"refresh_card": true
 },
 {
 "id": "P-8761",
@@ -939520,11 +939553,11 @@
 },
 {
 "id": "P-8762",
-"name": "ENDICOTT INTERCONNECT TECHNOLOGIES, INC. · 1093 Clark St, Endicott 13760 (DOS process: 700 Security Mutual Bldg, Bingham",
+"name": "ENDICOTT INTERCONNECT TECHNOLOGIES, INC.",
 "category": "Electronics manufacturing",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "1093 Clark St, Endicott 13760",
 "phone": "",
 "source": "https://eitny.com",
 "description": "41. ENDICOTT INTERCONNECT TECHNOLOGIES, INC. · 1093 Clark St, Endicott 13760 (DOS process: 700 Security Mutual Bldg, Binghamton)",
@@ -939549,11 +939582,13 @@
 "manufacturing-and-industry--electronics-manufacturing"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"name_was": "ENDICOTT INTERCONNECT TECHNOLOGIES, INC. · 1093 Clark St, Endicott 13760 (DOS process: 700 Security Mutual Bldg, Bingham",
+"refresh_card": true
 },
 {
 "id": "P-8763",
-"name": "EVANS MECHANICAL, INC. · 314 Maple Street, Endicott 13760",
+"name": "EVANS MECHANICAL, INC.",
 "category": "HVAC",
 "county": "Broome",
 "town": "Endicott",
@@ -939585,11 +939620,13 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.evansmech.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "EVANS MECHANICAL, INC. · 314 Maple Street, Endicott 13760",
+"refresh_card": true
 },
 {
 "id": "P-8764",
-"name": "EVANS PLUMBING AND HEATING, INC. · 314 Maple St, Endicott 13760",
+"name": "EVANS PLUMBING AND HEATING, INC.",
 "category": "HVAC",
 "county": "Broome",
 "town": "Endicott",
@@ -939634,7 +939671,8 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "EVANS PLUMBING AND HEATING, INC. · 314 Maple St, Endicott 13760"
 },
 {
 "id": "P-8766",
@@ -939685,7 +939723,7 @@
 },
 {
 "id": "P-8767",
-"name": "KELL ENTERPRISES, INC. · 184 Main Street, Binghamton, NY 13905",
+"name": "KELL ENTERPRISES, INC.",
 "category": "Gifts",
 "county": "Broome",
 "town": "Binghamton",
@@ -939807,7 +939845,8 @@
 "end": "21:00"
 }
 ],
-"refresh_card": true
+"refresh_card": true,
+"name_was": "KELL ENTERPRISES, INC. · 184 Main Street, Binghamton, NY 13905"
 },
 {
 "id": "P-8768",
@@ -939929,7 +939968,7 @@
 },
 {
 "id": "P-8771",
-"name": "G.A. ANTHONY SERVICE, INC. · 150 Main St, Binghamton, NY 13905",
+"name": "G.A. ANTHONY SERVICE, INC.",
 "category": "Auto repair",
 "county": "Broome",
 "town": "Binghamton",
@@ -939967,15 +940006,17 @@
 "Vehicle service and repair history"
 ],
 "checked_url": "http://gaanthonyservice.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "G.A. ANTHONY SERVICE, INC. · 150 Main St, Binghamton, NY 13905",
+"refresh_card": true
 },
 {
 "id": "P-8772",
-"name": "GAIL HENNESSEY, INC. · 647 Welton St, Harpursville, NY 13787",
+"name": "GAIL HENNESSEY, INC.",
 "category": "General contractors",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "647 Welton St, Harpursville, NY 13787",
 "phone": "607-693-2475",
 "source": "http://www.gailhennessey.com",
 "description": "GAIL HENNESSEY, INC.",
@@ -940000,11 +940041,13 @@
 "home-property-and-trades--general-contractors"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"name_was": "GAIL HENNESSEY, INC. · 647 Welton St, Harpursville, NY 13787",
+"refresh_card": true
 },
 {
 "id": "P-8773",
-"name": "GARBARINO ASSOCIATES, INC. · 3 Park Ave, Binghamton, NY 13903",
+"name": "GARBARINO ASSOCIATES, INC.",
 "category": "Accountants",
 "county": "Broome",
 "town": "Binghamton",
@@ -940047,11 +940090,12 @@
 "fill_note": "detail read from the org's own site",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"name_was": "GARBARINO ASSOCIATES, INC. · 3 Park Ave, Binghamton, NY 13903"
 },
 {
 "id": "P-8777",
-"name": "GREATER GOLF ENTERPRISES INC. · 225 Harrison Ave, Endicott, NY 13760",
+"name": "GREATER GOLF ENTERPRISES INC.",
 "category": "General contractors",
 "county": "Broome",
 "town": "Endicott",
@@ -940083,11 +940127,13 @@
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://www.greatergolf.net/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "GREATER GOLF ENTERPRISES INC. · 225 Harrison Ave, Endicott, NY 13760",
+"refresh_card": true
 },
 {
 "id": "P-8779",
-"name": "HACKER'S PACKERS, INC. · 2304 Route 7, Harpursville, NY 13787",
+"name": "HACKER'S PACKERS, INC.",
 "category": "General contractors",
 "county": "Broome",
 "town": "Binghamton",
@@ -940128,15 +940174,17 @@
 "Hook-lift boxes"
 ],
 "checked_url": "https://www.hackerspackers.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "HACKER'S PACKERS, INC. · 2304 Route 7, Harpursville, NY 13787",
+"refresh_card": true
 },
 {
 "id": "P-8782",
-"name": "HASHEY ENTERPRISES, INC. · 2508 Glenwood Rd, Vestal, NY 13850",
+"name": "HASHEY ENTERPRISES, INC.",
 "category": "General contractors",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "2508 Glenwood Rd, Vestal, NY 13850",
 "phone": "607-258-9388",
 "source": "https://synergyfitnessteam.com",
 "description": "HASHEY ENTERPRISES, INC.",
@@ -940161,15 +940209,17 @@
 "home-property-and-trades--general-contractors"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"name_was": "HASHEY ENTERPRISES, INC. · 2508 Glenwood Rd, Vestal, NY 13850",
+"refresh_card": true
 },
 {
 "id": "P-8784",
-"name": "HEADLEY MCANUS, INC. · 65 Rotary Ave, Binghamton, NY 13905",
+"name": "HEADLEY MCANUS, INC.",
 "category": "General contractors",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "65 Rotary Ave, Binghamton, NY 13905",
 "phone": "(607) 238-1188",
 "source": "https://abelspub.com",
 "description": "39. HEADLEY MCANUS, INC. · 65 Rotary Ave, Binghamton, NY 13905 What: tavern (Abel's Pub) per g",
@@ -940196,15 +940246,17 @@
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"name_was": "HEADLEY MCANUS, INC. · 65 Rotary Ave, Binghamton, NY 13905",
+"refresh_card": true
 },
 {
 "id": "P-8785",
-"name": "HEALTHWEAR RENTAL, INC. · 8 N. Cleveland Place, Endicott, NY 13760",
+"name": "HEALTHWEAR RENTAL, INC.",
 "category": "General contractors",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "8 N. Cleveland Place, Endicott, NY 13760",
 "phone": "(607) 239-5199",
 "source": "https://healthwearrental.com",
 "description": "41. HEALTHWEAR RENTAL, INC. · 8 N. Cleveland Place, Endicott, NY 13760 What: no own source — medical linen/uniform rental, closed lat",
@@ -940229,7 +940281,9 @@
 "home-property-and-trades--general-contractors"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"name_was": "HEALTHWEAR RENTAL, INC. · 8 N. Cleveland Place, Endicott, NY 13760",
+"refresh_card": true
 },
 {
 "id": "P-8787",
@@ -940279,18 +940333,18 @@
 },
 {
 "id": "P-8788",
-"name": "HILLCREST RV SALES & SERVICE, INC. · 72 E Service Rd, Binghamton, NY 13901",
-"category": "General contractors",
+"name": "HILLCREST RV SALES & SERVICE, INC.",
+"category": "Motorcycle, RV & powersports",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "72 E Service Rd, Binghamton, NY 13901",
 "phone": "(607) 348-0401",
 "source": "https://hillcrestrv.com",
 "description": "48. HILLCREST RV SALES & SERVICE, INC. · 72 E Service Rd, Binghamton, NY 13901 What: RV sales, service, parts and accessories store per directories; no own source fetched Phone/route: none confirme",
 "hours": "",
 "schedule": null,
-"lane": "Home, Property & Trades",
-"sub": "General contractors",
+"lane": "Automotive & Vehicles",
+"sub": "Motorcycle, RV & powersports",
 "delivery": null,
 "title": "HILLCREST RV SALES & SERVICE, INC. · 72 E Service Rd, Binghamton, NY 13901",
 "what": "48. HILLCREST RV SALES & SERVICE, INC. · 72 E Service Rd, Binghamton, NY 13901 What: RV sales, service, parts and accessories store per directories; no own source fetched Phone/route: none confirme",
@@ -940305,27 +940359,39 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--general-contractors"
+"automotive-and-vehicles--motorcycle-rv-and-powersports"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (403)",
-"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+"website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+"name_was": "HILLCREST RV SALES & SERVICE, INC. · 72 E Service Rd, Binghamton, NY 13901",
+"refresh_card": true,
+"lane_was": "Home, Property & Trades",
+"sub_was": "General contractors",
+"category_was": "General contractors",
+"shelves_was": [
+"home-property-and-trades--general-contractors"
+],
+"moved_from": [
+"home-property-and-trades--general-contractors"
+],
+"fix_note": "Dec 27 Sarge: was shelved under General contractors; moved to Motorcycle, RV & powersports."
 },
 {
 "id": "P-8789",
-"name": "HILLSIDE GARDEN CENTER, INC. · 1449 Front St, Binghamton, NY 13901 (DOS process: 2153 Farm to Market Rd, Johnson City)",
-"category": "General contractors",
+"name": "HILLSIDE GARDEN CENTER, INC.",
+"category": "Hardware",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "1449 Front St, Binghamton, NY 13901",
 "phone": "(607) 722-4208",
 "source": "https://hillsidegardenlandscaping.com",
 "description": "50. HILLSIDE GARDEN CENTER, INC. · 1449 Front St, Binghamton, NY 13901 (DOS process: 2153 Farm to Market Rd, Johnson City) What: gar",
 "hours": "",
 "schedule": null,
-"lane": "Home, Property & Trades",
-"sub": "General contractors",
+"lane": "Shopping & Retail",
+"sub": "Hardware",
 "delivery": null,
 "title": "HILLSIDE GARDEN CENTER, INC. · 1449 Front St, Binghamton, NY 13901 (DOS process: 2153 Farm to Market Rd, Johnson City)",
 "what": "50. HILLSIDE GARDEN CENTER, INC. · 1449 Front St, Binghamton, NY 13901 (DOS process: 2153 Farm to Market Rd, Johnson City) What: gar",
@@ -940340,12 +940406,24 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--general-contractors"
+"shopping-and-retail--hardware"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
-"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it"
+"website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
+"name_was": "HILLSIDE GARDEN CENTER, INC. · 1449 Front St, Binghamton, NY 13901 (DOS process: 2153 Farm to Market Rd, Johnson City)",
+"refresh_card": true,
+"lane_was": "Home, Property & Trades",
+"sub_was": "General contractors",
+"category_was": "General contractors",
+"shelves_was": [
+"home-property-and-trades--general-contractors"
+],
+"moved_from": [
+"home-property-and-trades--general-contractors"
+],
+"fix_note": "Dec 27 Sarge: was shelved under General contractors; moved to Hardware."
 },
 {
 "id": "P-879",
@@ -995969,11 +996047,11 @@
 },
 {
 "id": "P-27536",
-"name": "EBE OFFICESOURCE, INC. · 70 Travis Ave, Binghamton 13904",
+"name": "EBE OFFICESOURCE, INC.",
 "category": "Printing & copying",
 "county": "Broome",
 "town": null,
-"address": "",
+"address": "70 Travis Ave, Binghamton 13904",
 "phone": "(607) 723-0000",
 "source": "https://ebe-cms.com/",
 "description": "EBE OFFICESOURCE provides managed print and document solutions. Call (607) 723-0000.",
@@ -996011,7 +996089,15 @@
 "Drivers and manuals"
 ],
 "checked_url": "https://ebe-cms.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"name_was": "EBE OFFICESOURCE, INC. · 70 Travis Ave, Binghamton 13904",
+"refresh_card": true,
+"pulled": true,
+"merged_into": "P-8755",
+"pull_reason": "Dec 27 Sarge: duplicate of P-8755 (EBE OFFICESOURCE OF ITHACA, INC.); same company, same address and phone; merged.",
+"moved_from": [
+"technology-and-communications--printing-and-copying"
+]
 },
 {
 "id": "P-27537",

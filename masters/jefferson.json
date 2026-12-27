@@ -27354,20 +27354,20 @@
 {
 "id": "JE-0742",
 "name": "Brownville Hotel",
-"category": "Public parks",
+"category": "Restaurants",
 "county": "Jefferson",
 "town": "Brownville",
 "address": "Brownville",
 "phone": "",
 "source": "",
-"description": "Park and picnic area in Brownville",
+"description": "Restaurant.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "Brownville Hotel",
-"what": "Park and picnic area in Brownville",
+"what": "Restaurant.",
 "who": "",
 "website": "",
 "email": "",
@@ -27379,12 +27379,22 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--hotels"
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)"
+"fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Restaurants.",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"travel-and-local-attractions--hotels"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Brownville"
 },
 {
 "id": "JE-0743",
@@ -66094,20 +66104,20 @@
 {
 "id": "JE-1309",
 "name": "Union Hotel",
-"category": "Public parks",
+"category": "Restaurants",
 "county": "Jefferson",
 "town": "Sackets Harbor",
 "address": "348-426 W Main St, Sackets Harbor, NY 13685",
 "phone": "315-646-3634",
 "source": "http://en.wikipedia.org/wiki/Union_Hotel_(Sackets_Harbor,_New_York)",
-"description": "Park and picnic area in Sackets Harbor",
+"description": "Restaurant.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "Union Hotel",
-"what": "Park and picnic area in Sackets Harbor",
+"what": "Restaurant.",
 "who": "",
 "website": "http://en.wikipedia.org/wiki/Union_Hotel_",
 "email": "",
@@ -66119,7 +66129,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"travel-and-local-attractions--hotels"
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "",
@@ -66130,8 +66140,18 @@
 ],
 "checked_url": "https://en.wikipedia.org/wiki/Union_Hotel_(Sackets_Harbor,_New_York)",
 "fill_note": "detail read from the org's own site",
-"fix_note": "Dec 24 audit F-045: out of parks (name matched park by mistake)",
-"website_was": "http://en.wikipedia.org/wiki/Union_Hotel_(Sackets_Harbor,_New_York)"
+"fix_note": "Dec 27 Sarge: was shelved under Public parks; moved to Restaurants.",
+"website_was": "http://en.wikipedia.org/wiki/Union_Hotel_(Sackets_Harbor,_New_York)",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Public parks",
+"shelves_was": [
+"travel-and-local-attractions--hotels"
+],
+"moved_from": [
+"parks-and-outdoor-places--public-parks"
+],
+"description_was": "Park and picnic area in Sackets Harbor"
 },
 {
 "id": "JE-1310",
@@ -92626,7 +92646,10 @@
 "automotive-and-vehicles--towing",
 "who-do-i-call--towing-and-lockouts"
 ],
-"fix_note": " | Dec 26: cross-shelved to automotive-and-vehicles--roadside-assistance (that shelf was empty; this card fits it)."
+"fix_note": " | Dec 26: cross-shelved to automotive-and-vehicles--roadside-assistance (that shelf was empty; this card fits it).",
+"merged_from": [
+"JE-10583"
+]
 },
 {
 "id": "JE-1963",
@@ -113494,20 +113517,20 @@
 {
 "id": "JE-2455",
 "name": "Quincys Restaurant",
-"category": "Accountants",
+"category": "Restaurants",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "1322 Washington St, Watertown, NY 13601-4532",
 "phone": "",
 "source": "",
-"description": "Accountant business in Watertown",
+"description": "Restaurant.",
 "hours": "",
 "schedule": null,
-"lane": "Professional & Business Services",
-"sub": "Accountants",
+"lane": "Restaurants & Dining",
+"sub": "Restaurants",
 "delivery": null,
 "title": "Quincys Restaurant",
-"what": "Accountant business in Watertown",
+"what": "Restaurant.",
 "who": "",
 "website": "",
 "email": "",
@@ -113519,10 +113542,21 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"professional-and-business-services--accountants"
+"restaurants-and-dining--restaurants"
 ],
 "date_checked": "",
-"placed_by": ""
+"placed_by": "",
+"lane_was": "Professional & Business Services",
+"sub_was": "Accountants",
+"category_was": "Accountants",
+"shelves_was": [
+"professional-and-business-services--accountants"
+],
+"moved_from": [
+"professional-and-business-services--accountants"
+],
+"description_was": "Accountant business in Watertown",
+"fix_note": "Dec 27 Sarge: was shelved under Accountants; moved to Restaurants."
 },
 {
 "id": "JE-2456",
@@ -214779,20 +214813,20 @@
 {
 "id": "JE-5090",
 "name": "BACH PLUMBING & HTNG CO OF CLAYTON INC",
-"category": "Motorcycle, RV & powersports",
+"category": "Plumbing",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "11176 COUNTY RT 9, CLAYTON, NY 13624",
 "phone": "315-788-7669 (number also published for Black River Plumbing and Black River Electric)",
 "source": "",
-"description": "ATV;",
+"description": "Plumbing and heating company.",
 "hours": "",
 "schedule": null,
-"lane": "Automotive & Vehicles",
-"sub": "Motorcycle, RV & powersports",
+"lane": "Home, Property & Trades",
+"sub": "Plumbing",
 "delivery": null,
 "title": "BACH PLUMBING & HTNG CO OF CLAYTON INC",
-"what": "ATV;",
+"what": "Plumbing and heating company.",
 "who": "",
 "website": "https://bachandco.com",
 "email": "",
@@ -214804,7 +214838,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--motorcycle-rv-and-powersports"
+"home-property-and-trades--plumbing"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -214829,7 +214863,18 @@
 "refresh_card": true,
 "date_checked_was": "2026-12-14",
 "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
-"website_check": "found Dec 2026 no-website pass, own source: https://bachandco.com/about/"
+"website_check": "found Dec 2026 no-website pass, own source: https://bachandco.com/about/",
+"lane_was": "Automotive & Vehicles",
+"sub_was": "Motorcycle, RV & powersports",
+"category_was": "Motorcycle, RV & powersports",
+"shelves_was": [
+"automotive-and-vehicles--motorcycle-rv-and-powersports"
+],
+"moved_from": [
+"automotive-and-vehicles--motorcycle-rv-and-powersports"
+],
+"description_was": "ATV;",
+"fix_note": "Dec 27 Sarge: was shelved under Motorcycle, RV & powersports; moved to Plumbing."
 },
 {
 "id": "JE-5091",
@@ -218402,7 +218447,9 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"automotive-and-vehicles--auto-repair"
+"automotive-and-vehicles--auto-repair",
+"automotive-and-vehicles--towing",
+"who-do-i-call--towing-and-lockouts"
 ],
 "date_checked": "2026-12-21",
 "placed_by": "",
@@ -227491,7 +227538,7 @@
 {
 "id": "JE-5368",
 "name": "P.J.’s Motel & River Rat Cafe",
-"category": "Laundry & dry cleaning",
+"category": "Motels",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "41867 Rt. 180, Clayton, NY 13624",
@@ -227500,8 +227547,8 @@
 "description": "Nice, modern and clean rooms with wireless internet, cable TV, air conditioning and an on-site laundromat, all at a reasonable price. Restaurant and bar also on premises.",
 "hours": "Year-round",
 "schedule": null,
-"lane": "Home, Property & Trades",
-"sub": "Laundry & dry cleaning",
+"lane": "Travel & Local Attractions",
+"sub": "Motels",
 "delivery": null,
 "title": "P.J.’s Motel & River Rat Cafe",
 "what": "Nice, modern and clean rooms with wireless internet, cable TV, air conditioning and an on-site laundromat, all at a reasonable price. Restaurant and bar also on premises.",
@@ -227516,7 +227563,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"home-property-and-trades--laundry-and-dry-cleaning"
+"travel-and-local-attractions--motels"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -227559,7 +227606,17 @@
 "date": "2026-12-15"
 }
 ]
-}
+},
+"lane_was": "Home, Property & Trades",
+"sub_was": "Laundry & dry cleaning",
+"category_was": "Laundry & dry cleaning",
+"shelves_was": [
+"home-property-and-trades--laundry-and-dry-cleaning"
+],
+"moved_from": [
+"home-property-and-trades--laundry-and-dry-cleaning"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Laundry & dry cleaning; moved to Motels."
 },
 {
 "id": "JE-5369",
@@ -304589,7 +304646,7 @@
 {
 "id": "JE-7184",
 "name": "K’s Motel & Cottages",
-"category": "Boat launches",
+"category": "Motels",
 "county": "Jefferson",
 "town": "Clayton",
 "address": "1075 State St., Clayton, NY 13624",
@@ -304598,8 +304655,8 @@
 "description": "A lovely motel featuring a magnificent view of the St. Lawrence River. Air conditioned and wireless internet. Boat launch available across the street. Cottage has electric heat and air conditioning. Color cable TV, wireless internet. Boat launch across the street. Cottage open from May to October.",
 "hours": "",
 "schedule": null,
-"lane": "Outdoor Adventure",
-"sub": "Boat launches",
+"lane": "Travel & Local Attractions",
+"sub": "Motels",
 "delivery": null,
 "title": "K’s Motel & Cottages",
 "what": "A lovely motel featuring a magnificent view of the St. Lawrence River. Air conditioned and wireless internet. Boat launch available across the street. Cottage has electric heat and air conditioning. Color cable TV, wireless internet. Boat launch across the street. Cottage open from May to October.",
@@ -304614,13 +304671,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"outdoor-adventure--boat-launches"
+"travel-and-local-attractions--motels"
 ],
 "date_checked": "",
 "placed_by": "",
 "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
 "website_dead": "http://www.ksmotelcottages.com",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Outdoor Adventure",
+"sub_was": "Boat launches",
+"category_was": "Boat launches",
+"shelves_was": [
+"outdoor-adventure--boat-launches"
+],
+"moved_from": [
+"outdoor-adventure--boat-launches"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Boat launches; moved to Motels."
 },
 {
 "id": "JE-7185",
@@ -332736,7 +332803,7 @@
 {
 "id": "JE-7912",
 "name": "Pinehurst Motel and Cottages",
-"category": "Boat launches",
+"category": "Motels",
 "county": "Jefferson",
 "town": "Alexandria Bay",
 "address": "20683 Pinehurst Rd, Alexandria Bay, NY 13607",
@@ -332745,8 +332812,8 @@
 "description": "34 quaint cottages located on 23 acres along the St. Lawrence with room for families and fishermen to get away from it all. Pool, waterfront, playground, volleyball, boat launch and docks for guests. Cabins with no cooking are rented on two-day minimums; no daily maid service but towels can be exchanged. Wifi available near the office. Motel and quaint cottages on 23 acres along the St. Lawrence River with room for families and fishermen to get away from it all. All units have their own bathrooms. Twenty-one cabins with cooking facilities; 13 cabins without cooking facilities; 19 motel rooms, 30 docks and licensed rowboats. We do not allow tent camping or screened enclosures. Lodging in our cabins or motels only. Dockage for our guests only.",
 "hours": "",
 "schedule": null,
-"lane": "Outdoor Adventure",
-"sub": "Boat launches",
+"lane": "Travel & Local Attractions",
+"sub": "Motels",
 "delivery": null,
 "title": "Pinehurst Motel and Cottages",
 "what": "34 quaint cottages located on 23 acres along the St. Lawrence with room for families and fishermen to get away from it all. Pool, waterfront, playground, volleyball, boat launch and docks for guests. Cabins with no cooking are rented on two-day minimums; no daily maid service but towels can be exchanged. Wifi available near the office. Motel and quaint cottages on 23 acres along the St. Lawrence River with room for families and fishermen to get away from it all. All units have their own bathrooms. Twenty-one cabins with cooking facilities; 13 cabins without cooking facilities; 19 motel rooms, 30 docks and licensed rowboats. We do not allow tent camping or screened enclosures. Lodging in our cabins or motels only. Dockage for our guests only.",
@@ -332761,7 +332828,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"outdoor-adventure--boat-launches"
+"travel-and-local-attractions--motels"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -332778,7 +332845,17 @@
 "Boat launch ramp"
 ],
 "checked_url": "https://www.pinehurstcottages.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Outdoor Adventure",
+"sub_was": "Boat launches",
+"category_was": "Boat launches",
+"shelves_was": [
+"outdoor-adventure--boat-launches"
+],
+"moved_from": [
+"outdoor-adventure--boat-launches"
+],
+"fix_note": "Dec 27 Sarge: was shelved under Boat launches; moved to Motels."
 },
 {
 "id": "JE-7913",
@@ -340000,20 +340077,20 @@
 {
 "id": "JE-8188",
 "name": "NCCC Mobile Dental Program",
-"category": "Primary care",
+"category": "Dentists",
 "county": "Jefferson",
 "town": "Watertown",
 "address": "238 Arsenal Street, Watertown, NY 13601",
 "phone": "(315) 782-9450",
 "source": "https://www.nocofamilyhealth.org/",
-"description": "Health care facility (state health facility record).",
+"description": "Dental care.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Primary care",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "NCCC Mobile Dental Program",
-"what": "Health care facility (state health facility record).",
+"what": "Dental care.",
 "who": "",
 "website": "https://www.nocofamilyhealth.org/",
 "email": "",
@@ -340025,7 +340102,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"healthcare--primary-care"
+"dental-vision-and-hearing--dentists"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -340039,7 +340116,18 @@
 "Licensed by the NYS Department of Health as a school based diagnostic and treatment center extension clinic; operator: North Country Family Health Center, Inc.."
 ]
 },
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"lane_was": "Healthcare",
+"sub_was": "Primary care",
+"category_was": "Primary care",
+"shelves_was": [
+"healthcare--primary-care"
+],
+"moved_from": [
+"healthcare--primary-care"
+],
+"description_was": "Health care facility (state health facility record).",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists."
 },
 {
 "id": "JE-8189",
@@ -358227,7 +358315,12 @@
 "placed_by": "",
 "town_was": "FORT DRUM",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8667",
@@ -358263,7 +358356,12 @@
 "placed_by": "",
 "town_was": "FORT DRUM",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8668",
@@ -358297,7 +358395,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8669",
@@ -358511,7 +358614,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8675",
@@ -358545,7 +358653,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8676",
@@ -358579,7 +358692,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8677",
@@ -358613,7 +358731,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8678",
@@ -358648,7 +358771,12 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8679",
@@ -358754,7 +358882,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8682",
@@ -358789,7 +358922,12 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8683",
@@ -358825,7 +358963,12 @@
 "placed_by": "",
 "town_was": "FORT DRUM",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8684",
@@ -358862,7 +359005,12 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "town_was": "FORT DRUM",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8685",
@@ -358898,7 +359046,12 @@
 "placed_by": "",
 "town_was": "FORT DRUM",
 "town_source": " | spelling (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8686",
@@ -358933,7 +359086,12 @@
 "date_checked": "",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
-"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+"review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8687",
@@ -359001,7 +359159,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8689",
@@ -359035,7 +359198,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8690",
@@ -359069,7 +359237,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8691",
@@ -359103,7 +359276,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8692",
@@ -359181,7 +359359,12 @@
 ],
 "date_checked": "",
 "placed_by": "",
-"town_source": "read from the listing address (Dec 14)"
+"town_source": "read from the listing address (Dec 14)",
+"pulled": true,
+"pull_reason": "Dec 27 Sarge: individual dental staff member row (a person, not a place); the Hub lists places, not staff names.",
+"moved_from": [
+"healthcare--primary-care"
+]
 },
 {
 "id": "JE-8695",
@@ -411937,6 +412120,14 @@
 "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
 "cross_shelved": [
 "who-do-i-call--towing-and-lockouts"
+],
+"pulled": true,
+"merged_into": "JE-1962",
+"pull_reason": "Dec 27 Sarge: duplicate of JE-1962 (Precision Towing & Auto Worx, Watertown); merged.",
+"moved_from": [
+"automotive-and-vehicles--towing",
+"who-do-i-call--towing-and-lockouts",
+"automotive-and-vehicles--auto-repair"
 ]
 },
 {
