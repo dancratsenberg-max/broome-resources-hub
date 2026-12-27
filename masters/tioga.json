@@ -4293,7 +4293,7 @@
 "address": "31 Orange St, Waverly, NY 14892-1043",
 "phone": "607-398-4737",
 "source": "",
-"description": "Bar, brewery or winery in Waverly, Tioga County.",
+"description": "Auto detailing business in Tioga County.",
 "hours": "",
 "schedule": null,
 "lane": "Automotive & Vehicles",
@@ -4314,8 +4314,10 @@
 "shelves": [
 "automotive-and-vehicles--detailing"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-26",
+"placed_by": "",
+"description_was": "Bar, brewery or winery in Waverly, Tioga County.",
+"fix_note": " | Dec 26: scrape label \"Bar, brewery or winery\" was wrong for this card; replaced with a plain line matching its name and shelf."
 },
 {
 "id": "TI-0112",
@@ -64060,8 +64062,10 @@
 "shelves": [
 "veterans--veteran-posts"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-26",
+"placed_by": "",
+"pulled": true,
+"pull_reason": "Wrong county and duplicate: American Legion Post 1390 is in the Town of Maine, Broome County, and is already on the Broome Hub (P-16943 / P-17383). Card had no address or phone and a wrong scrape description. Dec 26."
 },
 {
 "id": "TI-1637",
