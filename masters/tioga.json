@@ -23226,17 +23226,17 @@
 {
 "id": "TI-0600",
 "name": "Nichols Schoolhouse Apartments",
-"category": "Apartment rentals",
+"category": "Affordable housing",
 "county": "Tioga",
 "town": "Nichols",
 "address": "84 Cady Ave, Nichols, NY 13812",
 "phone": "607-699-0524",
 "source": "",
-"description": "Park / picnic area in Nichols, Tioga County.",
+"description": "Affordable 1-bedroom apartments in the former Nichols High School, run by Tioga Opportunities, Inc. Call to apply.",
 "hours": "",
 "schedule": null,
-"lane": "Parks & Outdoor Places",
-"sub": "Public parks",
+"lane": "Housing",
+"sub": "Affordable housing",
 "delivery": null,
 "title": "Nichols Schoolhouse Apartments",
 "what": "Apartment complex in Nichols. Call the office about vacancies and applications.",
@@ -23254,15 +23254,20 @@
 "housing--affordable-housing",
 "seniors--senior-housing"
 ],
-"date_checked": "2026-12-22",
+"date_checked": "2026-12-27",
 "placed_by": "Sarge Dec 15: was on Public parks (Maxine \"Deposit Paid, No Apartment\")",
-"moved_from": [
-"parks-and-outdoor-places--public-parks"
-],
+"moved_from": "Public parks",
 "shelves_was": [
-"home-property-and-trades--apartment-rentals"
+"housing--affordable-housing",
+"seniors--senior-housing"
 ],
-"entry_note": "READY lane RL2 Dec 22 | READY lane RL2 Dec 22"
+"entry_note": "READY lane RL2 Dec 22 | READY lane RL2 Dec 22",
+"lane_was": "Parks & Outdoor Places",
+"sub_was": "Public parks",
+"category_was": "Apartment rentals",
+"description_was": "Park / picnic area in Nichols, Tioga County.",
+"verification": "Tioga Opportunities accepting applications (myhometowntoday.com); former Nichols High School (Wikipedia).",
+"fix_note": "Dec 27 Sarge: was shelved as a public park with a park description; it is an apartment building."
 },
 {
 "id": "TI-0601",
@@ -23294,8 +23299,10 @@
 "shelves": [
 "education-and-learning--public-and-private-schools"
 ],
-"date_checked": "",
-"placed_by": ""
+"date_checked": "2026-12-27",
+"placed_by": "",
+"pulled": true,
+"pull_reason": "Not an operating school: the building at 84 Cady Ave was last used as a school in 1958 and is now the Nichols Schoolhouse Apartments (Wikipedia/NRHP; Tioga Opportunities). Building is covered by the wiki page and TI-0600. Dec 27 Sarge."
 },
 {
 "id": "TI-0602",
@@ -119045,7 +119052,10 @@
 "checked_url": "https://dec.ny.gov/things-to-do/boating/launch-sites/tioga-county",
 "fill_note": "detail read from the org's own site",
 "date_checked_was": "2026-12-14",
-"entry_note": "Job 5 phone fixes Dec 22"
+"entry_note": "Job 5 phone fixes Dec 22",
+"merged_from": [
+"TI-3469"
+]
 },
 {
 "id": "TI-3184",
@@ -119158,7 +119168,10 @@
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_source": "read from the listing address (Dec 14)",
 "checked_url": "https://dec.ny.gov/things-to-do/boating/launch-sites/tioga-county",
-"entry_note": "Job 5 phone fixes Dec 22"
+"entry_note": "Job 5 phone fixes Dec 22",
+"merged_from": [
+"TI-3470"
+]
 },
 {
 "id": "TI-3188",
@@ -129586,11 +129599,14 @@
 "outdoor-adventure--boat-launches",
 "outdoor-adventure--canoeing"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "TI-3183",
+"pull_reason": "Duplicate merged into TI-3183: same DEC launch at the Apalachin Bridge; kept the card with the DEC phone and source. Dec 27 Sarge."
 },
 {
 "id": "TI-3470",
@@ -129623,11 +129639,14 @@
 "outdoor-adventure--boat-launches",
 "outdoor-adventure--canoeing"
 ],
-"date_checked": "",
+"date_checked": "2026-12-27",
 "placed_by": "filing pass Dec 14 (unverified)",
 "town_was": "",
 "town_source": " | from own address: address names the town (Dec 16 sweep)",
-"refresh_card": true
+"refresh_card": true,
+"pulled": true,
+"merged_into": "TI-3187",
+"pull_reason": "Duplicate merged into TI-3187: same DEC Canon Hole launch west of Barton; kept the card with the DEC phone and source. Dec 27 Sarge."
 },
 {
 "id": "TI-3471",
