@@ -89249,7 +89249,8 @@
 "fallbackFor": "",
 "shelves": [
 "education-and-learning--continuing-education",
-"event-venues-and-services--event-venues-and-services"
+"event-venues-and-services--event-venues-and-services",
+"agriculture-and-farms--farm-education"
 ],
 "date_checked": "2026-12-22",
 "placed_by": "",
@@ -89298,6 +89299,10 @@
 "Gardening resources",
 "Energy information",
 "Military family programs"
+],
+"merged_from": [
+"JE-4345",
+"JE-5965"
 ]
 },
 {
@@ -185404,7 +185409,7 @@
 "shelves": [
 "agriculture-and-farms--farm-education"
 ],
-"date_checked": "2026-12-23",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "official": {
 "registry": "NYS OCFS child care registry",
@@ -185421,7 +185426,10 @@
 "checked_url": "https://cce.cornell.edu/jefferson",
 "date_checked_was": "2026-12-14",
 "entry_note": "READY lane batch 1 Dec 22",
-"website_check": "found Dec 2026 no-website pass, own source: https://cce.cornell.edu/jefferson"
+"website_check": "found Dec 2026 no-website pass, own source: https://cce.cornell.edu/jefferson",
+"pulled": true,
+"merged_into": "JE-1887",
+"pull_reason": "Duplicate merged into JE-1887: same office and phone, town-only address; its Farm education shelf moved onto JE-1887. Dec 27 Sarge."
 },
 {
 "id": "JE-4346",
@@ -255514,7 +255522,7 @@
 "shelves": [
 "education-and-learning--education-and-learning"
 ],
-"date_checked": "2026-12-14",
+"date_checked": "2026-12-27",
 "placed_by": "",
 "overview": "Cornell Cooperative Extension of Jefferson County provides research-based education and practical information for youth, families, farmers, and communities. It connects local residents with Cornell University research and resources.",
 "services": [
@@ -255543,7 +255551,10 @@
 "date": "2026-12-14"
 }
 ]
-}
+},
+"pulled": true,
+"merged_into": "JE-1887",
+"pull_reason": "Duplicate merged into JE-1887: IRS registry row for the same office (same address and phone). Dec 27 Sarge."
 },
 {
 "id": "JE-5966",
@@ -424737,7 +424748,7 @@
 },
 {
 "id": "JE-11175",
-"name": "Cornell Cooperative Extension Association of Jefferson County",
+"name": "CCE Jefferson school-age child care — Adams",
 "county": "Jefferson",
 "town": "Adams",
 "address": "Adams, NY",
@@ -424764,7 +424775,10 @@
 "url": "https://data.ny.gov/d/cb42-qumz",
 "date": "2026-12-14"
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://cce.cornell.edu/jefferson"
+"website_check": "found Dec 2026 no-website pass, own source: https://cce.cornell.edu/jefferson",
+"name_was": "Cornell Cooperative Extension Association of Jefferson County",
+"title": "CCE Jefferson school-age child care — Adams",
+"fix_note": "Dec 27 Sarge: renamed so the three before/after-school sites (not duplicates) can be told apart."
 },
 {
 "id": "JE-11176",
@@ -424805,7 +424819,7 @@
 },
 {
 "id": "JE-11177",
-"name": "Cornell Cooperative Extension Association of Jefferson County",
+"name": "CCE Jefferson school-age child care — LaFargeville",
 "county": "Jefferson",
 "town": "LaFargeville",
 "address": "Lafargeville, NY",
@@ -424835,11 +424849,14 @@
 "town_was": "Lafargeville",
 "town_source": " | spelling (Dec 16 sweep)",
 "refresh_card": true,
-"website_check": "found Dec 2026 no-website pass, own source: https://cce.cornell.edu/jefferson"
+"website_check": "found Dec 2026 no-website pass, own source: https://cce.cornell.edu/jefferson",
+"name_was": "Cornell Cooperative Extension Association of Jefferson County",
+"title": "CCE Jefferson school-age child care — LaFargeville",
+"fix_note": "Dec 27 Sarge: renamed so the three before/after-school sites (not duplicates) can be told apart."
 },
 {
 "id": "JE-11178",
-"name": "Cornell Cooperative Extension Association of Jefferson County",
+"name": "CCE Jefferson school-age child care — Antwerp",
 "county": "Jefferson",
 "town": "Antwerp",
 "address": "Antwerp, NY",
@@ -424866,7 +424883,10 @@
 "url": "https://data.ny.gov/d/cb42-qumz",
 "date": "2026-12-14"
 },
-"website_check": "found Dec 2026 no-website pass, own source: https://www.ccejefferson.org"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.ccejefferson.org",
+"name_was": "Cornell Cooperative Extension Association of Jefferson County",
+"title": "CCE Jefferson school-age child care — Antwerp",
+"fix_note": "Dec 27 Sarge: renamed so the three before/after-school sites (not duplicates) can be told apart."
 },
 {
 "id": "JE-11179",
