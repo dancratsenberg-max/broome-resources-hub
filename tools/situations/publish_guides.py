@@ -9,7 +9,8 @@
 - Pages on HOLD (Dan's call pending) are not published, and links to them are unlinked.
 - Writes sites/<county>/situations/guide/<slug>.html, an A-Z index page, and
   sites/<county>/data/situation-guides-<county>.json (situation id -> guide) for Find My Situation.
-- Refuses to publish a page that prints 911/988/741741 or CVAC's crisis lines (standing rules).
+- Refuses to publish a page that prints 911/988/741741 or CVAC's crisis lines (standing rules);
+  crisis-lane pages (CRISIS_LANE) may print 911 and 988 (Dan, Dec 28), never the Veterans Crisis Line.
 """
 import html, json, os, re, sys
 
@@ -17,6 +18,9 @@ HOLD = set()   # Dec 17 ~8:48 PM Dan: DV guides may print hotline numbers (the s
 NAME = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 COUNTY = 'broome'  # set in main(); Dec 17 Sarge: one publisher for all three counties
 BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-4256|725-8196')
+# Dec 28 Dan's ruling (via Juno): crisis / mental-health / overdose pages carry 911 and 988. Veterans Crisis Line stays off everywhere.
+CRISIS_LANE = {'crisis', 'ptsd-trauma', 'naloxone-harm-reduction'}
+LANE_BANNED = re.compile(r'(?<![\d-])741741(?![\d-])|722-4256|725-8196|838255|[Vv]eterans [Cc]risis [Ll]ine|988[^.<]{0,40}press 1')
 CREW = re.compile(r"Draft for Dan|All draft pages|page draft|crew note|for the desk|\b(?:Sarge|Maxine|Sally|Juno|Vinny|Otis)\b|\bPENDING\b|Not on the live site")
 
 BAR_CSS = ('<style>.hubbar{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:10px 16px;'
@@ -112,7 +116,7 @@ def main(county):
             continue
         t = convert(open(os.path.join(src, fn), encoding='utf-8').read(), slug, HOLD)
         v = visible(t)
-        bad = BANNED.search(v)
+        bad = (LANE_BANNED if slug in CRISIS_LANE else BANNED).search(v)
         crew = CREW.findall(v)
         if bad:
             refused.append((slug, 'crisis number ' + bad.group(0))); continue
