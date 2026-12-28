@@ -46,6 +46,14 @@
    ]
   },
   {
+   "id": "list",
+   "h": "Who to call",
+   "items": [
+    "**Campers and RVs:** Hillcrest RV Sales & Service, 72 East Service Road, Binghamton. The state licenses them.[s4]",
+    "**Boats:** Eyerock Marine, 717 Conklin Road, Binghamton. Call **607-723-8882**.[s4]"
+   ]
+  },
+  {
    "id": "situations",
    "h": "How it can help, by situation",
    "items": [
@@ -131,7 +139,17 @@
    "phone": "607-722-3366"
   }
  ],
- "locations": [],
+ "locations": [
+  {
+   "name": "Hillcrest RV Sales & Service",
+   "address": "72 East Service Road, Binghamton, NY 13901"
+  },
+  {
+   "name": "Eyerock Marine",
+   "address": "717 Conklin Road, Binghamton, NY 13903",
+   "phone": "607-723-8882"
+  }
+ ],
  "help": [
   "Your registration.",
   "The year, make and model."
@@ -157,6 +175,12 @@
    "url": "https://dmv.ny.gov/a-guide-for-consumers-what-to-expect-if-you-file-a-complaint-against-a-dmv-regulated-automotive",
    "kind": "gov",
    "checked": "Dec 24, 2026"
+  },
+  {
+   "t": "NYS DMV: licensed shops and dealers",
+   "url": "https://data.ny.gov/d/nhjr-rpi2",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
   }
  ],
  "aka": [
@@ -215,7 +239,9 @@
   "P-23891",
   "P-2489",
   "P-25170",
-  "P-22369"
+  "P-22369",
+  "P-22099",
+  "P-22095"
  ],
  "county": "broome"
 }

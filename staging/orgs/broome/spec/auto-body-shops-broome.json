@@ -61,6 +61,13 @@
    ]
   },
   {
+   "id": "list",
+   "h": "Who to call",
+   "items": [
+    "**Matthews Collision Center:** 200 Stage Road, Vestal. Call **607-321-0789**. Open Monday to Friday, 7:30 to 5:30.[s6]"
+   ]
+  },
+  {
    "id": "situations",
    "h": "How it can help, by situation",
    "items": [
@@ -219,7 +226,13 @@
    "phone": "607-352-4923"
   }
  ],
- "locations": [],
+ "locations": [
+  {
+   "name": "Matthews Collision Center",
+   "address": "200 Stage Road, Vestal, NY 13850",
+   "phone": "607-321-0789"
+  }
+ ],
  "help": [
   "Your insurance card and claim number.",
   "The police report, if there is one.",
@@ -258,6 +271,12 @@
    "url": "https://dfs.ny.gov/insurance/press/p1102111.htm",
    "kind": "gov",
    "checked": "Dec 24, 2026"
+  },
+  {
+   "t": "Matthews Collision Center",
+   "url": "https://www.matthewskiany.com/collision-center.htm",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
   }
  ],
  "aka": [
@@ -325,7 +344,9 @@
   "P-15799",
   "P-16199",
   "P-27576",
-  "P-13654"
+  "P-13654",
+  "P-22127",
+  "P-22102"
  ],
  "county": "broome"
 }

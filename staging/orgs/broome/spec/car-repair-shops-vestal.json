@@ -55,6 +55,13 @@
    ]
   },
   {
+   "id": "added",
+   "h": "One more shop",
+   "items": [
+    "**Schultz's Vestal:** 322 Front Street, Vestal. Repairs, inspections and used cars.[s5]"
+   ]
+  },
+  {
    "id": "situations",
    "h": "How it can help, by situation",
    "items": [
@@ -139,7 +146,12 @@
    "phone": "607-797-2324"
   }
  ],
- "locations": [],
+ "locations": [
+  {
+   "name": "Schultz's Vestal",
+   "address": "322 Front Street, Vestal, NY"
+  }
+ ],
  "help": [
   "Your registration.",
   "What the car is doing, and when it started.",
@@ -172,6 +184,12 @@
    "url": "https://dmv.ny.gov/a-guide-for-consumers-what-to-expect-if-you-file-a-complaint-against-a-dmv-regulated-automotive",
    "kind": "gov",
    "checked": "Dec 24, 2026"
+  },
+  {
+   "t": "NYS DMV: licensed repair shops and dealers",
+   "url": "https://data.ny.gov/d/nhjr-rpi2",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
   }
  ],
  "aka": [
@@ -213,7 +231,11 @@
   "P-16555",
   "P-2956",
   "P-11008",
-  "P-10849"
+  "P-10849",
+  "P-22124",
+  "P-22111",
+  "P-22087",
+  "P-22114"
  ],
  "county": "broome"
 }
