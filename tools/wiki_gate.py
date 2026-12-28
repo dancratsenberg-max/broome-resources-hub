@@ -47,7 +47,56 @@ def body_items(s):
             out.append(v)
     return [x for x in out if x]
 
-def grade(s, masters):
+_LIVE = {}
+def live_paths(c):
+    # every page path a link may point at on this county's site (built pages, staged specs, redirects)
+    if c not in _LIVE:
+        P = set()
+        for f in glob.glob(f'{ROOT}/sites/{c}/situations/guide/*.html'): P.add('/situations/guide/' + os.path.basename(f)[:-5])
+        for f in glob.glob(f'{ROOT}/sites/{c}/org/*.html') + glob.glob(f'{ROOT}/staging/orgs/{c}/spec/*.json'): P.add('/org/' + os.path.basename(f).rsplit('.', 1)[0])
+        for f in glob.glob(f'{ROOT}/sites/{c}/**/*.html', recursive=True): P.add('/' + os.path.relpath(f, f'{ROOT}/sites/{c}')[:-5])
+        rp = f'{ROOT}/sites/{c}/_redirects'
+        if os.path.exists(rp):
+            for l in open(rp, encoding='utf-8'):
+                if l.strip() and not l.startswith('#'): P.add(l.split()[0].rsplit('.html', 1)[0])
+        _LIVE[c] = P
+    return _LIVE[c]
+
+HUBLINK = re.compile(r'https?://(?:(broome|tioga|jefferson)\.)?resourcehubs\.org(/[^\s)\]"#?]*)|\]\((/[^)\s#?]*)')
+def broken_links(s, c):
+    out = []
+    for m in HUBLINK.finditer(json.dumps(s, ensure_ascii=False)):
+        host, path = m.group(1) or c, (m.group(2) if m.group(2) is not None else m.group(3))
+        path = path.rstrip('/').rsplit('.html', 1)[0]
+        if not path or path.startswith(('/place/', '/data/', '/assets/', '/tools/', '/cat/', '/sub/', '/topics/', '/quick-checks/')) and path.count('/') >= 1 and not path.startswith(('/org/', '/situations/')):
+            continue
+        if path.split('/')[1:2] in (['broome'], ['tioga'], ['jefferson']):
+            out.append(path); continue
+        if path.startswith(('/org/', '/situations/')) and path not in live_paths(host):
+            out.append(f'{host}:{path}')
+    return out
+
+NOID = re.compile(r"(?i)\bno id\b|without (?:an? )?id\b|walk[- ]in (?:today|anytime)|no appointment")
+AGENT = re.compile(r'(?i)\b80 exchange st|\bp\.?\s?o\.? box\b')
+SECTION_ORDER = ['start', 'at-a-glance', 'what-it-offers', 'who', 'steps', 'bring', 'else', 'situations', 'sources', 'if-not-work']
+def soft_flags(s):
+    f = []
+    for x in body_items(s):
+        if NOID.search(x) and not CITE.search(x): f.append('uncited-noid')
+        if AGENT.search(x): f.append('agent-or-pobox')
+    ids = [sec.get('id') for sec in s.get('sections') or []]
+    known = [i for i in ids if i in SECTION_ORDER]
+    if known and (ids[0] != 'start' or known != sorted(known, key=SECTION_ORDER.index)): f.append('order')
+    rv = s.get('reverify_by')
+    if rv:
+        import datetime
+        try:
+            if datetime.datetime.strptime(rv, '%b %d, %Y').date() < datetime.date.today(): f.append('reverify-due')
+        except ValueError: pass
+    else: f.append('no-reverify_by')
+    return sorted(set(f))
+
+def grade(s, masters, county=None):
     items = body_items(s)
     body = '\n'.join(items)
     sec_ids = {sec.get('id', '') for sec in s.get('sections') or []}
@@ -57,7 +106,7 @@ def grade(s, masters):
         gaps.append('action')
     if not (sec_ids & STEP_IDS):
         gaps.append('steps')
-    if not (s.get('what_to_bring') or sec_ids & BRING_IDS):
+    if not (s.get('what_to_bring') or s.get('ask_when_calling') or sec_ids & BRING_IDS):
         gaps.append('bring')
     if not (sec_ids & FALL_IDS or FALL_TXT.search(body)):
         gaps.append('fallback')
@@ -79,10 +128,15 @@ def grade(s, masters):
     uncited = [x for x in lines if not CITE.search(x)]
     bad = {int(n) for n in CITE.findall(body) if int(n) > len(s.get('sources') or [])}
     if uncited or bad:
-        gaps.append(f'cited({len(uncited)} uncited{", bad refs" if bad else ""})')
+        gaps.append(f'cited({len(uncited)}-uncited{"-badrefs" if bad else ""})')
     if not srcs:
         gaps.append('sources')
-    if not srcs or len(items) <= 1:
+    bl = broken_links(s, county) if county else []
+    if bl:
+        gaps.append(f'broken-links({len(bl)})')
+    if bl:
+        g = 'BLOCKED'
+    elif not srcs or len(items) <= 1:
         g = 'UNRESOLVED'
     elif gaps:
         g = 'STARTER'
@@ -99,13 +153,13 @@ def run(c, specdir, out=None):
     rows = []
     for f in sorted(glob.glob(os.path.join(specdir, '*.json'))):
         s = json.load(open(f, encoding='utf-8'))
-        g, gaps, unnamed, n = grade(s, M)
-        rows.append([c, os.path.basename(f)[:-5], s.get('name', ''), g, ' '.join(gaps), n, len(unnamed), s.get('area', '')])
+        g, gaps, unnamed, n = grade(s, M, c)
+        rows.append([c, os.path.basename(f)[:-5], s.get('name', ''), g, ' '.join(gaps), n, len(unnamed), s.get('area', ''), ' '.join(soft_flags(s)), ' '.join(broken_links(s, c))])
     if out:
         os.makedirs(os.path.dirname(out), exist_ok=True)
         with open(out, 'w', newline='', encoding='utf-8') as fh:
             w = csv.writer(fh)
-            w.writerow(['county', 'slug', 'name', 'grade', 'gaps', 'cards', 'cards_unnamed', 'area'])
+            w.writerow(['county', 'slug', 'name', 'grade', 'gaps', 'cards', 'cards_unnamed', 'area', 'soft_flags', 'broken_links'])
             w.writerows(rows)
     return rows
 
@@ -124,3 +178,4 @@ if __name__ == '__main__':
     gc = collections.Counter(g.split('(')[0] for r in rows for g in r[4].split())
     print('pages', len(rows), dict(t))
     print('gaps', dict(gc.most_common()))
+    print('soft flags', dict(collections.Counter(x for r in rows for x in r[8].split()).most_common()))
