@@ -160,6 +160,31 @@ def render(sp, slug=None):
             f'<p class="checked">Last checked {e(sp["checked"])}. We check this information, but places change and we make mistakes. <strong>Call ahead before you go.</strong> See something wrong? <a href="mailto:{county}@resourcehubs.org">Tell us</a>.</p></article>'
             f'<aside class="ibox"><h3>{e(sp["name"])}</h3><table>{ib}</table></aside></main></body></html>')
 
+_SUF = {'street': 'st', 'avenue': 'ave', 'road': 'rd', 'lane': 'ln', 'drive': 'dr', 'boulevard': 'blvd', 'place': 'pl', 'court': 'ct',
+        'terrace': 'ter', 'highway': 'hwy', 'parkway': 'pkwy', 'circle': 'cir'}
+def _variants(st):
+    out = {st}; w = st.split()
+    if len(w) < 2: return out
+    last = w[-1].lower().rstrip('.')
+    for k, v in _SUF.items():
+        if last == k: out |= {' '.join(w[:-1] + [v.capitalize()]), ' '.join(w[:-1] + [v.capitalize() + '.'])}
+        elif last == v: out.add(' '.join(w[:-1] + [k.capitalize()]))
+    return out
+def _scrub_streets(page, sp):
+    """Dec 27 street repair: a flagged listing's street never prints on an org page (locations, infobox or prose)."""
+    ids = set()
+    for k in ('listing_ids', 'own_ids', 'related_ids'): ids |= set(sp.get(k) or [])
+    for k in ('programs', 'locations'):
+        for p in sp.get(k) or []:
+            if isinstance(p, dict) and p.get('id'): ids.add(p['id'])
+    for i in ids:
+        r = M.get(i)
+        if not r or not r.get('hide_street') or not re.match(r'\s*\d', r.get('address') or ''): continue
+        for st in sorted(_variants(r['address'].split(',')[0].strip()), key=len, reverse=True):
+            for form in {st, H.escape(st)}:
+                page = re.sub(r'(?<!\d)' + re.escape(form) + r',?\s*', '', page, flags=re.I)
+    return page
+
 out_dir = f'staging/orgs/{county}/html'; os.makedirs(out_dir, exist_ok=True)
 done, refused, held, mp, index = [], [], [], {}, []
 for f in sorted(glob.glob(f'staging/orgs/{county}/spec/*.json')):
@@ -168,7 +193,7 @@ for f in sorted(glob.glob(f'staging/orgs/{county}/spec/*.json')):
         held.append(slug)
         if PUBLISH and os.path.exists(f'sites/{county}/org/{slug}.html'): os.remove(f'sites/{county}/org/{slug}.html')
         continue
-    page = render(sp, slug)
+    page = _scrub_streets(render(sp, slug), sp)
     text = H.unescape(re.sub(r'<style.*?</style>|<[^>]+>', ' ', page, flags=re.S))
     bad = BANNED.search(text) or CREW.search(re.sub(r'Sally Ploof([- ]Hunter)?|Sally Piper R(?:oa)?d', '', text)) or HEDGE.search(text)  # real library name, not a crew name (Otis, Dec 23)
     if bad:

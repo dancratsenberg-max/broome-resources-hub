@@ -36,8 +36,29 @@ def public(r):
     """What the public sees: no dead website links, no street for home day-cares."""
     x = dict(r)
     if x.get('website_status'): x.pop('website', None)
-    if x.get('hide_street'): x['address'] = ', '.join(v for v in [x.get('town'), 'NY'] if v)
+    if x.get('hide_street'): x['address'] = _public_addr(x)
     return x
+
+def _public_addr(r):
+    """Dec 27 street repair: a flagged record shows town + ZIP only."""
+    z = re.findall(r'\b(\d{5})(?:-\d{4})?\b', r.get('address') or '')
+    return ', '.join(v for v in [r.get('town'), ('NY ' + z[-1]) if z else 'NY'] if v)
+
+_SUF = {'street': 'st', 'avenue': 'ave', 'road': 'rd', 'lane': 'ln', 'drive': 'dr', 'boulevard': 'blvd', 'place': 'pl', 'court': 'ct',
+        'terrace': 'ter', 'highway': 'hwy', 'parkway': 'pkwy', 'circle': 'cir'}
+def street_variants(st):
+    """'23 Jennifer Lane' -> {'23 Jennifer Lane', '23 Jennifer Ln', '23 Jennifer Ln.'} (and the reverse)."""
+    out = {st}; w = st.split()
+    if len(w) < 2: return out
+    last = w[-1].lower().rstrip('.')
+    for k, v in _SUF.items():
+        if last == k: out |= {' '.join(w[:-1] + [v.capitalize()]), ' '.join(w[:-1] + [v.capitalize() + '.'])}
+        elif last == v: out.add(' '.join(w[:-1] + [k.capitalize()]))
+    return out
+def hidden_streets(M):
+    """id -> street variants for every flagged record that holds a real street."""
+    return {r['id']: street_variants(r['address'].split(',')[0].strip()) for r in M
+            if r.get('hide_street') and re.match(r'\s*\d', r.get('address') or '')}
 NAMES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 
 def slug(s): return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', str(s).lower().replace('&', 'and'))).strip('-')
@@ -265,6 +286,7 @@ def patch_static(c, M):
     deadn = {nurl(w) for w in dead}
     streets = {r['address'].split(',')[0].strip() for r in M if r.get('hide_street') and (r.get('address') or '')[:1].isdigit()}
     pulled = {r['id'] for r in M if r.get('pulled')}
+    hidden = hidden_streets(M)
     n = 0
     for f in glob.glob(f'sites/{c}/**/*.html', recursive=True):
         h = open(f, encoding='utf-8').read()
@@ -284,6 +306,8 @@ def patch_static(c, M):
                 if nurl(h) in deadn:
                     b = re.sub(r'<p>\s*<a[^>]*href="' + re.escape(h) + r'"[^>]*>.*?</a>\s*</p>', '', b, flags=re.S)
                     b = re.sub(r'<a[^>]*href="' + re.escape(h) + r'"[^>]*>.*?</a>', '', b, flags=re.S)
+            for st in sorted(hidden.get(m.group(1), ()), key=len, reverse=True):  # Dec 27: a flagged record's own card never shows its street
+                b = re.sub(r'(?<!\d)' + re.escape(st) + r',?\s*', '', b, flags=re.I)
             if daycare or any(st in b for st in streets):
                 for st in streets:
                     if st in b and ('day' in b.lower() or 'child' in b.lower() or daycare): b = b.replace(st, '')
@@ -327,7 +351,7 @@ def search_add(c, M):
         r = byid.get(x.get('id'))
         if r and not x.get('_added'):
             r = public(r); x['title'] = r.get('name') or r['id']
-            if r.get('search_refresh') or r.get('date_checked') == '2026-12-24':
+            if r.get('search_refresh') or r.get('date_checked') == '2026-12-24' or byid[x['id']].get('hide_street'):  # Dec 27: flagged text rebuilt street-free
                 x['text'] = ' '.join(v for v in [r.get('what'), r.get('who'), r.get('address')] if v)
             if r.get('shelves'): x['shelf'] = _shelf(r); x['href'] = f"sub/{r['shelves'][0]}.html#r-{r['id']}"
     have = {x['id'] for x in X}; n = 0
