@@ -1,7 +1,7 @@
 {
  "name": "Something's wrong at the shelter",
  "area": "Housing and shelter",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 28, 2026",
  "lead": "**Dirty, unsafe, or being treated badly? You can say so, and still keep your bed.** Start with DSS, **607-778-1100**. The state office that inspects shelters is **518-486-4040**.[s1]",
  "infobox": [
   [
@@ -27,18 +27,70 @@
    "h": "Where to start",
    "items": [
     "**In danger right now?** Leave if you can, and call the police.",
-    "**First:** tell the shelter's manager. Write down the date and what they said.",
-    "**Nothing changes?** Call DSS and ask for a supervisor. Then call the state, 518-486-4040.[s1]",
-    "**Being put out?** Don't just go. Ask for the reason in writing, and call Legal Aid the same day."
+    "**First step:** tell the shelter's manager. Say what's wrong and what you want done. Write down the date and what they said.[s9]",
+    "**Nothing changes?** Call DSS, **607-778-1100**, and ask for a supervisor. Then call the state, **518-486-4040**. [The state's shelter page](https://otda.ny.gov/programs/shelter/).[s1][s2]",
+    "**Being put out?** Don't just go. Ask for the reason in writing, and call Legal Aid the same day, **607-231-5900**.[s7][s4]"
    ]
   },
   {
-   "id": "write",
-   "h": "What to write down",
+   "id": "who",
+   "h": "Who can complain, and what it costs",
    "items": [
-    "What happened, the day and the time.",
-    "Who saw it.",
-    "Pictures, if it's safe. Don't take pictures of other people."
+    "**Anybody staying in a shelter,** or who just left. It's free.[s1]",
+    "**Things worth calling about:** dirty or broken rooms, no heat, no working bathroom, being hurt or threatened, or staff who treat you badly.[s1][s8]"
+   ]
+  },
+  {
+   "id": "rights",
+   "h": "What the rules say",
+   "items": [
+    "**Shelters have to be safe, clean and looked after** on freezing nights. That's a state rule.[s8]",
+    "**DSS can stop your shelter** for violence, selling drugs, or breaking the rules over and over. It can last 30 days or more.[s7]",
+    "**They can't** if it happened because of a physical or mental illness.[s7]",
+    "**You can fight it.** You have a right to a fair hearing. [How to ask](https://broome.resourcehubs.org/org/nys-fair-hearings).[s7]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Write it down** the day it happens.[s9]",
+    "**2. Tell the manager.**",
+    "**3. Call DSS.** Ask for the name of the unit and when somebody will look at it.[s2]",
+    "**4. Call the state** if a few days go by with nothing.[s1]",
+    "**5. Call Legal Aid** any time you're about to lose your bed.[s4]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**What happened,** the day and the time.[s9]",
+    "**Who saw it.**",
+    "**Pictures, if it's safe.** Don't take pictures of other people.",
+    "**Every paper** the shelter or DSS gave you.[s9]"
+   ]
+  },
+  {
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**The manager brushes you off?** Go over their head. Call DSS, **607-778-1100**, 11 AM to 3 PM, or walk in, 36-42 Main St, 8 AM to 4 PM. Ask for a supervisor.[s2][s3]",
+    "**DSS does nothing?** Call the state office that inspects shelters, **518-486-4040**. Tell them the day you called DSS.[s1]",
+    "**Being put out?** Ask for it in writing, with the reason. Then ask for a fair hearing the same day, **800-342-3334**, and say it's an **emergency**.[s7][s10]",
+    "**It happened because you're sick, disabled or have a mental illness?** Say that. The rule says DSS can't cut off your shelter for something your disability caused.[s7]",
+    "**You need a different kind of place for a medical reason?** Ask DSS for a **reasonable accommodation**, and ask what proof they need.[s9]",
+    "**Scared they'll get back at you?** Get help before you complain. Call Legal Aid, **607-231-5900**, or [Legal Services of Central New York](https://www.lscny.org/intake), **607-231-5988**.[s4][s5][s6]",
+    "**Getting the runaround?** The shelter runs the building. DSS pays and decides who goes where. The state inspects. If one won't act, call the next.[s7][s1]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "**[Legal Aid](https://broome.resourcehubs.org/org/legal-aid-society-of-mid-new-york):** **607-231-5900**.[s4]",
+    "**[Southern Tier Independence Center](https://broome.resourcehubs.org/org/southern-tier-independence-center):** help if you have a disability, **607-724-2111**.",
+    "**Need a different place tonight?** [Who opens at night](https://broome.resourcehubs.org/org/warming-and-cooling-centers-broome).[s11]"
    ]
   },
   {
@@ -56,7 +108,7 @@
  "programs": [
   {
    "name": "State shelter office",
-   "text": "[s1]",
+   "text": "The state office that oversees shelters.[s1]",
    "ids": [
     "P-045"
    ],
@@ -76,14 +128,6 @@
  ],
  "call_ahead": [
   "State offices close on holidays."
- ],
- "sources": [
-  {
-   "t": "NYS shelter oversight office",
-   "url": "https://otda.ny.gov/programs/shelter/",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  }
  ],
  "partners_title": "Someone on your side",
  "partners_intro": "**Free.**",
@@ -106,5 +150,74 @@
  ],
  "listing_ids": [
   "P-045"
- ]
+ ],
+ "sources": [
+  {
+   "t": "NYS shelter oversight office",
+   "url": "https://otda.ny.gov/programs/shelter/",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS: assistance programs",
+   "url": "https://broomecountyny.gov/dss/assistance",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS",
+   "url": "https://broomecountyny.gov/dss",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Aid Society of Mid-New York, Binghamton",
+   "url": "https://www.lasmny.org/about/office-locations/binghamton/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: apply",
+   "url": "https://www.lscny.org/intake",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: offices",
+   "url": "https://www.lscny.org/contact/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York rule: temporary housing for people who are homeless",
+   "url": "https://www.law.cornell.edu/regulations/new-york/18-NYCRR-352.35",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York rule: freezing nights",
+   "url": "https://www.law.cornell.edu/regulations/new-york/18-NYCRR-304.1",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Services of Long Island: emergency housing from DSS",
+   "url": "https://legalservicesli.org/homelessness-and-reasonable-accommodations",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawNY: fair hearings",
+   "url": "https://www.lawny.org/node/40/fair-hearings",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County: warming centers and Code Blue",
+   "url": "https://www.broomecountyny.gov/dss/warming-centers",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  }
+ ],
+ "own_ids": []
 }

@@ -1,7 +1,7 @@
 {
  "name": "HEAP, help paying for heat",
  "area": "Food and basic needs",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 28, 2026",
  "lead": "**Free money for heat, up to $1,086.**[s1] It's open now. A family of four can make up to $6,852 a month before taxes and still get it.[s1] Call **607-778-1100**.",
  "infobox": [
   [
@@ -9,8 +9,8 @@
    "607-778-1100, Mon to Fri, 11 AM to 3 PM"
   ],
   [
-   "60 or older",
-   "607-778-2063"
+   "60 or older, or on SSI or SSD",
+   "607-778-2411"
   ],
   [
    "No heat, after hours",
@@ -21,8 +21,8 @@
    "Opens January 4, 2027"
   ],
   [
-   "Furnace broken?",
-   "That's open now"
+   "Apply",
+   "https://mybenefits.ny.gov/"
   ]
  ],
  "sections": [
@@ -30,10 +30,30 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**First step:** call 607-778-1100, or go to 501 Reynolds Rd, Johnson City. Do it soon. The money can run out.[s1]",
-    "**Almost out of fuel, or about to be shut off?** Call today. Don't wait for January 4. After hours, call 607-778-3885.[s2]",
-    "**60 or older?** The Office for Aging does it for you: 607-778-2063.[s3]",
+    "**First step:** [apply for HEAP on myBenefits](https://mybenefits.ny.gov/). Or call **607-778-1100**, or go to 501 Reynolds Rd, Johnson City. Do it soon. The money can run out.[s4][s2]",
+    "**No heat, almost out of fuel, or about to be shut off?** Call today. Don't wait for January 4. After hours, call **607-778-3885**.[s2]",
+    "**60 or older, or on SSI or SSD?** The Office for Aging does your regular HEAP. Call **607-778-2411**.[s3]",
     "**Own your home and the furnace is broken?** Ask for \"HERR.\" It pays to fix or replace it. Any age this year.[s2]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "What happens, step by step",
+   "items": [
+    "**1. Check if it's automatic.** If you get SNAP or cash help, HEAP may come without applying. Call to be sure.[s3]",
+    "**2. Apply for Regular HEAP first.** It's once a winter, and it's expected to close April 16, 2027, or when the money's gone.[s3]",
+    "**3. It usually goes to your heating company,** not to you.[s2]",
+    "**4. Still in trouble?** Emergency HEAP opens January 4, 2027. You have to be close to running out or being shut off.[s3][s5]",
+    "**5. Then get the bill discount.** HEAP also gets you money off your electric and gas bill every month. See below.[s6]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who can get it",
+   "items": [
+    "**It goes by what the whole household makes in a month, before taxes:** 1 person $3,563, 2 people $4,659, 3 people $5,756, 4 people $6,852, 5 people $7,948.[s3]",
+    "**You can own or rent.** You can have money in the bank. Heat can be in your rent.[s5]",
+    "**On SNAP, cash help or SSI?** You fit already.[s5]"
    ]
   },
   {
@@ -47,12 +67,48 @@
    ]
   },
   {
-   "id": "bring",
-   "h": "Bring",
+   "id": "bill",
+   "h": "Money off your bill every month",
    "items": [
-    "ID, and Social Security numbers for the household.",
-    "Proof of what everyone makes.",
-    "Your heating or electric bill. Heat is in the rent? Bring your lease."
+    "**It's called the Energy Affordability Program.** You can get it if you're on HEAP, SNAP, Medicaid, SSI or some other help.[s6]",
+    "**Not on any of those? You may still fit.** One person can make up to $69,477 a year. A family of four can make up to $133,609. The more you make, the less you get. Near the top it's under a dollar a month from NYSEG.[s6][s7]",
+    "**Do this:** [see how to sign up](https://www.ny.gov/eap), or call NYSEG at **800-572-1111** and ask if you're on it.[s6][s3]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**ID for everybody, and Social Security numbers.**[s5]",
+    "**Proof of where you live** and what everyone makes.[s5]",
+    "**Your heating or electric bill.** Heat in the rent? Ask what they want to see.[s2]"
+   ]
+  },
+  {
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Nobody answers or calls back?** The phones are only open 11 AM to 3 PM. Go in person between 8 AM and 4 PM instead. Bring your papers and say, \"I'm checking on my HEAP application.\" You can also email DSSInquiries@broomecountyny.gov with your name and a phone number. Don't email any papers.[s12][s13]",
+    "**Your worker is out or gone?** Ask at the desk, \"Who has my case today?\" If that goes nowhere, ask, \"Can I talk to a supervisor?\" The county doesn't post a supervisor's number, so ask for the name of the unit and the best number.[s12]",
+    "**The website won't work?** You don't need it. Mail a paper application or turn it in at the desk, and put a working phone number on it. The fax number is 607-778-8916. Ask if you can use it.[s12][s13]",
+    "**Still no answer after 30 days?** You can ask for a fair hearing for that, too. It isn't only for a \"no.\" Call **800-342-3334** and say, \"They never decided my application.\"[s11][s10]",
+    "**They said no, cut you off or got the amount wrong?** Ask for a fair hearing. Do it right away. The deadline is on the notice. Call **800-342-3334**, or fax **518-473-6735**. If you already get it, ask fast and say you want your benefits to keep going until the hearing.[s10][s8][s19]",
+    "**The Office for Aging is doing yours?** Call them, not DSS: **607-778-2411**, 8 AM to 3:30 PM.[s18]",
+    "**The money ran out, or the shutoff is this week?** Tell DSS it's an emergency, and call the state's shutoff hotline, **800-342-3355**, weekdays 7:30 AM to 7:30 PM.[s9]",
+    "**Get somebody on your side, free.** Legal Aid, **607-231-5900**, or [apply online](https://www.lasmny.org/apply/). They're full? Try [Legal Services of Central New York](https://www.lscny.org/intake), **607-231-5988**.[s14][s15][s16][s17]",
+    "**Getting the runaround?** DSS decides this, so that's who has to answer you. Ask for the decision in writing. If two offices keep sending you to each other, ask each one, \"Which office has to decide this, and will you write that down?\" Then call Legal Aid, **607-231-5900**.[s13][s14]",
+    "**Write down** the day you called or went in, which office it was, and what they said. Keep copies of what you turn in, and keep the envelope a letter came in. The date on the notice starts your clock.[s10]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "**Shutoff notice from the electric or gas company?** Call the state hotline, **800-342-3355**, weekdays 7:30 AM to 7:30 PM.[s9]",
+    "[NYSEG — Bill Help](https://broome.resourcehubs.org/org/nyseg-bill-help): payment plans and other money.",
+    "[Make your house warmer, free](https://broome.resourcehubs.org/org/free-weatherization-broome): make the house hold heat, free.",
+    "[Places to get warm or cool off in Broome](https://broome.resourcehubs.org/org/warming-and-cooling-centers-broome): where to get warm today.",
+    "[Temporary Assistance, cash help from the county](https://broome.resourcehubs.org/org/temporary-assistance-broome): emergency money for heat when HEAP can't do it."
    ]
   },
   {
@@ -116,35 +172,15 @@
   {
    "name": "Office for Aging, for 60 and older",
    "address": "60 Hawley St, Binghamton, NY 13901",
-   "phone": "607-778-2063",
+   "phone": "607-778-2411",
    "hours": "Mon to Fri. Call first"
   }
  ],
  "help": [
-  "Call, go in, mail it, or apply online."
+  "Online, by phone, by mail or in person.[s5]"
  ],
  "call_ahead": [
-  "Closed on county holidays."
- ],
- "sources": [
-  {
-   "t": "Governor: HEAP is open, November 2, 2026",
-   "url": "https://governor.ny.gov/news/governor-hochul-announces-new-yorkers-can-now-apply-home-heating-assistance",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  },
-  {
-   "t": "Broome County DSS: HEAP",
-   "url": "https://www.broomecountyny.gov/dss/assistance/heap",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  },
-  {
-   "t": "Broome County Office for Aging: HEAP",
-   "url": "https://broomecountyny.gov/senior/heap",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  }
+  "Call ahead to confirm county holidays, and that the money hasn't run out.[s2]"
  ],
  "aka": [
   "Home Energy Assistance Program",
@@ -180,5 +216,121 @@
   "P-369",
   "P-377"
  ],
- "county": "broome"
+ "own_ids": [],
+ "sources": [
+  {
+   "t": "Governor: HEAP is open, November 2, 2026",
+   "url": "https://governor.ny.gov/news/governor-hochul-announces-new-yorkers-can-now-apply-home-heating-assistance",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Broome County DSS: HEAP",
+   "url": "https://www.broomecountyny.gov/dss/assistance/heap",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County Office for Aging: HEAP",
+   "url": "https://broomecountyny.gov/senior/heap",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "myBenefits, New York State",
+   "url": "https://mybenefits.ny.gov/",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York State: apply for HEAP",
+   "url": "https://www.ny.gov/services/apply-heating-and-cooling-assistance-heap",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York State: Energy Affordability Program",
+   "url": "https://www.ny.gov/eap",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "NYSEG: monthly bill credits",
+   "url": "https://www.nyseg.com/account/waystopay/help-with-bill/eap-and-eeap",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawHelpNY: ask for a fair hearing",
+   "url": "https://lawhelpny.org/guide/benefits-denied-request-fair-hearing",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "NYS Public Service: complaints and shutoffs",
+   "url": "https://dps.ny.gov/file-complaint",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawHelpNY: what is a fair hearing",
+   "url": "https://lawhelpny.org/resource/what-fair-hearing",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York law on appeals when DSS says no or never answers",
+   "url": "https://www.nysenate.gov/legislation/laws/SOS/22",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS: contact page",
+   "url": "https://broomecountyny.gov/dss/contact",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS",
+   "url": "https://broomecountyny.gov/dss",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Aid Society of Mid-New York, Binghamton",
+   "url": "https://www.lasmny.org/about/office-locations/binghamton/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Aid Society of Mid-New York: apply",
+   "url": "https://www.lasmny.org/apply/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: apply",
+   "url": "https://www.lscny.org/intake",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: offices",
+   "url": "https://www.lscny.org/contact/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County Office for Aging",
+   "url": "https://broomecountyny.gov/senior",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawNY: fair hearings",
+   "url": "https://www.lawny.org/node/40/fair-hearings",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  }
+ ]
 }

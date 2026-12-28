@@ -2,7 +2,7 @@
  "name": "Supportive housing: housing with services (Broome, Tioga, Jefferson)",
  "aka": "supportive housing, SPOA, single point of access, mental health housing, supported housing, community residence, treatment apartments, family type homes, housing with services, OMH housing",
  "area": "Housing & Shelter",
- "checked": "Dec 24, 2026",
+ "checked": "Dec 28, 2026",
  "listing_ids": [
   "P-1698",
   "P-25943",
@@ -14,86 +14,231 @@
   "P-7662",
   "P-26032"
  ],
- "lead": "Supportive housing is a place to live that comes with help, like a case manager or staff on site. For mental health housing in all three counties, the door is the county's Adult Single Point of Access (SPOA), which reviews applications and matches people to housing and care management.[s1][s2][s3]",
+ "lead": "**An apartment of your own, with somebody to help you keep it.** For people with a serious mental illness, or who've been homeless. Call the county's SPOA line, **607-778-1119**, or ask DSS for a Coordinated Entry assessment.[s1][s7]",
  "infobox": [
   [
-   "Broome Adult SPOA",
-   "(607) 778-1119"
+   "Mental health housing",
+   "SPOA, 607-778-1119"
   ],
   [
-   "Tioga Adult SPOA",
+   "Homeless",
+   "DSS, YWCA or Family Enrichment Network"
+  ],
+  [
+   "Rent",
+   "About 30% of your income"
+  ],
+  [
+   "Tonight?",
+   "DSS, 607-778-1100. After 4 PM, 607-778-3885"
+  ],
+  [
+   "Tioga",
    "607-687-4000"
   ],
   [
-   "Jefferson Adult SPOA",
-   "(315) 777-9716"
+   "Jefferson",
+   "315-777-9716"
   ]
  ],
  "programs": [
   {
-   "name": "Broome: Adult SPOA",
-   "text": "The Broome County Mental Health Department runs Single Point of Access for adults with serious mental illness and for children and youth.[s1] Call (607) 778-1119, Monday–Friday 8 am–4 pm.[s4] Applications go to AdultSPOA@BroomeCountyNY.gov.[s5]",
-   "ids": []
+   "name": "Catholic Charities: Certified Apartment Program",
+   "text": "For adults with a mental illness. Staff see you several times a week, our listing says. **You get in through SPOA,** and a doctor has to sign. It's meant to be a step, not forever.[s4][s17]",
+   "ids": [
+    "P-1698",
+    "P-25943"
+   ],
+   "phone": "607-778-1119 (SPOA)"
   },
   {
-   "name": "Tioga: Adult SPOA",
-   "text": "Tioga County's resource guide lists Adult SPOA at 607-687-4000, and lists Rehabilitation Support Services (RSS) for housing options in Tioga.[s2] See the Hub's RSS Tioga page for its programs.",
+   "name": "Greater Opportunities",
+   "text": "Shelter Plus Care, for people who've been homeless a long time and have a disability, and other permanent housing with help. You need the Coordinated Entry assessment first.[s7][s8]",
+   "ids": [],
+   "phone": "607-723-6493"
+  },
+  {
+   "name": "YWCA: YW City Apartments and more",
+   "text": "48 apartments at 80 Hawley St, Binghamton, for women, families and people with disabilities who've been homeless. Also Endicott Square, and Homesteads on Grand in Johnson City.[s9]",
+   "ids": [],
+   "phone": "607-772-0340"
+  },
+  {
+   "name": "Volunteers of America",
+   "text": "Permanent apartments with support, for people who've been homeless a long time or are about to lose their housing.[s13]",
+   "ids": [],
+   "phone": "607-772-1156"
+  },
+  {
+   "name": "Rescue Mission: Whitney Place",
+   "text": "56 Whitney Ave, Binghamton. For men who've been homeless. Everybody gets a case manager.[s10]",
+   "ids": [
+    "P-18480"
+   ],
+   "phone": "607-201-1030"
+  },
+  {
+   "name": "VOA Living Center, Metro Interfaith",
+   "text": "316 Glenwood Rd, Binghamton. 20 one-bedrooms for people with a disability. There's an income limit and a waiting list, and a caretaker on site. Call and ask for an application.[s11][s12]",
+   "ids": [
+    "P-25854"
+   ],
+   "phone": "607-798-8156"
+  },
+  {
+   "name": "Eagle Star Housing",
+   "text": "200 Court St, Binghamton. Veterans first, and people with a mental illness. Somebody has to refer you. [How to get in](https://broome.resourcehubs.org/org/eagle-star-housing-binghamton).[s15]",
+   "ids": [
+    "P-7662"
+   ],
+   "phone": "607-778-2147 (Veterans Service Agency)"
+  },
+  {
+   "name": "Family-type homes for adults",
+   "text": "You live in a family's house, with meals and somebody there. One to four people. The county's newest list says you pay with your own money. [How they work](https://broome.resourcehubs.org/org/family-type-homes-for-adults-broome).[s16]",
+   "ids": [
+    "P-25730",
+    "P-504",
+    "P-5125"
+   ],
+   "phone": "607-778-2278"
+  },
+  {
+   "name": "Hilltop Campus, United Methodist Homes",
+   "text": "286 Deyo Hill Rd, Johnson City. For older people: cottages, apartments, assisted living and memory care. [What it costs and how to get in](https://broome.resourcehubs.org/org/united-methodist-homes).",
+   "ids": [
+    "P-26032"
+   ],
+   "phone": "607-729-2305"
+  },
+  {
+   "name": "Tioga County",
+   "text": "Adult SPOA. Our source lists only the phone, so ask how to apply.[s2]",
    "ids": [
     "TI-3719",
     "TI-3724",
     "TI-3725"
-   ]
+   ],
+   "phone": "607-687-4000"
   },
   {
-   "name": "Jefferson: Adult SPOA",
-   "text": "Jefferson County's Adult SPOA links adults to the services that best fit them and accepts both provider referrals and self-referrals. Send or fax referral forms to PO Box 6550, Watertown, NY 13601; phone (315) 777-9716, fax (315) 779-1184.[s3]",
-   "ids": []
-  },
-  {
-   "name": "Developmental disabilities",
-   "text": "For people with developmental disabilities, OPWDD housing such as Family Care homes starts at the OPWDD Front Door; see the Hub's OPWDD Front Door page.",
+   "name": "Jefferson County",
+   "text": "Adult SPOA. You can refer yourself. Fax **315-779-1184**, or mail PO Box 6550, Watertown, NY 13601.[s3]",
    "ids": [
+    "JE-9683",
+    "JE-9689",
     "JE-9696",
     "JE-9697"
-   ]
-  },
-  {
-   "name": "Other places on the Hub",
-   "text": "Hub cards also list, in Broome: Catholic Charities' certified apartments and residential services, the Rescue Mission's Whitney Place program, Metro Interfaith's VOA Living Center, United Methodist Homes' Hilltop Campus, Eagle Star Housing, and Family-Type Homes for Adults through Broome DSS. In Jefferson: Chase Harrington Manor (North Jefferson Improvement Association) and Long Falls Apartments (Town of Wilna Housing Authority). Each has its own page.",
-   "ids": [
-    "P-1698",
-    "P-25943",
-    "P-18480",
-    "P-25854",
-    "P-26032",
-    "P-7662",
-    "P-25730",
-    "P-504",
-    "P-5125",
-    "JE-9683",
-    "JE-9689"
-   ]
+   ],
+   "phone": "315-777-9716"
   }
  ],
  "locations": [],
- "help": [],
- "what_to_bring": [
-  "Ask your clinic, care manager or doctor to help with the SPOA application"
+ "help": [
+  "Call SPOA, 607-778-1119, and ask to apply for housing.[s4]"
  ],
- "situations": [
-  "Living with a serious mental illness and need stable housing",
-  "Leaving a hospital and need a place with support",
-  "Family member needs housing with staff help"
- ],
+ "what_to_bring": [],
+ "situations": [],
  "call_ahead": [
-  "Call ahead to ask the Tioga SPOA how to apply; the county guide lists only the phone."
+  "SPOA doesn't post how long it takes. Ask when you call.[s4]"
  ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step, if you have a serious mental illness:** call SPOA at the county, **607-778-1119**. Say, \"I want to apply for housing.\" [Here's the application](https://broomecountyny.gov/sites/default/files/dept/A-SPOA%20Application%20and%20Universal%20Consent%20Fillable%202025.pdf).[s1][s4]",
+    "**First step, if you're homeless:** ask for a **Coordinated Entry assessment**. Go to DSS, 36-42 Main St, or call the Family Enrichment Network, **607-723-8313**, or the YWCA, **607-772-0340**.[s7]",
+    "**Both?** Do both. They're two different lists.[s1][s7]",
+    "**Need a bed tonight?** [Start here](https://broome.resourcehubs.org/org/volunteers-of-america-upstate-new-york) instead.[s18]"
+   ]
+  },
+  {
+   "id": "what",
+   "h": "What it is",
+   "items": [
+    "**Your own place, with somebody to help you keep it.** A worker checks in and helps with bills, doctors, papers and problems.[s5]",
+    "**It isn't a shelter or a group home,** in most cases. It's an apartment, and you have a lease or a sublease.[s5]",
+    "**In the state's mental health program,** they can't make you go to treatment or stay sober to keep it, and you can turn the help down. Other programs have their own rules, so ask.[s5]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who can get it, and what you pay",
+   "items": [
+    "**Through SPOA:** you're 18 or older, you have a serious mental illness, and you live in Broome or are moving here.[s1]",
+    "**Through Coordinated Entry:** you're homeless, or about to be with nowhere to go. Some places are only for people who've been homeless a long time and have a disability.[s7]",
+    "**The rent:** in the state's mental health program, no more than **30% of your income** for rent and utilities. There's no income limit.[s5]",
+    "**In the hospital for a while?** You don't lose your place for a short stay. Tell your worker.[s5]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Fill out two forms:** the SPOA application, and the one that lets them share your information.[s4]",
+    "**2. Send them in.** Email **AdultSPOA@broomecountyny.gov**, fax **607-778-6189**, or ask where to drop them off.[s4]",
+    "**3. A doctor has to sign a form** for the Certified Apartment Program. Ask your clinic early.[s17]",
+    "**4. Ask what happens next,** and how long it's taking right now. They don't post a time.[s4]",
+    "**5. When they offer you a place,** ask, \"What do I pay, whose name is on the lease, and what are the rules?\"[s5]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Your diagnosis, medicines, and your clinic or doctor's name.**[s4]",
+    "**ID and proof of your income,** like an SSI letter.[s5]",
+    "**Where you've been staying,** with dates. A shelter letter helps with Coordinated Entry.[s7]",
+    "**Don't have it all?** Send what you've got and ask what's missing.[s4]"
+   ]
+  },
+  {
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Nobody calls back from SPOA?** Email **AdultSPOA@broomecountyny.gov**, so it's in writing, and call **607-778-1119** again. Ask, \"Did you get my application, is anything missing, and what happens next?\"[s4]",
+    "**No caseworker to help with the form?** Ask SPOA who can help you fill it out. Your clinic, your doctor or a care manager can do it, too.[s4]",
+    "**They say you don't fit?** Ask why, in writing, and which list you do fit. SPOA is for a serious mental illness. Coordinated Entry is for people who are homeless. You can be on both.[s1][s7]",
+    "**There's a long wait?** Ask, \"Where am I, and what would move me up?\" People leaving a state hospital, a shelter or the street often go first, so tell them if that's you.[s5]",
+    "**Need somewhere tonight?** This is too slow. Go to DSS, 36-42 Main St, by 4 PM, or call **607-778-3885** after that.[s18]",
+    "**The program treats you wrong, or wants you out?** They have to give you their complaint rules in writing. They have to give you written notice before an eviction, and you have a tenant's rights. Call Legal Aid, **607-231-5900**.[s5][s20]",
+    "**The program won't listen?** Call the state's mental health complaint line, **800-597-8481**, weekdays 9 AM to 6 PM.[s6]",
+    "**Turned down because of your disability?** Call Disability Rights New York, free: **800-993-8982**.[s14]",
+    "**SPOA says DSS, and DSS says SPOA?** DSS handles shelter for tonight. SPOA handles mental health housing. Ask each one to write down which list you're on.[s1][s19]",
+    "**Write down** the day you turned in each form, and call once a month so they know you still need it.[s4]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "**Low-cost apartments without the extra help:** [Housing Authority](https://broome.resourcehubs.org/org/binghamton-housing-authority) and [New York Housing Search](https://broome.resourcehubs.org/org/new-york-housing-search).",
+    "**A team that comes to you:** [ACT teams](https://broome.resourcehubs.org/org/act-team-mental-health-help-that-comes-to-you), through the same number, **607-778-1119**.[s1]",
+    "**A developmental disability?** That's a different door. [OPWDD Front Door](https://broome.resourcehubs.org/org/opwdd-front-door).",
+    "**In recovery from drugs or alcohol?** [Fairview Recovery Services](https://broome.resourcehubs.org/org/fairview-recovery-services), **607-722-8987**."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Supportive housing: housing with services for homelessness, mental illness, addiction or HIV](https://broome.resourcehubs.org/situations/guide/supportive-housing.html): You need housing with help.",
+    "[Helping someone who is homeless: family, neighbors, employers, pastors and teachers](https://broome.resourcehubs.org/situations/guide/help-homeless.html): You're homeless and want a home.",
+    "[You need somewhere to sleep](https://broome.resourcehubs.org/situations/guide/shelter.html): You need somewhere tonight.",
+    "[I'm caring for someone with mental illness and need support](https://broome.resourcehubs.org/situations/guide/mental-illness-caregiver.html): Somebody you love has a mental illness.",
+    "[I'm a veteran who is homeless or about to lose housing](https://broome.resourcehubs.org/situations/guide/veteran-housing.html): You're a veteran.",
+    "[Senior and accessible housing: 55+ apartments, ramps, and staying in your home](https://broome.resourcehubs.org/situations/guide/senior-housing.html): You're older and need a cheaper place."
+   ]
+  }
+ ],
+ "programs_title": "Places in Broome, one by one",
  "sources": [
   {
    "t": "Broome County Mental Health — Single Point of Access",
    "url": "https://www.broomecountyny.gov/mh/spoa",
    "kind": "gov",
-   "checked": "2026-12-24"
+   "checked": "Dec 28, 2026"
   },
   {
    "t": "Tioga County — Resource Guide (revised Aug 2025)",
@@ -108,16 +253,107 @@
    "checked": "2026-12-24"
   },
   {
-   "t": "NYS OMH — Broome County resource guide",
-   "url": "https://omh.ny.gov/omhweb/Regional%20Resource%20Guides/cny-broome-resource-guide.pdf",
+   "t": "Broome County — A-SPOA Application (Nov 2025)",
+   "url": "https://broomecountyny.gov/sites/default/files/dept/A-SPOA%20Application%20and%20Universal%20Consent%20Fillable%202025.pdf",
    "kind": "gov",
-   "checked": "2026-12-24"
+   "checked": "Dec 28, 2026"
   },
   {
-   "t": "Broome County — A-SPOA Application (Nov 2025)",
-   "url": "https://www.broomecountyny.gov/sites/default/files/dept/A-SPOA%20Application%20and%20Universal%20Consent%20Fillable%202025.pdf",
-   "kind": "gov",
-   "checked": "2026-12-24"
+   "t": "New York State: supportive housing rules, March 2026",
+   "url": "https://omh.ny.gov/omhweb/adults/supportedhousing/supportive_housing_guidelines.pdf",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York State Office of Mental Health: Customer Relations",
+   "url": "https://omh.ny.gov/omhweb/contact/",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Greater Opportunities: who can do your housing assessment",
+   "url": "https://greaterops.org/family-individual-social-programs/shelter-plus-care",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Greater Opportunities: housing programs",
+   "url": "https://greaterops.org/individual-family-social-services/housing-assistance-programs",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "YWCA Binghamton: housing",
+   "url": "https://ywcabinghamton.org/supportive-housing",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Rescue Mission: Binghamton",
+   "url": "https://rescuemissionalliance.org/binghamton/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Metro Interfaith: VOA Living Center",
+   "url": "https://metrointerfaith.org/housing/voa-living-center/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Metro Interfaith: contact",
+   "url": "https://metrointerfaith.org/contact/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Volunteers of America Upstate New York: housing",
+   "url": "https://www.voaupny.org/services/housing/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Disability Rights New York",
+   "url": "https://www.drny.org/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Eagle Star Housing",
+   "url": "https://eaglestarhousing.com",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County: supportive housing options, February 2026",
+   "url": "https://broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/Supportive%20Housing%20Options%20February%202026.pdf",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County: doctor's form for the Certified Apartment Program",
+   "url": "https://broomecountyny.gov/sites/default/files/dept/A-SPOA%20Physician's%20Authorization%20Form%20pdf.pdf",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County: warming centers and Code Blue",
+   "url": "https://www.broomecountyny.gov/dss/warming-centers",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York rule: temporary housing for people who are homeless",
+   "url": "https://www.law.cornell.edu/regulations/new-york/18-NYCRR-352.35",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Aid Society of Mid-New York, Binghamton",
+   "url": "https://www.lasmny.org/about/office-locations/binghamton/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
   }
- ]
+ ],
+ "own_ids": []
 }

@@ -1,7 +1,7 @@
 {
  "name": "Boss didn't pay you? File a wage claim, free",
  "area": "Work, learning and training",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 28, 2026",
  "lead": "**Shorted on your check, no overtime, tips taken, or a last check that never came? The state can go after your boss for it.**[s1] It's free, and you don't need a lawyer. Call **888-525-2267**.",
  "infobox": [
   [
@@ -26,20 +26,27 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**First step:** write down the days and hours you worked, and what you got paid. Use texts, photos and your calendar.",
-    "**Fill out Form LS223** [on the state's website](https://dol.ny.gov/unpaidwithheld-wages-and-wage-supplements), or mail it.[s1]",
-    "**Worked on a farm?** Use Form LS710 instead.[s1]"
+    "**First step:** [file a claim with the state](https://dol.ny.gov/file-labor-standards-wage-theft-claim). It's Form LS223. Farm workers use LS710. Questions? Call **888-525-2267**.[s2][s1]",
+    "**Before you do,** write down the days and hours you worked and what you got paid.[s2]"
    ]
   },
   {
    "id": "claim",
    "h": "You can file for",
    "items": [
-    "Pay you never got, or a check that bounced.[s1]",
-    "Overtime, or less than minimum wage.[s1]",
-    "Tips they kept.[s1]",
-    "Vacation or holiday pay they promised, once it's 30 days late.[s1]",
-    "No meal break, or no pay stub.[s1]"
+    "**Pay you never got,** a check that bounced, or your rate cut without telling you.[s2]",
+    "**Overtime** after 40 hours, or less than minimum wage.[s2]",
+    "**Tips they kept,** or money they took out for damage or mistakes.[s2]",
+    "**Sick pay or paid pregnancy time** you should have had.[s2]",
+    "**Vacation, holiday pay or a bonus** they promised.[s2]",
+    "**No meal break, or no pay stub.**[s1]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who can file",
+   "items": [
+    "**Anybody who worked in New York for a private boss in the last 3 years.** It's free, and you don't need a lawyer.[s1]"
    ]
   },
   {
@@ -52,10 +59,53 @@
    ]
   },
   {
+   "id": "steps",
+   "h": "What happens, step by step",
+   "items": [
+    "**1.** You send the form.[s3]",
+    "**2.** They check if it's something they can take.[s3]",
+    "**3.** You get a letter with a case number.[s3]",
+    "**4.** An investigator talks to your boss, and may go to the business. You might be asked to a meeting to settle it.[s3]",
+    "**5.** If you're right, your boss gets told to pay. If they don't, the state orders it.[s3]",
+    "**6.** Your boss can fight it, so it can take a long time.[s3]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to send",
+   "items": [
+    "**Copies, not originals:** pay stubs, bad checks, time sheets, or the rules your job gave you. You can file without them.[s2]"
+   ]
+  },
+  {
    "id": "mad",
    "h": "Afraid of getting fired?",
    "items": [
     "It's against the law to punish you for asking for your pay. Tell the state if they do."
+   ]
+  },
+  {
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**The online form won't work?** Print Form LS223 and mail it to Division of Labor Standards, Harriman State Office Campus, Building 12, Room 185B, Albany, NY 12226.[s3]",
+    "**Haven't heard anything?** They send a letter with a case number that starts with LS. No letter yet? Call **888-525-2267** and ask if they got your claim.[s3][s1]",
+    "**They call or write and you miss it?** Answer right away. Not answering slows it down.[s3]",
+    "**They can't take your kind of case?** Ask who can. They'll tell you which office handles it.[s3]",
+    "**You'd rather not wait, or they can't collect?** Go to small claims court without a lawyer. You can ask for up to $3,000 in a town or village court, or $5,000 in city court. Pick one or the other, because the state won't take a case you already took to court.[s3][s1]",
+    "**Owed more than $5,000?** Talk to a free lawyer first. Legal Aid: **607-231-5900**.[s3][s4]",
+    "**No pay stubs?** File anyway with your own notes. Send copies, never the originals.[s2]",
+    "**Winning isn't the same as getting paid.** The state can go after the business, but it can't promise the money.[s3]",
+    "**Write down** every day and hour you worked, and keep every text from your boss.[s2]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "[NYS Department of Labor in Broome County](https://broome.resourcehubs.org/org/nys-department-of-labor-broome): unemployment, if you lost the job too.",
+    "[Small claims court, Binghamton](https://broome.resourcehubs.org/org/binghamton-small-claims-court): how to take them to court yourself.",
+    "[Worker Justice Center, free lawyers for low-wage and farm workers](https://broome.resourcehubs.org/org/worker-justice-center-new-york): free help for farm and low-wage workers."
    ]
   },
   {
@@ -90,15 +140,7 @@
   "File online or by mail."
  ],
  "call_ahead": [
-  "It can take a long time. Keep copies of everything."
- ],
- "sources": [
-  {
-   "t": "New York Department of Labor: unpaid wages",
-   "url": "https://dol.ny.gov/unpaidwithheld-wages-and-wage-supplements",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  }
+  "It can take a long time. Keep copies of everything.[s3]"
  ],
  "aka": [
   "wage theft",
@@ -124,8 +166,33 @@
   }
  ],
  "listing_ids": [
-  "P-5067",
-  "P-9690"
+  "P-5067"
  ],
- "county": "broome"
+ "sources": [
+  {
+   "t": "New York Department of Labor: unpaid wages",
+   "url": "https://dol.ny.gov/unpaidwithheld-wages-and-wage-supplements",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "NYS Department of Labor: file a wage claim",
+   "url": "https://dol.ny.gov/file-labor-standards-wage-theft-claim",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "NYS Department of Labor: how a wage claim works",
+   "url": "https://dol.ny.gov/labor-standards-complaint-process",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Aid Society of Mid-New York, Binghamton",
+   "url": "https://www.lasmny.org/about/office-locations/binghamton/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  }
+ ],
+ "own_ids": []
 }

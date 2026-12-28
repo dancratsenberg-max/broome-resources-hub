@@ -1,7 +1,7 @@
 {
  "name": "Temporary Assistance, cash help from the county",
  "area": "Money, debt and benefits",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 28, 2026",
  "lead": "**No money coming in, or not enough to live on? DSS can help with cash, rent, heat and lights.**[s1] Apply at 36-42 Main Street in Binghamton, or at [mybenefits.ny.gov](https://mybenefits.ny.gov). Call **607-778-1100**.",
  "infobox": [
   [
@@ -26,9 +26,20 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**First step:** go in and say, \"I want to apply for Temporary Assistance.\" They have to let you apply.",
-    "**Emergency?** Say so first. \"I'm about to lose my home,\" or \"I have no food,\" or \"My heat is getting shut off.\"",
-    "**Don't wait for the eviction.** Go as soon as you fall behind.[s1]"
+    "**First step:** go to 36-42 Main St, Binghamton, weekdays 8 AM to 4 PM, and say, \"I want to apply for Temporary Assistance.\" Or [apply on myBenefits](https://mybenefits.ny.gov/). It's under Public Assistance.[s1][s3]",
+    "**Emergency?** Say so first. \"I'm about to lose my home,\" or \"I have no food,\" or \"My heat is getting shut off.\"[s3]",
+    "**No place to stay after the office closes?** Call **607-778-3885**.[s1]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "What happens, step by step",
+   "items": [
+    "**1. Apply.** Do it even if you don't have all your papers.[s2]",
+    "**2. Do an interview.** They ask who lives with you, what you make and what you have.[s1][s2]",
+    "**3. Send in proof.** The free NYDocSubmit app lets you do it from your phone. Don't email papers.[s4][s1]",
+    "**4. If you get it,** the money comes to you, or goes straight to your landlord or the electric company.[s1]",
+    "**5. Keep up with the rules.** If you can work, they may have you look for a job or take classes. If you skip it, they can cut you off. Tell them if you need child care or a ride.[s2]"
    ]
   },
   {
@@ -42,27 +53,46 @@
   },
   {
    "id": "emer",
-   "h": "Emergency help",
+   "h": "Emergency help, even once",
    "items": [
-    "You can get this even if you don't qualify for a check every month.[s2]",
-    "It's for losing your home, no food, no heat, or a shutoff.[s2]"
-   ]
-  },
-  {
-   "id": "know",
-   "h": "Good to know",
-   "items": [
-    "They may pay your landlord or the electric company, not you.[s1]",
-    "If you can work, they may make you look for a job or take classes. They have to help with child care and rides for that.[s2]",
-    "If you skip those, they can cut you off.[s2]"
+    "**You can get this even if you don't get a check every month.** It's for losing your home, no food, no heat, or a shutoff.[s2]",
+    "**With a child at home,** the household can make up to twice the poverty line. That's $3,607 a month for two people, or $4,553 for three.[s1]",
+    "**No kids,** the limit is lower: $1,663 a month for one person, or $2,254 for two.[s1]",
+    "**Behind on rent?** Ask for **SAEF**. It can pay back rent, late fees, and even back mortgage or taxes. They don't promise it, so go early.[s1]"
    ]
   },
   {
    "id": "bring",
    "h": "What to bring",
    "items": [
-    "Your ID, proof of what you make, your lease, and any eviction or shutoff notice.[s1]",
-    "**Missing some? Apply anyway.** Bring the rest later. Don't email papers to them.[s1]"
+    "**ID,** and proof of what you make and what you have.[s1]",
+    "**For rent help:** your lease, your landlord's information, what you owe, and any eviction or court papers.[s1]",
+    "**Shutoff notice,** if that's the emergency.[s2]"
+   ]
+  },
+  {
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Nobody answers or calls back?** The phones are only open 11 AM to 3 PM. Go in person between 8 AM and 4 PM instead. Bring your papers and say, \"I'm checking on my Temporary Assistance application.\" You can also email DSSInquiries@broomecountyny.gov with your name and a phone number. Don't email any papers.[s10][s11]",
+    "**Your worker is out or gone?** Ask at the desk, \"Who has my case today?\" If that goes nowhere, ask, \"Can I talk to a supervisor?\" The county doesn't post a supervisor's number, so ask for the name of the unit and the best number.[s10]",
+    "**The website won't work?** You don't need it. Mail a paper application or turn it in at the desk, and put a working phone number on it. The fax number is 607-778-2712. Ask if you can use it.[s10][s11]",
+    "**Still no answer after 30 to 45 days?** You can ask for a fair hearing for that, too. It isn't only for a \"no.\" Call **800-342-3334** and say, \"They never decided my application.\"[s9][s8]",
+    "**They said no, cut you off or got the amount wrong?** Ask for a fair hearing. You have **60 days** from the date on the notice. Call **800-342-3334**, or fax **518-473-6735**. If you already get it, ask fast and say you want your benefits to keep going until the hearing.[s8][s5][s14]",
+    "**They say you have to work, and you're sick?** You only have **10 days** to fight that one.[s8]",
+    "**It's an emergency and they won't take you today?** Say, \"I'm applying for emergency help, and I want an answer in writing.\" After hours, call **607-778-3885**.[s10][s11]",
+    "**Get ready for the hearing.** You talk to a judge, usually by phone. Bring proof and people who know what happened. Ask for a free copy of the papers they'll use.[s5]",
+    "**Get somebody on your side, free.** Legal Aid, **607-231-5900**, or [apply online](https://www.lasmny.org/apply/). They're full? Try [Legal Services of Central New York](https://www.lscny.org/intake), **607-231-5988**.[s6][s7][s12][s13]",
+    "**Getting the runaround?** DSS decides this, so that's who has to answer you. Ask for the decision in writing. If two offices keep sending you to each other, ask each one, \"Which office has to decide this, and will you write that down?\" Then call Legal Aid, **607-231-5900**.[s11][s6]",
+    "**Write down** the day you called or went in, which office it was, and what they said. Keep copies of what you turn in, and keep the envelope a letter came in. The date on the notice starts your clock.[s8]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "[Behind on rent? Eviction prevention help (Broome, Tioga, Jefferson)](https://broome.resourcehubs.org/org/eviction-prevention): more ways to save your place.",
+    "[I need food today](https://broome.resourcehubs.org/situations/guide/food.html): while you wait."
    ]
   },
   {
@@ -100,24 +130,10 @@
   }
  ],
  "help": [
-  "Go in, or apply online."
+  "Go in, or [apply online](https://mybenefits.ny.gov/).[s3]"
  ],
  "call_ahead": [
-  "**They said no?** You can ask for a fair hearing. It's free."
- ],
- "sources": [
-  {
-   "t": "Broome County DSS: Temporary Assistance",
-   "url": "https://www.broomecountyny.gov/dss/assistance/ta",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  },
-  {
-   "t": "NYS Office of Temporary and Disability Assistance: fact sheet",
-   "url": "https://www.otda.ny.gov/programs/publications/5102.pdf",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  }
+  "Call ahead to confirm holiday closings. Phones are 11 AM to 3 PM.[s1]"
  ],
  "aka": [
   "TA",
@@ -146,5 +162,92 @@
  ],
  "listing_ids": [
   "P-262"
- ]
+ ],
+ "sources": [
+  {
+   "t": "Broome County DSS: Temporary Assistance",
+   "url": "https://www.broomecountyny.gov/dss/assistance/ta",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "NYS Office of Temporary and Disability Assistance: fact sheet",
+   "url": "https://www.otda.ny.gov/programs/publications/5102.pdf",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "myBenefits, New York State",
+   "url": "https://mybenefits.ny.gov/",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS: assistance programs",
+   "url": "https://broomecountyny.gov/dss/assistance",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawHelpNY: ask for a fair hearing",
+   "url": "https://lawhelpny.org/guide/benefits-denied-request-fair-hearing",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Aid Society of Mid-New York, Binghamton",
+   "url": "https://www.lasmny.org/about/office-locations/binghamton/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Aid Society of Mid-New York: apply",
+   "url": "https://www.lasmny.org/apply/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawHelpNY: what is a fair hearing",
+   "url": "https://lawhelpny.org/resource/what-fair-hearing",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York law on appeals when DSS says no or never answers",
+   "url": "https://www.nysenate.gov/legislation/laws/SOS/22",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS: contact page",
+   "url": "https://broomecountyny.gov/dss/contact",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS",
+   "url": "https://broomecountyny.gov/dss",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: apply",
+   "url": "https://www.lscny.org/intake",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: offices",
+   "url": "https://www.lscny.org/contact/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawNY: fair hearings",
+   "url": "https://www.lawny.org/node/40/fair-hearings",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  }
+ ],
+ "own_ids": []
 }

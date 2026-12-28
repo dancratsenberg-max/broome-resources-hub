@@ -5,7 +5,7 @@
   "GetThere"
  ],
  "area": "Transportation",
- "checked": "Dec 22, 2026",
+ "checked": "Dec 28, 2026",
  "lead": "**Can't get there? Call 607-296-2509.** They figure out a ride with you: the bus, a volunteer driver, a Medicaid ride, or help getting to work. They serve Broome, Tioga, Chenango, Delaware and Otsego counties.[s1] [s2]",
  "infobox": [
   [
@@ -35,6 +35,15 @@
  ],
  "sections": [
   {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call **607-296-2509**, Monday to Friday, 7 AM to 5:30 PM, or look at [their website](https://gettherescny.org/home).[s5]",
+    "Say, \"I need to get to [place] on [day], and I don't have a ride.\"[s5]",
+    "You don't have to know which program you need. They work that out with you.[s5]"
+   ]
+  },
+  {
    "id": "need",
    "h": "Where do you need to go?",
    "items": [
@@ -47,12 +56,31 @@
    ]
   },
   {
+   "id": "who",
+   "h": "Who can use it",
+   "items": [
+    "Anyone in Broome, Tioga, Chenango, Delaware or Otsego County can call. It's free.[s1] [s2]",
+    "Some help with money has rules, like income or a job. Ask what they are.[s6]",
+    "You don't need health insurance to get help with work rides.[s7]"
+   ]
+  },
+  {
    "id": "van",
    "h": "Free van days",
    "items": [
     "**Deposit, Tuesdays:** our listing shows rides to the senior center, or to medical visits in Binghamton.",
     "**Windsor, Wednesdays:** our listing shows rides around the village for shopping, visits and errands.",
     "**No fee.** You can give if you want. First come, first served. Call 607-296-2509 to get on the list."
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1.** Call as early as you can. Volunteer drivers need notice.[s3]",
+    "**2.** Ask, \"What's the cheapest way for me to get there, and who pays?\"",
+    "**3.** If you need a referral, ask who can send it, and call them the same day.[s6]",
+    "**4.** Call the day before to make sure the ride is set."
    ]
   },
   {
@@ -63,6 +91,29 @@
     "If you need a wheelchair van, or someone is coming with you.",
     "Your Medicaid card, if you have one.",
     "For a job ride: where you work, and your shifts."
+   ]
+  },
+  {
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**The number won't connect?** Try **855-373-4040**, or the main office, **607-692-7669**.[s7]",
+    "**Nobody calls back?** They're open 7 AM to 5:30 PM, Monday to Friday. Call again early and ask, \"Can you help me while I'm on the line?\"[s5]",
+    "**They need a referral for work rides?** Ask the job center, **607-778-2136**, or your DSS worker, **607-778-1100**. In Tioga, call NY Connects, **607-687-4120**.[s6][s8]",
+    "**No volunteer driver that day?** Ask your doctor's office if they can move the visit, then ask Getthere which days have drivers.[s5]",
+    "**They say you don't qualify?** Ask, \"What's the rule I don't meet, and who else could take me?\" Finding you another way is part of what the call center does.[s5][s6]",
+    "**You have Medicaid and they send you to the Medicaid ride line?** That's the right place for doctor rides: **866-932-7740**. If you get stuck there, ask Getthere to help you set it up.[s9]",
+    "**Write down** who you talked to, the day of the ride and the pickup time.[s5]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "**Doctor visit, and you have Medicaid?** [Free Medicaid rides](https://broome.resourcehubs.org/org/medicaid-rides-mas), **866-932-7740**.",
+    "**Need the bus?** [BC Transit](https://broome.resourcehubs.org/org/broome-county-transit), **607-778-1692**.",
+    "**60 or older?** [Office for Aging](https://broome.resourcehubs.org/org/broome-county-office-for-aging), **607-778-2411**.",
+    "**Getting to work?** [Rides to work and cheaper bus fare](https://broome.resourcehubs.org/org/rides-to-work-and-bus-fare-help)."
    ]
   },
   {
@@ -153,33 +204,7 @@
   "Call as early as you can. Volunteer drivers need notice."
  ],
  "call_ahead": [
-  "Their website has posted a notice about phone problems, so keep both numbers."
- ],
- "sources": [
-  {
-   "t": "Getthere: Home",
-   "url": "https://gettherescny.org/home",
-   "kind": "org",
-   "checked": "Dec 22, 2026"
-  },
-  {
-   "t": "Broome County Office for Aging: Senior News, November 2026",
-   "url": "http://broomecountyny.gov/wp-content/uploads/2026/11/Final_SeniorNews_November2026_web.pdf",
-   "kind": "public",
-   "checked": "Dec 22, 2026"
-  },
-  {
-   "t": "Rural Health Network: Volunteer Transportation Service",
-   "url": "https://rhnscny.org/vts/",
-   "kind": "org",
-   "checked": "Dec 22, 2026"
-  },
-  {
-   "t": "Rural Health Network: Transportation",
-   "url": "https://rhnscny.org/transportation/",
-   "kind": "org",
-   "checked": "Dec 22, 2026"
-  }
+  "Their website has posted a notice about phone problems, so keep both numbers.[s1]"
  ],
  "partners_title": "Who gives the rides",
  "partners_intro": "**Getthere finds the ride. These are some of the people who drive.**",
@@ -225,7 +250,63 @@
   "P-26242",
   "P-3106",
   "P-20505",
-  "P-21243",
-  "P-H019"
- ]
+  "P-21243"
+ ],
+ "sources": [
+  {
+   "t": "Getthere: Home",
+   "url": "https://gettherescny.org/home",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Broome County Office for Aging: Senior News, November 2026",
+   "url": "http://broomecountyny.gov/wp-content/uploads/2026/11/Final_SeniorNews_November2026_web.pdf",
+   "kind": "public",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Rural Health Network: Volunteer Transportation Service",
+   "url": "https://rhnscny.org/vts/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Rural Health Network: Transportation",
+   "url": "https://rhnscny.org/transportation/",
+   "kind": "org",
+   "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Getthere: call center",
+   "url": "https://gettherescny.org/getthere-programs/call-center",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Tioga Opportunities: about Getthere",
+   "url": "https://tiogaopp.org/?p=5027",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Getthere: Transportation to Employment form",
+   "url": "https://form.jotform.com/210953500926150",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS",
+   "url": "https://broomecountyny.gov/dss",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York Health Department: Medicaid ride questions",
+   "url": "https://healthweb-back.health.ny.gov/health_care/medicaid/members/faqs.htm",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  }
+ ],
+ "own_ids": []
 }

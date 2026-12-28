@@ -1,7 +1,7 @@
 {
  "name": "Make your house warmer, free",
  "area": "Housing and shelter",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 28, 2026",
  "lead": "**Cold drafts and a big heating bill? A crew can seal it up, add insulation and fix the furnace, for free.**[s1] You can rent or own. Call Tioga Opportunities, **607-687-0944**.",
  "infobox": [
   [
@@ -26,32 +26,66 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**First step:** call, and ask for **weatherization**.",
-    "**On HEAP or SSI?** You already make little enough.[s1]",
-    "**Call now, even if it's a wait.** They take older people, kids and people with disabilities first.[s1]"
+    "**First step:** call Tioga Opportunities, **607-687-0944**, weekdays 8:30 AM to 3:30 PM, and ask for a weatherization application. Here's [their page](https://tiogaopp.org/energy-weatherization/).[s3]",
+    "**No heat right now?** That's DSS, not this. Call **607-778-1100**. After hours, **607-778-3885**.[s4]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who can get it",
+   "items": [
+    "**Homeowners and renters in Broome and Tioga.** Houses, apartments and mobile homes all count.[s3][s1]",
+    "**On HEAP, SSI or cash help?** You fit already.[s1]",
+    "**If not,** about $3,563 a month for one person, or $6,852 for four. That's this winter's HEAP limit.[s2]",
+    "**It's free for you.** A landlord has to pay part.[s1]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "What happens, step by step",
+   "items": [
+    "**1.** You turn in the application.[s1]",
+    "**2.** Somebody checks the house to see where the heat gets out.[s1]",
+    "**3.** A crew does the work.[s1]",
+    "**4.** Somebody comes back to make sure it was done right.[s1]"
    ]
   },
   {
    "id": "do",
-   "h": "What they do",
+   "h": "What they may do",
    "items": [
-    "Check the house to see where the heat gets out.[s1]",
-    "Seal leaks, and add insulation.[s1]",
-    "Fix or replace the furnace, and sometimes windows and doors.[s1]"
+    "**Seal cracks and add insulation.**[s1]",
+    "**Fix or replace the furnace,** and sometimes windows and doors.[s1]",
+    "**Small repairs and safety fixes** that go with it.[s1]"
    ]
   },
   {
-   "id": "inc",
-   "h": "How much you can make",
+   "id": "bring",
+   "h": "What to have ready",
    "items": [
-    "About $3,563 a month for one person, or $6,852 for four. That's the HEAP limit this winter.[s2]"
+    "**Your HEAP or SSI letter, or proof of what everyone makes.** Ask what else they need when you call.[s1]"
    ]
   },
   {
-   "id": "rent",
-   "h": "If you rent",
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
    "items": [
-    "It's free for you. Your landlord has to agree, and pays part of it.[s1]"
+    "**Nobody answers?** Go to 9 Sheldon Guile Blvd, Owego, weekdays 8:30 AM to 3:30 PM, or leave a message with your name, address and what kind of heat you have.[s3]",
+    "**There's a long wait?** Ask, \"Where am I on the list, and does anything move me up?\" Older people, kids and people with disabilities go first, so tell them.[s1]",
+    "**You make too much?** Try EmPower+. It takes higher incomes. See below.[s5]",
+    "**Your landlord says no?** Ask the office to talk to them. The landlord has to agree and pay part. If they won't, EmPower+ can do a few things without them.[s1][s5]",
+    "**The furnace is dead now?** Don't wait for this. Ask DSS for HEAP's furnace repair, **607-778-1100**, if you own your home. If you rent, it's the landlord's job.[s4]",
+    "**Tioga Opportunities says DSS, DSS says Tioga Opportunities?** DSS pays for heat and broken furnaces. Tioga Opportunities seals and insulates the house. You can ask for both.[s4][s3]",
+    "**Write down** the day you turned in the application, and ask what's missing so it doesn't sit.[s1]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "[EmPower+, free insulation and a warmer house](https://broome.resourcehubs.org/org/empower-plus-free-insulation): the state's other program, with higher income limits.",
+    "[HEAP, help paying for heat](https://broome.resourcehubs.org/org/heap-heating-help-broome): money for heat and broken furnaces.",
+    "[NYSEG — Bill Help](https://broome.resourcehubs.org/org/nyseg-bill-help): help with the bill."
    ]
   },
   {
@@ -86,21 +120,7 @@
   "Call for an application."
  ],
  "call_ahead": [
-  "**No heat right now?** Don't wait for this. Call DSS, 607-778-1100, and ask for emergency HEAP."
- ],
- "sources": [
-  {
-   "t": "NYS Homes and Community Renewal: weatherization",
-   "url": "https://hcr.ny.gov/weatherization-applicants",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  },
-  {
-   "t": "Broome County Office for Aging: HEAP",
-   "url": "https://broomecountyny.gov/senior/heap",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  }
+  "Call ahead to confirm how long the wait is.[s3]"
  ],
  "aka": [
   "WAP",
@@ -126,8 +146,39 @@
   }
  ],
  "listing_ids": [
-  "P-278",
-  "P-F0114",
-  "P-NS0083"
+  "P-278"
+ ],
+ "own_ids": [],
+ "sources": [
+  {
+   "t": "NYS Homes and Community Renewal: weatherization",
+   "url": "https://hcr.ny.gov/weatherization-applicants",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County Office for Aging: HEAP",
+   "url": "https://broomecountyny.gov/senior/heap",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Tioga Opportunities: weatherization",
+   "url": "https://tiogaopp.org/energy-weatherization/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS: HEAP",
+   "url": "https://www.broomecountyny.gov/dss/assistance/heap",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "NYSERDA: EmPower+ questions",
+   "url": "https://www.nyserda.ny.gov/All-Programs/EmPower-New-York-Program/EmPower-FAQs",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  }
  ]
 }

@@ -2,7 +2,7 @@
  "name": "Help finding housing: housing navigation (Broome, Tioga, Jefferson)",
  "aka": "housing navigation, help finding an apartment, housing counselor, coordinated entry, Open Doors, nursing home transition, Money Follows the Person, housing search help, homeless student help",
  "area": "Housing & Shelter",
- "checked": "Dec 24, 2026",
+ "checked": "Dec 28, 2026",
  "listing_ids": [
   "P-25433",
   "P-25893",
@@ -11,83 +11,238 @@
   "P-5076",
   "P-5128"
  ],
- "lead": "Housing navigation means someone helps you find and get into a place to live. Which door is right depends on your situation: homeless now, leaving a nursing home, in the military, or a family with kids in school.",
+ "lead": "**You don't have to find a place by yourself.** These people help you search, fill out forms and get on the right lists, for free.[s5]",
  "infobox": [
   [
-   "Jefferson coordinated entry",
-   "Jefferson County DSS, (315) 785-3000"
+   "Anyone",
+   "Metro Interfaith, 607-723-0723"
   ],
   [
-   "Open Doors (leaving a nursing home)",
-   "1-844-545-7108"
+   "Tonight",
+   "DSS, 607-778-1100. After 4 PM, 607-778-3885"
+  ],
+  [
+   "60 or older",
+   "607-778-2411"
+  ],
+  [
+   "Disability",
+   "607-724-2111"
+  ],
+  [
+   "Leaving a nursing home",
+   "844-545-7108"
+  ],
+  [
+   "Jefferson",
+   "315-785-3000"
   ]
  ],
  "programs": [
   {
-   "name": "Homeless now (Jefferson)",
-   "text": "In Jefferson County, Coordinated Entry through the Points North Housing Coalition matches people to housing programs. Start at Jefferson County DSS, 250 Arsenal St., Watertown, (315) 785-3000, Mon–Fri 8:30 am–4:30 pm; several Watertown agencies can also connect you.[s1] See the Hub's Points North Coordinated Entry page for the full list.",
+   "name": "Metro Interfaith housing counseling",
+   "text": "Free help with a rental, a budget or credit.[s5]",
    "ids": [
-    "JE-4790"
-   ]
+    "P-25433"
+   ],
+   "phone": "607-723-0723"
   },
   {
-   "name": "Leaving a nursing home or institution",
-   "text": "Open Doors helps people in nursing homes, intermediate care facilities and hospitals move back to the community. Anyone can make a referral: 1-844-545-7108. It's for adults 18 and over with Medicaid for at least one day of care who have been in the facility at least 60 days.[s2] For Broome and Tioga, the Southern Tier Independence Center runs Open Doors locally.[s3] Hub cards also list AIM Independent Living Center (Corning) for Tioga.",
+   "name": "Office for Aging housing help",
+   "text": "For people 60 and older.[s7]",
    "ids": [
-    "TI-3645",
+    "P-5128"
+   ],
+   "phone": "607-778-2411"
+  },
+  {
+   "name": "YMCA rooms",
+   "text": "Rooms for men in Binghamton, from our listing and the county guide. Call for rules and cost.",
+   "ids": [
+    "P-25893"
+   ],
+   "phone": "607-772-0560"
+  },
+  {
+   "name": "City of Binghamton housing office",
+   "text": "The city Housing Safety Specialist helps if your home is unsafe.[s13]",
+   "ids": [
+    "P-26166"
+   ],
+   "phone": "607-772-7028"
+  },
+  {
+   "name": "State highway moves (NYSDOT)",
+   "text": "Our listing says they help you move and find a new home if a state road project takes yours.",
+   "ids": [
+    "P-5076"
+   ],
+   "phone": "607-721-8050"
+  },
+  {
+   "name": "National Runaway Safeline",
+   "text": "For kids and teens who ran away or are thinking about it. Our listing gives this number.",
+   "ids": [
+    "P-25998"
+   ],
+   "phone": "800-786-2929"
+  },
+  {
+   "name": "Southern Tier Independence Center",
+   "text": "Finds homes that work for people with disabilities. Runs Open Doors here, too.[s3]",
+   "ids": [
+    "TI-3611",
+    "TI-3645"
+   ],
+   "phone": "607-724-2111"
+  },
+  {
+   "name": "AIM Independent Living Center",
+   "text": "Our listing shows help leaving a nursing home, with an office in Elmira.",
+   "ids": [
     "TI-3588",
     "TI-3589"
-   ]
+   ],
+   "phone": "607-962-8225"
   },
   {
-   "name": "People with disabilities (Tioga, Broome)",
-   "text": "Hub cards list Southern Tier Independence Center's housing assistance (607-724-2111); see STIC's own page for details.",
+   "name": "Jefferson: homeless housing line",
+   "text": "Coordinated entry, through Jefferson County DSS.[s1]",
    "ids": [
-    "TI-3611"
-   ]
+    "JE-4790"
+   ],
+   "phone": "315-785-3000"
   },
   {
-   "name": "Fort Drum",
-   "text": "Service members, families and DoD civilians can get lease reviews and help with an off-post housing search from Fort Drum's Housing Services Office, (315) 772-9397; on-post housing is through the Army Housing Office, (315) 772-3008.[s4] See the Hub's Fort Drum Housing Services Office page.",
+   "name": "Fort Drum: living off post",
+   "text": "Lease checks and help finding a rental.[s4]",
    "ids": [
-    "JE-10556",
-    "JE-7417",
+    "JE-10556"
+   ],
+   "phone": "315-772-9397"
+  },
+  {
+   "name": "Fort Drum: living on post",
+   "text": "Army housing.[s4]",
+   "ids": [
     "JE-5612"
-   ]
+   ],
+   "phone": "315-772-3008"
   },
   {
-   "name": "Families with kids in school",
-   "text": "Hub cards list the NYS-TEACHS helpline for families who are homeless or in temporary housing, for school enrollment and transportation questions; see its own page.",
+   "name": "Fort Drum: Army Community Housing",
+   "text": "Our listing says Clark Hall, second floor, Monday to Friday, 7:30 AM to 4 PM.",
+   "ids": [
+    "JE-7417"
+   ],
+   "phone": "315-772-6668"
+  },
+  {
+   "name": "NYS-TEACHS",
+   "text": "Keeps kids in school when a family has no home. From our listing.",
    "ids": [
     "TI-4495"
-   ]
-  },
-  {
-   "name": "Other Broome doors on the Hub",
-   "text": "Hub cards also list Metro Interfaith housing counseling, the YMCA residence, the Broome County Office for Aging's senior housing help, the City of Binghamton's housing office, NYSDOT relocation help for people moved by a highway project, and the National Runaway Safeline; each has its own page.",
-   "ids": [
-    "P-25433",
-    "P-25893",
-    "P-5128",
-    "P-26166",
-    "P-5076",
-    "P-25998"
-   ]
+   ],
+   "phone": "800-388-2014"
   }
  ],
  "locations": [],
- "help": [],
- "what_to_bring": [
-  "Photo ID if you have it",
-  "Proof of income or benefits",
-  "Any eviction or discharge papers"
+ "help": [
+  "Call Metro Interfaith, 607-723-0723, and ask for a housing counselor.[s5]"
  ],
- "situations": [
-  "Homeless and need to get on the list for housing",
-  "Want to leave a nursing home",
-  "New to Fort Drum and need an apartment"
+ "what_to_bring": [],
+ "situations": [],
+ "call_ahead": [
+  "Ask each place how long until you talk to a person."
  ],
- "call_ahead": [],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**First step:** call Metro Interfaith, **607-723-0723**, 8 AM to 4 PM, or [fill out their form](https://metrointerfaith.org/services/counseling-services/). Their housing counselors are free, for anyone, and they help you look for a rental.[s5]",
+    "**No place to sleep tonight?** Go to DSS, 36-42 Main St, Binghamton, before 4 PM. After hours, call **607-778-3885**.[s8]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Which door is yours",
+   "items": [
+    "**Homeless in Broome:** ask for a coordinated entry assessment. DSS, Family Enrichment Network, **607-723-8313**, and the YWCA, **607-772-0340**, all do it. It puts you in line for housing.[s6]",
+    "**Homeless in Jefferson:** Jefferson County DSS, 250 Arsenal St, Watertown, **315-785-3000**.[s1]",
+    "**60 or older:** Office for Aging, **607-778-2411**.[s7]",
+    "**A disability:** Southern Tier Independence Center, **607-724-2111**.[s7]",
+    "**In a nursing home and want out:** Open Doors, **844-545-7108**. You need Medicaid, and to have been there about 60 days.[s2]",
+    "**Army at Fort Drum:** Housing Services, **315-772-9397**. They'll read a lease before you sign.[s4]",
+    "**Kids in school and no home of your own:** NYS-TEACHS, **800-388-2014**. Your kids can stay in school."
+   ]
+  },
+  {
+   "id": "offers",
+   "h": "What a housing helper does",
+   "items": [
+    "Goes over what you can pay, and your credit.[s5]",
+    "Helps you search for a rental.[s5]",
+    "Helps with forms, and tells you which lists to get on.[s7]",
+    "They can't hand you an apartment, and they don't decide who gets Section 8."
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1.** Call the door that fits you. Say, \"I need help finding a place. Can someone work with me?\"",
+    "**2.** Fill out their form and set a time.[s5]",
+    "**3.** The same week, [get on the waiting lists](https://broome.resourcehubs.org/org/affordable-housing-applications-and-waitlists).",
+    "**4.** Ask, \"What's my next step, and who's doing it?\" before you leave.",
+    "**5.** Before you sign anything, see the place and read the lease."
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "ID, if you have it. Go even if you don't.",
+    "Proof of income: pay stubs, or letters from SSI or DSS.",
+    "Any eviction paper, or a letter from a hospital or shelter.",
+    "The most you can pay each month."
+   ]
+  },
+  {
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**DSS says no to shelter?** Ask for it in writing, and ask for an **emergency** fair hearing, **800-342-3334**. [More about shelter problems](https://broome.resourcehubs.org/org/shelter-problem-complaints).[s9][s10]",
+    "**The list for homeless housing isn't moving?** Ask whoever did your assessment, \"Is it still active? Does anything need updating?\" You can do it with another agency if one won't call back.[s6]",
+    "**Your helper left?** Ask the agency, \"Who has me now?\" and get their name before you hang up.[s6]",
+    "**Can't get anyone at one place?** Call the next one. You don't have to pick just one.[s6][s5]",
+    "**A nursing home won't help you leave?** You can call Open Doors yourself, **844-545-7108**. So can your family.[s2]",
+    "**A landlord turned you down?** If it's because you'd pay with Section 8, SSI or DSS help, that's against the law. **844-697-3471**.[s11][s12]",
+    "**You have a disability and need something changed?** Southern Tier Independence Center, **607-724-2111**, helps people find homes that work for them.[s7]",
+    "**Write down** each place you called, the name, the date and what happens next.[s6]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "**Behind on rent?** [Who can help pay](https://broome.resourcehubs.org/org/local-help-with-rent-and-bills).",
+    "**A mental illness?** [Housing with support](https://broome.resourcehubs.org/org/supportive-housing).",
+    "**Need a cheap room?** The YMCA, **607-772-0560**.",
+    "**Landlord trouble?** [Your rights as a renter](https://broome.resourcehubs.org/org/renters-rights-and-tenant-help)."
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You got an eviction notice](https://broome.resourcehubs.org/situations/guide/eviction.html): court papers, and what to do that day.",
+    "[My landlord won't return my security deposit](https://broome.resourcehubs.org/situations/guide/security-deposit.html): help with move-in money.",
+    "[You need an apartment](https://broome.resourcehubs.org/situations/guide/find-apartment.html): how to look, and what to watch for.",
+    "[I'm sleeping in my car](https://broome.resourcehubs.org/situations/guide/sleeping-in-car.html): safe places, and who to call."
+   ]
+  }
+ ],
  "sources": [
   {
    "t": "North Country Homeless Services — I'm Experiencing Homelessness",
@@ -112,6 +267,61 @@
    "url": "https://home.army.mil/drum/about/Garrison/directorate-public-works/housing-division",
    "kind": "official",
    "checked": "2026-12-24"
+  },
+  {
+   "t": "Metro Interfaith: free housing counseling",
+   "url": "https://metrointerfaith.org/services/counseling-services/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Greater Opportunities: who can do your housing assessment",
+   "url": "https://greaterops.org/family-individual-social-programs/shelter-plus-care",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County Office for Aging: services guide",
+   "url": "http://broomecountyny.gov/wp-content/uploads/dept/senior/OFA%20Masters/OFA_ElderServicesGuide_2022_Web.pdf",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS: back rent and emergency housing",
+   "url": "https://www.broomecountyny.gov/dss/assistance/ta",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawHelpNY: what is a fair hearing",
+   "url": "https://lawhelpny.org/resource/what-fair-hearing",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "LawHelpNY: ask for a fair hearing",
+   "url": "https://lawhelpny.org/guide/benefits-denied-request-fair-hearing",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "NY Division of Human Rights: income discrimination in housing",
+   "url": "https://dhr.ny.gov/system/files/documents/2024/04/nysdhr-income-source-discrimination.pdf",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "NY Division of Human Rights: how to report, 2026",
+   "url": "https://dhr.ny.gov/system/files/documents/2026/07/2026-genda-guidance_2.pdf",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "City of Binghamton: housing resources",
+   "url": "https://www.binghamton-ny.gov/government/departments/hud-administration-housing/community-housing-resources",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
   }
- ]
+ ],
+ "own_ids": []
 }

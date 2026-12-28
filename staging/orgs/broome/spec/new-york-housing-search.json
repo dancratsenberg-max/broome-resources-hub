@@ -1,7 +1,7 @@
 {
  "name": "New York Housing Search, look for a cheaper apartment",
  "area": "Housing and shelter",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 28, 2026",
  "lead": "**This is the state's free list of affordable apartments. Search it, and apply for some right on the site.**[s1] Go to **[housingsearch.hcr.ny.gov](https://housingsearch.hcr.ny.gov)**.",
  "infobox": [
   [
@@ -26,18 +26,35 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**First step:** type in Binghamton, Endicott or Johnson City. Pick your rent and how many bedrooms.",
-    "**Make an account.** Then you fill out your information once, and use it again for the next one.[s1]",
-    "**Get on more than one list.** Waits are long. Apply everywhere you'd live."
+    "**First step:** open [New York Housing Search](https://housingsearch.hcr.ny.gov/). Put in Binghamton, or pick Broome County. Then add your family size, income and rent.[s4]",
+    "**Pick \"Open Lotteries\" and \"Open Waitlists\"** to see what's taking names now.[s4]"
    ]
   },
   {
-   "id": "find",
-   "h": "You can look for",
+   "id": "who",
+   "h": "Who it's for",
    "items": [
-    "Apartments that work for a wheelchair, or if you can't see or hear well.[s2]",
-    "What income and family size each one takes.[s2]",
-    "Lotteries and waiting lists.[s2]"
+    "**Anybody looking for a cheaper place. It's free.** Each apartment has its own income range. Some take very low incomes, and some are for people who make more.[s4]",
+    "**62 or older, or need a place that works for a wheelchair, hearing or sight?** There are filters for those.[s4]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Make an NY.gov account.** Your information gets saved, so you don't type it again for each one.[s1][s4]",
+    "**2. Check the due date and income range** on each one.[s4]",
+    "**3. Apply on the site,** or follow the steps on that apartment's page.[s1]",
+    "**4. Lottery?** They draw names, so it doesn't matter who's first. **Waiting list?** Get on it as early as you can.[s4]",
+    "**5. Get on more than one.**[s4]",
+    "**6. Keep your phone and email up to date** in the account.[s4]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**How many people, what everybody makes, and the most rent you can pay.**[s4]"
    ]
   },
   {
@@ -45,6 +62,29 @@
    "h": "The old site is gone",
    "items": [
     "NYHousingSearch.gov closed in May 2025.[s3] If a flyer sends you there, use the new one."
+   ]
+  },
+  {
+   "id": "unstuck",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**The site won't work, or you have no computer?** Use one at the library. For one apartment, call the number on its page and ask for a paper form.[s1]",
+    "**The list is closed?** Ask when it opens, and pick another one. \"Open Waitlists\" is one of the filters.[s4]",
+    "**You applied and heard nothing?** The building runs the list, not the state. Call the building and ask, \"Did you get it, and what number am I?\"[s3][s4]",
+    "**Lost a lottery?** Ask if there's a waiting list after it. Then try the next one.[s4]",
+    "**Turned down?** Ask for the reason in writing, and how to fight it. If it's about your record, your credit or a disability, call Legal Aid, **607-231-5900**.[s5]",
+    "**Need a place this week?** This is too slow. Go to DSS, or see below.[s6]",
+    "**Write down** each place you applied, the date, and any number they gave you.[s4]"
+   ]
+  },
+  {
+   "id": "stuck",
+   "h": "Other places that can help",
+   "items": [
+    "[Binghamton Housing Authority](https://broome.resourcehubs.org/org/binghamton-housing-authority): rent that goes by what you make.",
+    "[Applying for affordable housing and getting on waitlists](https://broome.resourcehubs.org/org/affordable-housing-applications-and-waitlists): more local lists.",
+    "[Rental Supplement Program, help with rent after a shelter or motel](https://broome.resourcehubs.org/org/rental-supplement-program-broome): if you're in a shelter or motel.",
+    "[Behind on rent? Eviction prevention help (Broome, Tioga, Jefferson)](https://broome.resourcehubs.org/org/eviction-prevention): keep the place you have."
    ]
   },
   {
@@ -84,26 +124,6 @@
  "call_ahead": [
   "**Anyone who wants gift cards or cash before you see the place is a scammer.** Walk away."
  ],
- "sources": [
-  {
-   "t": "New York Homes and Community Renewal: find affordable housing",
-   "url": "https://hcr.ny.gov/find-affordable-housing",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  },
-  {
-   "t": "New York Homes and Community Renewal: new website, October 2025",
-   "url": "https://hcr.ny.gov/news/new-york-state-homes-and-community-renewal-announces-new-website-new-yorkers-searching",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  },
-  {
-   "t": "NYHousingSearch.gov: closing notice",
-   "url": "https://www.nyhousingsearch.gov",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
-  }
- ],
  "aka": [
   "NYHousingSearch",
   "MyHousingSearch",
@@ -131,5 +151,44 @@
  "listing_ids": [
   "P-7679",
   "P-1329"
- ]
+ ],
+ "sources": [
+  {
+   "t": "New York Homes and Community Renewal: find affordable housing",
+   "url": "https://hcr.ny.gov/find-affordable-housing",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "New York Homes and Community Renewal: new website, October 2025",
+   "url": "https://hcr.ny.gov/news/new-york-state-homes-and-community-renewal-announces-new-website-new-yorkers-searching",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "NYHousingSearch.gov: closing notice",
+   "url": "https://www.nyhousingsearch.gov",
+   "kind": "public",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "New York Housing Search",
+   "url": "https://housingsearch.hcr.ny.gov/",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Legal Aid Society of Mid-New York, Binghamton",
+   "url": "https://www.lasmny.org/about/office-locations/binghamton/",
+   "kind": "org",
+   "checked": "Dec 28, 2026"
+  },
+  {
+   "t": "Broome County DSS: Temporary Assistance and back rent",
+   "url": "https://www.broomecountyny.gov/dss/assistance/ta",
+   "kind": "public",
+   "checked": "Dec 28, 2026"
+  }
+ ],
+ "own_ids": []
 }
