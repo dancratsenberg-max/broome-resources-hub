@@ -17,11 +17,13 @@ function cards(html){
   doc.querySelectorAll('details.lrow').forEach(function(c){
     var it={id:c.id,n:txt((c.querySelector('summary b')||{}).innerHTML||'')},rest=[];
     try{it.sch=JSON.parse(c.getAttribute('data-schedule')||'[]')}catch(e){it.sch=[]}
+    var st=c.querySelector('summary a[href^="tel:"]');if(st)it.p=txt(st.innerHTML);
     c.querySelectorAll('.lrowbody > p').forEach(function(p){
       var h=p.innerHTML,t=txt(h);
       if(/Save to My List/.test(t))return;
       if(/^<b>Served:<\/b>/.test(h)){it.s=t.replace('Served:','').trim();return}
-      if(h.indexOf('tel:')>=0&&!it.p){it.p=t;return}
+      /* Dec 28 Sarge (Tally hotline item 4): the phone is the listing's own number line, never a description that mentions a number */
+      if(/^\s*(<a [^>]*href="tel:[^"]*"[^>]*>[^<]*<\/a>[\s,;\/]*(or)?[\s,;\/]*)+$/i.test(h)){if(!it.p)it.p=t;return}
       var a=p.querySelector('a[href^="http"]');if(a&&!it.w){it.w=a.getAttribute('href');return}
       if(t.indexOf('@')>=0&&t.indexOf(' ')<0){it.e=t;return}
       rest.push(t);

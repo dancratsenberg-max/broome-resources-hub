@@ -125,7 +125,7 @@
     var body = card.querySelector('.lrowbody') || card;
     var name = (card.querySelector('summary b') || card.querySelector('b') || {}).textContent || 'this listing';
     var ps = [].slice.call(body.querySelectorAll('p'));
-    var tel = body.querySelector('a[href^="tel:"]'), addr = '', slots = null, hoursText = '';
+    var tel = card.querySelector('summary a[href^="tel:"]') || body.querySelector('a[href^="tel:"]'), addr = '', slots = null, hoursText = '';
     var sched = card.getAttribute('data-schedule');
     if (sched && sched !== '[]') {
       try { var arr = JSON.parse(sched); var sl = []; arr.forEach(function (x) { var a = /^(\d\d):(\d\d)$/.exec(x.start || ''), b = /^(\d\d):(\d\d)$/.exec(x.end || ''); if (a && b && +x.day >= 0 && +x.day <= 6) { var A = +a[1] * 60 + +a[2], B = +b[1] * 60 + +b[2]; if (A < B) sl.push({ day: +x.day, a: A, b: B }); } }); if (sl.length === arr.length) slots = sl; } catch (e) {}
