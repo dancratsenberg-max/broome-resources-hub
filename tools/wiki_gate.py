@@ -73,7 +73,9 @@ def grade(s, masters):
             unnamed.append(i)
     if unnamed:
         gaps.append(f'named({len(unnamed)}/{len(ids)})')
-    lines = [x for x in items[1:] if len(x) > 25]
+    skip = set(s.get('help') or []) | {x for sec in s.get('sections') or [] if sec.get('id') in ('situations', 'see', 'related') for x in sec.get('items', [])}
+    if isinstance(s.get('call_ahead'), str): skip.add(s['call_ahead'])
+    lines = [x for x in items[1:] if len(x) > 25 and x not in skip]   # trigger phrases, situation links and the call-ahead line need no [sN]
     uncited = [x for x in lines if not CITE.search(x)]
     bad = {int(n) for n in CITE.findall(body) if int(n) > len(s.get('sources') or [])}
     if uncited or bad:
