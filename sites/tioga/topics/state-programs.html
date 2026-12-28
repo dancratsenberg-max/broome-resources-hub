@@ -398,7 +398,7 @@ function fillList(el){
  const no=el.dataset.no,vl=el.querySelector('.vl');if(!vl)return;
  const items=shelfItems(no),H=38;vl.style.height=Math.max(Math.min(items.length,9),1)*H+'px';
  el.querySelector('.vc').textContent=`${items.length.toLocaleString()} shown`;
- const draw=()=>{const a=Math.floor(vl.scrollTop/H),b=Math.min(items.length,a+Math.ceil(vl.clientHeight/H)+4);let h=`<div style="height:${items.length*H}px"></div>`;for(let i=a;i<b;i++)h+=`<button style="top:${i*H}px" data-id="${esc(items[i].id)}" title="${esc(items[i].n)}">${esc(items[i].n)}</button>`;if(!items.length)h='<p class="empty">No matches in this topic.</p>';vl.innerHTML=h};
+ const draw=()=>{const a=Math.floor(vl.scrollTop/H),b=Math.min(items.length,a+Math.ceil(vl.clientHeight/H)+4);let h=`<div style="height:${items.length*H}px"></div>`;for(let i=Math.max(0,a);i<b;i++)if(items[i])h+=`<button style="top:${i*H}px" data-id="${esc(items[i].id)}" title="${esc(items[i].n)}">${esc(items[i].n)}</button>`;if(!items.length)h='<p class="empty">No matches in this topic.</p>';vl.innerHTML=h};
  vl.onscroll=draw;draw()}
 
 function renderChips(){const c=[];if(st.q)c.push(['q',`“${st.q}”`]);if(st.shelf)c.push(['shelf',(SHELVES.find(x=>x.no===st.shelf)||{}).label||'']);if(st.town)c.push(['town',st.town]);if(st.day||st.tod)c.push(['day',BRHSchedule.describe(when())]);if(st.local)c.push(['local','Tioga only']);if(st.phone)c.push(['phone','Has phone']);
