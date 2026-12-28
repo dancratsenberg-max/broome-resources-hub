@@ -79,6 +79,10 @@ def connect_sitemap(c, slugs):
     base = re.search(r'<loc>(https://[^/<]+)/?</loc>', t).group(1)
     t = re.sub(r'\s*<url><loc>' + re.escape(base) + r'/org/[^<]*</loc></url>', '', t)
     add = ''.join(f'\n  <url><loc>{base}/org/{s}.html</loc></url>' for s in [''] + slugs).replace('/org/.html', '/org/')
+    t = re.sub(r'\s*<url><loc>[^<]*/situations/guide/[^<]*</loc></url>', '', t)
+    gd = os.path.join(ROOT, 'sites', c, 'situations', 'guide')
+    if os.path.isdir(gd):  # Dec 28: situation guides were missing from every sitemap
+        add += ''.join(f'\n  <url><loc>{base}/situations/guide/{f}</loc></url>' for f in sorted(os.listdir(gd)) if f.endswith('.html'))
     t = t.replace('\n</urlset>', add + '\n</urlset>')
     # Dec 28 (Gus audit): Pages 308-redirects .html to the clean path, and the bare apex
     # 301s to broome. List only final URLs, on the county's own host, once each.
