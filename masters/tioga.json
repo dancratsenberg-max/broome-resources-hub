@@ -23042,7 +23042,10 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "merged_from": [
+   "TI-2660"
+  ]
  },
  {
   "id": "TI-0593",
@@ -101475,9 +101478,9 @@
   "name": "TIOGA FIRE COMPANY INC #1",
   "category": "Emergency medical services",
   "county": "Tioga",
-  "town": "Tioga Center",
-  "address": "60 Fifth Avenue, Tioga Center, NY 13845",
-  "phone": "607-687-4102",
+  "town": "Barton",
+  "address": "60 5TH AVENUE, BARTON 13734",
+  "phone": "607-687-4818",
   "source": "https://opengovny.com/fire-department/54011",
   "description": "Ambulance, Land Transport",
   "hours": "",
@@ -101517,7 +101520,11 @@
   "refresh_card": true,
   "address_was": "60 5TH AVENUE, BARTON 13734",
   "phone_was": "607-687-4818",
-  "fix_note": "Dec 28: Tioga Fire Co #1 is the Tioga Center VFD, 60 Fifth Ave (radio/waymark records, IRS PO Box 185 Tioga Center 13845); phone 607-687-4102 from the NYS DHSES/OFPC registry listing. Old 4818 unproven."
+  "fix_note": "Dec 28: Tioga Fire Co #1 is the Tioga Center VFD, 60 Fifth Ave (radio/waymark records, IRS PO Box 185 Tioga Center 13845); phone 607-687-4102 from the NYS DHSES/OFPC registry listing. Old 4818 unproven.",
+  "phone_was_registry": "607-687-4102",
+  "merged_into": "TI-0592",
+  "pulled": true,
+  "pull_reason": "Dec 28 Sarge: duplicate of TI-0592 (Tioga Center Fire Department); dept's own site prints 607-687-4818 and 60 5th Ave, Barton 13734. Registry 4102 not used."
  },
  {
   "id": "TI-2661",
