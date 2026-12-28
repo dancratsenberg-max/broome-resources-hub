@@ -28638,10 +28638,15 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "community-organizations-leaders-and-groups--service-clubs"
+   "legal-help-and-rights--mediation"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "shelves_was": [
+   "community-organizations-leaders-and-groups--service-clubs"
+  ],
+  "fix_note": "Moved from Service clubs to the Mediation shelf (Dec 28, 2026).",
+  "refresh_card": true
  },
  {
   "id": "TI-0734",
@@ -132239,7 +132244,9 @@
   },
   "overview": "This page is for Frank H. Hiscock Legal Aid Society. The provided text does not describe what it does.",
   "checked_url": "https://www.lawhelpny.org/organization/frank-h-hiscock-legal-aid-society",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": "Wrong county: Hiscock Legal Aid is a Syracuse/Onondaga provider; its state ONA regions (dos.ny.gov/ona-legal-counsels, read Dec 28, 2026) are Mohawk Valley, Central NY and North Country, not Tioga.",
+  "refresh_card": true
  },
  {
   "id": "TI-3530",
@@ -133998,7 +134005,7 @@
   "category": "Health advocacy",
   "county": "Tioga",
   "town": "Olean",
-  "address": "103 South Barry Street, Olean, NY 14760",
+  "address": "902 Taber Street, Suite 1, Ithaca, NY 14850",
   "phone": "(607) 273-3667",
   "source": "https://www.lawny.org/CommunityHealthAdvocates",
   "description": "Health Insurance Information/Counseling, Legal Services",
@@ -134026,7 +134033,10 @@
   "placed_by": "",
   "website_was": "https://www.lawny.org/CommunityHealthAdvocates",
   "town_source": "read from the listing address (Dec 14)",
-  "search_refresh": true
+  "search_refresh": true,
+  "address_was": "103 South Barry Street, Olean, NY 14760",
+  "fix_note": "Address corrected to LawNY's Ithaca office, which serves Tioga (lawny.org, read Dec 28, 2026); the old address was LawNY's Olean office.",
+  "refresh_card": true
  },
  {
   "id": "TI-3581",
@@ -179906,7 +179916,9 @@
   "date_checked": "2026-12-22",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane RL2 Dec 22",
-  "hide_street": false
+  "hide_street": false,
+  "pulled": "Wrong county: LSCNY's 13-county core service area (lhny.probono.net/organization/legal-services-of-central-new-york-inc, read Dec 28, 2026) doesn't include Tioga. Tioga's civil legal aid is LawNY's Ithaca office.",
+  "refresh_card": true
  },
  {
   "id": "TI-4770",
