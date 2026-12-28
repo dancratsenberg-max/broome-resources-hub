@@ -25186,17 +25186,17 @@
 {
 "id": "P-1049",
 "name": "Valley Dental Pediatrics",
-"category": "Pediatrics",
+"category": "Dental, Vision & Hearing",
 "county": "Broome",
 "town": "Vestal",
 "address": "139 North Jensen Road, Vestal, NY 13850",
-"phone": "607-754-3903",
+"phone": "607-754-3903; Fax 607-748-4181",
 "source": "https://www.valleydentalpediatrics.com/",
 "description": "Pediatric dental service.",
 "hours": "",
 "schedule": null,
-"lane": "Healthcare",
-"sub": "Pediatrics",
+"lane": "Dental, Vision & Hearing",
+"sub": "Dentists",
 "delivery": null,
 "title": "Valley Dental Pediatrics",
 "what": "Pediatric dental service.",
@@ -25211,6 +25211,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
+"dental-vision-and-hearing--dentists",
 "healthcare--pediatrics"
 ],
 "date_checked": "2026-12-14",
@@ -25225,7 +25226,18 @@
 "Crowns"
 ],
 "checked_url": "https://www.valleydentalpediatrics.com/",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"phone_was": "607-754-3903",
+"shelves_was": [
+"healthcare--pediatrics"
+],
+"lane_was": "Healthcare",
+"sub_was": "Pediatrics",
+"merged_from": [
+"P-28241"
+],
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: merged duplicate P-28241 (same name, address, phone, website; Juno Job 3 cleared); kept its fax; now on Dentists + Pediatrics."
 },
 {
 "id": "P-10490",
@@ -530899,7 +530911,7 @@
 "county": "Broome",
 "town": "Johnson City",
 "address": "515 Columbia Dr, Johnson City",
-"phone": "607-770-1122",
+"phone": "607-770-1122; Fax 607-770-1176",
 "source": "https://www.columbiadentalgrp.com/",
 "description": "Dental practice formed in 2020 by the merger of two Johnson City practices, offering modern comprehensive dental care including 3-D Cone Beam CT, digital impressions, clear orthodontic aligners, dental implants, cosmetic dentistry and sleep apnea treatment",
 "hours": "Mon-Thu 8:00 AM-5:00 PM; Fri 7:30 AM-12:00 PM",
@@ -530954,10 +530966,12 @@
 "moved_from": [
 "healthcare--primary-care"
 ],
-"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists.",
+"fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists. | Dec 27 Sarge: fax carried over from merged duplicate P-28175 (Juno caution 2).",
 "merged_from": [
 "P-28175"
-]
+],
+"phone_was": "607-770-1122",
+"refresh_card": true
 },
 {
 "id": "P-22541",
@@ -1023506,7 +1023520,13 @@
 "Preventive care for children and teens"
 ],
 "entry_note": "R1 Batch 099",
-"website_check": "found Dec 2026 no-website pass, own source: https://www.valleydentalpediatrics.com/"
+"website_check": "found Dec 2026 no-website pass, own source: https://www.valleydentalpediatrics.com/",
+"pulled": true,
+"merged_into": "P-1049",
+"pull_reason": "Dec 27 Sarge: duplicate of P-1049 Valley Dental Pediatrics (Juno Job 3 cleared); fax carried over.",
+"moved_from": [
+"dental-vision-and-hearing--dentists"
+]
 },
 {
 "id": "P-28242",
