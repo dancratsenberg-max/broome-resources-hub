@@ -644339,7 +644339,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "21 New St, Binghamton, NY 13903",
-  "phone": "(607) 723-0582",
+  "phone": "607-723-0723",
   "source": "https://metrointerfaith.org",
   "description": "HUD-approved housing counseling: first-time homebuyer, default, budget and credit, rental counseling and relocation, and reverse mortgage information",
   "hours": "",
@@ -644377,7 +644377,10 @@
     "Licensed by the NYS Department of Health as a enriched housing program; operator: Metro Interfaith Housing Management Corporation."
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "phone_was": "(607) 723-0582",
+  "fix_note": "Dec 28 (Benny): phone from Metro Interfaith's own housing counseling page.",
+  "refresh_card": true
  },
  {
   "id": "P-25434",
@@ -663081,8 +663084,8 @@
   "category": "Supportive housing",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "21 New Street, Binghamton, NY 13903",
-  "phone": "(607) 772-6766 (Main)",
+  "address": "316 Glenwood Rd, Binghamton, NY",
+  "phone": "607-798-8156",
   "source": "https://metrointerfaith.org/housing/voa-living-center/",
   "description": "Residential Housing Options",
   "hours": "",
@@ -663110,7 +663113,11 @@
   "overview": "The page is for VOA Living Center, listed on Metro Interfaith Housing Management and Counseling’s website.",
   "checked_url": "https://metrointerfaith.org/housing/voa-living-center/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "address_was": "21 New Street, Binghamton, NY 13903",
+  "phone_was": "(607) 772-6766 (Main)",
+  "fix_note": "Dec 28 (Benny, via Gus audit): VOA Living Center is at 316 Glenwood Rd; 21 New St is Metro Interfaith office.",
+  "refresh_card": true
  },
  {
   "id": "P-25855",
@@ -684120,7 +684127,9 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://www.centraladvantage.org/",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 28 (Benny b61): Central Baptist Christian Academy closed after the 2025-26 school year."
  },
  {
   "id": "P-26340",

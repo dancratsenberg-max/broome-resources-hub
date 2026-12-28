@@ -76,12 +76,27 @@ def connect_sitemap(c, slugs):
     """Add /org/ and every live org page to sitemap.xml (old /org/ entries replaced)."""
     p = os.path.join(ROOT, 'sites', c, 'sitemap.xml')
     t = open(p, encoding='utf-8').read()
-    base = re.search(r'<loc>(https://[^/<]+)/</loc>', t).group(1)
+    base = re.search(r'<loc>(https://[^/<]+)/?</loc>', t).group(1)
     t = re.sub(r'\s*<url><loc>' + re.escape(base) + r'/org/[^<]*</loc></url>', '', t)
     add = ''.join(f'\n  <url><loc>{base}/org/{s}.html</loc></url>' for s in [''] + slugs).replace('/org/.html', '/org/')
     t = t.replace('\n</urlset>', add + '\n</urlset>')
+    # Dec 28 (Gus audit): Pages 308-redirects .html to the clean path, and the bare apex
+    # 301s to broome. List only final URLs, on the county's own host, once each.
+    host = f'https://{c}.resourcehubs.org'
+    def fix(m):
+        u = re.sub(r'^https://(?:[a-z]+\.)?resourcehubs\.org', host, m.group(1))
+        u = re.sub(r'/index\.html$', '/', u)
+        u = re.sub(r'\.html$', '', u)
+        return u
+    seen, out = set(), []
+    for m in re.finditer(r'<url><loc>([^<]+)</loc></url>', t):
+        u = fix(m)
+        if u not in seen:
+            seen.add(u); out.append(f'  <url><loc>{u}</loc></url>')
+    t = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(out) + '\n</urlset>\n'
     open(p, 'w', encoding='utf-8').write(t)
-    return len(slugs) + 1
+    open(os.path.join(ROOT, 'sites', c, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {host}/sitemap.xml\n')
+    return len(out)
 
 
 if __name__ == '__main__':
