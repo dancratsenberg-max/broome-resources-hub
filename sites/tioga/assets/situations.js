@@ -90,7 +90,7 @@ Promise.all([fetch(R+'/data/situations-all.json').then(function(r){return r.json
  if(p.get('area')){var i=D.folders.map(function(f){return f.name}).indexOf(p.get('area'));if(i>=0){view.f=i;press('#folders [data-f]',document.querySelector('[data-f="'+i+'"]'))}}
  render();
  if(location.hash){var el=document.querySelector(location.hash);el&&setTimeout(function(){el.focus();el.scrollIntoView()},120)}
-}).catch(function(){$('#list').innerHTML='<p>Situations could not load. <a href="/door/101-situations.html">Open them on the current Hub</a>.</p>'});
+}).catch(function(){$('#list').innerHTML='<p>Situations could not load. <a href="/situations/">Open them on the current Hub</a>.</p>'});
 $('#folders').addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(!b)return;view.f=+b.dataset.f;press('#folders [data-f]',b);apply()});
 $('#doors').addEventListener('click',function(e){var b=e.target.closest('[data-door]');if(!b)return;view.door=view.door===b.dataset.door?'':b.dataset.door;press('#doors [data-door]',view.door?b:null);apply()});
 $('#hrn-tiles').addEventListener('click',function(e){var b=e.target.closest('[data-tile]');if(!b)return;view.tile=b.dataset.tile;view.f=-1;view.door='';view.q='';$('#sit-search-input').value='';press('#folders [data-f]',document.querySelector('[data-f="-1"]'));press('#doors [data-door]',null);apply();

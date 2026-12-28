@@ -28,4 +28,6 @@ def convert(p, top):
 if __name__ == '__main__':
     for c in sys.argv[1:] or ['broome', 'tioga', 'jefferson']:
         top, _ = shell_parts(c)
-        print(c, convert(f'sites/{c}/door/101-situations.html', top))
+        p = f'sites/{c}/door/101-situations.html'
+        if 'data-retired-101' in open(p, encoding='utf-8').read(): print(c, 'retired (Dec 28)'); continue
+        print(c, convert(p, top))

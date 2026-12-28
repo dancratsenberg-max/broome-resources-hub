@@ -60,6 +60,7 @@ def main(c):
         if r.get('pulled'): continue
         for s in r.get('shelves') or []: by.setdefault(s, []).append(r)
     p = f'sites/{c}/door/101-situations.html'; h = open(p, encoding='utf-8').read()
+    if 'data-retired-101' in h: return 'retired (Dec 28): Find My Situation is the only entry'
     filled = 0; folders_linked = 0
     def card(m):
         nonlocal filled, folders_linked
