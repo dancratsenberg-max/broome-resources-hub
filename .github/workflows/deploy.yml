@@ -85,6 +85,11 @@ jobs:
           else
             echo "::error::target must be proof or production"; exit 1
           fi
+      - name: Stamp Sentry release (commit SHA)
+        if: startsWith(steps.pick.outputs.dir, 'sites/')
+        run: |
+          f="${{ steps.pick.outputs.dir }}/assets/telemetry.js"
+          if [ -f "$f" ]; then sed -i "s/__SENTRY_RELEASE__/${GITHUB_SHA}/" "$f"; grep -q "${GITHUB_SHA}" "$f"; echo "Sentry release: ${GITHUB_SHA}"; fi
       - name: Wipe guard (production only)
         if: env.TARGET != 'proof'
         run: python3 tools/deploy_guard.py "${{ steps.pick.outputs.dir }}"

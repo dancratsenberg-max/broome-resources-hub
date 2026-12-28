@@ -46,16 +46,21 @@ def tag(c): return (SNIPPET % (IDS[c], IDS[c])).encode()
 # Dec 27 (Sarge, Deeds GA4 brief): named action events (call_tap, email_tap, directions_click, provider_click),
 # additive on every tagged page; the GA snippet above is unchanged.
 ACTIONS = b'<script defer src="/assets/ga-actions.js"></script>\n'
+# Dec 28 (Sarge, Deeds restore spec; Dan's verdicts: Sentry KEEP AND EXPAND, Clarity KEEP): one telemetry file per county.
+TELE = b'<script defer src="/assets/telemetry.js"></script>\n'
+CLARITY = {'broome': 'zs35dh06pa', 'tioga': '100cmcy4aoo', 'jefferson': '100cmyq5rki'}
 def actions(c):
     n = 0
     for p in pages(c):
         b = p.read_bytes()
-        if ACTIONS in b or not ANY_TAG.search(b): continue
+        if not ANY_TAG.search(b): continue
+        if ACTIONS in b and TELE in b: continue
         m = HEAD_END.search(b); at = m.start() if m else None
         if at is None:
             m = ANY_TAG.search(b); e = b.find(b'</script>', m.end()); e = b.find(b'</script>', e + 9); at = (e + 10 if b[e + 9:e + 10] == b'\n' else e + 9) if e > 0 else None
         if at is None: continue
-        p.write_bytes(b[:at] + ACTIONS + b[at:]); n += 1
+        add = (b'' if ACTIONS in b else ACTIONS) + (b'' if TELE in b else TELE)
+        p.write_bytes(b[:at] + add + b[at:]); n += 1
     return n
 
 def everypage(c): return sorted((pathlib.Path('sites') / c).rglob('*.html'))
@@ -95,16 +100,27 @@ def check(c):
     for p in everypage(c):
         b = p.read_bytes(); at = b.find(SHIM); first = min([i for i in (b.find(x) for x in (b'sentry-cdn', b'"clarity"', b'googletagmanager')) if i >= 0] or [len(b)])
         if b.count(SHIM) != 1 or at > first: bad.append((str(p), 'private-search.js missing, doubled or after a tracker'))
-    for p in everypage(c):   # Dan's ruling, Dec 22, 2026: Sentry and Microsoft Clarity stay off all three sites
+    # Dec 28, 2026 (Dan reversed the Dec 22 removal): trackers only through assets/telemetry.js, with its privacy conditions.
+    for p in everypage(c):
         b = p.read_bytes()
-        if b'sentry-cdn.com' in b or b'clarity.ms' in b: bad.append((str(p), 'Sentry or Clarity is back'))
+        if b'sentry-cdn.com' in b or b'clarity.ms' in b: bad.append((str(p), 'Sentry or Clarity written into a page, not via telemetry.js'))
+    t = (pathlib.Path('sites') / c / 'assets' / 'telemetry.js')
+    tb = t.read_text() if t.exists() else ''
+    need = ["sendDefaultPii:false", "CLARITY='%s'" % CLARITY[c], "COUNTY='%s'" % c, "data-clarity-mask", "/bundle.min.js", "__SENTRY_RELEASE__"]
+    for k in need:
+        if k not in tb: bad.append((str(t), 'telemetry.js missing ' + k))
+    for k in ('replay', 'Replay', 'tracing', 'tracesSampleRate', 'sendDefaultPii:true'):
+        if k in tb.split('*/', 1)[-1]: bad.append((str(t), 'telemetry.js must not have ' + k))
+    for k, i in CLARITY.items():
+        if k != c and i in tb: bad.append((str(t), 'another county Clarity ID'))
     for p in pages(c):
         b = p.read_bytes(); ids = ANY_TAG.findall(b)
         if ids != [IDS[c].encode()] or b.count(tag(c)) != 1: bad.append((str(p), ids))
         if any(i.encode() in b for k, i in IDS.items() if k != c): bad.append((str(p), 'another county ID'))
+        if b.count(TELE) != 1: bad.append((str(p), 'telemetry.js tag missing or doubled'))
     for s in SKIP:
         q = pathlib.Path('sites') / c / s
-        if q.exists() and ANY_TAG.search(q.read_bytes()): bad.append((str(q), 'must stay untagged'))
+        if q.exists() and (ANY_TAG.search(q.read_bytes()) or TELE in q.read_bytes()): bad.append((str(q), 'must stay untagged'))
     return bad
 
 if __name__ == '__main__':
