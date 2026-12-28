@@ -472042,7 +472042,7 @@
   "town": "Binghamton",
   "address": "340 Prospect St",
   "phone": "607-821-7811",
-  "source": "https://facebook.com",
+  "source": "",
   "description": "A recovery center for anyone dealing with drugs or alcohol, run by Fairview Recovery Services. It's free, with meetings, activities and people who have been there. Call 607-821-7811.",
   "hours": "",
   "schedule": null,
@@ -472052,7 +472052,7 @@
   "title": "VOICES Recovery Center (Fairview)",
   "what": "A recovery center for anyone dealing with drugs or alcohol, run by Fairview Recovery Services. It's free, with meetings, activities and people who have been there. Call 607-821-7811.",
   "who": "",
-  "website": "https://facebook.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -472071,7 +472071,10 @@
   "refresh_card": true,
   "name_was": "VOICES AA",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
-  "search_refresh": true
+  "search_refresh": true,
+  "website_was": "https://facebook.com",
+  "source_was": "https://facebook.com",
+  "fix_note": "Dec 28: website was the bare facebook.com home page, not the center; removed."
  },
  {
   "id": "P-21307",
@@ -663971,7 +663974,7 @@
   "town": "Binghamton",
   "address": "247 Court Street, Binghamton, NY 13901",
   "phone": "(607) 722-4080 (Main)",
-  "source": "https://www.frsinc.co/",
+  "source": "https://frsinc.org",
   "description": "Emergency Shelter",
   "hours": "",
   "schedule": null,
@@ -663981,7 +663984,7 @@
   "title": "Substance Abuse Hotline",
   "what": "Emergency Shelter",
   "who": "Fairview Recovery Services",
-  "website": "https://www.frsinc.co/",
+  "website": "https://frsinc.org",
   "email": "",
   "apply": "",
   "cost": "",
@@ -663999,7 +664002,10 @@
   "moved_from": [
    "housing--transitional-housing"
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "source_was": "https://www.frsinc.co/",
+  "website_was": "https://www.frsinc.co/",
+  "fix_note": "Dec 28 (Runt report, checked): frsinc.co now serves gambling spam; link replaced with Fairview Recovery Services' own site, frsinc.org. Listing kept."
  },
  {
   "id": "P-25873",
@@ -1042039,7 +1042045,7 @@
   "title": "VOICES Recovery Center (Fairview Recovery Services)",
   "what": "Free recovery community and outreach center open to anyone in or seeking recovery, their family and friends, and people who lost someone to addiction. Recovery coaches and peer advocates, daily wellness and social activities, peer support groups (in person and Zoom), sober holiday celebrations, yoga and music groups, Narcan training, and free transportation to workshops and events.",
   "who": null,
-  "website": "https://frsinc.co/services/voices-recovery-center/",
+  "website": "https://frsinc.org",
   "email": null,
   "apply": null,
   "cost": null,
@@ -1042056,7 +1042062,10 @@
   "overview": null,
   "checked_url": "https://communityopportunities.binghamton.edu/organizations/58",
   "fill_note": "Missing listing found while building the sober activities page (Dec 16). Only a \"VOICES AA\" meeting listing (P-21306) existed.",
-  "added": "Sarge Dec 16-17 situation pages"
+  "added": "Sarge Dec 16-17 situation pages",
+  "website_was": "https://frsinc.co/services/voices-recovery-center/",
+  "fix_note": "Dec 28 (Runt report, checked): frsinc.co now serves gambling spam; link replaced with Fairview Recovery Services' own site, frsinc.org. Listing kept.",
+  "refresh_card": true
  },
  {
   "id": "P-28771",
