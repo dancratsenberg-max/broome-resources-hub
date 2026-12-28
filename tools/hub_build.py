@@ -311,6 +311,7 @@ def patch_static(c, M):
             if daycare or any(st in b for st in streets):
                 for st in streets:
                     if st in b and ('day' in b.lower() or 'child' in b.lower() or daycare): b = b.replace(st, '')
+            b = re.sub(r'<p>\s*,\s*', '<p>', b)  # Dec 27: no dangling comma where a street was taken off
             if b != m.group(0): n += 1
             return b
         h2 = re.sub(r'<details class="lrow"[^>]*?\bid="(?:[a-z]+-)?r-([^"]+)".*?</details>', sub, h, flags=re.S)
