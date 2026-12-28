@@ -43,6 +43,21 @@ ANY_TAG = re.compile(rb'googletagmanager\.com/gtag/js\?id=(G-[A-Z0-9]+)')
 
 def tag(c): return (SNIPPET % (IDS[c], IDS[c])).encode()
 
+# Dec 27 (Sarge, Deeds GA4 brief): named action events (call_tap, email_tap, directions_click, provider_click),
+# additive on every tagged page; the GA snippet above is unchanged.
+ACTIONS = b'<script defer src="/assets/ga-actions.js"></script>\n'
+def actions(c):
+    n = 0
+    for p in pages(c):
+        b = p.read_bytes()
+        if ACTIONS in b or not ANY_TAG.search(b): continue
+        m = HEAD_END.search(b); at = m.start() if m else None
+        if at is None:
+            m = ANY_TAG.search(b); e = b.find(b'</script>', m.end()); e = b.find(b'</script>', e + 9); at = (e + 10 if b[e + 9:e + 10] == b'\n' else e + 9) if e > 0 else None
+        if at is None: continue
+        p.write_bytes(b[:at] + ACTIONS + b[at:]); n += 1
+    return n
+
 def everypage(c): return sorted((pathlib.Path('sites') / c).rglob('*.html'))
 
 def shim(c):
@@ -73,7 +88,7 @@ def stamp(c):
             m = TITLE_END.search(b) or META.search(b); at = m.end() if m else None
         if at is None: print(f'no head, title or meta, not tagged: {p}'); continue
         p.write_bytes(b[:at] + tag(c) + b[at:]); n += 1
-    return n
+    return n + actions(c)
 
 def check(c):
     bad = []
