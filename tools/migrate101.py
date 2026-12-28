@@ -124,5 +124,32 @@ def main():
         json.dump(data, open(f'sites/{c}/data/situations-{c}.json', 'w'), ensure_ascii=False)
     print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in rep.items()}))
 
+
+def needs(c):
+    """Step 2: split each card into the real situations it covers. Source: the desk tracker's 'also' list for
+    the card's own guide (staging/situations/broome/tracker.json; S ids are shared across counties), kept only
+    where the id exists in this county's situations-all.json. Titles join the card's search words so a
+    resident's own wording finds it. No title matching, no guessing."""
+    T = json.load(open('staging/situations/broome/tracker.json'))
+    A = {i[0]: i[1] for i in json.load(open(f'sites/{c}/data/situations-all.json'))['items']}
+    p = f'sites/{c}/data/situations-{c}.json'; d = json.load(open(p))
+    rep = {'cards': 0, 'split': 0, 'links': 0, 'unsplit': []}
+    for s in d['situations']:
+        rep['cards'] += 1
+        g = s.get('guide', '')
+        slug = os.path.basename(g)[:-5] if g.startswith('situations/guide/') else ''
+        ids = [i for i in (T.get(slug, {}).get('also') or []) if i in A]
+        if ids:
+            s['needs'] = ids
+            base = s.get('k_was', s['k']); s['k_was'] = base
+            s['k'] = base + ' ' + ' '.join(A[i] for i in ids)
+            rep['split'] += 1; rep['links'] += len(ids)
+        else:
+            rep['unsplit'].append(s['t'])
+    json.dump(d, open(p, 'w'), ensure_ascii=False)
+    json.dump(rep, open(f'reports/migrate101_needs_{c}.json', 'w'), indent=1, ensure_ascii=False)
+    print(c, {k: (len(v) if isinstance(v, list) else v) for k, v in rep.items()})
+
 if __name__ == '__main__':
-    main()
+    if '--needs' in sys.argv: needs(sys.argv[1])   # run after the carry-over; re-running the carry-over drops needs
+    else: main()
