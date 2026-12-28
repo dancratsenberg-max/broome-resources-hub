@@ -170920,7 +170920,13 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "aka": [
+   "Gurdwara Shahid Bhai Mani Singh Ji",
+   "Guru Nanak Darbar of Vestal (registered nonprofit name)"
+  ],
+  "call_ahead": "Service and langar times are not published; call (607) 239-4064.",
+  "refresh_card": true
  },
  {
   "id": "P-13807",
@@ -207016,7 +207022,14 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "merged_from": [
+   "P-21690"
+  ],
+  "aka": [
+   "Victory New Testament Fellowship International"
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-14669",
@@ -491350,7 +491363,10 @@
   },
   "town_was": "BINGHAMTON",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "merged_into": "P-14668",
+  "pull_reason": "Dec 28 (Gus Addendum 2, Deeds verified): same congregation, address and phone as New Heights Ministries Church (P-14668); Victory New Testament Fellowship International is its affiliation/legal name."
  },
  {
   "id": "P-21691",
@@ -493637,9 +493653,9 @@
   "county": "Broome",
   "town": "Windsor",
   "address": "712 NY ROUTE 79, WINDSOR",
-  "phone": "",
+  "phone": "(607) 655-2264",
   "source": "",
-  "description": "",
+  "description": "A spirituality and retreat center in Windsor, founded in 1979. No public worship services are listed.",
   "hours": "",
   "schedule": null,
   "lane": "Community Organizations, Leaders & Groups",
@@ -493648,7 +493664,7 @@
   "title": "Spiritual Center Windsor Inc",
   "what": "",
   "who": "",
-  "website": "",
+  "website": "https://spiritualcenterwindsor.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -493658,7 +493674,7 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "community-organizations-leaders-and-groups--nonprofits"
+   "faith-and-spirituality--spiritual-groups"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "",
@@ -493680,7 +493696,11 @@
   },
   "town_was": "WINDSOR",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "moved_from": [
+   "community-organizations-leaders-and-groups--nonprofits"
+  ],
+  "fix_note": "Dec 28 (Gus Addendum 2, Deeds verified): retreat center, not a congregation; moved off the worship page."
  },
  {
   "id": "P-21731",
@@ -501584,7 +501604,7 @@
   "category": "Nonprofits",
   "county": "Broome",
   "town": "Johnson City",
-  "address": "511 OAKDALE RD, JOHNSON CITY",
+  "address": "",
   "phone": "",
   "source": "",
   "description": "",
@@ -501628,7 +501648,10 @@
   },
   "town_was": "JOHNSON CITY",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "address_was": "511 OAKDALE RD, JOHNSON CITY",
+  "call_ahead": "The meeting place and times are not published. No public contact found.",
+  "fix_note": "Dec 28 (Gus Addendum 2, Deeds verified): neither 511 Oakdale Rd nor 2534 Airport Rd is confirmed by the ministry; address removed under the address rule."
  },
  {
   "id": "P-21875",
@@ -506777,7 +506800,9 @@
   },
   "town_was": "VESTAL",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 28 (Gus Addendum 2, Deeds verified): no public presence; the one public door at 2718 NY-26 is Gurdwara Shahid Bhai Mani Singh Ji (P-13806). Not merged on paper: same-entity not proven."
  },
  {
   "id": "P-21964",
@@ -835106,10 +835131,10 @@
   "category": "Nonprofits",
   "county": "Broome",
   "town": "Windsor",
-  "address": "155 Depot St, Windsor, NY 13865",
+  "address": "155 Depot St, Windsor, NY 13865 (office and mailing address, not a meeting place)",
   "phone": "",
   "source": "",
-  "description": "Religious organization (501(c)(3)) — protestant.",
+  "description": "A Windsor ministry, registered in 2025, that holds events such as the Hearts on Fire Tour stop at Windsor Bible Church. No regular public meetings are listed.",
   "hours": "",
   "schedule": null,
   "lane": "Community Organizations, Leaders & Groups",
@@ -835147,7 +835172,10 @@
      "date": "2026-12-14"
     }
    ]
-  }
+  },
+  "address_was": "155 Depot St, Windsor, NY 13865",
+  "fix_note": "Dec 28 (Gus Addendum 2, Deeds verified): event ministry; off the worship page.",
+  "refresh_card": true
  },
  {
   "id": "P-6185",
