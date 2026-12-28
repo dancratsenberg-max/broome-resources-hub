@@ -19,7 +19,7 @@ NAME = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 COUNTY = 'broome'  # set in main(); Dec 17 Sarge: one publisher for all three counties
 BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-4256|725-8196')
 # Dec 28 Dan's ruling (via Juno): crisis / mental-health / overdose pages carry 911 and 988. Veterans Crisis Line stays off everywhere.
-CRISIS_LANE = {'crisis', 'ptsd-trauma', 'naloxone-harm-reduction'}
+CRISIS_LANE = {'crisis', 'ptsd-trauma', 'naloxone-harm-reduction', 'grief-support', 'talk-to-peer'}
 LANE_BANNED = re.compile(r'(?<![\d-])741741(?![\d-])|722-4256|725-8196|838255|[Vv]eterans [Cc]risis [Ll]ine|988[^.<]{0,40}press 1')
 CREW = re.compile(r"Draft for Dan|All draft pages|page draft|crew note|for the desk|\b(?:Sarge|Maxine|Sally|Juno|Vinny|Otis)\b|\bPENDING\b|Not on the live site")
 

@@ -483,4 +483,5 @@ if __name__ == '__main__':
         import glob as _g, sub_universal as _su; _t, _f = _su.shell_parts(c)
         for _p in sorted(_g.glob(f'sites/{c}/sub/*.html')): _su.convert(_p, _t, _f)
     except Exception as _e: print('sub_universal recount failed:', _e)
+    import crisis_banner; crisis_banner.stamp(c)   # Dec 28 Dan: 911/988 on mental-health and overdose shelves, never VCL
     import wiki_disclaimer; wiki_disclaimer.disclaimer_page(c); wiki_disclaimer.stamp(c); wiki_disclaimer.quick_exit(c); import unlink_pulled; unlink_pulled.run(c)   # Dec 24 (Dan): disclaimer link on every wiki page
