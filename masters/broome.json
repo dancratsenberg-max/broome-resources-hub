@@ -300373,20 +300373,20 @@
 {
 "id": "P-16927",
 "name": "Knights of Columbus",
-"category": "Houses of worship",
+"category": "Fraternal organizations",
 "county": "Broome",
 "town": "Union",
 "address": "705 W Main St, Union, NY",
 "phone": "607-785-9494",
 "source": "http://www.olgcendicott.org/KofC",
-"description": "Roman catholic place of worship in Union.",
+"description": "Knights of Columbus council in Union.",
 "hours": "Council meeting: second Monday of the month at 7:30 p.m.; Assembly meeting: third Monday at 7:30 p.m.",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Clubs & Shared Interests",
+"sub": "Fraternal organizations",
 "delivery": null,
 "title": "Knights of Columbus",
-"what": "Roman catholic place of worship in Union.",
+"what": "Knights of Columbus council in Union.",
 "who": "",
 "website": "http://www.olgcendicott.org/KofC",
 "email": "",
@@ -300398,14 +300398,25 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"clubs-and-shared-interests--fraternal-organizations"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
 "town_source": "read from the listing address (Dec 14)",
 "overview": "Knights of Columbus Council 1839 and Capt. L.M. Barry Assembly 0725 are based at 705 West Main Street in Endicott.",
 "checked_url": "https://www.olgcendicott.org/KofC",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: was on Houses of worship; moved to clubs-and-shared-interests--fraternal-organizations."
 },
 {
 "id": "P-16928",
@@ -522237,16 +522248,13 @@
 "date_checked": "",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
-"moved_from": [
-"food-assistance--community-fridges"
-],
 "town_was": "City Of Binghamton",
 "refresh_card": true
 },
 {
 "id": "P-22307",
 "name": "Cider Mill Stage (Endicott) — 2026–27 season runs",
-"category": "Community fridges",
+"category": "Theater",
 "county": "Broome",
 "town": "Nanticoke",
 "address": "2 Nanticoke Ave",
@@ -522255,8 +522263,8 @@
 "description": "Productions at Cider Mill Stage, 2 Nanticoke Ave, Endicott: *Dracula: A Comedy of Terrors* — Nov 13–22 run · *A Christmas Carol* Sensory-Friendly performance — Dec 10, 7:30 PM (the source prints \"EDT\" — timezone label flagged, time stands) · *A Christmas Carol* — Dec 11–20 run · *Frankie and Johnny in the Clair de Lune* — Jan 29–Feb 7 run (only Jan 29–31 fall inside the current window; do not generate per-day dates from the range).",
 "hours": "Friendly performance — Dec 10, 7:30 PM",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Community fridges",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Theater",
 "delivery": null,
 "title": "Cider Mill Stage (Endicott) — 2026–27 season runs",
 "what": "Productions at Cider Mill Stage, 2 Nanticoke Ave, Endicott: *Dracula: A Comedy of Terrors* — Nov 13–22 run · *A Christmas Carol* Sensory-Friendly performance — Dec 10, 7:30 PM (the source prints \"EDT\" — timezone label flagged, time stands) · *A Christmas Carol* — Dec 11–20 run · *Frankie and Johnny in the Clair de Lune* — Jan 29–Feb 7 run (only Jan 29–31 fall inside the current window; do not generate per-day dates from the range).",
@@ -522271,7 +522279,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--public-calendars"
+"arts-culture-and-hands-on--theater"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
@@ -522286,14 +522294,21 @@
 "fill_note": "detail read from the org's own site",
 "town_source": "read from the listing address (Dec 14)",
 "moved_from": [
-"food-assistance--community-fridges",
-"food-assistance--emergency-food"
-]
+"community-information-and-media--public-calendars"
+],
+"lane_was": "Food Assistance",
+"sub_was": "Community fridges",
+"category_was": "Community fridges",
+"shelves_was": [
+"community-information-and-media--public-calendars"
+],
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: was on Community fridges; moved to arts-culture-and-hands-on--theater."
 },
 {
 "id": "P-22308",
 "name": "Trinity Memorial Church — concert slate",
-"category": "Community fridges",
+"category": "Live music",
 "county": "Broome",
 "town": "Binghamton",
 "address": "44 Main St",
@@ -522302,8 +522317,8 @@
 "description": "Concerts at Trinity Memorial, 44 Main St, Binghamton: All-Mozart Concert / Coronation Mass K317 — Nov 8, 3 PM · AGO Young Artist Recital (Guarneri, organ) — Nov 22, 5 PM.",
 "hours": "Sunday services 8:30 AM (Contemplative Eucharist) and 10:00 AM (Festive Eucharist); concerts and Evensong scheduled monthly (see Music Notes)",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Community fridges",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Live music",
 "delivery": null,
 "title": "Trinity Memorial Church — concert slate",
 "what": "Concerts at Trinity Memorial, 44 Main St, Binghamton: All-Mozart Concert / Coronation Mass K317 — Nov 8, 3 PM · AGO Young Artist Recital (Guarneri, organ) — Nov 22, 5 PM.",
@@ -522318,7 +522333,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--public-calendars"
+"arts-culture-and-hands-on--live-music"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
@@ -522340,15 +522355,22 @@
 },
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "moved_from": [
-"food-assistance--community-fridges"
+"community-information-and-media--public-calendars"
 ],
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Food Assistance",
+"sub_was": "Community fridges",
+"category_was": "Community fridges",
+"shelves_was": [
+"community-information-and-media--public-calendars"
+],
+"fix_note": "Dec 27 Sarge: was on Community fridges; moved to arts-culture-and-hands-on--live-music."
 },
 {
 "id": "P-22309",
 "name": "Firehouse Stage / Goodwill Theatre (Johnson City) — Nov–Dec 2026 slate",
-"category": "Community fridges",
+"category": "Theater",
 "county": "Broome",
 "town": "Johnson City",
 "address": "48 Willow St",
@@ -522357,8 +522379,8 @@
 "description": "At the Firehouse Stage, 48 Willow St, Johnson City: enJOY Jazz with Tony Kadleck — Nov 16, 7–9 PM · Let's Get It On: Marvin Gaye Experience — Nov 20, 7–9 PM · Better Than Never! Broadway and Beyond — Nov 21, 7–9 PM · Mason Warrington Orchestra: Jimmy Van Heusen — Nov 29, 2–4 PM · Tim & Scrooge radio play — Dec 11, 7 PM & Dec 12, 2 PM.",
 "hours": "",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Community fridges",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Theater",
 "delivery": null,
 "title": "Firehouse Stage / Goodwill Theatre (Johnson City) — Nov–Dec 2026 slate",
 "what": "At the Firehouse Stage, 48 Willow St, Johnson City: enJOY Jazz with Tony Kadleck — Nov 16, 7–9 PM · Let's Get It On: Marvin Gaye Experience — Nov 20, 7–9 PM · Better Than Never! Broadway and Beyond — Nov 21, 7–9 PM · Mason Warrington Orchestra: Jimmy Van Heusen — Nov 29, 2–4 PM · Tim & Scrooge radio play — Dec 11, 7 PM & Dec 12, 2 PM.",
@@ -522373,7 +522395,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--public-calendars"
+"arts-culture-and-hands-on--theater"
 ],
 "date_checked": "2026-12-15",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
@@ -522385,10 +522407,17 @@
 "checked_url": "https://goodwilltheatre.org/",
 "fill_note": "detail read from the org's own site",
 "moved_from": [
-"food-assistance--community-fridges"
+"community-information-and-media--public-calendars"
 ],
 "town_was": "Village Of Johnson City",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Food Assistance",
+"sub_was": "Community fridges",
+"category_was": "Community fridges",
+"shelves_was": [
+"community-information-and-media--public-calendars"
+],
+"fix_note": "Dec 27 Sarge: was on Community fridges; moved to arts-culture-and-hands-on--theater."
 },
 {
 "id": "P-2231",
@@ -522443,7 +522472,7 @@
 {
 "id": "P-22310",
 "name": "EPAC (Endicott) — late-2026 production slate",
-"category": "Community fridges",
+"category": "Theater",
 "county": "Broome",
 "town": "Endicott",
 "address": "102 Washington Ave",
@@ -522452,8 +522481,8 @@
 "description": "At the Endicott Performing Arts Center, 102 Washington Ave, Endicott: Alice in Wonderland — Nov 19–22 (per-day times not exposed) · The Nutcracker — Dec 11, 7 PM; Dec 12, 2 & 7 PM; Dec 13, 2 PM · Naughty & Nice: A Burlesque Holiday Spectacular — Dec 18 & 19, 8 PM (age restriction not stated in the source — do not label family-friendly).",
 "hours": "",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Community fridges",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Theater",
 "delivery": null,
 "title": "EPAC (Endicott) — late-2026 production slate",
 "what": "At the Endicott Performing Arts Center, 102 Washington Ave, Endicott: Alice in Wonderland — Nov 19–22 (per-day times not exposed) · The Nutcracker — Dec 11, 7 PM; Dec 12, 2 & 7 PM; Dec 13, 2 PM · Naughty & Nice: A Burlesque Holiday Spectacular — Dec 18 & 19, 8 PM (age restriction not stated in the source — do not label family-friendly).",
@@ -522468,16 +522497,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--public-calendars"
+"arts-culture-and-hands-on--theater"
 ],
 "date_checked": "",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "moved_from": [
-"food-assistance--community-fridges"
+"community-information-and-media--public-calendars"
 ],
 "town_was": "Village Of Endicott",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Food Assistance",
+"sub_was": "Community fridges",
+"category_was": "Community fridges",
+"shelves_was": [
+"community-information-and-media--public-calendars"
+],
+"fix_note": "Dec 27 Sarge: was on Community fridges; moved to arts-culture-and-hands-on--theater."
 },
 {
 "id": "P-22311",
@@ -522541,10 +522577,6 @@
 "overview": "The site identifies the Village of Endicott.",
 "checked_url": "https://endicottny.gov",
 "fill_note": "detail read from the org's own site",
-"moved_from": [
-"food-assistance--community-fridges",
-"food-assistance--emergency-food"
-],
 "address_source": "per the Village of Endicott's own America 250 scavenger-hunt booklet and the society's Nov 2026 event flye"
 },
 {
@@ -522592,16 +522624,13 @@
 "checked_url": "https://cce.cornell.edu/broome",
 "fill_note": "detail read from the org's own site",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
-"moved_from": [
-"food-assistance--community-fridges"
-],
 "town_was": "City Of Binghamton",
 "refresh_card": true
 },
 {
 "id": "P-22313",
 "name": "Binghamton Philharmonic — fall/winter slate",
-"category": "Community fridges",
+"category": "Live music",
 "county": "Broome",
 "town": "Binghamton",
 "address": "223 State St",
@@ -522610,8 +522639,8 @@
 "description": "Live orchestra and chamber music concerts. Kids 17 and under get in free. This card lists the fall and winter shows. Check dates before you go.",
 "hours": "Mon - Fri 10am–4pm or by appointment",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Community fridges",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Live music",
 "delivery": null,
 "title": "Binghamton Philharmonic — fall/winter slate",
 "what": "Live orchestra and chamber music concerts. Kids 17 and under get in free. This card lists the fall and winter shows. Check dates before you go.",
@@ -522626,7 +522655,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--public-calendars"
+"arts-culture-and-hands-on--live-music"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
@@ -522653,11 +522682,18 @@
 ]
 },
 "moved_from": [
-"food-assistance--community-fridges"
+"community-information-and-media--public-calendars"
 ],
 "town_was": "City Of Binghamton",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Food Assistance",
+"sub_was": "Community fridges",
+"category_was": "Community fridges",
+"shelves_was": [
+"community-information-and-media--public-calendars"
+],
+"fix_note": "Dec 27 Sarge: was on Community fridges; moved to arts-culture-and-hands-on--live-music."
 },
 {
 "id": "P-22314",
@@ -522691,17 +522727,12 @@
 ],
 "date_checked": "",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
-"town_source": "read from the listing address (Dec 14)",
-"moved_from": [
-"food-assistance--community-fridges",
-"food-assistance--emergency-food",
-"holiday-and-seasonal-help--holiday-meals"
-]
+"town_source": "read from the listing address (Dec 14)"
 },
 {
 "id": "P-22315",
 "name": "Binghamton University Music & Anderson Center — dated slate",
-"category": "Community fridges",
+"category": "Live music",
 "county": "Broome",
 "town": "Binghamton",
 "address": "196 State St",
@@ -522710,8 +522741,8 @@
 "description": "Dated performances with the year established in the source, Binghamton University, Vestal: University Wind Symphony — Nov 14, 7:30–9 PM, Osterhout · *The Child and the Enchantments* — Nov 15, 1–2 PM & 4–5 PM, Anderson Center Chamber Hall · Harpur Jazz — Nov 19, 7:30–9 PM, Osterhout · Concert Band — Nov 21, 7:30–9 PM, Osterhout · University Choirs — Nov 22, 3–4:30 PM, Anderson Chamber Hall · University Symphony Orchestra — Dec 6, 7:30–9 PM, Osterhout · Anderson Center Center Series: *A Doo Wop Christmas* — Dec 12 (time/room/price not exposed). Theatre runs (exact per-day dates/times unfinished",
 "hours": "",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Community fridges",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Live music",
 "delivery": null,
 "title": "Binghamton University Music & Anderson Center — dated slate",
 "what": "Dated performances with the year established in the source, Binghamton University, Vestal: University Wind Symphony — Nov 14, 7:30–9 PM, Osterhout · *The Child and the Enchantments* — Nov 15, 1–2 PM & 4–5 PM, Anderson Center Chamber Hall · Harpur Jazz — Nov 19, 7:30–9 PM, Osterhout · Concert Band — Nov 21, 7:30–9 PM, Osterhout · University Choirs — Nov 22, 3–4:30 PM, Anderson Chamber Hall · University Symphony Orchestra — Dec 6, 7:30–9 PM, Osterhout · Anderson Center Center Series: *A Doo Wop Christmas* — Dec 12 (time/room/price not exposed). Theatre runs (exact per-day dates/times unfinished in the source): *A Gentleman's Guide to Love and Murder* — Nov 13–21 run ($10/$18/$22) · *Jazz Nutcracker* — Dec 4–6 run.",
@@ -522726,16 +522757,23 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--public-calendars"
+"arts-culture-and-hands-on--live-music"
 ],
 "date_checked": "",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "moved_from": [
-"food-assistance--community-fridges"
+"community-information-and-media--public-calendars"
 ],
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Food Assistance",
+"sub_was": "Community fridges",
+"category_was": "Community fridges",
+"shelves_was": [
+"community-information-and-media--public-calendars"
+],
+"fix_note": "Dec 27 Sarge: was on Community fridges; moved to arts-culture-and-hands-on--live-music."
 },
 {
 "id": "P-22316",
@@ -522789,7 +522827,7 @@
 {
 "id": "P-22317",
 "name": "Visions Veterans Memorial Arena + The Forum — Nov 2026–Jan 2027 slate",
-"category": "Community fridges",
+"category": "Live music",
 "county": "Broome",
 "town": "Binghamton",
 "address": "1 Stuart St",
@@ -522798,8 +522836,8 @@
 "description": "The county arena (1 Stuart St, Binghamton) and Forum Theatre slate from the venues' opened official calendars: Binghamton Black Bears — vs Baton Rouge Nov 13 & 14, 7 PM; Nov 15, 5 PM · vs Danbury Nov 25, 6 PM · vs Watertown Nov 28, 7 PM · vs Danbury Dec 18 (time not exposed) · vs Watertown Dec 19 (time n/e) · vs Port Huron Jan 8 & Jan 9, 7 PM · vs Blue Ridge Jan 23, 7 PM · vs Danbury Jan 30, 7 PM (calendar + search result agree; the direct page failed — re-open queued). Binghamton University basketball, downtown during Events Center renovations (per BU's own Nov 6 announcement — the men's firs",
 "hours": "",
 "schedule": null,
-"lane": "Food Assistance",
-"sub": "Community fridges",
+"lane": "Arts, Culture & Hands-On",
+"sub": "Live music",
 "delivery": null,
 "title": "Visions Veterans Memorial Arena + The Forum — Nov 2026–Jan 2027 slate",
 "what": "The county arena (1 Stuart St, Binghamton) and Forum Theatre slate from the venues' opened official calendars: Binghamton Black Bears — vs Baton Rouge Nov 13 & 14, 7 PM; Nov 15, 5 PM · vs Danbury Nov 25, 6 PM · vs Watertown Nov 28, 7 PM · vs Danbury Dec 18 (time not exposed) · vs Watertown Dec 19 (time n/e) · vs Port Huron Jan 8 & Jan 9, 7 PM · vs Blue Ridge Jan 23, 7 PM · vs Danbury Jan 30, 7 PM (calendar + search result agree; the direct page failed — re-open queued). Binghamton University basketball, downtown during Events Center renovations (per BU's own Nov 6 announcement — the men's first four home dates): men vs Rider Nov 8, 4 PM · women vs Daemen Nov 21, 1 PM · men vs Army Nov 21, 3:30 PM · women vs UMass Dec 5, 1 PM · men vs Alfred State Dec 5 (time n/e). Forum: Binghamton Theater Organ Society: *The Mark of Zorro* — Nov 22, 2 PM · Dark Star Orchestra — Nov 24, 7 PM · Rafael Grigorian Ballet: *The Nutcracker* — Dec 6 (time n/e) · *Beetlejuice* — Dec 16–17 (times n/e) · BTOS: *Don Q, Son of Zorro* — Dec 27 (time n/e) · Harlem Globetrotters: Rivalry Tour — Jan 2, 2027, 2 PM · *The Wiz* — Jan 20 & 21, 7:30 PM.",
@@ -522814,7 +522852,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"community-information-and-media--public-calendars"
+"arts-culture-and-hands-on--live-music"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
@@ -522823,10 +522861,17 @@
 "fill_note": "detail read from the org's own site",
 "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
 "moved_from": [
-"food-assistance--community-fridges"
+"community-information-and-media--public-calendars"
 ],
 "town_was": "City Of Binghamton",
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Food Assistance",
+"sub_was": "Community fridges",
+"category_was": "Community fridges",
+"shelves_was": [
+"community-information-and-media--public-calendars"
+],
+"fix_note": "Dec 27 Sarge: was on Community fridges; moved to arts-culture-and-hands-on--live-music."
 },
 {
 "id": "P-22318",
@@ -523061,9 +523106,6 @@
 "date_checked": "2026-12-23",
 "placed_by": "Dec 16, 2026 Sarge food-shelf sweep",
 "town_source": "read from the listing address (Dec 14)",
-"moved_from": [
-"food-assistance--community-fridges"
-],
 "website_check": "found Dec 2026 no-website pass, own source: https://toast.app/r/moxie-wood-fire-grill/events/hermann-j-wiemer-fall-wine-dinner"
 },
 {
@@ -693911,7 +693953,7 @@
 {
 "id": "P-2658",
 "name": "Morning Knights Toastmasters Club",
-"category": "Houses of worship",
+"category": "Social clubs",
 "county": "Broome",
 "town": "Endwell",
 "address": "Church of the Holy Family, 3600 Phyllis Street, Endwell, NY",
@@ -693920,8 +693962,8 @@
 "description": "Toastmasters public-speaking club — prepared speeches, impromptu speaking and feedback in a supportive meeting; free club visit.",
 "hours": "1st, 3rd and 5th Fridays, 7–8 AM",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Clubs & Shared Interests",
+"sub": "Social clubs",
 "delivery": null,
 "title": "Morning Knights Toastmasters Club",
 "what": "Toastmasters public-speaking club — prepared speeches, impromptu speaking and feedback in a supportive meeting; free club visit.",
@@ -693936,7 +693978,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"clubs-and-shared-interests--social-clubs"
 ],
 "date_checked": "2026-12-23",
 "placed_by": "",
@@ -693945,7 +693987,17 @@
 "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site took too long to answer); details here are not verified from it",
 "hours_was": "1st, 3rd & 5th Fridays, 7:00 AM – 8:00 AM (hybrid)",
 "refresh_card": true,
-"search_refresh": true
+"search_refresh": true,
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was on Houses of worship; moved to clubs-and-shared-interests--social-clubs."
 },
 {
 "id": "P-26580",
@@ -742594,7 +742646,7 @@
 {
 "id": "P-354",
 "name": "Our Lady of Sorrows Food Pantry",
-"category": "Houses of worship",
+"category": "Food pantries",
 "county": "Broome",
 "town": "Vestal",
 "address": "801 Main St, Vestal, NY",
@@ -742603,8 +742655,8 @@
 "description": "Food pantry (Our Lady of Sorrows Church); food pantries category, local level. Holiday schedule 2026 (reported to the Food Bank): closed Sat Nov 28 (reopens Tue Dec 1), closed Dec 24 and 26, and closed Dec 29, Dec 31, and Jan 2.",
 "hours": "Tuesday noon–2 PM; Thursday 4–7 PM; Saturday 9 AM–noon",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Food Assistance",
+"sub": "Food pantries",
 "delivery": null,
 "title": "Our Lady of Sorrows Food Pantry",
 "what": "Food pantry (Our Lady of Sorrows Church); food pantries category, local level. Holiday schedule 2026 (reported to the Food Bank): closed Sat Nov 28 (reopens Tue Dec 1), closed Dec 24 and 26, and closed Dec 29, Dec 31, and Jan 2.",
@@ -742619,7 +742671,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"food-assistance--food-pantries"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -742639,7 +742691,18 @@
 "services": [
 "Food pantry"
 ],
-"checked_url": "https://www.olsvestal.org/food-pantry"
+"checked_url": "https://www.olsvestal.org/food-pantry",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: was on Houses of worship; moved to food-assistance--food-pantries."
 },
 {
 "id": "P-355",
@@ -888973,7 +889036,7 @@
 {
 "id": "P-7488",
 "name": "Fun and Games",
-"category": "Houses of worship",
+"category": "Social clubs",
 "county": "Broome",
 "town": null,
 "address": "",
@@ -888988,8 +889051,8 @@
 "end": "15:00"
 }
 ],
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Clubs & Shared Interests",
+"sub": "Social clubs",
 "delivery": null,
 "title": "Fun and Games",
 "what": "Fun and Games — senior social group, Church of the Holy Family (Endwell). For adults 60+: cards (\"Golf,\" \"Hand and Foot\"), table games and conversation, every Friday 1:00–3:00 PM in the church hall, 3600 Phyllis St, Endwell. Host church: 607-754-1266.",
@@ -889004,7 +889067,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"clubs-and-shared-interests--social-clubs"
 ],
 "date_checked": "",
 "placed_by": "",
@@ -889020,7 +889083,17 @@
 "end": "15:00"
 }
 ],
-"refresh_card": true
+"refresh_card": true,
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"fix_note": "Dec 27 Sarge: was on Houses of worship; moved to clubs-and-shared-interests--social-clubs."
 },
 {
 "id": "P-7489",
@@ -945150,21 +945223,21 @@
 },
 {
 "id": "P-8944",
-"name": "Church",
+"name": "SS. Peter & Paul Orthodox Church",
 "category": "Houses of worship",
 "county": "Broome",
 "town": "Endicott",
 "address": "200 Hill Ave, Endicott, NY 13760-2906",
 "phone": "607-785-4479",
 "source": "https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION",
-"description": "Orthodox Church in America parish publishing worship and parish contacts.",
+"description": "Orthodox Church in America parish.",
 "hours": "Sat 5:00 PM Vespers; Sun 8:00 AM Matins, 9:30 AM Divine Liturgy; Wed 6:00 PM Healing Service",
 "schedule": null,
 "lane": "Faith & Spirituality",
 "sub": "Houses of worship",
 "delivery": null,
 "title": "E01",
-"what": "Orthodox Church in America parish publishing worship and parish contacts.",
+"what": "Orthodox Church in America parish.",
 "who": "",
 "website": "https://www.oca.org/parishes/oca-ny-endspp",
 "email": "",
@@ -945186,7 +945259,7 @@
 "description_was": "E01,Church,SS. Peter & Paul Orthodox Church,Orthodox Church in America parish publishing worship and parish contacts.,Church: 200 Hill Ave; mail: 210 Hill Ave,Office 607-785-4479; parish priest 607-759-1833,,https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION + OWN,Endicott core / immediate village area,Distinct from the Byzantine Catholic church on Watson Avenue; church and mailing addresses differ.",
 "website_was": "https://www.oca.org/parishes/oca-ny-endspp,web:8998;web:8999,2026-11-14,DENOMINATION",
 "refresh_card": true,
-"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row. | Dec 27 Sarge spot-check: name/description corrected by hand."
 },
 {
 "id": "P-8945",
@@ -945748,14 +945821,14 @@
 "address": "106 Washington Ave, Endicott, NY",
 "phone": "607-361-1461",
 "source": "https://gmail.com",
-"description": "Salon advertising hair care, nail care and body waxing.",
+"description": "Salon: hair, nails and waxing.",
 "hours": "By appointment; walk-ins welcome as available",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E75",
-"what": "Salon advertising hair care, nail care and body waxing.",
+"what": "Salon: hair, nails and waxing.",
 "who": "Heather Raymond (owner/stylist)",
 "website": "https://www.hairtopiasalonspa.com/",
 "email": "",
@@ -945776,7 +945849,7 @@
 "description_was": "E75,HAIRTOPIA mind body soul,Hair/nail salon,\"Salon advertising hair care, nail care and body waxing.\",106 Washington Ave,607-361-1461,hairtopiasalonspa@gmail.com,https://www.hairtopiasalonspa.com/,web:9387,2026-11-14,OWN,Endicott core / immediate area,Own published phone preferred over MapQuest’s different 607-621-3683.",
 "website_was": "https://gmail.com",
 "refresh_card": true,
-"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row. | Dec 27 Sarge spot-check: name/description corrected by hand."
 },
 {
 "id": "P-8968",
@@ -945787,14 +945860,14 @@
 "address": "120 Washington Ave, Endicott, NY 13760",
 "phone": "607-748-4207",
 "source": "https://rroscoe5.wixsite.com/designingwomensalon,web:9461;web:9390,2026-11-14,OWN",
-"description": "Hair salon advertising local salon services.",
+"description": "Hair salon.",
 "hours": "Wed-Fri 12:00-7:00 PM; Sat 10:00 AM-6:00 PM; Sun Closed",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E79",
-"what": "Hair salon advertising local salon services.",
+"what": "Hair salon.",
 "who": "Kim Roscoe (hairstylist/colorist)",
 "website": "https://rroscoe5.wixsite.com/designingwomensalon",
 "email": "",
@@ -945817,7 +945890,7 @@
 "name_was": "E79",
 "description_was": "E79,Designing Women Salon,Hair salon,Hair salon advertising local salon services.,120 Washington Ave,607-748-4207 (directory),,https://rroscoe5.wixsite.com/designingwomensalon,web:9461;web:9390,2026-11-14,OWN + SECONDARY PHONE,Endicott core / immediate area,\"Own Wix site publishes identity and address; phone from Yelp area listing, not response-tested.\"",
 "website_was": "",
-"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row. | Dec 27 Sarge spot-check: name/description corrected by hand."
 },
 {
 "id": "P-897",
@@ -945862,14 +945935,14 @@
 "address": "731 Hooper Rd, Endwell, NY 13760",
 "phone": "607-748-3683",
 "source": "https://gmail.com",
-"description": "Lutheran congregation publishing worship and office contacts.",
+"description": "Lutheran church.",
 "hours": "",
 "schedule": null,
 "lane": "Faith & Spirituality",
 "sub": "Houses of worship",
 "delivery": null,
 "title": "E87",
-"what": "Lutheran congregation publishing worship and office contacts.",
+"what": "Lutheran church.",
 "who": "",
 "website": "https://www.oslcendwell.org/",
 "email": "oslcendwelloffice@gmail.com",
@@ -945890,7 +945963,7 @@
 "description_was": "E87,Our Saviour Lutheran Church,Church,Lutheran congregation publishing worship and office contacts.,\"731 Hooper Rd,Endwell\",607-748-3683,oslcendwelloffice@gmail.com,https://www.oslcendwell.org/,web:9417,2026-11-14,OWN,Endwell / West Corners / Union Center / outer Endicott postal address,",
 "website_was": "https://gmail.com",
 "refresh_card": true,
-"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row. | Dec 27 Sarge spot-check: name/description corrected by hand."
 },
 {
 "id": "P-8971",
@@ -946053,14 +946126,14 @@
 "address": "1504 Pine St, Endicott, NY",
 "phone": "607-757-3333",
 "source": "https://www.casadibellasalon.com/,web:9626;web:9697,2026-11-14,OWN",
-"description": "Salon offering hair, nail and other beauty services.",
+"description": "Salon: hair, nails and other beauty services.",
 "hours": "",
 "schedule": null,
 "lane": "Personal Care",
 "sub": "Hair salons",
 "delivery": null,
 "title": "E100",
-"what": "Salon offering hair, nail and other beauty services.",
+"what": "Salon: hair, nails and other beauty services.",
 "who": "",
 "website": "https://www.casadibellasalon.com/",
 "email": "casadibellaendicott@gmail.com",
@@ -946080,7 +946153,7 @@
 "name_was": "E100",
 "description_was": "E100,Casa Di Bella Salon,Salon,\"Salon offering hair, nail and other beauty services.\",1504 Pine St (secondary address),607-757-3333,,https://www.casadibellasalon.com/,web:9626;web:9697,2026-11-14,OWN + SECONDARY ADDRESS,Endicott core / immediate area,Owner site publishes contact; street address corroborated by Yelp. Duplicate MapQuest spelling variants not counted as extra shops.",
 "refresh_card": true,
-"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row."
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row. | Dec 27 Sarge spot-check: name/description corrected by hand."
 },
 {
 "id": "P-8976",
@@ -946313,7 +946386,7 @@
 "category": "Hair salons",
 "county": "Broome",
 "town": "Endwell",
-"address": "conflict note: the sweep reports the salon's own page pointing to a new location and a directory printing 3523 Country Club Rd, Suite 1, Endwell; held 235 Vesta",
+"address": "",
 "phone": "607-786-9182",
 "source": "http://www.dianetestanihairsalon.com/,web:9772;web:9606,2026-11-14,OWN",
 "description": "Hair salon. Call ahead to confirm the current location.",
@@ -946344,7 +946417,8 @@
 "name_was": "E112",
 "description_was": "Hair salon",
 "refresh_card": true,
-"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name; name set from its own website/description."
+"fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name; name set from its own website/description. | Dec 27 Sarge spot-check: address field held a conflict note, not an address; cleared (call ahead).",
+"address_was": "conflict note: the sweep reports the salon's own page pointing to a new location and a directory printing 3523 Country Club Rd, Suite 1, Endwell; held 235 Vesta"
 },
 {
 "id": "P-8982",
@@ -974999,7 +975073,7 @@
 {
 "id": "P-9741",
 "name": "Rev. Msgr. Francis J. Fries Council No. 1839 — Knights of Columbus",
-"category": "Houses of worship",
+"category": "Fraternal organizations",
 "county": "Broome",
 "town": "Endicott",
 "address": "705 West Main Street, Endicott, NY 13760",
@@ -975008,8 +975082,8 @@
 "description": "Knights of Columbus council at Our Lady of Good Counsel in Endicott, connecting Catholic men and their families through charitable, church, family, and community activities. Contact for current meeting arrangements, membership, and volunteer opportunities.",
 "hours": "Parish office hours: Monday–Thursday, 9 a.m.–3 p.m.; closed Friday, Saturday, and Sunday.",
 "schedule": null,
-"lane": "Faith & Spirituality",
-"sub": "Houses of worship",
+"lane": "Clubs & Shared Interests",
+"sub": "Fraternal organizations",
 "delivery": null,
 "title": "Rev. Msgr. Francis J. Fries Council No. 1839 — Knights of Columbus",
 "what": "Knights of Columbus council at Our Lady of Good Counsel in Endicott, connecting Catholic men and their families through charitable, church, family, and community activities. Contact for current meeting arrangements, membership, and volunteer opportunities.",
@@ -975024,7 +975098,7 @@
 "fillsGapFor": "",
 "fallbackFor": "",
 "shelves": [
-"faith-and-spirituality--houses-of-worship"
+"clubs-and-shared-interests--fraternal-organizations"
 ],
 "date_checked": "2026-12-14",
 "placed_by": "",
@@ -975034,7 +975108,18 @@
 "Fourth Degree membership"
 ],
 "checked_url": "https://www.olgcendicott.org/koc-membership",
-"fill_note": "detail read from the org's own site"
+"fill_note": "detail read from the org's own site",
+"lane_was": "Faith & Spirituality",
+"sub_was": "Houses of worship",
+"category_was": "Houses of worship",
+"shelves_was": [
+"faith-and-spirituality--houses-of-worship"
+],
+"moved_from": [
+"faith-and-spirituality--houses-of-worship"
+],
+"refresh_card": true,
+"fix_note": "Dec 27 Sarge: was on Houses of worship; moved to clubs-and-shared-interests--fraternal-organizations."
 },
 {
 "id": "P-9742",
