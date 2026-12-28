@@ -105028,11 +105028,11 @@
   "category": "Community dinners",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "255 Washington St., Binghamton, NY 13901",
+  "address": "285 Main Street, Binghamton, NY 13905",
   "phone": "(607) 723-7417",
   "source": "https://citychurchag.org/",
   "description": "Free community meal.",
-  "hours": "Fridays 6:15–8 PM",
+  "hours": "",
   "schedule": [
    {
     "day": 5,
@@ -105063,7 +105063,13 @@
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "This is the website for City Church. The site includes information about its mission and service times, but the provided text does not describe the Community Meal.",
   "checked_url": "https://citychurchag.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "address_was": "255 Washington St., Binghamton, NY 13901",
+  "hours_was": "Fridays 6:15–8 PM",
+  "call_ahead_was": null,
+  "call_ahead": "Call (607) 723-7417 to ask whether community meals are running.",
+  "fix_note": "Dec 28 (Gus Addendum 3, Deeds verified): moved per City Church's own site; Friday meal not mentioned there, so hours removed pending confirmation.",
+  "refresh_card": true
  },
  {
   "id": "P-12280",
@@ -235547,7 +235553,9 @@
   "website_was": "http://www.stmaryssoupkitchen.org",
   "checked_url_was": "https://stmaryssoupkitchen.org/",
   "date_checked_was": "2026-12-14",
-  "entry_note": "READY lane RL2 Dec 22"
+  "entry_note": "READY lane RL2 Dec 22",
+  "pulled": true,
+  "pull_reason": "Dec 28 (Deeds verified): Binghamton kitchen at St. Mary's Recreation Center, 152–156 Hawley St, closed; City bought the rec center Sept 2024. Card's source was a Memphis, TN soup kitchen. Parish contact: St. Mary of the Assumption, (607) 723-5383; successor meal unverified."
  },
  {
   "id": "P-15381",
@@ -372626,7 +372634,7 @@
   "category": "Houses of worship",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "225 Washington St",
+  "address": "285 Main Street, Binghamton, NY 13905",
   "phone": "607-723-8960",
   "source": "https://broomecouncil.net",
   "description": "Call 211 or CHOW Hotline 607-723-8960 for referral.",
@@ -372654,7 +372662,9 @@
   "placed_by": "",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "address_was": "225 Washington St",
+  "fix_note": "Dec 28 (Gus Addendum 3, Deeds verified): City Church moved to 285 Main St per its own site."
  },
  {
   "id": "P-1848",
@@ -444885,7 +444895,10 @@
   "placed_by": "",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "Village Of Endicott",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "merged_into": "P-27316",
+  "pull_reason": "Dec 28: duplicate of P-27316 (Mother Teresa's Cupboard); 607-729-9166 is CCBC's main office, not the pantry."
  },
  {
   "id": "P-20497",
@@ -532994,7 +533007,7 @@
   "category": "Food pantries",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "83–87 Walnut St, Binghamton, NY 13905 (also listed as 80 Main St)",
+  "address": "80 Main St, Binghamton, NY (pantry in the back building)",
   "phone": "607-771-0556",
   "source": "https://broomecouncil.net/our-services/chow/",
   "description": "A CHOW food pantry run by Salvation Temple Church with the Broome County Council of Churches, listed among Binghamton food pantries by the Johnson City school district's food-assistance page. Pantry days vary — call ahead. Address conflict in sources: the school district list gives 83–87 Walnut St, Binghamton; state inspection records give 80 Main St (mail at 85 Walnut St).",
@@ -533019,7 +533032,10 @@
    "food-assistance--food-pantries"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "address_was": "83–87 Walnut St, Binghamton, NY 13905 (also listed as 80 Main St)",
+  "fix_note": "Dec 28 (Gus Addendum 3, Deeds verified): 80 Main St is the state-backed address (NYSDOH food-service registration; pantry in the back building). Hours unconfirmed: call ahead.",
+  "refresh_card": true
  },
  {
   "id": "P-2260",
@@ -691227,7 +691243,9 @@
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "name_was": "Community Meal/Soup Kitchen",
-  "refresh_card": true
+  "refresh_card": true,
+  "hold_note": "Dec 28 (Deeds): meal at 295 Clinton St not proven for MHAST or Catholic Charities; lead: St. Michael Center, 296 Clinton St, Monday 6 PM (city meals dataset). Unverified — don't promote.",
+  "call_ahead": "Unverified: call 2-1-1 before going."
  },
  {
   "id": "P-26511",
@@ -989889,9 +989907,9 @@
   "town": "Endicott",
   "address": "202 Garfield Avenue, Endicott, NY 13760",
   "phone": "(607) 741-0011",
-  "source": "https://www.catholiccharitiesbc.org/programs/pantry-services",
+  "source": "https://catholiccharitiesbc.org/programs/pantry-services",
   "description": "A free food pantry run by Catholic Charities of Broome County, located behind St. Ambrose Church — a partnership between Catholic Charities and local churches in Endicott and Endwell.",
-  "hours": "Mon, Wed, Fri 9 AM–2:30 PM",
+  "hours": "Mon, Wed, Fri 9:00 AM–2:30 PM",
   "schedule": [],
   "lane": "Food Assistance",
   "sub": "Food pantries",
@@ -989913,9 +989931,15 @@
   ],
   "date_checked": "2026-12-18",
   "placed_by": "",
-  "hours_was": "Mon, Wed, Fri 9:00 AM-2:30 PM",
+  "hours_was": "Mon, Wed, Fri 9 AM–2:30 PM",
   "what_was": "A free food pantry run by Catholic Charities of Broome County, located behind St. Ambrose Church — a partnership between Catholic Charities and local churches in Endicott and Endwell.",
-  "entry_note": "Homepage piles A (shelter/food/peer) Dec 20 Sarge"
+  "entry_note": "Homepage piles A (shelter/food/peer) Dec 20 Sarge",
+  "source_was": "https://www.catholiccharitiesbc.org/programs/pantry-services",
+  "fix_note": "Dec 28 (Gus Addendum 3, Deeds verified): hours and phone from Catholic Charities of Broome County pantry services page.",
+  "refresh_card": true,
+  "merged_from": [
+   "P-20496"
+  ]
  },
  {
   "id": "P-27317",
