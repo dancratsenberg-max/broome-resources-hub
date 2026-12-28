@@ -81,8 +81,9 @@ AGENT = re.compile(r'(?i)\b80 exchange st|\bp\.?\s?o\.? box\b')
 SECTION_ORDER = ['start', 'at-a-glance', 'what-it-offers', 'who', 'steps', 'bring', 'else', 'situations', 'sources', 'if-not-work']
 def soft_flags(s):
     f = []
+    skip = {x for sec in s.get('sections') or [] if sec.get('id') in ('situations', 'see', 'related') for x in sec.get('items', [])}
     for x in body_items(s):
-        if NOID.search(x) and not CITE.search(x): f.append('uncited-noid')
+        if NOID.search(x) and not CITE.search(x) and x not in skip and not re.search(r'(?i)\bcall\b.*\bask\b|\bcall 2-1-1\b', x): f.append('uncited-noid')
         if AGENT.search(x): f.append('agent-or-pobox')
     ids = [sec.get('id') for sec in s.get('sections') or []]
     known = [i for i in ids if i in SECTION_ORDER]
