@@ -44,13 +44,17 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          fetch-depth: 2
+          fetch-depth: 50
       - id: p
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             c='["${{ inputs.county }}"]'
           else
-            c=$(git diff --name-only HEAD^ HEAD -- sites/ | cut -d/ -f2 | grep -E '^(tioga|broome|jefferson)$' | sort -u | jq -R . | jq -sc .)
+            # Dec 29 (Sarge): diff the whole push (before..after), not just the last commit,
+            # so a push carrying two or more commits ships every county it touched.
+            B="${{ github.event.before }}"
+            if [ -z "$B" ] || ! git cat-file -e "$B^{commit}" 2>/dev/null; then B=HEAD^; fi
+            c=$(git diff --name-only "$B" HEAD -- sites/ | cut -d/ -f2 | grep -E '^(tioga|broome|jefferson)$' | sort -u | jq -R . | jq -sc .)
           fi
           echo "counties=$c" >> "$GITHUB_OUTPUT"
           echo "Counties to ship: $c"
