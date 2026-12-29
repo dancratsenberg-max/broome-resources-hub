@@ -215,7 +215,20 @@ function legHtml(leg, fromId, toId) {
     'Get off at <strong>' + stopName(toId) + '</strong> at <strong>' + fmt(leg.arr) + '</strong></p>' +
     '<details><summary>Stops on this ride, in order (' + names.length + ')</summary><ol>' + names.map(n => '<li>' + n + '</li>').join('') + '</ol></details>';
 }
-function render(res, fromId, toId) {
+/* Dec 28 Sarge (Tally item 15): Save this trip puts the bus and its time on the My List day/calendar (this device only) */
+function render(res, fromId, toId) { renderBase(res, fromId, toId); try {
+  const cards = $('out').querySelectorAll('.card'); const dv = $('date').value || new Date().toISOString().slice(0,10);
+  const legsOf = res.direct ? res.direct.map(l => [l, fromId, toId]) : (res.transfer || []).map(t => [t.a, fromId, toId, t.b]);
+  const hm = m => String(Math.floor(m/60)%24).padStart(2,'0') + ':' + String(m%60).padStart(2,'0');
+  cards.forEach((c, i) => { const L = legsOf[i]; if (!L) return; const leg = L[0]; const b = document.createElement('button'); b.type='button'; b.className='btn'; b.textContent='Save this trip to my day';
+    b.addEventListener('click', () => { try { const K='brh_calendar_v1'; let A=[]; try{A=JSON.parse(localStorage.getItem(K)||'[]'); if(!Array.isArray(A)) A=[]}catch(e){A=[]}
+      const title='Bus: Route ' + leg.rd.short + ' from ' + stopName(L[1]) + ' to ' + stopName(L[2]) + (L[3] ? ' (one transfer)' : '');
+      const id='bus-' + dv + '-' + leg.dep + '-' + leg.rd.short + '-' + L[1];
+      if (!A.some(x => x && x.id === id)) A.push({id, date: dv, title, time: hm(leg.dep), end: hm((L[3] || leg).arr), place: stopName(L[1]), planId: 'bus-planner'});
+      localStorage.setItem(K, JSON.stringify(A)); b.textContent = 'Saved to My List (' + fmt(leg.dep) + ')'; } catch (e) { b.textContent = 'Could not save on this device'; } });
+    c.appendChild(b); });
+} catch (e) {} }
+function renderBase(res, fromId, toId) {
   const out = $('out');
   if (res.none) { out.innerHTML = '<p>' + res.none + '</p>'; return; }
   if (res.direct) {
