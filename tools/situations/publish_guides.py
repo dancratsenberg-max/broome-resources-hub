@@ -20,6 +20,9 @@ COUNTY = 'broome'  # set in main(); Dec 17 Sarge: one publisher for all three co
 BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-4256|725-8196')
 # Dec 28 Dan's ruling (via Juno): crisis / mental-health / overdose pages carry 911 and 988. Veterans Crisis Line stays off everywhere.
 CRISIS_LANE = {'crisis', 'ptsd-trauma', 'naloxone-harm-reduction', 'grief-support', 'talk-to-peer'}
+# Dec 29 Dan (via chat): child-protection pages carry 911 for a child in immediate danger (OCFS's own wording). 911 only; 988 and VCL stay off.
+CHILD_SAFETY = {'cps', 'child-abuse-report'}
+CHILD_BANNED = re.compile(r'(?<![\d-])(988|741741)(?![\d-])|722-4256|725-8196|838255|[Vv]eterans [Cc]risis [Ll]ine')
 LANE_BANNED = re.compile(r'(?<![\d-])741741(?![\d-])|722-4256|725-8196|838255|[Vv]eterans [Cc]risis [Ll]ine|988[^.<]{0,40}press 1')
 CREW = re.compile(r"Draft for Dan|All draft pages|page draft|crew note|for the desk|\b(?:Sarge|Maxine|Sally|Juno|Vinny|Otis)\b|\bPENDING\b|Not on the live site")
 
@@ -119,7 +122,7 @@ def main(county):
             continue
         t = convert(open(os.path.join(src, fn), encoding='utf-8').read(), slug, HOLD)
         v = visible(t)
-        bad = (LANE_BANNED if slug in CRISIS_LANE else BANNED).search(v)
+        bad = (LANE_BANNED if slug in CRISIS_LANE else CHILD_BANNED if slug in CHILD_SAFETY else BANNED).search(v)
         crew = CREW.findall(v)
         if bad:
             refused.append((slug, 'crisis number ' + bad.group(0))); continue
