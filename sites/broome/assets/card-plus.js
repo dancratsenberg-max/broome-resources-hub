@@ -215,3 +215,8 @@
       var a=document.createElement('a');a.href='/search.html?q='+encodeURIComponent(v);a.textContent='search every listing for \u201c'+v+'\u201d';n.appendChild(a);n.appendChild(document.createTextNode('.'))})}
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
+/* Dec 28 Sarge (Tally U9): on phones, folders and filters fold into closed rows so the first listing is on the first screen */
+(function(){try{if(!matchMedia('(max-width:760px)').matches)return;
+function fold(el,label){if(!el||el.closest('details.u9-fold'))return;var d=document.createElement('details');d.className='u9-fold';d.style.cssText='margin:6px 0;border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:6px 10px';var s=document.createElement('summary');s.textContent=label;s.style.cssText='cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center';el.parentNode.insertBefore(d,el);d.appendChild(s);d.appendChild(el)}
+function go(){fold(document.querySelector('aside.brh5-left'),'Other folders in this section');fold(document.getElementById('p14'),'Filter by town, day or keyword')}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()}catch(e){}})();

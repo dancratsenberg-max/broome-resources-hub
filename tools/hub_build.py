@@ -64,6 +64,16 @@ NAMES = {'broome': 'Broome', 'tioga': 'Tioga', 'jefferson': 'Jefferson'}
 def slug(s): return re.sub(r'-+', '-', re.sub(r'[^a-z0-9]+', '-', str(s).lower().replace('&', 'and'))).strip('-')
 def e(s): return html.escape(str(s or '').strip())
 def tel(p):
+    # Dec 28 Sarge (Tally U15): odd hyphens, "(315 )" spacing, 7-1-1 and letter numbers (1-800-345-KIDS) dial too
+    p = str(p or '')
+    p = re.sub('[\u2010-\u2015\u2212]', '-', p).replace('\u00a0', ' ')
+    p = re.sub(r'\(\s*(\d{3})\s*\)', r'(\1)', p)
+    if re.match(r'\s*7-1-1\b', p): return '711'
+    if not re.search(r'\d{3}\D{0,3}\d{3}\D{0,3}\d{4}', p):
+        m = re.search(r'(?:1[\s.-]*)?\(?([2-9]\d{2})\)?[\s.-]*([0-9A-Z]{3})[\s.-]*([0-9A-Z]{4})\b', p)
+        if m and re.search('[A-Z]', m.group(2) + m.group(3)):
+            K = {c: str(d) for d, ls in zip(range(2, 10), ['ABC','DEF','GHI','JKL','MNO','PQRS','TUV','WXYZ']) for c in ls}
+            return '+1' + m.group(1) + ''.join(K.get(ch, ch) for ch in m.group(2) + m.group(3))
     # Dec 25 Sarge (Tally U4): three-digit lines like 988 and 211 dial as themselves
     s3 = re.match(r'\s*(988|211|711)\b', str(p or ''))
     if s3: return s3.group(1)
