@@ -22,6 +22,8 @@ for p in pages:
         if m: f[m.group(1).strip()] = m.group(2).strip()
     ids = [i.strip() for i in f['listing_ids'].split(',')]
     path = f'staging/orgs/{c}/spec/{slug}.json'
+    if c not in ('broome', 'tioga', 'jefferson'):
+        out.append((slug, 'HELD-OUT-OF-COUNTY ' + c)); continue
     if any(i in HOLD for i in ids) or BAD.search(p):
         out.append((slug, 'HELD-SCREEN')); continue
     if re.search(r'COUNTY FLAG|CLOSURE FLAG|NOT A PUBLIC DOOR|NOT A BUSINESS', p):
