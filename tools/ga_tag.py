@@ -48,6 +48,17 @@ def tag(c): return (SNIPPET % (IDS[c], IDS[c])).encode()
 ACTIONS = b'<script defer src="/assets/ga-actions.js"></script>\n'
 # Dec 28 (Sarge, Deeds restore spec; Dan's verdicts: Sentry KEEP AND EXPAND, Clarity KEEP): one telemetry file per county.
 TELE = b'<script defer src="/assets/telemetry.js"></script>\n'
+# Dec 28 (Sarge, Tally register U12): pages without the full header (shell.js) still follow display and language settings.
+SETTINGS = b'<script src="/assets/settings-lite.js"></script>\n'
+def settings(c):
+    n = 0
+    for p in pages(c):
+        b = p.read_bytes()
+        if b'shell.js' in b or SETTINGS in b: continue
+        m = HEAD_END.search(b)
+        if not m: continue
+        p.write_bytes(b[:m.start()] + SETTINGS + b[m.start():]); n += 1
+    return n
 CLARITY = {'broome': 'zs35dh06pa', 'tioga': '100cmcy4aoo', 'jefferson': '100cmyq5rki'}
 def actions(c):
     n = 0
@@ -93,7 +104,7 @@ def stamp(c):
             m = TITLE_END.search(b) or META.search(b); at = m.end() if m else None
         if at is None: print(f'no head, title or meta, not tagged: {p}'); continue
         p.write_bytes(b[:at] + tag(c) + b[at:]); n += 1
-    return n + actions(c)
+    return n + actions(c) + settings(c)
 
 def check(c):
     bad = []
@@ -118,6 +129,7 @@ def check(c):
         if ids != [IDS[c].encode()] or b.count(tag(c)) != 1: bad.append((str(p), ids))
         if any(i.encode() in b for k, i in IDS.items() if k != c): bad.append((str(p), 'another county ID'))
         if b.count(TELE) != 1: bad.append((str(p), 'telemetry.js tag missing or doubled'))
+        if b'shell.js' not in b and HEAD_END.search(b) and b.count(SETTINGS) != 1: bad.append((str(p), 'settings-lite.js missing or doubled'))
     for s in SKIP:
         q = pathlib.Path('sites') / c / s
         if q.exists() and (ANY_TAG.search(q.read_bytes()) or TELE in q.read_bytes()): bad.append((str(q), 'must stay untagged'))
