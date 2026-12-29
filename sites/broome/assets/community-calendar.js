@@ -87,6 +87,14 @@ function doSave(b){
     else if(!a.some(function(c){return c&&c.eventId===id&&c.date===d}))a.push({id:'cal-'+id+'-'+d,eventId:id,date:d,title:e.title,time:e.start||'',end:e.end||'',place:e.loc||'',source:e.url||'',planId:'community-calendar'});
     save(CALK,a)}
   else if(window.BRHMyList){if(on)BRHMyList.remove&&BRHMyList.remove(id);else BRHMyList.add(id)}
+  /* Dec 28 Sarge (Tally item 14): weekly times ask which date to put on the My List calendar */
+  if(kind!=='ev'&&!on){var w=((S.D&&S.D.weekly)||[]).filter(function(x){return x.id===id})[0];
+    if(w){var pick=prompt('Also put '+(w.name||'this')+' on your My List calendar? Type the date you plan to go (like '+d+'). Leave it empty to just save the place.',d);
+      if(pick&&/^\d{4}-\d{2}-\d{2}$/.test(pick.trim())){pick=pick.trim();var wd=dow(pick),slot=(w.days||[]).filter(function(x){return x.d===wd})[0],c=read(CALK);
+        if(!slot&&!confirm('The listing does not show '+(w.name||'this place')+' open that day. Add it anyway?'))slot=null;else{
+        if(!c.some(function(x){return x&&x.weeklyId===id&&x.date===pick}))c.push({id:'cal-w-'+id+'-'+pick,weeklyId:id,date:pick,title:w.name||'Weekly time',time:slot?slot.start||'':'',end:slot?slot.end||'':'',place:w.addr||'',source:w.url||'',description:'Weekly time from the listing. Call to check before you go.',planId:'community-calendar'});save(CALK,c)}}
+      else if(pick)alert('Please type the date like '+d+'. The place was saved; the calendar was not changed.')}}
+  if(kind!=='ev'&&on){var c2=read(CALK).filter(function(x){return !(x&&x.weeklyId===id&&x.date===d)});save(CALK,c2)}
   else if(window.BRH_SHELL)BRH_SHELL.note('Saving works on the Hub itself.');
   keep(function(){render()})}
 function keep(fn){var a=document.activeElement,sel=a&&a.dataset&&a.dataset.save?'[data-save][data-id="'+a.dataset.id+'"][data-date="'+a.dataset.date+'"]':a&&a.dataset&&a.dataset.d?'[data-d="'+a.dataset.d+'"]':'';fn();var n=sel&&$(sel,box);if(n)n.focus()}
