@@ -12,7 +12,7 @@ Usage:
   python3 tools/search/phrase_check.py                    # everything, all live counties
   python3 tools/search/phrase_check.py --county broome --kind slang,fragment --limit 200
   python3 tools/search/phrase_check.py --sample 300       # quick random spot check
-Output (tools/search/results/<date>/):
+Output (tools/search/results/<date>-<slice>/, every file name tagged with the slice so runs never overwrite each other):
   all.csv          every phrase checked, with what came back
   wiki-needed.csv  EMPTY rows   (for the Wiki pages needed folder)
   search-work.csv  WRONG rows   (for the Search work folder)
@@ -75,7 +75,7 @@ async def worker(ctx, base, q, out, bar):
                 await pg.wait_for_timeout(250)
                 got = await pg.evaluate(JS); break
             except Exception as e:
-                got = {'error': str(e)[:120], 'guides': [], 'ids': [], 'none': False, 'total': '', 'first': ''}
+                got = {'error': str(e)[:400], 'guides': [], 'ids': [], 'none': False, 'total': '', 'first': ''}
         res, hit = judge(row, got)
         out.append(dict(row, result=res, matched=hit, results_total=got.get('total', ''), guides_shown='|'.join(got.get('guides', [])[:6]),
                         places_shown='|'.join(got.get('ids', [])[:8]), first_result=got.get('first', ''), error=got.get('error', '')))
@@ -104,26 +104,42 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--county'); ap.add_argument('--kind'); ap.add_argument('--limit', type=int)
     ap.add_argument('--sample', type=int); ap.add_argument('--workers', type=int, default=6)
-    ap.add_argument('--out')
+    ap.add_argument('--out'); ap.add_argument('--slice', help='a name from slices.json (w1-broome, w2-tioga, w3-jefferson, w4-learned)')
+    ap.add_argument('--part', help='k/n: take only the k-th of n equal pieces of the slice, e.g. 1/2')
     a = ap.parse_args()
     live = [c for c, v in COUNTIES.items() if v.get('enabled') and os.path.isdir(os.path.join(ROOT, v['site']))]
     rows = list(csv.DictReader(open(os.path.join(HERE, 'master_phrases.csv'))))
     rows = [r for r in rows if r['county'] in live]
+    tag = a.slice or 'adhoc'
+    if a.slice:
+        sl = json.load(open(os.path.join(HERE, 'slices.json')))[a.slice]
+        a.county = a.county or sl.get('county'); a.kind = a.kind or sl.get('kind')
     if a.county: rows = [r for r in rows if r['county'] in a.county.split(',')]
     if a.kind: rows = [r for r in rows if r['kind'] in a.kind.split(',')]
     if a.sample: random.seed(29); rows = random.sample(rows, min(a.sample, len(rows)))
+    if a.part:
+        k, n = map(int, a.part.split('/')); rows = rows[k - 1::n]; tag += f'-p{k}of{n}'
     if a.limit: rows = rows[:a.limit]
+    print(f'slice {tag}: {len(rows)} phrases', flush=True)
     out = asyncio.run(run(rows, a.workers))
-    d = a.out or os.path.join(HERE, 'results', datetime.date.today().isoformat())
+    err = [r for r in out if r['result'] == 'ERROR']
+    if err:   # a busy machine makes some page loads time out: give those one quiet second pass, one tab
+        print(f'retrying {len(err)} timed-out phrases one at a time', flush=True)
+        keep = [r for r in out if r['result'] != 'ERROR']
+        again = asyncio.run(run([{k: r[k] for k in ('phrase', 'kind', 'county', 'expect_guides', 'expect_ids', 'urgent', 'source')} for r in err], 1))
+        out = keep + again
+    d = a.out or os.path.join(HERE, 'results', f'{datetime.date.today().isoformat()}-{tag}')
     os.makedirs(d, exist_ok=True)
-    cols = list(out[0].keys()) if out else []
-    def write(name, rs):
+    def write(name, rs, cols=None):
+        cols = cols or (list(out[0].keys()) if out else ['phrase'])
         with open(os.path.join(d, name), 'w', newline='') as fh:
             w = csv.DictWriter(fh, fieldnames=cols); w.writeheader(); w.writerows(rs)
     out.sort(key=lambda r: (r['county'], r['result'], r['urgent'] != '1', r['kind'], r['phrase']))
-    write('all.csv', out)
-    write('wiki-needed.csv', [r for r in out if r['result'] == 'EMPTY'])
-    write('search-work.csv', [r for r in out if r['result'] == 'WRONG'])
+    for r in out: r['slice'] = tag
+    write(f'all-{tag}.csv', out)
+    write(f'wiki-needed-{tag}.csv', [r for r in out if r['result'] == 'EMPTY'])
+    write(f'search-work-{tag}.csv', [r for r in out if r['result'] == 'WRONG'])
+    write(f'errors-{tag}.csv', [r for r in out if r['result'] == 'ERROR'])
     from collections import Counter
     cnt = Counter((r['county'], r['kind'], r['result']) for r in out)
     lines = [f'Phrase check {datetime.datetime.now():%Y-%m-%d %H:%M}  rows={len(out)}']
@@ -132,7 +148,7 @@ def main():
         lines.append(f'\n{c}: ' + ', '.join(f'{k} {v}' for k, v in sorted(tot.items())))
         for kind in sorted({k[1] for k in cnt if k[0] == c}):
             lines.append(f'  {kind:10s} ' + ', '.join(f'{res} {cnt[(c, kind, res)]}' for res in ('PASS', 'EMPTY', 'WRONG', 'ERROR') if cnt[(c, kind, res)]))
-    open(os.path.join(d, 'summary.txt'), 'w').write('\n'.join(lines) + '\n')
+    open(os.path.join(d, f'summary-{tag}.txt'), 'w').write('\n'.join(lines) + '\n')
     print('\n'.join(lines)); print('wrote', d)
 
 if __name__ == '__main__':
