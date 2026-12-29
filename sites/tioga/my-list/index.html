@@ -555,12 +555,16 @@ let CL65=null;/*r65*/function cardLink65(id){try{if(!CL65||!CL65.p||!CL65.i)retu
 function brhSch(x){try{if(!x)return '';if(typeof x==='string')return x;if(!Array.isArray(x))return '';const D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
  const t=v=>{const m=/^(\d{1,2}):(\d{2})/.exec(String(v||''));if(!m)return String(v||'');let h=+m[1];const ap=h>=12?'PM':'AM';h=h%12||12;return h+(m[2]!=='00'?':'+m[2]:'')+' '+ap};
  return x.filter(o=>o&&typeof o==='object').map(o=>(D[o.day]!=null?D[o.day]:'')+' '+t(o.start)+'–'+t(o.end)).join(', ')}catch(e){return ''}}
+/* Dec 28 Sarge (Tally item 9): what you built in Plan Your Day shows in My day (read from this device, pyd-tioga) */
+function pydHTML(){try{const v=JSON.parse(localStorage.getItem('pyd-tioga')||'null');if(!v)return '';const parts=[['morning','Morning'],['afternoon','Afternoon'],['evening','Evening']].filter(([k])=>Array.isArray(v[k])&&v[k].length);if(!parts.length)return '';
+ const nm=k=>String(k).replace(/-/g,' ').replace(/^./,x=>x.toUpperCase());
+ return '<div class="stop" style="margin-top:12px"><h4>From Plan Your Day</h4>'+parts.map(([k,l])=>'<p><b>'+l+':</b> '+v[k].map(x=>esc(nm(x))).join(', ')+'</p>').join('')+'<p><a href="'+HUB+'plan-your-day/">Open Plan Your Day</a></p></div>'}catch(e){return ''}}
 function realDetails(){
  const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>Array.isArray(a)?a:[]).catch(()=>null);
  const getO65=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null);return Promise.all([get('/data/tioga/listings.json'),get('/data/events96-saved.json'),getO65('/data/tioga/card-links.json'),get('/data/situations302-saved.json')]).then(([a,b,cl,sv])=>{CL65=(cl&&typeof cl==='object')?cl:null;
   const M=new Map();[a,b,sv].forEach(rows=>(rows||[]).forEach(r=>{if(r&&r.id!=null)M.set(String(r.id),r)}));
   const ok=!!(a||b||sv);
-  S.saved.forEach(id=>{const r=M.get(id);L[id]=r?{n:r.title||r.name||id,a:[r.address,r.town].filter(Boolean).join(', '),p:r.phone||'',h:r.hours||brhSch(r.schedule),w:r.website||r.url||'',u:r.situationHref||'',raw:r}
+  S.saved.forEach(id=>{const r=M.get(id);L[id]=r?{n:r.title||r.name||id,a:[r.address,r.town].filter(Boolean).join(', '),p:r.phone||'',h:r.hours||brhSch(r.schedule),sch:Array.isArray(r.schedule)?r.schedule.filter(o=>o&&typeof o==='object'&&o.start&&o.end).map(o=>[o.day,o.start,o.end]):null,w:r.website||r.url||'',u:r.situationHref||'',raw:r}
    :{n:ok?'A saved place':'Saved place',a:ok?'Details for this one are not on the Hub right now. It stays saved.':'Details load on the Hub itself.',p:'',h:''}});
   S.stops=S.stops.filter(x=>L[x.id]);return ok})}
 const REAL_ON=true;
@@ -576,7 +580,7 @@ const fmt=t=>{let[h,m]=t.split(':').map(Number);const ap=h>=12?'PM':'AM';h=h%12|
 const sorted=()=>[...S.stops].sort((a,b)=>a.t.localeCompare(b.t));
 const mins=t=>{const[h,m]=t.split(':').map(Number);return h*60+m};
 function hours(id,t,e){const r=L[id];if(!r||!r.sch)return['','Check hours before you go'];const d=r.sch.find(x=>x[0]===DAY_DOW);
- if(!d)return['warn','Closed Tuesdays. '+r.h];return(t>=d[1]&&e<=d[2])?['ok','Open then. '+r.h]:['warn','Outside hours. '+r.h]}
+ if(!d)return['warn','Not open '+['Sundays','Mondays','Tuesdays','Wednesdays','Thursdays','Fridays','Saturdays'][DAY_DOW]+'. '+r.h];return(t>=d[1]&&e<=d[2])?['ok','Open then. '+r.h]:['warn','Outside hours. '+r.h]}
 const isMob=()=>matchMedia('(max-width:760px)').matches;
 const reduce=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 function notify(title,msg,icon){const n=document.createElement('div');n.className='ntf';n.innerHTML=`<span class="tile">${ic(icon||'i-flag')}</span><div><b>${esc(title)}</b>${esc(msg)}</div>`;$('notes').prepend(n);setTimeout(()=>n.remove(),4800)}
@@ -600,8 +604,8 @@ const B={
  day(){const ss=sorted();const opts=S.saved.filter(id=>L[id]&&!S.stops.some(s=>s.id===id));
   return `<div class="it">`+(ss.length?'':'<div class="time"></div><div class="stop"><h4>Nothing planned yet</h4><p>Pick a saved place below to add a stop.</p></div>')+ss.map((x,i)=>{const r=L[x.id];const[c,m]=hours(x.id,x.t,x.e);
   return `<div></div><div class="leg">Bus or ride · <a href="${HUB}bus-planner.html">plan this leg</a></div><div class="time">${fmt(x.t)}</div><div class="stop" ${c==='warn'?'data-g="closed"':''}><h4>${esc(r.n)}</h4><p>${esc(r.a||'')}</p><p class="${c}">${esc(m)}</p><div class="row"><button class="btn sm" data-up="${x.id}" ${i?'':'disabled'}>Earlier</button><button class="btn sm" data-down="${x.id}" ${i<ss.length-1?'':'disabled'}>Later</button>${c==='warn'&&r.sch?`<button class="btn sm detour" data-fri="${x.id}">Move to a day it's open</button>`:''}<button class="btn sm" data-rm="${x.id}">Remove</button></div></div>`}).join('')+
-  `<div></div><div class="leg">Evening is yours</div><div class="time">6 PM</div><div class="stop"><h4>Something for you <span class="chip t-want">Want</span></h4><p><a href="${HUB}cat/indoor-fun-and-entertainment.html">Indoor Fun</a> or <a href="${HUB}cat/parks-and-outdoor-places.html">Parks</a>, free tonight.</p></div></div>
-  <div class="row" style="margin-top:12px" data-g="addstop"><label class="sr" for="addStop">Saved place</label><select class="sel" id="addStop">${opts.length?opts.map(id=>`<option value="${id}">${esc(L[id].n)}</option>`).join(''):'<option value="">All saved places are on the day</option>'}</select><button class="btn primary" data-addstop="1">${ic('i-plus')}Add stop</button></div>`},
+  `</div>
+  ${pydHTML()}<div class="row" style="margin-top:12px" data-g="addstop"><label class="sr" for="addStop">Saved place</label><select class="sel" id="addStop">${opts.length?opts.map(id=>`<option value="${id}">${esc(L[id].n)}</option>`).join(''):'<option value="">All saved places are on the day</option>'}</select><label class="sr" for="addStopTime">Time</label><input class="sel" type="time" id="addStopTime" aria-label="Time (optional)"><button class="btn primary" data-addstop="1">${ic('i-plus')}Add stop</button></div>`},
  cal(){const _n=new Date(),Y=_n.getFullYear(),Mo=_n.getMonth(),TD=_n.getDate(),first=new Date(Y,Mo,1).getDay(),nd=new Date(Y,Mo+1,0).getDate(),pre=Y+'-'+String(Mo+1).padStart(2,'0')+'-',plan={};(rd(RK.cal,[])||[]).concat((rd(RK.tasks,[])||[]).filter(t=>t&&t.due&&!t.done).map(t=>({date:t.due,title:t.text}))).forEach(c=>{if(c&&String(c.date).startsWith(pre))plan[+String(c.date).slice(8,10)]=c.title||'Planned'});let h='<div class="cal">'+['S','M','T','W','T','F','S'].map(d=>`<span class="h">${d}</span>`).join('')+'<span></span>'.repeat(first);
   for(let d=1;d<=nd;d++)h+=`<span class="${d===TD?'today':plan[d]?'has':''}" ${plan[d]?`title="${esc(plan[d])}"`:''}>${d}</span>`;
   return h+'</div><p class="soft" style="margin:10px 0 0;font-size:14px">'+_n.toLocaleDateString('en-US',{month:'long'})+'. Dots are days with something planned or due.</p>'},
@@ -798,7 +802,7 @@ $('ask').onsubmit=e=>{e.preventDefault();const q=$('askq').value.toLowerCase().t
 function openGuide(on){$('guide').classList.toggle('on',on);desk.classList.toggle('g-on',on);$('bGuide').setAttribute('aria-pressed',on);if(!on){try{speechSynthesis.cancel()}catch{}document.querySelectorAll('.spot').forEach(e=>e.classList.remove('spot'))}}
 
 /* ---------- actions ---------- */
-function addDay(id){if(!id)return;if(!S.stops.some(x=>x.id===id)){const last=sorted().slice(-1)[0];const[h,m]=(last?last.e:'08:00').split(':').map(Number);const p=n=>String(n).padStart(2,'0');S.stops.push({id,t:p(h+1)+':'+p(m),e:p(h+2)+':'+p(m)});if(!S.saved.includes(id))S.saved.push(id)}toast('Added to Tuesday.')}
+function addDay(id,at){if(!id)return;/* Dec 28 Sarge (Tally item 10): today, not a typed-in Tuesday; optional time from the time box */const p=n=>String(n).padStart(2,'0');if(!S.stops.some(x=>x.id===id)){let t,e;if(at&&/^\d{2}:\d{2}$/.test(at)){const[h,m]=at.split(':').map(Number);t=at;e=p(Math.min(h+1,23))+':'+p(m)}else{const last=sorted().slice(-1)[0];const[h,m]=(last?last.e:'08:00').split(':').map(Number);t=p(Math.min(h+1,23))+':'+p(m);e=p(Math.min(h+2,23))+':'+p(m)}S.stops.push({id,t,e});if(!S.saved.includes(id))S.saved.push(id)}toast('Added to today, '+_T.toLocaleDateString(undefined,{weekday:'long'})+'.')}
 function quick(k){if(k==='voice'){S.voice=!S.voice;$('voiceBtn').setAttribute('aria-pressed',S.voice);$('voiceBtn').textContent=S.voice?'Voice on':'Voice off';if(!S.voice)try{speechSynthesis.cancel()}catch{}}
  if(k==='big')S.big=!S.big;if(k==='accent')S.accent=S.accent==='dec1'?'hub':'dec1';if(k==='wall'){act('wall');return}renderAll()}
 function tick(){if(T.left<=0){clearInterval(T.h);T.h=null;notify('Timer','Time’s up. Nice work taking a breather.','i-timer');T.left=120}else T.left--;const t=$('tmr');if(t)t.textContent=tfmt(T.left);const g=$('tGo');if(g)g.textContent=T.h?'Pause':'Start';$('breath')?.classList.toggle('go',!!T.h)}
@@ -852,7 +856,7 @@ document.addEventListener('click',e=>{
  if(d.bk==='save'){bkSave();renderAll();return}
  if(d.bk==='stuff'){bkStuff();renderAll();return}
  if(d.bk==='restore'){bkRestore();renderAll();return}
- if(d.addstop){addDay($('addStop').value);renderAll();return}
+ if(d.addstop){addDay($('addStop').value,($('addStopTime')||{}).value);renderAll();return}
  if(d.addtask){const v=($('newStep').value||'').trim();if(!v){toast('Type the step first.');return}addTask(v,$('newDue').value,$('newPrio').value);S.draft='';renderAll();toast('Step added to My situation.');return}
  if(d.up||d.down){const ss=sorted();const i=ss.findIndex(x=>x.id===(d.up||d.down));const j=d.up?i-1:i+1;if(ss[j]){const a=ss[i],c=ss[j];[a.t,c.t]=[c.t,a.t];[a.e,c.e]=[c.e,a.e]}renderAll();return}
  if(d.rm){S.stops=S.stops.filter(x=>x.id!==d.rm);toast('Stop removed. The place stays saved.');renderAll();return}
