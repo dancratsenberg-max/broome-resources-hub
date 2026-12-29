@@ -61,6 +61,9 @@ def note():  # the line at the bottom of every wiki page (Dan, Dec 23)
 
 
 def convert(t, slug, held):
+    # Dec 28 Sarge (Tally U34): source numbers get a spoken name and a comma, so "3" "4" never reads as 34
+    t = re.sub(r'<sup><a href="#s(\d+)">(\d+)</a></sup>', lambda m: f'<sup><a href="#s{m.group(1)}" aria-label="source {m.group(2)}">{m.group(2)}</a></sup>', t)
+    t = t.replace('</a></sup><sup><a href="#s', '</a>,</sup><sup><a href="#s')
     t = re.sub(r'<div class="draft">.*?</div></div>', '', t, count=1, flags=re.S)
     t = t.replace(' · <a href="index.html">All draft pages</a>', '').replace(' (see the STIC organization page draft)', '')
     m = re.search(r'<div class="top"><div><b>[^<]*</b><span>(.*?)</span></div></div>', t, re.S)

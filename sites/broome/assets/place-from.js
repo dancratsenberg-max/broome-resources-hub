@@ -16,7 +16,10 @@ function go(tries){
   var box=document.createElement('div'); box.id='pf-box';
   if(from==='fms') box.innerHTML='<p class="pf-back"><a class="pf-btn" href="/situations/index.html#results" onclick="if(document.referrer.indexOf(location.host+\'/situations/\')>=0){history.back();return false}">‹ Back to your results</a></p>';
   else if(from==='guide'&&document.referrer) box.innerHTML='<p class="pf-back"><a class="pf-btn" href="'+esc(document.referrer)+'" onclick="history.back();return false">‹ Back to the guide</a></p>';
-  h1.parentNode.insertBefore(box,h1);
+  /* Dec 28 Sarge (Tally U29): name and contact first; the back link stays above the name, the matched needs go below the quick facts */
+  var back=box.querySelector('.pf-back');if(back){h1.parentNode.insertBefore(back,h1)}
+  var facts=h1.parentNode.querySelector('.wk-box')||h1.parentNode.querySelector('dl.basic');
+  if(facts&&facts.parentNode)facts.parentNode.insertBefore(box,facts.nextSibling);else h1.parentNode.insertBefore(box,h1.nextSibling);
   var id=placeId(); if(!id) return;
   Promise.all([fetch('/place/h/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}),
                fetch('/data/match-tags.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}})]).then(function(v){

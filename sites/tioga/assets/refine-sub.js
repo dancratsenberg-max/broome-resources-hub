@@ -49,6 +49,8 @@
       if (nohrs) nohrs.hidden = !dv || !noh;
       var any = on.length || dv || tv; box.querySelector('.rf-clear').hidden = !any;
       box.querySelector('.rf-n').textContent = any ? n + ' of ' + rows.length + ' places' : rows.length + ' places';
+      /* Dec 28 Sarge (Tally U19): the count line under the older filter box says the same thing */
+      var st14 = document.querySelector('#p14 [role=status]'); if (st14 && any0) st14.textContent = 'Showing ' + n + ' of ' + rows.length + ' listings (narrowed by the choices above)';
     }
     box.addEventListener('click', function (e) { var b = e.target.closest('.rf-chips button'); if (b) { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); apply(); }
       if (e.target.closest('.rf-clear')) { [].forEach.call(box.querySelectorAll('[aria-pressed="true"]'), function (x) { x.setAttribute('aria-pressed', 'false'); }); if (daySel) daySel.value = ''; if (townSel) townSel.value = ''; apply(); } });

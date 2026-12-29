@@ -10,3 +10,10 @@ var L=localStorage.getItem('brh_page_lang');if(L&&L!=='en'&&!document.querySelec
 if(L.length>1)L.slice(1).forEach(function(a){a.parentNode&&a.parentNode.removeChild(a)});
 if(!L.length){var m=document.querySelector('main')||document.querySelector('[role=main]');if(!m)return;if(!m.id)m.id='main';var a=document.createElement('a');a.href='#'+m.id;a.textContent='Skip to main content';a.className='brh-skip';a.style.cssText='position:absolute;left:-9999px;top:0;z-index:100000;background:#fff;color:#000;padding:8px 12px;border:2px solid #000';a.addEventListener('focus',function(){a.style.left='8px'});a.addEventListener('blur',function(){a.style.left='-9999px'});document.body.insertBefore(a,document.body.firstChild)}}catch(e){}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();
+/* Dec 28 Sarge (Tally U33): hint text readable on whatever the box is, and every box has a name */
+(function(){function lum(c){var m=/rgba?\(([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?/.exec(c||'');if(!m)return null;if(m[4]!==undefined&&+m[4]<0.35)return null;return (0.2126*m[1]+0.7152*m[2]+0.0722*m[3])/255}
+function bg(el){for(var n=el;n&&n.nodeType===1;n=n.parentElement){var l=lum(getComputedStyle(n).backgroundColor);if(l!==null)return l}return 0.1}
+function go(){try{if(!document.getElementById('u33-css')){var s=document.createElement('style');s.id='u33-css';s.textContent='.u33-d::placeholder{color:#4a5568!important;opacity:1!important}.u33-l::placeholder{color:#e2e8f0!important;opacity:1!important}';document.head.appendChild(s)}
+[].forEach.call(document.querySelectorAll('input[placeholder],textarea[placeholder]'),function(i){i.classList.remove('u33-d','u33-l');i.classList.add(bg(i)>0.5?'u33-d':'u33-l');
+var named=i.getAttribute('aria-label')||i.getAttribute('aria-labelledby')||i.closest('label')||(i.id&&document.querySelector('label[for="'+i.id+'"]'))||i.title;if(!named)i.setAttribute('aria-label',i.getAttribute('placeholder'))})}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();setTimeout(go,1500)})();
