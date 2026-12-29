@@ -54,7 +54,9 @@
 "urls": [
 "https://otda.ny.gov/programs/snap/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "BRM-SIT-B017",
@@ -67,7 +69,9 @@
 "urls": [
 "https://www.gobroomecounty.com/dss"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "BRM-SIT-B017",
@@ -163,7 +167,9 @@
 "https://www.tiogacountyny.gov/media/e1vi4ugf/tioga-county-resource-guide-2025.pdf",
 "https://aging.ny.gov/ny-connects-your-link-long-term-services-and-supports"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B018",
@@ -321,14 +327,14 @@
 "n": "01",
 "q": "Worried about a friend who drinks too much",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5584",
+"slug": "loved-one-using",
 "txt": "OASAS HOPEline, 1-877-8-HOPENY (text 467369), free and confidential 24/7 for people worried about someone else; the OASAS provider directory searches programs by county.",
 "urls": [
 "https://oasas.ny.gov/hopeline"
 ],
 "fl": [
-"NOQ"
+"FENCED?"
 ]
 },
 {
@@ -336,45 +342,40 @@
 "n": "02",
 "q": "Worried about a relative overseas I can't reach",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5585",
+"slug": "someone-missing",
 "txt": "U.S. Department of State, Office of Overseas Citizens Services, 1-888-407-4747 (from the U.S. and Canada; +1-202-501-4444 from abroad): ask the embassy or consulate for a welfare-and-whereabouts check; the Privacy Act can limit what it shares. American Red Cross Restoring Family Links, 844-782-9441 (families separated by conflict, disaster or migration).",
 "urls": [
 "https://travel.state.gov/en/international-travel/help-abroad/missing-us-citizen.html",
 "https://www.redcross.org/about-us/our-work/international-services/restoring-family-links.html"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "04",
 "q": "Worried my child is being bullied",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5586",
+"slug": "school-problems",
 "txt": "NYSED's own Dignity Act page: report verbally or in writing to the school's Dignity Act Coordinator (contact posted on the district website); reports may be anonymous; NYSED student support office 518-486-6090.",
 "urls": [
 "https://www.nysed.gov/student-support-services/dignity-all-students-act"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "05",
 "q": "Worried my partner will hurt themselves",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5587",
+"slug": "crisis",
 "txt": "call or text 988; call 911 if they have a plan or means. County crisis doors: UHS CPEP 607-762-2302 (Broome), Tioga County Mental Hygiene 607-687-4000. DEPTH FLAG: the Jefferson/Lewis Mobile Crisis number rides directory-level sources — confirm on an official page before printing.",
 "urls": [
 "https://tiogacountyny.com/departments/mental-hygiene/"
 ],
 "fl": [
-"NOQ",
 "FENCED?"
 ]
 },
@@ -383,14 +384,14 @@
 "n": "06",
 "q": "Worried my teen is vaping",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5588",
+"slug": "quit-smoking",
 "txt": "the Health Department's own page: NYS Smokers' Quitline 1-866-NY-QUITS (1-866-697-8487); DropTheVape, the free confidential text program for ages 13–24 (text DROPTHEVAPE to 88709).",
 "urls": [
 "https://www.health.ny.gov/prevention/tobacco_control/campaign/quit_smoking/quit.htm"
 ],
 "fl": [
-"NOQ"
+"PHONES-ALREADY-IN-GUIDE"
 ]
 },
 {
@@ -398,119 +399,104 @@
 "n": "07",
 "q": "Worried the food I got is making people sick",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5589",
+"slug": "hazards",
 "txt": "the Health Department's own complaint page: local health departments investigate foodborne illness and restaurant complaints — call the county you live in and see a doctor; packaged food goes to the FDA line via FoodSafety.gov (888-723-3366).",
 "urls": [
 "https://www.health.ny.gov/diseases/communicable/foodborne/complaint.htm"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "08",
 "q": "Yard waste and brush pickup rules in my town",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5590",
+"slug": "e-waste-hazardous",
 "txt": "the county's own landfill guide: Broome County Landfill, 286 Knapp Rd, 607-778-2250 (leaves and brush at $20 a ton); rules are set town by town — town highway and public works departments carry them (Town of Binghamton Highway 607-669-4323).",
 "urls": [
 "https://www.broomecountyny.gov/sites/default/files/dept/solidwaste/Landfill%20Guide-Updated%200523.pdf"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "09",
 "q": "You got a letter saying you owe taxes you already paid",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5591",
+"slug": "taxes-help",
 "txt": "the Tax Department's own page: respond online, by the phone number on the notice, or by mail with proof of payment; if the notice gives protest rights, file by the deadline — a review request does not extend it.",
 "urls": [
 "https://www.tax.ny.gov/tra/disagree.htm"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "10",
 "q": "Your SNAP benefits got cut or stopped",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5592",
+"slug": "snap-cut",
 "txt": "OTDA's own hearing pages: ask DSS why, report changes in writing, request a fair hearing within 90 days of the notice for SNAP; OTDA SNAP hotline 1-800-342-3009; fair hearings 1-800-342-3334.",
 "urls": [
 "https://otda.ny.gov/hearings/"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "11",
 "q": "Your benefits got cut because of something you didn't do",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5593",
+"slug": "benefits-cut",
 "txt": "the same fair-hearing door (OTDA, 1-800-342-3334); a hearing challenges a wrong closing, cut or sanction; legal aid can represent you (LawNY 607-273-3667; LASMNY 315-955-6700); keep every notice.",
 "urls": [
 "https://otda.ny.gov/hearings/"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "14",
 "q": "Your caseworker isn't returning your calls",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5594",
+"slug": "dss-help",
 "txt": "OTDA's own pages: ask for the supervisor, put the request in writing (myBenefits or NYDocSubmit), call the OTDA hotline 1-800-342-3009; a delayed or wrong decision can go to a fair hearing.",
 "urls": [
 "https://otda.ny.gov/programs/snap/"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "15",
 "q": "Your cell phone got shut off",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5595",
+"slug": "free-phone",
 "txt": "DPS's own page: cellular and internet complaints go to the Attorney General (1-800-771-7755); Lifeline gives eligible households up to $9.25 a month off phone or internet.",
 "urls": [
 "https://dps.ny.gov/file-complaint"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "16",
 "q": "Your child got hurt at school",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5596",
+"slug": "school-problems",
 "txt": "NYSED's own memo: schools must give parents timely information about illness or injury — ask for the incident report, get medical care, photograph the injury. NYSED Student Support Services 518-486-6090. (The 90-day notice-of-claim detail rides a law firm — flagged, depth confirms.)",
 "urls": [
 "https://www.nysed.gov/sites/default/files/programs/student-support-services/parent-guardian-notification-student-illness-injury-memo.pdf"
 ],
 "fl": [
-"NOQ",
 "CREW",
 "FENCED?"
 ]
@@ -520,59 +506,53 @@
 "n": "17",
 "q": "Your child is being bullied at school",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5597",
+"slug": "school-problems",
 "txt": "NYSED's own Dignity Act page: file a written complaint each time; then the principal, superintendent and board; a state appeal runs within 30 days of the decision.",
 "urls": [
 "https://www.nysed.gov/student-support-services/dignity-all-students-act"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "18",
 "q": "Your child needs a work permit",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5598",
+"slug": "teen-job",
 "txt": "the Labor Department's own page: school district guidance offices issue working papers (blue at 14–15, green at 16–17) with forms AT-17 (parent consent) and AT-16 (physician's certificate).",
 "urls": [
 "https://dol.ny.gov/working-papers"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "19",
 "q": "Your child was taken into foster care",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5599",
+"slug": "cps",
 "txt": "OCFS's own ombudsman page: helpline 1-888-219-9818 for children's-services complaints; you can have an assigned lawyer in Family Court if you can't afford one.",
 "urls": [
 "https://ocfs.ny.gov/main/ombudsman/contact.php"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "20",
 "q": "Your doctor says you need surgery you can't afford",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5600",
+"slug": "medical-bill",
 "txt": "the AG's own hospital-financial-assistance page: state law requires discounts for uninsured, underinsured and low-income patients on one standard application (uninsured under 300% of poverty), even after a bill goes to collections; Community Health Advocates, 888-614-5400, are free.",
 "urls": [
 "https://ag.ny.gov/resources/individuals/health-care-insurance/hospital-financial-assistance"
 ],
 "fl": [
-"NOQ"
+"PHONES-ALREADY-IN-GUIDE"
 ]
 },
 {
@@ -580,29 +560,27 @@
 "n": "21",
 "q": "Your dog bit someone",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5601",
+"slug": "pet-basics",
 "txt": "the Health Department's own rabies page: possible rabies exposures must be reported to the local health department, which can order a 10-day confinement of the dog; keep the vaccine certificate ready.",
 "urls": [
 "https://www.health.ny.gov/diseases/communicable/zoonoses/rabies/guidance.htm"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "22",
 "q": "Your employer isn't paying you for hours you worked",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5602",
+"slug": "unpaid-wages",
 "txt": "the Labor Department's own wage-theft page: file form LS223 online or by mail (pay stubs and time records help); Labor Standards 888-525-2267.",
 "urls": [
 "https://dol.ny.gov/file-labor-standards-wage-theft-claim"
 ],
 "fl": [
-"NOQ"
+"PHONES-ALREADY-IN-GUIDE"
 ]
 },
 {
@@ -610,44 +588,40 @@
 "n": "23",
 "q": "Your family doesn't want you to get help",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5603",
+"slug": "counseling",
 "txt": "MHAST's own page: the Peer Warm Line, 607-240-7291, 24/7 and confidential; OASAS HOPEline behind it.",
 "urls": [
 "https://mhast.org/programs-and-services/warm-line/"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "24",
 "q": "Your heating oil ran out in winter",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5604",
+"slug": "heat",
 "txt": "the state's own HEAP page: emergency HEAP opens January 4, 2027 for households out of fuel or under a quarter tank; before then, DSS emergency temporary assistance can cover a fuel delivery (county DSS doors, Tioga corrected).",
 "urls": [
 "https://www.ny.gov/services/apply-heating-assistance-heap"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "25",
 "q": "Your home was broken into",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5605",
+"slug": "crime-victim-costs",
 "txt": "OVS's own page: victims can get a free police report; the Office of Victim Services (1-800-247-8035) can reimburse repair or replacement of essential personal property up to $2,500 a claim, claims within one year, after insurance.",
 "urls": [
 "https://ovs.ny.gov/victim-compensation"
 ],
 "fl": [
-"NOQ"
+"PHONES-ALREADY-IN-GUIDE"
 ]
 },
 {
@@ -655,14 +629,13 @@
 "n": "26",
 "q": "Your identity was stolen and it's affecting your benefits or housing",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5606",
+"slug": "scammed",
 "txt": "the FTC's own IdentityTheft.gov (1-877-438-4338) and the AG's page (1-800-771-7755); tell the DSS caseworker and landlord in writing with the FTC recovery plan.",
 "urls": [
 "https://www.identitytheft.gov/"
 ],
 "fl": [
-"NOQ",
 "FENCED?"
 ]
 },
@@ -671,29 +644,27 @@
 "n": "27",
 "q": "Your kid is always hungry at school",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5607",
+"slug": "food",
 "txt": "OTDA's own page: since 2025-26, every New York school in the federal meal programs serves breakfast and lunch free to all students; SNAP and WIC cover home meals.",
 "urls": [
 "https://otda.ny.gov/workingfamilies/schoollunch.asp"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B015",
 "n": "29",
 "q": "Your landlord is keeping your deposit",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5608",
+"slug": "security-deposit",
 "txt": "the statute (GOB 7-108) and the AG's own page: an itemized statement and the balance within 14 days after move-out, or the landlord forfeits any right to keep it; the AG offers mediation; small claims court is next.",
 "urls": [
 "https://ag.ny.gov/resources/individuals/tenants-homeowners/tenants/recovering-rent-security-deposits-and-interest"
 ],
 "fl": [
-"NOQ"
+"NOWHICH"
 ]
 },
 {
@@ -701,14 +672,13 @@
 "n": "30",
 "q": "Your landlord is selling the building",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5609",
+"slug": "eviction",
 "txt": "the AG's own page: the seller must transfer security deposits to the new owner within five days (or return them) and notify tenants by certified mail. (The point that a sale doesn't end your lease rides a law firm — flagged, depth confirms.)",
 "urls": [
 "https://ag.ny.gov/resources/individuals/tenants-homeowners/tenants/recovering-rent-security-deposits-and-interest"
 ],
 "fl": [
-"NOQ",
 "CREW"
 ]
 },
@@ -899,7 +869,9 @@
 "https://www.broomecountyny.gov/departments/health",
 "https://www.jeffersoncountyny.gov/departments/PublicHealth"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B004",
@@ -914,7 +886,9 @@
 "https://www.broomecountyny.gov/departments/health",
 "https://www.jeffersoncountyny.gov/departments/PublicHealth"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B004",
@@ -1057,7 +1031,9 @@
 "https://www.broomecountyny.gov/departments/health",
 "https://www.jeffersoncountyny.gov/departments/PublicHealth"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B004",
@@ -1274,7 +1250,9 @@
 "https://www.broomecountyny.gov/departments/social-services/housing",
 "https://www.jeffersoncountyny.gov/departments/SocialServices/applications"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B002",
@@ -1402,7 +1380,9 @@
 "https://broomecountyny.gov/departments/social-services/housing",
 "https://www.jeffersoncountyny.gov/departments/SocialServices/applications"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B002",
@@ -1489,7 +1469,9 @@
 "https://www.gobroomecounty.com/dss",
 "https://otda.ny.gov/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "BRM-SIT-B024",
@@ -1503,7 +1485,9 @@
 "https://www.gobroomecounty.com/dss",
 "https://otda.ny.gov/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "BRM-SIT-B024",
@@ -1625,7 +1609,9 @@
 "urls": [
 "https://www.gobroomecounty.com/transit"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "BRM-SIT-B024",
@@ -1652,7 +1638,9 @@
 "urls": [
 "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants-18"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B013",
@@ -1691,7 +1679,9 @@
 "urls": [
 "https://dhr.ny.gov/language-access"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B013",
@@ -1704,7 +1694,9 @@
 "urls": [
 "https://dec.ny.gov/environmental-protection/site-cleanup/chemical-petroleum-spills/response-remediation-faq"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B013",
@@ -1717,7 +1709,9 @@
 "urls": [
 "https://www.nycourts.gov/help/diy-forms/small-estate-affidavit-program"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B013",
@@ -1730,7 +1724,9 @@
 "urls": [
 "https://home.army.mil/drum/my-fort/all-services/housing-division"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B013",
@@ -1801,7 +1797,9 @@
 "urls": [
 "https://www.militaryonesource.mil/relationships/separation-divorce/child-custody-considerations/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B013",
@@ -1814,7 +1812,9 @@
 "urls": [
 "https://installations.militaryonesource.mil/military-installation/fort-drum/military-and-family-support-center/new-parent-support-program"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B013",
@@ -1857,7 +1857,9 @@
 "urls": [
 "https://dps.ny.gov/file-complaint"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B013",
@@ -2187,7 +2189,9 @@
 "https://broomecountyny.gov/departments/social-services/housing",
 "https://www.jeffersoncountyny.gov/departments/SocialServices/applications"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B003",
@@ -2202,7 +2206,9 @@
 "https://broomecountyny.gov/departments/social-services/housing",
 "https://www.jeffersoncountyny.gov/departments/SocialServices/applications"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B003",
@@ -2398,6 +2404,7 @@
 "https://www.jeffersoncountyny.gov/departments/SocialServices/applications"
 ],
 "fl": [
+"PHONES-ALREADY-IN-GUIDE",
 "FENCED?"
 ]
 },
@@ -2610,7 +2617,9 @@
 "https://tiogaruralministry.org/",
 "https://www.mothersandbabiesny.org/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B005",
@@ -2698,7 +2707,9 @@
 "https://www.nyseg.com/",
 "https://www.nationalgridus.com/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B008",
@@ -2916,62 +2927,55 @@
 "n": "01",
 "q": "New to the North Country, never driven in lake-effect snow",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5560",
+"slug": "emergency-prep",
 "txt": "DHSES's own winter tips and the installation Safety Office page: drive slowly, double or triple following distance, check 511NY before leaving, carry cold-weather clothes, a shovel, sand or litter, a flashlight and a charged phone; the county tip sheet adds tires, antifreeze, wipers and clearing the whole vehicle.",
 "urls": [
 "https://www.dhses.ny.gov/winter-driving-safety-tips",
 "https://www.jeffersoncountyny.gov/media/Highway/winter-weather-drivingb.pdf"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
 "n": "02",
 "q": "A car dealer near the base talked me into a loan I can't afford",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5542",
+"slug": "military-money",
 "txt": "Fort Drum Financial Readiness Program, 315-772-0050 (the installation's own MWR page: the Military Lending Act caps interest at 36% for service members and bars required allotments; the program helps report violations); Legal Assistance Office, 315-772-5261 (advises on contracts and loan disputes; can't represent you in civilian court).",
 "urls": [
 "https://drum.armymwr.com/programs/financial-readiness-program/consumer-protection-and-advocacy"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
 "n": "03",
 "q": "I got a DUI off post",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5551",
+"slug": "tickets-fines",
 "txt": "Fort Drum Legal Assistance Office, 315-772-5261 (advises on civilian criminal matters and license suspension; can't appear in civilian court — a civilian lawyer or public defender runs the case); the Army Substance Abuse Program's own page (confidential treatment guidance).",
 "urls": [
 "https://installations.militaryonesource.mil/military-installation/fort-drum/legal/legal-assistance",
 "https://home.army.mil/drum/my-fort/all-services/army-substance-abuse-program"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
 "n": "04",
 "q": "Fort Drum sends me off post for care",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5550",
+"slug": "va-health",
 "txt": "there is no hospital on post; Guthrie Army Health Clinic appointment line 315-772-2778, patient advocate 315-772-4655; Humana Military (TRICARE East) 800-444-5445; the nearest ERs are Samaritan (Watertown) and Carthage Area Hospital.",
 "urls": [
 "https://installations.militaryonesource.mil/military-installation/fort-drum/health/health-care",
 "https://guthrie.tricare.mil/"
 ],
 "fl": [
-"NOQ",
 "CREW"
 ]
 },
@@ -2986,21 +2990,22 @@
 "urls": [
 "https://tricare.mil/travelreimbursement"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B016",
 "n": "06",
 "q": "Pregnant near Fort Drum, where will I deliver",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5561",
+"slug": "pregnancy",
 "txt": "there is no labor and delivery on post; call 315-772-2778 for the referral to the Fort Drum OB Clinic; births happen at Samaritan Medical Center (830 Washington St, Watertown; the only Level II NICU in Northern New York); Fort Drum New Parent Support Program 315-772-5149.",
 "urls": [
 "https://samaritanhealth.com/service/maternity/"
 ],
 "fl": [
-"NOQ",
 "CREW",
 "FENCED?"
 ]
@@ -3010,15 +3015,13 @@
 "n": "07",
 "q": "My child needs a pediatric specialist and the nearest is in Syracuse",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5559",
+"slug": "medical-ride",
 "txt": "Guthrie's medical homes (birth to 17) make the referral, 315-772-2778; the Prime Travel Benefit (844-204-9351 option 3) reimburses reasonable travel past 75 miles. (The Syracuse children's hospital's toll-free number rides a third-party program listing — does not print; depth confirms on the hospital's own page.)",
 "urls": [
 "https://tricare.mil/travelreimbursement"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
@@ -3043,29 +3046,27 @@
 "n": "09",
 "q": "Exposed to cold in training, still have nerve problems",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5549",
+"slug": "va-claims",
 "txt": "the VA's own page: nerve injury (pain, tingling, numbness) and Raynaud's are listed long-term cold-injury effects and veterans can file a disability claim, decided case by case; on active duty, get the injury documented in your service medical record (Guthrie 315-772-2778).",
 "urls": [
 "https://www.publichealth.va.gov/exposures/cold-injuries/index.asp"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
 "n": "10",
 "q": "Afraid mental health help will hurt my career",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5546",
+"slug": "counseling",
 "txt": "Military OneSource's own page: confidential counseling is not reported, keeps no clinical record and won't affect a career or clearance, up to 12 free sessions an issue, 800-342-9647; Fort Drum's Military and Family Life Counselors 315-481-9698 (2nd BCT; others via ACS 315-772-6557); call or text 988 in a crisis.",
 "urls": [
 "https://www.militaryonesource.mil/benefits/confidential-counseling/"
 ],
 "fl": [
-"NOQ",
+"EMG-NOT-CRISIS-GUIDE",
 "FENCED?"
 ]
 },
@@ -3074,14 +3075,14 @@
 "n": "11",
 "q": "Drinking too much on weekends off post",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5548",
+"slug": "alcohol",
 "txt": "the Army Substance Abuse Program's own page: soldiers can self-refer; the help is confidential and aimed at returning people to duty; OASAS HOPEline 1-877-8-HOPENY behind it; Military OneSource 800-342-9647.",
 "urls": [
 "https://home.army.mil/drum/my-fort/all-services/army-substance-abuse-program"
 ],
 "fl": [
-"NOQ"
+"NOWHICH"
 ]
 },
 {
@@ -3089,14 +3090,14 @@
 "n": "12",
 "q": "A military spouse and the long winter is getting to me",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5543",
+"slug": "military-family",
 "txt": "ACS confidential counseling 315-772-6557 and Military OneSource 800-342-9647 (free, confidential; stress and deployment strain); call or text 988 in a crisis. (A civilian clinic's seasonal-affective detail rides a hub listing — flagged, depth confirms.)",
 "urls": [
 "https://www.militaryonesource.mil/benefits/confidential-counseling/"
 ],
 "fl": [
-"NOQ",
+"EMG-NOT-CRISIS-GUIDE",
 "CREW"
 ]
 },
@@ -3121,15 +3122,15 @@
 "n": "15",
 "q": "In recovery in a small town and everyone knows each other",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5558",
+"slug": "talk-to-peer",
 "txt": "Thrive Wellness and Recovery's own outpatient page (611 W Main St, Watertown, 315-788-1530; confidential hotline 877-534-6036; serves Jefferson and Lewis, with peer services) and OASAS's own pages: the HOPEline is confidential (1-877-8-HOPENY) and the state directory flags which programs offer telehealth, which can keep care away from your town.",
 "urls": [
 "https://thrivenny.com/outpatient/",
 "https://oasas.ny.gov/find-addiction-treatment"
 ],
 "fl": [
-"NOQ"
+"NOWHICH"
 ]
 },
 {
@@ -3152,14 +3153,13 @@
 "n": "17",
 "q": "I was assaulted by someone in my unit",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5556",
+"slug": "victim-rights",
 "txt": "the installation's own SHARP page: 24/7 hotline 315-767-6128; restricted reporting gives medical care, advocacy, behavioral health, a forensic exam and a Special Victims' Counsel without command notification, and you can switch to unrestricted later. A held civilian organization's details are withheld by reference.",
 "urls": [
 "https://home.army.mil/drum/my-fort/all-services/sharp-1"
 ],
 "fl": [
-"NOQ",
 "FENCED?"
 ]
 },
@@ -3168,14 +3168,14 @@
 "n": "18",
 "q": "Stranded on a back road in a whiteout",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5564",
+"slug": "emergency-prep",
 "txt": "DHSES's own page: call 911, stay in the vehicle (leave only if help is within 100 feet), hang a bright cloth on the antenna, run the engine sparingly with the exhaust pipe clear against carbon monoxide; check 511NY.",
 "urls": [
 "https://www.dhses.ny.gov/winter-driving-safety-tips"
 ],
 "fl": [
-"NOQ"
+"EMG-NOT-CRISIS-GUIDE"
 ]
 },
 {
@@ -3183,75 +3183,65 @@
 "n": "19",
 "q": "I went out on the ice and want to know if it's safe",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5557",
+"slug": "outdoor-weather-injuries",
 "txt": "DEC's own page: stay off at 2 inches or less; 4 inches of new clear ice for walking or fishing on foot, 5 for a snowmobile or ATV, 8–12 for a car or small pickup; thickness varies — extra caution near shore and inlets; carry ice picks, don't go alone.",
 "urls": [
 "https://dec.ny.gov/things-to-do/ice-fishing"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
 "n": "20",
 "q": "A payday lender near the base is taking my whole check",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5544",
+"slug": "payday-loan",
 "txt": "the installation's own financial-readiness page: the Military Lending Act bars lenders from requiring allotments or bank-account access and caps interest at 36%; Financial Readiness 315-772-0050; Army Emergency Relief (no-interest emergency loans) via ACS 315-772-6557; Legal Assistance 315-772-5261; payday loans are illegal in New York.",
 "urls": [
 "https://drum.armymwr.com/programs/financial-readiness-program/consumer-protection-and-advocacy"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
 "n": "21",
 "q": "I owe a store for electronics or furniture on credit",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5554",
+"slug": "debt-collector",
 "txt": "Financial Readiness counselors (315-772-0050) help with budgets and debt; legal assistance attorneys can help communicate with collectors and review the contract under the Military Lending Act and the SCRA.",
 "urls": [
 "https://installations.militaryonesource.mil/military-installation/fort-drum/military-and-family-support-center/financial-assistance"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
 "n": "22",
 "q": "I need to apply for benefits and the Watertown office is far",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5553",
+"slug": "dss-help",
 "txt": "the county's own page: apply for Temporary Assistance, SNAP or HEAP online at myBenefits.ny.gov, by fax (315-785-3346) or mail; send documents from your phone with NYDocSubmit (it can't be used to apply); Jefferson DSS 315-785-3000.",
 "urls": [
 "https://www.jeffersoncountyny.gov/socialservices"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
 "n": "23",
 "q": "Does moving to New York for the Army change my state taxes",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5547",
+"slug": "taxes-help",
 "txt": "the Tax Department's own military page: a nonresident's military pay is not subject to New York income tax; under the SCRA, for tax years 2023 and later, you and your spouse may each choose your own domicile, your spouse's, or your duty station (codes M4 and M5); other New York income (a side job) can still be taxed as a nonresident.",
 "urls": [
 "https://www.tax.ny.gov/pit/file/military_page.htm"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
@@ -3288,15 +3278,13 @@
 "n": "26",
 "q": "I got a civilian ticket or charge in Watertown",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5552",
+"slug": "tickets-fines",
 "txt": "Fort Drum Legal Assistance, 315-772-5261: advises on civilian criminal matters and license suspension; can't represent you in court.",
 "urls": [
 "https://installations.militaryonesource.mil/military-installation/fort-drum/legal/legal-assistance"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
@@ -3322,7 +3310,9 @@
 "urls": [
 "https://installations.militaryonesource.mil/military-installation/fort-drum/legal/legal-assistance"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B016",
@@ -3336,6 +3326,7 @@
 "https://installations.militaryonesource.mil/military-installation/fort-drum/legal/legal-assistance"
 ],
 "fl": [
+"PHONES-ALREADY-IN-GUIDE",
 "CREW"
 ]
 },
@@ -3344,15 +3335,13 @@
 "n": "30",
 "q": "I want a protective order against a soldier",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5555",
+"slug": "order-of-protection",
 "txt": "the Army's own JAG guidance and the federal regulation: a civilian order from a judge has the same force on a military installation (10 USC 1561a); a commander's military protective order is not enforceable by civilian police or courts and doesn't bar firearms, so seek a civilian order too — you can have both; Jefferson County Family Court is the civilian door, and the Family Advocacy Program (315-772-5447) is the on-post door. A held civilian organization's details are withheld by reference.",
 "urls": [
 "https://www.jagcnet.army.mil/Home/assets/pdf/legal-page/Military%20Protective%20Orders.pdf"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B016",
@@ -3817,7 +3806,9 @@
 "https://broomecountyny.gov/departments/social-services/housing",
 "https://www.jeffersoncountyny.gov/departments/SocialServices/applications"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B001",
@@ -3832,7 +3823,9 @@
 "https://broomecountyny.gov/departments/social-services/housing",
 "https://www.jeffersoncountyny.gov/departments/SocialServices/applications"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B001",
@@ -3962,7 +3955,9 @@
 "https://broomecountyny.gov/departments/senior",
 "https://www.jeffersoncountyny.gov/departments/Officefortheaging"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B001",
@@ -3977,7 +3972,9 @@
 "https://broomecountyny.gov/departments/senior",
 "https://www.jeffersoncountyny.gov/departments/Officefortheaging"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B001",
@@ -3992,7 +3989,9 @@
 "https://broomecountyny.gov/departments/senior",
 "https://www.jeffersoncountyny.gov/departments/Officefortheaging"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B001",
@@ -4158,7 +4157,9 @@
 "urls": [
 "https://www.dol.gov/agencies/vets"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "BRM-SIT-B019",
@@ -4327,7 +4328,9 @@
 "https://msepjobs.militaryonesource.mil/msep/",
 "https://installations.militaryonesource.mil/military-installation/fort-drum/military-and-family-support-center/employment"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B017",
@@ -4374,7 +4377,9 @@
 "https://installations.militaryonesource.mil/military-installation/fort-drum/education/education",
 "https://home.army.mil/drum/about/Garrison/FMWR/CYS"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B017",
@@ -4388,7 +4393,9 @@
 "https://home.army.mil/drum/my-fort/all-services/child-and-youth-services",
 "https://drum.armymwr.com/programs/childandyouthservices"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B017",
@@ -4420,7 +4427,9 @@
 "https://drum.armymwr.com/programs/family-advocacy-program/new-parent-support-program-npsp",
 "https://www.dvidshub.net/news/318618/new-parents-can-find-support-resources-through-fort-drum-family-advocacy-program"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B017",
@@ -4434,7 +4443,9 @@
 "https://installations.militaryonesource.mil/military-installation/fort-drum/military-and-family-support-center/new-parent-support-program",
 "https://drum.armymwr.com/programs/family-advocacy-program/new-parent-support-program-npsp"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B017",
@@ -4464,7 +4475,9 @@
 "https://www.jeffersoncountyny.gov/departments/DogControl",
 "https://jeffersoncountyspca.org/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B017",
@@ -4479,7 +4492,9 @@
 "https://home.army.mil/drum/news/news-archives-december-2026/cie-december-2026",
 "https://home.army.mil/drum/9217/1536/3618/Food_Resource_Guide_-_Spring_2024_wb.pdf"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "JEF-SIT-B017",
@@ -4627,7 +4642,9 @@
 "urls": [
 "https://dhr.ny.gov/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "BRM-SIT-B016",
@@ -4772,60 +4789,53 @@
 "n": "02",
 "q": "Someone used my name to open accounts",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5562",
+"slug": "scammed",
 "txt": "FTC IdentityTheft.gov, 1-877-438-4338 (recovery plan, dispute letters); NYS Attorney General, 1-800-771-7755.",
 "urls": [
 "https://www.identitytheft.gov/"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "03",
 "q": "Someone's dog keeps coming into my yard",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5563",
+"slug": "pet-basics",
 "txt": "City of Binghamton Animal Control, 607-343-7973 (after hours 607-723-5321); Town of Binghamton Dog Control, 607-772-0357; Town of Union Dog Control, 607-786-2940; Broome County Dog Shelter, 607-778-2493. Tioga/Jefferson officers not captured — depth fills.",
 "urls": [
 "https://www.binghamton-ny.gov/government/departments/dog-control"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "04",
 "q": "There's black mold in my apartment",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5565",
+"slug": "repairs-landlord",
 "txt": "the Health Department's own publication: a tenant cleans small amounts; the landlord inspects and repairs leaks; if they don't, code enforcement inspects.",
 "urls": [
 "https://www.health.ny.gov/publications/7287/"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "05",
 "q": "There's lead paint or dust in my home",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5566",
+"slug": "home-hazards",
 "txt": "the Health Department's own lead page: peeling paint and dust are the main source; test children at ages 1 and 2; the county health department answers questions and tests. Tioga County Public Health, 607-687-8600 (home inspection and follow-up testing). Broome's free home-assessment offer is a 2024 announcement — flagged, confirm at depth. no county program found — honest gap.",
 "urls": [
 "https://www.health.ny.gov/environmental/lead/",
 "https://www.tiogacountyny.gov/departments/public-health/news/media-release-national-lead-poisoning-prevention-week-october-20th-26th"
 ],
 "fl": [
-"NOQ",
 "CREW"
 ]
 },
@@ -4834,90 +4844,79 @@
 "n": "06",
 "q": "There's no heat and the landlord won't fix it",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5567",
+"slug": "heat",
 "txt": "the AG's own page: no heat breaches the warranty of habitability; give written notice, call code enforcement, ask DSS for emergency help.",
 "urls": [
 "https://ag.ny.gov/resources/individuals/tenants-homeowners/legal-services-and-code-enforcement",
 "https://www.ny.gov/home-heating-updates"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "08",
 "q": "They garnished my wages",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5568",
+"slug": "debt-collector",
 "txt": "LawNY's own garnishment page and the statute (CVP 5231): up to 10% of gross or 25% of disposable earnings, whichever is less; nothing if weekly disposable pay is under $480 at the $16.00 wage; medical-debt judgments can't be garnished; benefits are exempt; file an exemption claim or object. Legal aid doors: LawNY 607-273-3667, LASMNY 315-955-6700.",
 "urls": [
 "https://www.lawny.org/page/651/wage-garnishment"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "09",
 "q": "They offered me a loan with huge fees",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5569",
+"slug": "payday-loan",
 "txt": "DFS's own predatory-lending page: payday loans are illegal in New York and illegal to collect on; unlicensed lenders cap at 16% on personal loans of $25,000 or less, licensed at 25%. File with DFS (800-342-3736), the AG (1-800-771-7755), the CFPB or the FTC.",
 "urls": [
 "https://www.dfs.ny.gov/consumers/banking_money/avoiding_predatory_loans_and_loan_scams"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "10",
 "q": "They shut off my power in winter",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5570",
+"slug": "utility-shutoff",
 "txt": "the state's own heating page and the AG's: November 1 to April 15, utilities must try to reach you and check health risks before a heat-related shutoff, with 15 days' notice; DPS emergency line 800-342-3355; DSS emergency help behind it.",
 "urls": [
 "https://www.ny.gov/home-heating-updates"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "13",
 "q": "They won't let me break my lease early",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5571",
+"slug": "break-lease",
 "txt": "the courts' own librarian page and RPP 227-E: you can end a lease without owing the rest as a domestic-violence victim (30 days' written notice), on starting active military duty, or if the home is uninhabitable; otherwise the landlord must try to re-rent and you owe rent only until a new tenant takes over.",
 "urls": [
 "https://askalawlibrarian.nycourts.gov/legalresearch/faq/401798"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "14",
 "q": "They won't take my housing voucher",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5572",
+"slug": "section-8",
 "txt": "the AG's own source-of-income page: refusing a voucher, public assistance, SSI or child support is illegal, including \"no Section 8\" ads; the AG investigates. DHR's number prints (844) 697-3471.",
 "urls": [
 "https://ag.ny.gov/source-income-discrimination"
 ],
 "fl": [
-"NOQ",
 "FENCED?"
 ]
 },
@@ -4926,14 +4925,14 @@
 "n": "17",
 "q": "A tree fell on my house or car",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5545",
+"slug": "home-repair-owner",
 "txt": "DFS's own homeowner page: notify your insurer or agent first, follow up in writing, document the loss, and do not repair before the insurer inspects. DFS (800) 342-3736. Call 911 if lines are down. No county door exists.",
 "urls": [
 "https://www.dfs.ny.gov/consumers/help_for_homeowners/insurance/managing_and_mitigating_losses"
 ],
 "fl": [
-"NOQ"
+"EMG-NOT-CRISIS-GUIDE"
 ]
 },
 {
@@ -4941,14 +4940,15 @@
 "n": "19",
 "q": "Trying to stop drinking or using and afraid of withdrawal",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5573",
+"slug": "start-mat",
 "txt": "OASAS's own withdrawal page: care ranges from outpatient to hospital detox; a history of seizures or delirium tremens often needs hospital care; don't stop alcohol or benzodiazepines suddenly without medical help; call 911 for seizures. HOPEline 1-877-8-HOPENY (text 467369); provider directory by county.",
 "urls": [
 "https://oasas.ny.gov/medical-protocols-withdrawal-management"
 ],
 "fl": [
-"NOQ",
+"NOWHICH",
+"EMG-NOT-CRISIS-GUIDE",
 "FENCED?"
 ]
 },
@@ -4957,14 +4957,14 @@
 "n": "20",
 "q": "Utility assistance ran out and I still can't pay",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5574",
+"slug": "utility-shutoff",
 "txt": "the state's own heating page: emergency DSS assistance without ongoing eligibility; DPS (800-342-3377) deferred payment agreements.",
 "urls": [
 "https://www.ny.gov/home-heating-updates"
 ],
 "fl": [
-"NOQ"
+"PHONES-ALREADY-IN-GUIDE"
 ]
 },
 {
@@ -4972,29 +4972,26 @@
 "n": "23",
 "q": "We just had a baby and can't afford diapers or formula",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5575",
+"slug": "baby-supplies",
 "txt": "the Health Department's own WIC page: WIC covers formula and healthy food for children under 5 and postpartum parents (NYS WIC 518-402-7093); county doors — Broome 607-778-2881, Tioga Opportunities 607-687-3147, North Country Family Health Center 315-782-9450. No diaper bank found — honest gap; ask 211 and the pantries.",
 "urls": [
 "https://www.health.ny.gov/prevention/nutrition/wic/"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "24",
 "q": "We lost our home in a fire or flood",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5576",
+"slug": "emergency-prep",
 "txt": "the Red Cross's own chapter pages: Southern Tier Chapter (Broome and Tioga), 620 E Main St, Endicott, 607-785-7207; Watertown Office (Jefferson), 203 N Hamilton St, 315-782-4410; 24-hour line 1-800-733-2767. FEMA (1-800-621-3362) only when a disaster is declared for the county. DSS emergency housing behind it (numbers desk-corrected).",
 "urls": [
 "https://www.redcross.org/local/new-york/western-new-york/about-us/locations/southern-tier-chapter.html"
 ],
 "fl": [
-"NOQ",
 "CREW",
 "FENCED?"
 ]
@@ -5004,29 +5001,27 @@
 "n": "25",
 "q": "We're a military family and our landlord won't fix anything",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5578",
+"slug": "repairs-landlord",
 "txt": "Fort Drum Housing Services Office, 315-772-9397 (mediates landlord disputes, reviews leases); Fort Drum Legal Assistance, 315-772-3067.",
 "urls": [
 "https://home.army.mil/drum/my-fort/all-services/housing-division"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "27",
 "q": "We're running a food pantry and need food to give out",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5579",
+"slug": "donate-food",
 "txt": "the Food Bank of the Southern Tier's own site: partner-agency applications for Broome and Tioga (607-796-6061); Food Bank of Central New York covers Jefferson partners; CHOW 607-723-8960.",
 "urls": [
 "https://foodbankst.org/"
 ],
 "fl": [
-"NOQ"
+"NOWHICH"
 ]
 },
 {
@@ -5034,14 +5029,13 @@
 "n": "28",
 "q": "We're sleeping in our car with kids",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5580",
+"slug": "sleeping-in-car",
 "txt": "the county's own homeless-housing document: families with children can go to DSS the same day for emergency housing (Broome 607-778-1100, Tioga 607-687-8428, Jefferson 315-785-3000, all desk-corrected). No safe-parking program exists in the three counties — honest gap.",
 "urls": [
 "https://www.broomecountyny.gov/wp-content/uploads/dept/parks/images/Homeless%20Housing%20Resources.pdf"
 ],
 "fl": [
-"NOQ",
 "CREW"
 ]
 },
@@ -5050,29 +5044,27 @@
 "n": "29",
 "q": "We were scammed out of our rent money",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5577",
+"slug": "scammed",
 "txt": "the CFPB's own page: report to IC3, the FTC, the AG (1-800-771-7755) and local police; tell the landlord now and ask DSS about emergency rent help.",
 "urls": [
 "https://www.consumerfinance.gov/ask-cfpb/who-do-i-contact-for-help-with-a-scam-or-fraud-en-1777/"
 ],
-"fl": [
-"NOQ"
-]
+"fl": []
 },
 {
 "f": "JEF-SIT-B014",
 "n": "30",
 "q": "Work cut my hours and I need health coverage now",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5581",
+"slug": "insurance-after-job",
 "txt": "NY State of Health's own pages, 1-855-355-5777: Medicaid, the Essential Plan and Child Health Plus take applications all year; a private plan needs a qualifying life event, usually reported within 60 days; Essential Plan limit $31,920 for one, $43,280 for two.",
 "urls": [
 "https://info.nystateofhealth.ny.gov/enrollment"
 ],
 "fl": [
-"NOQ"
+"PHONES-ALREADY-IN-GUIDE"
 ]
 },
 {
@@ -5080,14 +5072,14 @@
 "n": "31",
 "q": "Working and still can't afford childcare",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5582",
+"slug": "childcare",
 "txt": "OCFS's own CCAP page and the counties' own day-care pages: help for families who work, look for work or attend school, income under 85% of state median. Broome Day Care Unit 607-778-2628; Tioga 607-687-8500; Jefferson 315-785-3324.",
 "urls": [
 "https://ocfs.ny.gov/programs/childcare/ccap/"
 ],
 "fl": [
-"NOQ"
+"NOWHICH"
 ]
 },
 {
@@ -5095,14 +5087,15 @@
 "n": "32",
 "q": "Worried a child is being hurt and I don't know who to call",
 "c": "jefferson",
-"sid": null,
-"slug": null,
+"sid": "S5583",
+"slug": "child-abuse-report",
 "txt": "OCFS's own page: the Child Abuse Hotline 1-800-342-3720, 24/7 — anyone can report, no proof needed, good-faith reports protected; 911 if a child is in danger now; mandated reporters 1-800-635-1522.",
 "urls": [
 "https://ocfs.ny.gov/programs/cps/"
 ],
 "fl": [
-"NOQ",
+"EMG-NOT-CRISIS-GUIDE",
+"PHONES-ALREADY-IN-GUIDE",
 "FENCED?"
 ]
 },
@@ -5245,7 +5238,9 @@
 "https://broomecountyny.gov/departments/senior",
 "https://www.jeffersoncountyny.gov/departments/Officefortheaging"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B006",
@@ -5260,7 +5255,9 @@
 "https://broomecountyny.gov/departments/senior",
 "https://www.jeffersoncountyny.gov/departments/Officefortheaging"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B006",
@@ -5596,7 +5593,9 @@
 "https://www.nyseg.com/",
 "https://www.nationalgridus.com/"
 ],
-"fl": []
+"fl": [
+"PHONES-ALREADY-IN-GUIDE"
+]
 },
 {
 "f": "TIO-SIT-B009",
