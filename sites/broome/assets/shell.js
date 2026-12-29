@@ -105,6 +105,9 @@ window.addEventListener('pagehide',function(){if(window.__brhWiped){try{localSto
 document.addEventListener('click',function(e){var b=e.target&&e.target.closest&&e.target.closest('[data-erase-all]');if(!b)return;e.preventDefault();
   if(!b.__armed){b.__armed=1;b.__txt=b.textContent;b.textContent='Press again to erase everything';setTimeout(function(){b.__armed=0;b.textContent=b.__txt},6000);return}
   brhWipe(true);b.textContent='Erased. Your list, plans and notes are gone from this device.';setTimeout(function(){location.replace(ROOT+'/')},1200)},true);
+/* Dec 28 Sarge (Tally My List item 2): My stuff (and with it Forget this device) stays reachable on phones on every page;
+   the Dec 16 phone header tucks hid it on home, folders, topics, search, place pages and planners. The tour button stays tucked. */
+(function(){var sb=document.getElementById('stuffBtn');if(sb&&!/\/my-list\//.test(location.pathname)){try{sb.style.setProperty('display','inline-flex','important')}catch(_){}}})();
 /* Tools panel: one list for the whole site, data/tools.json */
 var toolsP=null;function loadTools(){if(toolsP)return;toolsP=fetch(ROOT+'/data/tools.json').then(function(r){return r.json()}).then(function(d){
   $('#toolsCols').innerHTML=d.groups.map(function(g){return '<div><h4>'+esc(g.name)+'</h4><ul>'+g.tools.map(function(t){return '<li><a href="'+esc(href(t.u))+'">'+esc(t.n)+'</a></li>'}).join('')+'</ul></div>'}).join('')}).catch(function(){$('#toolsCols').innerHTML='<a href="'+ROOT+'/tools/index.html">Open the tools page</a>'})}

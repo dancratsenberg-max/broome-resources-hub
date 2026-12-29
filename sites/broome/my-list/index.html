@@ -587,12 +587,16 @@ function wsHits(q){q=String(q||'').trim().toLowerCase();if(q.length<2)return nul
  return h}
 function wsFind(v){const el=$('wsRes');if(!el)return;const h=wsHits(v);el.innerHTML=h===null?'<p class="soft">Type at least two letters.</p>':h.length?'<ul class="clean">'+h.map(x=>`<li><b>${esc(x[0])}</b>: ${esc(x[1])} <button class="btn sm" data-app="${x[2]}">Open</button></li>`).join('')+'</ul>':'<p>Nothing found in your steps, documents, saved places or contacts.</p>'}
 let CL65=null;/*r65*/function cardLink65(id){try{if(!CL65||!CL65.p||!CL65.i)return '';const k=CL65.i[id];if(k==null||!CL65.p[k])return '';const h=CL65.p[k];return location.origin+'/'+h+(h.indexOf('#')<0&&/^[A-Za-z]{1,3}-[0-9A-Za-z]+$/.test(String(id))?'#r-'+id:'')}catch(e){return ''}}
+/* Dec 28 Sarge (Tally My List items 6-8): situation places (S101-) load too; a schedule list reads as hours, never [object Object] */
+function brhSch(x){try{if(!x)return '';if(typeof x==='string')return x;if(!Array.isArray(x))return '';const D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+ const t=v=>{const m=/^(\d{1,2}):(\d{2})/.exec(String(v||''));if(!m)return String(v||'');let h=+m[1];const ap=h>=12?'PM':'AM';h=h%12||12;return h+(m[2]!=='00'?':'+m[2]:'')+' '+ap};
+ return x.filter(o=>o&&typeof o==='object').map(o=>(D[o.day]!=null?D[o.day]:'')+' '+t(o.start)+'–'+t(o.end)).join(', ')}catch(e){return ''}}
 function realDetails(){
  const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>Array.isArray(a)?a:[]).catch(()=>null);
- const getO65=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null);return Promise.all([get('/data/broome/listings.json'),get('/data/events96-saved.json'),getO65('/data/broome/card-links.json')]).then(([a,b,cl])=>{CL65=(cl&&typeof cl==='object')?cl:null;
-  const M=new Map();[a,b].forEach(rows=>(rows||[]).forEach(r=>{if(r&&r.id!=null)M.set(String(r.id),r)}));
-  const ok=!!(a||b);
-  S.saved.forEach(id=>{const r=M.get(id);L[id]=r?{n:r.title||r.name||id,a:[r.address,r.town].filter(Boolean).join(', '),p:r.phone||'',h:r.hours||r.schedule||'',w:r.website||r.url||'',raw:r}
+ const getO65=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null);return Promise.all([get('/data/broome/listings.json'),get('/data/events96-saved.json'),getO65('/data/broome/card-links.json'),get('/data/situations302-saved.json')]).then(([a,b,cl,sv])=>{CL65=(cl&&typeof cl==='object')?cl:null;
+  const M=new Map();[a,b,sv].forEach(rows=>(rows||[]).forEach(r=>{if(r&&r.id!=null)M.set(String(r.id),r)}));
+  const ok=!!(a||b||sv);
+  S.saved.forEach(id=>{const r=M.get(id);L[id]=r?{n:r.title||r.name||id,a:[r.address,r.town].filter(Boolean).join(', '),p:r.phone||'',h:r.hours||brhSch(r.schedule),w:r.website||r.url||'',u:r.situationHref||'',raw:r}
    :{n:ok?'A saved place':'Saved place',a:ok?'Details for this one are not on the Hub right now. It stays saved.':'Details load on the Hub itself.',p:'',h:''}});
   S.stops=S.stops.filter(x=>L[x.id]);return ok})}
 const REAL_ON=true;
@@ -638,7 +642,7 @@ const B={
   for(let d=1;d<=nd;d++)h+=`<span class="${d===TD?'today':plan[d]?'has':''}" ${plan[d]?`title="${esc(plan[d])}"`:''}>${d}</span>`;
   return h+'</div><p class="soft" style="margin:10px 0 0;font-size:14px">'+_n.toLocaleDateString('en-US',{month:'long'})+'. Dots are days with something planned or due.</p>'},
  note(){return `<label class="sr" for="noteTxt">Sticky note</label><textarea class="note" id="noteTxt">${esc(S.note)}</textarea>`},
- saved(){return `<div class="cards">${S.saved.map((id,k)=>{const r=L[id];return `<div class="pc"><div class="art" style="background:${ART[k%4]}">${ic('i-pin')}</div><div class="bd"><h4>${esc(r.n)}</h4><p>${esc(r.h||r.a||'')}</p><div class="row"><button class="btn sm" data-save="${id}">Remove</button></div></div></div>`}).join('')||'<p>No places saved yet.</p>'}</div>`},
+ saved(){return `<div class="cards">${S.saved.map((id,k)=>{const r=L[id];const pg=/^S101-/.test(id)?(r.u||r.w||''):(r.raw?HUB+'place/'+encodeURIComponent(id):'');return `<div class="pc"><div class="art" style="background:${ART[k%4]}">${ic('i-pin')}</div><div class="bd"><h4>${esc(r.n)}</h4>${r.a?`<p>${esc(r.a)}</p>`:''}${r.h?`<p class="soft">${esc(r.h)}</p>`:''}<div class="row">${r.p?`<a class="btn sm primary" href="tel:${brhTel(r.p)}">${ic('i-phone')}Call ${esc(r.p)}</a>`:''}${r.a&&r.raw?`<a class="btn sm" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.a+', NY')}">${ic('i-pin')}Directions</a>`:''}${pg?`<a class="btn sm" href="${esc(pg)}">Full page</a>`:''}<button class="btn sm" data-save="${id}">Remove</button></div></div></div>`}).join('')||'<p>No places saved yet.</p>'}</div>`},
  thought(){return `<ul class="clean">${SIT.thought.map(([t,u])=>`<li><a href="${HUB+u}">${esc(t)}</a><button class="btn sm" data-pin="${esc(t)}" data-url="${u}">Pin</button></li>`).join('')}</ul>`},
  works(){if(!SIT.chain.length)return '<p class="soft">When a situation shows which places work together, it appears here.</p>';return `<div class="chain">${SIT.chain.map(([a,b])=>`<div><b>${esc(a)}</b><small>${esc(b)}</small></div>`).join('')}</div>`},
  tools(){return `<div class="cards">${SIT.tools.map(([t,d,i,u],k)=>`<div class="pc"><div class="art" style="background:${ART[k%4]}">${ic(i)}</div><div class="bd"><h4>${esc(t)}</h4><p>${esc(d)}</p><div class="row"><a class="btn sm" href="${HUB+u}">Open</a><button class="btn sm" data-pintool="${esc(t)}">Pin</button></div></div></div>`).join('')}</div>`},
