@@ -125651,7 +125651,7 @@
   "category": "Insurance agents",
   "county": "Broome",
   "town": "Endicott",
-  "address": "9 Washington Ave, Endicott, NY",
+  "address": "36 Washington Ave, Endicott, NY",
   "phone": "607-757-0264",
   "source": "https://agency.nationwide.com/ny/endicott/13760/vincent-gance",
   "description": "Auto insurance in Endicott.",
@@ -125680,7 +125680,10 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Vincent Gance is listed on Nationwide’s Endicott, NY page.",
   "checked_url": "https://agency.nationwide.com/ny/endicott/13760/vincent-gance",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "address_was": "9 Washington Ave, Endicott, NY",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): agency page says 36 Washington Ave."
  },
  {
   "id": "P-12724",
@@ -132485,7 +132488,7 @@
   "category": "Auto repair",
   "county": "Broome",
   "town": "Endicott",
-  "address": "2311 North St, Endicott, NY 13760",
+  "address": "2311 North St, Endicott, NY",
   "phone": "607-748-9875",
   "source": "https://www.gaultautosportbmw.com",
   "description": "Automotive repair in Endicott.",
@@ -132519,8 +132522,10 @@
   ],
   "checked_url": "https://www.gaultautosportbmw.com",
   "fill_note": "detail read from the org's own site",
-  "address_was": "2507 North St, Endicott, NY",
-  "search_refresh": true
+  "address_was": "2311 North St, Endicott, NY 13760",
+  "search_refresh": true,
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): already 2311; no change."
  },
  {
   "id": "P-1288",
@@ -164811,7 +164816,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "merged_into": "P-8373",
+  "pulled": "duplicate of P-8373",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): now VIVE Collision of Vestal, same place."
  },
  {
   "id": "P-13655",
@@ -250658,7 +250667,10 @@
   "overview": "Dick's Garage at 70 Robinson Street, Binghamton, appears to have closed; the shop now operating at this address is Joe's Garage (phone 607-723-3520), which has its own listing. Checked 2026-12-18.",
   "date_checked_was": "2026-12-14",
   "entry_note": "R1 Batch 022",
-  "website_check": "found Dec 2026 no-website pass, own source: http://joes-garageny.com"
+  "website_check": "found Dec 2026 no-website pass, own source: http://joes-garageny.com",
+  "merged_into": "P-2967",
+  "pulled": "duplicate of P-2967",
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): same address and website as Joe's Garage."
  },
  {
   "id": "P-15742",
@@ -269737,7 +269749,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "CARSTAR is an auto body repair business.",
   "checked_url": "https://www.carstar.com",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "merged_into": "P-2304",
+  "pulled": "duplicate of P-2304",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): same address and phone is now VIVE Collision of Binghamton."
  },
  {
   "id": "P-162",
@@ -290072,7 +290088,7 @@
  },
  {
   "id": "P-16689",
-  "name": "Kost Tire & Muffler",
+  "name": "Mr. Tire Auto Service Centers (formerly Kost Tire), 807 North St",
   "category": "Auto repair",
   "county": "Broome",
   "town": "Endicott",
@@ -290085,7 +290101,7 @@
   "lane": "Automotive & Vehicles",
   "sub": "Auto repair",
   "delivery": null,
-  "title": "Kost Tire & Muffler",
+  "title": "Mr. Tire Auto Service Centers (formerly Kost Tire), 807 North St",
   "what": "Automotive repair in Endicott.",
   "who": "",
   "website": "http://www.kosttire.com",
@@ -290102,7 +290118,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "name_was": "Kost Tire & Muffler",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): Kost Tire is now Mr. Tire at this address."
  },
  {
   "id": "P-1669",
@@ -544084,7 +544103,7 @@
   "county": "Broome",
   "town": "Deposit",
   "address": "1950 State Highway 10, Deposit",
-  "phone": "607-467-5010",
+  "phone": "607-364-8966",
   "source": "http://economyautony.com/",
   "description": "Used car dealership — used cars, trucks and SUVs with financing, specializing in buyers with poor or no credit",
   "hours": "Mon-Wed 9:30AM-5:30PM; Thu-Fri 9:30AM-7:00PM; Sat 9:30AM-5:00PM; Sun Closed",
@@ -544118,7 +544137,10 @@
    "Online credit applications"
   ],
   "checked_url": "https://www.economyautony.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "phone_was": "607-467-5010",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): their own site prints 607-364-8966."
  },
  {
   "id": "P-22887",
@@ -581491,7 +581513,11 @@
    "Investment services"
   ],
   "checked_url": "https://www.navyfederal.org",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "merged_into": "P-16045",
+  "pulled": "duplicate of P-16045",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): phone 607-754-7900 belongs to Visions Federal Credit Union; not a Navy Federal office."
  },
  {
   "id": "P-23813",
@@ -605242,8 +605268,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "automotive-and-vehicles--auto-parts",
-   "disability-and-accessibility--mobility-equipment"
+   "disability-and-accessibility--assistive-technology",
+   "disability-and-accessibility--mobility-services"
   ],
   "date_checked": "",
   "placed_by": "",
@@ -605254,8 +605280,10 @@
   "refresh_card": true,
   "search_refresh": true,
   "shelves_was": [
-   "automotive-and-vehicles--auto-parts"
-  ]
+   "automotive-and-vehicles--auto-parts",
+   "disability-and-accessibility--mobility-equipment"
+  ],
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): wheelchair and driving equipment, not car parts."
  },
  {
   "id": "P-24394",
@@ -625400,7 +625428,9 @@
   "placed_by": "",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": "own site says the studio is closed",
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): own site says the studio is closed."
  },
  {
   "id": "P-2491",
@@ -668284,7 +668314,7 @@
   "category": "Counseling",
   "county": "Broome",
   "town": "Endicott",
-  "address": "609 East Main Street, Suite 11, Endicott, NY 13760",
+  "address": "600 East Main Street, Suite 11, Endicott, NY 13760",
   "phone": "(607) 722-1251 (Main)",
   "source": "https://www.actionforolderpersons.org",
   "description": "Long Term Care Insurance Information/Counseling, Lifelong Learning Programs",
@@ -668310,7 +668340,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "address_was": "609 East Main Street, Suite 11, Endicott, NY 13760",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): Action for Older Persons' own page says 600 E. Main St."
  },
  {
   "id": "P-2597",
@@ -675664,7 +675697,7 @@
   "category": "Advocacy",
   "county": "Broome",
   "town": "Endicott",
-  "address": "609 East Main Street, Suite 11, Endicott, NY 13760",
+  "address": "600 East Main Street, Suite 11, Endicott, NY 13760",
   "phone": "(607) 722-1251 (Main)",
   "source": "https://www.actionforolderpersons.org",
   "description": "Consumer Services, Consumer Issues, Advocacy",
@@ -675693,7 +675726,10 @@
   "overview": "The website is for Action for Older Persons. The provided site text does not describe the Elder Friendly Business Certification Program.",
   "checked_url": "https://actionforolderpersons.org/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "address_was": "609 East Main Street, Suite 11, Endicott, NY 13760",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): Action for Older Persons' own page says 600 E. Main St."
  },
  {
   "id": "P-26136",
@@ -677796,7 +677832,7 @@
   "category": "General information & referral",
   "county": "Broome",
   "town": "Endicott",
-  "address": "609 East Main Street, Suite 11, Endicott, NY 13760",
+  "address": "600 East Main Street, Suite 11, Endicott, NY 13760",
   "phone": "(607) 722-1251 (Main)",
   "source": "https://www.actionforolderpersons.org",
   "description": "Information and Referral, Advocacy",
@@ -677822,7 +677858,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "address_was": "609 East Main Street, Suite 11, Endicott, NY 13760",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge (Benny no 7/8, own source read Dec 24): Action for Older Persons' own page says 600 E. Main St."
  },
  {
   "id": "P-26184",
@@ -705927,7 +705966,7 @@
   "category": "Counseling",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "47 Broad Ave, Binghamton, NY 13904",
+  "address": "34 West State Street, Binghamton, NY 13901",
   "phone": "",
   "source": "https://www.mhast.org",
   "description": "Mental Health Support Services",
@@ -705959,7 +705998,10 @@
   ],
   "checked_url": "https://mhast.org/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "address_was": "47 Broad Ave, Binghamton, NY 13904",
+  "refresh_card": true,
+  "fix_note": "Dec 28 Sarge: address from NYS OMH release (Oct 20, 2026): 34 West State Street, walk-in 365 days, around the clock, adults, adolescents, children and families. 47 Broad Ave is MHAST's mailing address."
  },
  {
   "id": "P-26878",
