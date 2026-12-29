@@ -242,7 +242,7 @@ def place_data(c, M):
         x['tier'] = 'deep' if (r.get('services') or r.get('hours') or r.get('schedule') or (r.get('who') or '').strip() or r.get('apply') or _sub) else 'basic'
         if r0.get('official'): x['official'] = r0['official']
         if r0.get('website_status'): x['website_status'] = r0['website_status']
-        if r0.get('verification'): x['verification'] = r0['verification']
+        # verification is a crew record, not public: stays in the master only (Dec 29)
         near = []; x.pop('near_mi', None)
         g = GEO.get(r['id'])
         if g:

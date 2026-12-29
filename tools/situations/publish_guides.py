@@ -157,6 +157,8 @@ def main(county):
             'what to do first, step by step, who may qualify, what to bring, and where to go. '
             'Every guide lists its sources at the bottom.</p><div class="cols">' + ''.join(body) + '</div>' + note() + '</main>' + HUBLOOK + '</body></html>')
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(page)
+    _ov = f'staging/situations/{county}/guide_overrides.json'  # Dec 29 Sarge: Tally's verified question->guide fixes survive a re-publish
+    if os.path.exists(_ov): ids.update(json.load(open(_ov, encoding='utf-8')))
     json.dump(ids, open(f'sites/{county}/data/situation-guides-{county}.json', 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
     print(json.dumps({'published': len(done), 'held': sorted(HOLD), 'refused': refused, 'situation_links': len(ids)}))
