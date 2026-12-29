@@ -1985,7 +1985,10 @@
    "personal-care--tattoo-and-piercing"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "merged_into": "TI-0053",
+  "pull_reason": "Two cards for the same tattoo studio, and the better one sits on the shopping shelf. Source: https://sacred-signature-studios-llc.square.site/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-0053",
@@ -1996,14 +1999,14 @@
   "address": "315 Broad St, Waverly, NY 14892",
   "phone": "607-249-6108",
   "source": "https://sacred-signature-studios-llc.square.site/",
-  "description": "Local shop in Waverly, Tioga County.",
+  "description": "Tattoo studio, also lip blushing and tooth gems. Cash only and a deposit is required.",
   "hours": "",
   "schedule": null,
   "lane": "Shopping & Retail",
   "sub": "",
   "delivery": null,
   "title": "Sacred Signature Studios LLC",
-  "what": "Local shop in Waverly, Tioga County.",
+  "what": "Tattoo studio, also lip blushing and tooth gems. Cash only and a deposit is required.",
   "who": "",
   "website": "https://sacred-signature-studios-llc.square.site/",
   "email": "",
@@ -2015,9 +2018,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "shopping-and-retail--shopping-and-retail"
+   "shopping-and-retail--shopping-and-retail",
+   "personal-care--tattoo-and-piercing"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "checked_url": "https://sacred-signature-studios-llc.square.site/",
   "fill_note": "detail read from the org's own site",
@@ -2030,7 +2034,15 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2025-06-28 (DOS ID 7647902; listed as “SACRED SIGNATURE STUDIOS LLC”)."
    ]
-  }
+  },
+  "shelves_was": [
+   "shopping-and-retail--shopping-and-retail"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://sacred-signature-studios-llc.square.site/",
+  "description_was": "Local shop in Waverly, Tioga County.",
+  "what_was": "Local shop in Waverly, Tioga County."
  },
  {
   "id": "TI-0054",
@@ -6933,14 +6945,14 @@
   "address": "12 Sawyer Pl, Waverly, NY 14892-1435",
   "phone": "607-565-4487",
   "source": "http://totslearningcenter.net/",
-  "description": "Funeral / burial help in Waverly, Tioga County.",
+  "description": "Child care.",
   "hours": "",
   "schedule": null,
   "lane": "Child Care, Children & Youth",
   "sub": "Daycare",
   "delivery": null,
   "title": "Tots' Learning Center",
-  "what": "Funeral / burial help in Waverly, Tioga County.",
+  "what": "Child care.",
   "who": "",
   "website": "",
   "email": "",
@@ -6954,7 +6966,7 @@
   "shelves": [
    "child-care-children-and-youth--daycare"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "official": {
@@ -6968,7 +6980,11 @@
    ]
   },
   "website_dead": "http://totslearningcenter.net/",
-  "refresh_card": true
+  "refresh_card": true,
+  "description_was": "Funeral / burial help in Waverly, Tioga County.",
+  "what_was": "Funeral / burial help in Waverly, Tioga County.",
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://hs.ocfs.ny.gov/dcfs"
  },
  {
   "id": "TI-0177",
@@ -13658,14 +13674,14 @@
   "address": "Liberty St, Spencer, NY 14883, United States, Spencer, NY 14883",
   "phone": "607-229-3031",
   "source": "",
-  "description": "Home services / repair business in Spencer, Tioga County.",
+  "description": "Child care.",
   "hours": "",
   "schedule": null,
   "lane": "Child Care, Children & Youth",
   "sub": "Daycare",
   "delivery": null,
   "title": "Robin’s Daycare",
-  "what": "Home services / repair business in Spencer, Tioga County.",
+  "what": "Child care.",
   "who": "",
   "website": "",
   "email": "",
@@ -13679,8 +13695,13 @@
   "shelves": [
    "child-care-children-and-youth--daycare"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "description_was": "Home services / repair business in Spencer, Tioga County.",
+  "what_was": "Home services / repair business in Spencer, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://hs.ocfs.ny.gov/dcfs"
  },
  {
   "id": "TI-0345",
@@ -19984,7 +20005,7 @@
   "title": "Candor Community Preschool",
   "what": "Child care center in Candor, Tioga County. Call ahead to confirm the phone number, days and openings.",
   "who": "",
-  "website": "https://www.mckendreechurch.com/preschool",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -20006,7 +20027,7 @@
   "name_was": "Candor Community Preschool",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Dec 29, 2026: corrected from https://www.mckendreechurch.com/preschool",
+  "fix_note": "Dec 29, 2026: corrected from https://www.mckendreechurch.com/preschool Dec 29, 2026: corrected from candormedical.com",
   "address_was": "224 Owego St, Candor, NY 13743-1656",
   "website_was": "https://www.candormedical.com/",
   "description_was": "Child care center in Candor, Tioga County.",
@@ -37718,7 +37739,7 @@
   "county": "Tioga",
   "town": "Owego",
   "address": "1 Sheldon Guile Blvd, Owego, NY 13827-1062",
-  "phone": "607-687-7335 or 607-687-2020",
+  "phone": "607-687-7335",
   "source": "http://www.tiogachamber.com/",
   "description": "Service club / community organization in Owego, Tioga County.",
   "hours": "",
@@ -37743,7 +37764,7 @@
    "professional-and-business-services--chambers-of-commerce",
    "community-organizations-leaders-and-groups--chambers-of-commerce"
   ],
-  "date_checked": "2026-12-26",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "The Tioga County Chamber of Commerce provides information about Tioga County for residents and visitors.",
   "services": [
@@ -37778,7 +37799,8 @@
   "search_refresh": true,
   "phone_was": "607-687-7335",
   "verification": "verified",
-  "fix_note": "Verified Dec 26: own contact page lists 1 Sheldon Guile Blvd, Owego, (607) 687-7335; Greater Binghamton Chamber directory lists (607) 687-2020 for the same office. Both shown. Moved to chambers of commerce. | Dec 26: cross-shelved to community-organizations-leaders-and-groups--chambers-of-commerce (that shelf was empty; this card fits it)."
+  "fix_note": "Verified Dec 26: own contact page lists 1 Sheldon Guile Blvd, Owego, (607) 687-7335; Greater Binghamton Chamber directory lists (607) 687-2020 for the same office. Both shown. Moved to chambers of commerce. | Dec 26: cross-shelved to community-organizations-leaders-and-groups--chambers-of-commerce (that shelf was empty; this card fits it). Dec 29, 2026: corrected from https://www.tiogachamber.com/",
+  "refresh_card": true
  },
  {
   "id": "TI-0956",
@@ -44113,10 +44135,16 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
+   "home-property-and-trades--apartment-rentals"
+  ],
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "shelves_was": [
    "parks-and-outdoor-places--public-parks"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.zillow.com/apartments/owego-ny/hickory-estates/Bt7xFr"
  },
  {
   "id": "TI-1117",
@@ -45162,14 +45190,14 @@
   "address": "500 5th Ave, Owego, NY 13827",
   "phone": "607-687-1122",
   "source": "https://www.guthrie.org/locations/owego-fifth-avenue-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
-  "description": "Hospital / emergency care in Owego, Tioga County.",
+  "description": "Foot doctor (podiatry).",
   "hours": "Mon-Fri 8:00 AM-4:30 PM",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Hospitals",
   "delivery": null,
   "title": "Guthrie Owego 5th Avenue Podiatry",
-  "what": "Hospital / emergency care in Owego, Tioga County.",
+  "what": "Foot doctor (podiatry).",
   "who": "People with acute, non-emergency care needs.",
   "website": "https://www.guthrie.org/locations/owego-fifth-avenue-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
   "email": "",
@@ -45183,10 +45211,10 @@
   "shelves": [
    "healthcare--podiatry"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "filing pass Dec 14 (unverified)",
   "town_source": "read from the listing address (Dec 14)",
-  "overview": "Owego Fifth Avenue Walk-In Care provides immediate, non-emergency care for acute needs when patients can’t make it to their physician’s office during regular business hours.",
+  "overview": "Foot doctor (podiatry).",
   "services": [
    "Care for allergies",
    "Care for cold sores, colds, coughs, and flu symptoms",
@@ -45206,7 +45234,13 @@
   "entry_note": "Runt Tioga gap fill (Dan approved Dec 17 2026)",
   "moved_from": [
    "healthcare--hospitals"
-  ]
+  ],
+  "description_was": "Hospital / emergency care in Owego, Tioga County.",
+  "what_was": "Hospital / emergency care in Owego, Tioga County.",
+  "overview_was": "Owego Fifth Avenue Walk-In Care provides immediate, non-emergency care for acute needs when patients can’t make it to their physician’s office during regular business hours.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://guthrie.org/locations/owego-fifth-avenue"
  },
  {
   "id": "TI-1143",
@@ -45323,14 +45357,14 @@
   "address": "500 5th Ave, Owego, NY 13827",
   "phone": "607-687-1122",
   "source": "https://www.guthrie.org/locations/owego-fifth-avenue-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
-  "description": "Guthrie lab services in Owego (blood draws and lab tests).",
+  "description": "Lab.",
   "hours": "Mon–Fri 7:30 AM–1:30 PM",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Hospitals",
   "delivery": null,
   "title": "Guthrie Owego Fifth Avenue Laboratory Services",
-  "what": "Hospital / emergency care in Owego, Tioga County.",
+  "what": "Lab.",
   "who": "People with acute, non-emergency care needs.",
   "website": "https://www.guthrie.org/locations/owego-fifth-avenue-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext",
   "email": "",
@@ -45344,10 +45378,10 @@
   "shelves": [
    "healthcare--imaging-and-laboratory"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "overview": "Owego Fifth Avenue Walk-In Care provides immediate, non-emergency care for acute needs when patients can’t make it to their physician’s office during regular business hours.",
+  "overview": "Lab.",
   "services": [
    "Care for allergies",
    "Care for cold sores, colds, coughs, and flu symptoms",
@@ -45368,7 +45402,11 @@
   "hours_source": "own source per T-1 (Dec 20)",
   "moved_from": [
    "healthcare--hospitals"
-  ]
+  ],
+  "what_was": "Hospital / emergency care in Owego, Tioga County.",
+  "overview_was": "Owego Fifth Avenue Walk-In Care provides immediate, non-emergency care for acute needs when patients can’t make it to their physician’s office during regular business hours.",
+  "refresh_card": true,
+  "fix_note": "Dec 29, 2026: corrected from https://guthrie.org/locations/owego-fifth-avenue"
  },
  {
   "id": "TI-1147",
@@ -45419,14 +45457,14 @@
   "address": "489 E Front St, Owego, NY 13827",
   "phone": "607-372-8150",
   "source": "",
-  "description": "Home services / repair business in Owego, Tioga County.",
+  "description": "Child care.",
   "hours": "",
   "schedule": null,
   "lane": "Child Care, Children & Youth",
   "sub": "Daycare",
   "delivery": null,
   "title": "Christine‘s Family Daycare",
-  "what": "Home services / repair business in Owego, Tioga County.",
+  "what": "Child care.",
   "who": "",
   "website": "",
   "email": "",
@@ -45440,15 +45478,17 @@
   "shelves": [
    "child-care-children-and-youth--daycare"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "overview": "This licensed group family day care home is in Owego. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call the county child care referral agency. The street address shown here is the one the state child care registry publishes for this program. Help paying for child care: Tioga County DSS Child Care Assistance Program.",
+  "overview": "Child care.",
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This licensed group family day care home is in Owego. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call the county child care referral agency. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Tioga County DSS Child Care Assistance Program.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address. Dec 29, 2026: corrected from https://hs.ocfs.ny.gov/dcfs",
   "hide_street": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "description_was": "Home services / repair business in Owego, Tioga County.",
+  "what_was": "Home services / repair business in Owego, Tioga County."
  },
  {
   "id": "TI-1150",
@@ -46741,16 +46781,16 @@
   "county": "Tioga",
   "town": "Owego",
   "address": "218 Front St, Owego, NY 13827",
-  "phone": "(607) 940-0008; 607-687-4522",
+  "phone": "607-687-4522",
   "source": "",
-  "description": "Dental practice in Owego, Tioga County.",
+  "description": "Dental practice in Owego, Tioga County. Call ahead to confirm new patient openings.",
   "hours": "",
   "schedule": null,
   "lane": "Dental, Vision & Hearing",
   "sub": "Dentists",
   "delivery": null,
   "title": "Matthew K. Cook, DDS",
-  "what": "Dental practice in Owego, Tioga County.",
+  "what": "Dental practice in Owego, Tioga County. Call ahead to confirm new patient openings.",
   "who": "",
   "website": "",
   "email": "",
@@ -46764,7 +46804,7 @@
   "shelves": [
    "dental-vision-and-hearing--dentists"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -46786,7 +46826,12 @@
   "title_was": "Matthew K Cook, DDS",
   "phone_was": "+16079400008",
   "date_checked_was": "2026-12-14",
-  "entry_note": "READY lane batch 1 Dec 22"
+  "entry_note": "READY lane batch 1 Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://npiregistry.cms.hhs.gov/provider-view/1801901004",
+  "description_was": "Dental practice in Owego, Tioga County.",
+  "what_was": "Dental practice in Owego, Tioga County."
  },
  {
   "id": "TI-1185",
@@ -54601,14 +54646,14 @@
   "address": "31 Barton Rd, Owego, NY 13732",
   "phone": "607-321-3343",
   "source": "",
-  "description": "Home services / repair business in Owego, Tioga County.",
+  "description": "Child care. A licensed center for 42 children.",
   "hours": "",
   "schedule": null,
   "lane": "Indoor Fun & Entertainment",
   "sub": "Indoor playgrounds",
   "delivery": null,
   "title": "Giggle Box Playhouse LLC",
-  "what": "Home services / repair business in Owego, Tioga County.",
+  "what": "Child care. A licensed center for 42 children.",
   "who": "",
   "website": "",
   "email": "",
@@ -54622,7 +54667,7 @@
   "shelves": [
    "indoor-fun-and-entertainment--indoor-playgrounds"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS OCFS child care registry",
@@ -54633,7 +54678,12 @@
    "facts": [
     "NYS OCFS child care: day care center; status: License."
    ]
-  }
+  },
+  "description_was": "Home services / repair business in Owego, Tioga County.",
+  "what_was": "Home services / repair business in Owego, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://hs.ocfs.ny.gov/dcfs"
  },
  {
   "id": "TI-1384",
@@ -62224,14 +62274,14 @@
   "address": "8836 New York 434, Apalachin, NY 13732",
   "phone": "607-625-5004",
   "source": "http://www.uhs.net/",
-  "description": "Hospital / emergency care in Apalachin, Tioga County.",
+  "description": "Doctors' office, by appointment.",
   "hours": "Hours not published — call ahead",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Hospitals",
   "delivery": null,
   "title": "UHS Urogynecology - Apalachin",
-  "what": "Hospital / emergency care in Apalachin, Tioga County.",
+  "what": "Doctors' office, by appointment.",
   "who": "",
   "website": "http://www.uhs.net/",
   "email": "",
@@ -62245,9 +62295,13 @@
   "shelves": [
    "healthcare--hospitals"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "search_refresh": true
+  "search_refresh": true,
+  "description_was": "Hospital / emergency care in Apalachin, Tioga County.",
+  "what_was": "Hospital / emergency care in Apalachin, Tioga County.",
+  "refresh_card": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.nyuhs.org/location-search/uhs-nephrology-apalachin"
  },
  {
   "id": "TI-1576",
@@ -62369,23 +62423,23 @@
  },
  {
   "id": "TI-1579",
-  "name": "Guthrie Apalachin",
+  "name": "Dr. Susan Choi, Primary Care (Apalachin)",
   "category": "Primary care",
   "county": "Tioga",
   "town": "Apalachin",
-  "address": "3 Tioga Blvd, Apalachin, NY 13732",
+  "address": "3 Tioga Blvd, Suite 3, Apalachin, NY 13732",
   "phone": "607-625-2136",
   "source": "https://www.guthrie.org/location/apalachin?utm_source=bing&utm_medium=listing&utm_campaign=bf",
-  "description": "Community clinic / primary care provider in Apalachin, Tioga County.",
+  "description": "Community clinic / primary care provider in Apalachin, Tioga County. This was listed as Guthrie Apalachin. Call ahead to confirm the office is open and taking new patients.",
   "hours": "Hours not published — call ahead",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Primary care",
   "delivery": null,
   "title": "Guthrie Apalachin",
-  "what": "Community clinic / primary care provider in Apalachin, Tioga County.",
+  "what": "Community clinic / primary care provider in Apalachin, Tioga County. This was listed as Guthrie Apalachin. Call ahead to confirm the office is open and taking new patients.",
   "who": "",
-  "website": "https://www.guthrie.org/location/apalachin?utm_source=bing&utm_medium=listing&utm_campaign=bf",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -62397,13 +62451,19 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_status": "the Guthrie site loads for a person but blocks automated page reads, so this page was not read (checked Dec 15, 2026)",
   "refresh_card": true,
   "search_refresh": true,
   "overview": "Guthrie's clinic at 3 Tioga Boulevard in Apalachin — a Guthrie campus serving the Apalachin / western Tioga County area. Who it helps: Apalachin-area residents who need Guthrie primary and specialty care close to home. How to use it: call the clinic's own number for appointments and to ask which services run at this campus. What to bring/expect: insurance card, medication list. Verified contact: 3 Tioga Blvd, Apalachin, NY 13732 · (607) 625-2136 (clinic line) · Fax (607) 625-3757 · Hours: call ahead to confirm. Services: Guthrie clinic services at the Apalachin campus; call to ask which run there. Situations it connects to: Guthrie care in western Tioga County · primary care in Apalachin. Checked 2026-12-21.",
-  "entry_note": "R1 batches 106-108,112"
+  "entry_note": "R1 batches 106-108,112",
+  "name_was": "Guthrie Apalachin",
+  "fix_note": "Dec 29, 2026: corrected from http://new.tiogacountyny.com/media/gq0opzum/tioga-county-resource-guide-revised-aug2025.pdf",
+  "address_was": "3 Tioga Blvd, Apalachin, NY 13732",
+  "website_was": "https://www.guthrie.org/location/apalachin?utm_source=bing&utm_medium=listing&utm_campaign=bf",
+  "description_was": "Community clinic / primary care provider in Apalachin, Tioga County.",
+  "what_was": "Community clinic / primary care provider in Apalachin, Tioga County."
  },
  {
   "id": "TI-1580",
@@ -68226,7 +68286,7 @@
   "address": "30 Glann Road, Apalachin, NY 13732",
   "phone": "(607) 625-4134",
   "source": "",
-  "description": "Park Terrace Food Pantry in Apalachin gave out Thanksgiving baskets on Saturday, November 21, 2026 (submitted to the Food Bank of the Southern Tier's 2026 holiday form). CALL AHEAD: the pantry's holiday-season hours were not supplied in the form — call ahead to confirm current pantry hours and any Christmas distribution before you go.",
+  "description": "Park Terrace Food Pantry in Apalachin. Call ahead to confirm hours.",
   "hours": "Saturdays 11:00 AM - 1:00 PM",
   "schedule": [
    {
@@ -68239,7 +68299,7 @@
   "sub": "Food pantries",
   "delivery": null,
   "title": "Park Terrace Food Pantry, Apalachin — Thanksgiving baskets & holiday pantry hours (CALL AHEAD)",
-  "what": "Park Terrace Food Pantry in Apalachin gave out Thanksgiving baskets on Saturday, November 21, 2026 (submitted to the Food Bank of the Southern Tier's 2026 holiday form). CALL AHEAD: the pantry's holiday-season hours were not supplied in the form — call ahead to confirm current pantry hours and any Christmas distribution before you go.",
+  "what": "Park Terrace Food Pantry in Apalachin. Call ahead to confirm hours.",
   "who": "Open to the community.",
   "website": "",
   "email": "",
@@ -68253,8 +68313,13 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "description_was": "Park Terrace Food Pantry in Apalachin gave out Thanksgiving baskets on Saturday, November 21, 2026 (submitted to the Food Bank of the Southern Tier's 2026 holiday form). CALL AHEAD: the pantry's holiday-season hours were not supplied in the form — call ahead to confirm current pantry hours and any Christmas distribution before you go.",
+  "what_was": "Park Terrace Food Pantry in Apalachin gave out Thanksgiving baskets on Saturday, November 21, 2026 (submitted to the Food Bank of the Southern Tier's 2026 holiday form). CALL AHEAD: the pantry's holiday-season hours were not supplied in the form — call ahead to confirm current pantry hours and any Christmas distribution before you go.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://helpme211.org/"
  },
  {
   "id": "TI-1739",
@@ -70332,14 +70397,14 @@
   "address": "1062 State Route 38, Owego 13827",
   "phone": "(607) 972-7552",
   "source": "https://www.tiogacountyny.gov/departments/public-health/",
-  "description": "Dental assistance: school-based mobile dental program overseen by Tioga County Public Health for Tioga County students Pre-K through 12th grade - screenings/exams, cleanings, fluoride, sealants, x-rays, fillings and extractions; no out-of-pocket cost to families (insurance billed when available) and sliding fee scale for those without insurance; no student denied services based on insurance status or inability to pay.",
+  "description": "Dental assistance: school-based mobile dental program overseen by Tioga County Public Health for Tioga County students Pre-K through 12th grade - screenings/exams, cleanings, fluoride, sealants, x-rays, fillings and extractions; no out-of-pocket cost to families (insurance billed when available) and sliding fee scale for those without insurance; no student denied services based on insurance status or inability to pay. Adults can go too.",
   "hours": "",
   "schedule": null,
   "lane": "Government & Public Services",
   "sub": "Public health",
   "delivery": null,
   "title": "Tioga Smiles Dental Program - Tioga County Public Health",
-  "what": "Tioga Smiles mobile dental van (Tioga County Public Health) serves children and adults countywide, including at schools: cleanings, sealants, fluoride, fillings and extractions. County residency required. All dental insurance accepted; sliding fee scale available. Scheduling (607) 972-7552.",
+  "what": "Tioga Smiles mobile dental van (Tioga County Public Health) serves children and adults countywide, including at schools: cleanings, sealants, fluoride, fillings and extractions. County residency required. All dental insurance accepted; sliding fee scale available. Scheduling (607) 972-7552. Adults can go too.",
   "who": "Tioga County residents.",
   "website": "https://www.tiogacountyny.gov/departments/public-health/",
   "email": "",
@@ -70353,7 +70418,7 @@
   "shelves": [
    "government-and-public-services--public-health"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Tioga County Public Health works to protect and promote community health. It supports county residents through programs that include dental health.",
   "services": [
@@ -70369,7 +70434,11 @@
   "fill_note": "detail read from the org's own site",
   "what_was": "Dental assistance: school-based mobile dental program overseen by Tioga County Public Health for Tioga County students Pre-K through 12th grade - screenings/exams, cleanings, fluoride, sealants, x-rays, fillings and extractions; no out-of-pocket cost to families (insurance billed when available) and sliding fee scale for those without insurance; no student denied services based on insurance status or inability to pay.",
   "date_checked_was": "2026-12-15",
-  "entry_note": "READY lane RL2 Dec 22"
+  "entry_note": "READY lane RL2 Dec 22",
+  "description_was": "Dental assistance: school-based mobile dental program overseen by Tioga County Public Health for Tioga County students Pre-K through 12th grade - screenings/exams, cleanings, fluoride, sealants, x-rays, fillings and extractions; no out-of-pocket cost to families (insurance billed when available) and sliding fee scale for those without insurance; no student denied services based on insurance status or inability to pay.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/public-health/"
  },
  {
   "id": "TI-1859",
@@ -70380,7 +70449,7 @@
   "address": "1062 State Route 38, Owego 13827",
   "phone": "(607) 687-8500",
   "source": "https://www.tiogacountyny.com/departments/social-services/news/daycare/",
-  "description": "Childcare financial assistance: Daycare Assistance Program funding for households with income below 200% of the Federal Poverty Level who need daycare in order to work, look for a job, or attend school or a training program; contact the Daycare Unit at the Tioga Career Center, (607) 687-8500.",
+  "description": "Childcare financial assistance: Daycare Assistance Program funding for households with income below 85 percent of the state median who need daycare in order to work, look for a job, or attend school or a training program; contact the Daycare Unit at the Tioga Career Center, (607) 687-8500.",
   "hours": "Monday-Friday 9:00 AM-5:00 PM",
   "schedule": null,
   "lane": "Child Care, Children & Youth",
@@ -70388,7 +70457,7 @@
   "delivery": null,
   "title": "Tioga County DSS - Daycare Assistance Program",
   "what": "Tioga County DSS Daycare Unit (at the Career Center, 607-687-8500): the Child Care Assistance Program helps eligible families pay for child care. Current county instructions use income below 85% of state median income. Check the county's current program page for details. Already approved and the provider says no? Ask the Daycare Unit how to change providers. For a list of providers to try, call Family Enrichment Network's referral line (607-723-8313 ext. 829).",
-  "who": "Tioga County residents in households with income below 200% of the Federal Poverty Level who need daycare to work, look for a job, or attend school or a training program.",
+  "who": "Tioga County residents in households with income below 85 percent of the state median who need daycare to work, look for a job, or attend school or a training program.",
   "website": "https://tiogacountyny.gov/departments/social-services/",
   "email": "",
   "apply": "See the Daycare Website Request attachment on the program page for more information.",
@@ -70402,7 +70471,7 @@
    "child-care-children-and-youth--childcare-subsidies",
    "vouchers-and-discounts--child-care-vouchers"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Tioga County Department of Social Services offers a Daycare Assistance Program. Funding is available to help households pay for daycare when they need care to work, look for a job, or attend school or a training program.",
   "services": [
@@ -70415,7 +70484,11 @@
   "cross_shelved": [
    "vouchers--child-care-vouchers",
    "vouchers-and-discounts--child-care-vouchers"
-  ]
+  ],
+  "description_was": "Childcare financial assistance: Daycare Assistance Program funding for households with income below 200% of the Federal Poverty Level who need daycare in order to work, look for a job, or attend school or a training program; contact the Daycare Unit at the Tioga Career Center, (607) 687-8500.",
+  "who_was": "Tioga County residents in households with income below 200% of the Federal Poverty Level who need daycare to work, look for a job, or attend school or a training program.",
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/media/itdfvabe/daycare-website-programs-and-services-june-2024-1.pdf"
  },
  {
   "id": "TI-1860",
@@ -70701,7 +70774,7 @@
   "phone": "607-687-8500",
   "source": "https://broometiogaworks.com/",
   "description": "Supportive services: WIOA supportive services for enrolled adult, dislocated worker and youth participants, per the Broome-Tioga Workforce Development Board's own supportive services policies - assistance with uniforms and other appropriate work attire, work-related tools, eyeglasses and protective eye gear, educational testing, and payments and fees for employment and training-related applications, tests and certifications, plus transportation, child care, housing assistance and needs-related payments. Serves Broome and Tioga counties.",
-  "hours": "Monday - Friday: 8:00 a.m. - 4:30 p.m.",
+  "hours": "Monday - Friday: 8:30 a.m. - 4:30 p.m.",
   "schedule": null,
   "lane": "Employment & Careers",
   "sub": "",
@@ -70721,11 +70794,15 @@
   "shelves": [
    "employment-and-careers--employment-and-careers"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Broome-Tioga Workforce NY is a partner of the American Job Center network.",
   "checked_url": "https://broometiogaworks.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "hours_was": "Monday - Friday: 8:00 a.m. - 4:30 p.m.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/programs-agencies/tioga-career-center"
  },
  {
   "id": "TI-1868",
@@ -70781,7 +70858,7 @@
   "phone": "607-687-8500",
   "source": "https://broometiogaworks.com/careerbound",
   "description": "Paid young adult training: CareerBound is a free career development and workforce training program for young adults ages 18-24 - a 4-week career development training, industry-recognized certifications (including National Customer Service and Sales and Work Readiness), GED and post-secondary education support, vocational training through Broome-Tioga BOCES, and paid work experience placements. Run by Cornell Cooperative Extension of Broome County in partnership with Broome-Tioga Workforce NY. Serves Broome and Tioga counties.",
-  "hours": "Monday - Friday: 8:00 a.m. - 4:30 p.m.",
+  "hours": "Monday - Friday: 8:30 a.m. - 4:30 p.m.",
   "schedule": null,
   "lane": "Employment & Careers",
   "sub": "Youth employment",
@@ -70801,13 +70878,17 @@
   "shelves": [
    "employment-and-careers--youth-employment"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "CareerBound is listed on Broome-Tioga Workforce NY’s Young Adult Services page.",
   "checked_url": "https://broometiogaworks.com/careerbound/",
   "fill_note": "detail read from the org's own site",
   "town_source": "read from the listing address (Dec 14)",
-  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+  "hours_was": "Monday - Friday: 8:00 a.m. - 4:30 p.m.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/programs-agencies/tioga-career-center"
  },
  {
   "id": "TI-1870",
@@ -70818,7 +70899,7 @@
   "address": "1062 State Route 38 (Tioga Career Center, Health and Human Services Building), Owego 13827",
   "phone": "607-739-7684",
   "source": "https://www.gstboces.org/page/adult-education",
-  "description": "High school equivalency classes: free adult HSE/GED preparation classes run by GST (Greater Southern Tier) BOCES at the Tioga Career Center in Owego, Mondays and Wednesdays 1:00-4:00 pm per the Tioga County Career Center. Call GST BOCES Adult Education at 607-739-7684 to register.",
+  "description": "High school equivalency classes: free adult HSE/GED preparation classes run by GST (Greater Southern Tier) BOCES at the Tioga Career Center in Owego, Mondays and Wednesdays 1:00-4:30 pm per the Tioga County Career Center. Call GST BOCES Adult Education at 607-739-7684 to register.",
   "hours": "",
   "schedule": [
    {
@@ -70831,7 +70912,7 @@
   "sub": "GED preparation",
   "delivery": null,
   "title": "GST BOCES Adult Education - HSE/GED Classes (Owego)",
-  "what": "High school equivalency classes: free adult HSE/GED preparation classes run by GST (Greater Southern Tier) BOCES at the Tioga Career Center in Owego, Mondays and Wednesdays 1:00-4:00 pm per the Tioga County Career Center. Call GST BOCES Adult Education at 607-739-7684 to register.",
+  "what": "High school equivalency classes: free adult HSE/GED preparation classes run by GST (Greater Southern Tier) BOCES at the Tioga Career Center in Owego, Mondays and Wednesdays 1:00-4:30 pm per the Tioga County Career Center. Call GST BOCES Adult Education at 607-739-7684 to register.",
   "who": "Adults",
   "website": "https://www.gstboces.org/page/adult-education",
   "email": "",
@@ -70846,7 +70927,7 @@
    "education-and-learning--ged-preparation",
    "education-and-learning--test-preparation"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "GST BOCES Adult Education offers adult education programs, including HSE/GED preparation classes.",
   "services": [
@@ -70871,7 +70952,11 @@
     "end": "16:00"
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "description_was": "High school equivalency classes: free adult HSE/GED preparation classes run by GST (Greater Southern Tier) BOCES at the Tioga Career Center in Owego, Mondays and Wednesdays 1:00-4:00 pm per the Tioga County Career Center. Call GST BOCES Adult Education at 607-739-7684 to register.",
+  "what_was": "High school equivalency classes: free adult HSE/GED preparation classes run by GST (Greater Southern Tier) BOCES at the Tioga Career Center in Owego, Mondays and Wednesdays 1:00-4:00 pm per the Tioga County Career Center. Call GST BOCES Adult Education at 607-739-7684 to register.",
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/programs-agencies/tioga-career-center"
  },
  {
   "id": "TI-1871",
@@ -76005,7 +76090,7 @@
   "phone": "607-687-8500",
   "source": "http://www.broometiogaworks.com",
   "description": "Employment assistance: official Department of Labor One-Stop Center for Tioga County; free employment assistance, career counseling, training, and computer/fax use. Listed in the FLLS reentry guide.",
-  "hours": "Monday - Friday: 8:00 a.m. - 4:30 p.m.",
+  "hours": "Monday - Friday: 8:30 a.m. - 4:30 p.m.",
   "schedule": null,
   "lane": "Employment & Careers",
   "sub": "Job boards & centers",
@@ -76026,14 +76111,18 @@
    "employment-and-careers--job-boards-and-centers",
    "employment-and-careers--unemployment-assistance"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-29",
   "placed_by": "Otis Dec 16, 2026: cross-placed for Tioga depth; the record's own text names this service",
   "overview": "Broome-Tioga Workforce NY is a workforce organization. It is a partner of the American Job Center network.",
   "checked_url": "http://broometiogaworks.com/",
   "fill_note": "detail read from the org's own site",
   "what_was": "Employment assistance: official Department of Labor One-Stop Center for Tioga County; free employment assistance, career counseling, training, and computer/fax use. Listed in the FLLS reentry guide.",
   "date_checked_was": "2026-12-15",
-  "entry_note": "READY lane batch 1 Dec 22"
+  "entry_note": "READY lane batch 1 Dec 22",
+  "hours_was": "Monday - Friday: 8:00 a.m. - 4:30 p.m.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/programs-agencies/tioga-career-center"
  },
  {
   "id": "TI-2012",
@@ -76280,21 +76369,21 @@
  },
  {
   "id": "TI-2018",
-  "name": "Wheels for Work - Catholic Charities",
+  "name": "Emergency help, Catholic Charities Tioga Outreach Center",
   "category": "Vehicle repair & fuel assistance",
   "county": "Tioga",
   "town": "Waverly",
-  "address": "464 Broad St, Waverly 14892-1503",
-  "phone": "607-565-7580",
+  "address": "932 W. River Rd, Nichols, NY 13812",
+  "phone": "607-414-1023",
   "source": "http://www.catholiccharitiestt.org",
-  "description": "Transportation assistance: Wheels for Work provides financial transportation assistance through Catholic Charities. Listed in the FLLS reentry guide.",
-  "hours": "",
+  "description": "Transportation assistance: Wheels for Work provides financial transportation assistance through Catholic Charities. Listed in the FLLS reentry guide. Call ahead to confirm whether car help is offered.",
+  "hours": "Tuesday to Friday 9 AM to 12:15 PM and 1 PM to 3:15 PM",
   "schedule": null,
   "lane": "Transportation & Getting Around",
   "sub": "Vehicle repair & fuel assistance",
   "delivery": null,
   "title": "Wheels for Work - Catholic Charities",
-  "what": "Transportation assistance: Wheels for Work provides financial transportation assistance through Catholic Charities. Listed in the FLLS reentry guide.",
+  "what": "Transportation assistance: Wheels for Work provides financial transportation assistance through Catholic Charities. Listed in the FLLS reentry guide. Call ahead to confirm whether car help is offered.",
   "who": "",
   "website": "http://www.catholiccharitiestt.org",
   "email": "",
@@ -76308,8 +76397,16 @@
   "shelves": [
    "transportation-and-getting-around--vehicle-repair-and-fuel-assistance"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "address_was": "464 Broad St, Waverly 14892-1503",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.catholiccharitiestt.org/programs/",
+  "phone_was": "607-565-7580",
+  "name_was": "Wheels for Work - Catholic Charities",
+  "description_was": "Transportation assistance: Wheels for Work provides financial transportation assistance through Catholic Charities. Listed in the FLLS reentry guide.",
+  "what_was": "Transportation assistance: Wheels for Work provides financial transportation assistance through Catholic Charities. Listed in the FLLS reentry guide."
  },
  {
   "id": "TI-2021",
@@ -76349,7 +76446,9 @@
    "Person in Need of Supervision (PINS) diversion services"
   ],
   "checked_url": "https://www.tiogacountyny.gov/departments/social-services/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-2022",
@@ -76657,8 +76756,8 @@
   "category": "Family support",
   "county": "Tioga",
   "town": "Owego",
-  "address": "1277 Taylor Road, Suite 33, Owego 13827",
-  "phone": "",
+  "address": "146 Central Ave, Owego, NY",
+  "phone": "607-272-5891",
   "source": "https://www.racker.org/programs-services/community-support-services/financial-support/",
   "description": "Respite reimbursement: OPWDD Family Support Services funding that reimburses families for hours paid to a qualified respite provider so unpaid caregivers get relief, for OPWDD-eligible individuals living at home with family. Serves Broome, Cortland, Chenango, Delaware, Otsego, Tioga and Tompkins counties.",
   "hours": "",
@@ -76681,11 +76780,15 @@
   "shelves": [
    "meetings-and-support-groups--family-support"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Racker's page is titled Financial Support.",
   "checked_url": "https://www.racker.org/programs-services/community-support-services/financial-support/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "address_was": "1277 Taylor Road, Suite 33, Owego 13827",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.racker.org/about-us/locations/"
  },
  {
   "id": "TI-2029",
@@ -76693,8 +76796,8 @@
   "category": "Equipment lending",
   "county": "Tioga",
   "town": "Owego",
-  "address": "1277 Taylor Road, Suite 33, Owego 13827",
-  "phone": "(607) 687-8929",
+  "address": "146 Central Ave, Owego, NY",
+  "phone": "607-272-5891",
   "source": "https://www.racker.org",
   "description": "Sensory equipment lending: Racker's Autism Lending Library and Sensory Space lend sensory items and equipment and provide sensory spaces to families of people with disabilities across Broome, Cortland, Chenango, Delaware, Otsego, Tioga and Tompkins counties; library sites include Owego (Tioga County), Ithaca and Cortland.",
   "hours": "",
@@ -76717,7 +76820,7 @@
   "shelves": [
    "disability-and-accessibility--equipment-lending"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Racker supports people with disabilities and their families. Its programs and services include an Autism & Sensory Needs category.",
   "services": [
@@ -76727,7 +76830,12 @@
   "fill_note": "detail read from the org's own site",
   "checked_url_was": "https://www.racker.org",
   "date_checked_was": "2026-12-15",
-  "entry_note": "Job 5 phone fixes Dec 22"
+  "entry_note": "Job 5 phone fixes Dec 22",
+  "address_was": "1277 Taylor Road, Suite 33, Owego 13827",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.racker.org/about-us/locations/",
+  "phone_was": "(607) 687-8929"
  },
  {
   "id": "TI-2030",
@@ -80032,10 +80140,10 @@
   "county": "Tioga",
   "town": "Berkshire",
   "address": "11 Jewett Hill Road, Berkshire, NY 13736",
-  "phone": "607-657-2501",
+  "phone": "607-657-2501 or 607-657-8158",
   "source": "",
   "description": "Listing from the Tioga County Resource Guide 2021 edition (older edition; superseded by the 2025 guide). Section: Find Food. Monday from 6:30pm-7:30pm and Thursdays from 2:00pm-4:00pm",
-  "hours": "",
+  "hours": "Monday 6:30 to 7:30 PM and Thursday 2 to 4 PM, for people in ZIP 13736 and 13835",
   "schedule": [
    {
     "day": 1,
@@ -80066,11 +80174,13 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-24",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "phone_was": "(607) 657-8158; emergency food 607-657-2501",
   "entry_note": "READY lane batch 1 Dec 22",
-  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): 211 food list"
+  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): 211 food list Dec 29, 2026: corrected from https://search.211newyork.org/search/63c98c3f-f858-5158-84e3-faf9a3bd2eb5",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-2113",
@@ -80575,7 +80685,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "TI-2021",
+  "pull_reason": "This is a second card for the same program, with a different phone. Source: https://www.tiogacountynychildadvocacycenter.org/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-2127",
@@ -80999,7 +81112,7 @@
   "phone": "607-659-5694",
   "source": "https://tioga.cce.cornell.edu/events/2025/11/03/discipline-is-not-a-dirty-word-dndw-parenting-classes-virtual",
   "description": "Research-informed CCE parenting series through CCE Tioga's Family Resource Center program that explores child development in the early years with an emphasis on social-emotional development and helps parents and caregivers apply positive discipline strategies. Offered virtually and in person; register by emailing jes49@cornell.edu. CCE Tioga also ran a free 4-week in-person DNDW series in fall 2026.",
-  "hours": "Monday, November 3, 2025, 1:00 PM - 2:00 PM; Monday, November 10, 2025, 1:00 PM - 2:00 PM; Monday, November 17, 2025, 1:00 PM - 2:00 PM",
+  "hours": "Call for the next class, 607-659-5694",
   "schedule": null,
   "lane": "Child Care, Children & Youth",
   "sub": "Parenting classes & family resource centers",
@@ -81020,7 +81133,7 @@
    "child-care-children-and-youth--parenting-classes-and-family-resource-centers",
    "pregnancy-and-new-parents--parenting-classes"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "Discipline Is Not a Dirty Word (DNDW) is a research-informed parenting class series about early childhood development, with an emphasis on social-emotional development. It helps parents apply positive discipline strategies and is offered online.",
   "services": [
@@ -81030,7 +81143,11 @@
   ],
   "checked_url": "https://tioga.cce.cornell.edu/events/2025/11/03/discipline-is-not-a-dirty-word-dndw-parenting-classes-virtual",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hours_was": "Monday, November 3, 2025, 1:00 PM - 2:00 PM; Monday, November 10, 2025, 1:00 PM - 2:00 PM; Monday, November 17, 2025, 1:00 PM - 2:00 PM",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://tioga.cce.cornell.edu/about-us"
  },
  {
   "id": "TI-2137",
@@ -82839,14 +82956,14 @@
   "address": "7050 State Route 38, Newark Valley 13811",
   "phone": "607-642-8109",
   "source": "",
-  "description": "Chamber Member",
+  "description": "Hair and beauty salon in Newark Valley. Call ahead to confirm hours.",
   "hours": "",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Hair salons",
   "delivery": null,
   "title": "Carol's Beauty Salon",
-  "what": "Chamber Member",
+  "what": "Hair and beauty salon in Newark Valley. Call ahead to confirm hours.",
   "who": "",
   "website": "",
   "email": "",
@@ -82860,7 +82977,7 @@
   "shelves": [
    "personal-care--hair-salons"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State licensing (appearance enhancement and barber businesses)",
@@ -82876,7 +82993,12 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "description_was": "Chamber Member",
+  "what_was": "Chamber Member",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://northerntiogachamber.org/industry/beauty-hair-salons"
  },
  {
   "id": "TI-2185",
@@ -91399,8 +91521,8 @@
   "category": "Supported employment",
   "county": "Tioga",
   "town": "Nichols",
-  "address": "139 Roki Blvd",
-  "phone": "(607)272-5062x13",
+  "address": "932 W River Rd, Nichols, NY",
+  "phone": "607-414-1023",
   "source": "https://www.catholiccharitiestt.org/",
   "description": "Ongoing Integrated Supported Employment Services",
   "hours": "",
@@ -91423,7 +91545,7 @@
   "shelves": [
    "disability-and-accessibility--supported-employment"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "The site identifies Catholic Charities Tompkins/Tioga. The provided text does not describe its services.",
   "checked_url": "https://www.catholiccharitiestt.org/",
@@ -91446,7 +91568,11 @@
   },
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "Village Of Nichols",
-  "refresh_card": true
+  "refresh_card": true,
+  "address_was": "139 Roki Blvd",
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.catholiccharitiestt.org/contact",
+  "phone_was": "(607)272-5062x13"
  },
  {
   "id": "TI-2392",
@@ -98595,7 +98721,7 @@
   "category": "Supported employment",
   "county": "Tioga",
   "town": "Johnson City",
-  "address": "Oakdale Mall, Johnson City 13790",
+  "address": "Oakdale Commons, Johnson City 13790",
   "phone": "(607) 778-2136",
   "source": "http://www.broometiogaworks.com/dis",
   "description": "Ticket-To-Work; Employment Network - can assist individuals with disabilities to find job and traini...",
@@ -98619,14 +98745,18 @@
   "shelves": [
    "disability-and-accessibility--supported-employment"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "This is the Disability Resources page for Broome-Tioga Workforce NY. The provided site text does not describe specific services.",
   "checked_url": "https://broometiogaworks.com/careercenter/",
   "fill_note": "detail read from the org's own site",
   "checked_url_was": "https://broometiogaworks.com/disabilityresource/",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Job 5 phone fixes Dec 22"
+  "entry_note": "Job 5 phone fixes Dec 22",
+  "address_was": "Oakdale Mall, Johnson City 13790",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/programs-agencies/tioga-career-center"
  },
  {
   "id": "TI-2589",
@@ -98983,16 +99113,16 @@
   "county": "Tioga",
   "town": "Owego",
   "address": "1062 St Rt 38, Owego 13827",
-  "phone": "607-687-8501",
+  "phone": "607-659-5694",
   "source": "http://tioga.cce.cornell.edu",
-  "description": "Provides skill building and credentialing in order to help participants (18-21 yrs) obtain diploma/c...",
+  "description": "Provides skill building and credentialing in order to help participants (18-24 yrs) obtain diploma/c...",
   "hours": "9am-2pm Monday-Thursday",
   "schedule": null,
   "lane": "Employment & Careers",
   "sub": "Youth employment",
   "delivery": null,
   "title": "Youth Employment Program - CCE Tioga - Cornell Cooperative Extension - Tioga County",
-  "what": "Provides skill building and credentialing in order to help participants (18-21 yrs) obtain diploma/c...",
+  "what": "Provides skill building and credentialing in order to help participants (18-24 yrs) obtain diploma/c...",
   "who": "Individuals, families, businesses, and communities throughout Tioga County.",
   "website": "http://tioga.cce.cornell.edu",
   "email": "tioga@cornell.edu",
@@ -99006,7 +99136,7 @@
   "shelves": [
    "employment-and-careers--youth-employment"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Cornell Cooperative Extension of Tioga County is a nonprofit educational organization that provides research-based information, tools, and education in response to local needs. Its programs cover agriculture, nutrition and health, youth and families, finances, energy efficiency, community development, and natural resources.",
   "services": [
@@ -99020,7 +99150,13 @@
    "Natural resources education"
   ],
   "checked_url": "https://tioga.cce.cornell.edu/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "description_was": "Provides skill building and credentialing in order to help participants (18-21 yrs) obtain diploma/c...",
+  "what_was": "Provides skill building and credentialing in order to help participants (18-21 yrs) obtain diploma/c...",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://tioga.cce.cornell.edu/youth/wioa-employment-program-1",
+  "phone_was": "607-687-8501"
  },
  {
   "id": "TI-2602",
@@ -99442,16 +99578,16 @@
   "county": "Tioga",
   "town": "Newark Valley",
   "address": "68 Wilson Creek Rd # 2601, Newark Valley 13811",
-  "phone": "800-242-2120",
+  "phone": "800-242-2120 (Visions contact center, Monday to Friday 8:30 AM to 6 PM, Saturday 8:30 AM to 12 PM)",
   "source": "",
-  "description": "Credit union branch office — Newark Valley Hs",
+  "description": "Credit union branch office — Newark Valley Hs Students and staff of Newark Valley High School only. Everyone else can use the branch at 7198 State Route 38, Newark Valley.",
   "hours": "",
   "schedule": null,
   "lane": "Banking & Personal Finance",
   "sub": "Credit unions",
   "delivery": null,
   "title": "Visions",
-  "what": "Credit union branch office — Newark Valley Hs",
+  "what": "Credit union branch office — Newark Valley Hs Students and staff of Newark Valley High School only. Everyone else can use the branch at 7198 State Route 38, Newark Valley.",
   "who": "",
   "website": "",
   "email": "",
@@ -99465,10 +99601,14 @@
   "shelves": [
    "banking-and-personal-finance--credit-unions"
   ],
-  "date_checked": "2026-12-24",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "phone_was": "6076428351",
-  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): visionsfcu.org"
+  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): visionsfcu.org Dec 29, 2026: corrected from https://www.visionsfcu.org/contact-us",
+  "refresh_card": true,
+  "search_refresh": true,
+  "description_was": "Credit union branch office — Newark Valley Hs",
+  "what_was": "Credit union branch office — Newark Valley Hs"
  },
  {
   "id": "TI-2614",
@@ -100029,16 +100169,16 @@
   "address": "1277 TAYLOR RD, OWEGO 13827",
   "phone": "607-725-7420; Fax (607) 687-4249",
   "source": "",
-  "description": "Occupational Therapist, Pediatrics",
-  "hours": "",
+  "description": "Occupational therapy for children. Call ahead to confirm openings.",
+  "hours": "Monday to Friday 8:30 AM to 5:30 PM",
   "schedule": null,
   "lane": "Rehabilitation & Daily Care",
   "sub": "Occupational therapy",
   "delivery": null,
   "title": "CHILD'S PLAY OCCUPATIONAL THERAPY",
-  "what": "Occupational Therapist, Pediatrics",
+  "what": "Occupational therapy for children. Call ahead to confirm openings.",
   "who": "",
-  "website": "https://childsplayot.com",
+  "website": "https://childsplayot.squarespace.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -100050,7 +100190,7 @@
   "shelves": [
    "rehabilitation-and-daily-care--occupational-therapy"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -100074,7 +100214,12 @@
   "phone_was": "607-725-7420",
   "date_checked_was": "2026-12-14",
   "entry_note": "Fax recovery seating Dec 22",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.childsplayot.com/contact"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.childsplayot.com/contact",
+  "website_was": "https://childsplayot.com",
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://childsplayot.squarespace.com/contact-us",
+  "description_was": "Occupational Therapist, Pediatrics",
+  "what_was": "Occupational Therapist, Pediatrics"
  },
  {
   "id": "TI-2626",
@@ -109539,7 +109684,7 @@
   "county": "Tioga",
   "town": "Owego",
   "address": "56 Main Street, Owego 13827",
-  "phone": "607-687-8280",
+  "phone": "607-687-8494",
   "source": "https://www.tiogacountyny.gov/departments/personnel-civil-service/",
   "description": "Tioga County department/program office. County Contact Directory lists 6 staff contact(s) for this department.",
   "hours": "Monday-Friday 9:00 AM-5:00 PM",
@@ -109562,11 +109707,15 @@
   "shelves": [
    "government-and-public-services--county-offices"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "checked_url": "https://www.tiogacountyny.gov/departments/personnel-civil-service/",
   "fill_note": "detail read from the org's own site",
-  "overview": "This is the Tioga County Personnel & Civil Service page. The page text does not describe its services or provide contact details."
+  "overview": "This is the Tioga County Personnel & Civil Service page. The page text does not describe its services or provide contact details.",
+  "phone_was": "607-687-8280",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/"
  },
  {
   "id": "TI-2890",
@@ -109844,7 +109993,7 @@
   "county": "Tioga",
   "town": "Owego",
   "address": "56 Main Street, Room 210, Owego 13827",
-  "phone": "607-687-8677",
+  "phone": "607-687-8670",
   "source": "https://www.tiogacountyny.gov/departments/treasurer/",
   "description": "Tioga County department/program office. County Contact Directory lists 7 staff contact(s) for this department.",
   "hours": "Monday-Friday 8:30am-5pm",
@@ -109867,11 +110016,15 @@
   "shelves": [
    "government-and-public-services--county-offices"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "checked_url": "https://www.tiogacountyny.gov/departments/treasurer/",
   "fill_note": "detail read from the org's own site",
-  "overview": "This is the Treasurer page for Tioga County, New York. The page text does not describe the office’s work."
+  "overview": "This is the Treasurer page for Tioga County, New York. The page text does not describe the office’s work.",
+  "phone_was": "607-687-8677",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/"
  },
  {
   "id": "TI-2897",
@@ -109880,10 +110033,10 @@
   "county": "Tioga",
   "town": "Owego",
   "address": "Ronald E. Dougherty County Office Building, 56 Main Street, 2nd Floor, Owego 13827",
-  "phone": "607-687-8227",
+  "phone": "607-687-8228 or 607-687-8227",
   "source": "https://www.tiogacountyny.gov/departments/veterans-service-agency/",
   "description": "Tioga County department/program office. County Contact Directory lists 3 staff contact(s) for this department.",
-  "hours": "Monday-Friday from 0830 to 1700",
+  "hours": "Mon to Fri 8:30 to 5",
   "schedule": null,
   "lane": "Government & Public Services",
   "sub": "County offices",
@@ -109903,7 +110056,7 @@
   "shelves": [
    "government-and-public-services--county-offices"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Tioga County's Veterans' Service Agency helps veterans navigate benefits, resources, and services. It also serves qualifying family members and caregivers.",
   "services": [
@@ -109915,8 +110068,11 @@
   ],
   "checked_url": "https://www.tiogacountyny.gov/departments/veterans-service-agency/",
   "fill_note": "detail read from the org's own site",
-  "fix_note": " Dec 28: staff name removed (no staff names on pages).",
-  "refresh_card": true
+  "fix_note": " Dec 28: staff name removed (no staff names on pages). Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/veterans-service-agency/",
+  "refresh_card": true,
+  "phone_was": "607-687-8227",
+  "search_refresh": true,
+  "hours_was": "Monday-Friday from 0830 to 1700"
  },
  {
   "id": "TI-2898",
@@ -113071,8 +113227,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "pulled": "duplicate of TI-1183 (Matthew K. Cook DDS, 218 Front St; misspelled title)",
-  "entry_note": "READY lane batch 1 Dec 22"
+  "pulled": true,
+  "entry_note": "READY lane batch 1 Dec 22",
+  "merged_into": "TI-1183",
+  "pull_reason": "The card shows two phones and one has nothing official behind it. Source: https://npiregistry.cms.hhs.gov/provider-view/1801901004 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-2996",
@@ -113737,7 +113895,7 @@
   "county": "Tioga",
   "town": null,
   "address": "",
-  "phone": "607-398-0487",
+  "phone": "607-659-5694 ext. 1 (4-H and Family Resource Center)",
   "source": "http://tioga.cce.cornell.edu/family/family-resource-centers-frc",
   "description": "Guide category: Child Development & Parenting Support. Offered through Cornell Cooperative Extension of Tioga County. Free community centers for families with young children; play groups held in Berkshire, Candor, Nichols, Spencer, Owego, and Waverly. Website per guide: 'Like' Family Resource Centers of Tioga County, NY on Facebook.",
   "hours": "",
@@ -113748,7 +113906,7 @@
   "title": "Family Resource Centers",
   "what": "Guide category: Child Development & Parenting Support. Offered through Cornell Cooperative Extension of Tioga County. Free community centers for families with young children; play groups held in Berkshire, Candor, Nichols, Spencer, Owego, and Waverly. Website per guide: 'Like' Family Resource Centers of Tioga County, NY on Facebook.",
   "who": "Parents, grandparents and other caregivers of young children",
-  "website": "http://tioga.cce.cornell.edu/family/family-resource-centers-frc",
+  "website": "https://tioga.cce.cornell.edu/family/family-resource-centers-frc",
   "email": "jes49@cornell.edu",
   "apply": "Email Joan Shultz for the link to join Virtual Parent Talk Times.",
   "cost": "",
@@ -113761,7 +113919,7 @@
    "child-care-children-and-youth--parenting-classes-and-family-resource-centers",
    "pregnancy-and-new-parents--parenting-classes"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "The Family Resource Center Program provides activities and support for families. It offers parenting education, connections to community resources, and opportunities for families to support safe communities for children.",
   "services": [
@@ -113772,7 +113930,12 @@
    "Virtual parent talks"
   ],
   "checked_url": "https://tioga.cce.cornell.edu/family/family-resource-centers-frc",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "phone_was": "607-398-0487",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://tioga.cce.cornell.edu/about-us",
+  "website_was": "http://tioga.cce.cornell.edu/family/family-resource-centers-frc"
  },
  {
   "id": "TI-3014",
@@ -114321,16 +114484,16 @@
   "county": "Tioga",
   "town": null,
   "address": "",
-  "phone": "607-206-5335 or 607-431-8775",
+  "phone": "607-414-1023",
   "source": "https://www.catholiccharitiestt.org/",
-  "description": "Guide category: Shelters for the Homeless. Women only. No address printed in the guide.",
+  "description": "Transitional housing in Tioga County, with one house for women and one for men. Call the office to ask how to apply.",
   "hours": "",
   "schedule": null,
   "lane": "Emergency Shelter",
   "sub": "Shelters tonight",
   "delivery": null,
   "title": "Catholic Charities Tompkins/Tioga - A Place to Call Home",
-  "what": "Guide category: Shelters for the Homeless. Women only. No address printed in the guide.",
+  "what": "Transitional housing in Tioga County, with one house for women and one for men. Call the office to ask how to apply.",
   "who": "Women only",
   "website": "https://www.catholiccharitiestt.org/",
   "email": "",
@@ -114344,8 +114507,14 @@
   "shelves": [
    "emergency-shelter--shelters-tonight"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "description_was": "Guide category: Shelters for the Homeless. Women only. No address printed in the guide.",
+  "what_was": "Guide category: Shelters for the Homeless. Women only. No address printed in the guide.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.catholiccharitiestt.org/programs/ Dec 29, 2026: corrected from https://www.catholiccharitiestt.org/programs/transitional-housing",
+  "phone_was": "607-206-5335 or 607-431-8775"
  },
  {
   "id": "TI-3029",
@@ -128179,18 +128348,18 @@
   "address": "146 Central Avenue, Suite 2, Owego",
   "phone": "607-687-3021",
   "source": "https://tcrm.org/index.php/sponsors-partners/",
-  "description": "For sponsorship questions, reach out to Galen Morehead at gmorehead@tcrm.org.",
+  "description": "For sponsorship questions, email info@tcrm.org.",
   "hours": "",
   "schedule": null,
   "lane": "Faith & Spirituality",
   "sub": "Houses of worship",
   "delivery": null,
   "title": "Tioga County Rural Ministry - Sponsorship",
-  "what": "For sponsorship questions, reach out to Galen Morehead at gmorehead@tcrm.org.",
+  "what": "For sponsorship questions, email info@tcrm.org.",
   "who": "Companies interested in sponsoring TCRM",
   "website": "https://tcrm.org/index.php/sponsors-partners/",
-  "email": "gmorehead@tcrm.org",
-  "apply": "Review the 2027 Sponsorship Packet or contact Galen Morehead with questions or to sponsor.",
+  "email": "info@tcrm.org",
+  "apply": "Review the 2027 Sponsorship Packet or email info@tcrm.org with questions or to sponsor.",
   "cost": "",
   "cross": "",
   "cal": "",
@@ -128200,7 +128369,7 @@
   "shelves": [
    "faith-and-spirituality--houses-of-worship"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health food service permits",
@@ -128213,14 +128382,22 @@
    ]
   },
   "town_source": "read from the listing address (Dec 14)",
-  "overview": "Tioga County Rural Ministry works with community partners and sponsors to support its endeavors. Companies interested in sponsorship can review the sponsorship packet or contact Galen Morehead.",
+  "overview": "For sponsorship questions, email info@tcrm.org.",
   "services": [
    "Sponsorship opportunities",
    "Community partnerships"
   ],
   "checked_url": "https://tcrm.org/index.php/sponsors-partners/",
   "fill_note": "detail read from the org's own site",
-  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+  "description_was": "For sponsorship questions, reach out to Galen Morehead at gmorehead@tcrm.org.",
+  "what_was": "For sponsorship questions, reach out to Galen Morehead at gmorehead@tcrm.org.",
+  "overview_was": "Tioga County Rural Ministry works with community partners and sponsors to support its endeavors. Companies interested in sponsorship can review the sponsorship packet or contact Galen Morehead.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from tcrm.org",
+  "email_was": "gmorehead@tcrm.org",
+  "apply_was": "Review the 2027 Sponsorship Packet or contact Galen Morehead with questions or to sponsor."
  },
  {
   "id": "TI-3412",
@@ -131251,7 +131428,7 @@
   "county": "Tioga",
   "town": "Waverly",
   "address": "32 Ithaca Street, Waverly, NY",
-  "phone": "Fax (607) 687-6396",
+  "phone": "607-687-4000",
   "source": "",
   "description": "Mental health treatment location listed by SAMHSA in Waverly",
   "hours": "Waverly satellite: Monday 9 a.m.–5 p.m.; Tuesday–Thursday 9 a.m.–6 p.m.; Friday 9 a.m.–5 p.m.",
@@ -131274,7 +131451,7 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_parent": "",
@@ -131287,7 +131464,11 @@
   ],
   "checked_url": "https://www.tiogacountyny.gov/departments/mental-hygiene/",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Fax recovery seating Dec 22"
+  "entry_note": "Fax recovery seating Dec 22",
+  "phone_was": "Fax (607) 687-6396",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/mental-hygiene/"
  },
  {
   "id": "TI-3492",
@@ -133111,17 +133292,17 @@
   "category": "Chronic disease programs",
   "county": "Tioga",
   "town": "Syracuse",
-  "address": "SUNY Upstate Medical University, 475 Irving Ave, Syracuse, NY 13210",
-  "phone": "315-464-3835",
+  "address": "Adults: Upstate Health Care Center, 90 Presidential Plaza, 4th floor, Suite 4A, Syracuse, NY 13202. Children: Madison-Irving Medical Center, 475 Irving Ave, Suite 090, Syracuse, NY 13210",
+  "phone": "315-464-3835 (adults) or 315-464-6323 (children)",
   "source": "",
-  "description": "Cystic Fibrosis Clinics",
+  "description": "Cystic Fibrosis Clinics Adults: leave a message asking for Cystic Fibrosis clinic services.",
   "hours": "Hours not published — call ahead",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Chronic disease programs",
   "delivery": null,
   "title": "CYSTIC FIBROSIS CENTER",
-  "what": "Cystic Fibrosis Clinics",
+  "what": "Cystic Fibrosis Clinics Adults: leave a message asking for Cystic Fibrosis clinic services.",
   "who": "Cystic Fibrosis Foundation-Central New York Chapter",
   "website": "",
   "email": "",
@@ -133135,10 +133316,16 @@
   "shelves": [
    "healthcare--chronic-disease-programs"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "search_refresh": true
+  "search_refresh": true,
+  "phone_was": "315-464-3835",
+  "refresh_card": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.upstate.edu/pulmonary/patient-care/outpatient-services/cystic-fibrosis.php",
+  "address_was": "SUNY Upstate Medical University, 475 Irving Ave, Syracuse, NY 13210",
+  "description_was": "Cystic Fibrosis Clinics",
+  "what_was": "Cystic Fibrosis Clinics"
  },
  {
   "id": "TI-3544",
@@ -134134,8 +134321,8 @@
   "category": "SNAP & WIC",
   "county": "Tioga",
   "town": "Ithaca",
-  "address": "324 West Buffalo Street, Ithaca, NY 14850",
-  "phone": "607-414-1023 ext. 305",
+  "address": "932 W River Rd, Nichols, NY",
+  "phone": "607-414-1023",
   "source": "https://www.catholiccharitiestt.org/programs/snap-food-stamps-assistance/",
   "description": "Food Stamps/SNAP",
   "hours": "",
@@ -134158,7 +134345,7 @@
   "shelves": [
    "food-assistance--snap-and-wic"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Catholic Charities Tompkins/Tioga offers SNAP (Food Stamps) assistance. The site identifies this as a program of the organization.",
   "services": [
@@ -134171,7 +134358,9 @@
   "entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)",
   "name_was": "SNAP (Food Stamps) Assistance",
   "search_refresh": true,
-  "refresh_card": true
+  "refresh_card": true,
+  "address_was": "324 West Buffalo Street, Ithaca, NY 14850",
+  "fix_note": "Dec 29, 2026: corrected from https://www.catholiccharitiestt.org/contact"
  },
  {
   "id": "TI-3575",
@@ -134688,7 +134877,9 @@
   "services": [
    "Navigator Program"
   ],
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "AIM health insurance navigators do not cover Tioga County. Source: https://aimcil.com/program/navigator-program/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-3588",
@@ -134727,23 +134918,23 @@
  },
  {
   "id": "TI-3589",
-  "name": "Money Follows the Person (MFP)",
+  "name": "Open Doors (Money Follows the Person), Southern Tier Independence Center",
   "category": "Housing navigation",
   "county": "Tioga",
   "town": "Elmira",
-  "address": "Elmira Office 350 W Church St, Elmira, NY 14901",
-  "phone": "(607)962-8225 (Main)",
+  "address": "135 East Frederick Street, Binghamton, NY 13904",
+  "phone": "607-724-2111 ext. 391",
   "source": "https://aimcil.com/?s=money+follows+person",
-  "description": "Residential Housing Options",
+  "description": "Helps nursing home residents move back to a home in the community.",
   "hours": "",
   "schedule": null,
   "lane": "Housing",
   "sub": "Housing navigation",
   "delivery": null,
   "title": "Money Follows the Person (MFP)",
-  "what": "Residential Housing Options",
+  "what": "Helps nursing home residents move back to a home in the community.",
   "who": "AIM Independent Living Center",
-  "website": "https://aimcil.com/?s=money+follows+person",
+  "website": "https://www.stic-cil.org/mfp",
   "email": "",
   "apply": "",
   "cost": "",
@@ -134755,9 +134946,18 @@
   "shelves": [
    "housing--housing-navigation"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "name_was": "Money Follows the Person (MFP)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.stic-cil.org/mfp",
+  "phone_was": "(607)962-8225 (Main)",
+  "address_was": "Elmira Office 350 W Church St, Elmira, NY 14901",
+  "website_was": "https://aimcil.com/?s=money+follows+person",
+  "description_was": "Residential Housing Options",
+  "what_was": "Residential Housing Options"
  },
  {
   "id": "TI-3590",
@@ -135345,23 +135545,23 @@
  },
  {
   "id": "TI-3604",
-  "name": "Early Childhood Direction Center (ECDC)",
+  "name": "South West Family and Community Engagement (FACE) Center, Southern Tier Independence Center",
   "category": "Early intervention",
   "county": "Tioga",
   "town": "Binghamton",
   "address": "135 East Frederick Street, Binghamton, NY 13904",
-  "phone": "607-724-2111 (Main)",
+  "phone": "607-724-2111 ext. 393",
   "source": "",
-  "description": "Early Intervention for Children With Disabilities/Delays",
+  "description": "Helps families of children and youth with disabilities, birth to age 22, work with schools and services. Serves Broome, Tioga, Chemung, Steuben, Schuyler and Allegany counties.",
   "hours": "",
   "schedule": null,
   "lane": "Child Care, Children & Youth",
   "sub": "Early intervention",
   "delivery": null,
   "title": "Early Childhood Direction Center (ECDC)",
-  "what": "Early Intervention for Children With Disabilities/Delays",
+  "what": "Helps families of children and youth with disabilities, birth to age 22, work with schools and services. Serves Broome, Tioga, Chemung, Steuben, Schuyler and Allegany counties.",
   "who": "Southern Tier Independence Center",
-  "website": "https://stic-cil.org",
+  "website": "https://www.stic-cil.org/face",
   "email": "",
   "apply": "",
   "cost": "",
@@ -135373,10 +135573,18 @@
   "shelves": [
    "child-care-children-and-youth--early-intervention"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.stic-cil.org/face"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.stic-cil.org/face",
+  "name_was": "Early Childhood Direction Center (ECDC)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.stic-cil.org/face",
+  "description_was": "Early Intervention for Children With Disabilities/Delays",
+  "what_was": "Early Intervention for Children With Disabilities/Delays",
+  "phone_was": "607-724-2111 (Main)",
+  "website_was": "https://stic-cil.org"
  },
  {
   "id": "TI-3605",
@@ -135547,7 +135755,9 @@
    "Loan closet and assistive technology"
   ],
   "entry_note": "R1 Batch 104",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.stic-cil.org/face"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.stic-cil.org/face",
+  "pulled": true,
+  "pull_reason": "Day habilitation is not on STIC's service list. Source: https://www.stic-cil.org/our-services (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-3609",
@@ -136208,19 +136418,19 @@
   "category": "Special health care needs",
   "county": "Tioga",
   "town": "Oneonta",
-  "address": "Catskill Center for Independence6104 New York 23, Oneonta, NY 13820",
-  "phone": "",
+  "address": "Catskill Center for Independence, 6104 State Highway 23, Oneonta, NY 13820",
+  "phone": "607-432-8000",
   "source": "",
-  "description": "Centers for Independent Living",
+  "description": "Disability awareness program for schools and young people. The center covers Chenango, Delaware, Otsego and Schoharie counties. Call ahead to confirm it can come to Tioga County.",
   "hours": "",
   "schedule": null,
   "lane": "Child Care, Children & Youth",
   "sub": "Special health care needs",
   "delivery": null,
   "title": "Through Children's Eyes",
-  "what": "Centers for Independent Living",
+  "what": "Disability awareness program for schools and young people. The center covers Chenango, Delaware, Otsego and Schoharie counties. Call ahead to confirm it can come to Tioga County.",
   "who": "Catskill Center for Independence",
-  "website": "https://catskillcenter.org",
+  "website": "https://ccfi.us/programs-and-services/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -136232,12 +136442,18 @@
   "shelves": [
    "child-care-children-and-youth--special-health-care-needs"
   ],
-  "date_checked": "2026-12-24",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_check": "found Dec 2026 no-website pass, own source: https://www.catskillcenter.org",
   "phone_was": "(607)-432-8000 (Main)",
-  "fix_note": "Dec 24 safety batch (Otis For Sarge notes): 607-432-8000 belongs to the Catskill Center for Independence, Oneonta"
+  "fix_note": "Dec 24 safety batch (Otis For Sarge notes): 607-432-8000 belongs to the Catskill Center for Independence, Oneonta Dec 29, 2026: corrected from https://ccfi.us/programs-and-services/",
+  "refresh_card": true,
+  "search_refresh": true,
+  "website_was": "https://catskillcenter.org",
+  "address_was": "Catskill Center for Independence6104 New York 23, Oneonta, NY 13820",
+  "description_was": "Centers for Independent Living",
+  "what_was": "Centers for Independent Living"
  },
  {
   "id": "TI-3630",
@@ -138694,11 +138910,11 @@
   "category": "Youth employment",
   "county": "Tioga",
   "town": "Candor",
-  "address": "146 Central Ave, Suite 22-24, Owego, NY 13827",
-  "phone": "607-659-5694",
+  "address": "Hilltop Farm, 343 Cass Hill Road, Candor, NY 13743",
+  "phone": "607-687-8501 (youth employment program) or 607-659-5694 (main office)",
   "source": "",
   "description": "Youth Employment Programs",
-  "hours": "",
+  "hours": "Monday to Thursday 9 AM to 2 PM, call ahead",
   "schedule": null,
   "lane": "Employment & Careers",
   "sub": "Youth employment",
@@ -138706,7 +138922,7 @@
   "title": "Cornell Cooperative Extension of Tioga County — Youth Employment",
   "what": "Youth Employment Programs",
   "who": "Cornell Cooperative Extension of Tioga County",
-  "website": "",
+  "website": "https://tioga.cce.cornell.edu/youth/wioa-employment-program",
   "email": "",
   "apply": "",
   "cost": "",
@@ -138718,12 +138934,14 @@
   "shelves": [
    "employment-and-careers--youth-employment"
   ],
-  "date_checked": "2026-12-24",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "(607)-687-4020 (Main)",
   "address_was": "343 Cass Hill Rd, Candor, NY 13743",
-  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): tioga.cce.cornell.edu/about-us"
+  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): tioga.cce.cornell.edu/about-us Dec 29, 2026: corrected from https://tioga.cce.cornell.edu/youth/wioa-employment-program",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-3700",
@@ -140874,23 +141092,23 @@
  },
  {
   "id": "TI-3784",
-  "name": "COUNTRYSIDE CAFE — Community Meal/Soup Kitchen",
+  "name": "Countryside Community Center lunch for older adults (Tioga Opportunities)",
   "category": "Community dinners",
   "county": "Tioga",
   "town": "Owego",
   "address": "9 Sheldon Guile Boulevard, OWEGO, NY 13827",
-  "phone": "",
+  "phone": "607-687-4120",
   "source": "",
-  "description": "Soup Kitchens",
+  "description": "Lunch for older adults, Monday to Friday 11:30 AM to 12:30 PM. Meant for people 60 and older. Call ahead to confirm the cost and whether you need to reserve.",
   "hours": "Mon-Fri 11:30 AM-12:30 PM",
   "schedule": null,
   "lane": "Community Meals",
   "sub": "Community dinners",
   "delivery": null,
   "title": "COUNTRYSIDE CAFE — Community Meal/Soup Kitchen",
-  "what": "Soup Kitchens",
+  "what": "Lunch for older adults, Monday to Friday 11:30 AM to 12:30 PM. Meant for people 60 and older. Call ahead to confirm the cost and whether you need to reserve.",
   "who": "COUNTRYSIDE CAFE",
-  "website": "",
+  "website": "https://tiogaopp.org/nutrition",
   "email": "",
   "apply": "",
   "cost": "",
@@ -140900,15 +141118,25 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "community-meals--community-dinners"
+   "community-meals--community-dinners",
+   "community-meals--senior-congregate-meals"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "hours_source": "tiogaopp.org (Dec 2026 menu, posted Dec 1)",
   "hours_checked": "2026-12-17",
   "hours_note": "Countryside Community Center, Owego. $5 suggested age 60+, $7 under 60.",
-  "entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)"
+  "entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)",
+  "name_was": "COUNTRYSIDE CAFE — Community Meal/Soup Kitchen",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://tiogaopp.org/nutrition",
+  "description_was": "Soup Kitchens",
+  "what_was": "Soup Kitchens",
+  "shelves_was": [
+   "community-meals--community-dinners"
+  ]
  },
  {
   "id": "TI-3785",
@@ -146966,12 +147194,12 @@
  },
  {
   "id": "TI-3951",
-  "name": "Support Groups",
+  "name": "Blood Cancer United Support Groups (formerly The Leukemia & Lymphoma Society)",
   "category": "Chronic illness groups",
   "county": "Tioga",
   "town": "Albany",
   "address": "5 Computer Dr W, Ste 100, Albany, NY 12205",
-  "phone": "",
+  "phone": "800-955-4572 (Information Specialists, Monday to Friday 9 AM to 9 PM)",
   "source": "https://www.lls.org/support-resources/support-groups",
   "description": "Support Groups",
   "hours": "",
@@ -146982,7 +147210,7 @@
   "title": "Support Groups",
   "what": "Support Groups",
   "who": "Blood Cancer United",
-  "website": "https://www.lls.org/support-resources/support-groups",
+  "website": "https://bloodcancerunited.org/resources/patients/support-groups",
   "email": "",
   "apply": "",
   "cost": "",
@@ -146994,12 +147222,16 @@
   "shelves": [
    "meetings-and-support-groups--chronic-illness-groups"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_check": "could not check from our checker 2026-12-14 (403)",
   "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
-  "search_refresh": true
+  "search_refresh": true,
+  "name_was": "Support Groups",
+  "refresh_card": true,
+  "fix_note": "Dec 29, 2026: corrected from https://bloodcancerunited.org/resources/patients/support-groups",
+  "website_was": "https://www.lls.org/support-resources/support-groups"
  },
  {
   "id": "TI-3952",
@@ -153075,19 +153307,19 @@
   "category": "Developmental disability services",
   "county": "Tioga",
   "town": null,
-  "address": "",
-  "phone": "(866) 946-9733",
+  "address": "269 Riverside Drive, Johnson City, NY 13790",
+  "phone": "607-252-6634",
   "source": "https://opwdd.ny.gov",
-  "description": "OPWDD eligibility diagnostic assessment agency, listed on OPWDD's Find An Eligibility Assessment Provider list.",
+  "description": "OPWDD eligibility diagnostic assessment agency, listed on OPWDD's Find An Eligibility Assessment Provider list. Private pay, and it gives you a bill you can send to your insurance.",
   "hours": "",
   "schedule": null,
   "lane": "Disability & Accessibility",
   "sub": "Developmental disability services",
   "delivery": null,
   "title": "Confluence Children and Family Psychology, PLLC — OPWDD Eligibility Assessments",
-  "what": "OPWDD eligibility diagnostic assessment agency, listed on OPWDD's Find An Eligibility Assessment Provider list.",
+  "what": "OPWDD eligibility diagnostic assessment agency, listed on OPWDD's Find An Eligibility Assessment Provider list. Private pay, and it gives you a bill you can send to your insurance.",
   "who": "Counties served: Broome, Chenango, Delaware, Otsego, Tioga, Tompkins.",
-  "website": "https://opwdd.ny.gov",
+  "website": "https://www.confluencepsych.com",
   "email": "",
   "apply": "Eligibility questions go to the local OPWDD Front Door — call (866) 946-9733 to be directed (per source page).",
   "cost": "",
@@ -153100,11 +153332,18 @@
    "disability-and-accessibility--developmental-disability-services",
    "state-programs--disability"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "cross_shelved": [
    "state-programs--disability"
-  ]
+  ],
+  "phone_was": "(866) 946-9733",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://opwdd.ny.gov/location/confluence-children-and-family-psychology-pllc",
+  "website_was": "https://opwdd.ny.gov",
+  "description_was": "OPWDD eligibility diagnostic assessment agency, listed on OPWDD's Find An Eligibility Assessment Provider list.",
+  "what_was": "OPWDD eligibility diagnostic assessment agency, listed on OPWDD's Find An Eligibility Assessment Provider list."
  },
  {
   "id": "TI-K003",
@@ -153267,7 +153506,7 @@
   "county": "Tioga",
   "town": null,
   "address": "",
-  "phone": "(855) 373-4040",
+  "phone": "607-296-2509 or (855) 373-4040",
   "source": "https://gettherescny.org",
   "description": "GetThere's Transportation to Employment Program, named in GetThere materials alongside a vanpool partnership example and transportation-to-employment coordination; GetThere provides transportation to employment services through its call center / mobility management work across the five-county area",
   "hours": "",
@@ -153292,14 +153531,16 @@
    "transportation-and-getting-around--vehicle-repair-and-fuel-assistance",
    "transportation-and-getting-around--volunteer-drivers"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "shelves_was": [
    "transportation-and-getting-around--transportation-and-getting-around"
   ],
   "entry_note": "Placements merged into master (Maxine audit, Dec 18)",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "phone_was": "(855) 373-4040",
+  "fix_note": "Dec 29, 2026: corrected from https://gettherescny.org/home"
  },
  {
   "id": "TI-K010",
@@ -154128,7 +154369,7 @@
   "category": "Youth employment",
   "county": "Tioga",
   "town": "Binghamton",
-  "address": "Career Center, 171 Front Street, Binghamton, NY 13905",
+  "address": "501 Reynolds Rd, Johnson City, NY",
   "phone": "607-778-2136",
   "source": "https://www.broometiogaworks.com",
   "description": "Year-round career help for young adults: paid internships, training funds, GED support, occupational skills training, and mentoring.",
@@ -154178,11 +154419,15 @@
   "shelves": [
    "employment-and-careers--youth-employment"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "The site identifies Broome-Tioga Workforce NY as a proud partner of the AmericanJobCenter network. The provided text does not describe its services.",
   "checked_url": "https://broometiogaworks.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "address_was": "Career Center, 171 Front Street, Binghamton, NY 13905",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/programs-agencies/tioga-career-center"
  },
  {
   "id": "TI-K031",
@@ -155884,7 +156129,7 @@
   "county": "Tioga",
   "town": "Candor",
   "address": "1 Water St, Candor, NY 13743",
-  "phone": "607-659-3343",
+  "phone": "607-220-6149 or 607-972-9539",
   "source": "",
   "description": "Food assistance: food pantry located in the old auction barn across from the Candor Post Office. Listed in the FLLS reentry guide.",
   "hours": "Wed 3:00-5:30 PM",
@@ -155907,8 +156152,12 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "phone_was": "607-659-3343",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from http://new.tiogacountyny.com/media/gq0opzum/tioga-county-resource-guide-revised-aug2025.pdf"
  },
  {
   "id": "TI-4111",
@@ -157335,7 +157584,7 @@
   "phone": "607-687-8228",
   "source": "https://tiogacountyny.gov/departments/veterans",
   "description": "Outreach",
-  "hours": "Mon-Wed 8:30 AM-5:00 PM; Thu 9:00 AM-5:00 PM",
+  "hours": "Mon to Fri 8:30 to 5",
   "schedule": [],
   "lane": "Veterans",
   "sub": "",
@@ -157355,7 +157604,7 @@
   "shelves": [
    "veterans--family-readiness"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "Tioga County's Veterans' Service Agency is a county government agency. The provided site text does not describe its services.",
   "checked_url": "https://tiogacountyny.gov/departments/veterans-service-agency/",
@@ -157369,7 +157618,11 @@
    "facts": [
     "NYS Office of Mental Health program: Outreach; agency: Tioga County Veteran Service."
    ]
-  }
+  },
+  "hours_was": "Mon-Wed 8:30 AM-5:00 PM; Thu 9:00 AM-5:00 PM",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/veterans-service-agency/"
  },
  {
   "id": "TI-4143",
@@ -160868,14 +161121,14 @@
   "address": "Ronald E. Dougherty County Office Building, 56 Main Street, 2nd Floor, Owego, NY 13827",
   "phone": "(607) 687-8228",
   "source": "https://www.tiogacountyny.gov/departments/veterans-service-agency",
-  "description": "Free help from VA-accredited county service officers with VA burial and death benefits and survivor claims and appeals, alongside disability compensation, pension, VA health care enrollment and New York State veterans benefits. Director.",
+  "description": "Free help from VA-accredited county service officers with VA burial and death benefits and survivor claims and appeals, alongside disability compensation, pension, VA health care enrollment and New York State veterans benefits.",
   "hours": "Monday-Friday, 8:30 a.m.-5:00 p.m.; closed on listed holidays.",
   "schedule": null,
   "lane": "Veterans",
   "sub": "Va claims and disability compensation",
   "delivery": null,
   "title": "Tioga County Veterans Service Agency — Burial & Survivor Benefits Help",
-  "what": "Free help from VA-accredited county service officers with VA burial and death benefits and survivor claims and appeals, alongside disability compensation, pension, VA health care enrollment and New York State veterans benefits. Director.",
+  "what": "Free help from VA-accredited county service officers with VA burial and death benefits and survivor claims and appeals, alongside disability compensation, pension, VA health care enrollment and New York State veterans benefits.",
   "who": "Veterans, active-duty military, Reserve, National Guard, and qualifying family members and caregivers.",
   "website": "https://www.tiogacountyny.gov/departments/veterans-service-agency/",
   "email": "",
@@ -160889,7 +161142,7 @@
   "shelves": [
    "veterans--va-claims-and-disability-compensation"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
   "website_parent": "https://www.tiogacountyny.gov/departments/veterans-service-agency",
   "overview": "The Tioga County Veterans' Service Agency helps veterans, service members, and qualifying family members and caregivers navigate benefits, resources, and services. Its Veterans Service Officers are certified and accredited through the VA and New York State.",
@@ -160905,7 +161158,12 @@
   "town_source": "read from the listing address (Dec 14)",
   "moved_from": [
    "safety-and-crisis-help--domestic-violence-services"
-  ]
+  ],
+  "description_was": "Free help from VA-accredited county service officers with VA burial and death benefits and survivor claims and appeals, alongside disability compensation, pension, VA health care enrollment and New York State veterans benefits. Director.",
+  "what_was": "Free help from VA-accredited county service officers with VA burial and death benefits and survivor claims and appeals, alongside disability compensation, pension, VA health care enrollment and New York State veterans benefits. Director.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/veterans-service-agency/"
  },
  {
   "id": "TI-4340",
@@ -165584,16 +165842,16 @@
   "county": "Tioga",
   "town": "Waverly",
   "address": "Waverly Glen, Moore Street, Waverly, NY 14892 (location as published on CCE Tioga's event page)",
-  "phone": "607-398-0487",
+  "phone": "607-659-5694 ext. 1",
   "source": "https://tioga.cce.cornell.edu/events/2021/01/11/cooking-matters-for-families",
-  "description": "Free nutrition workshop series for families led by a SNAP-Ed NY nutrition educator with the Waverly Family Resource Center: kitchen skills for all ages, MyPlate guidelines, saving at the grocery store and eating healthy; free, registration by email.",
+  "description": "Free nutrition workshop series for families led by a SNAP-Ed NY nutrition educator with the Waverly Family Resource Center: kitchen skills for all ages, MyPlate guidelines, saving at the grocery store and eating healthy; free, registration by email. Call ahead to confirm when the next class is, since the web page is from January 2021.",
   "hours": "",
   "schedule": null,
   "lane": "Food Assistance",
   "sub": "Cooking and food skills",
   "delivery": null,
   "title": "Cooking Matters for Families — CCE Tioga SNAP-Ed at Waverly Family Resource Center",
-  "what": "Free nutrition workshop series for families led by a SNAP-Ed NY nutrition educator with the Waverly Family Resource Center: kitchen skills for all ages, MyPlate guidelines, saving at the grocery store and eating healthy; free, registration by email.",
+  "what": "Free nutrition workshop series for families led by a SNAP-Ed NY nutrition educator with the Waverly Family Resource Center: kitchen skills for all ages, MyPlate guidelines, saving at the grocery store and eating healthy; free, registration by email. Call ahead to confirm when the next class is, since the web page is from January 2021.",
   "who": "Families",
   "website": "https://tioga.cce.cornell.edu/events/2021/01/11/cooking-matters-for-families",
   "email": "",
@@ -165607,7 +165865,7 @@
   "shelves": [
    "food-assistance--cooking-and-food-skills"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
   "overview": "Cooking Matters for Families is a free virtual nutrition workshop offered with the Waverly Family Resource Center and SNAP-Ed NY. It covers kitchen skills for all ages, MyPlate guidelines, grocery savings and healthy eating.",
   "services": [
@@ -165622,7 +165880,13 @@
   "town_source": "read from the listing address (Dec 14)",
   "moved_from": [
    "child-care-children-and-youth--parenting-classes-and-family-resource-centers"
-  ]
+  ],
+  "phone_was": "607-398-0487",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://tioga.cce.cornell.edu/about-us",
+  "description_was": "Free nutrition workshop series for families led by a SNAP-Ed NY nutrition educator with the Waverly Family Resource Center: kitchen skills for all ages, MyPlate guidelines, saving at the grocery store and eating healthy; free, registration by email.",
+  "what_was": "Free nutrition workshop series for families led by a SNAP-Ed NY nutrition educator with the Waverly Family Resource Center: kitchen skills for all ages, MyPlate guidelines, saving at the grocery store and eating healthy; free, registration by email."
  },
  {
   "id": "TI-4449",
@@ -166126,7 +166390,7 @@
   "phone": "607-659-5694",
   "source": "https://tioga.cce.cornell.edu/events/2016/01/07/4-h-tractor-safety-education",
   "description": "Nine-session course teaching youth safe tractor and machinery operation to meet the U.S. Department of Labor Hazardous Occupations Order for Agriculture training requirements: instruction in safe operation of agricultural tractors and related machinery, a written examination, a tractor and machinery skills demonstration and a driving course; a certificate of completion is issued to participants scoring at least 70% in each test area. Enrollment $35 for 4-H members / $45 for non-members. The top six participants are eligible for the New York State 4-H Tractor Operator's Contest at Empire Farm Days.",
-  "hours": "Tuesday, February 18, 2025, 7:00 PM - 9:00 PM",
+  "hours": "Call for the next class, 607-659-5694",
   "schedule": null,
   "lane": "Agriculture & Farms",
   "sub": "Farm education",
@@ -166146,7 +166410,7 @@
   "shelves": [
    "agriculture-and-farms--farm-education"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
   "overview": "Cornell Cooperative Extension of Tioga County presents a 4-H Farm Safety & Tractor Operator Certification Program. It teaches youth safe tractor and machinery operation, with testing and certification available to eligible participants who complete the instructional phase.",
   "services": [
@@ -166162,7 +166426,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "moved_from": [
    "legal-help-and-rights--legal-aid"
-  ]
+  ],
+  "hours_was": "Tuesday, February 18, 2025, 7:00 PM - 9:00 PM",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://tioga.cce.cornell.edu/about-us"
  },
  {
   "id": "TI-4461",
@@ -167125,7 +167393,7 @@
   "county": "Tioga",
   "town": "Owego",
   "address": "1062 State Route 38, PO Box 120, Owego, NY 13827",
-  "phone": "(607) 687-8600; Fax (607) 223-7030",
+  "phone": "(607) 687-8600",
   "source": "https://www.tiogacountyny.com/departments/public-health/news/stay-away-from-unfamiliar-animals/",
   "description": "County reporting guidance directs residents to their local dog control officer for loose or stray dogs.",
   "hours": "",
@@ -167150,7 +167418,7 @@
    "pets-and-animals--lost-and-found-pets",
    "who-do-i-call--animal-and-dog-control"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-29",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified; Otis Dec 16, 2026: Tioga depth pass 8; placed from the provider's own pages",
   "overview": "Tioga County Public Health advises residents to stay away from unfamiliar animals to help prevent rabies exposure.",
   "services": [
@@ -167170,7 +167438,10 @@
   "entry_note": "Job 5 phone fixes Dec 22",
   "cross_shelved": [
    "who-do-i-call--animal-and-dog-control"
-  ]
+  ],
+  "phone_was": "(607) 687-8600; Fax (607) 223-7030",
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/public-health/"
  },
  {
   "id": "TI-4484",
@@ -167179,7 +167450,7 @@
   "county": "Tioga",
   "town": "Owego",
   "address": "1062 State Route 38, Owego, NY 13827",
-  "phone": "(607) 687-8612",
+  "phone": "607-687-8600",
   "source": "https://www.tiogacountyny.gov/departments/public-health/",
   "description": "Free Narcan program run by Tioga County Public Health: free Narcan (naloxone) nasal spray kits available at the Public Health office, and Narcan and other harm reduction supplies can be ordered online for delivery directly to your home; the department also publishes the county's Public Access Narcan (PAN) box locations list and Narcan training/storage/replacement information.",
   "hours": "Hours not published — call ahead",
@@ -167202,7 +167473,7 @@
   "shelves": [
    "addiction-and-recovery--overdose-prevention"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
   "town_source": "read from the listing address (Dec 14)",
   "moved_from": [
@@ -167220,7 +167491,10 @@
   ],
   "checked_url": "https://www.tiogacountyny.gov/departments/public-health/",
   "fill_note": "detail read from the org's own site",
-  "search_refresh": true
+  "search_refresh": true,
+  "phone_was": "(607) 687-8612",
+  "refresh_card": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/public-health/"
  },
  {
   "id": "TI-4485",
@@ -168510,7 +168784,7 @@
   "phone": "(607) 687-1121",
   "source": "https://opendoormissionandthereddoor.weebly.com",
   "description": "Food pantry operated by the Tioga County Open Door Mission inside Lockwood United Methodist Church, opened in fall 2014: one of the Mission's three Tioga County food pantries, providing nutritious food options as well as advocacy, referrals and emergency financial assistance as funds are available.",
-  "hours": "Fridays 10:00 AM-2:00 PM (call to confirm)",
+  "hours": "Fridays. Call 607-687-1121 first to confirm the time and that it is open that week.",
   "schedule": null,
   "lane": "Food Assistance",
   "sub": "Food pantries",
@@ -168518,7 +168792,7 @@
   "title": "Lockwood Food Pantry — Tioga County Open Door Mission (at Lockwood United Methodist Church)",
   "what": "Food pantry operated by the Tioga County Open Door Mission inside Lockwood United Methodist Church, opened in fall 2014: one of the Mission's three Tioga County food pantries, providing nutritious food options as well as advocacy, referrals and emergency financial assistance as funds are available. For Lockwood residents (per the Mission's own page). Hours conflict between sources (10–1 vs 1–3) — call to confirm.",
   "who": "",
-  "website": "https://opendoormissionandthereddoor.weebly.com",
+  "website": "https://www.tiogaodm.com/outreach",
   "email": "",
   "apply": "",
   "cost": "",
@@ -168530,13 +168804,18 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "hours_source": "Open Door Mission own site (older page)",
   "hours_checked": "2026-12-17",
   "entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026) | READY lane batch 1 Dec 22",
-  "what_was": "Food pantry operated by the Tioga County Open Door Mission inside Lockwood United Methodist Church, opened in fall 2014: one of the Mission's three Tioga County food pantries, providing nutritious food options as well as advocacy, referrals and emergency financial assistance as funds are available."
+  "what_was": "Food pantry operated by the Tioga County Open Door Mission inside Lockwood United Methodist Church, opened in fall 2014: one of the Mission's three Tioga County food pantries, providing nutritious food options as well as advocacy, referrals and emergency financial assistance as funds are available.",
+  "hours_was": "Fridays 10:00 AM-2:00 PM (call to confirm)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://gis.tiogacountyny.gov/media/gq0opzum/tioga-county-resource-guide-revised-aug2025.pdf",
+  "website_was": "https://opendoormissionandthereddoor.weebly.com"
  },
  {
   "id": "TI-4516",
@@ -168989,14 +169268,14 @@
   "address": "",
   "phone": "607-687-0707",
   "source": "https://tiogaopp.org/rental-assistance/",
-  "description": "Rental assistance intake and eligibility information. Families seeking housing together can ask about household eligibility and unit options. This is a rental assistance route, not overnight shelter.",
-  "hours": "Hours not published — call ahead",
+  "description": "Rental assistance intake and eligibility information. Families seeking housing together can ask about household eligibility and unit options. This is a rental assistance route, not overnight shelter. The Tioga Section 8 waiting list closed September 6, 2024. The Owego Square list closed August 28, 2026.",
+  "hours": "Mon to Fri 8:30 to 4:30",
   "schedule": null,
   "lane": "Housing",
   "sub": "Rent arrears help",
   "delivery": null,
   "title": "Tioga Opportunities — Rental Assistance and Housing Intake",
-  "what": "Rental assistance intake and eligibility information. Families seeking housing together can ask about household eligibility and unit options. This is a rental assistance route, not overnight shelter.",
+  "what": "Rental assistance intake and eligibility information. Families seeking housing together can ask about household eligibility and unit options. This is a rental assistance route, not overnight shelter. The Tioga Section 8 waiting list closed September 6, 2024. The Owego Square list closed August 28, 2026.",
   "who": "",
   "website": "https://tiogaopp.org/rental-assistance/",
   "email": "",
@@ -169011,7 +169290,7 @@
    "housing--rent-arrears-help",
    "housing--rental-applications-and-waiting-lists"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
   "overview": "Tioga Opportunities, Inc. has a page about rental assistance. The provided site text does not describe the assistance or its application process.",
   "checked_url": "https://tiogaopp.org/rental-assistance/",
@@ -169029,7 +169308,12 @@
   "moved_from": [
    "emergency-shelter--shelters-tonight"
   ],
-  "search_refresh": true
+  "search_refresh": true,
+  "hours_was": "Hours not published — call ahead",
+  "refresh_card": true,
+  "fix_note": "Dec 29, 2026: corrected from https://tiogaopp.org/public-notice-section-8-housing-choice-voucher-program-waiting-list-update/",
+  "description_was": "Rental assistance intake and eligibility information. Families seeking housing together can ask about household eligibility and unit options. This is a rental assistance route, not overnight shelter.",
+  "what_was": "Rental assistance intake and eligibility information. Families seeking housing together can ask about household eligibility and unit options. This is a rental assistance route, not overnight shelter."
  },
  {
   "id": "TI-4528",
@@ -169627,14 +169911,14 @@
   "address": "447 Fulton Street, Waverly, NY 14892",
   "phone": "607-565-2455",
   "source": "https://www.tiogacountyny.gov/departments/public-defender/",
-  "description": "Waverly office of the Tioga County Public Defender: staff attorney Todd H. Miller, Esq. is the assigned public defender for the western Tioga County courts (the Barton, Waverly and Spencer area courts), providing legal representation to indigent persons in criminal and family court matters. The Public Defender's main office is in Owego; this is its Waverly location.",
+  "description": "Waverly office of the Tioga County Public Defender: a staff attorney is the assigned public defender for the western Tioga County courts (the Barton, Waverly and Spencer area courts), providing legal representation to indigent persons in criminal and family court matters. The Public Defender's main office is in Owego; this is its Waverly location.",
   "hours": "",
   "schedule": null,
   "lane": "Legal Help & Rights",
   "sub": "Criminal defense and public defenders",
   "delivery": null,
   "title": "Tioga County Public Defender — Waverly Office",
-  "what": "Waverly office of the Tioga County Public Defender: staff attorney Todd H. Miller, Esq. is the assigned public defender for the western Tioga County courts (the Barton, Waverly and Spencer area courts), providing legal representation to indigent persons in criminal and family court matters. The Public Defender's main office is in Owego; this is its Waverly location.",
+  "what": "Waverly office of the Tioga County Public Defender: a staff attorney is the assigned public defender for the western Tioga County courts (the Barton, Waverly and Spencer area courts), providing legal representation to indigent persons in criminal and family court matters. The Public Defender's main office is in Owego; this is its Waverly location.",
   "who": "",
   "website": "https://www.tiogacountyny.gov/departments/public-defender/",
   "email": "",
@@ -169649,7 +169933,7 @@
    "legal-help-and-rights--criminal-defense-and-public-defenders",
    "coming-home-reentry--public-defenders"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
   "town_source": "read from the listing address (Dec 14)",
   "moved_from": [
@@ -169660,7 +169944,12 @@
   "fill_note": "detail read from the org's own site",
   "cross_shelved": [
    "coming-home-reentry--public-defenders"
-  ]
+  ],
+  "description_was": "Waverly office of the Tioga County Public Defender: staff attorney Todd H. Miller, Esq. is the assigned public defender for the western Tioga County courts (the Barton, Waverly and Spencer area courts), providing legal representation to indigent persons in criminal and family court matters. The Public Defender's main office is in Owego; this is its Waverly location.",
+  "what_was": "Waverly office of the Tioga County Public Defender: staff attorney Todd H. Miller, Esq. is the assigned public defender for the western Tioga County courts (the Barton, Waverly and Spencer area courts), providing legal representation to indigent persons in criminal and family court matters. The Public Defender's main office is in Owego; this is its Waverly location.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.tiogacountyny.gov/departments/public-defender/"
  },
  {
   "id": "TI-4543",
@@ -171198,7 +171487,9 @@
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://foodbankst.org/contact-us/",
-  "entry_note": "Job 5 phone fixes Dec 22"
+  "entry_note": "Job 5 phone fixes Dec 22",
+  "pulled": true,
+  "pull_reason": "Summer 2026 markets are over. Off until the 2027 dates post. Source: https://foodbankst.org/backpack-program/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-4580",
@@ -171234,7 +171525,9 @@
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://foodbankst.org/contact-us/",
-  "entry_note": "Job 5 phone fixes Dec 22"
+  "entry_note": "Job 5 phone fixes Dec 22",
+  "pulled": true,
+  "pull_reason": "Summer 2026 markets are over. Off until the 2027 dates post. Source: https://foodbankst.org/backpack-program/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-4581",
@@ -172460,8 +172753,8 @@
   "address": "1246 State Route 38, Owego, NY 13827",
   "phone": "607-687-6101",
   "website": "https://guthrie.org",
-  "what": "Durable medical equipment and medical supplies provider at Guthrie Owego Route 38.",
-  "description": "Durable medical equipment and medical supplies provider at Guthrie Owego Route 38.",
+  "what": "Primary care doctors' office.",
+  "description": "Primary care doctors' office.",
   "lane": "Rehabilitation & Daily Care",
   "sub": "Medical equipment",
   "category": "Rehabilitation & Daily Care",
@@ -172470,11 +172763,16 @@
    "rehabilitation-and-daily-care--medical-equipment"
   ],
   "checked_url": "https://www.guthrie.org/location/owego",
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 36483",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.guthrie.org/locations/owego-route-38-family-practice"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.guthrie.org/locations/owego-route-38-family-practice",
+  "description_was": "Durable medical equipment and medical supplies provider at Guthrie Owego Route 38.",
+  "what_was": "Durable medical equipment and medical supplies provider at Guthrie Owego Route 38.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://guthrie.org/locations/owego-fifth-avenue"
  },
  {
   "id": "TI-4612",
@@ -204271,12 +204569,14 @@
   "hours": "",
   "website": "http://www.dol.gov/agencies/eta/reentry",
   "what": "This federal program funds projects that help people involved in the justice system return to their communities and find and keep work. Adult grants serve some people age 18 or older who were imprisoned for a state or federal law violation; youth grants support young people involved in or at risk of crime and violence.",
-  "description": "This federal program funds projects that help people involved in the justice system return to their communities and find and keep work. Adult grants serve some people age 18 or older who were imprisoned for a state or federal law violation; youth grants support young people involved in or at risk of crime and violence. Visit the program website to learn about REO; the listing says to see Regional Assistance Locations for local office information.",
-  "date_checked": "2026-12-24",
+  "description": "This federal program funds projects that help people involved in the justice system return to their communities and find and keep work. Adult grants serve some people age 18 or older who were imprisoned for a state or federal law violation; youth grants support young people involved in or at risk of crime and violence. To find a job center or reentry program near you, call 1-877-872-5627.",
+  "date_checked": "2026-12-29",
   "checked_url": "https://sam.gov/fal/725347e7aa1e48ffbda7cd609e236eb4/view",
   "county": "Tioga",
-  "fix_note": "Federal Assistance Listing 17.270 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online",
-  "search_refresh": true
+  "fix_note": "Federal Assistance Listing 17.270 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online Dec 29, 2026: corrected from https://www.dol.gov/agencies/eta/reentry",
+  "search_refresh": true,
+  "description_was": "This federal program funds projects that help people involved in the justice system return to their communities and find and keep work. Adult grants serve some people age 18 or older who were imprisoned for a state or federal law violation; youth grants support young people involved in or at risk of crime and violence. Visit the program website to learn about REO; the listing says to see Regional Assistance Locations for local office information.",
+  "refresh_card": true
  },
  {
   "id": "TI-F0077",
@@ -204332,12 +204632,14 @@
   "hours": "",
   "website": "https://www.dol.gov/agencies/eta/dislocated-workers",
   "what": "This program gives temporary funding to help communities respond to major job losses or other events that disrupt the economy. It can support job and training services, and some other support, for eligible people, including some who lost jobs because of a disaster or have been out of work for a long time.",
-  "description": "This program gives temporary funding to help communities respond to major job losses or other events that disrupt the economy. It can support job and training services, and some other support, for eligible people, including some who lost jobs because of a disaster or have been out of work for a long time. To learn where to start, contact the appropriate regional Employment and Training Administration office listed in the Catalog appendix.",
-  "date_checked": "2026-12-24",
+  "description": "This program gives temporary funding to help communities respond to major job losses or other events that disrupt the economy. It can support job and training services, and some other support, for eligible people, including some who lost jobs because of a disaster or have been out of work for a long time. States apply for this money. If you lost your job, start with the Tioga Career Center in Owego, 607-687-8500.",
+  "date_checked": "2026-12-29",
   "checked_url": "https://sam.gov/fal/80c83f793829420f803868e53310ec12/view",
   "county": "Tioga",
-  "fix_note": "Federal Assistance Listing 17.277 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online",
-  "search_refresh": true
+  "fix_note": "Federal Assistance Listing 17.277 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online Dec 29, 2026: corrected from https://www.dol.gov/agencies/eta/dislocated-workers",
+  "search_refresh": true,
+  "description_was": "This program gives temporary funding to help communities respond to major job losses or other events that disrupt the economy. It can support job and training services, and some other support, for eligible people, including some who lost jobs because of a disaster or have been out of work for a long time. To learn where to start, contact the appropriate regional Employment and Training Administration office listed in the Catalog appendix.",
+  "refresh_card": true
  },
  {
   "id": "TI-F0080",

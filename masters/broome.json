@@ -4754,7 +4754,10 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "merged_into": "P-21439",
+  "pull_reason": "Two cards for the same salon, and one shows a street the salon does not list. Source: https://www.zocobeautysalon.com/contact (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-10007",
@@ -5946,7 +5949,10 @@
     "Registered with the NYS Department of State as a domestic limited liability company since 2023-01-13 (DOS ID 6698426; listed as “VIANE'S BEAUTY PARLOR LLC”)."
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://vianesbeautyparlor.my.canva.site/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://vianesbeautyparlor.my.canva.site/",
+  "pulled": true,
+  "merged_into": "P-2058",
+  "pull_reason": "Two cards for the same salon, one with the wrong building number, and the hours are wrong. Source: https://vianesbeautyparlor.my.canva.site/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-10035",
@@ -14222,9 +14228,9 @@
   "county": "Broome",
   "town": "Endwell",
   "address": "546 Hooper Road, Endwell, NY 13760",
-  "phone": "",
+  "phone": "607-748-3334",
   "source": "https://abcchildcare.us/before-after.php",
-  "description": "Before- and after-school programs at ABC ChildCare & Learning Center; contact for pricing.",
+  "description": "Before- and after-school programs at ABC ChildCare & Learning Center; contact for pricing. The site now says ages 6 weeks to 4 years. Call ahead to confirm before and after school care.",
   "hours": "",
   "schedule": [
    {
@@ -14257,9 +14263,9 @@
   "sub": "Before & after school care",
   "delivery": null,
   "title": "ABC ChildCare & Learning Center — Before/After-School Programs",
-  "what": "Before- and after-school programs at ABC ChildCare & Learning Center; contact for pricing.",
+  "what": "Before- and after-school programs at ABC ChildCare & Learning Center; contact for pricing. The site now says ages 6 weeks to 4 years. Call ahead to confirm before and after school care.",
   "who": "Early childhood through middle school.",
-  "website": "https://abcchildcare.us/before-after.php",
+  "website": "https://abcchildcare.us/",
   "email": "director@abcchildcare.us",
   "apply": "Call 607-748-3334.",
   "cost": "Contact for pricing.",
@@ -14271,7 +14277,7 @@
   "shelves": [
    "child-care-children-and-youth--before-and-after-school-care"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "ABC Childcare & Learning Center offers a before- and after-school program for school-age children in Endwell. The program provides choices of age-appropriate activities intended to support children’s development, independence, and self-esteem.",
   "services": [
@@ -14296,7 +14302,13 @@
   "phone_was": "607-748-3334",
   "hours_was": "Mon–Fri 6:30 AM–6:00 PM",
   "review_flag": "OCFS status Pending Revocation and Denial (Oct 22, 2025) — Sarge Dec 17",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://abcchildcare.us/",
+  "website_was": "https://abcchildcare.us/before-after.php",
+  "description_was": "Before- and after-school programs at ABC ChildCare & Learning Center; contact for pricing.",
+  "what_was": "Before- and after-school programs at ABC ChildCare & Learning Center; contact for pricing."
  },
  {
   "id": "P-10231",
@@ -134010,17 +134022,17 @@
   "category": "Skin care",
   "county": "Broome",
   "town": "Union",
-  "address": "2102 E Main St Fl 2, Union, NY",
+  "address": "2102 East Main Street, 2nd Floor (inside Cachet Design Inc.), Endwell, NY 13760",
   "phone": "607-862-6262",
   "source": "http://waxedfruitstudio.com/",
-  "description": "Waxing in Union.",
+  "description": "Waxing studio. Book online from its website.",
   "hours": "",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Skin care",
   "delivery": null,
   "title": "Waxed Fruit Studio",
-  "what": "Waxing in Union.",
+  "what": "Waxing studio. Book online from its website.",
   "who": "",
   "website": "http://waxedfruitstudio.com/",
   "email": "",
@@ -134032,12 +134044,13 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "personal-care--skin-care"
+   "personal-care--skin-care",
+   "personal-care--hair-salons"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "overview": "Waxed Fruit Studio offers sugaring and waxing services.",
+  "overview": "Waxing studio. Book online from its website.",
   "services": [
    "The Pits",
    "Brazilian",
@@ -134060,7 +134073,17 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "shelves_was": [
+   "personal-care--skin-care"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "address_was": "2102 E Main St Fl 2, Union, NY",
+  "fix_note": "Dec 29, 2026: corrected from http://waxedfruitstudio.com/",
+  "description_was": "Waxing in Union.",
+  "what_was": "Waxing in Union.",
+  "overview_was": "Waxed Fruit Studio offers sugaring and waxing services."
  },
  {
   "id": "P-1291",
@@ -145572,21 +145595,21 @@
  },
  {
   "id": "P-13185",
-  "name": "Dashing Queen",
+  "name": "Dashing Queen Nail Spa",
   "category": "Nail salons",
   "county": "Broome",
   "town": "Vestal",
-  "address": "3951 Vestal Pkwy E, NY",
-  "phone": "607-798-8880",
+  "address": "3951 Vestal Pkwy E, Vestal, NY 13850",
+  "phone": "607-798-8880 or 607-760-6219",
   "source": "http://www.dashingqueen.com",
-  "description": "Nail salon.",
+  "description": "Nails, manicures, pedicures, waxing, massage and facials.",
   "hours": "",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Nail salons",
   "delivery": null,
   "title": "Dashing Queen",
-  "what": "Nail salon.",
+  "what": "Nails, manicures, pedicures, waxing, massage and facials.",
   "who": "Individuals and groups; parties are welcome.",
   "website": "http://www.dashingqueen.com",
   "email": "",
@@ -145600,10 +145623,10 @@
   "shelves": [
    "personal-care--nail-salons"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "overview": "Dashing Queen Nail Spa offers nail and beauty services in a comfortable spa.",
+  "overview": "Nails, manicures, pedicures, waxing, massage and facials.",
   "services": [
    "Acrylic nails",
    "Manicure",
@@ -145614,7 +145637,16 @@
    "Eye enhancement"
   ],
   "checked_url": "https://www.dashingqueen.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true,
+  "name_was": "Dashing Queen",
+  "fix_note": "Dec 29, 2026: corrected from http://www.dashingqueen.com",
+  "address_was": "3951 Vestal Pkwy E, NY",
+  "phone_was": "607-798-8880",
+  "description_was": "Nail salon.",
+  "what_was": "Nail salon.",
+  "overview_was": "Dashing Queen Nail Spa offers nail and beauty services in a comfortable spa."
  },
  {
   "id": "P-13186",
@@ -194002,18 +194034,18 @@
   "name": "Venada Salon",
   "category": "Hair salons",
   "county": "Broome",
-  "town": "Johnson City",
-  "address": "42 Saint Johns Pkwy, Johnson City, NY",
-  "phone": "607-296-3065",
+  "town": "Vestal",
+  "address": "224N N Jensen Rd, Vestal, NY 13850",
+  "phone": "607-729-2753",
   "source": "http://www.venadasalon.com/",
-  "description": "Beauty salon.",
+  "description": "Hair, nails, waxing and makeup. Call ahead to confirm hours.",
   "hours": "",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Hair salons",
   "delivery": null,
   "title": "Venada Salon",
-  "what": "Beauty salon.",
+  "what": "Hair, nails, waxing and makeup. Call ahead to confirm hours.",
   "who": "",
   "website": "http://www.venadasalon.com/",
   "email": "",
@@ -194027,10 +194059,10 @@
   "shelves": [
    "personal-care--hair-salons"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "overview": "Venada Salon is a hair, makeup, nails, and beauty salon in Vestal, NY.",
+  "overview": "Hair, nails, waxing and makeup. Call ahead to confirm hours.",
   "services": [
    "Hair",
    "Makeup",
@@ -194038,7 +194070,16 @@
    "Beauty salon services"
   ],
   "checked_url": "https://venadasalon.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true,
+  "address_was": "42 Saint Johns Pkwy, Johnson City, NY",
+  "fix_note": "Dec 29, 2026: corrected from http://www.venadasalon.com/",
+  "phone_was": "607-296-3065",
+  "description_was": "Beauty salon.",
+  "what_was": "Beauty salon.",
+  "overview_was": "Venada Salon is a hair, makeup, nails, and beauty salon in Vestal, NY.",
+  "town_was": "Johnson City"
  },
  {
   "id": "P-14344",
@@ -209830,21 +209871,21 @@
  },
  {
   "id": "P-1473",
-  "name": "Helping Hands Women's Clothes Closet (Trinity Memorial Episcopal Church) — CALL AHEAD",
+  "name": "Trinity Memorial Episcopal Church, Sunday Meal and Monthly Food Giveaway",
   "category": "Clothing closets",
   "county": "Broome",
   "town": "Binghamton",
   "address": "44 Main Street, Binghamton, NY 13905",
-  "phone": "(607) 723-3593; (607) 760-4764",
+  "phone": "(607) 723-3593",
   "source": "https://trinitymemorial.org",
-  "description": "An older listing gives an alternate number, (607) 760-4764. -",
+  "description": "Free Sunday meal at 11:30 AM. Free food giveaway with Redeemer Lutheran on the second Tuesday of each month at 9:30 AM. Call ahead to confirm the place and time.",
   "hours": "",
   "schedule": null,
   "lane": "Everyday Essentials",
   "sub": "Clothing closets",
   "delivery": null,
   "title": "Helping Hands Women's Clothes Closet (Trinity Memorial Episcopal Church) — CALL AHEAD",
-  "what": "An older listing gives an alternate number, (607) 760-4764. -",
+  "what": "Free Sunday meal at 11:30 AM. Free food giveaway with Redeemer Lutheran on the second Tuesday of each month at 9:30 AM. Call ahead to confirm the place and time.",
   "who": "",
   "website": "https://trinitymemorial.org",
   "email": "",
@@ -209856,12 +209897,22 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "everyday-essentials--clothing-closets",
-   "starting-from-zero--clothes"
+   "community-meals--faith-community-meals"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "cross_shelved": [
+   "starting-from-zero--clothes"
+  ],
+  "name_was": "Helping Hands Women's Clothes Closet (Trinity Memorial Episcopal Church) — CALL AHEAD",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.trinitymemorial.org/",
+  "description_was": "An older listing gives an alternate number, (607) 760-4764. -",
+  "what_was": "An older listing gives an alternate number, (607) 760-4764. -",
+  "phone_was": "(607) 723-3593; (607) 760-4764",
+  "shelves_was": [
+   "everyday-essentials--clothing-closets",
    "starting-from-zero--clothes"
   ]
  },
@@ -220340,16 +220391,16 @@
   "address": "Online or by phone",
   "phone": "",
   "source": "https://www.spectrum.com/internet/spectrum-internet-assist",
-  "description": "New York law (in effect January 2025) requires large internet providers to offer eligible low-income households broadband at $15/month for at least 25 Mbps or $20/month for 200 Mbps. Eligibility includes households on SNAP or Medicaid, or with income under 185% of the federal poverty level. In Binghamton, Spectrum offers its Internet Assist plan at $15/month (50 Mbps) under this law; Greenlight Networks fiber (serving Binghamton, Endicott, Endwell, Johnson City, Owego, Union, Vestal) must also offer an ABA plan.",
+  "description": "New York law (in effect January 2025) requires large internet providers to offer eligible low-income households broadband at $15/month for at least 25 Mbps or $20/month for 200 Mbps. Eligibility includes households on SNAP or Medicaid, or with income under 185% of the federal poverty level. In Binghamton, Spectrum offers its Internet Assist plan at $15/month (50 Mbps) under this law; Greenlight Networks fiber (serving Binghamton, Endicott, Endwell, Johnson City, Owego, Union, Vestal) must also offer an ABA plan. Apply online.",
   "hours": "",
   "schedule": null,
   "lane": "Everyday Essentials",
   "sub": "Affordable internet & devices",
   "delivery": null,
   "title": "Low-Cost Home Internet — New York Affordable Broadband Act",
-  "what": "New York law (in effect January 2025) requires large internet providers to offer eligible low-income households broadband at $15/month for at least 25 Mbps or $20/month for 200 Mbps. Eligibility includes households on SNAP or Medicaid, or with income under 185% of the federal poverty level. In Binghamton, Spectrum offers its Internet Assist plan at $15/month (50 Mbps) under this law; Greenlight Networks fiber (serving Binghamton, Endicott, Endwell, Johnson City, Owego, Union, Vestal) must also offer an ABA plan.",
+  "what": "New York law (in effect January 2025) requires large internet providers to offer eligible low-income households broadband at $15/month for at least 25 Mbps or $20/month for 200 Mbps. Eligibility includes households on SNAP or Medicaid, or with income under 185% of the federal poverty level. In Binghamton, Spectrum offers its Internet Assist plan at $15/month (50 Mbps) under this law; Greenlight Networks fiber (serving Binghamton, Endicott, Endwell, Johnson City, Owego, Union, Vestal) must also offer an ABA plan. Apply online.",
   "who": "Low-income households (SNAP, Medicaid, or under 185% of poverty)",
-  "website": "https://www.spectrum.com/internet/spectrum-internet-assist",
+  "website": "https://www.spectrum.net/support/account-and-billing/spectrum-internet-assist-and-internet-advantage-ny",
   "email": "support@greenlightnetworks.com",
   "apply": "Apply with the provider — Spectrum Internet Assist online or by phone; ask Greenlight for its Affordable Broadband Act plan.",
   "cost": "$15–$20/month for eligible households",
@@ -220361,10 +220412,16 @@
   "shelves": [
    "everyday-essentials--affordable-internet-and-devices"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "phone_was": "844-488-8395; 607-775-9206",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.spectrum.net/support/account-and-billing/spectrum-internet-assist-and-internet-advantage-ny",
+  "website_was": "https://www.spectrum.com/internet/spectrum-internet-assist",
+  "description_was": "New York law (in effect January 2025) requires large internet providers to offer eligible low-income households broadband at $15/month for at least 25 Mbps or $20/month for 200 Mbps. Eligibility includes households on SNAP or Medicaid, or with income under 185% of the federal poverty level. In Binghamton, Spectrum offers its Internet Assist plan at $15/month (50 Mbps) under this law; Greenlight Networks fiber (serving Binghamton, Endicott, Endwell, Johnson City, Owego, Union, Vestal) must also offer an ABA plan.",
+  "what_was": "New York law (in effect January 2025) requires large internet providers to offer eligible low-income households broadband at $15/month for at least 25 Mbps or $20/month for 200 Mbps. Eligibility includes households on SNAP or Medicaid, or with income under 185% of the federal poverty level. In Binghamton, Spectrum offers its Internet Assist plan at $15/month (50 Mbps) under this law; Greenlight Networks fiber (serving Binghamton, Endicott, Endwell, Johnson City, Owego, Union, Vestal) must also offer an ABA plan."
  },
  {
   "id": "P-1500",
@@ -285967,7 +286024,10 @@
   },
   "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
   "website_dead": "http://vipnailspatownsquaremall.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "merged_into": "P-5876",
+  "pull_reason": "The same nail salon has two cards. Source: http://vipnailspany.localsearch.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-16567",
@@ -287948,7 +288008,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "rehabilitation-and-daily-care--medical-equipment"
+   "rehabilitation-and-daily-care--medical-equipment",
+   "shopping-and-retail--gifts"
   ],
   "date_checked": "2026-12-29",
   "placed_by": "",
@@ -287956,7 +288017,10 @@
   "address_was": "1155 Front St, Binghamton",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Dec 29, 2026: corrected from https://www.adapthealth.com/pages/locations"
+  "fix_note": "Dec 29, 2026: corrected from https://www.adapthealth.com/pages/locations",
+  "shelves_was": [
+   "rehabilitation-and-daily-care--medical-equipment"
+  ]
  },
  {
   "id": "P-16621",
@@ -303221,7 +303285,10 @@
      "date": "2026-12-14"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "merged_into": "P-9444",
+  "pull_reason": "The card calls this an outpatient clinic, but it is the live in stabilization center. Source: https://webapps.oasas.ny.gov/legal/CertApp/Directory/documents/Rpt_CertifiedProviderRegister4_yellow.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-16969",
@@ -305161,7 +305228,10 @@
    ]
   },
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://familycs.org"
+  "website_check": "found Dec 2026 no-website pass, own source: https://familycs.org",
+  "pulled": true,
+  "merged_into": "P-6484",
+  "pull_reason": "The same clinic has two cards and P-6484 shows the Cortland office phone. Source: https://familycs.org/locations/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-1701",
@@ -305751,7 +305821,10 @@
    "facts": [
     "NYS Office of Mental Health program: Non-Medicaid Care Coordination; agency: The Monroe Plan for Medical Care Inc.."
    ]
-  }
+  },
+  "pulled": true,
+  "merged_into": "P-6507",
+  "pull_reason": "Two cards for the same program, and the agency now goes by a new name. Source: https://elmandoakhealth.com/contact/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-17026",
@@ -356232,7 +356305,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "personal-care--skin-care"
+   "personal-care--skin-care",
+   "personal-care--hair-salons"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "",
@@ -356247,7 +356321,12 @@
    "Skincare products"
   ],
   "checked_url": "https://reesebeautystudio.com/contact-us",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "personal-care--skin-care"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-18060",
@@ -362863,7 +362942,9 @@
    "Hair styling"
   ],
   "checked_url": "https://www.laurenalfanohair.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Her own site now says Buffalo, not Endicott. Source: http://laurenalfanohair.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-18230",
@@ -423597,7 +423678,8 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "pulled": "Wrong county: a Jefferson County place carried on the Broome Hub; the Jefferson Hub keeps it as JE-6961. Dec 19 Sarge (Dan's go)."
+  "pulled": true,
+  "pull_reason": "Same Watertown nail salon as Jefferson card JE-6961; kept on the Jefferson site. Source: https://queennailswatertown.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-19866",
@@ -429804,7 +429886,9 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Same Newark Valley salon as Tioga card TI-2184; kept on the Tioga site. Source: https://northerntiogachamber.org/industry/beauty-hair-salons (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-20058",
@@ -444801,16 +444885,16 @@
   "address": "Vestal Public Library, 320 Vestal Pkwy E, Vestal, NY",
   "phone": "",
   "source": "https://nyuhs.widen.net/s/kqbbphhhbj/stroke-journal",
-  "description": "Stroke recovery support: free monthly support group for survivors of stroke, their family, or their support persons, published in UHS Wilson Medical Center's official stroke patient journal (UHS is a New York State Designated Stroke Center, Johnson City). The group meets the fourth Tuesday of every month from 1-3 pm at the Vestal Public Library, 320 Vestal Parkway East, Vestal; parking is free. For more information call 607-754-3405. No standing stroke support group was verified on hospital pages for Tioga or Jefferson counties.",
+  "description": "Stroke recovery support: free monthly support group for survivors of stroke, their family, or their support persons, published in UHS Wilson Medical Center's official stroke patient journal (UHS is a New York State Designated Stroke Center, Johnson City). The group meets the fourth Tuesday of every month from 1-3 pm at the Vestal Public Library, 320 Vestal Parkway East, Vestal; parking is free. For more information call 607-754-3405. No standing stroke support group was verified on hospital pages for Tioga or Jefferson counties. Meets the 4th Tuesday of each month, 1:00 PM to 3:00 PM. Use the contact on that page to confirm before you go.",
   "hours": "",
   "schedule": null,
   "lane": "Education & Learning",
   "sub": "Libraries & library programs",
   "delivery": null,
   "title": "Stroke Support Group – UHS / Vestal Public Library",
-  "what": "Stroke recovery support: free monthly support group for survivors of stroke, their family, or their support persons, published in UHS Wilson Medical Center's official stroke patient journal (UHS is a New York State Designated Stroke Center, Johnson City). The group meets the fourth Tuesday of every month from 1-3 pm at the Vestal Public Library, 320 Vestal Parkway East, Vestal; parking is free. For more information call 607-754-3405. No standing stroke support group was verified on hospital pages for Tioga or Jefferson counties.",
+  "what": "Stroke recovery support: free monthly support group for survivors of stroke, their family, or their support persons, published in UHS Wilson Medical Center's official stroke patient journal (UHS is a New York State Designated Stroke Center, Johnson City). The group meets the fourth Tuesday of every month from 1-3 pm at the Vestal Public Library, 320 Vestal Parkway East, Vestal; parking is free. For more information call 607-754-3405. No standing stroke support group was verified on hospital pages for Tioga or Jefferson counties. Meets the 4th Tuesday of each month, 1:00 PM to 3:00 PM. Use the contact on that page to confirm before you go.",
   "who": "",
-  "website": "https://nyuhs.widen.net/s/kqbbphhhbj/stroke-journal",
+  "website": "https://www.stroke.org/en/stroke-groups/stroke-support-group-vestal",
   "email": "",
   "apply": "",
   "cost": "",
@@ -444822,7 +444906,7 @@
   "shelves": [
    "education-and-learning--libraries-and-library-programs"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_check": "could not check from our checker 2026-12-14 (200)",
@@ -444830,7 +444914,11 @@
   "phone_was": "607-754-3405",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://stroke.org/en/stroke-groups/stroke-support-group-vestal",
+  "website_was": "https://nyuhs.widen.net/s/kqbbphhhbj/stroke-journal",
+  "description_was": "Stroke recovery support: free monthly support group for survivors of stroke, their family, or their support persons, published in UHS Wilson Medical Center's official stroke patient journal (UHS is a New York State Designated Stroke Center, Johnson City). The group meets the fourth Tuesday of every month from 1-3 pm at the Vestal Public Library, 320 Vestal Parkway East, Vestal; parking is free. For more information call 607-754-3405. No standing stroke support group was verified on hospital pages for Tioga or Jefferson counties.",
+  "what_was": "Stroke recovery support: free monthly support group for survivors of stroke, their family, or their support persons, published in UHS Wilson Medical Center's official stroke patient journal (UHS is a New York State Designated Stroke Center, Johnson City). The group meets the fourth Tuesday of every month from 1-3 pm at the Vestal Public Library, 320 Vestal Parkway East, Vestal; parking is free. For more information call 607-754-3405. No standing stroke support group was verified on hospital pages for Tioga or Jefferson counties."
  },
  {
   "id": "P-2046",
@@ -449194,15 +449282,15 @@
  },
  {
   "id": "P-2058",
-  "name": "Vianes Beauty Parlor — nails and waxing (Binghamton)",
+  "name": "Viane's Beauty Parlor",
   "category": "Nail salons",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "38–40 Front Street, Binghamton, NY",
+  "address": "38-40 Front Street, Binghamton, NY 13905",
   "phone": "607-372-6123",
   "source": "",
-  "description": "A beauty parlor on Front Street listing nails and waxing.",
-  "hours": "Listed weekdays 9 AM–5 PM; weekends closed.",
+  "description": "A beauty parlor on Front Street listing nails and waxing. Call ahead to confirm the phone, or book on the salon's website.",
+  "hours": "Monday to Saturday 10 AM to 5 PM, closed Sunday",
   "schedule": [
    {
     "day": 1,
@@ -449234,7 +449322,7 @@
   "sub": "Nail salons",
   "delivery": null,
   "title": "Vianes Beauty Parlor — nails and waxing (Binghamton)",
-  "what": "A beauty parlor on Front Street listing nails and waxing.",
+  "what": "A beauty parlor on Front Street listing nails and waxing. Call ahead to confirm the phone, or book on the salon's website.",
   "who": "",
   "website": "https://vianesbeautyparlor.my.canva.site",
   "email": "",
@@ -449246,12 +449334,24 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "personal-care--nail-salons"
+   "personal-care--nail-salons",
+   "personal-care--hair-salons"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://vianesbeautyparlor.my.canva.site"
+  "website_check": "found Dec 2026 no-website pass, own source: https://vianesbeautyparlor.my.canva.site",
+  "shelves_was": [
+   "personal-care--nail-salons"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "name_was": "Vianes Beauty Parlor — nails and waxing (Binghamton)",
+  "fix_note": "Dec 29, 2026: corrected from https://vianesbeautyparlor.my.canva.site/",
+  "address_was": "38–40 Front Street, Binghamton, NY",
+  "hours_was": "Listed weekdays 9 AM–5 PM; weekends closed.",
+  "description_was": "A beauty parlor on Front Street listing nails and waxing.",
+  "what_was": "A beauty parlor on Front Street listing nails and waxing."
  },
  {
   "id": "P-20580",
@@ -479501,11 +479601,11 @@
   "category": "Hair salons",
   "county": "Broome",
   "town": "Union",
-  "address": "3017 Watson Blvd Suite #2, Union",
+  "address": "3017 Watson Blvd, Suite 2, Endicott, NY 13760",
   "phone": "607-341-0784",
   "source": "https://www.zocobeautysalon.com/",
   "description": "Hair salon — cuts, color, highlights, perms, relaxers, blowouts, formal updos and body waxing (price list on its own services page)",
-  "hours": "Tue 10 AM–5 PM; Wed 10 AM–7 PM; Thu 10 AM–5 PM; Fri 10 AM–5 PM; Sat 9 AM–4 PM",
+  "hours": "Tuesday to Friday 10 AM to 7 PM. Call ahead to confirm hours and Saturdays.",
   "schedule": [
    {
     "day": 2,
@@ -479551,7 +479651,7 @@
   "shelves": [
    "personal-care--hair-salons"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "ZOCO Salon is a salon.",
   "checked_url": "https://www.zocobeautysalon.com/",
@@ -479565,7 +479665,12 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2017-04-20 (DOS ID 5123059; listed as “ZOCO SALON, LLC”)."
    ]
-  }
+  },
+  "refresh_card": true,
+  "search_refresh": true,
+  "address_was": "3017 Watson Blvd Suite #2, Union",
+  "fix_note": "Dec 29, 2026: corrected from https://www.zocobeautysalon.com/contact",
+  "hours_was": "Tue 10 AM–5 PM; Wed 10 AM–7 PM; Thu 10 AM–5 PM; Fri 10 AM–5 PM; Sat 9 AM–4 PM"
  },
  {
   "id": "P-2144",
@@ -523263,7 +523368,7 @@
   "category": "Houses of worship",
   "county": "Broome",
   "town": "Windsor",
-  "address": "157 Depot St., Windsor, NY 13865",
+  "address": "155 Depot St, Windsor, NY 13865",
   "phone": "(607) 655-1612",
   "source": "http://www.windsorbc.org/",
   "description": "A church youth group for all teens in 7th through 12th grade: \"We meet on Mondays, 6:30 pm – 8:00 pm during the school year.\" The church's own page: \"We do this through short biblical lessons, activities, and speakers. During this time, we provide each teen with a meal, drinks, and snacks for them to enjoy.\" School year only.",
@@ -523293,7 +523398,7 @@
   "shelves": [
    "faith-and-spirituality--houses-of-worship"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Windsor Bible Church has a youth group called Generation Regeneration. It meets during the school year.",
@@ -523301,7 +523406,11 @@
    "Generation Regeneration Youth Group"
   ],
   "checked_url": "http://www.windsorbc.org/about-us/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "address_was": "157 Depot St., Windsor, NY 13865",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from http://www.windsorbc.org/contact-us"
  },
  {
   "id": "P-22290",
@@ -573494,7 +573603,10 @@
      "date": "2026-12-14"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "merged_into": "P-7496",
+  "pull_reason": "The same nursing home has two cards. Source: https://npiregistry.cms.hhs.gov/provider-view/1578522157 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-23597",
@@ -575865,9 +575977,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--primary-care"
+   "mental-health--counseling"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -575888,7 +576000,12 @@
   "town_was": "VESTAL",
   "town_source": " | spelling (Dec 16 sweep)",
   "refresh_card": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://matthew-lamphere.clientsecure.me/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://matthew-lamphere.clientsecure.me/",
+  "shelves_was": [
+   "healthcare--primary-care"
+  ],
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://matthew-lamphere.clientsecure.me/"
  },
  {
   "id": "P-23645",
@@ -589552,7 +589669,7 @@
   "title": "Westminster Gardens",
   "what": "Studio, one- and two-bedroom apartments at 8 Andrea Dr, Vestal, near the university. Call 607-797-7988 to see one or apply.",
   "who": "",
-  "website": "",
+  "website": "https://www.westminstergardensny.com/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -589562,10 +589679,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "arts-culture-and-hands-on--historical-sites",
-   "landmarks-and-historic-places--historic-sites-and-landmarks"
+   "home-property-and-trades--apartment-rentals"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
@@ -589575,7 +589691,12 @@
   "cross_shelved": [
    "landmarks-and-historic-places--historic-sites-and-landmarks"
   ],
-  "search_refresh": true
+  "search_refresh": true,
+  "shelves_was": [
+   "arts-culture-and-hands-on--historical-sites",
+   "landmarks-and-historic-places--historic-sites-and-landmarks"
+  ],
+  "fix_note": "Dec 29, 2026: corrected from https://www.westminstergardensny.com/"
  },
  {
   "id": "P-23967",
@@ -621447,7 +621568,10 @@
   "placed_by": "",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "merged_into": "P-9444",
+  "pull_reason": "This is an old name for the Addiction Stabilization Center and the card sits on the primary care shelf. Source: https://www.frsinc.org/addiction-stabilization-center (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-24757",
@@ -621524,7 +621648,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "pulled": true,
+  "merged_into": "P-1662",
+  "pull_reason": "The address and phone are right, but this is a second card for the same office as P-1662. Source: https://www.adapthealth.com/pages/locations (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-2476",
@@ -668904,7 +669031,7 @@
   "title": "T.J. Maxx — Vestal",
   "what": "Discount department store with a home goods department Address: 2413 Vestal Parkway East, Vestal, NY 13850",
   "who": "",
-  "website": "",
+  "website": "https://tjmaxx.tjx.com/store/stores/Vestal-NY-13850/770/aboutstore",
   "email": "",
   "apply": "",
   "cost": "",
@@ -668916,9 +669043,12 @@
   "shelves": [
    "shopping-and-retail--department-stores"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "website_was": "https://TJXstorepage,store770(m.tjmaxx.tjx.com)"
+  "website_was": "https://TJXstorepage,store770(m.tjmaxx.tjx.com)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://tjmaxx.tjx.com/store/stores/Elmira+Big+Flats-NY-14903/198/aboutstore"
  },
  {
   "id": "P-25930",
@@ -675876,7 +676006,7 @@
   "category": "Nail salons",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "1185 Vestal Ave, Binghamton, NY 13903 (same address as held P-2056 Evolution Hair Design)",
+  "address": "1185 Vestal Ave, Binghamton, NY 13903",
   "phone": "(607) 778-1999",
   "source": "https://Salon’sownsiteasindexed(zenmaxi.click/4ever-nails-spa-3rtolcs.html)",
   "description": "Nail salon & spa — pedicure, manicure, waxing, acrylic nails, UV builder nails, gel colors, nail art",
@@ -675936,9 +676066,13 @@
   "shelves": [
    "personal-care--nail-salons"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "website_was": "https://Salon’sownsiteasindexed(zenmaxi.click/4ever-nails-spa-3rtolcs.html)"
+  "website_was": "https://Salon’sownsiteasindexed(zenmaxi.click/4ever-nails-spa-3rtolcs.html)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://broome.resourcehubs.org/place/P-2609",
+  "address_was": "1185 Vestal Ave, Binghamton, NY 13903 (same address as held P-2056 Evolution Hair Design)"
  },
  {
   "id": "P-26090",
@@ -679281,7 +679415,10 @@
   ],
   "checked_url": "https://omh.ny.gov/omhweb/facilities/bipc/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "P-396",
+  "pull_reason": "The card shows the clinic's old address. Source: https://omh.ny.gov/omhweb/regional-resource-guides/cny-broome-resource-guide.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-26163",
@@ -685586,7 +685723,10 @@
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources | Fairview has both sites; listed both.",
   "address_was": "5 Merrick Street, Binghamton, NY 13904",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "pulled": true,
+  "merged_into": "P-9444",
+  "pull_reason": "The card gives the agency's office address, not the center's, and sits on the disability shelf. Source: https://webapps.oasas.ny.gov/legal/CertApp/Directory/documents/Rpt_CertifiedProviderRegister4_yellow.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-26314",
@@ -743863,7 +744003,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "225 Front St, Binghamton, NY 13901 / 13905 (ZIP printed both ways in official county-linked material; both kept)",
-  "phone": "",
+  "phone": "607-778-3930 (Broome County Health Department)",
   "source": "https://broomecountyny.gov/solidwaste/sharp-disposal-amp-unwanted-medications/",
   "description": "Sharps collection kiosk in the Broome County Health Department lobby for disposal of used sharps/syringes; sharps with medications in them are accepted, no other medications, and containers larger than two quarts are not accepted.",
   "hours": "",
@@ -743912,7 +744052,7 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Broome County's page covers sharps and medication disposal. The provided site text does not give details about the Binghamton collection kiosk.",
   "checked_url": "https://broomecountyny.gov/solidwaste/sharp-disposal-amp-unwanted-medications/",
@@ -743929,7 +744069,10 @@
   },
   "phone_was": "(607) 778-8885",
   "hours_was": "Monday–Friday 8:30am–4:30pm (any time the offices are",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from http://broomecountyny.gov/hd/contact"
  },
  {
   "id": "P-3165",
@@ -744201,7 +744344,9 @@
    "facts": [
     "Holds a NYS Department of Health food service permit (food service establishment); last inspected 2026-09-17."
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "From a 2019 board; not on the current 211 meal list or the church's own page, and no phone to confirm. Source: https://helpme211.org/wp-content/uploads/Broome-County-Community-Meals-NEW-1.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-322",
@@ -744250,7 +744395,9 @@
    "facts": [
     "Holds a NYS Department of Health food service permit (food service establishment); last inspected 2026-07-06."
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "The Monday meal is not on the current 211 list, and the card showed the Salvation Army's phone and website, not the post's. Source: https://helpme211.org/wp-content/uploads/Broome-County-Community-Meals-NEW-1.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-323",
@@ -744284,7 +744431,9 @@
    "community-meals--faith-community-meals"
   ],
   "date_checked": "",
-  "placed_by": "filing pass Dec 14 (unverified)"
+  "placed_by": "filing pass Dec 14 (unverified)",
+  "pulled": true,
+  "pull_reason": "From a 2019 board; not on the current 211 meal list or the church's own page, and no phone to confirm. Source: https://helpme211.org/wp-content/uploads/Broome-County-Community-Meals-NEW-1.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-324",
@@ -744390,14 +744539,14 @@
   "address": "148 Clinton St, Binghamton",
   "phone": "607-724-1372",
   "source": "https://ht-sscmbinghamton.org",
-  "description": "Free bag lunch, from the framed weekly community-meals board (board dated Feb 2019); clothing available and a food pantry available at the site (referral needed). Same church as George's Garments; not the St. Cyril Church pantry at 16 St. Cyril Ave.",
+  "description": "Call ahead to confirm this meal is still running. Free bag lunch, from the framed weekly community-meals board (board dated Feb 2019); clothing available and a food pantry available at the site (referral needed). Same church as George's Garments; not the St. Cyril Church pantry at 16 St. Cyril Ave.",
   "hours": "Wed 11:30 AM–1:00 PM",
   "schedule": null,
   "lane": "Food Assistance",
   "sub": "Food pantries",
   "delivery": null,
   "title": "Sts. Cyril and Methodius — Bag Lunch",
-  "what": "Free bag lunch, from the framed weekly community-meals board (board dated Feb 2019); clothing available and a food pantry available at the site (referral needed). Same church as George's Garments; not the St. Cyril Church pantry at 16 St. Cyril Ave.",
+  "what": "Call ahead to confirm this meal is still running. Free bag lunch, from the framed weekly community-meals board (board dated Feb 2019); clothing available and a food pantry available at the site (referral needed). Same church as George's Garments; not the St. Cyril Church pantry at 16 St. Cyril Ave.",
   "who": "",
   "website": "https://ht-sscmbinghamton.org",
   "email": "",
@@ -744411,7 +744560,7 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health food service permits",
@@ -744426,7 +744575,12 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "The site is for Ss. Cyril & Methodius and Church of the Holy Trinity in Binghamton. The provided text does not describe the Bag Lunch program or its services.",
   "checked_url": "https://ht-sscmbinghamton.org",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "description_was": "Free bag lunch, from the framed weekly community-meals board (board dated Feb 2019); clothing available and a food pantry available at the site (referral needed). Same church as George's Garments; not the St. Cyril Church pantry at 16 St. Cyril Ave.",
+  "what_was": "Free bag lunch, from the framed weekly community-meals board (board dated Feb 2019); clothing available and a food pantry available at the site (referral needed). Same church as George's Garments; not the St. Cyril Church pantry at 16 St. Cyril Ave.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://helpme211.org/wp-content/uploads/Broome-County-Community-Meals-NEW-1.pdf"
  },
  {
   "id": "P-329",
@@ -744532,7 +744686,7 @@
   "address": "74 Conklin Ave, Binghamton",
   "phone": "607-723-0966",
   "source": "https://islamicawarenesscenter.com/",
-  "description": "Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019); showers available.",
+  "description": "Call ahead to confirm this meal is still running. Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019); showers available.",
   "hours": "Sat 11:00 AM–1:00 PM",
   "schedule": [
    {
@@ -744545,7 +744699,7 @@
   "sub": "Community dinners",
   "delivery": null,
   "title": "Islamic Awareness Center — community meal",
-  "what": "Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019); showers available.",
+  "what": "Call ahead to confirm this meal is still running. Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019); showers available.",
   "who": "",
   "website": "https://islamicawarenesscenter.com/",
   "email": "islamawareness@aol.com",
@@ -744559,11 +744713,16 @@
   "shelves": [
    "community-meals--community-dinners"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "The site identifies itself as “Masjid Al-Tawheed – Islamic Awareness Center.” The provided text does not describe its activities or services.",
   "checked_url": "https://islamicawarenesscenter.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "description_was": "Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019); showers available.",
+  "what_was": "Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019); showers available.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://helpme211.org/wp-content/uploads/Broome-County-Community-Meals-NEW-1.pdf"
  },
  {
   "id": "P-332",
@@ -744574,14 +744733,14 @@
   "address": "466 Chenango St, Binghamton",
   "phone": "607-722-1867",
   "source": "https://www.calvarybinghamton.com/",
-  "description": "Free community meal, from the framed weekly community-meals board (board dated Feb 2019).",
+  "description": "Call ahead to confirm this meal is still running. Free community meal, from the framed weekly community-meals board (board dated Feb 2019).",
   "hours": "3rd Saturday, 12:00–1:30 PM",
   "schedule": null,
   "lane": "Community Meals",
   "sub": "Community dinners",
   "delivery": null,
   "title": "Calvary Baptist — community meal",
-  "what": "Free community meal, from the framed weekly community-meals board (board dated Feb 2019).",
+  "what": "Call ahead to confirm this meal is still running. Free community meal, from the framed weekly community-meals board (board dated Feb 2019).",
   "who": "",
   "website": "https://www.calvarybinghamton.com/",
   "email": "",
@@ -744596,7 +744755,7 @@
    "community-meals--community-dinners",
    "community-meals--faith-community-meals"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "Calvary Baptist Church is a church in Binghamton. The supplied site text does not describe a community meal program.",
   "checked_url": "https://www.calvarybinghamton.com/",
@@ -744610,7 +744769,12 @@
    "facts": [
     "Holds a NYS Department of Health food service permit (nutrition for the indigent); last inspected 2026-01-20."
    ]
-  }
+  },
+  "description_was": "Free community meal, from the framed weekly community-meals board (board dated Feb 2019).",
+  "what_was": "Free community meal, from the framed weekly community-meals board (board dated Feb 2019).",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://helpme211.org/wp-content/uploads/Broome-County-Community-Meals-NEW-1.pdf"
  },
  {
   "id": "P-333",
@@ -744618,10 +744782,10 @@
   "category": "Community dinners",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "156 Hawley St, Binghamton",
+  "address": "37 Fayette Street, Binghamton, NY",
   "phone": "(607) 723-5383",
   "source": "https://stmarypaul.wordpress.com/",
-  "description": "Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019).",
+  "description": "Call ahead to confirm this meal is still running. Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019).",
   "hours": "Sat 1:00–2:00 PM",
   "schedule": [
    {
@@ -744634,7 +744798,7 @@
   "sub": "Community dinners",
   "delivery": null,
   "title": "St Mary of the Assumption — community meal",
-  "what": "Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019).",
+  "what": "Call ahead to confirm this meal is still running. Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019).",
   "who": "",
   "website": "https://stmarypaul.wordpress.com/",
   "email": "",
@@ -744649,11 +744813,17 @@
    "community-meals--community-dinners",
    "community-meals--faith-community-meals"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "The site is for St. Mary of the Assumption and The Church of St. Paul in Binghamton, New York. It says the churches welcome all.",
   "checked_url": "https://stmarypaul.wordpress.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "description_was": "Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019).",
+  "what_was": "Free Saturday community meal, from the framed weekly community-meals board (board dated Feb 2019).",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://stmarypaul.wordpress.com/",
+  "address_was": "156 Hawley St, Binghamton"
  },
  {
   "id": "P-334",
@@ -747616,7 +747786,9 @@
   },
   "cross_shelved": [
    "state-programs--mental-health-and-recovery"
-  ]
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-397",
@@ -772411,16 +772583,16 @@
   "address": "",
   "phone": "",
   "source": "https://vestallittleleague.com(Vestal);cityofbinghamton.recdesk.com(Binghamtonregistration,spellingasprintedintheCity'sownposts)",
-  "description": "Youth baseball/softball Little League programs. Binghamton: the City of Binghamton's Little League baseball & softball program, ages 6–12, registration through the City's RecDesk. Vestal: Vestal Little League, co-ed baseball ages 5–12 (AAA, Minors and Majors divisions), established 1951, spring season, 100% volunteer-run",
+  "description": "Youth baseball/softball Little League programs. Binghamton: the City of Binghamton's Little League baseball & softball program, ages 6–12, registration through the City's RecDesk. Vestal: Vestal Little League, co-ed baseball ages 5–12 (AAA, Minors and Majors divisions), established 1951, spring season, 100% volunteer-run Binghamton sign up: https://cityofbinghamton.recdesk.com/Community/Program",
   "hours": "",
   "schedule": null,
   "lane": "Sports & Active Recreation",
   "sub": "Youth sports",
   "delivery": null,
   "title": "Little Leagues — Binghamton & Vestal (verified doors from BG3-93)",
-  "what": "Youth baseball/softball Little League programs. Binghamton: the City of Binghamton's Little League baseball & softball program, ages 6–12, registration through the City's RecDesk. Vestal: Vestal Little League, co-ed baseball ages 5–12 (AAA, Minors and Majors divisions), established 1951, spring season, 100% volunteer-run",
+  "what": "Youth baseball/softball Little League programs. Binghamton: the City of Binghamton's Little League baseball & softball program, ages 6–12, registration through the City's RecDesk. Vestal: Vestal Little League, co-ed baseball ages 5–12 (AAA, Minors and Majors divisions), established 1951, spring season, 100% volunteer-run Binghamton sign up: https://cityofbinghamton.recdesk.com/Community/Program",
   "who": "Boys and girls ages 5 to 12",
-  "website": "",
+  "website": "https://vestallittleleague.com",
   "email": "vestallittleleague@gmail.com",
   "apply": "",
   "cost": "",
@@ -772432,10 +772604,15 @@
   "shelves": [
    "sports-and-active-recreation--youth-sports"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (ERR UnicodeError)",
-  "website_was": "https://vestallittleleague.com(Vestal);cityofbinghamton.recdesk.com(Binghamtonregistration,spellingasprintedintheCity'sownposts)"
+  "website_was": "https://vestallittleleague.com(Vestal);cityofbinghamton.recdesk.com(Binghamtonregistration,spellingasprintedintheCity'sownposts)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://vestallittleleague.com/",
+  "description_was": "Youth baseball/softball Little League programs. Binghamton: the City of Binghamton's Little League baseball & softball program, ages 6–12, registration through the City's RecDesk. Vestal: Vestal Little League, co-ed baseball ages 5–12 (AAA, Minors and Majors divisions), established 1951, spring season, 100% volunteer-run",
+  "what_was": "Youth baseball/softball Little League programs. Binghamton: the City of Binghamton's Little League baseball & softball program, ages 6–12, registration through the City's RecDesk. Vestal: Vestal Little League, co-ed baseball ages 5–12 (AAA, Minors and Majors divisions), established 1951, spring season, 100% volunteer-run"
  },
  {
   "id": "P-4593",
@@ -778628,14 +778805,14 @@
   "address": "",
   "phone": "607-849-6969 (Town Clerk)",
   "source": "",
-  "description": "Municipal historian for the Town of Lisle — Eleanor Ticknor; deputy historian Jane Nohle. Collection location and research appointments are PENDING.",
+  "description": "Municipal historian for the Town of Lisle. Ask the Town Clerk, 607-849-6969, how to reach the town historian.",
   "hours": "",
   "schedule": null,
   "lane": "Community Information & Media",
   "sub": "Local history",
   "delivery": null,
   "title": "Town of Lisle — Town Historian",
-  "what": "Municipal historian for the Town of Lisle — Eleanor Ticknor; deputy historian Jane Nohle. Collection location and research appointments are PENDING.",
+  "what": "Municipal historian for the Town of Lisle. Ask the Town Clerk, 607-849-6969, how to reach the town historian.",
   "who": "",
   "website": "",
   "email": "lisletownclerk@hotmail.com",
@@ -778650,13 +778827,18 @@
    "community-information-and-media--local-history",
    "landmarks-and-historic-places--historical-societies-and-archives"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "phone_was": "607-220-9914; 607-692-3080",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
   "cross_shelved": [
    "landmarks-and-historic-places--historical-societies-and-archives"
-  ]
+  ],
+  "description_was": "Municipal historian for the Town of Lisle — Eleanor Ticknor; deputy historian Jane Nohle. Collection location and research appointments are PENDING.",
+  "what_was": "Municipal historian for the Town of Lisle — Eleanor Ticknor; deputy historian Jane Nohle. Collection location and research appointments are PENDING.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.broomecountyny.gov/community/municipalities/lisle"
  },
  {
   "id": "P-4731",
@@ -790084,19 +790266,19 @@
   "category": "Attorneys",
   "county": "Broome",
   "town": "Johnson City",
-  "address": "24 Sherman Street, Johnson City, NY 13901 (his claimed Justia profile; the OCA register prints the same street address with ZIP 13790 and phone (347) 957-0464 — both sides printed, the claimed profile governs)",
+  "address": "24 Sherman Street, Johnson City, NY 13790",
   "phone": "",
   "source": "",
-  "description": "Law practice of Praveen Kamath (\"Kamath-Law\").",
+  "description": "Law practice of Praveen Kamath (\"Kamath-Law\"). Contact by email through this profile.",
   "hours": "",
   "schedule": null,
   "lane": "Professional & Business Services",
   "sub": "Attorneys",
   "delivery": null,
   "title": "Kamath-Law (Praveen Kamath) — attorney, Johnson City",
-  "what": "Law practice of Praveen Kamath (\"Kamath-Law\").",
+  "what": "Law practice of Praveen Kamath (\"Kamath-Law\"). Contact by email through this profile.",
   "who": "",
-  "website": "",
+  "website": "https://lawyers.justia.com/lawyer/praveen-kamath-1232425",
   "email": "",
   "apply": "",
   "cost": "",
@@ -790108,8 +790290,14 @@
   "shelves": [
    "professional-and-business-services--attorneys"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://lawyers.justia.com/lawyer/praveen-kamath-1232425",
+  "address_was": "24 Sherman Street, Johnson City, NY 13901 (his claimed Justia profile; the OCA register prints the same street address with ZIP 13790 and phone (347) 957-0464 — both sides printed, the claimed profile governs)",
+  "description_was": "Law practice of Praveen Kamath (\"Kamath-Law\").",
+  "what_was": "Law practice of Praveen Kamath (\"Kamath-Law\")."
  },
  {
   "id": "P-5039",
@@ -793614,11 +793802,11 @@
   "shelves": [
    "addiction-and-recovery--recovery-community-centers"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (ERR InvalidUrlClientError)",
   "website_was": "https://thephoenix.org(app:NewForm)\nCost/eligibility:Freetojoinandattend.Participationcondition,intheorganisation'sownwordsonitsEthospage:atleast48hoursofco",
-  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website repaired.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website repaired. Dec 29, 2026: corrected from https://thephoenix.org/",
   "refresh_card": true,
   "search_refresh": true
  },
@@ -796971,7 +797159,10 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2025-04-26 (DOS ID 7596157; listed as “WAXED FRUIT STUDIO LLC”)."
    ]
-  }
+  },
+  "pulled": true,
+  "merged_into": "P-12909",
+  "pull_reason": "Two cards for the same waxing studio, and one calls it a hair studio. Source: http://waxedfruitstudio.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-5196",
@@ -797159,7 +797350,10 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic business corporation since 2019-09-10 (DOS ID 5618396; listed as “DASHING QUEEN NAIL & SPA INC.”)."
    ]
-  }
+  },
+  "pulled": true,
+  "merged_into": "P-13185",
+  "pull_reason": "Two cards for the same nail salon, and one has no phone or address. Source: http://www.dashingqueen.com (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-5201",
@@ -821254,14 +821448,14 @@
   "address": "2906 Watson Blvd, Endicott, NY 13760",
   "phone": "",
   "source": "https://bookteshia.as.me(“ItsTeshia”Acuitybookingpage—theconnectionroute,notanownwebsite)",
-  "description": "Hair salon — individual stylist (chair renter inside Eclipz Hair Salon).",
+  "description": "Hair salon — individual stylist (chair renter inside Eclipz Hair Salon). Goes by ItsTeshia, book online. Call the salon or check your booking to confirm the location.",
   "hours": "",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Hair salons",
   "delivery": null,
   "title": "Teshia L Mitchell",
-  "what": "Hair salon — individual stylist (chair renter inside Eclipz Hair Salon).",
+  "what": "Hair salon — individual stylist (chair renter inside Eclipz Hair Salon). Goes by ItsTeshia, book online. Call the salon or check your booking to confirm the location.",
   "who": "",
   "website": "https://bookteshia.as.me",
   "email": "",
@@ -821275,7 +821469,7 @@
   "shelves": [
    "personal-care--hair-salons"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (ERR InvalidUrlClientError)",
   "official": {
@@ -821293,7 +821487,12 @@
     }
    ]
   },
-  "website_was": "https://bookteshia.as.me(“ItsTeshia”Acuitybookingpage—theconnectionroute,notanownwebsite)"
+  "website_was": "https://bookteshia.as.me(“ItsTeshia”Acuitybookingpage—theconnectionroute,notanownwebsite)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://bookteshia.as.me/",
+  "description_was": "Hair salon — individual stylist (chair renter inside Eclipz Hair Salon).",
+  "what_was": "Hair salon — individual stylist (chair renter inside Eclipz Hair Salon)."
  },
  {
   "id": "P-5807",
@@ -821755,7 +821954,10 @@
   "date_checked": "2026-12-26",
   "placed_by": "",
   "phone_was": "",
-  "search_refresh": true
+  "search_refresh": true,
+  "pulled": true,
+  "merged_into": "P-8968",
+  "pull_reason": "Two cards for the same hair salon with the same phone and address. Source: https://rroscoe5.wixsite.com/designingwomensalon (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-5817",
@@ -823024,7 +823226,10 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "merged_into": "P-14343",
+  "pull_reason": "Two cards for the same salon, and both show Johnson City addresses the salon's own website no longer lists. Source: http://www.venadasalon.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-5847",
@@ -824224,7 +824429,7 @@
  },
  {
   "id": "P-5876",
-  "name": "Vip Nail Spa Ii Inc.",
+  "name": "VIP Nail Spa",
   "category": "Nail salons",
   "county": "Broome",
   "town": "Vestal",
@@ -824232,7 +824437,7 @@
   "phone": "607-217-5777",
   "source": "",
   "description": "Nail salon.",
-  "hours": "",
+  "hours": "Monday to Friday 9:30 AM to 7:30 PM, Saturday 9:30 AM to 7 PM, Sunday 10 AM to 6 PM",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Nail salons",
@@ -824252,7 +824457,7 @@
   "shelves": [
    "personal-care--nail-salons"
   ],
-  "date_checked": "2026-12-26",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State licensing (appearance enhancement and barber businesses)",
@@ -824270,7 +824475,10 @@
    ]
   },
   "phone_was": "",
-  "search_refresh": true
+  "search_refresh": true,
+  "refresh_card": true,
+  "name_was": "Vip Nail Spa Ii Inc.",
+  "fix_note": "Dec 29, 2026: corrected from http://vipnailspany.localsearch.com/"
  },
  {
   "id": "P-5877",
@@ -825849,7 +826057,7 @@
   "shelves": [
    "home-property-and-trades--real-estate-agents"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (ERR InvalidUrlClientError)",
   "official": {
@@ -825867,7 +826075,10 @@
     }
    ]
   },
-  "website_was": "https://anthonygiacovelli.exprealty.com(GiacovelliTeameXpagentpage—anagent-teampageatthelicensedaddress,notastandaloneofficesite)"
+  "website_was": "https://anthonygiacovelli.exprealty.com(GiacovelliTeameXpagentpage—anagent-teampageatthelicensedaddress,notastandaloneofficesite)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://anthonygiacovelli.exprealty.com"
  },
  {
   "id": "P-5908",
@@ -852131,7 +852342,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "257 Main Street, Binghamton, NY 13905-2522",
-  "phone": "(607) 753-0234",
+  "phone": "607-729-6206",
   "source": "",
   "description": "Family Counseling Services' mental health clinic for Broome County, at its Binghamton location on Main Street.",
   "hours": "",
@@ -852154,7 +852365,7 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Office of Mental Health program directory",
@@ -852166,7 +852377,11 @@
     "NYS Office of Mental Health program: Mental Health Outpatient Treatment and Rehabilitative Services (MHOTRS); agency: Family Counseling Services of Cortland Co.Inc."
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://familycs.org/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://familycs.org/",
+  "refresh_card": true,
+  "search_refresh": true,
+  "phone_was": "(607) 753-0234",
+  "fix_note": "Dec 29, 2026: corrected from https://familycs.org/locations/"
  },
  {
   "id": "P-6485",
@@ -853132,23 +853347,23 @@
  },
  {
   "id": "P-6507",
-  "name": "Non-Medicaid Care Coordination — The Monroe Plan for Medical Care",
+  "name": "Non-Medicaid Care Management, Elm & Oak Health (formerly Monroe Plan for Medical Care)",
   "category": "Counseling",
   "county": "Broome",
   "town": "Pittsford",
   "address": "1120 Pittsford Victor Rd, Pittsford, NY 14534",
-  "phone": "(585) 244-5500",
+  "phone": "866-255-7969",
   "source": "",
-  "description": "Non-Medicaid care coordination through the Monroe Plan, listed in the OMH directory as serving Broome County.",
+  "description": "Helps people in Broome County who do not have Medicaid get mental health care and services lined up. Call ahead to confirm how to be referred in Broome County.",
   "hours": "",
   "schedule": null,
   "lane": "Mental Health",
   "sub": "Counseling",
   "delivery": null,
   "title": "Non-Medicaid Care Coordination — The Monroe Plan for Medical Care",
-  "what": "Non-Medicaid care coordination through the Monroe Plan, listed in the OMH directory as serving Broome County.",
+  "what": "Helps people in Broome County who do not have Medicaid get mental health care and services lined up. Call ahead to confirm how to be referred in Broome County.",
   "who": "",
-  "website": "",
+  "website": "https://elmandoakhealth.com/contact/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -853160,7 +853375,7 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Office of Mental Health program directory",
@@ -853172,7 +853387,14 @@
     "NYS Office of Mental Health program: Non-Medicaid Care Coordination; agency: The Monroe Plan for Medical Care Inc.."
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "name_was": "Non-Medicaid Care Coordination — The Monroe Plan for Medical Care",
+  "fix_note": "Dec 29, 2026: corrected from https://elmandoakhealth.com/contact/",
+  "phone_was": "(585) 244-5500",
+  "description_was": "Non-Medicaid care coordination through the Monroe Plan, listed in the OMH directory as serving Broome County.",
+  "what_was": "Non-Medicaid care coordination through the Monroe Plan, listed in the OMH directory as serving Broome County."
  },
  {
   "id": "P-6508",
@@ -892964,14 +893186,14 @@
   "address": "159-163 Front Street, Binghamton, NY 13902",
   "phone": "(607) 722-7225",
   "source": "http://www.bwrehab.com/",
-  "description": "A 356-bed nursing home in Binghamton providing long-term nursing care and rehabilitation. Its own admissions page welcomes older adults who need assistance with the tasks of daily living. A dialysis centre inside the facility is held separately. No overnight respite program is published for this facility in sources read Nov 14, 2026 — do not assume respite from its rehabilitation services.",
+  "description": "A 356-bed nursing home in Binghamton providing long-term nursing care and rehabilitation. Its own admissions page welcomes older adults who need assistance with the tasks of daily living. A dialysis centre inside the facility is held separately. They have a respite program for short stays so a caregiver can take a break. Call ahead to confirm there is a bed.",
   "hours": "",
   "schedule": null,
   "lane": "Rehabilitation & Daily Care",
   "sub": "Nursing & rehabilitation centers",
   "delivery": null,
   "title": "Bridgewater Center for Rehabilitation & Nursing — Binghamton (nursing home + rehabilitation)",
-  "what": "A 356-bed nursing home in Binghamton providing long-term nursing care and rehabilitation. Its own admissions page welcomes older adults who need assistance with the tasks of daily living. A dialysis centre inside the facility is held separately. No overnight respite program is published for this facility in sources read Nov 14, 2026 — do not assume respite from its rehabilitation services.",
+  "what": "A 356-bed nursing home in Binghamton providing long-term nursing care and rehabilitation. Its own admissions page welcomes older adults who need assistance with the tasks of daily living. A dialysis centre inside the facility is held separately. They have a respite program for short stays so a caregiver can take a break. Call ahead to confirm there is a bed.",
   "who": "People needing 24-hour skilled nursing or post-hospital rehabilitation.",
   "website": "http://www.bwrehab.com/",
   "email": "",
@@ -892983,9 +893205,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "rehabilitation-and-daily-care--nursing-and-rehabilitation-centers"
+   "rehabilitation-and-daily-care--nursing-and-rehabilitation-centers",
+   "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health facility list",
@@ -892998,7 +893221,15 @@
    ]
   },
   "website_check": "could not check from our checker 2026-12-14 (ERR ServerDisconnectedError)",
-  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+  "shelves_was": [
+   "rehabilitation-and-daily-care--nursing-and-rehabilitation-centers"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://npiregistry.cms.hhs.gov/provider-view/1578522157",
+  "description_was": "A 356-bed nursing home in Binghamton providing long-term nursing care and rehabilitation. Its own admissions page welcomes older adults who need assistance with the tasks of daily living. A dialysis centre inside the facility is held separately. No overnight respite program is published for this facility in sources read Nov 14, 2026 — do not assume respite from its rehabilitation services.",
+  "what_was": "A 356-bed nursing home in Binghamton providing long-term nursing care and rehabilitation. Its own admissions page welcomes older adults who need assistance with the tasks of daily living. A dialysis centre inside the facility is held separately. No overnight respite program is published for this facility in sources read Nov 14, 2026 — do not assume respite from its rehabilitation services."
  },
  {
   "id": "P-7497",
@@ -894967,7 +895198,7 @@
   "category": "Education & Learning",
   "county": "Broome",
   "town": null,
-  "address": "1201 Connecticut Ave NW Ste 531, Washington, DC 20036-2729",
+  "address": "Online help, no office to visit",
   "phone": "",
   "source": "https://service2school.org/contact-us",
   "description": "Undergraduate admissions support — Service to School (S2S)\n- What: Free one-to-one undergraduate admissions support for first-year and transfer applicants to four-year colleges: choosing the right schools, application planning, and essays, with guidance from former college counsellors and admissions officers plus a veteran mentor (ambassador) who has been through the process. - Who it's for: U. S. service members and",
@@ -894980,7 +895211,7 @@
   "what": "Undergraduate admissions support — Service to School (S2S)\n- What: Free one-to-one undergraduate admissions support for first-year and transfer applicants to four-year colleges: choosing the right schools, application planning, and essays, with guidance from former college counsellors and admissions officers plus a veteran mentor (ambassador) who has been through the process. - Who it's for: U. S. service members and",
   "who": "",
   "website": "https://service2school.org/contact-us",
-  "email": "",
+  "email": "contact@service2school.org",
   "apply": "",
   "cost": "",
   "cross": "",
@@ -894991,11 +895222,15 @@
   "shelves": [
    "education-and-learning--education-and-learning"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "checked_url": "https://service2school.org/contact-us",
   "fill_note": "detail read from the org's own site",
-  "overview": "This is the Contact Us page for Service to School. The text does not state what services it offers."
+  "overview": "This is the Contact Us page for Service to School. The text does not state what services it offers.",
+  "address_was": "1201 Connecticut Ave NW Ste 531, Washington, DC 20036-2729",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://service2school.org/contact-us"
  },
  {
   "id": "P-7544",
@@ -895039,7 +895274,7 @@
   "category": "Veterans",
   "county": "Broome",
   "town": null,
-  "address": "1201 Connecticut Ave NW Ste 531, Washington, DC 20036-2729",
+  "address": "Online help, no office to visit",
   "phone": "",
   "source": "https://service2school.org/",
   "description": "S2S Applicant Resources — self-service admissions toolkit and workshops — Service to School\n- What: A self-service collection of admissions resources built for veteran and service-member applicants, organised by stage of the journey — exploring schools, writing essays, preparing for interviews, and figuring out how to pay for school — with downloadable resources and guidance developed by S2S's former admissions offic",
@@ -895051,8 +895286,8 @@
   "title": "S2S Applicant Resources — self-service admissions toolkit and workshops — Service to School",
   "what": "S2S Applicant Resources — self-service admissions toolkit and workshops — Service to School\n- What: A self-service collection of admissions resources built for veteran and service-member applicants, organised by stage of the journey — exploring schools, writing essays, preparing for interviews, and figuring out how to pay for school — with downloadable resources and guidance developed by S2S's former admissions offic",
   "who": "U.S. military veterans and service members",
-  "website": "https://service2school.org/",
-  "email": "",
+  "website": "https://service2school.org/contact-us",
+  "email": "contact@service2school.org",
   "apply": "",
   "cost": "",
   "cross": "",
@@ -895063,8 +895298,13 @@
   "shelves": [
    "veterans--veterans"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "address_was": "1201 Connecticut Ave NW Ste 531, Washington, DC 20036-2729",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://service2school.org/contact-us",
+  "website_was": "https://service2school.org/"
  },
  {
   "id": "P-7546",
@@ -895072,7 +895312,7 @@
   "category": "Education & Learning",
   "county": "Broome",
   "town": null,
-  "address": "1201 Connecticut Ave NW Ste 531, Washington, DC 20036-2729",
+  "address": "Online help, no office to visit",
   "phone": "",
   "source": "https://service2school.org/contact-us",
   "description": "VetLink — college partnership pathway — Service to School (S2S)\n- What: A partnership pathway between S2S and selected colleges and universities, for enlisted veterans applying to college. Through VetLink, S2S connects qualified veteran applicants directly with partner schools during the undergraduate application process and mentors them through college search and admissions, including the VetLink Addendum — an addit",
@@ -895085,7 +895325,7 @@
   "what": "VetLink — college partnership pathway — Service to School (S2S)\n- What: A partnership pathway between S2S and selected colleges and universities, for enlisted veterans applying to college. Through VetLink, S2S connects qualified veteran applicants directly with partner schools during the undergraduate application process and mentors them through college search and admissions, including the VetLink Addendum — an addit",
   "who": "",
   "website": "https://service2school.org/contact-us",
-  "email": "",
+  "email": "contact@service2school.org",
   "apply": "",
   "cost": "",
   "cross": "",
@@ -895096,11 +895336,15 @@
   "shelves": [
    "education-and-learning--education-and-learning"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "checked_url": "https://service2school.org/contact-us",
   "fill_note": "detail read from the org's own site",
-  "overview": "This is the Contact Us page for Service to School. The provided text does not describe its services or give contact details."
+  "overview": "This is the Contact Us page for Service to School. The provided text does not describe its services or give contact details.",
+  "address_was": "1201 Connecticut Ave NW Ste 531, Washington, DC 20036-2729",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://service2school.org/contact-us"
  },
  {
   "id": "P-7547",
@@ -896902,7 +897146,7 @@
   "county": "Broome",
   "town": null,
   "address": "",
-  "phone": "",
+  "phone": "646-660-8955 (press 4 for SAGEVets)",
   "source": "https://sageserves.org/what-we-do/new-york-programs/sagevets/",
   "description": "A statewide New York programme to help LGBTQ+ older people who are veterans of military service improve their access to the VA and other veteran services, and to support their overall health and wellness.",
   "hours": "",
@@ -896925,7 +897169,7 @@
   "shelves": [
    "veterans--peer-support"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "SAGEVets is a statewide program that helps LGBTQ+ older veterans improve access to VA and other veteran services and supports their health and wellness. It offers benefits, legal, case management, educational, and social support.",
   "services": [
@@ -896939,7 +897183,10 @@
   "checked_url": "https://sageserves.org/what-we-do/new-york-programs/sagevets/",
   "fill_note": "detail read from the org's own site",
   "phone_was": "646-660-8955",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://sageserves.org/what-we-do/new-york-programs/sagevets"
  },
  {
   "id": "P-7589",
@@ -912973,7 +913220,7 @@
   "category": "Metal fabrication",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "9 Alice St",
+  "address": "7 Alice Street, Binghamton, NY 13904",
   "phone": "607-723-4666",
   "source": "https://greenblottmetal.com",
   "description": "A scrap yard in Binghamton that takes metal for recycling. Call to ask what they pay and what ID to bring.",
@@ -912997,7 +913244,7 @@
   "shelves": [
    "manufacturing-and-industry--metal-fabrication"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Greenblott Metal Co. provides scrap metal and recycling services in Binghamton, NY.",
   "services": [
@@ -913019,7 +913266,9 @@
   },
   "town_was": "City Of Binghamton",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "address_was": "9 Alice St",
+  "fix_note": "Dec 29, 2026: corrected from https://greenblottmetal.com/"
  },
  {
   "id": "P-7972",
@@ -944747,7 +944996,7 @@
   "shelves": [
    "meetings-and-support-groups--aa"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "An online AA meeting that runs 24 hours a day, 7 days a week. Join from the group's own page.",
   "services": "",
@@ -944760,7 +945009,7 @@
   "services_was": [
    "24/7 AA meeting"
   ],
-  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): public text cleaned of crew notes / card corrected.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): public text cleaned of crew notes / card corrected. Dec 29, 2026: corrected from https://319aagroup.org/",
   "refresh_card": true,
   "search_refresh": true
  },
@@ -944773,7 +945022,7 @@
   "address": "",
   "phone": "",
   "source": "https://us04web.zoom.us/j/2923712604",
-  "description": "AA — 24 Hour International Marathon Meeting of AA (\"Where sobriety never sleeps\") - Published details: - Name: 24 Hour International Marathon Meeting of AA (also styled \"The 24Hr Daily Marathon Meetings\"; the group's own branding: \"International Marathon A.A. — Home Group\") - Platform: Zoom — Meeting ID: 292 371 2604 · NO passcode — join: https://us04web.zoom.us/j/2923712604 - Hours as published: \"There are continuous meetings 24/7. New meetings start on the hour, every hour.\" - Sources: (1) Los Angeles Area AA Online Meeting Directory (an intergroup republication, docs.google.com",
+  "description": "AA — 24 Hour International Marathon Meeting of AA (\"Where sobriety never sleeps\") - Published details: - Name: 24 Hour International Marathon Meeting of AA (also styled \"The 24Hr Daily Marathon Meetings\"; the group's own branding: \"International Marathon A.A. — Home Group\") - Platform: Zoom — Meeting ID: 292 371 2604 · NO passcode — join: https://us04web.zoom.us/j/2923712604 - Hours as published: \"There are continuous meetings 24/7. New meetings start on the hour, every hour.\" - Sources: (1) Los Angeles Area AA Online Meeting Directory (an intergroup republication, docs.google.com Zoom meeting ID 292 371 2604, no password.",
   "hours": "",
   "schedule": [
    {
@@ -944816,9 +945065,9 @@
   "sub": "AA",
   "delivery": null,
   "title": "AA — 24 Hour International Marathon Meeting of AA (\"Where sobriety never sleeps\")",
-  "what": "AA — 24 Hour International Marathon Meeting of AA (\"Where sobriety never sleeps\") - Published details: - Name: 24 Hour International Marathon Meeting of AA (also styled \"The 24Hr Daily Marathon Meetings\"; the group's own branding: \"International Marathon A.A. — Home Group\") - Platform: Zoom — Meeting ID: 292 371 2604 · NO passcode — join: https://us04web.zoom.us/j/2923712604 - Hours as published: \"There are continuous meetings 24/7. New meetings start on the hour, every hour.\" - Sources: (1) Los Angeles Area AA Online Meeting Directory (an intergroup republication, docs.google.com",
+  "what": "AA — 24 Hour International Marathon Meeting of AA (\"Where sobriety never sleeps\") - Published details: - Name: 24 Hour International Marathon Meeting of AA (also styled \"The 24Hr Daily Marathon Meetings\"; the group's own branding: \"International Marathon A.A. — Home Group\") - Platform: Zoom — Meeting ID: 292 371 2604 · NO passcode — join: https://us04web.zoom.us/j/2923712604 - Hours as published: \"There are continuous meetings 24/7. New meetings start on the hour, every hour.\" - Sources: (1) Los Angeles Area AA Online Meeting Directory (an intergroup republication, docs.google.com Zoom meeting ID 292 371 2604, no password.",
   "who": "",
-  "website": "https://us04web.zoom.us/j/2923712604",
+  "website": "https://sobrietyneversleeps.org",
   "email": "",
   "apply": "",
   "cost": "",
@@ -944830,12 +945079,18 @@
   "shelves": [
    "meetings-and-support-groups--aa"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (403)",
   "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
   "phone_was": "292 371 2604",
-  "checked_url": "https://us04web.zoom.us/j/2923712604"
+  "checked_url": "https://us04web.zoom.us/j/2923712604",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://sobrietyneversleeps.org/",
+  "description_was": "AA — 24 Hour International Marathon Meeting of AA (\"Where sobriety never sleeps\") - Published details: - Name: 24 Hour International Marathon Meeting of AA (also styled \"The 24Hr Daily Marathon Meetings\"; the group's own branding: \"International Marathon A.A. — Home Group\") - Platform: Zoom — Meeting ID: 292 371 2604 · NO passcode — join: https://us04web.zoom.us/j/2923712604 - Hours as published: \"There are continuous meetings 24/7. New meetings start on the hour, every hour.\" - Sources: (1) Los Angeles Area AA Online Meeting Directory (an intergroup republication, docs.google.com",
+  "what_was": "AA — 24 Hour International Marathon Meeting of AA (\"Where sobriety never sleeps\") - Published details: - Name: 24 Hour International Marathon Meeting of AA (also styled \"The 24Hr Daily Marathon Meetings\"; the group's own branding: \"International Marathon A.A. — Home Group\") - Platform: Zoom — Meeting ID: 292 371 2604 · NO passcode — join: https://us04web.zoom.us/j/2923712604 - Hours as published: \"There are continuous meetings 24/7. New meetings start on the hour, every hour.\" - Sources: (1) Los Angeles Area AA Online Meeting Directory (an intergroup republication, docs.google.com",
+  "website_was": "https://us04web.zoom.us/j/2923712604"
  },
  {
   "id": "P-8667",
@@ -948948,7 +949203,9 @@
    "Certified recovery peer advocates"
   ],
   "checked_url": "https://acbcservices.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-893",
@@ -949695,7 +949952,8 @@
   "name_was": "E79",
   "description_was": "E79,Designing Women Salon,Hair salon,Hair salon advertising local salon services.,120 Washington Ave,607-748-4207 (directory),,https://rroscoe5.wixsite.com/designingwomensalon,web:9461;web:9390,2026-11-14,OWN + SECONDARY PHONE,Endicott core / immediate area,\"Own Wix site publishes identity and address; phone from Yelp area listing, not response-tested.\"",
   "website_was": "",
-  "fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row. | Dec 27 Sarge spot-check: name/description corrected by hand."
+  "fix_note": "Dec 27 Sarge: card showed a row code (\"E..\") as its name and raw spreadsheet text as its description; set name, description and website from that same row. | Dec 27 Sarge spot-check: name/description corrected by hand.",
+  "search_refresh": true
  },
  {
   "id": "P-897",
@@ -965820,20 +966078,20 @@
   "category": "Detox & withdrawal management",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "247 Court St",
+  "address": "247 Court Street, Binghamton, NY 13901",
   "phone": "607-722-4080",
   "source": "https://frsinc.org",
-  "description": "Substance use disorder services — Addiction Stabilization Center (medically supervised detoxification), residential reintegration, and support services",
+  "description": "Substance use disorder services — Addiction Stabilization Center (medically supervised detoxification), residential reintegration, and support services 20 bed live in stabilization (detox) program for adults 18 and older, open 24 hours. Call ahead to confirm the address, a move to a new building on Merrick Street is planned.",
   "hours": "",
   "schedule": null,
   "lane": "Addiction & Recovery",
   "sub": "Detox & withdrawal management",
   "delivery": null,
   "title": "Fairview Addiction Stabilization Center",
-  "what": "Substance use disorder services — Addiction Stabilization Center (medically supervised detoxification), residential reintegration, and support services",
+  "what": "Substance use disorder services — Addiction Stabilization Center (medically supervised detoxification), residential reintegration, and support services 20 bed live in stabilization (detox) program for adults 18 and older, open 24 hours. Call ahead to confirm the address, a move to a new building on Merrick Street is planned.",
   "who": "Individuals 18 and over in need of medically supervised detoxification services",
   "website": "https://www.frsinc.org/addiction-stabilization-center",
-  "email": "",
+  "email": "aelliott@frsinc.org",
   "apply": "",
   "cost": "",
   "cross": "",
@@ -965842,15 +966100,26 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "addiction-and-recovery--detox-and-withdrawal-management"
+   "addiction-and-recovery--detox-and-withdrawal-management",
+   "disability-and-accessibility--developmental-disability-services",
+   "addiction-and-recovery--outpatient-treatment",
+   "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_parent": "https://frsinc.org",
   "checked_url": "https://www.frsinc.org/addiction-stabilization-center",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "addiction-and-recovery--detox-and-withdrawal-management"
+  ],
+  "search_refresh": true,
+  "address_was": "247 Court St",
+  "fix_note": "Dec 29, 2026: corrected from https://www.frsinc.org/addiction-stabilization-center",
+  "description_was": "Substance use disorder services — Addiction Stabilization Center (medically supervised detoxification), residential reintegration, and support services",
+  "what_was": "Substance use disorder services — Addiction Stabilization Center (medically supervised detoxification), residential reintegration, and support services"
  },
  {
   "id": "P-9445",
@@ -979766,16 +980035,16 @@
   "address": "",
   "phone": "(607) 725-7420",
   "source": "",
-  "description": "Occupational therapy for children. Owego-based; serves Broome County.",
-  "hours": "",
+  "description": "Occupational therapy for children. Call ahead to confirm openings.",
+  "hours": "Monday to Friday 8:30 AM to 5:30 PM",
   "schedule": null,
   "lane": "Rehabilitation & Daily Care",
   "sub": "Occupational therapy",
   "delivery": null,
   "title": "Child's Play Occupational Therapy",
-  "what": "Occupational therapy for children. Owego-based; serves Broome County.",
+  "what": "Occupational therapy for children. Call ahead to confirm openings.",
   "who": "",
-  "website": "http://childsplayot.com/",
+  "website": "https://childsplayot.squarespace.com",
   "email": "childsplayot@gmail.com",
   "apply": "",
   "cost": "",
@@ -979787,7 +980056,7 @@
   "shelves": [
    "rehabilitation-and-daily-care--occupational-therapy"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -979804,7 +980073,13 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: http://childsplayot.squarespace.com/contact-us"
+  "website_check": "found Dec 2026 no-website pass, own source: http://childsplayot.squarespace.com/contact-us",
+  "website_was": "http://childsplayot.com/",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://childsplayot.squarespace.com/contact-us",
+  "description_was": "Occupational therapy for children. Owego-based; serves Broome County.",
+  "what_was": "Occupational therapy for children. Owego-based; serves Broome County."
  },
  {
   "id": "P-9755",
@@ -989149,7 +989424,10 @@
    "personal-care--hair-salons"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "merged_into": "P-1806",
+  "pull_reason": "Two cards for the same studio; one is just its license name. Source: http://www.reesebeautystudio.com/contact-us (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-9983",
@@ -1035848,7 +1036126,10 @@
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 40408",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://acbcservices.org"
+  "website_check": "found Dec 2026 no-website pass, own source: https://acbcservices.org",
+  "pulled": true,
+  "merged_into": "P-892",
+  "pull_reason": "The same Endicott office has two cards. Source: https://acbcservices.org/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-28476",
@@ -1058743,12 +1059024,14 @@
   "hours": "",
   "website": "http://www.dol.gov/agencies/eta/reentry",
   "what": "This federal program funds projects that help people involved in the justice system return to their communities and find and keep work. Adult grants serve some people age 18 or older who were imprisoned for a state or federal law violation; youth grants support young people involved in or at risk of crime and violence.",
-  "description": "This federal program funds projects that help people involved in the justice system return to their communities and find and keep work. Adult grants serve some people age 18 or older who were imprisoned for a state or federal law violation; youth grants support young people involved in or at risk of crime and violence. Visit the program website to learn about REO; the listing says to see Regional Assistance Locations for local office information.",
-  "date_checked": "2026-12-24",
+  "description": "This federal program funds projects that help people involved in the justice system return to their communities and find and keep work. Adult grants serve some people age 18 or older who were imprisoned for a state or federal law violation; youth grants support young people involved in or at risk of crime and violence. To find a job center or reentry program near you, call 1-877-872-5627.",
+  "date_checked": "2026-12-29",
   "checked_url": "https://sam.gov/fal/725347e7aa1e48ffbda7cd609e236eb4/view",
   "county": "Broome",
-  "fix_note": "Federal Assistance Listing 17.270 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online",
-  "search_refresh": true
+  "fix_note": "Federal Assistance Listing 17.270 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online Dec 29, 2026: corrected from https://www.dol.gov/agencies/eta/reentry",
+  "search_refresh": true,
+  "description_was": "This federal program funds projects that help people involved in the justice system return to their communities and find and keep work. Adult grants serve some people age 18 or older who were imprisoned for a state or federal law violation; youth grants support young people involved in or at risk of crime and violence. Visit the program website to learn about REO; the listing says to see Regional Assistance Locations for local office information.",
+  "refresh_card": true
  },
  {
   "id": "P-F0077",
@@ -1058804,12 +1059087,14 @@
   "hours": "",
   "website": "https://www.dol.gov/agencies/eta/dislocated-workers",
   "what": "This program gives temporary funding to help communities respond to major job losses or other events that disrupt the economy. It can support job and training services, and some other support, for eligible people, including some who lost jobs because of a disaster or have been out of work for a long time.",
-  "description": "This program gives temporary funding to help communities respond to major job losses or other events that disrupt the economy. It can support job and training services, and some other support, for eligible people, including some who lost jobs because of a disaster or have been out of work for a long time. To learn where to start, contact the appropriate regional Employment and Training Administration office listed in the Catalog appendix.",
-  "date_checked": "2026-12-24",
+  "description": "This program gives temporary funding to help communities respond to major job losses or other events that disrupt the economy. It can support job and training services, and some other support, for eligible people, including some who lost jobs because of a disaster or have been out of work for a long time. States apply for this money. If you lost your job, start with the career center in Binghamton, 607-778-2136.",
+  "date_checked": "2026-12-29",
   "checked_url": "https://sam.gov/fal/80c83f793829420f803868e53310ec12/view",
   "county": "Broome",
-  "fix_note": "Federal Assistance Listing 17.277 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online",
-  "search_refresh": true
+  "fix_note": "Federal Assistance Listing 17.277 (EMPLOYMENT AND TRAINING ADMINISTRATION, LABOR, DEPARTMENT OF); statewide door, call ahead or start online Dec 29, 2026: corrected from https://www.dol.gov/agencies/eta/dislocated-workers",
+  "search_refresh": true,
+  "description_was": "This program gives temporary funding to help communities respond to major job losses or other events that disrupt the economy. It can support job and training services, and some other support, for eligible people, including some who lost jobs because of a disaster or have been out of work for a long time. To learn where to start, contact the appropriate regional Employment and Training Administration office listed in the Catalog appendix.",
+  "refresh_card": true
  },
  {
   "id": "P-F0080",
