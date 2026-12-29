@@ -36,8 +36,7 @@
  <h1 class="brhg-h">Happening soon, posted by local places</h1>
  <p class="lead brhg-on-backdrop">Events shared by local libraries and community groups, updated as they post them. Always check with the place before you go — times and plans change.</p>
  <div id="ev-list"><p class="brhg-on-backdrop">Loading the newest events…</p></div>
- <p><a class="brhg-pill" href="events-calendar.html">See the Community Events calendar</a>
- <a class="brhg-pill" href="https://brh-events.broomehub.workers.dev/events.ics?county=broome">Add these events to your calendar (ICS)</a></p>
+ <p><a class="brhg-pill" href="events-calendar.html">See the Community Events calendar</a></p>
 </main>
 <script>
 (function(){
@@ -46,9 +45,18 @@
  function fmtD(d){try{var p=d.split('-');var dt=new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12));return dt.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric',timeZone:'UTC'})}catch(e){return d}}
  function fmtT(t){if(!t)return '';var a=t.split(':');var h=+a[0],m=a[1]||'00';var ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;return h+':'+m+' '+ap}
  function empty(){box.innerHTML='<p class="brhg-on-backdrop">No live events are posted right now. The <a href="events-calendar.html">Community Events calendar</a> has more going on.</p>'}
- fetch('https://brh-events.broomehub.workers.dev/api/events?county=broome',{cache:'no-cache'})
+ function nyParts(iso){if(/^\d{4}-\d{2}-\d{2}$/.test(iso))return{d:iso,s:''};
+  var dt=new Date(iso);if(isNaN(dt))return{d:String(iso).slice(0,10),s:''};
+  var p={};new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(dt).forEach(function(x){p[x.type]=x.value});
+  return{d:p.year+'-'+p.month+'-'+p.day,s:(p.hour==='24'?'00':p.hour)+':'+p.minute}}
+ fetch('/api/events',{cache:'no-cache'})
   .then(function(r){return r.json()})
-  .then(function(j){var evs=(j&&j.events)||[];if(!evs.length){empty();return}
+  .then(function(j){var today=new Date();today.setHours(0,0,0,0);var horizon=new Date(today.getTime()+60*864e5);
+   var evs=((j&&j.events)||[]).map(function(e){var a=nyParts(e.startISO),b=e.endISO?nyParts(e.endISO):null;
+    return{d:a.d,s:a.s,en:b&&b.d===a.d?b.s:'',t:e.title,loc:e.venue,desc:'',url:e.url,src:e.source,_end:e.endISO||e.startISO}})
+    .filter(function(e){return !/\b(closed|closure|closing)\b/i.test(e.t)&&new Date(e._end)>=today&&new Date(e.d+'T12:00:00')<=horizon})
+    .sort(function(x,y){return(x.d+x.s).localeCompare(y.d+y.s)}).slice(0,100);
+   if(!evs.length){empty();return}
    box.innerHTML=evs.map(function(e){var when=fmtD(e.d);var time=e.s?fmtT(e.s)+(e.en?' – '+fmtT(e.en):''):'';
     return '<section class="ev-card brhg-glass"><p class="ev-when">'+esc(when)+(time?' · '+esc(time):'')+'</p><h3>'+esc(e.t)+'</h3>'
     +(e.loc?'<p class="ev-meta">'+esc(e.loc)+(e.town?', '+esc(e.town):'')+'</p>':'')
