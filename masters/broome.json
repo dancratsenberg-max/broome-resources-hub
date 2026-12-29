@@ -2137,7 +2137,7 @@
   "category": "Affordable housing",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "435 State Street, Binghamton, NY 13901 (audit-corrected; catalog said 70 Broad Ave — conflict #7)",
+  "address": "435 State Street, Binghamton, NY 13901",
   "phone": "607-772-3111",
   "source": "https://www.conifer-lechase.com/properties/canal-plaza",
   "description": "Low-income housing tax credit apartment property in Binghamton's river district (Conifer-LeChase). Rents are set tax-credit rents (NOT percentage-of-income); a security deposit is required.",
@@ -2163,7 +2163,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "website_was": "https://www.conifer-lechase.com/properties/canal-plaza"
+  "website_was": "https://www.conifer-lechase.com/properties/canal-plaza",
+  "address_was": "435 State Street, Binghamton, NY 13901 (audit-corrected; catalog said 70 Broad Ave — conflict #7)",
+  "refresh_card": true,
+  "fix_note": "Dec 28 2026: crew note removed from the address; the street address itself is unchanged."
  },
  {
   "id": "P-048",
@@ -62585,7 +62588,7 @@
   "category": "General information & referral",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "5 West State Street, Binghamton, NY 13901 (site-corrected; other listings show 56-58 Whitney Ave — conflict #12)",
+  "address": "5 West State Street, Binghamton, NY 13901",
   "phone": "607-723-6493",
   "source": "https://greaterops.org",
   "description": "Greater Opportunities for Broome and Chenango (formerly Opportunities for Broome) is the local community action agency for low-income residents of Broome and Chenango counties. Main number: 607-723-6493 · 5 West State Street, Binghamton, NY 13901 · greaterops.org. (Some listings show 56-58 Whitney Ave — the organization's own site gives West State Street; call to confirm before traveling.) Free services. Crisis help and the housing waitlist both start with a phone call — call and ask what exists today.",
@@ -62615,7 +62618,9 @@
   "checked_url": "https://www.greaterops.org/",
   "fill_note": "detail read from the org's own site",
   "hours_was": "6.5-7 hrs/day",
-  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): greaterops.org/contact"
+  "fix_note": "Dec 28 2026: crew note removed from the address; the street address itself is unchanged.",
+  "address_was": "5 West State Street, Binghamton, NY 13901 (site-corrected; other listings show 56-58 Whitney Ave — conflict #12)",
+  "refresh_card": true
  },
  {
   "id": "P-1140",
@@ -369583,13 +369588,20 @@
   "fallbackFor": "",
   "shelves": [
    "money-bills-and-benefits--public-benefits",
-   "state-programs--cash-bills-and-taxes"
+   "state-programs--cash-bills-and-taxes",
+   "food-assistance--snap-and-wic"
   ],
   "date_checked": "",
   "placed_by": "",
   "cross_shelved": [
    "state-programs--cash-bills-and-taxes"
-  ]
+  ],
+  "shelves_was": [
+   "money-bills-and-benefits--public-benefits",
+   "state-programs--cash-bills-and-taxes"
+  ],
+  "refresh_card": true,
+  "fix_note": "Dec 28 2026: added to the SNAP and WIC shelf."
  },
  {
   "id": "P-18406",
@@ -438607,7 +438619,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "135 East Frederick Street, Binghamton, NY 13904",
-  "phone": "(607) 722-1251",
+  "phone": "(607) 724-2111",
   "source": "https://www.stic-cil.org/",
   "description": "Vision assistance: advocacy for those with vision impairment; professional counseling, support groups, architectural barrier consultation, loan closet, sign language interpreter referral service, listening library, transportation, housing and employment assistance, brailling, reader and scribe service. Listed contact: Action for Older Persons, Inc.",
   "hours": "Food pantry: Monday-Thursday, 8:30a-4:30p, and Friday, 8:30a-3p; appointment only.",
@@ -438630,7 +438642,7 @@
   "shelves": [
    "disability-and-accessibility--sensory-and-communication-access"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-28",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -438660,7 +438672,10 @@
    "Independent living services"
   ],
   "checked_url": "https://www.stic-cil.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "phone_was": "(607) 722-1251",
+  "refresh_card": true,
+  "fix_note": "Dec 28 2026: phone from stic-cil.org (the old number was Action for Older Persons)."
  },
  {
   "id": "P-20345",
@@ -550420,7 +550435,6 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "personal-care--hair-salons",
    "pets-and-animals--low-cost-vet-care",
    "vouchers-and-discounts--pet-vouchers"
   ],
@@ -550436,14 +550450,17 @@
   "town_was": "City Of Binghamton",
   "refresh_card": true,
   "shelves_was": [
-   "personal-care--hair-salons"
+   "personal-care--hair-salons",
+   "pets-and-animals--low-cost-vet-care",
+   "vouchers-and-discounts--pet-vouchers"
   ],
   "what_was": "Spay/neuter assistance: Low-cost spay/neuter clinics run in partnership with Shelter Outreach Services for area residents who cannot afford regular veterinary fees due to financial hardship. 2026 fees: dog spay $145, dog neuter $125, cat spay $115, cat neuter $95; rabies or distemper vaccine $17 each at surgery; microchip $25 for cats, free for dogs. Clinics generally held on Thursdays plus additional dates; there is a waitlist and the shelter is currently accepting cat applications only. Scheduler: (607) 724-3709 ext. 106.",
   "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
   "cross_shelved": [
    "vouchers--pet-vouchers",
    "vouchers-and-discounts--pet-vouchers"
-  ]
+  ],
+  "fix_note": "Dec 28 2026: spay/neuter clinic off the Hair salons shelf."
  },
  {
   "id": "P-23049",
@@ -550550,8 +550567,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "personal-care--hair-salons",
-   "vouchers-and-discounts--pet-vouchers"
+   "vouchers-and-discounts--pet-vouchers",
+   "pets-and-animals--low-cost-vet-care"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "",
@@ -550561,7 +550578,13 @@
   "cross_shelved": [
    "vouchers--pet-vouchers",
    "vouchers-and-discounts--pet-vouchers"
-  ]
+  ],
+  "shelves_was": [
+   "personal-care--hair-salons",
+   "vouchers-and-discounts--pet-vouchers"
+  ],
+  "refresh_card": true,
+  "fix_note": "Dec 28 2026: spay/neuter clinic moved from Hair salons to Low-cost vet care."
  },
  {
   "id": "P-23052",
@@ -720703,7 +720726,7 @@
   "category": "Food pantries",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "340 Prospect Street, Binghamton, NY — ZIP printed on the center's calendar is 13905; the catalog says 13908 (conflict #4)",
+  "address": "340 Prospect Street, Binghamton, NY 13905",
   "phone": "607-821-7811",
   "source": "https://frsinc.org",
   "description": "Recovery community center: recovery coaches and peer advocates, drop-in peer support, free computer lab and Wi-Fi, workshops (WRAP, WHAM, Eight Dimensions of Wellness per the catalog), and free rides to its own workshops only. Weekly programs posted at the center (340 Prospect St, Binghamton; 607-821-7811): Food Pantry Wednesdays 5–7 PM and Fridays 1–3 PM (see staff for assistance); Clothing Closet Tuesdays 1–3 PM; Laundry Day every Monday (washer and dryer on site, detergent provided — ask staff for the day's time slots); Peer Support Monday–Friday at 12 PM; Women in Recovery support group Mo",
@@ -720753,9 +720776,13 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-28",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "address_was": "340 Prospect Street, Binghamton, NY — ZIP printed on the center's calendar is 13905; the catalog says 13908 (conflict #4)",
+  "refresh_card": true,
+  "fix_note": "Dec 28 2026: address and ZIP from frsinc.org/services-6.",
+  "checked_url": "https://www.frsinc.org/services-6"
  },
  {
   "id": "P-2740",

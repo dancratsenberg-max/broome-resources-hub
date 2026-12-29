@@ -116027,7 +116027,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "government-and-public-services--county-offices"
+   "government-and-public-services--county-offices",
+   "money-bills-and-benefits--public-benefits",
+   "food-assistance--snap-and-wic"
   ],
   "date_checked": "2026-12-23",
   "placed_by": "Dec 20 Otis batch 4 (HUB INTAKE 1230): Medicaid Excess Income pointer (health.ny.gov) | Dec 20 Otis: staff name removed from who",
@@ -116035,7 +116037,11 @@
   "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
   "refresh_card": true,
   "search_refresh": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://jeffersoncountyny.gov/socialservices"
+  "website_check": "found Dec 2026 no-website pass, own source: https://jeffersoncountyny.gov/socialservices",
+  "shelves_was": [
+   "government-and-public-services--county-offices"
+  ],
+  "fix_note": "Dec 28 2026: also on Public benefits and SNAP and WIC."
  },
  {
   "id": "JE-2501",
@@ -120106,7 +120112,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "government-and-public-services--county-offices"
+   "government-and-public-services--county-offices",
+   "seniors--senior-benefits"
   ],
   "date_checked": "2026-12-22",
   "placed_by": "",
@@ -120135,7 +120142,12 @@
   "phone_was": "+13157853191",
   "source_was": "https://co.jefferson.ny.us/departments/OfficefortheAging",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | READY lane RL4 Dec 22"
+  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | READY lane RL4 Dec 22",
+  "shelves_was": [
+   "government-and-public-services--county-offices"
+  ],
+  "refresh_card": true,
+  "fix_note": "Dec 28 2026: also on Senior benefits."
  },
  {
   "id": "JE-2595",
@@ -199403,7 +199415,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "veterans--veterans"
+   "veterans--veterans",
+   "government-and-public-services--county-offices"
   ],
   "date_checked": "2026-12-21",
   "placed_by": "",
@@ -199441,7 +199454,12 @@
   "phone_was": "(315) 785-3086",
   "merged_from": [
    "JE-7370"
-  ]
+  ],
+  "shelves_was": [
+   "veterans--veterans"
+  ],
+  "refresh_card": true,
+  "fix_note": "Dec 28 2026: also on County offices."
  },
  {
   "id": "JE-4685",
@@ -399715,7 +399733,7 @@
  },
  {
   "id": "JE-9790",
-  "name": "Health Care",
+  "name": "Jefferson County Veterans Service Agency — help with health care",
   "category": "Insurance enrollment",
   "county": "Jefferson",
   "town": "Watertown",
@@ -399741,12 +399759,16 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "medication-and-coverage--insurance-enrollment"
+   "medication-and-coverage--insurance-enrollment",
+   "veterans--va-healthcare"
   ],
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/departments/Veterans"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/departments/Veterans",
+  "name_was": "Health Care",
+  "refresh_card": true,
+  "fix_note": "Dec 28 2026: named for what it is (its number is the veterans office)."
  },
  {
   "id": "JE-9791",
