@@ -68,19 +68,19 @@ function count(){var el=$('#sh-count');if(!el)return;try{var n=window.BRHMyList?
 count();window.addEventListener('brh-mylist-updated',count);window.addEventListener('storage',count);
 
 /* Download my stuff: every key that starts with brh (brh_mylist, workspace, calendar, plans, pins, layout, jobs, groups...). Translation caches are left out. */
-function brhKeys(){var out={};for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(/^brh[_-]/.test(k)&&!/^brh_i18n_/.test(k))out[k]=localStorage.getItem(k)}return out}
+function brhKeys(){var out={};for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if((/^brh[_-]/.test(k)&&!/^brh_i18n_/.test(k))||/^(pyd-|fms-)/.test(k))out[k]=localStorage.getItem(k)}return out}
 function msg(t){var m=$('#stuffMsg');if(m)m.textContent=t}
 var dl=$('#dlStuff');if(dl)dl.addEventListener('click',function(){try{var keys=brhKeys(),n=Object.keys(keys).length;
   var blob=new Blob([JSON.stringify({format:'brh-my-stuff',version:1,saved:new Date().toISOString(),site:location.host,keys:keys},null,1)],{type:'application/json'});
   var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-hub-stuff-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
   msg(n?'Saved '+n+' parts of your Hub stuff to a file. Keep it somewhere safe.':'There is nothing saved on this device yet.')}catch(e){msg('Download did not work on this device.')}});
-var rs=$('#restoreStuff');if(rs)rs.addEventListener('change',function(){var f=rs.files&&rs.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){try{var d=JSON.parse(rd.result),keys=d&&d.keys?d.keys:d,n=0,skipped=0;
+var rs=$('#restoreStuff');if(rs)rs.addEventListener('change',function(){var f=rs.files&&rs.files[0];if(!f)return;var rd=new FileReader();rd.onload=function(){try{var d=JSON.parse(rd.result),keys=d&&d.keys?d.keys:(d&&d.format==='brh-workspace-backup-v1'&&d.records?d.records:d),n=0,skipped=0; /* Dec 28 Sarge (Tally item 5): a My List copy restores here too */
     /* My List store law: brh_mylist and its tombstones are written ONLY through window.BRHMyList. */
     var STORE=['brh_mylist','brh_deleted_ids_v1','brh_help_finder_saved_v1','brh_help_finder_migrated'];
     if(keys.brh_mylist){if(window.BRHMyList){var tomb=[];try{tomb=JSON.parse(keys.brh_deleted_ids_v1||'[]')}catch(_){}
-        var now=BRHMyList.getSavedIds(),add=BRHMyList.filterDeletedIds(JSON.parse(keys.brh_mylist)).filter(function(x){return tomb.indexOf(x)<0&&now.indexOf(x)<0});
+        var now=BRHMyList.getSavedIds(),add=BRHMyList.filterDeletedIds(typeof keys.brh_mylist==='string'?JSON.parse(keys.brh_mylist):keys.brh_mylist).filter(function(x){return tomb.indexOf(x)<0&&now.indexOf(x)<0});
         if(add.length)BRHMyList.setSavedIds(now.concat(add));n++}else skipped++}
-    Object.keys(keys).forEach(function(k){if(!/^brh[_-]/.test(k)||STORE.indexOf(k)>=0)return;localStorage.setItem(k,typeof keys[k]==='string'?keys[k]:JSON.stringify(keys[k]));n++});
+    Object.keys(keys).forEach(function(k){if(!(/^brh[_-]/.test(k)||/^(pyd-|fms-)/.test(k))||STORE.indexOf(k)>=0)return;localStorage.setItem(k,typeof keys[k]==='string'?keys[k]:JSON.stringify(keys[k]));n++});
     msg('Restored '+n+' parts.'+(skipped?' Your saved places need the Hub itself to restore; open this on the Hub and try again.':' Open My List to see them.'));count()}catch(e){msg('That file could not be read. Nothing was changed.')}};rd.readAsText(f)});
 var pr=$('#printStuff');if(pr)pr.addEventListener('click',function(){location.href='/tools/my-list.html'}); // live print/export (export47.js) until the new My List print lands
 var fg=$('#forgetStuff'),armed=0;if(fg)fg.addEventListener('click',function(){if(!armed){armed=1;fg.textContent='Tap again to erase everything on this device';msg('This removes your list, notes and plans from this device. Download them first if you want to keep them.');setTimeout(function(){armed=0;fg.textContent='Forget this device'},6000);return}
