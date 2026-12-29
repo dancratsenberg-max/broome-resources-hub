@@ -336,6 +336,7 @@ def search_add(c, M):
                     _r = _by.get(_k)
                     if not _r or not isinstance(_v, dict): continue
                     if _r.get('website_status') and 'website' in _v: _v.pop('website'); _ch = True
+                    elif not _r.get('website') and _r.get('website_was') and 'website' in _v: _v.pop('website'); _ch = True  # Dec 28: a removed link leaves search too
                     elif not _r.get('website_status') and _r.get('website') and _v.get('website') and _v['website'] != _r['website']: _v['website'] = _r['website']; _ch = True
                     if _r.get('phone') and not _v.get('phone'): _v['phone'] = _r['phone']; _ch = True
             if _ch or D2 != D: json.dump(D2, open(extra, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
