@@ -7079,7 +7079,7 @@
   "county": "Tioga",
   "town": "Waverly",
   "address": "1 Garfield St, Waverly, NY 14892",
-  "phone": "607-738-8362",
+  "phone": "",
   "source": "",
   "description": "Hair, beauty and personal care business in Waverly, Tioga County.",
   "hours": "",
@@ -7092,7 +7092,7 @@
   "who": "",
   "website": "https://knotjusthairbyjill.glossgenius.com",
   "email": "",
-  "apply": "",
+  "apply": "Book online.",
   "cost": "",
   "cross": "",
   "cal": "",
@@ -7102,9 +7102,14 @@
   "shelves": [
    "personal-care--hair-salons"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "website_check": "found Dec 2026 no-website pass, own source: https://knotjusthairbyjill.glossgenius.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://knotjusthairbyjill.glossgenius.com",
+  "phone_was": "607-738-8362",
+  "date_checked_was": "2026-12-23",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-0181",
@@ -19505,7 +19510,10 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://www.harmonymassageithaca.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "hide_street": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-0502",
@@ -20599,7 +20607,10 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://www.daringlybare.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "hide_street": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-0527",
@@ -21931,7 +21942,10 @@
   ],
   "moved_from": [
    "healthcare--hospitals"
-  ]
+  ],
+  "pulled": true,
+  "merged_into": "TI-2129",
+  "pull_reason": "Same place as TI-2129 (UHS Primary Care - Candor). It's the old name of the same clinic. Source: https://www.nyuhs.org/location-search/uhs-primary-care-candor (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-0563",
@@ -45367,7 +45381,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This licensed group family day care home is in Owego. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call the county child care referral agency. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Tioga County DSS Child Care Assistance Program.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "TI-1150",
@@ -55500,7 +55516,11 @@
    "personal-care--hair-salons"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1407",
@@ -63973,7 +63993,8 @@
   "description_was": "Home services / repair business in Owego, Tioga County.",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Dec 27 Sarge: card text called this daycare a repair business; corrected."
+  "fix_note": "Dec 27 Sarge: card text called this daycare a repair business; corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true
  },
  {
   "id": "TI-1622",
@@ -64258,7 +64279,10 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://www.drsostowski.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "hide_street": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1631",
@@ -66109,7 +66133,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This licensed group family day care home is in Waverly. It cares for children 6 weeks to 12 years. Call (607) 333-5035 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Waverly, NY 14892",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1684",
@@ -66146,7 +66174,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Spencer. It cares for children 6 weeks to 12 years. Call (607) 259-3388 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Spencer, NY 14883",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1686",
@@ -66183,7 +66215,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This licensed group family day care home is in Newark Valley. It cares for children 6 weeks to 12 years. Call (607) 642-5059 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Newark Valley, NY 13811",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1687",
@@ -66257,7 +66293,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Willseyville. It cares for children 6 weeks to 12 years. Call (607) 267-7671 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Willseyville, NY 13864",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1691",
@@ -66294,7 +66334,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Newark Valley. It cares for children 6 weeks to 12 years. Call (607) 788-4353 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Newark Valley, NY 13811",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1692",
@@ -66434,7 +66478,11 @@
   "overview": "This registered family day care home is in Owego. It cares for children 6 weeks to 12 years. Call (607) 727-9450 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Owego, NY 13827",
   "entry_note": "R1 Batches 083-086 | READY lane RL2 Dec 22",
-  "date_checked_was": "2026-12-14"
+  "date_checked_was": "2026-12-14",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1696",
@@ -66471,7 +66519,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This licensed group family day care home is in Newark Valley. It cares for children 6 weeks to 12 years. Call (607) 262-4962 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Newark Valley, NY 13811",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1697",
@@ -66571,7 +66623,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Candor. It cares for children 6 weeks to 12 years. Call (607) 659-7108 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Candor, NY 13743",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1699",
@@ -66608,7 +66664,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Spencer. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call the county child care referral agency. Help paying for child care: Tioga County DSS Child Care Assistance Program.",
   "address_was": "SPENCER, NY 14883",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1700",
@@ -66645,7 +66705,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This licensed group family day care home is in Nichols. It cares for children 6 weeks to 12 years. Call (607) 699-3123 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Nichols, NY 13812",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1701",
@@ -66730,7 +66794,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Apalachin. It cares for children 6 weeks to 12 years. Call (607) 625-5668 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Apalachin, NY 13732",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1704",
@@ -66812,7 +66880,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Candor. It cares for children 6 weeks to 12 years. Call (570) 439-1515 to ask about openings and hours. Help paying for child care: Tioga County DSS Child Care Assistance Program. For other options, contact the county child care referral agency.",
   "address_was": "Candor, NY 13743",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-1707",
@@ -67753,14 +67825,14 @@
   "address": "1141 Carmichael Road, Owego, NY 13827",
   "phone": "(607) 687-3168",
   "source": "https://tiogasportsmen.com/about-us",
-  "description": "Sportsmens association = a club, not a firearms seller (Dan club ruling). Own site tiogasportsmen.com.",
+  "description": "A sportsmen's club that dates to 1907, with nearly 700 members.",
   "hours": "",
   "schedule": null,
   "lane": "Community Organizations, Leaders & Groups",
   "sub": "Associations",
   "delivery": null,
   "title": "The Tioga County Sportsmens Association",
-  "what": "Sportsmens association = a club, not a firearms seller (Dan club ruling). Own site tiogasportsmen.com.",
+  "what": "A sportsmen's club that dates to 1907, with nearly 700 members.",
   "who": "Individuals, husbands and wives, families, and life members",
   "website": "https://tiogasportsmen.com/about-us",
   "email": "presidenttcsa@gmail.com",
@@ -67779,7 +67851,7 @@
   "date_checked": "2026-12-14",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "overview": "Tioga County Sportsmen's Association is a club with a history dating to 1907 and nearly 700 members.",
+  "overview": "A sportsmen's club that dates to 1907, with nearly 700 members.",
   "services": [
    "Club facilities",
    "Memberships",
@@ -67807,10 +67879,15 @@
   "shelves_was": [
    "community-organizations-leaders-and-groups--associations"
   ],
-  "fix_note": "Dec 27 Sarge: also shelved on fishing-clubs.",
+  "fix_note": "Dec 27 Sarge: also shelved on fishing-clubs. Dec 29, 2026 (Sarge, Tally fixes): public text rewritten.",
   "merged_from": [
    "TI-4141"
-  ]
+  ],
+  "description_was": "Sportsmens association = a club, not a firearms seller (Dan club ruling). Own site tiogasportsmen.com.",
+  "what_was": "Sportsmens association = a club, not a firearms seller (Dan club ruling). Own site tiogasportsmen.com.",
+  "overview_was": "Tioga County Sportsmen's Association is a club with a history dating to 1907 and nearly 700 members.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-1732",
@@ -68240,15 +68317,15 @@
   "address": "Apalachin, NY",
   "phone": "",
   "source": "",
-  "description": "The Apalachin Lions Club runs a Christmas Basket Program for local families — a recurring program kept from Dan's holiday research. CALL AHEAD: no 2026 dates were confirmed — contact the Apalachin Lions Club and ask about this year's basket sign-up and deadlines before counting on it.",
+  "description": "The Apalachin Lions Club runs a Christmas Basket Program for local families —. CALL AHEAD: no 2026 dates were confirmed — contact the Apalachin Lions Club and ask about this year's basket sign-up and deadlines before counting on it.",
   "hours": "",
   "schedule": null,
   "lane": "Holiday & Seasonal Help",
   "sub": "Holiday gift programs",
   "delivery": null,
   "title": "Apalachin Lions Club — Christmas Basket Program (CALL AHEAD — no 2026 dates)",
-  "what": "The Apalachin Lions Club runs a Christmas Basket Program for local families — a recurring program kept from Dan's holiday research. CALL AHEAD: no 2026 dates were confirmed — contact the Apalachin Lions Club and ask about this year's basket sign-up and deadlines before counting on it.",
-  "who": "Local families (as researched).",
+  "what": "The Apalachin Lions Club runs a Christmas Basket Program for local families —. CALL AHEAD: no 2026 dates were confirmed — contact the Apalachin Lions Club and ask about this year's basket sign-up and deadlines before counting on it.",
+  "who": "Local families.",
   "website": "https://apalachinlions.com",
   "email": "",
   "apply": "",
@@ -68274,7 +68351,13 @@
     "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1961-09-25 (DOS ID 141176; listed as “APALACHIN LIONS CLUB, INC.”)."
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: http://www.apalachinlions.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: http://www.apalachinlions.com/",
+  "description_was": "The Apalachin Lions Club runs a Christmas Basket Program for local families — a recurring program kept from Dan's holiday research. CALL AHEAD: no 2026 dates were confirmed — contact the Apalachin Lions Club and ask about this year's basket sign-up and deadlines before counting on it.",
+  "what_was": "The Apalachin Lions Club runs a Christmas Basket Program for local families — a recurring program kept from Dan's holiday research. CALL AHEAD: no 2026 dates were confirmed — contact the Apalachin Lions Club and ask about this year's basket sign-up and deadlines before counting on it.",
+  "who_was": "Local families (as researched).",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-1744",
@@ -79010,10 +79093,10 @@
   "county": "Tioga",
   "town": "Waverly",
   "address": "Waverly",
-  "phone": "(607) 426-0990",
+  "phone": "607-426-0990",
   "source": "",
   "description": "Mental health counseling: behavioral health clinic in the Waverly area.",
-  "hours": "Hours not published — call ahead",
+  "hours": "Call ahead to confirm the location.",
   "schedule": null,
   "lane": "Mental Health",
   "sub": "Counseling",
@@ -79033,10 +79116,14 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "search_refresh": true
+  "search_refresh": true,
+  "phone_was": "(607) 426-0990",
+  "hours_was": "Hours not published — call ahead",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true
  },
  {
   "id": "TI-2093",
@@ -80461,10 +80548,10 @@
   "county": "Tioga",
   "town": "Candor",
   "address": "54 Main Street, Candor 13743",
-  "phone": "(607) 659-7272; Fax (607) 659-4242",
+  "phone": "607-659-7272",
   "source": "https://www.nyuhs.org/location-search/uhs-primary-care-candor",
   "description": "Primary care: UHS primary care practice in Candor.",
-  "hours": "Monday - Friday: 8:00 am-5:00 pm; Saturday-Sunday: Closed",
+  "hours": "Monday to Friday 8 to 5.",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Primary care",
@@ -80484,7 +80571,7 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "UHS Primary Care - Candor is a primary care location in Candor. It provides primary care and family medicine services and is recognized as a New York State Patient-Centered Medical Home.",
   "services": [
@@ -80495,7 +80582,11 @@
   "fill_note": "detail read from the org's own site",
   "phone_was": "(607) 659-7272",
   "date_checked_was": "2026-12-14",
-  "entry_note": "502 build pass Dec 22"
+  "entry_note": "502 build pass Dec 22",
+  "hours_was": "Monday - Friday: 8:00 am-5:00 pm; Saturday-Sunday: Closed",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-2130",
@@ -82770,7 +82861,11 @@
    "personal-care--hair-salons"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "TI-2188",
@@ -121317,7 +121412,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "TI-2129",
+  "pull_reason": "Same place as TI-2129 (UHS Primary Care - Candor). One clinician's record carrying the clinic's address and phone. Source: https://www.nyuhs.org/location-search/uhs-primary-care-candor (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "TI-3248",
@@ -141834,7 +141932,7 @@
   "county": "Tioga",
   "town": null,
   "address": "200 Donald Lynch Blvd, Marlborough, MA 01752-4815",
-  "phone": "855-681-5351 or 800-635-6156",
+  "phone": "855-681-5351 (to sign up); 800-635-6156 (current customers with an urgent issue)",
   "source": "",
   "description": "Older Adults, Personal Alarm Systems, Medical Equipment/Supplies",
   "hours": "",
@@ -141859,7 +141957,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "search_refresh": true
+  "search_refresh": true,
+  "phone_was": "855-681-5351 or 800-635-6156",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): phones per lifeline.com/support/.",
+  "refresh_card": true
  },
  {
   "id": "TI-3822",
@@ -144934,12 +145035,12 @@
  },
  {
   "id": "TI-3908",
-  "name": "Lifeline Telephone - Cell Phone",
+  "name": "Lifeline free phone service (SafeLink)",
   "category": "Medical equipment",
   "county": "Tioga",
   "town": null,
-  "address": "9700 N.W. 112th Avenue, Miami, FL 33178",
-  "phone": "1-800-723-3546",
+  "address": "National program, no local office.",
+  "phone": "800-723-3546 (sign up and plan changes)",
   "source": "",
   "description": "Low Income",
   "hours": "",
@@ -144947,10 +145048,10 @@
   "lane": "Rehabilitation & Daily Care",
   "sub": "Medical equipment",
   "delivery": null,
-  "title": "Lifeline Telephone - Cell Phone",
+  "title": "Lifeline free phone service (SafeLink)",
   "what": "Low Income",
   "who": "TracFone - Safelink Wireless",
-  "website": "https://safelinkwireless.com",
+  "website": "https://www.safelinkwireless.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -144963,13 +145064,21 @@
    "rehabilitation-and-daily-care--medical-equipment",
    "starting-from-zero--a-phone-number"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "cross_shelved": [
    "starting-from-zero--a-phone-number"
   ],
   "search_refresh": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.safelinkwireless.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.safelinkwireless.com",
+  "name_was": "Lifeline Telephone - Cell Phone",
+  "title_was": "Lifeline Telephone - Cell Phone",
+  "phone_was": "1-800-723-3546",
+  "website_was": "https://safelinkwireless.com",
+  "address_was": "9700 N.W. 112th Avenue, Miami, FL 33178",
+  "date_checked_was": "2026-12-23",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true
  },
  {
   "id": "TI-3909",
@@ -149208,8 +149317,8 @@
   "county": "Tioga",
   "town": null,
   "address": "",
-  "phone": "1-855-582-6769",
-  "source": "https://aging.ny.gov/long-term-care-ombudsman-program",
+  "phone": "866-893-6772 (State Health Department adult care complaint line, Monday to Friday 8:30 AM to 4:45 PM, voicemail after hours)",
+  "source": "https://www.health.ny.gov/facilities/adult_care/",
   "description": "Health Related Advocacy Groups",
   "hours": "",
   "schedule": null,
@@ -149219,9 +149328,9 @@
   "title": "ADULT HOME COMPLAINT LINE",
   "what": "Health Related Advocacy Groups",
   "who": "NYS OFFICE OF LONG TERM CARE OMBUDSMAN",
-  "website": "https://aging.ny.gov/long-term-care-ombudsman-program",
+  "website": "https://www.health.ny.gov/facilities/adult_care/",
   "email": "",
-  "apply": "",
+  "apply": "Long Term Care Ombudsman, 855-582-6769, helps people living in adult homes and nursing homes with problems.",
   "cost": "",
   "cross": "",
   "cal": "",
@@ -149237,7 +149346,12 @@
   "cross_shelved": [
    "state-programs--rights-complaints-and-safety"
   ],
-  "search_refresh": true
+  "search_refresh": true,
+  "phone_was": "1-855-582-6769",
+  "website_was": "https://aging.ny.gov/long-term-care-ombudsman-program",
+  "source_was": "https://aging.ny.gov/long-term-care-ombudsman-program",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): complaint line per health.ny.gov/facilities/adult_care/.",
+  "refresh_card": true
  },
  {
   "id": "TI-4020",
@@ -152104,23 +152218,23 @@
  },
  {
   "id": "TI-4097",
-  "name": "Telehealth Services",
+  "name": "VirtuMedex (telehealth)",
   "category": "Primary care",
   "county": "Tioga",
   "town": "Franklin Square",
-  "address": "1230 Hempstead Tpke, Franklin Square, NY 11010",
-  "phone": "(888) 432-8885 (Main)",
+  "address": "Online (telehealth)",
+  "phone": "844-670-3287",
   "source": "",
   "description": "Telehealth Services",
-  "hours": "",
+  "hours": "Call ahead to confirm it serves your county.",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Primary care",
   "delivery": null,
-  "title": "Telehealth Services",
+  "title": "VirtuMedex (telehealth)",
   "what": "Telehealth Services",
   "who": "VirtuMedex",
-  "website": "",
+  "website": "https://www.virtumedex.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -152132,9 +152246,16 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "name_was": "Telehealth Services",
+  "title_was": "Telehealth Services",
+  "phone_was": "(888) 432-8885 (Main)",
+  "address_was": "1230 Hempstead Tpke, Franklin Square, NY 11010",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-4099",
@@ -183131,7 +183252,7 @@
   "county": "Tioga",
   "address": "",
   "town": "",
-  "phone": "",
+  "phone": "1-800-898-7180 (automated case information, 24/7)",
   "website": "https://www.justice.gov/eoir/customer-service-initiatives",
   "source": "https://www.justice.gov/eoir/customer-service-initiatives",
   "checked_url": "https://www.justice.gov/eoir/customer-service-initiatives",
@@ -183148,7 +183269,10 @@
   "placed_by": "sarge-runt-dec24",
   "website_check": "Runt find (non-citizen), proven on official page https://www.justice.gov/eoir/customer-service-initiatives Dec 2026",
   "entry_note": "Program, not a walk-in place. Use the website to apply or find the office.",
-  "id": "TI-R053"
+  "id": "TI-R053",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): phone from justice.gov/eoir/customer-service-initiatives.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "name": "Report federal immigration-enforcement actions / immigrant workers' rights",

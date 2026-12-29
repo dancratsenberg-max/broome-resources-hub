@@ -265,7 +265,7 @@
   "who": "New York State residents whose disability is a barrier to employment and who can benefit from services toward a job goal.",
   "website": "https://www.acces.nysed.gov/vr",
   "email": "accesvrapplications@nysed.gov",
-  "apply": "Submit the online referral/application on the ACCES-VR website; an intake meeting (Dan's was by Zoom) follows to build an employment plan.",
+  "apply": "Apply online on the ACCES-VR website. An intake meeting follows to build your employment plan.",
   "cost": "Free (federal/state funds); NYS residents whose disability is a barrier to employment and who can benefit from services toward a job goal. (Cross-listed under the Disability audience on the site.)",
   "cross": "",
   "cal": "",
@@ -298,7 +298,11 @@
   "what_was": "NYS vocational rehabilitation: helps people with disabilities prepare for, get, and keep employment; can pay for college tuition, books, training, and job placement under an approved employment plan; can be used alongside SUNY ReConnect. Also covers some transportation support (per Findhelp).",
   "source_was": "https://www.acces.nysed.gov/vr",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+  "apply_was": "Submit the online referral/application on the ACCES-VR website; an intake meeting (Dan's was by Zoom) follows to build an employment plan.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): apply line rewritten.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-007",
@@ -11317,7 +11321,11 @@
   },
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.facebook.com/people/Just-Like-Home-Before-and-After-School-Childcare/100086596522709/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-10169",
@@ -14260,7 +14268,11 @@
   "overview": "This licensed group family day care home is in Binghamton. It is newly licensed. It cares for children 6 weeks to 12 years. Call (607) 245-8433 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "address_was": "23 Howard Ave, Binghamton, NY",
   "phone_was": "607-245-8433",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-10233",
@@ -14729,7 +14741,9 @@
    "home-property-and-trades--pest-control"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "The card has no business name, no website and no source. The name is just a street. Source: https://broome.resourcehubs.org/place/P-10261 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-10262",
@@ -14932,7 +14946,9 @@
    "home-property-and-trades--pest-control"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "The card has no business name, no website and no source. The name is just a street. Source: https://broome.resourcehubs.org/place/P-10268 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-10269",
@@ -15050,7 +15066,9 @@
    "home-property-and-trades--pest-control"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "The card has no business name, no website and no source. The name is just a street. Source: https://broome.resourcehubs.org/place/P-10270 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-10271",
@@ -15151,7 +15169,9 @@
    "home-property-and-trades--pest-control"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "The card has no business name, no website and no source. The name is just a street. Source: https://broome.resourcehubs.org/place/P-10274 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-10275",
@@ -15184,7 +15204,9 @@
    "home-property-and-trades--pest-control"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "The card has no business name, no website and no source. The name is just a street. Source: https://broome.resourcehubs.org/place/P-10275 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-10276",
@@ -19756,26 +19778,26 @@
  },
  {
   "id": "P-1036",
-  "name": "Tri Town Foster and Adoptive Parent Association",
+  "name": "Caregiver Connection for adoptive, foster and kinship families (Broome County)",
   "category": "Foster care",
   "county": "Broome",
-  "town": "Ninevah",
-  "address": "42 Hawkins Road, Ninevah, NY 13813",
-  "phone": "607-639-4265",
-  "source": "https://affcny.org/",
-  "description": "Foster and adoptive parent support group (affiliated with the Adoptive and Foster Family Coalition of New York).",
-  "hours": "",
+  "town": "Endicott",
+  "address": "Southern Tier Community Center, 1 Club House Road, Endicott",
+  "phone": "(888) 804-3575 (free 24-hour helpline)",
+  "source": "https://affcny.org/cny-cc-broome",
+  "description": "Free, in person, once a month from 6:00 to 7:30 PM, with a light meal and a youth group at the same time. Register at affcny.org/cny-cc-broome. Call ahead to confirm the date.",
+  "hours": "Once a month, 6:00 to 7:30 PM. Call ahead to confirm the date.",
   "schedule": null,
   "lane": "Child Care, Children & Youth",
   "sub": "Foster care",
   "delivery": null,
-  "title": "Tri Town Foster and Adoptive Parent Association",
-  "what": "Foster and adoptive parent support group (affiliated with the Adoptive and Foster Family Coalition of New York).",
-  "who": "Adoptive and foster parents.",
-  "website": "https://affcny.org/",
+  "title": "Caregiver Connection for adoptive, foster and kinship families (Broome County)",
+  "what": "Free, in person, once a month from 6:00 to 7:30 PM, with a light meal and a youth group at the same time. Register at affcny.org/cny-cc-broome. Call ahead to confirm the date.",
+  "who": "",
+  "website": "https://affcny.org/cny-cc-broome",
   "email": "",
-  "apply": "Call 607-639-4265.",
-  "cost": "",
+  "apply": "",
+  "cost": "Free.",
   "cross": "",
   "cal": "",
   "connectorType": "",
@@ -19784,9 +19806,23 @@
   "shelves": [
    "child-care-children-and-youth--foster-care"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+  "name_was": "Tri Town Foster and Adoptive Parent Association",
+  "title_was": "Tri Town Foster and Adoptive Parent Association",
+  "address_was": "42 Hawkins Road, Ninevah, NY 13813",
+  "town_was": "Ninevah",
+  "phone_was": "607-639-4265",
+  "website_was": "https://affcny.org/",
+  "source_was": "https://affcny.org/",
+  "description_was": "Foster and adoptive parent support group (affiliated with the Adoptive and Foster Family Coalition of New York).",
+  "what_was": "Foster and adoptive parent support group (affiliated with the Adoptive and Foster Family Coalition of New York).",
+  "who_was": "Adoptive and foster parents.",
+  "apply_was": "Call 607-639-4265.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): old card showed a volunteer's home street and phone; replaced with the Caregiver Connection group per affcny.org/cny-cc-broome.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-10360",
@@ -103690,7 +103726,9 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "The card has no business name, no website and no source. The name is just a street. Source: https://broome.resourcehubs.org/place/P-12250 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-12251",
@@ -114696,7 +114734,10 @@
   "shelves_was": [
    "rehabilitation-and-daily-care--medical-equipment"
   ],
-  "fix_note": " | Dec 26: cross-shelved to disability-and-accessibility--mobility-services (that shelf was empty; this card fits it)."
+  "fix_note": " | Dec 26: cross-shelved to disability-and-accessibility--mobility-services (that shelf was empty; this card fits it).",
+  "pulled": true,
+  "merged_into": "P-20373",
+  "pull_reason": "Same place as P-20373 (Disabled American Veterans (DAV) Medical Equipment Loan Closet). Same group, door, phone and service. Source: https://www.redcross.org/content/dam/redcross/local/western-new-york/2025-Broome-Susquehana-Tioga-Guide-Final.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-12481",
@@ -127086,8 +127127,10 @@
   "town_source": "read from the listing address (Dec 14)",
   "verification": "verified",
   "checked_url": "https://www.facebook.com/healingartsmassageendicott",
-  "fix_note": "Verified Dec 26: own page lists 309 Grant Ave, Endicott",
-  "search_refresh": true
+  "fix_note": "Verified Dec 26: own page lists 309 Grant Ave, Endicott Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "search_refresh": true,
+  "hide_street": true,
+  "refresh_card": true
  },
  {
   "id": "P-12755",
@@ -138575,7 +138618,9 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Closed. Two directories say closed, and the mall's own current directory leaves it out. Source: https://oakdalecommons.com/directory (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-13023",
@@ -154492,7 +154537,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "P-13398",
+  "pull_reason": "Same place as P-13398 (Hair Studio Six). The card's phone is Hair Studio Six's own number. Source: https://www.hairstudio6.com/contact (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-13403",
@@ -157951,14 +157999,14 @@
   "address": "Online — app for Android and iPhone",
   "phone": "",
   "source": "https://home.ibotta.com",
-  "description": "Cash-back shopping app: add offers in the app BEFORE shopping, then scan the receipt afterward to earn cash back. Its SNAP Rewards program gives SNAP users extra offers, activated with an EBT receipt. Cash out to PayPal, a bank account, or gift cards. Part of Dan's own couponing starter sheet — the standing caution applies: an offer is savings only on something the person would buy anyway.",
+  "description": "Cash-back shopping app: add offers in the app BEFORE shopping, then scan the receipt afterward to earn cash back. Its SNAP Rewards program gives SNAP users extra offers, activated with an EBT receipt. Cash out to PayPal, a bank account, or gift cards. An offer only saves you money on something you would buy anyway.",
   "hours": "",
   "schedule": null,
   "lane": "Money, Bills & Benefits",
   "sub": "",
   "delivery": null,
   "title": "Ibotta (app)",
-  "what": "Cash-back shopping app: add offers in the app BEFORE shopping, then scan the receipt afterward to earn cash back. Its SNAP Rewards program gives SNAP users extra offers, activated with an EBT receipt. Cash out to PayPal, a bank account, or gift cards. Part of Dan's own couponing starter sheet — the standing caution applies: an offer is savings only on something the person would buy anyway.",
+  "what": "Cash-back shopping app: add offers in the app BEFORE shopping, then scan the receipt afterward to earn cash back. Its SNAP Rewards program gives SNAP users extra offers, activated with an EBT receipt. Cash out to PayPal, a bank account, or gift cards. An offer only saves you money on something you would buy anyway.",
   "who": "Anyone; extra offers for SNAP recipients.",
   "website": "https://home.ibotta.com/features/mobile-app",
   "email": "",
@@ -157979,7 +158027,12 @@
   "services": [
    "Cash-back offers on in-store purchases"
   ],
-  "checked_url": "https://home.ibotta.com/features/mobile-app"
+  "checked_url": "https://home.ibotta.com/features/mobile-app",
+  "description_was": "Cash-back shopping app: add offers in the app BEFORE shopping, then scan the receipt afterward to earn cash back. Its SNAP Rewards program gives SNAP users extra offers, activated with an EBT receipt. Cash out to PayPal, a bank account, or gift cards. Part of Dan's own couponing starter sheet — the standing caution applies: an offer is savings only on something the person would buy anyway.",
+  "what_was": "Cash-back shopping app: add offers in the app BEFORE shopping, then scan the receipt afterward to earn cash back. Its SNAP Rewards program gives SNAP users extra offers, activated with an EBT receipt. Cash out to PayPal, a bank account, or gift cards. Part of Dan's own couponing starter sheet — the standing caution applies: an offer is savings only on something the person would buy anyway.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): last sentence rewritten.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-13490",
@@ -158434,14 +158487,14 @@
   "address": "Online — app for Android and iPhone",
   "phone": "",
   "source": "https://fetchrewards.com",
-  "description": "Receipt-scanning app: scan any store receipt within 14 days of purchase and earn points (roughly 1,000 points ≈ $1) redeemable for gift cards. A Walmart account can be linked so Walmart delivery/pickup e-receipts pull in automatically. Part of Dan's own couponing starter sheet.",
+  "description": "Receipt-scanning app: scan any store receipt within 14 days of purchase and earn points (roughly 1,000 points ≈ $1) redeemable for gift cards. A Walmart account can be linked so Walmart delivery/pickup e-receipts pull in automatically.",
   "hours": "",
   "schedule": null,
   "lane": "Money, Bills & Benefits",
   "sub": "",
   "delivery": null,
   "title": "Fetch Rewards (app)",
-  "what": "Receipt-scanning app: scan any store receipt within 14 days of purchase and earn points (roughly 1,000 points ≈ $1) redeemable for gift cards. A Walmart account can be linked so Walmart delivery/pickup e-receipts pull in automatically. Part of Dan's own couponing starter sheet.",
+  "what": "Receipt-scanning app: scan any store receipt within 14 days of purchase and earn points (roughly 1,000 points ≈ $1) redeemable for gift cards. A Walmart account can be linked so Walmart delivery/pickup e-receipts pull in automatically.",
   "who": "Anyone.",
   "website": "https://fetchrewards.com",
   "email": "",
@@ -158465,7 +158518,12 @@
    "Redeem points for gift cards"
   ],
   "checked_url": "https://fetch.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "description_was": "Receipt-scanning app: scan any store receipt within 14 days of purchase and earn points (roughly 1,000 points ≈ $1) redeemable for gift cards. A Walmart account can be linked so Walmart delivery/pickup e-receipts pull in automatically. Part of Dan's own couponing starter sheet.",
+  "what_was": "Receipt-scanning app: scan any store receipt within 14 days of purchase and earn points (roughly 1,000 points ≈ $1) redeemable for gift cards. A Walmart account can be linked so Walmart delivery/pickup e-receipts pull in automatically. Part of Dan's own couponing starter sheet.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-13500",
@@ -158889,7 +158947,7 @@
   "address": "Online — app for Android and iPhone; stores throughout Broome County",
   "phone": "",
   "source": "https://www.dollargeneral.com",
-  "description": "Dollar General's app for clipping digital coupons (clip at home on WiFi; enter the phone number at the register). Stacking rules as Dan's starter sheet records them: one manufacturer coupon plus one DG store coupon per item; DG Cash Back cannot combine with a manufacturer coupon on the same item; and the Saturday deal — $5 off $25 — needs the cart at $25 or more BEFORE the other coupons come off. Dan's store is the 185 Main St area store per his app.",
+  "description": "Dollar General's app for clipping digital coupons (clip at home on WiFi; enter the phone number at the register). Stacking rules: one manufacturer coupon plus one DG store coupon per item; DG Cash Back cannot combine with a manufacturer coupon on the same item; and the Saturday deal — $5 off $25 — needs the cart at $25 or more BEFORE the other coupons come off.",
   "hours": "Daily 8:00 AM–10:00 PM",
   "schedule": [
    {
@@ -158932,7 +158990,7 @@
   "sub": "Discount programs & memberships",
   "delivery": null,
   "title": "myDG / Dollar General app (digital coupons and DG Cash Back)",
-  "what": "Dollar General's app for clipping digital coupons (clip at home on WiFi; enter the phone number at the register). Stacking rules as Dan's starter sheet records them: one manufacturer coupon plus one DG store coupon per item; DG Cash Back cannot combine with a manufacturer coupon on the same item; and the Saturday deal — $5 off $25 — needs the cart at $25 or more BEFORE the other coupons come off. Dan's store is the 185 Main St area store per his app.",
+  "what": "Dollar General's app for clipping digital coupons (clip at home on WiFi; enter the phone number at the register). Stacking rules: one manufacturer coupon plus one DG store coupon per item; DG Cash Back cannot combine with a manufacturer coupon on the same item; and the Saturday deal — $5 off $25 — needs the cart at $25 or more BEFORE the other coupons come off.",
   "who": "Dollar General shoppers.",
   "website": "https://www.dollargeneral.com",
   "email": "",
@@ -158954,7 +159012,12 @@
   "fill_note": "detail read from the org's own site",
   "cross_shelved": [
    "vouchers-and-discounts--discount-programs-and-memberships"
-  ]
+  ],
+  "description_was": "Dollar General's app for clipping digital coupons (clip at home on WiFi; enter the phone number at the register). Stacking rules as Dan's starter sheet records them: one manufacturer coupon plus one DG store coupon per item; DG Cash Back cannot combine with a manufacturer coupon on the same item; and the Saturday deal — $5 off $25 — needs the cart at $25 or more BEFORE the other coupons come off. Dan's store is the 185 Main St area store per his app.",
+  "what_was": "Dollar General's app for clipping digital coupons (clip at home on WiFi; enter the phone number at the register). Stacking rules as Dan's starter sheet records them: one manufacturer coupon plus one DG store coupon per item; DG Cash Back cannot combine with a manufacturer coupon on the same item; and the Saturday deal — $5 off $25 — needs the cart at $25 or more BEFORE the other coupons come off. Dan's store is the 185 Main St area store per his app.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-13510",
@@ -162605,7 +162668,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "emergency-shelter--shelters-tonight"
+   "emergency-shelter--shelters-tonight",
+   "emergency-shelter--seasonal-and-overflow-shelters"
   ],
   "date_checked": "2026-12-23",
   "placed_by": "",
@@ -162668,7 +162732,12 @@
   ],
   "address_was": "80 Hawley St",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
-  "website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/dss"
+  "website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/dss",
+  "shelves_was": [
+   "emergency-shelter--shelters-tonight"
+  ],
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): added to Seasonal and overflow shelters shelf (broomecountyny.gov/bcwarmingshelters2026/).",
+  "search_refresh": true
  },
  {
   "id": "P-13600",
@@ -170072,9 +170141,12 @@
   "shelves": [
    "personal-care--hair-salons"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "website_was": "https://zinniasalon.com"
+  "website_was": "https://zinniasalon.com",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-13788",
@@ -174692,7 +174764,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "P-22540",
+  "pull_reason": "Same place as P-22540 (Columbia Dental Group). Same address; merged practice, by the group's own site. Source: https://www.columbiadentalgrp.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-13895",
@@ -175617,7 +175692,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "P-21448",
+  "pull_reason": "Same place as P-21448 (Shear Creations). Same address and phone; its page address still says Shear Creations. Source: https://www.facebook.com/shearcreations607/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-13917",
@@ -182354,7 +182432,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "P-22540",
+  "pull_reason": "Same place as P-22540 (Columbia Dental Group). Columbia Dental Group's own site: this practice merged into it in June 2020. Source: https://www.columbiadentalgrp.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-14075",
@@ -187756,7 +187837,7 @@
   "shelves": [
    "healthcare--healthcare"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -187799,7 +187880,11 @@
    "Home care"
   ],
   "checked_url": "https://www.nyuhs.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "date_checked_was": "2026-12-15",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-14204",
@@ -189405,12 +189490,12 @@
  },
  {
   "id": "P-14242",
-  "name": "Obstetrical Gynecological Associts of the Sthrn Tr",
+  "name": "OB-GYN Associates of Southern Tier",
   "category": "Primary care",
   "county": "Broome",
   "town": "Johnson City",
   "address": "41 Arch St, Johnson City, NY",
-  "phone": "607-444-1372",
+  "phone": "607-729-2121",
   "source": "",
   "description": "Doctors office.",
   "hours": "",
@@ -189418,7 +189503,7 @@
   "lane": "Healthcare",
   "sub": "Primary care",
   "delivery": null,
-  "title": "Obstetrical Gynecological Associts of the Sthrn Tr",
+  "title": "OB-GYN Associates of Southern Tier",
   "what": "Doctors office.",
   "who": "",
   "website": "https://www.nyuhs.org/location-search/ob-gyn-associates-southern-tier",
@@ -189433,10 +189518,17 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/location-search/ob-gyn-associates-southern-tier"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/location-search/ob-gyn-associates-southern-tier",
+  "name_was": "Obstetrical Gynecological Associts of the Sthrn Tr",
+  "title_was": "Obstetrical Gynecological Associts of the Sthrn Tr",
+  "phone_was": "607-444-1372",
+  "date_checked_was": "2026-12-23",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-14243",
@@ -199214,7 +199306,11 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2017-04-06 (DOS ID 5115652; listed as “INK & GRAPHICS STUDIOS LLC”)."
    ]
-  }
+  },
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-14472",
@@ -215194,7 +215290,9 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/node/4000"
+  "website_check": "found Dec 2026 no-website pass, own source: https://broomecountyny.gov/node/4000",
+  "pulled": true,
+  "pull_reason": "Closed. The county clinic closed in 2015. The county's 2025 report puts the department at 501 Reynolds Rd, which is card P-031. Source: http://www.broomecountyny.gov/wp-content/uploads/dept/mh/Annual%20Reports/BCMHD%202025%20Annual%20Report.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-14879",
@@ -222313,21 +222411,21 @@
  },
  {
   "id": "P-15057",
-  "name": "Lourdes Hospital Pact",
+  "name": "Parents and Children Together (PACT), Guthrie Lourdes",
   "category": "Hospitals",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "219 Front St, Binghamton, NY",
-  "phone": "607-584-4500",
+  "address": "Broome County (home visits)",
+  "phone": "570-867-4201 or 570-867-4195",
   "source": "",
-  "description": "Hospital in Binghamton.",
+  "description": "Home visits from pregnancy until the child turns five.",
   "hours": "",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Hospitals",
   "delivery": null,
-  "title": "Lourdes Hospital Pact",
-  "what": "Hospital in Binghamton.",
+  "title": "Parents and Children Together (PACT), Guthrie Lourdes",
+  "what": "Home visits from pregnancy until the child turns five.",
   "who": "",
   "website": "",
   "email": "",
@@ -222341,7 +222439,7 @@
   "shelves": [
    "healthcare--hospitals"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health facility list",
@@ -222353,7 +222451,17 @@
     "Licensed by the NYS Department of Health as a mobile hospital extension clinic; operator: Our Lady of Lourdes Memorial Hospital Inc."
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "name_was": "Lourdes Hospital Pact",
+  "title_was": "Lourdes Hospital Pact",
+  "phone_was": "607-584-4500",
+  "address_was": "219 Front St, Binghamton, NY",
+  "description_was": "Hospital in Binghamton.",
+  "what_was": "Hospital in Binghamton.",
+  "date_checked_was": "2026-12-14",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-15058",
@@ -223462,7 +223570,10 @@
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "town_source": "read from the listing address (Dec 14)",
   "website_dead": "http://www.dentistbinghamton.com/",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Same place as P-1543 (Progressive Dental) (Dec 29, 2026, Sarge; Tally fixes)",
+  "merged_into": "P-1543"
  },
  {
   "id": "P-15086",
@@ -228558,7 +228669,10 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/location-search/uhs-gastroenterology-binghamton"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/location-search/uhs-gastroenterology-binghamton",
+  "pulled": true,
+  "merged_into": "P-1603",
+  "pull_reason": "Same place as P-1603 (UHS Gastroenterology (Binghamton)). The old practice name for UHS Gastroenterology; same phone, and the federal record's practice address is 40 Mitchell Ave. Source: https://www.nyuhs.org/location-search/uhs-gastroenterology-binghamton (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-15212",
@@ -229417,7 +229531,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-15231",
@@ -231280,7 +231398,11 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://extremities-beautique-36.webself.net/our-team"
+  "website_check": "found Dec 2026 no-website pass, own source: https://extremities-beautique-36.webself.net/our-team",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-15278",
@@ -232192,7 +232314,10 @@
   "search_refresh": true,
   "moved_from": [
    "healthcare--hospitals"
-  ]
+  ],
+  "pulled": true,
+  "merged_into": "P-1662",
+  "pull_reason": "Same place as P-1662 (AdaptHealth NY (medical equipment, Binghamton)). It's AdaptHealth now, same door and phone. Source: https://www.sjhsyr.org/medical-equipment (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-153",
@@ -235939,7 +236064,9 @@
   "town_source": "read from the listing address (Dec 14)",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://www.200CourtStreet.com/",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "The card has no business name, no website and no source. The name is just a street. Source: https://broome.resourcehubs.org/place/P-15387 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-15388",
@@ -249110,7 +249237,7 @@
   "phone": "607-761-9360",
   "source": "https://margospak-pt-lmt.com",
   "description": "Massage therapy in Binghamton.",
-  "hours": "",
+  "hours": "Call ahead to confirm the location.",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Massage",
@@ -249118,7 +249245,7 @@
   "title": "Therapeutic Massage By Margo Ann Spak Hemedinger, Pt/lmt",
   "what": "Massage therapy in Binghamton.",
   "who": "",
-  "website": "",
+  "website": "https://mashemedinger.amtamembers.com/services-and-rates",
   "email": "",
   "apply": "",
   "cost": "",
@@ -249138,8 +249265,9 @@
   "refresh_card": true,
   "verification": "verified",
   "checked_url": "https://margospakhemedinger.amtamembers.com/",
-  "fix_note": "Verified Dec 26: own site lists 1249 Upper Front St, Suite 103A, Binghamton, (607) 761-9360",
-  "search_refresh": true
+  "fix_note": "Verified Dec 26: own site lists 1249 Upper Front St, Suite 103A, Binghamton, (607) 761-9360 Dec 29, 2026 (Sarge, Tally fixes): street withheld; website added.",
+  "search_refresh": true,
+  "hide_street": true
  },
  {
   "id": "P-15701",
@@ -254115,7 +254243,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-15828",
@@ -266302,7 +266434,9 @@
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "607-648-4151",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "pulled": true,
+  "pull_reason": "Closed: UHS no longer lists a Chenango Bridge walk-in (nyuhs.org/care-treatment/primary-care/walk-in-centers) (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "P-16115",
@@ -281923,7 +282057,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-16495",
@@ -283352,7 +283490,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-16524",
@@ -285007,7 +285149,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.facebook.com/people/Just-Like-Home-Before-and-After-School-Childcare/100086596522709/",
   "fill_note": "detail read from the org's own site",
-  "overview": "This Facebook page is for Just Like Home Before and After School Childcare. The page text does not describe its care services."
+  "overview": "This Facebook page is for Just Like Home Before and After School Childcare. The page text does not describe its care services.",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-16562",
@@ -286455,7 +286601,8 @@
   "fallbackFor": "",
   "shelves": [
    "mental-health--counseling",
-   "safety-and-crisis-help--crisis-lines"
+   "safety-and-crisis-help--crisis-lines",
+   "mental-health--mental-health"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "",
@@ -286469,7 +286616,8 @@
    "mental-health--counseling"
   ],
   "refresh_card": true,
-  "fix_note": "Dec 28 Sarge: MHAST's own page confirms 34 West State St, (607) 526-7272, open 24-7-365 walk-in, any age. P-26877, P-9257 and P-26883 merged here; crisis-lines shelf carried over from P-26883."
+  "fix_note": "Dec 28 Sarge: MHAST's own page confirms 34 West State St, (607) 526-7272, open 24-7-365 walk-in, any age. P-26877, P-9257 and P-26883 merged here; crisis-lines shelf carried over from P-26883. Dec 29, 2026 (Sarge, Tally DO FIRST fixes): added to Mental health shelf in place of duplicate P-21269.",
+  "search_refresh": true
  },
  {
   "id": "P-1660",
@@ -293494,7 +293642,10 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.guthrie.org/locations/endicott-east-main-street"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.guthrie.org/locations/endicott-east-main-street",
+  "pulled": true,
+  "merged_into": "P-3122",
+  "pull_reason": "Same place as P-3122 (Guthrie Endicott — East Main Street (Primary Care Associates / Walk-In Care)). Same address and phone, now Guthrie. Source: https://www.guthrie.org/locations/endicott-east-main-street (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-1677",
@@ -302501,7 +302652,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-16971",
@@ -303594,7 +303749,10 @@
    "facts": [
     "NYS Office of Mental Health program: Children's Crisis Residence; agency: Greater Binghamton Health Center."
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Same youth crisis residence as P-769 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)",
+  "merged_into": "P-769"
  },
  {
   "id": "P-16995",
@@ -304226,7 +304384,9 @@
   },
   "pulled_note": "No phone, no address, no website",
   "verify_status": "unverified",
-  "source_note": " | 2026-12-26 Sarge: restored. Pull reason was no phone/website only, which the Hub Method says is not proof of closure; stays live flagged unverified."
+  "source_note": " | 2026-12-26 Sarge: restored. Pull reason was no phone/website only, which the Hub Method says is not proof of closure; stays live flagged unverified.",
+  "pulled": true,
+  "pull_reason": "Not a real program for adults: the health center's own page (omh.ny.gov/omhweb/facilities/bipc/) lists no adult respite or emergency housing (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "P-17008",
@@ -365394,14 +365554,23 @@
   "shelves": [
    "safety-and-crisis-help--sexual-assault-support",
    "safety-and-crisis-help--crisis-lines",
-   "state-programs--rights-complaints-and-safety"
+   "state-programs--rights-complaints-and-safety",
+   "safety-and-crisis-help--domestic-violence-services"
   ],
   "date_checked": "",
   "placed_by": "Sally safety-shelf check Dec 14 (approved), placed Dec 15, 2026",
   "moved_from": [],
   "cross_shelved": [
    "state-programs--rights-complaints-and-safety"
-  ]
+  ],
+  "shelves_was": [
+   "safety-and-crisis-help--sexual-assault-support",
+   "safety-and-crisis-help--crisis-lines",
+   "state-programs--rights-complaints-and-safety"
+  ],
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): added to Domestic violence services shelf.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-18300",
@@ -410827,7 +410996,9 @@
    ]
   },
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Jefferson County program (Watertown); Jefferson has it as JE-4557 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "P-19536",
@@ -412780,7 +412951,10 @@
    ]
   },
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "merged_into": "JE-2495",
+  "pull_reason": "Same place as JE-2495 (Classic Designs Hair Salon). Same licensed salon name. Source: https://data.ny.gov/d/y3u4-jbgh (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-196",
@@ -416467,7 +416641,7 @@
   "county": "Broome",
   "town": "",
   "address": "Online, statewide.",
-  "phone": "",
+  "phone": "1-800-597-8481 (OMH Customer Relations)",
   "source": "https://omh.ny.gov",
   "description": "A starting-point gateway from the NY Connects Helpful Links page: Office of Mental Health – Adults. Use it as a doorway to that agency's long-term services and supports information.",
   "hours": "",
@@ -416506,7 +416680,9 @@
    "state-programs--mental-health-and-recovery"
   ],
   "phone_was": "607-778-2278",
-  "fix_note": "phone corrected Dec 24 from Benny check against own source; call ahead"
+  "fix_note": "phone corrected Dec 24 from Benny check against own source; call ahead Dec 29, 2026 (Sarge, Tally DO FIRST fixes): phone per the office's own contact block (omh.ny.gov).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-1970",
@@ -420422,7 +420598,7 @@
   "county": "Broome",
   "town": "",
   "address": "Online, statewide.",
-  "phone": "",
+  "phone": "1-800-597-8481 (OMH Customer Relations)",
   "source": "https://omh.ny.gov",
   "description": "A starting-point gateway from the NY Connects Helpful Links page: Office of Mental Health – Children. Use it as a doorway to that agency's long-term services and supports information.",
   "hours": "",
@@ -420452,7 +420628,9 @@
    "state-programs--mental-health-and-recovery"
   ],
   "phone_was": "607-778-2278",
-  "fix_note": "phone corrected Dec 24 from Benny check against own source; call ahead"
+  "fix_note": "phone corrected Dec 24 from Benny check against own source; call ahead Dec 29, 2026 (Sarge, Tally DO FIRST fixes): phone per the office's own contact block (omh.ny.gov).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-19800",
@@ -435997,7 +436175,9 @@
    "mental-health--counseling"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "Second card; kept as TI-2092 on the Tioga site (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-2027",
@@ -441469,7 +441649,10 @@
   },
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Same MHAST residence as P-395 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)",
+  "merged_into": "P-395"
  },
  {
   "id": "P-20403",
@@ -443704,7 +443887,10 @@
   "refresh_card": true,
   "cross_shelved": [
    "state-programs--mental-health-and-recovery"
-  ]
+  ],
+  "pulled": true,
+  "pull_reason": "Same youth crisis residence as P-769 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)",
+  "merged_into": "P-769"
  },
  {
   "id": "P-20459",
@@ -470597,7 +470783,10 @@
   "fill_note": "detail read from the org's own site",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Same place as P-166 (blank card) (Dec 29, 2026, Sarge; Tally DO FIRST fixes)",
+  "merged_into": "P-166"
  },
  {
   "id": "P-2127",
@@ -471340,7 +471529,9 @@
   "website_was": "https://chowc.org",
   "phone_was": "(607) 763-4818",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
-  "search_refresh": true
+  "search_refresh": true,
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street."
  },
  {
   "id": "P-21287",
@@ -475923,8 +476114,8 @@
   "category": "Boards & commissions",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "10 Maple Ave",
-  "phone": "347-469-3100",
+  "address": "Binghamton",
+  "phone": "",
   "source": "https://www.binghamton-ny.gov/government/boards-and-commissions/commission-for-conservation-of-the-environment/-toggle-allpast",
   "description": "Organization type: Government. The Commission for Conservation of the Environment for the City of Binghamton is a government commission, consisting of 9 commissioners, which advises the City Council on environmental matters and associated legislation. The Commission has various committees and task forces and members of the community, including BU students, can participate and can be appointed members of these committees and task forces. Currently the Commission has the following 4 committees and 3 task forces: By-Laws Committee, Climate Action & Resiliency Committee, Ecotoxi Current projects l",
   "hours": "",
@@ -475935,7 +476126,7 @@
   "title": "City of Binghamton Commission for Conservation of the Environment",
   "what": "Organization type: Government. The Commission for Conservation of the Environment for the City of Binghamton is a government commission, consisting of 9 commissioners, which advises the City Council on environmental matters and associated legislation. The Commission has various committees and task forces and members of the community, including BU students, can participate and can be appointed members of these committees and task forces. Currently the Commission has the following 4 committees and 3 task forces: By-Laws Committee, Climate Action & Resiliency Committee, Ecotoxi Current projects listed in the directory: Binghamton Municipal Water Quality [Ongoing] City Clerk's Office 38 Hawley St Binghamton NY 13903 Environmental Outreach & Education [Ongoing] 38 Hawley Street Binghamton NY 13901 CIty Of Binghamton Commission for Conservation of the Environment, Leg",
   "who": "",
-  "website": "https://www.binghamton-ny.gov/government/boards-and-commissions/commission-for-conservation-of-the-environment/-toggle-allpast",
+  "website": "https://binghamton-ny.gov/government/boards-and-commissions/commission-for-conservation-of-the-environment/-toggle-allpast",
   "email": "richard.cityofbinghamton.cce@gmail.com",
   "apply": "",
   "cost": "",
@@ -475953,7 +476144,12 @@
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "website_status": "the City of Binghamton site was read in a browser Dec 15, 2026",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "phone_was": "347-469-3100",
+  "address_was": "10 Maple Ave",
+  "website_was": "https://www.binghamton-ny.gov/government/boards-and-commissions/commission-for-conservation-of-the-environment/-toggle-allpast",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): a volunteer member's phone and home street removed; points to the commission page on the city site.",
+  "search_refresh": true
  },
  {
   "id": "P-21388",
@@ -487098,7 +487294,9 @@
   "shelves_was": [
    "healthcare--primary-care"
   ],
-  "fix_note": " Dec 27: cross-shelved to hospital-volunteering (Sarge; card's own description fits)."
+  "fix_note": " Dec 27: cross-shelved to hospital-volunteering (Sarge; card's own description fits).",
+  "pulled": true,
+  "pull_reason": "Group merged. UHS's own notice: it merged into the UHS Hospitals Auxiliary in March 2024. It raised money for the hospital and never gave care. Source: https://www.nyuhs.org/news-search/auxiliary-services-remain-integral-uhs-future (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-21608",
@@ -528702,7 +528900,10 @@
    "healthcare--primary-care"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "merged_into": "P-22740",
+  "pull_reason": "Same place as P-22740 (Velocity Clinical Research • Binghamton, NY). Velocity's own page: this site was Regional Clinical Research, then Meridian. Source: https://velocityclinicaltrials.com/locations/velocity-clinical-research-binghamton/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-22482",
@@ -530245,7 +530446,10 @@
    "healthcare--primary-care"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "merged_into": "P-1590",
+  "pull_reason": "Same place as P-1590 (Guthrie Specialty Eye Care — Binghamton). Guthrie's own news page: Vestal eye care moved to 1159 Vestal Ave in February 2023, 607-722-1755. Source: https://www.guthrie.org/locations/binghamton-specialty-eye-care (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-22518",
@@ -531128,7 +531332,7 @@
   "county": "Broome",
   "town": "Johnson City",
   "address": "515 Columbia Dr, Johnson City",
-  "phone": "607-770-1122; Fax 607-770-1176",
+  "phone": "607-770-1122",
   "source": "https://www.columbiadentalgrp.com/",
   "description": "Dental practice formed in 2020 by the merger of two Johnson City practices, offering modern comprehensive dental care including 3-D Cone Beam CT, digital impressions, clear orthodontic aligners, dental implants, cosmetic dentistry and sleep apnea treatment",
   "hours": "Mon-Thu 8:00 AM-5:00 PM; Fri 7:30 AM-12:00 PM",
@@ -531151,7 +531355,7 @@
   "shelves": [
    "dental-vision-and-hearing--dentists"
   ],
-  "date_checked": "2026-12-27",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "Columbia Dental Group offers modern dental care.",
   "services": [
@@ -531183,12 +531387,14 @@
   "moved_from": [
    "healthcare--primary-care"
   ],
-  "fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists. | Dec 27 Sarge: fax carried over from merged duplicate P-28175 (Juno caution 2).",
+  "fix_note": "Dec 27 Sarge: was shelved under Primary care; moved to Dentists. | Dec 27 Sarge: fax carried over from merged duplicate P-28175 (Juno caution 2). Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
   "merged_from": [
    "P-28175"
   ],
   "phone_was": "607-770-1122",
-  "refresh_card": true
+  "refresh_card": true,
+  "date_checked_was": "2026-12-27",
+  "search_refresh": true
  },
  {
   "id": "P-22541",
@@ -532522,7 +532728,10 @@
   "website_dead": "https://www.mcrmed.com",
   "refresh_card": true,
   "search_refresh": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://phmpt.org/wp-content/uploads/2024/01/125742-45_S211_M5_listing-clinical-sites.pdf"
+  "website_check": "found Dec 2026 no-website pass, own source: https://phmpt.org/wp-content/uploads/2024/01/125742-45_S211_M5_listing-clinical-sites.pdf",
+  "pulled": true,
+  "merged_into": "P-22740",
+  "pull_reason": "Same place as P-22740 (Velocity Clinical Research • Binghamton, NY). Velocity's own page: this site was Regional Clinical Research, then Meridian. Source: https://velocityclinicaltrials.com/locations/velocity-clinical-research-binghamton/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-22579",
@@ -542364,7 +542573,10 @@
    "healthcare--primary-care"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "merged_into": "P-3111",
+  "pull_reason": "Same place as P-3111 (UHS Primary Care — Upper Front Street). UHS's own notice, March 2026: it closed 91 Chenango Bridge Rd and moved to 1290 Upper Front St. Source: https://www.nyuhs.org/news-search/uhs-offers-comprehensive-care-expanded-upper-front-street-location (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-2284",
@@ -551984,7 +552196,10 @@
   "date_checked": "",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "pulled": true,
+  "pull_reason": "Same place as P-1662 (AdaptHealth) (Dec 29, 2026, Sarge; Tally fixes)",
+  "merged_into": "P-1662"
  },
  {
   "id": "P-23082",
@@ -561444,7 +561659,10 @@
   "town_was": "LISLE",
   "town_source": " | spelling (Dec 16 sweep)",
   "refresh_card": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/care-treatment/uhs-student-health/vestal-campus"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/care-treatment/uhs-student-health/vestal-campus",
+  "pulled": true,
+  "merged_into": "P-9511",
+  "pull_reason": "Same place as P-9511 (UHS Primary Care — Main Street, Lisle). UHS's own primary care list. Source: https://nyuhs.org/node/10816 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-23331",
@@ -593668,11 +593886,11 @@
   "category": "Pediatrics",
   "county": "Broome",
   "town": "Vestal",
-  "address": "105 Ridgehaven Dr",
-  "phone": "607-798-6176",
+  "address": "639 Main St, Johnson City",
+  "phone": "607-770-1988",
   "source": "https://healthcare.ascension.org/doctors/1407929532/mukesh-rao-md---nybing-rao-vestal-ny",
   "description": "",
-  "hours": "",
+  "hours": "Call ahead to confirm the doctor sees patients there.",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Pediatrics",
@@ -593692,7 +593910,7 @@
   "shelves": [
    "healthcare--pediatrics"
   ],
-  "date_checked": "2026-12-26",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
@@ -593716,8 +593934,11 @@
   "town_was": "Town Of Vestal",
   "verification": "verified",
   "checked_url": "http://www.gobroomecounty.com/wp-content/uploads/dept/clinics/VFC%20Practices%202026.pdf",
-  "fix_note": "Verified Dec 26: Broome County 2026 VFC list: Guthrie Lourdes Pediatrics, 105 Ridgehaven Dr, Vestal, 607-798-6176 (same phone as the NPI record)",
-  "search_refresh": true
+  "fix_note": "Verified Dec 26: Broome County 2026 VFC list: Guthrie Lourdes Pediatrics, 105 Ridgehaven Dr, Vestal, 607-798-6176 (same phone as the NPI record) Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "search_refresh": true,
+  "address_was": "105 Ridgehaven Dr",
+  "phone_was": "607-798-6176",
+  "date_checked_was": "2026-12-26"
  },
  {
   "id": "P-2411",
@@ -611169,7 +611390,9 @@
   "placed_by": "",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "The address is a home, not a venue (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "P-24539",
@@ -615888,7 +616111,10 @@
   "placed_by": "",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "merged_into": "P-24190",
+  "pull_reason": "Same place as P-24190 (Jennifer Sweet, DPM). Same podiatrist; UHS lists one office, 4433 Vestal Pkwy E. Source: https://nyuhs.org/choose-a-provider/jennifer-sweet-dpm (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-24661",
@@ -633154,7 +633380,10 @@
   },
   "town_was": "City Of Binghamton",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "pulled": true,
+  "merged_into": "P-24190",
+  "pull_reason": "Same place as P-24190 (Jennifer Sweet, DPM). Same podiatrist; UHS lists one office, 4433 Vestal Pkwy E. Source: https://nyuhs.org/choose-a-provider/jennifer-sweet-dpm (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-25112",
@@ -664479,7 +664708,10 @@
   "website_dead": "https://wwwcatholiccharitiesbc.org",
   "refresh_card": true,
   "phone_was": "(607)-723-2803 (Main)",
-  "fix_note": "phone corrected Dec 24 from Benny check against own source; call ahead"
+  "fix_note": "phone corrected Dec 24 from Benny check against own source; call ahead",
+  "pulled": true,
+  "merged_into": "P-031",
+  "pull_reason": "Same place as P-031 (Broome County Mental Health Department — Single Point of Access (SPOA)). The county took this service back in 2018. P-031 is today's county door. Source: http://www.broomecountyny.gov/wp-content/uploads/dept/mh/Annual%20Reports/BCMHD%202025%20Annual%20Report.pdf (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-2588",
@@ -671940,11 +672172,11 @@
   "category": "Hair salons",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "Holiday Inn Arena, Hawley St, Binghamton, NY",
+  "address": "2-8 Hawley St, Binghamton, in the Holiday Inn",
   "phone": "(607) 724-6636",
   "source": "http://leskohair.com",
   "description": "Hair salon",
-  "hours": "Tue–Fri 9 AM–7 PM; Sat 9 AM–3 PM",
+  "hours": "Call ahead to confirm hours.",
   "schedule": [
    {
     "day": 2,
@@ -671990,12 +672222,16 @@
   "shelves": [
    "personal-care--hair-salons"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://leskohair.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "address_was": "Holiday Inn Arena, Hawley St, Binghamton, NY",
+  "hours_was": "Tue–Fri 9 AM–7 PM; Sat 9 AM–3 PM",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "search_refresh": true
  },
  {
   "id": "P-26050",
@@ -684028,7 +684264,9 @@
    ]
   },
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-26330",
@@ -686716,12 +686954,12 @@
  },
  {
   "id": "P-26396",
-  "name": "MDA National Equipment Program",
+  "name": "MDA equipment help (national program)",
   "category": "Medical equipment",
   "county": "Broome",
   "town": "Vestal",
-  "address": "601 Gates Rd, #1, VESTAL, NY 13850",
-  "phone": "(607)-797-3463 (Main)",
+  "address": "National program",
+  "phone": "1-833-275-6321",
   "source": "",
   "description": "Medical Equipment/Supplies, Muscular Dystrophy",
   "hours": "",
@@ -686729,10 +686967,10 @@
   "lane": "Rehabilitation & Daily Care",
   "sub": "Medical equipment",
   "delivery": null,
-  "title": "MDA National Equipment Program",
+  "title": "MDA equipment help (national program)",
   "what": "Medical Equipment/Supplies, Muscular Dystrophy",
   "who": "Muscular Dystrophy Association",
-  "website": "",
+  "website": "https://www.mda.org/services/equipment-assistance/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -686744,9 +686982,16 @@
   "shelves": [
    "rehabilitation-and-daily-care--medical-equipment"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "name_was": "MDA National Equipment Program",
+  "title_was": "MDA National Equipment Program",
+  "phone_was": "(607)-797-3463 (Main)",
+  "address_was": "601 Gates Rd, #1, VESTAL, NY 13850",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-26397",
@@ -686834,14 +687079,14 @@
   "address": "49 Pine Street, Suite 6, Binghamton, NY 13901",
   "phone": "607-296-3016",
   "source": "https://truthpharm.org",
-  "description": "Truth Pharm is a community-based harm reduction and recovery support organization: overdose prevention training and free Narcan, a syringe service program, peer support, family support groups, and recovery advocacy events. It runs on volunteers (\"Rainmakers\"). Food stop: Dan's local food-by-day listing also has Truth Pharm as a food stop at this address, Monday and Tuesday 11 AM–3 PM.",
+  "description": "Truth Pharm is a community-based harm reduction and recovery support organization: overdose prevention training and free Narcan, a syringe service program, peer support, family support groups, and recovery advocacy events. It runs on volunteers (\"Rainmakers\").",
   "hours": "Walk in during open hours; check the website/social media for group and event schedules",
   "schedule": null,
   "lane": "Addiction & Recovery",
   "sub": "Harm reduction",
   "delivery": null,
   "title": "Truth Pharm",
-  "what": "Truth Pharm is a community-based harm reduction and recovery support organization: overdose prevention training and free Narcan, a syringe service program, peer support, family support groups, and recovery advocacy events. It runs on volunteers (\"Rainmakers\"). Food stop: Dan's local food-by-day listing also has Truth Pharm as a food stop at this address, Monday and Tuesday 11 AM–3 PM.",
+  "what": "Truth Pharm is a community-based harm reduction and recovery support organization: overdose prevention training and free Narcan, a syringe service program, peer support, family support groups, and recovery advocacy events. It runs on volunteers (\"Rainmakers\").",
   "who": "People who use drugs, people in recovery, and their families and loved ones in the Binghamton area. Free.",
   "website": "https://truthpharm.org",
   "email": "truthpharm@gmail.com",
@@ -686870,7 +687115,12 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "The page is titled “Home - TruthPharm.org.” The provided text contains no description of the organization or its activities.",
   "checked_url": "https://truthpharm.org",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "description_was": "Truth Pharm is a community-based harm reduction and recovery support organization: overdose prevention training and free Narcan, a syringe service program, peer support, family support groups, and recovery advocacy events. It runs on volunteers (\"Rainmakers\"). Food stop: Dan's local food-by-day listing also has Truth Pharm as a food stop at this address, Monday and Tuesday 11 AM–3 PM.",
+  "what_was": "Truth Pharm is a community-based harm reduction and recovery support organization: overdose prevention training and free Narcan, a syringe service program, peer support, family support groups, and recovery advocacy events. It runs on volunteers (\"Rainmakers\"). Food stop: Dan's local food-by-day listing also has Truth Pharm as a food stop at this address, Monday and Tuesday 11 AM–3 PM.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-2640",
@@ -694414,7 +694664,10 @@
   ],
   "checked_url": "https://mhast.org/programs-and-services/crisis-respite-supportive-residence/",
   "town_source": "read from the listing address (Dec 14)",
-  "moved_from": []
+  "moved_from": [],
+  "pulled": true,
+  "pull_reason": "Same MHAST residence as P-395 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)",
+  "merged_into": "P-395"
  },
  {
   "id": "P-26582",
@@ -707543,7 +707796,9 @@
    "safety-and-crisis-help--domestic-violence-services"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "A teachers' association in Washington, DC (naeyc.org); not a domestic violence service (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "P-26913",
@@ -711687,12 +711942,12 @@
  },
  {
   "id": "P-27018",
-  "name": "Lifeline Telephone - Cell Phone",
+  "name": "Lifeline free phone service (SafeLink)",
   "category": "Medical equipment",
   "county": "Broome",
   "town": null,
-  "address": "9700 N.W. 112th Avenue, Miami, FL 33178",
-  "phone": "(800)977-3768 (Main)",
+  "address": "National program, no local office.",
+  "phone": "800-723-3546 (sign up and plan changes)",
   "source": "",
   "description": "Low Income",
   "hours": "",
@@ -711700,10 +711955,10 @@
   "lane": "Rehabilitation & Daily Care",
   "sub": "Medical equipment",
   "delivery": null,
-  "title": "Lifeline Telephone - Cell Phone",
+  "title": "Lifeline free phone service (SafeLink)",
   "what": "Low Income",
   "who": "TracFone - Safelink Wireless",
-  "website": "",
+  "website": "https://www.safelinkwireless.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -711716,11 +711971,18 @@
    "rehabilitation-and-daily-care--medical-equipment",
    "starting-from-zero--a-phone-number"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "cross_shelved": [
    "starting-from-zero--a-phone-number"
-  ]
+  ],
+  "name_was": "Lifeline Telephone - Cell Phone",
+  "title_was": "Lifeline Telephone - Cell Phone",
+  "phone_was": "(800)977-3768 (Main)",
+  "address_was": "9700 N.W. 112th Avenue, Miami, FL 33178",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-27019",
@@ -712008,7 +712270,10 @@
   ],
   "date_checked": "2026-12-23",
   "placed_by": "",
-  "website_check": "found Dec 2026 no-website pass, own source: https://allianceforcareathome.org/about/contact/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://allianceforcareathome.org/about/contact/",
+  "pulled": true,
+  "merged_into": "P-26146",
+  "pull_reason": "Same place as P-26146 (CaringInfo). Same national line and address as CaringInfo; \"End of Life Care\" is a directory label. Source: https://allianceforcareathome.org/about/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-27026",
@@ -719538,23 +719803,23 @@
  },
  {
   "id": "P-27204",
-  "name": "Telehealth Services",
+  "name": "VirtuMedex (telehealth)",
   "category": "Primary care",
   "county": "Broome",
   "town": "Franklin Square",
-  "address": "1230 Hempstead Tpke, Franklin Square, NY 11010",
-  "phone": "(888) 432-8885 (Main)",
+  "address": "Online (telehealth)",
+  "phone": "844-670-3287",
   "source": "",
   "description": "Telehealth Services",
-  "hours": "",
+  "hours": "Call ahead to confirm it serves your county.",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Primary care",
   "delivery": null,
-  "title": "Telehealth Services",
+  "title": "VirtuMedex (telehealth)",
   "what": "Telehealth Services",
   "who": "VirtuMedex",
-  "website": "",
+  "website": "https://www.virtumedex.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -719566,9 +719831,16 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "name_was": "Telehealth Services",
+  "title_was": "Telehealth Services",
+  "phone_was": "(888) 432-8885 (Main)",
+  "address_was": "1230 Hempstead Tpke, Franklin Square, NY 11010",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-27206",
@@ -738742,10 +739014,10 @@
   "county": "Broome",
   "town": "Endicott",
   "address": "1302 East Main St Endicott 13760",
-  "phone": "6077542323",
+  "phone": "607-754-2323",
   "source": "https://www.nyuhs.org/locations/locations-profile/?id=53",
   "description": "Primary care practice (UHS's own location page).",
-  "hours": "Monday–Friday 8:00 AM–5:00 PM",
+  "hours": "Monday to Friday 8 to 5.",
   "schedule": [
    {
     "day": 1,
@@ -738791,7 +739063,7 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "UHS Primary Care Endicott is a primary care location in Endicott. It offers primary care, family medicine, imaging, and laboratory services.",
   "services": [
@@ -738812,7 +739084,13 @@
     "Licensed by the NYS Department of Health as a hospital extension clinic; operator: United Health Services Hospitals Inc."
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "phone_was": "6077542323",
+  "hours_was": "Monday–Friday 8:00 AM–5:00 PM",
+  "date_checked_was": "2026-12-14",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-3113",
@@ -743515,7 +743793,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "emergency-shelter--shelters-tonight"
+   "emergency-shelter--shelters-tonight",
+   "emergency-shelter--seasonal-and-overflow-shelters"
   ],
   "date_checked": "2026-12-18",
   "placed_by": "",
@@ -743529,7 +743808,13 @@
   "source_was": "https://upcbgm.org",
   "what_was": "The Overnight Center at United Presbyterian Church — a free overnight warming center and safe place to sleep for people without housing, run jointly by United Presbyterian Church of Binghamton and the Broome County Urban League. Up to 50 guests a night, with dinner and a light breakfast. (Older lists may call this UPComfort or the UP Comfort Center — same place.)",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+  "shelves_was": [
+   "emergency-shelter--shelters-tonight"
+  ],
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): added to Seasonal and overflow shelters shelf (broomecountyny.gov/bcwarmingshelters2026/).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-366",
@@ -744912,7 +745197,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "295 Clinton St, Binghamton, NY 13905",
-  "phone": "(607) 771-8888",
+  "phone": "607-644-4131 (residence, open 24/7); 607-771-8888 (main office)",
   "source": "https://mhast.org/programs-and-services/crisis-respite-supportive-residence/",
   "description": "Home setting staffed 24/7 for those in crisis; 6-bed capacity; can stay up to 28 days; around-the-clock peer support.",
   "hours": "24/7 (per OMH guide)",
@@ -744922,10 +745207,10 @@
   "delivery": null,
   "title": "Supportive Crisis Residence (MHAST)",
   "what": "Home setting staffed 24/7 for those in crisis; 6-bed capacity; can stay up to 28 days; around-the-clock peer support.",
-  "who": "Ages 18+.",
+  "who": "Adults 18 and over in a mental health crisis.",
   "website": "https://mhast.org/programs-and-services/crisis-respite-supportive-residence/",
   "email": "",
-  "apply": "",
+  "apply": "You can call and refer yourself. You answer some screening questions first. No active substance use, and you need housing to go back to. Stays up to 28 days.",
   "cost": "",
   "cross": "Mental Health: Peer support",
   "cal": "",
@@ -744933,9 +745218,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "mental-health--counseling"
+   "mental-health--counseling",
+   "emergency-shelter--crisis-respite"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "overview": "The Mental Health Association of the Southern Tier (MHAST) lists a Supportive Crisis Residence (SCR) program. The provided site text does not describe its services or how to access it.",
   "checked_url": "https://mhast.org/programs-and-services/crisis-respite-supportive-residence/",
@@ -744951,7 +745237,16 @@
    ]
   },
   "town_source": "read from the listing address (Dec 14)",
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "mental-health--counseling"
+  ],
+  "phone_was": "(607) 771-8888",
+  "hide_street": true,
+  "who_was": "Ages 18+.",
+  "date_checked_was": "2026-12-14",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): residence line and rules from mhast.org/programs-and-services/ and /crisis-respite-supportive-residence/; street withheld; added to Crisis respite shelf.",
+  "search_refresh": true
  },
  {
   "id": "P-396",
@@ -754442,7 +754737,11 @@
   },
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.facebook.com/login/?next=https://www.facebook.com/TAYS",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4308",
@@ -755501,7 +755800,11 @@
   },
   "overview": "This licensed group family day care home is in Binghamton. It is newly licensed. It cares for children 6 weeks to 12 years. Call (914) 918-2666 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "entry_note": "R1 Batches 094-096",
-  "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/938006"
+  "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/938006",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4330",
@@ -756028,7 +756331,11 @@
    ]
   },
   "checked_url": "https://sites.google.com/view/fathimasfdc/home",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4340",
@@ -758893,7 +759200,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This registered family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 201-3467 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-4390",
@@ -759548,7 +759857,11 @@
   "placed_by": "",
   "overview": "This licensed group family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 372-6655 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "entry_note": "R1 Batches 094-096",
-  "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/882729"
+  "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/882729",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4400",
@@ -760263,7 +760576,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This registered family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 773-4709 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-4411",
@@ -761198,7 +761513,11 @@
   "date_checked": "",
   "placed_by": "",
   "overview": "This registered family day care home is in Johnson City. It cares for children 6 weeks to 12 years. Call (607) 206-7510 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4430",
@@ -761813,7 +762132,11 @@
    ]
   },
   "overview": "This licensed group family day care home is in Johnson City. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call the Family Enrichment Network child care referral line, (607) 723-8313. Help paying for child care: Broome County DSS Child Care Assistance Program.",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4441",
@@ -763565,7 +763888,11 @@
   "placed_by": "",
   "overview": "This registered family day care home is in Johnson City. It is newly registered. It cares for children 6 weeks to 12 years. Call (607) 341-2541 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "entry_note": "R1 Batches 094-096",
-  "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/DCFS/Search/GetProgramInfo/932211"
+  "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/DCFS/Search/GetProgramInfo/932211",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4470",
@@ -764101,7 +764428,11 @@
   "date_checked": "",
   "placed_by": "",
   "overview": "This registered family day care home is in Johnson City. It cares for children 6 weeks to 12 years. Call (607) 761-1186 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4480",
@@ -764722,7 +765053,11 @@
   "checked_url": "https://www.facebook.com/login/?next=https://www.facebook.com/My-School-103383112248761",
   "fill_note": "detail read from the org's own site",
   "overview_was": "This is a Facebook login page linking to a page named My School. The text does not describe the organization or its services.",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4490",
@@ -765444,7 +765779,11 @@
   "date_checked": "",
   "placed_by": "",
   "overview": "This licensed group family day care home is in Endicott. It cares for children 6 weeks to 12 years. Call (607) 760-9805 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4500",
@@ -767347,7 +767686,11 @@
   ],
   "date_checked": "2026-12-23",
   "placed_by": "",
-  "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/912829"
+  "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/912829",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4541",
@@ -784488,7 +784831,9 @@
   "website_check": "found Dec 2026 no-website pass, own source: https://hs.ocfs.ny.gov/dcfs/Search/GetProgramInfo/907749",
   "overview_was": "This licensed group family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 775-4901 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-4934",
@@ -784533,7 +784878,11 @@
    ]
   },
   "overview": "This licensed group family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 203-1536 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-4935",
@@ -786249,7 +786598,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This registered family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 760-0288 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5014",
@@ -786287,7 +786638,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This registered family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 422-7272 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5015",
@@ -786322,7 +786675,11 @@
   "date_checked": "",
   "placed_by": "",
   "overview": "This licensed group family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call ahead to confirm the license is current. Call (347) 605-4134 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-5016",
@@ -786360,7 +786717,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This licensed group family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (689) 248-1404 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5017",
@@ -786398,7 +786757,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This licensed group family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 427-7687 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5018",
@@ -786436,7 +786797,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This registered family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 422-8383 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5019",
@@ -786474,7 +786837,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This registered family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 201-2760 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-502",
@@ -786561,7 +786926,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This registered family day care home is in Binghamton. It cares for children 6 weeks to 12 years. Call (607) 759-1387 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5021",
@@ -786596,7 +786963,11 @@
   "date_checked": "",
   "placed_by": "",
   "overview": "This registered family day care home is in Endicott. It cares for children 6 weeks to 12 years. Call (607) 953-8541 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-5022",
@@ -786634,7 +787005,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This registered family day care home is in Endicott. It cares for children 6 weeks to 12 years. Call (607) 205-4826 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5023",
@@ -786672,7 +787045,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This registered family day care home is in Endwell. It cares for children 6 weeks to 12 years. Call (607) 744-0144 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5024",
@@ -786707,7 +787082,11 @@
   "date_checked": "",
   "placed_by": "",
   "overview": "This registered family day care home is in Endwell. It cares for children 6 weeks to 12 years. Call (607) 748-9826 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-5025",
@@ -786743,7 +787122,11 @@
   "placed_by": "",
   "overview": "This licensed group family day care home is in Harpursville. It cares for children 6 weeks to 12 years. Call (607) 693-2327 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "address_was": "4 Maple Street, Harpursville, NY 13787 (mailing: P. O. Box 237)",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-5026",
@@ -786779,7 +787162,11 @@
   "placed_by": "",
   "overview": "This licensed group family day care home is in Johnson City. It cares for children 6 weeks to 12 years. Call (607) 205-5704 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "phone_was": "(607) 217-5708",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-5027",
@@ -786814,7 +787201,11 @@
   "date_checked": "",
   "placed_by": "",
   "overview": "This registered family day care home is in Johnson City. It cares for children 6 weeks to 12 years. Call (607) 422-5015 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-5028",
@@ -786889,7 +787280,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This registered family day care home is in Vestal. It cares for children 6 weeks to 12 years. Call (607) 768-8264 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-503",
@@ -786989,7 +787382,11 @@
   "date_checked": "2026-12-14",
   "placed_by": "",
   "checked_url": "https://www.facebook.com/people/Just-Like-Home-Before-and-After-School-Childcare/100086596522709/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-5031",
@@ -787027,7 +787424,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This licensed group family day care home is in Vestal. It cares for children 6 weeks to 12 years. Call (607) 341-1523 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5032",
@@ -787065,7 +787464,9 @@
   "entry_note": "R1 Batches 091-093",
   "overview_was": "This registered family day care home is in Whitney Point. It cares for children 6 weeks to 12 years. Call (607) 634-4134 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5034",
@@ -790751,7 +791152,7 @@
   "title": "The Phoenix — via the NewForm App",
   "what": "A free sober-active community: fitness, social, creative and outdoor events, in person and virtual, accessed through the free NewForm app. Open to people in recovery, people choosing to live sober, and supporters and allies.",
   "who": "",
-  "website": "",
+  "website": "https://thephoenix.org",
   "email": "",
   "apply": "",
   "cost": "",
@@ -790766,7 +791167,10 @@
   "date_checked": "",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (ERR InvalidUrlClientError)",
-  "website_was": "https://thephoenix.org(app:NewForm)\nCost/eligibility:Freetojoinandattend.Participationcondition,intheorganisation'sownwordsonitsEthospage:atleast48hoursofco"
+  "website_was": "https://thephoenix.org(app:NewForm)\nCost/eligibility:Freetojoinandattend.Participationcondition,intheorganisation'sownwordsonitsEthospage:atleast48hoursofco",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website repaired.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-5118",
@@ -794208,7 +794612,10 @@
    "personal-care--hair-salons"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "merged_into": "P-13787",
+  "pull_reason": "Same place as P-13787 (Zinnia Salon). The salon's own contact page. Source: https://www.zinniasalon.com/contact/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-520",
@@ -813160,7 +813567,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This licensed group family day care home is in Binghamton. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call the Family Enrichment Network child care referral line, (607) 723-8313. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5673",
@@ -813198,7 +813607,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This licensed group family day care home is in Vestal. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call the Family Enrichment Network child care referral line, (607) 723-8313. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Broome County DSS Child Care Assistance Program.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "P-5675",
@@ -824994,7 +825405,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "safety-and-crisis-help--victim-advocacy"
+   "safety-and-crisis-help--victim-advocacy",
+   "safety-and-crisis-help--domestic-violence-services"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "",
@@ -825020,7 +825432,10 @@
    "to": "88788",
    "body": "START"
   },
-  "fix_note": "Dec 28 2026: text option added from the line's own site (thehotline.org)."
+  "fix_note": "Dec 28 2026: text option added from the line's own site (thehotline.org). Dec 29, 2026 (Sarge, Tally DO FIRST fixes): added to Domestic violence services shelf.",
+  "shelves_was": [
+   "safety-and-crisis-help--victim-advocacy"
+  ]
  },
  {
   "id": "P-5950",
@@ -849473,7 +849888,10 @@
   ],
   "date_checked": "2026-12-23",
   "placed_by": "",
-  "website_check": "found Dec 2026 no-website pass, own source: https://omh.ny.gov/omhweb/facilities/bipc/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://omh.ny.gov/omhweb/facilities/bipc/",
+  "pulled": true,
+  "pull_reason": "Same youth crisis residence as P-769 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)",
+  "merged_into": "P-769"
  },
  {
   "id": "P-6492",
@@ -849544,7 +849962,9 @@
   "moved_from": [
    "healthcare--primary-care"
   ],
-  "website_check": "found Dec 2026 no-website pass, own source: https://omh.ny.gov/omhweb/facilities/bipc/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://omh.ny.gov/omhweb/facilities/bipc/",
+  "pulled": true,
+  "pull_reason": "Not a real program for adults: the health center's own page (omh.ny.gov/omhweb/facilities/bipc/) lists no adult respite or emergency housing (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "P-6494",
@@ -850261,7 +850681,11 @@
   "placed_by": "",
   "website_parent": "https://www.frsinc.org/",
   "checked_url": "https://www.frsinc.org/residential-reintegration-for-men",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-6511",
@@ -855680,7 +856104,11 @@
    "home-property-and-trades--tree-care"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-6647",
@@ -865741,7 +866169,11 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic business corporation since 2014-02-11 (DOS ID 4527218; listed as “BEYLO PLUMBING & HEATING, INC.”)."
    ]
-  }
+  },
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-690",
@@ -896307,7 +896739,10 @@
   "verification": "verified",
   "checked_url": "https://nyuhs.org/location-search/uhs-primary-care-binghamton",
   "fix_note": "Verified Dec 26: UHS provider page: UHS Primary Care Binghamton, 33 Mitchell Ave, Summit Bldg, 607-762-3281",
-  "search_refresh": true
+  "search_refresh": true,
+  "pulled": true,
+  "merged_into": "P-14972",
+  "pull_reason": "Same place as P-14972 (UHS Primary Care - Binghamton). One doctor at a clinic already listed. Source: https://www.nyuhs.org/choose-a-provider/hira-kareem-md (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-7649",
@@ -897938,7 +898373,7 @@
  },
  {
   "id": "P-769",
-  "name": "Adolescent Crisis Respite (ACR) — Greater Binghamton Health Center",
+  "name": "Adolescent Crisis Residence (ages 13 to 17), Greater Binghamton Health Center",
   "category": "Counseling",
   "county": "Broome",
   "town": "Binghamton",
@@ -897951,7 +898386,7 @@
   "lane": "Mental Health",
   "sub": "Counseling",
   "delivery": null,
-  "title": "Adolescent Crisis Respite (ACR) — Greater Binghamton Health Center",
+  "title": "Adolescent Crisis Residence (ages 13 to 17), Greater Binghamton Health Center",
   "what": "The goal of the ACR is to assist adolescents and their families in resolving crisis situations and averting the need for hospitalizations or placement outside the home",
   "who": "Adolescents and their families",
   "website": "https://omh.ny.gov/omhweb/facilities/bipc/",
@@ -897982,7 +898417,11 @@
   "refresh_card": true,
   "cross_shelved": [
    "state-programs--housing-and-rent"
-  ]
+  ],
+  "name_was": "Adolescent Crisis Respite (ACR) — Greater Binghamton Health Center",
+  "title_was": "Adolescent Crisis Respite (ACR) — Greater Binghamton Health Center",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): name per omh.ny.gov/omhweb/facilities/bipc/; duplicates P-20458, P-6491, P-16994 merged in.",
+  "search_refresh": true
  },
  {
   "id": "P-7690",
@@ -907036,7 +907475,7 @@
   "phone": "607-770-7608",
   "source": "",
   "description": "A hair salon at the Oakdale Commons in Johnson City. Call 607-770-7608.",
-  "hours": "",
+  "hours": "Monday to Thursday 10 to 8, Friday and Saturday 10 to 9, Sunday 11 to 6.",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Hair salons",
@@ -907044,7 +907483,7 @@
   "title": "Joli Hair Studio",
   "what": "A hair salon at the Oakdale Commons in Johnson City. Call 607-770-7608.",
   "who": "",
-  "website": "",
+  "website": "https://oakdalecommons.com/store/joli-hair-studio",
   "email": "",
   "apply": "",
   "cost": "",
@@ -907056,7 +907495,7 @@
   "shelves": [
    "personal-care--hair-salons"
   ],
-  "date_checked": "2026-12-26",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "refresh_card": true,
@@ -907064,7 +907503,8 @@
   "address_was": "635 Harry L Dr Johnson City",
   "verification": "verified",
   "checked_url": "https://www.oakdalecommons.com/",
-  "fix_note": "Verified Dec 26: Oakdale Commons (the mall's own store page) lists Joli Hair Studio, 607-770-7608; Mon-Thu 10-8, Fri-Sat 10-9, Sun 11-6"
+  "fix_note": "Verified Dec 26: Oakdale Commons (the mall's own store page) lists Joli Hair Studio, 607-770-7608; Mon-Thu 10-8, Fri-Sat 10-9, Sun 11-6 Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "date_checked_was": "2026-12-26"
  },
  {
   "id": "P-7912",
@@ -937263,7 +937703,7 @@
   "delivery": null,
   "title": "Chenango Bridge — Fall Harvest Luncheon (previously offered; CALL AHEAD)",
   "what": "That date has passed, and the organizing group was not confirmed. CALL AHEAD: call the church to ask about current community meals and any repeat luncheon.",
-  "who": "Open to the community (as researched).",
+  "who": "Open to the community.",
   "website": "",
   "email": "",
   "apply": "",
@@ -937278,7 +937718,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "who_was": "Open to the community (as researched).",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): who line rewritten.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-857",
@@ -937331,14 +937775,14 @@
   "address": "Chenango Valley Central School District, Binghamton, NY",
   "phone": "(607) 762-6800",
   "source": "https://www.cvcsd.stier.org/SummerOfficeHours2026.aspx",
-  "description": "CALL AHEAD — historical listing. Chenango Valley schools have provided holiday food baskets and Christmas gifts for students in past years (kept from Dan's holiday research; the district food pantry is a separate listing on this site). Whether the program runs in 2026, and how families sign up, was not confirmed — call the Chenango Valley Central School District and ask before counting on it.",
+  "description": "CALL AHEAD — historical listing. Chenango Valley schools have provided holiday food baskets and Christmas gifts for students in past years (; the district food pantry is a separate listing on this site). Whether the program runs in 2026, and how families sign up, was not confirmed — call the Chenango Valley Central School District and ask before counting on it.",
   "hours": "7:30 a.m. - 3:00 p.m. (summer office hours)",
   "schedule": null,
   "lane": "Food Assistance",
   "sub": "Food pantries",
   "delivery": null,
   "title": "Chenango Valley schools — holiday food baskets & student gifts (CALL AHEAD — historical)",
-  "what": "CALL AHEAD — historical listing. Chenango Valley schools have provided holiday food baskets and Christmas gifts for students in past years (kept from Dan's holiday research; the district food pantry is a separate listing on this site). Whether the program runs in 2026, and how families sign up, was not confirmed — call the Chenango Valley Central School District and ask before counting on it.",
+  "what": "CALL AHEAD — historical listing. Chenango Valley schools have provided holiday food baskets and Christmas gifts for students in past years (; the district food pantry is a separate listing on this site). Whether the program runs in 2026, and how families sign up, was not confirmed — call the Chenango Valley Central School District and ask before counting on it.",
   "who": "Chenango Valley Central School District families (historical).",
   "website": "https://www.cvcsd.stier.org/SummerOfficeHours2026.aspx",
   "email": "",
@@ -937357,7 +937801,12 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This is a Chenango Valley Central School District webpage titled “Summer Office Hours 2026.” The provided text does not describe holiday food baskets or student gifts.",
   "checked_url": "https://www.cvcsd.stier.org/SummerOfficeHours2026.aspx",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "description_was": "CALL AHEAD — historical listing. Chenango Valley schools have provided holiday food baskets and Christmas gifts for students in past years (kept from Dan's holiday research; the district food pantry is a separate listing on this site). Whether the program runs in 2026, and how families sign up, was not confirmed — call the Chenango Valley Central School District and ask before counting on it.",
+  "what_was": "CALL AHEAD — historical listing. Chenango Valley schools have provided holiday food baskets and Christmas gifts for students in past years (kept from Dan's holiday research; the district food pantry is a separate listing on this site). Whether the program runs in 2026, and how families sign up, was not confirmed — call the Chenango Valley Central School District and ask before counting on it.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-8571",
@@ -937368,14 +937817,14 @@
   "address": "Chenango Forks Central School District, Binghamton, NY",
   "phone": "",
   "source": "",
-  "description": "CALL AHEAD — historical listing. The Chenango Forks Central School District's Holiday Basket Fund has provided Christmas food baskets to district families (named in the district's own Fall/Winter 2019-20 community document; kept from Dan's holiday research). Whether it runs in 2026, and how families sign up, was not confirmed — call the Chenango Forks Central School District and ask. Split out of the Chenango Forks youth-sports listing, where it did not belong. For 2026 the district announced gift cards for food and gifts.",
+  "description": "CALL AHEAD — historical listing. The Chenango Forks Central School District's Holiday Basket Fund has provided Christmas food baskets to district families (named in the district's own Fall/Winter 2019-20 community document;). Whether it runs in 2026, and how families sign up, was not confirmed — call the Chenango Forks Central School District and ask. For 2026 the district announced gift cards for food and gifts.",
   "hours": "",
   "schedule": null,
   "lane": "Holiday & Seasonal Help",
   "sub": "Seasonal food distributions",
   "delivery": null,
   "title": "Chenango Forks — Holiday Basket Fund (CALL AHEAD — historical)",
-  "what": "CALL AHEAD — historical listing. The Chenango Forks Central School District's Holiday Basket Fund has provided Christmas food baskets to district families (named in the district's own Fall/Winter 2019-20 community document; kept from Dan's holiday research). Whether it runs in 2026, and how families sign up, was not confirmed — call the Chenango Forks Central School District and ask. Split out of the Chenango Forks youth-sports listing, where it did not belong. For 2026 the district announced gift cards for food and gifts.",
+  "what": "CALL AHEAD — historical listing. The Chenango Forks Central School District's Holiday Basket Fund has provided Christmas food baskets to district families (named in the district's own Fall/Winter 2019-20 community document;). Whether it runs in 2026, and how families sign up, was not confirmed — call the Chenango Forks Central School District and ask. For 2026 the district announced gift cards for food and gifts.",
   "who": "Chenango Forks Central School District families (historical).",
   "website": "",
   "email": "",
@@ -937391,7 +937840,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "description_was": "CALL AHEAD — historical listing. The Chenango Forks Central School District's Holiday Basket Fund has provided Christmas food baskets to district families (named in the district's own Fall/Winter 2019-20 community document; kept from Dan's holiday research). Whether it runs in 2026, and how families sign up, was not confirmed — call the Chenango Forks Central School District and ask. Split out of the Chenango Forks youth-sports listing, where it did not belong. For 2026 the district announced gift cards for food and gifts.",
+  "what_was": "CALL AHEAD — historical listing. The Chenango Forks Central School District's Holiday Basket Fund has provided Christmas food baskets to district families (named in the district's own Fall/Winter 2019-20 community document; kept from Dan's holiday research). Whether it runs in 2026, and how families sign up, was not confirmed — call the Chenango Forks Central School District and ask. Split out of the Chenango Forks youth-sports listing, where it did not belong. For 2026 the district announced gift cards for food and gifts.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-8573",
@@ -937443,15 +937897,15 @@
   "address": "709 Main Street, Vestal, NY",
   "phone": "(607) 748-0840",
   "source": "https://www.gracelutheranchurchvestal.com/",
-  "description": "CALL AHEAD — details unconfirmed. Grace Lutheran Church in Vestal has run a Christmas Giving Tree and a \"Milk for Kids\" coupon help in past holiday seasons (kept from Dan's holiday research). Whether they run in 2026, and how families receive gifts or coupons, was not confirmed — call the church at (607) 748-0840 and ask.",
+  "description": "CALL AHEAD — details unconfirmed. Grace Lutheran Church in Vestal has run a Christmas Giving Tree and a \"Milk for Kids\" coupon help in past holiday seasons (). Whether they run in 2026, and how families receive gifts or coupons, was not confirmed — call the church at (607) 748-0840 and ask.",
   "hours": "",
   "schedule": null,
   "lane": "Holiday & Seasonal Help",
   "sub": "Holiday gift programs",
   "delivery": null,
   "title": "Grace Lutheran Church, Vestal — Giving Tree & Milk for Kids coupons (CALL AHEAD)",
-  "what": "CALL AHEAD — details unconfirmed. Grace Lutheran Church in Vestal has run a Christmas Giving Tree and a \"Milk for Kids\" coupon help in past holiday seasons (kept from Dan's holiday research). Whether they run in 2026, and how families receive gifts or coupons, was not confirmed — call the church at (607) 748-0840 and ask.",
-  "who": "Local families (as researched).",
+  "what": "CALL AHEAD — details unconfirmed. Grace Lutheran Church in Vestal has run a Christmas Giving Tree and a \"Milk for Kids\" coupon help in past holiday seasons (). Whether they run in 2026, and how families receive gifts or coupons, was not confirmed — call the church at (607) 748-0840 and ask.",
+  "who": "Local families.",
   "website": "https://www.gracelutheranchurchvestal.com/",
   "email": "",
   "apply": "",
@@ -937474,7 +937928,13 @@
   "shelves_was": [
    "holiday-and-seasonal-help--holiday-gift-programs"
   ],
-  "entry_note": "Placements merged into master (Maxine audit, Dec 18)"
+  "entry_note": "Placements merged into master (Maxine audit, Dec 18)",
+  "description_was": "CALL AHEAD — details unconfirmed. Grace Lutheran Church in Vestal has run a Christmas Giving Tree and a \"Milk for Kids\" coupon help in past holiday seasons (kept from Dan's holiday research). Whether they run in 2026, and how families receive gifts or coupons, was not confirmed — call the church at (607) 748-0840 and ask.",
+  "what_was": "CALL AHEAD — details unconfirmed. Grace Lutheran Church in Vestal has run a Christmas Giving Tree and a \"Milk for Kids\" coupon help in past holiday seasons (kept from Dan's holiday research). Whether they run in 2026, and how families receive gifts or coupons, was not confirmed — call the church at (607) 748-0840 and ask.",
+  "who_was": "Local families (as researched).",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-8575",
@@ -938494,14 +938954,14 @@
   "address": "2640 Route 12, Chenango Forks, NY 13748",
   "phone": "607-648-4136",
   "source": "https://www.chenangoforksfire.com",
-  "description": "Volunteer fire company — firefighting and rescue response for the Chenango Forks area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "description": "Volunteer fire company — firefighting and rescue response for the Chenango Forks area. Volunteer fire companies recruit and train new members.",
   "hours": "",
   "schedule": null,
   "lane": "Government & Public Services",
   "sub": "Fire departments",
   "delivery": null,
   "title": "Chenango Forks Fire Company — Volunteers",
-  "what": "Volunteer fire company — firefighting and rescue response for the Chenango Forks area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "what": "Volunteer fire company — firefighting and rescue response for the Chenango Forks area. Volunteer fire companies recruit and train new members.",
   "who": "Local adults (junior programs at some companies)",
   "website": "http://chenangoforksfire.com/",
   "email": "",
@@ -938520,7 +938980,11 @@
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "https://www.chenangoforksfire.com",
   "refresh_card": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://chenangoforksfire.com/contact.html"
+  "website_check": "found Dec 2026 no-website pass, own source: https://chenangoforksfire.com/contact.html",
+  "description_was": "Volunteer fire company — firefighting and rescue response for the Chenango Forks area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "what_was": "Volunteer fire company — firefighting and rescue response for the Chenango Forks area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "search_refresh": true
  },
  {
   "id": "P-8602",
@@ -938531,14 +938995,14 @@
   "address": "9090 Main Street, Lisle, NY 13797",
   "phone": "607-692-3411",
   "source": "",
-  "description": "Volunteer fire company — firefighting and rescue response for the Lisle area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "description": "Volunteer fire company — firefighting and rescue response for the Lisle area. Volunteer fire companies recruit and train new members.",
   "hours": "",
   "schedule": null,
   "lane": "Government & Public Services",
   "sub": "Fire departments",
   "delivery": null,
   "title": "Lisle Fire Company — Volunteers",
-  "what": "Volunteer fire company — firefighting and rescue response for the Lisle area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "what": "Volunteer fire company — firefighting and rescue response for the Lisle area. Volunteer fire companies recruit and train new members.",
   "who": "Local adults (junior programs at some companies)",
   "website": "",
   "email": "",
@@ -938563,7 +939027,12 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1993-02-24 (DOS ID 1705075; listed as “LISLE FIRE COMPANY, INC.”)."
    ]
-  }
+  },
+  "description_was": "Volunteer fire company — firefighting and rescue response for the Lisle area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "what_was": "Volunteer fire company — firefighting and rescue response for the Lisle area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-8603",
@@ -938574,14 +939043,14 @@
   "address": "786 Chenango Street, Binghamton, NY 13833",
   "phone": "607-722-1256",
   "source": "https://www.portdickinsonny.gov",
-  "description": "Volunteer fire company — firefighting and rescue response for the Port Dickinson area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "description": "Volunteer fire company — firefighting and rescue response for the Port Dickinson area. Volunteer fire companies recruit and train new members.",
   "hours": "",
   "schedule": null,
   "lane": "Government & Public Services",
   "sub": "Fire departments",
   "delivery": null,
   "title": "Port Dickinson Fire Company — Volunteers",
-  "what": "Volunteer fire company — firefighting and rescue response for the Port Dickinson area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "what": "Volunteer fire company — firefighting and rescue response for the Port Dickinson area. Volunteer fire companies recruit and train new members.",
   "who": "Local adults (junior programs at some companies)",
   "website": "https://www.portdickinsonny.gov/about/historical/fire-department/",
   "email": "",
@@ -938609,7 +939078,12 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1928-05-21 (DOS ID 22041; listed as “PORT DICKINSON FIRE COMPANY INC.”)."
    ]
-  }
+  },
+  "description_was": "Volunteer fire company — firefighting and rescue response for the Port Dickinson area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "what_was": "Volunteer fire company — firefighting and rescue response for the Port Dickinson area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-8604",
@@ -938620,14 +939094,14 @@
   "address": "500 Day Hollow Road, Endicott, NY 13760",
   "phone": "607-785-4185",
   "source": "https://www.westcornersfire.com",
-  "description": "Volunteer fire company — firefighting and rescue response for the West Corners (Endicott) area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "description": "Volunteer fire company — firefighting and rescue response for the West Corners (Endicott) area. Volunteer fire companies recruit and train new members.",
   "hours": "",
   "schedule": null,
   "lane": "Government & Public Services",
   "sub": "Fire departments",
   "delivery": null,
   "title": "West Corners Fire Company — Volunteers",
-  "what": "Volunteer fire company — firefighting and rescue response for the West Corners (Endicott) area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "what": "Volunteer fire company — firefighting and rescue response for the West Corners (Endicott) area. Volunteer fire companies recruit and train new members.",
   "who": "Local adults (junior programs at some companies)",
   "website": "https://www.westcornersfire.com",
   "email": "",
@@ -938655,7 +939129,12 @@
   "fill_note": "detail read from the org's own site",
   "phone_was": "607-748-4185",
   "date_checked_was": "2026-12-14",
-  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)"
+  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
+  "description_was": "Volunteer fire company — firefighting and rescue response for the West Corners (Endicott) area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "what_was": "Volunteer fire company — firefighting and rescue response for the West Corners (Endicott) area. Volunteer fire companies recruit and train new members (per Dan's Category 31 research).",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-8605",
@@ -945080,7 +945559,7 @@
   "county": "Broome",
   "town": "",
   "address": "Statewide program, administered by the NYS Department of State",
-  "phone": "(855) 350-4595; 518-474-0709",
+  "phone": "(855) 350-4595; 518-474-7306",
   "source": "https://dos.ny.gov",
   "description": "Cost-free NYS Department of State program that helps victims of domestic violence, sexual assault, stalking, or human trafficking keep their actual address hidden from their perpetrator by using a substitute address in place of their real home, school, or work address. Named on the OVS Help for Crime Victims page.",
   "hours": "",
@@ -945091,9 +945570,9 @@
   "title": "NYS Address Confidentiality Program — Department of State",
   "what": "Cost-free NYS Department of State program that helps victims of domestic violence, sexual assault, stalking, or human trafficking keep their actual address hidden from their perpetrator by using a substitute address in place of their real home, school, or work address. Named on the OVS Help for Crime Victims page.",
   "who": "Victims of domestic violence, sexual assault, stalking, or human trafficking in New York State, including Broome County.",
-  "website": "https://dos.ny.gov",
+  "website": "https://dos.ny.gov/apply-address-confidentiality-program",
   "email": "",
-  "apply": "Call (855) 350-4595 or 518-474-0709 for information.",
+  "apply": "Call (855) 350-4595 or 518-474-7306 for information.",
   "cost": "Free.",
   "cross": "",
   "cal": "",
@@ -945110,7 +945589,13 @@
   "moved_from": [],
   "cross_shelved": [
    "state-programs--rights-complaints-and-safety"
-  ]
+  ],
+  "phone_was": "(855) 350-4595; 518-474-0709",
+  "apply_was": "Call (855) 350-4595 or 518-474-0709 for information.",
+  "website_was": "https://dos.ny.gov",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): fax number removed; numbers and link from dos.ny.gov/apply-address-confidentiality-program.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-886",
@@ -954056,8 +954541,10 @@
   "website_check": "found Dec 2026 no-website pass, own source: http://www.buttercupspeechtherapy.com/",
   "verification": "verified",
   "checked_url": "https://npiregistry.cms.hhs.gov/registry/provider-view/1407093867",
-  "fix_note": "Verified Dec 26: NPI org at 4825 Marshall Dr E, Vestal, 607-760-8980",
-  "search_refresh": true
+  "fix_note": "Verified Dec 26: NPI org at 4825 Marshall Dr E, Vestal, 607-760-8980 Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "search_refresh": true,
+  "hide_street": true,
+  "refresh_card": true
  },
  {
   "id": "P-9251",
@@ -954524,7 +955011,7 @@
   "phone": "",
   "source": "https://broomecountyny.gov/bcwarmingshelters2026/",
   "description": "When Broome County activates warming centers in cold weather, these public places open as walk-in daytime warming spaces — anyone can come in and warm up during open hours, no appointment needed: Broome County Health Department (225 Front St, Binghamton) · Broome County Public Library (185 Court St, Binghamton) · Broome West Senior Center (2801 Wayne St, Endicott) · Chenango Bridge Senior Center (740 River Rd, Binghamton) · Deposit Senior Center (14 Monument St, Deposit) · Eastern Broome Senior Center (27 Golden Lane, Harpursville) · Fenton Free Library (1062 Chenango St, Binghamton) · First W",
-  "hours": "Daytime hours vary by location; active during cold-weather activations — confirm before visiting.",
+  "hours": "Daytime hours vary by location; active during cold-weather activations — confirm before visiting. Call ahead. The county's list is from January 2026.",
   "schedule": null,
   "lane": "Education & Learning",
   "sub": "Libraries & library programs",
@@ -954542,7 +955029,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "education-and-learning--libraries-and-library-programs"
+   "education-and-learning--libraries-and-library-programs",
+   "emergency-shelter--seasonal-and-overflow-shelters"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "",
@@ -954552,7 +955040,14 @@
    "Emergency shelters"
   ],
   "checked_url": "https://broomecountyny.gov/bcwarmingshelters2026/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "education-and-learning--libraries-and-library-programs"
+  ],
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): added to Seasonal and overflow shelters shelf (broomecountyny.gov/bcwarmingshelters2026/).",
+  "refresh_card": true,
+  "search_refresh": true,
+  "hours_was": "Daytime hours vary by location; active during cold-weather activations — confirm before visiting."
  },
  {
   "id": "P-9262",
@@ -964979,7 +965474,7 @@
   "county": "Broome",
   "town": "Lisle",
   "address": "66 Johnson Hill Road, Lisle, NY 13797",
-  "phone": "607-692-2000",
+  "phone": "607-692-3844",
   "source": "https://nyuhs.org",
   "description": "",
   "hours": "",
@@ -965002,9 +965497,13 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "phone_was": "607-692-2000",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-9512",
@@ -967532,7 +968031,10 @@
   },
   "refresh_card": true,
   "search_refresh": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://bodyworks-pt.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://bodyworks-pt.com/",
+  "pulled": true,
+  "merged_into": "P-23979",
+  "pull_reason": "Same place as P-23979 (Body Works Physical and Aqua Therapy). The federal provider record puts BODYWORKS PHYSICAL THERAPY LLC at 765 Harry L Drive and carries 607-760-9703, tying P-9566 to P-23979’s door. The operator’s own site identifies the practice as Body Works Physical and Aqua Therapy and describes aquatic and land-based PT. Source: https://bodyworks-pt.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-9567",
@@ -970659,7 +971161,10 @@
    ]
   },
   "website_dead": "http://www.dentistbinghamton.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "merged_into": "P-1543",
+  "pull_reason": "Same place as P-1543 (Progressive Dental (Binghamton · Endwell · Kirkwood)). Progressive Dental's own site: 51 Front St, 607-724-7166. Source: https://www.progressivedentalny.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-9634",
@@ -974592,7 +975097,10 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://coventrybodycare.com/",
-  "refresh_card": true
+  "refresh_card": true,
+  "hide_street": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-9722",
@@ -975260,7 +975768,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-9737",
@@ -976875,7 +977387,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "P-3112",
+  "pull_reason": "Same place as P-3112 (UHS Primary Care — Endicott). UHS's own location page. Source: https://www.nyuhs.org/location-search/uhs-primary-care-endicott (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-9772",
@@ -978442,14 +978957,14 @@
   "address": "326 Main St, Kirkwood, NY",
   "phone": "607-286-5105",
   "source": "",
-  "description": "Auto transport / freight hauling company in Kirkwood. Dan's source flags it plainly: freight — not a bus or taxi service.",
+  "description": "Moves cars and freight in the Kirkwood area. Not a bus or taxi service.",
   "hours": "",
   "schedule": null,
   "lane": "Wholesale, Distribution & Logistics",
   "sub": "Trucking & freight",
   "delivery": null,
   "title": "Kirkwood Auto Transport",
-  "what": "Auto transport / freight hauling company in Kirkwood. Dan's source flags it plainly: freight — not a bus or taxi service.",
+  "what": "Moves cars and freight in the Kirkwood area. Not a bus or taxi service.",
   "who": "People needing a vehicle or freight moved",
   "website": "",
   "email": "",
@@ -978465,7 +978980,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "description_was": "Auto transport / freight hauling company in Kirkwood. Dan's source flags it plainly: freight — not a bus or taxi service.",
+  "what_was": "Auto transport / freight hauling company in Kirkwood. Dan's source flags it plainly: freight — not a bus or taxi service.",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): public text rewritten.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-9809",
@@ -1010594,7 +1011114,7 @@
   "name": "Robin's Family Childcare (Harpursville)",
   "category": "Daycare",
   "county": "Broome",
-  "town": "NY 13787 (place listings style the town Colesville - same road and ZIP; the OCFS record and the Harpursville school district govern)",
+  "town": "Harpursville",
   "address": "125 Hickox Rd, Harpursville, NY 13787 (place listings style the town Colesville - same road and ZIP; the OCFS record and the Harpursville school district govern)",
   "phone": "(607) 693-1369",
   "source": "",
@@ -1010621,7 +1011141,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+  "hide_street": true,
+  "town_was": "NY 13787 (place listings style the town Colesville - same road and ZIP; the OCFS record and the Harpursville school district govern)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-27766",
@@ -1016513,7 +1017038,10 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "merged_into": "P-14203",
+  "pull_reason": "Same place as P-14203 (United Health Services). UHS's own hospital page. Source: https://nyuhs.org/locations/uhs-binghamton-general-hospital (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-27905",
@@ -1050685,7 +1051213,11 @@
   "date_checked": "2026-12-22",
   "added": "2026-12-22",
   "entry_note": "Added from Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
-  "cross_shelved": "home-property-and-trades--radon-asbestos-and-waterproofing (Sarge D1 filing Dec 26)"
+  "cross_shelved": "home-property-and-trades--radon-asbestos-and-waterproofing (Sarge D1 filing Dec 26)",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "P-S1941",
@@ -1051988,7 +1052520,7 @@
   "county": "Broome",
   "address": "",
   "town": "",
-  "phone": "",
+  "phone": "1-800-898-7180 (automated case information, 24/7)",
   "website": "https://www.justice.gov/eoir/customer-service-initiatives",
   "source": "https://www.justice.gov/eoir/customer-service-initiatives",
   "checked_url": "https://www.justice.gov/eoir/customer-service-initiatives",
@@ -1052005,7 +1052537,10 @@
   "placed_by": "sarge-runt-dec24",
   "website_check": "Runt find (non-citizen), proven on official page https://www.justice.gov/eoir/customer-service-initiatives Dec 2026",
   "entry_note": "Program, not a walk-in place. Use the website to apply or find the office.",
-  "id": "P-R052"
+  "id": "P-R052",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): phone from justice.gov/eoir/customer-service-initiatives.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "name": "Report federal immigration-enforcement actions / immigrant workers' rights",

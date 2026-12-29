@@ -27175,7 +27175,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This registered family day care home is in Brownville. It cares for children 6 weeks to 12 years. Call (315) 408-3338 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "JE-0733",
@@ -39669,7 +39671,10 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersonhospice.org/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersonhospice.org/",
+  "pulled": true,
+  "merged_into": "JE-1877",
+  "pull_reason": "Same place as JE-1877 (Hospice of Jefferson County). A state label for Hospice of Jefferson County, same address. Source: https://www.jeffersonhospice.org/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-10041",
@@ -40596,23 +40601,23 @@
  },
  {
   "id": "JE-10067",
-  "name": "HCR Care Management SMH CMA",
+  "name": "HCR Home Care, care management",
   "category": "Counseling",
   "county": "Jefferson",
   "town": "Rochester",
-  "address": "85 Metro Park, Rochester, NY 14623",
-  "phone": "",
+  "address": "Serves Jefferson County",
+  "phone": "800-270-4904",
   "source": "",
   "description": "Mental Health Support Services",
-  "hours": "",
+  "hours": "Call ahead to confirm care management in Jefferson.",
   "schedule": null,
   "lane": "Mental Health",
   "sub": "Counseling",
   "delivery": null,
-  "title": "HCR Care Management SMH CMA",
+  "title": "HCR Home Care, care management",
   "what": "Mental Health Support Services",
   "who": "HCR Care Management, LLC",
-  "website": "",
+  "website": "https://www.hcrhealth.com",
   "email": "rventura@hcrhealth.com",
   "apply": "",
   "cost": "",
@@ -40624,9 +40629,15 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "name_was": "HCR Care Management SMH CMA",
+  "title_was": "HCR Care Management SMH CMA",
+  "address_was": "85 Metro Park, Rochester, NY 14623",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10068",
@@ -41223,8 +41234,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Group Residences for Adults With Disabilities, Adult Residential Care Homes, Group Homes for Children and Youth With Disabilities",
   "hours": "",
   "schedule": null,
@@ -41234,7 +41245,7 @@
   "title": "CR (Supervised Group Home)",
   "what": "Group Residences for Adults With Disabilities, Adult Residential Care Homes, Group Homes for Children and Youth With Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -41248,7 +41259,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10083",
@@ -41257,8 +41273,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Group Homes for Children and Youth With Disabilities, Adult Residential Care Homes, Group Residences for Adults With Disabilities",
   "hours": "",
   "schedule": null,
@@ -41268,7 +41284,7 @@
   "title": "IRA-C (1-8 Beds)",
   "what": "Group Homes for Children and Youth With Disabilities, Adult Residential Care Homes, Group Residences for Adults With Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -41282,7 +41298,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10085",
@@ -48049,12 +48070,12 @@
  },
  {
   "id": "JE-10252",
-  "name": "Lifeline Telephone - Cell Phone",
+  "name": "Lifeline free phone service (SafeLink)",
   "category": "Medical equipment",
   "county": "Jefferson",
   "town": null,
-  "address": "9700 N.W. 112th Avenue, Miami, FL 33178",
-  "phone": "(800)977-3768 (Main)",
+  "address": "National program, no local office.",
+  "phone": "800-723-3546 (sign up and plan changes)",
   "source": "",
   "description": "Low Income",
   "hours": "",
@@ -48062,10 +48083,10 @@
   "lane": "Rehabilitation & Daily Care",
   "sub": "Medical equipment",
   "delivery": null,
-  "title": "Lifeline Telephone - Cell Phone",
+  "title": "Lifeline free phone service (SafeLink)",
   "what": "Low Income",
   "who": "TracFone - Safelink Wireless",
-  "website": "https://m.tracfonewirelessinc.com/en/lifeline/",
+  "website": "https://www.safelinkwireless.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -48078,12 +48099,21 @@
    "rehabilitation-and-daily-care--medical-equipment",
    "starting-from-zero--a-phone-number"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "cross_shelved": [
    "starting-from-zero--a-phone-number"
   ],
-  "website_check": "found Dec 2026 no-website pass, own source: https://m.tracfonewirelessinc.com/en/lifeline/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://m.tracfonewirelessinc.com/en/lifeline/",
+  "name_was": "Lifeline Telephone - Cell Phone",
+  "title_was": "Lifeline Telephone - Cell Phone",
+  "phone_was": "(800)977-3768 (Main)",
+  "website_was": "https://m.tracfonewirelessinc.com/en/lifeline/",
+  "address_was": "9700 N.W. 112th Avenue, Miami, FL 33178",
+  "date_checked_was": "2026-12-23",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10253",
@@ -48335,7 +48365,9 @@
   ],
   "date_checked": "",
   "placed_by": "filing pass Dec 14 (unverified)",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Same national line as CaringInfo. \"End of Life Care\" is only a directory label. Source: https://allianceforcareathome.org/about/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-1026",
@@ -52740,7 +52772,7 @@
   "county": "Jefferson",
   "town": "Syracuse",
   "address": "750 East Adams Street, Syracuse, NY 13210",
-  "phone": "(315)-464-7078 (Main)",
+  "phone": "1-800-222-1222 (Poison Help line); 315-464-7078 (office, general questions)",
   "source": "",
   "description": "Aging services — Services: Poison Control",
   "hours": "",
@@ -52769,7 +52801,11 @@
   "moved_from": [
    "seniors--senior-benefits"
   ],
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.upstate.edu/poison/contact-us/index.php"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.upstate.edu/poison/contact-us/index.php",
+  "phone_was": "(315)-464-7078 (Main)",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): help line first, per upstate.edu/poison/contact-us/.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10365",
@@ -55801,23 +55837,23 @@
  },
  {
   "id": "JE-10440",
-  "name": "Telehealth Services",
+  "name": "VirtuMedex (telehealth)",
   "category": "Primary care",
   "county": "Jefferson",
   "town": "Franklin Square",
-  "address": "1230 Hempstead Tpke, Franklin Square, NY 11010",
-  "phone": "(888) 432-8885 (Main)",
+  "address": "Online (telehealth)",
+  "phone": "844-670-3287",
   "source": "",
   "description": "Telehealth Services",
-  "hours": "",
+  "hours": "Call ahead to confirm it serves your county.",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Primary care",
   "delivery": null,
-  "title": "Telehealth Services",
+  "title": "VirtuMedex (telehealth)",
   "what": "Telehealth Services",
   "who": "VirtuMedex",
-  "website": "https://www.virtumedex.com/contact-us/",
+  "website": "https://www.virtumedex.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -55829,10 +55865,19 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.virtumedex.com/contact-us/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.virtumedex.com/contact-us/",
+  "name_was": "Telehealth Services",
+  "title_was": "Telehealth Services",
+  "phone_was": "(888) 432-8885 (Main)",
+  "website_was": "https://www.virtumedex.com/contact-us/",
+  "address_was": "1230 Hempstead Tpke, Franklin Square, NY 11010",
+  "date_checked_was": "2026-12-23",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10442",
@@ -59838,7 +59883,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Dexter. It cares for children 6 weeks to 12 years. Call (315) 771-1561 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Dexter",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-1140",
@@ -70632,7 +70681,10 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://www.rootzllc.com/",
-  "refresh_card": true
+  "refresh_card": true,
+  "hide_street": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-1416",
@@ -75750,7 +75802,11 @@
   "address_was": "26216 Gould Corners Rd, Evans Mills, NY 13637-3337",
   "entry_note": "R1 Batches 083-086 | READY lane RL4 Dec 22",
   "what_was": "Home service or repair business in Evans Mills",
-  "date_checked_was": "2026-12-14"
+  "date_checked_was": "2026-12-14",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-1544",
@@ -75783,7 +75839,11 @@
    "pets-and-animals--pets-and-animals"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-1545",
@@ -90045,7 +90105,7 @@
  },
  {
   "id": "JE-1893",
-  "name": "THRIVE Wellness and Recovery (formerly Credo) — 1130 State St, Watertown (call ahead)",
+  "name": "THRIVE Wellness and Recovery, Watertown",
   "category": "Community centers",
   "county": "Jefferson",
   "town": "Watertown",
@@ -90094,10 +90154,10 @@
   "lane": "Clubs & Shared Interests",
   "sub": "Community centers",
   "delivery": null,
-  "title": "THRIVE Wellness and Recovery (formerly Credo) — 1130 State St, Watertown (call ahead)",
+  "title": "THRIVE Wellness and Recovery, Watertown",
   "what": "The listed site now presents as THRIVE Wellness & Recovery in Watertown, NY, offering crisis line services available 24 hours a day through its clinicians, plus Jefferson County crisis response services.",
   "who": "Children, adolescents, adults, families, and caregivers",
-  "website": "http://www.credocommunitycenter.com/",
+  "website": "https://thrivenny.com/residential/",
   "email": "",
   "apply": "Call (315) 782-1777 or email info@thrivenny.com. For 24/7 mobile crisis services in Jefferson County, call (315) 782-2327.",
   "cost": "Jefferson County crisis response service described as a 24-hour, free service (315-782-2327)",
@@ -90128,7 +90188,11 @@
    "clubs-and-shared-interests--community-centers"
   ],
   "refresh_card": true,
-  "fix_note": "Dec 28 Sarge (Otis part 18/17): Credo merged into THRIVE Wellness and Recovery July 1, 2024 (old name retired); off Community centers. This address isn't on a current THRIVE page, so call ahead."
+  "fix_note": "Dec 28 Sarge (Otis part 18/17): Credo merged into THRIVE Wellness and Recovery July 1, 2024 (old name retired); off Community centers. This address isn't on a current THRIVE page, so call ahead. Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "hide_street": true,
+  "search_refresh": true,
+  "title_was": "THRIVE Wellness and Recovery (formerly Credo) — 1130 State St, Watertown (call ahead)",
+  "website_was": "http://www.credocommunitycenter.com/"
  },
  {
   "id": "JE-1894",
@@ -92560,7 +92624,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This licensed group family day care home is in Watertown. It cares for children 6 weeks to 12 years. Call (315) 412-1297 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "JE-1953",
@@ -101158,7 +101224,11 @@
    "professional-and-business-services--professional-and-business-services"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-2153",
@@ -106440,7 +106510,11 @@
    "healthcare--oncology"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-2285",
@@ -111172,7 +111246,9 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Closed July 31, 2026 (wwnytv.com/2026/07/31/nurses-patients-voice-frustration-north-star-cuts). For bones and joints see JE-6639 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "JE-2395",
@@ -111859,7 +111935,10 @@
   "verification": "verified",
   "checked_url": "https://npiregistry.cms.hhs.gov/registry/provider-view/1598839540",
   "fix_note": "Verified Dec 26: NPI ESRD clinic at 19320, Watertown",
-  "search_refresh": true
+  "search_refresh": true,
+  "pulled": true,
+  "merged_into": "JE-7608",
+  "pull_reason": "Same place as JE-7608 (WATERTOWN DIALYSIS CENTER, LLC). Same phone; federal record certified September 2026 at 22571 Summit Dr. Source: https://www.freseniuskidneycare.com/dialysis-centers/New-York/8361 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-2410",
@@ -117296,7 +117375,9 @@
    "healthcare--hospitals"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "Old record, not a hospital. Mercy Hospital is gone. 315-782-0415 is Samaritan Home Health, card JE-3129. Source: https://samaritanhealth.com/?p=92 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-2528",
@@ -124837,7 +124918,8 @@
   "description_was": "Funeral or burial service in Watertown",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Dec 27 Sarge: card text called this daycare a funeral service; corrected."
+  "fix_note": "Dec 27 Sarge: card text called this daycare a funeral service; corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true
  },
  {
   "id": "JE-2706",
@@ -136181,7 +136263,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "259 Jb Wise Pl  Ste 104, Watertown, NY 13601-2587",
-  "phone": "315-755-1407",
+  "phone": "315-785-0308",
   "source": "",
   "description": "Nonprofit organization in Watertown",
   "hours": "",
@@ -136192,7 +136274,7 @@
   "title": "Thousand Islands Area Habitat For Humanity",
   "what": "Nonprofit organization in Watertown",
   "who": "",
-  "website": "http://tiahabitat.org/",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -136216,7 +136298,12 @@
     "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1994-09-26 (DOS ID 1854772; listed as “THOUSAND ISLANDS AREA HABITAT FOR HUMANITY, INC.”)."
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: http://tiahabitat.org/about"
+  "website_check": "found Dec 2026 no-website pass, own source: http://tiahabitat.org/about",
+  "website_was": "http://tiahabitat.org/",
+  "phone_was": "315-755-1407",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website removed (address was taken over by an unrelated site); phone 315-785-0308.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2982",
@@ -137674,7 +137761,9 @@
    "professional-and-business-services--professional-and-business-services"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "No business name, phone, website or source. Source: https://jefferson.resourcehubs.org/place/JE-3017 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-3018",
@@ -149566,7 +149655,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This licensed group family day care home is in Watertown. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Jefferson County DSS Child Care Assistance Program.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3312",
@@ -169612,7 +169703,9 @@
   "entry_note": "R1 Batches 087-090",
   "overview_was": "This registered family day care home is in La Fargeville. It cares for children 6 weeks to 12 years. Call (315) 836-6002 to ask about openings and hours. The state does not publish the home's street address; the provider can give it when you call. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected."
+  "fix_note": "Dec 27 Sarge (street repair): overview said the street isn't published; the state registry does publish it (desk re-check), so the sentence was corrected. Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "hide_street": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3859",
@@ -185496,7 +185589,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This licensed group family day care home is in Evans Mills. It cares for children 6 weeks to 12 years. Call (315) 408-2725 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Evans Mills, NY 13637",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4319",
@@ -185922,7 +186019,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Clayton. It cares for children 6 weeks to 12 years. Call (315) 777-1832 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Clayton, NY 13624",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4330",
@@ -186009,7 +186110,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Watertown. It cares for children 6 weeks to 12 years. Call (315) 857-6234 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Watertown, NY 13601",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4333",
@@ -186046,7 +186151,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Watertown. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency. Help paying for child care: Jefferson County DSS Child Care Assistance Program.",
   "address_was": "Watertown, NY 13601",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4334",
@@ -186187,7 +186296,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This licensed group family day care home is in Sackets Harbor. It cares for children 6 weeks to 12 years. Call (315) 955-2460 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Sackets Harbor, NY 13685",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4337",
@@ -186775,7 +186888,11 @@
   "name_was": "Munroe, Betsy",
   "title_was": "Munroe, Betsy",
   "what_was": "Child care center",
-  "date_checked_was": "2026-12-14"
+  "date_checked_was": "2026-12-14",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4352",
@@ -186824,7 +186941,10 @@
   "refresh_card": true,
   "overview": "This registered family day care home is in Lafargeville. It cares for children 6 weeks to 12 years. Call (315) 658-2726 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Lafargeville, NY 13656",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4354",
@@ -186918,7 +187038,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This licensed group family day care home is in Philadelphia. It cares for children 6 weeks to 12 years. Call (315) 854-6693 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Philadelphia, NY 13673",
-  "entry_note": "R1 Batches 091-093"
+  "entry_note": "R1 Batches 091-093",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4357",
@@ -187143,7 +187267,11 @@
   "overview": "This registered family day care home is in Theresa. It cares for children 6 weeks to 12 years. Call (315) 628-4937 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Theresa, NY 13691",
   "phone_was": "(315)628-4937",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4363",
@@ -187191,7 +187319,11 @@
   "overview": "This licensed group family day care home is in Calcium. It cares for children 6 weeks to 12 years. Call (315) 804-7618 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Calcium, NY 13616",
   "phone_was": "(315)804-7618",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4364",
@@ -187332,7 +187464,11 @@
   "overview": "This registered family day care home is in Watertown. It cares for children 6 weeks to 12 years. Call (315) 767-7397 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Watertown, NY 13601",
   "phone_was": "(315)767-7397",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4371",
@@ -187426,7 +187562,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Watertown. It cares for children 6 weeks to 12 years. Call (315) 778-1912 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Watertown, NY 13601",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4373",
@@ -187518,7 +187658,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Calcium. It cares for children 6 weeks to 12 years. Call (909) 479-9765 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Calcium, NY 13616",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4378",
@@ -187565,7 +187709,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Brownville. It cares for children 6 weeks to 12 years. Call (315) 785-1945 to ask about openings and hours. Help paying for child care: Broome County DSS Child Care Assistance Program. For other options, contact the Family Enrichment Network child care referral line, (607) 723-8313.",
   "address_was": "Brownville, NY 13615",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4379",
@@ -187705,7 +187853,11 @@
   "overview": "This licensed group family day care home is in Evans Mills. It cares for children 6 weeks to 12 years. Call (315) 783-9053 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Evans Mills, NY 13637",
   "phone_was": "(315)783-9053",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4384",
@@ -187797,7 +187949,11 @@
   "overview": "This licensed group family day care home is in Theresa. It cares for children 6 weeks to 12 years. Call (315) 804-4397 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Theresa, NY 13691",
   "phone_was": "(315)804-4397",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4386",
@@ -187834,7 +187990,11 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "This registered family day care home is in Watertown. It cares for children 6 weeks to 12 years. The state does not publish a phone number for this program; for help finding a seat, call CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency. Help paying for child care: Jefferson County DSS Child Care Assistance Program.",
   "address_was": "Watertown, NY 13601",
-  "entry_note": "R1 Batches 083-086"
+  "entry_note": "R1 Batches 083-086",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4387",
@@ -187882,7 +188042,11 @@
   "overview": "This licensed group family day care home is in Dexter. It cares for children 6 weeks to 12 years. Call (315) 771-8326 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Dexter, NY 13634",
   "phone_was": "(315)771-8326",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4388",
@@ -187931,7 +188095,11 @@
   "address_was": "Watertown, NY 13601",
   "phone_was": "(970)420-2399",
   "entry_note": "R1 Batches 094-096 | READY lane RL4 Dec 22",
-  "date_checked_was": "2026-12-14"
+  "date_checked_was": "2026-12-14",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4389",
@@ -187979,7 +188147,11 @@
   "overview": "This licensed group family day care home is in Watertown. It is newly licensed. It cares for children 6 weeks to 12 years. Call (315) 804-0988 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Watertown, NY 13601",
   "phone_was": "(315)804-0988",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4390",
@@ -188027,7 +188199,11 @@
   "overview": "This licensed group family day care home is in Carthage. It cares for children 6 weeks to 12 years. Call (680) 223-8726 to ask about openings and hours. Help paying for child care: Jefferson County DSS Child Care Assistance Program. For other options, contact CAPC's Jefferson-Lewis Childcare Project, the county's child care referral agency.",
   "address_was": "Carthage, NY 13619",
   "phone_was": "(680)223-8726",
-  "entry_note": "R1 Batches 094-096"
+  "entry_note": "R1 Batches 094-096",
+  "hide_street": true,
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-4400",
@@ -194272,7 +194448,11 @@
    "addiction-and-recovery--recovery-housing"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4554",
@@ -194410,7 +194590,11 @@
    "Narcan training and kit distribution"
   ],
   "checked_url": "https://thrivenny.com",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4556",
@@ -194465,7 +194649,11 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4557",
@@ -194540,7 +194728,10 @@
    "addiction-and-recovery--recovery-housing"
   ],
   "refresh_card": true,
-  "entry_note": "R4 held shelf additions (Jefferson) Dec 22"
+  "entry_note": "R4 held shelf additions (Jefferson) Dec 22",
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "search_refresh": true
  },
  {
   "id": "JE-4558",
@@ -242180,11 +242371,18 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "safety-and-crisis-help--crisis-lines"
+   "safety-and-crisis-help--crisis-lines",
+   "safety-and-crisis-help--domestic-violence-services"
   ],
   "date_checked": "2026-12-23",
   "placed_by": "",
-  "website_check": "found Dec 2026 no-website pass, own source: https://home.army.mil/drum/contact/phone-directory"
+  "website_check": "found Dec 2026 no-website pass, own source: https://home.army.mil/drum/contact/phone-directory",
+  "shelves_was": [
+   "safety-and-crisis-help--crisis-lines"
+  ],
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): added to Domestic violence services shelf.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-5639",
@@ -285931,7 +286129,10 @@
   "overview": "Fresenius Kidney Care’s Watertown dialysis center provides dialysis care.",
   "checked_url": "https://www.freseniuskidneycare.com/dialysis-centers/new-york/8361",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Second card for the same dialysis center as JE-7608 (Dec 29, 2026, Sarge; Tally fixes)",
+  "merged_into": "JE-7608"
  },
  {
   "id": "JE-6659",
@@ -286432,11 +286633,11 @@
   "category": "Oral surgery",
   "county": "Jefferson",
   "town": "Watertown",
-  "address": "Watertown",
+  "address": "19472 US Route 11, Watertown, NY 13601",
   "phone": "(315) 755-6725",
-  "source": "https://novawatertownos.com",
+  "source": "",
   "description": "Medical / dental / clinic",
-  "hours": "",
+  "hours": "Call ahead to confirm hours.",
   "schedule": null,
   "lane": "Dental, Vision & Hearing",
   "sub": "Oral surgery",
@@ -286469,7 +286670,12 @@
     "Registered with the NYS Department of State as a domestic professional service limited liability company since 2019-09-18 (DOS ID 5623475; listed as “NOVA ORAL SURGERY AND DENTAL IMPLANTS, PLLC”)."
    ]
   },
-  "source_note": " | 2026-12-25 Runt (Verified), landed by Sarge: web address parked"
+  "source_note": " | 2026-12-25 Runt (Verified), landed by Sarge: web address parked",
+  "address_was": "Watertown",
+  "source_was": "https://novawatertownos.com",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): old website address now shows a stranger's ad; removed.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-6674",
@@ -297355,7 +297561,7 @@
   "phone": "(315) 778-1048",
   "source": "",
   "description": "Salon / barber / beauty",
-  "hours": "",
+  "hours": "Call ahead to confirm open times.",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Massage",
@@ -297363,7 +297569,7 @@
   "title": "Leeann's Therapeutic Massage A Healing Touch",
   "what": "Salon / barber / beauty",
   "who": "",
-  "website": "",
+  "website": "https://leeann.massagetherapy.com",
   "email": "",
   "apply": "",
   "cost": "",
@@ -297375,9 +297581,12 @@
   "shelves": [
    "personal-care--massage"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-6953",
@@ -299083,8 +299292,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "Suite 104, Watertown, NY 13601",
-  "phone": "(315) 785-0308",
-  "source": "https://tiahabitat.org/",
+  "phone": "315-785-0308",
+  "source": "",
   "description": "Category: Civic Organizations. TIA HABITAT FOR HUMANITY, INC. 259 J B Wise Place · Suite 104 · Watertown, NY 13601 · 315-785-0308 · https://tiahabitat.org/",
   "hours": "",
   "schedule": null,
@@ -299109,7 +299318,11 @@
   "date_checked": "2026-12-24",
   "placed_by": "",
   "website_was": "https://tiahabitat.org/",
-  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): tiahabitat.org redirects to a gambling site; link removed"
+  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1 (rows 52-87)): tiahabitat.org redirects to a gambling site; link removed Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website removed (address was taken over by an unrelated site); phone 315-785-0308.",
+  "source_was": "https://tiahabitat.org/",
+  "phone_was": "(315) 785-0308",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-7005",
@@ -300931,7 +301144,10 @@
    "pregnancy-and-new-parents--prenatal-care"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "merged_into": "JE-7456",
+  "pull_reason": "Same place as JE-7456 (ANDREA L COLE MIDWIFERY PC). Federal record updated December 2023; 1002 West St is only the mailing address. Source: https://npiregistry.cms.hhs.gov/provider-view/1558073585 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-7055",
@@ -303482,7 +303698,9 @@
    "community-organizations-leaders-and-groups--service-clubs"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "It is an old Airbnb rental from 2023, filed under Service clubs. Source: https://jefferson.resourcehubs.org/place/JE-7115 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-7116",
@@ -306178,8 +306396,10 @@
   },
   "verification": "verified",
   "checked_url": "https://data.ny.gov/Government-Finance/Active-Appearance-Enhancement-Licenses/y3u4-jbgh",
-  "fix_note": "Verified Dec 26: NYS DOS license, 15372 Lovers Lane Clayton, active to 2027-05",
-  "search_refresh": true
+  "fix_note": "Verified Dec 26: NYS DOS license, 15372 Lovers Lane Clayton, active to 2027-05 Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "search_refresh": true,
+  "hide_street": true,
+  "refresh_card": true
  },
  {
   "id": "JE-7189",
@@ -316450,8 +316670,9 @@
   "refresh_card": true,
   "verification": "verified",
   "checked_url": "https://npiregistry.cms.hhs.gov/registry/provider-view/1700471158",
-  "fix_note": "Verified Dec 26: NPI org at 1388 Cosgrove St, Watertown, 315-777-2749",
-  "search_refresh": true
+  "fix_note": "Verified Dec 26: NPI org at 1388 Cosgrove St, Watertown, 315-777-2749 Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "search_refresh": true,
+  "hide_street": true
  },
  {
   "id": "JE-7454",
@@ -317515,8 +317736,9 @@
   "refresh_card": true,
   "verification": "verified",
   "checked_url": "https://npiregistry.cms.hhs.gov/registry/provider-view/1255748331",
-  "fix_note": "Verified Dec 26: NPI org at 1218 Gill St, Watertown, 315-777-8053",
-  "search_refresh": true
+  "fix_note": "Verified Dec 26: NPI org at 1218 Gill St, Watertown, 315-777-8053 Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "search_refresh": true,
+  "hide_street": true
  },
  {
   "id": "JE-7476",
@@ -319327,20 +319549,20 @@
  },
  {
   "id": "JE-7513",
-  "name": "ITAGEGNEHOU GEDAMU DMD PLLC",
+  "name": "Aspen Dental, Watertown",
   "category": "Dentists",
   "county": "Jefferson",
   "town": "Watertown",
-  "address": "20991 ARSENAL STREET RD, WATERTOWN, NY 13601",
+  "address": "20991 Arsenal St, Watertown",
   "phone": "315-785-9620",
   "source": "",
   "description": "Dentist, General Practice",
-  "hours": "",
+  "hours": "Monday to Thursday 7 to 5, Friday 8 to 1.",
   "schedule": null,
   "lane": "Dental, Vision & Hearing",
   "sub": "Dentists",
   "delivery": null,
-  "title": "ITAGEGNEHOU GEDAMU DMD PLLC",
+  "title": "Aspen Dental, Watertown",
   "what": "Dentist, General Practice",
   "who": "",
   "website": "",
@@ -319355,7 +319577,7 @@
   "shelves": [
    "dental-vision-and-hearing--dentists"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -319375,7 +319597,13 @@
   },
   "town_was": "WATERTOWN",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "name_was": "ITAGEGNEHOU GEDAMU DMD PLLC",
+  "title_was": "ITAGEGNEHOU GEDAMU DMD PLLC",
+  "address_was": "20991 ARSENAL STREET RD, WATERTOWN, NY 13601",
+  "date_checked_was": "2026-12-14",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "search_refresh": true
  },
  {
   "id": "JE-7514",
@@ -319876,7 +320104,10 @@
   "placed_by": "",
   "town_was": "WATERTOWN",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "merged_into": "JE-2883",
+  "pull_reason": "Same place as JE-2883 (Deeney Orthodontics). Same address, phone and dentist. Source: https://npiregistry.cms.hhs.gov/provider-view/1457599516 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-7526",
@@ -321607,7 +321838,9 @@
   },
   "town_was": "WATERTOWN",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Closed. Samaritan's own notice: the imaging center closed March 5, 2021. Imaging moved to 1575 Washington St. Source: https://samaritanhealth.com/?p=15456 (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-7564",
@@ -322430,9 +322663,9 @@
   "title": "RUBENZAHL, KNUDSEN & ASSOCIATES PSYCH., SRVCS, P.C.",
   "what": "Psychologist",
   "who": "",
-  "website": "",
+  "website": "https://rkapsych.com",
   "email": "",
-  "apply": "",
+  "apply": "New appointments by referral only.",
   "cost": "",
   "cross": "",
   "cal": "",
@@ -322442,11 +322675,13 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "town_was": "WATERTOWN",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "search_refresh": true
  },
  {
   "id": "JE-7582",
@@ -323653,7 +323888,7 @@
   "phone": "315-779-2140",
   "source": "",
   "description": "Clinic/Center, End-Stage Renal Disease (ESRD) Treatment",
-  "hours": "",
+  "hours": "Monday to Saturday 6 AM to 9 PM.",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Dialysis",
@@ -323661,7 +323896,7 @@
   "title": "WATERTOWN DIALYSIS CENTER, LLC",
   "what": "Clinic/Center, End-Stage Renal Disease (ESRD) Treatment",
   "who": "",
-  "website": "",
+  "website": "https://www.freseniuskidneycare.com/dialysis-centers/new-york/8361",
   "email": "",
   "apply": "",
   "cost": "",
@@ -323673,7 +323908,7 @@
   "shelves": [
    "healthcare--dialysis"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health facility list",
@@ -323693,7 +323928,10 @@
   },
   "town_was": "WATERTOWN",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "date_checked_was": "2026-12-14",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "search_refresh": true
  },
  {
   "id": "JE-7609",
@@ -343507,8 +343745,10 @@
   },
   "verification": "verified",
   "checked_url": "https://data.ny.gov/Government-Finance/Active-Appearance-Enhancement-Licenses/y3u4-jbgh",
-  "fix_note": "Verified Dec 26: NYS DOS license, 16871 Hilltop Ln Clayton, active to 2028-05",
-  "search_refresh": true
+  "fix_note": "Verified Dec 26: NYS DOS license, 16871 Hilltop Ln Clayton, active to 2028-05 Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address.",
+  "search_refresh": true,
+  "hide_street": true,
+  "refresh_card": true
  },
  {
   "id": "JE-8244",
@@ -359268,14 +359508,14 @@
   "address": "146 Arsenal St, Watertown, NY 13601",
   "phone": "",
   "source": "https://www.watertownymca.org/",
-  "description": "VOLUNTEER OPPORTUNITY: Lead fitness classes for community members, promoting healthy living and wellness. Volunteers should have a passion for fitness and the ability to motivate and guide participants. Listed on Samaritan Scout 0 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownymca.org/volunteer",
+  "description": "VOLUNTEER OPPORTUNITY: Lead fitness classes for community members, promoting healthy living and wellness. Volunteers should have a passion for fitness and the ability to motivate and guide participants. Details/sign-up: https://www.watertownymca.org/volunteer",
   "hours": "",
   "schedule": null,
   "lane": "Sports & Active Recreation",
   "sub": "Gyms",
   "delivery": null,
   "title": "Fitness Class Leader (Watertown Family YMCA)",
-  "what": "VOLUNTEER OPPORTUNITY: Lead fitness classes for community members, promoting healthy living and wellness. Volunteers should have a passion for fitness and the ability to motivate and guide participants. Listed on Samaritan Scout 0 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownymca.org/volunteer",
+  "what": "VOLUNTEER OPPORTUNITY: Lead fitness classes for community members, promoting healthy living and wellness. Volunteers should have a passion for fitness and the ability to motivate and guide participants. Details/sign-up: https://www.watertownymca.org/volunteer",
   "who": "",
   "website": "https://www.watertownymca.org/",
   "email": "",
@@ -359295,7 +359535,10 @@
   "website_status": "read in a browser Dec 15, 2026",
   "refresh_card": true,
   "address_was": "119 Washington St, Watertown",
-  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownymca.org/locations"
+  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownymca.org/locations Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "description_was": "VOLUNTEER OPPORTUNITY: Lead fitness classes for community members, promoting healthy living and wellness. Volunteers should have a passion for fitness and the ability to motivate and guide participants. Listed on Samaritan Scout 0 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownymca.org/volunteer",
+  "what_was": "VOLUNTEER OPPORTUNITY: Lead fitness classes for community members, promoting healthy living and wellness. Volunteers should have a passion for fitness and the ability to motivate and guide participants. Listed on Samaritan Scout 0 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownymca.org/volunteer",
+  "search_refresh": true
  },
  {
   "id": "JE-8651",
@@ -359306,14 +359549,14 @@
   "address": "154 Stone Street, Watertown",
   "phone": "315-788-1340",
   "source": "http://www.scitechcenter.org",
-  "description": "VOLUNTEER OPPORTUNITY: Assist in presenting classes and workshops at the Sci-Tech Museum, engaging visitors with interactive science and technology demonstrations. Volunteers should be enthusiastic about STEM education and comfortable speaking to groups. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "description": "VOLUNTEER OPPORTUNITY: Assist in presenting classes and workshops at the Sci-Tech Museum, engaging visitors with interactive science and technology demonstrations. Volunteers should be enthusiastic about STEM education and comfortable speaking to groups. Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
   "hours": "",
   "schedule": null,
   "lane": "Shopping & Retail",
   "sub": "Discount stores",
   "delivery": null,
   "title": "Class/Workshop Presenter (Sci-Tech Center Of Northern Ny)",
-  "what": "VOLUNTEER OPPORTUNITY: Assist in presenting classes and workshops at the Sci-Tech Museum, engaging visitors with interactive science and technology demonstrations. Volunteers should be enthusiastic about STEM education and comfortable speaking to groups. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "what": "VOLUNTEER OPPORTUNITY: Assist in presenting classes and workshops at the Sci-Tech Museum, engaging visitors with interactive science and technology demonstrations. Volunteers should be enthusiastic about STEM education and comfortable speaking to groups. Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
   "who": "",
   "website": "http://www.scitechcenter.org",
   "email": "scitech@scitechcenter.org",
@@ -359331,7 +359574,12 @@
   "placed_by": "",
   "overview": "Sci-Tech Museum describes itself as “A Playground For Your Mind.”",
   "checked_url": "https://www.scitechcenter.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "description_was": "VOLUNTEER OPPORTUNITY: Assist in presenting classes and workshops at the Sci-Tech Museum, engaging visitors with interactive science and technology demonstrations. Volunteers should be enthusiastic about STEM education and comfortable speaking to groups. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "what_was": "VOLUNTEER OPPORTUNITY: Assist in presenting classes and workshops at the Sci-Tech Museum, engaging visitors with interactive science and technology demonstrations. Volunteers should be enthusiastic about STEM education and comfortable speaking to groups. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers"
  },
  {
   "id": "JE-8652",
@@ -359342,14 +359590,14 @@
   "address": "154 Stone Street, Watertown",
   "phone": "315-788-1340",
   "source": "http://www.scitechcenter.org",
-  "description": "VOLUNTEER OPPORTUNITY: Help manage the museum store, assisting with inventory, customer service, and sales. Volunteers should have good organizational skills and enjoy interacting with the public. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "description": "VOLUNTEER OPPORTUNITY: Help manage the museum store, assisting with inventory, customer service, and sales. Volunteers should have good organizational skills and enjoy interacting with the public. Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
   "hours": "",
   "schedule": null,
   "lane": "Shopping & Retail",
   "sub": "Discount stores",
   "delivery": null,
   "title": "Store Manager Assistant (Sci-Tech Center Of Northern Ny)",
-  "what": "VOLUNTEER OPPORTUNITY: Help manage the museum store, assisting with inventory, customer service, and sales. Volunteers should have good organizational skills and enjoy interacting with the public. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "what": "VOLUNTEER OPPORTUNITY: Help manage the museum store, assisting with inventory, customer service, and sales. Volunteers should have good organizational skills and enjoy interacting with the public. Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
   "who": "",
   "website": "http://www.scitechcenter.org",
   "email": "scitech@scitechcenter.org",
@@ -359367,7 +359615,12 @@
   "placed_by": "",
   "overview": "Sci-Tech Museum describes itself as a playground for your mind.",
   "checked_url": "https://www.scitechcenter.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "description_was": "VOLUNTEER OPPORTUNITY: Help manage the museum store, assisting with inventory, customer service, and sales. Volunteers should have good organizational skills and enjoy interacting with the public. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "what_was": "VOLUNTEER OPPORTUNITY: Help manage the museum store, assisting with inventory, customer service, and sales. Volunteers should have good organizational skills and enjoy interacting with the public. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers"
  },
  {
   "id": "JE-8653",
@@ -359378,14 +359631,14 @@
   "address": "154 Stone Street, Watertown",
   "phone": "315-788-1340",
   "source": "http://www.scitechcenter.org",
-  "description": "VOLUNTEER OPPORTUNITY: Assist in the construction and maintenance of interactive exhibits at the Sci-Tech Museum. Volunteers should have an interest in hands-on projects and basic skills in crafts or trades. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "description": "VOLUNTEER OPPORTUNITY: Assist in the construction and maintenance of interactive exhibits at the Sci-Tech Museum. Volunteers should have an interest in hands-on projects and basic skills in crafts or trades. Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
   "hours": "",
   "schedule": null,
   "lane": "Home, Property & Trades",
   "sub": "General contractors",
   "delivery": null,
   "title": "Exhibit Construction and Maintenance Volunteer (Sci-Tech Center Of Northern Ny)",
-  "what": "VOLUNTEER OPPORTUNITY: Assist in the construction and maintenance of interactive exhibits at the Sci-Tech Museum. Volunteers should have an interest in hands-on projects and basic skills in crafts or trades. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "what": "VOLUNTEER OPPORTUNITY: Assist in the construction and maintenance of interactive exhibits at the Sci-Tech Museum. Volunteers should have an interest in hands-on projects and basic skills in crafts or trades. Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
   "who": "",
   "website": "http://www.scitechcenter.org",
   "email": "scitech@scitechcenter.org",
@@ -359403,7 +359656,12 @@
   "placed_by": "",
   "overview": "Sci-Tech Museum describes itself as a playground for your mind.",
   "checked_url": "https://www.scitechcenter.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "description_was": "VOLUNTEER OPPORTUNITY: Assist in the construction and maintenance of interactive exhibits at the Sci-Tech Museum. Volunteers should have an interest in hands-on projects and basic skills in crafts or trades. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers",
+  "what_was": "VOLUNTEER OPPORTUNITY: Assist in the construction and maintenance of interactive exhibits at the Sci-Tech Museum. Volunteers should have an interest in hands-on projects and basic skills in crafts or trades. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.scitechcenter.org/about-us/volunteers"
  },
  {
   "id": "JE-8654",
@@ -359414,14 +359672,14 @@
   "address": "418 Washington Street, Watertown",
   "phone": "(315) 782-1823",
   "source": "https://vacjc.com/",
-  "description": "VOLUNTEER OPPORTUNITY: Volunteers at VAC provide comprehensive direct services to victims. Responsibilities include adhering to confidentiality agreements and completing a 40-hour NYSDOH approved training. Volunteers must undergo a background check. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
+  "description": "VOLUNTEER OPPORTUNITY: Volunteers at VAC provide comprehensive direct services to victims. Responsibilities include adhering to confidentiality agreements and completing a 40-hour NYSDOH approved training. Volunteers must undergo a background check. Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
   "hours": "Monday – Friday, 8:00am – 4:30pm",
   "schedule": null,
   "lane": "Government & Public Services",
   "sub": "County offices",
   "delivery": null,
   "title": "Volunteer (Victims Assistance Center of Jefferson County NY)",
-  "what": "VOLUNTEER OPPORTUNITY: Volunteers at VAC provide comprehensive direct services to victims. Responsibilities include adhering to confidentiality agreements and completing a 40-hour NYSDOH approved training. Volunteers must undergo a background check. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
+  "what": "VOLUNTEER OPPORTUNITY: Volunteers at VAC provide comprehensive direct services to victims. Responsibilities include adhering to confidentiality agreements and completing a 40-hour NYSDOH approved training. Volunteers must undergo a background check. Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
   "who": "",
   "website": "https://vacjc.com/",
   "email": "victimsassistancecenter@vacjc.com",
@@ -359455,7 +359713,11 @@
     }
    ]
   },
-  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+  "description_was": "VOLUNTEER OPPORTUNITY: Volunteers at VAC provide comprehensive direct services to victims. Responsibilities include adhering to confidentiality agreements and completing a 40-hour NYSDOH approved training. Volunteers must undergo a background check. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
+  "refresh_card": true,
+  "search_refresh": true,
+  "what_was": "VOLUNTEER OPPORTUNITY: Volunteers at VAC provide comprehensive direct services to victims. Responsibilities include adhering to confidentiality agreements and completing a 40-hour NYSDOH approved training. Volunteers must undergo a background check. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/"
  },
  {
   "id": "JE-8656",
@@ -359466,14 +359728,14 @@
   "address": "247 Factory Street, Watertown",
   "phone": "(315) 782-8440",
   "source": "https://www.watertownurbanmission.org/",
-  "description": "VOLUNTEER OPPORTUNITY: Provide support at the Care Center, assisting local non-profit agencies in delivering aid to those in need. Volunteers help with administrative tasks and client interaction. Listed on Samaritan Scout 0.3 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownurbanmission.org/donate",
+  "description": "VOLUNTEER OPPORTUNITY: Provide support at the Care Center, assisting local non-profit agencies in delivering aid to those in need. Volunteers help with administrative tasks and client interaction. Details/sign-up: https://www.watertownurbanmission.org/donate",
   "hours": "Monday - Friday: 8:30AM - 4:30PM",
   "schedule": null,
   "lane": "Community Organizations, Leaders & Groups",
   "sub": "Nonprofits",
   "delivery": null,
   "title": "Care Center Support Volunteer (Watertown Urban Mission)",
-  "what": "VOLUNTEER OPPORTUNITY: Provide support at the Care Center, assisting local non-profit agencies in delivering aid to those in need. Volunteers help with administrative tasks and client interaction. Listed on Samaritan Scout 0.3 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownurbanmission.org/donate",
+  "what": "VOLUNTEER OPPORTUNITY: Provide support at the Care Center, assisting local non-profit agencies in delivering aid to those in need. Volunteers help with administrative tasks and client interaction. Details/sign-up: https://www.watertownurbanmission.org/donate",
   "who": "",
   "website": "https://www.watertownurbanmission.org/",
   "email": "",
@@ -359494,7 +359756,12 @@
    "Fundraiser event with live music"
   ],
   "checked_url": "https://www.watertownurbanmission.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "description_was": "VOLUNTEER OPPORTUNITY: Provide support at the Care Center, assisting local non-profit agencies in delivering aid to those in need. Volunteers help with administrative tasks and client interaction. Listed on Samaritan Scout 0.3 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownurbanmission.org/donate",
+  "what_was": "VOLUNTEER OPPORTUNITY: Provide support at the Care Center, assisting local non-profit agencies in delivering aid to those in need. Volunteers help with administrative tasks and client interaction. Listed on Samaritan Scout 0.3 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownurbanmission.org/donate"
  },
  {
   "id": "JE-8657",
@@ -359540,14 +359807,14 @@
   "address": "247 Factory Street, Watertown",
   "phone": "(315) 782-8440 ext. 220 (volunteers); ext. 231 (clients)",
   "source": "https://www.watertownurbanmission.org/",
-  "description": "VOLUNTEER OPPORTUNITY: Deliver meals to seniors, enabling them to live safely and independently. Volunteers are responsible for ensuring timely and safe delivery of meals to designated addresses. Listed on Samaritan Scout 0.3 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownurbanmission.org/donate",
+  "description": "VOLUNTEER OPPORTUNITY: Deliver meals to seniors, enabling them to live safely and independently. Volunteers are responsible for ensuring timely and safe delivery of meals to designated addresses. Details/sign-up: https://www.watertownurbanmission.org/donate",
   "hours": "Monday - Friday: 8:30AM - 4:30PM",
   "schedule": null,
   "lane": "Community Organizations, Leaders & Groups",
   "sub": "Nonprofits",
   "delivery": null,
   "title": "Meals on Wheels Volunteer (Watertown Urban Mission)",
-  "what": "VOLUNTEER OPPORTUNITY: Deliver meals to seniors, enabling them to live safely and independently. Volunteers are responsible for ensuring timely and safe delivery of meals to designated addresses. Listed on Samaritan Scout 0.3 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownurbanmission.org/donate",
+  "what": "VOLUNTEER OPPORTUNITY: Deliver meals to seniors, enabling them to live safely and independently. Volunteers are responsible for ensuring timely and safe delivery of meals to designated addresses. Details/sign-up: https://www.watertownurbanmission.org/donate",
   "who": "",
   "website": "https://www.watertownurbanmission.org/",
   "email": "",
@@ -359568,7 +359835,12 @@
   "fill_note": "detail read from the org's own site",
   "phone_was": "(315) 782-8440",
   "date_checked_was": "2026-12-15",
-  "entry_note": "READY lane batch 1 Dec 22"
+  "entry_note": "READY lane batch 1 Dec 22",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "description_was": "VOLUNTEER OPPORTUNITY: Deliver meals to seniors, enabling them to live safely and independently. Volunteers are responsible for ensuring timely and safe delivery of meals to designated addresses. Listed on Samaritan Scout 0.3 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownurbanmission.org/donate",
+  "what_was": "VOLUNTEER OPPORTUNITY: Deliver meals to seniors, enabling them to live safely and independently. Volunteers are responsible for ensuring timely and safe delivery of meals to designated addresses. Listed on Samaritan Scout 0.3 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.watertownurbanmission.org/donate"
  },
  {
   "id": "JE-8659",
@@ -359691,7 +359963,7 @@
   "sub": "Fire departments",
   "delivery": null,
   "title": "Firefighter (Black River Fire Department Inc.)",
-  "what": "VOLUNTEER OPPORTUNITY: The Black River Fire Department, Inc. was originally organized as \"The Black River Fire Company No. 1\" September 4, 1890. It was then Incorporated as the same on January 3, 1891. Known today as the Black River Fire Department, Inc. The Black River Fire Department Incorporated, is an all volunteer fire department, located in the Village of Black River New York. The Black River Fire Department answers on average 100 to 130 calls per year. The Black River Fire Department, Inc. Provides fire protection to the Village of Black River and portions of the Town of LeRay, as well as provide mutual aid to surrounding fire departments. Volunteer Firefighter positions available. Want to help your neighbors and community, want to make new friends, want to be respected by your peers! Become a member of the Black River Volunteer Fire Dept. | Requirements: Minimum 18 years old and a resident of Black River, NY or surrounding area. Must pass a pre acceptance physical and background check, must be able to lift up to 50 pounds and perform all duties of a fire fighter. No training needed we will send you to the academy for training, Free. Click I want to learn more below and we'll contact you! | Categories: Firefighter, Department Support Listed on Samaritan Scout 6.1 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.makemeafirefighter.org/listing.html?s=firefighter-black-river-ny",
+  "what": "VOLUNTEER OPPORTUNITY: The Black River Fire Department, Inc. was originally organized as \"The Black River Fire Company No. 1\" September 4, 1890. It was then Incorporated as the same on January 3, 1891. Known today as the Black River Fire Department, Inc. The Black River Fire Department Incorporated, is an all volunteer fire department, located in the Village of Black River New York. The Black River Fire Department answers on average 100 to 130 calls per year. The Black River Fire Department, Inc. Provides fire protection to the Village of Black River and portions of the Town of LeRay, as well as provide mutual aid to surrounding fire departments. Volunteer Firefighter positions available. Want to help your neighbors and community, want to make new friends, want to be respected by your peers! Become a member of the Black River Volunteer Fire Dept. | Requirements: Minimum 18 years old and a resident of Black River, NY or surrounding area. Must pass a pre acceptance physical and background check, must be able to lift up to 50 pounds and perform all duties of a fire fighter. No training needed we will send you to the academy for training, Free. Click I want to learn more below and we'll contact you! | Categories: Firefighter, Department Support Details/sign-up: https://www.makemeafirefighter.org/listing.html?s=firefighter-black-river-ny",
   "who": "",
   "website": "https://www.brfdny.com",
   "email": "",
@@ -359710,7 +359982,11 @@
   "overview": "Black River Fire Department is based in Black River, NY.",
   "checked_url": "https://brfdny.com/",
   "fill_note": "detail read from the org's own site",
-  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "what_was": "VOLUNTEER OPPORTUNITY: The Black River Fire Department, Inc. was originally organized as \"The Black River Fire Company No. 1\" September 4, 1890. It was then Incorporated as the same on January 3, 1891. Known today as the Black River Fire Department, Inc. The Black River Fire Department Incorporated, is an all volunteer fire department, located in the Village of Black River New York. The Black River Fire Department answers on average 100 to 130 calls per year. The Black River Fire Department, Inc. Provides fire protection to the Village of Black River and portions of the Town of LeRay, as well as provide mutual aid to surrounding fire departments. Volunteer Firefighter positions available. Want to help your neighbors and community, want to make new friends, want to be respected by your peers! Become a member of the Black River Volunteer Fire Dept. | Requirements: Minimum 18 years old and a resident of Black River, NY or surrounding area. Must pass a pre acceptance physical and background check, must be able to lift up to 50 pounds and perform all duties of a fire fighter. No training needed we will send you to the academy for training, Free. Click I want to learn more below and we'll contact you! | Categories: Firefighter, Department Support Listed on Samaritan Scout 6.1 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://www.makemeafirefighter.org/listing.html?s=firefighter-black-river-ny"
  },
  {
   "id": "JE-8663",
@@ -359721,14 +359997,14 @@
   "address": "119 West Main St., Sackets Harbor",
   "phone": "(315) 646-3502",
   "source": "https://aanny.org/",
-  "description": "VOLUNTEER OPPORTUNITY: Volunteers are encouraged to assist at the gallery during events and open hours. Responsibilities include welcoming visitors, providing information about exhibits, and helping maintain a friendly atmosphere. This is a great opportunity to meet new people and engage with the community. Listed on Samaritan Scout 10.7 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://aanny.org/volunteering",
+  "description": "VOLUNTEER OPPORTUNITY: Volunteers are encouraged to assist at the gallery during events and open hours. Responsibilities include welcoming visitors, providing information about exhibits, and helping maintain a friendly atmosphere. This is a great opportunity to meet new people and engage with the community. Details/sign-up: https://aanny.org/volunteering",
   "hours": "May, June, September, October: Friday, Saturday and Sunday, 10am-4pm; July and August: Sunday through Wednesday: 10am-4pm, Thursday, Friday, Saturday: 10am-7pm",
   "schedule": null,
   "lane": "Community Organizations, Leaders & Groups",
   "sub": "Associations",
   "delivery": null,
   "title": "Gallery Volunteer (Arts Association Of Northern New York Inc)",
-  "what": "VOLUNTEER OPPORTUNITY: Volunteers are encouraged to assist at the gallery during events and open hours. Responsibilities include welcoming visitors, providing information about exhibits, and helping maintain a friendly atmosphere. This is a great opportunity to meet new people and engage with the community. Listed on Samaritan Scout 10.7 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://aanny.org/volunteering",
+  "what": "VOLUNTEER OPPORTUNITY: Volunteers are encouraged to assist at the gallery during events and open hours. Responsibilities include welcoming visitors, providing information about exhibits, and helping maintain a friendly atmosphere. This is a great opportunity to meet new people and engage with the community. Details/sign-up: https://aanny.org/volunteering",
   "who": "",
   "website": "https://aanny.org/",
   "email": "",
@@ -359751,7 +360027,12 @@
    "Volunteer opportunities"
   ],
   "checked_url": "https://aanny.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): crew wording removed from the public text.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "description_was": "VOLUNTEER OPPORTUNITY: Volunteers are encouraged to assist at the gallery during events and open hours. Responsibilities include welcoming visitors, providing information about exhibits, and helping maintain a friendly atmosphere. This is a great opportunity to meet new people and engage with the community. Listed on Samaritan Scout 10.7 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://aanny.org/volunteering",
+  "what_was": "VOLUNTEER OPPORTUNITY: Volunteers are encouraged to assist at the gallery during events and open hours. Responsibilities include welcoming visitors, providing information about exhibits, and helping maintain a friendly atmosphere. This is a great opportunity to meet new people and engage with the community. Listed on Samaritan Scout 10.7 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://aanny.org/volunteering"
  },
  {
   "id": "JE-8664",
@@ -361054,7 +361335,10 @@
   },
   "town_was": "WATERTOWN",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "hide_street": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): street withheld, home address."
  },
  {
   "id": "JE-8697",
@@ -365084,7 +365368,11 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-8820",
@@ -365231,7 +365519,11 @@
     }
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "hide_street": true,
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-8824",
@@ -393347,16 +393639,16 @@
   "address": "",
   "phone": "833-852-6262",
   "source": "",
-  "description": "National Maternal Mental Health Hotline: community service service for pregnant people",
+  "description": "Free, confidential support by call or text for pregnant and new parents, 24/7, in English and Spanish. Not a crisis line.",
   "hours": "24/7",
   "schedule": null,
   "lane": "Mental Health",
   "sub": "Counseling",
   "delivery": null,
   "title": "National Maternal Mental Health Hotline",
-  "what": "National Maternal Mental Health Hotline: community service service for pregnant people",
+  "what": "Free, confidential support by call or text for pregnant and new parents, 24/7, in English and Spanish. Not a crisis line.",
   "who": "National Maternal Mental Health Hotline",
-  "website": "https://mchb.hrsa.gov",
+  "website": "https://mchb.hrsa.gov/national-maternal-mental-health-hotline",
   "email": "",
   "apply": "",
   "cost": "",
@@ -393368,9 +393660,16 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
-  "website_check": "found Dec 2026 no-website pass, own source: https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq"
+  "website_check": "found Dec 2026 no-website pass, own source: https://mchb.hrsa.gov/national-maternal-mental-health-hotline/faq",
+  "description_was": "National Maternal Mental Health Hotline: community service service for pregnant people",
+  "what_was": "National Maternal Mental Health Hotline: community service service for pregnant people",
+  "website_was": "https://mchb.hrsa.gov",
+  "date_checked_was": "2026-12-23",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9569",
@@ -395986,8 +396285,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities",
   "hours": "",
   "schedule": null,
@@ -395997,7 +396296,7 @@
   "title": "ARC Jefferson-St.Lawrence New York (The) — SUPPORT BROKER",
   "what": "Developmental Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -396011,7 +396310,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9669",
@@ -396020,8 +396324,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities",
   "hours": "",
   "schedule": null,
@@ -396031,7 +396335,7 @@
   "title": "ARC Jefferson-St.Lawrence New York (The) — Prevocational Services",
   "what": "Developmental Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -396045,7 +396349,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9670",
@@ -397174,8 +397483,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities",
   "hours": "",
   "schedule": null,
@@ -397185,7 +397494,7 @@
   "title": "Reimbursment/ Voucher/ Subsidy",
   "what": "Developmental Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -397204,7 +397513,12 @@
   "shelves_was": [
    "disability-and-accessibility--developmental-disability-services"
   ],
-  "entry_note": "Placements merged into master (Maxine audit, Dec 18)"
+  "entry_note": "Placements merged into master (Maxine audit, Dec 18)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9702",
@@ -397390,8 +397704,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities",
   "hours": "",
   "schedule": null,
@@ -397401,7 +397715,7 @@
   "title": "ARC Jefferson-St.Lawrence New York (The) — Individual Directed Goods and Services",
   "what": "Developmental Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -397415,7 +397729,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9708",
@@ -397534,8 +397853,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities",
   "hours": "",
   "schedule": null,
@@ -397545,7 +397864,7 @@
   "title": "ARC Jefferson-St.Lawrence New York (The) — Pathway to Employment",
   "what": "Developmental Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -397559,7 +397878,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9712",
@@ -399218,7 +399542,10 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.carthagehospital.com/about/our-values/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.carthagehospital.com/about/our-values/",
+  "pulled": true,
+  "merged_into": "JE-4452",
+  "pull_reason": "Same place as JE-4452 (CARTHAGE AREA HOSPITAL). The hospital's own site lists cardiology as one of its services. Source: https://carthagehospital.com (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-9757",
@@ -402408,11 +402735,11 @@
   "category": "Food pantries",
   "county": "Jefferson",
   "town": "Copenhagen",
-  "address": "River of Life Fellowship Church, 9871 Number Three Rd, Copenhagen, NY 13626",
-  "phone": "680-222-5183",
+  "address": "River of Life Fellowship Church, 9871 #3 Road, Copenhagen",
+  "phone": "315-376-8202 ext. 1 (call if you need food sooner)",
   "source": "https://www.lewiscountyopportunities.com/food-pantry-network",
   "description": "Food Pantries",
-  "hours": "3rd Wednesday 3:30-5:00 PM",
+  "hours": "3rd Wednesday of the month, 3:30 to 5 PM.",
   "schedule": null,
   "lane": "Food Assistance",
   "sub": "Food pantries",
@@ -402439,7 +402766,10 @@
   "hours_was": "Open: 3rd Wednesday of each month, 4-6PM",
   "phone_was": "(315) 376-8202 (Main)",
   "hours_note": "Moved from St. Mary's Church in Aug 2024. First visit each year needs an intake form.",
-  "entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+  "entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): per lewiscountyopportunities.com/food-pantry-network.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9854",
@@ -404005,8 +404335,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities Activity Centers",
   "hours": "",
   "schedule": null,
@@ -404016,7 +404346,7 @@
   "title": "DAY HABILITATION WITHOUT WALLS - SUPPLEMENTAL",
   "what": "Developmental Disabilities Activity Centers",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -404030,7 +404360,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9894",
@@ -404039,8 +404374,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Supported Employment",
   "hours": "",
   "schedule": null,
@@ -404050,7 +404385,7 @@
   "title": "Supported Employment (SEMP)",
   "what": "Supported Employment",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -404064,7 +404399,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9895",
@@ -404073,8 +404413,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities",
   "hours": "",
   "schedule": null,
@@ -404084,7 +404424,7 @@
   "title": "ARC Jefferson-St.Lawrence New York (The) — Fiscal Intermediary",
   "what": "Developmental Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -404098,7 +404438,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9896",
@@ -404388,8 +404733,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Respite Care",
   "hours": "",
   "schedule": null,
@@ -404399,7 +404744,7 @@
   "title": "ARC Jefferson-St.Lawrence New York (The) — Hourly respite",
   "what": "Respite Care",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -404413,7 +404758,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9907",
@@ -404457,8 +404807,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities",
   "hours": "",
   "schedule": null,
@@ -404468,7 +404818,7 @@
   "title": "ARC Jefferson-St.Lawrence New York (The) — Live in Caregiver",
   "what": "Developmental Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -404482,7 +404832,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9909",
@@ -404491,8 +404846,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities Activity Centers",
   "hours": "",
   "schedule": null,
@@ -404502,7 +404857,7 @@
   "title": "DAY HABILITATION SITE BASED",
   "what": "Developmental Disabilities Activity Centers",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -404518,7 +404873,11 @@
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "name_was": "DAY HABILITATION SITE BASED",
-  "refresh_card": true
+  "refresh_card": true,
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "search_refresh": true
  },
  {
   "id": "JE-9910",
@@ -404527,8 +404886,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Developmental Disabilities",
   "hours": "",
   "schedule": null,
@@ -404538,7 +404897,7 @@
   "title": "ARC Jefferson-St.Lawrence New York (The) — Community Transition Services",
   "what": "Developmental Disabilities",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -404553,7 +404912,12 @@
   ],
   "date_checked": "",
   "placed_by": "filing pass Dec 14 (unverified)",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9911",
@@ -404562,8 +404926,8 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "380 GAFFNEY DRIVE, PO BOX 41, WATERTOWN, NY 13601",
-  "phone": "",
-  "source": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "phone": "315-788-2730",
+  "source": "https://www.thearcjslc.org/",
   "description": "Home/Community Based Care Waiver Programs, Developmental Disabilities Social/Recreational Programs",
   "hours": "",
   "schedule": null,
@@ -404573,7 +404937,7 @@
   "title": "Waiver",
   "what": "Home/Community Based Care Waiver Programs, Developmental Disabilities Social/Recreational Programs",
   "who": "ARC JEFFERSON-ST.LAWRENCE NEW YORK (THE)",
-  "website": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "website": "https://www.thearcjslc.org/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -404587,7 +404951,12 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "website_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "source_was": "https://matthewpearceauthor.com/the-judas-protocol/",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): website was a novelist's book page; set to The Arc's own site.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9912",
@@ -407231,7 +407600,10 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "merged_into": "JE-4452",
+  "pull_reason": "Same place as JE-4452 (CARTHAGE AREA HOSPITAL). The hospital's own notice: therapy moved from 3 Bridge St to the main campus in March 2018. Source: https://www.carthagehospital.com/ (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "JE-9987",
@@ -409166,14 +409538,14 @@
   "address": "418 Washington Street, Watertown, NY 13601",
   "phone": "(315) 782-1823",
   "source": "https://vacjc.com/",
-  "description": "VOLUNTEER OPPORTUNITY: Interns assist staff with mental health services, rape crisis services, safe shelter operations, and community education. Internships are available for associates, bachelors, and masters level students. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
+  "description": "VOLUNTEER OPPORTUNITY: Interns assist staff with mental health services, rape crisis services, safe shelter operations, and community education. Internships are available for associates, bachelors, and masters level students. Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
   "hours": "Mon-Fri 8:00 AM-4:30 PM (closed 12:30-1:00 PM)",
   "schedule": [],
   "lane": "Government & Public Services",
   "sub": "County offices",
   "delivery": null,
   "title": "Intern (Victims Assistance Center of Jefferson County NY)",
-  "what": "VOLUNTEER OPPORTUNITY: Interns assist staff with mental health services, rape crisis services, safe shelter operations, and community education. Internships are available for associates, bachelors, and masters level students. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
+  "what": "VOLUNTEER OPPORTUNITY: Interns assist staff with mental health services, rape crisis services, safe shelter operations, and community education. Internships are available for associates, bachelors, and masters level students. Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
   "who": "",
   "website": "https://vacjc.com/",
   "email": "",
@@ -409207,7 +409579,11 @@
     }
    ]
   },
-  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15"
+  "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
+  "description_was": "VOLUNTEER OPPORTUNITY: Interns assist staff with mental health services, rape crisis services, safe shelter operations, and community education. Internships are available for associates, bachelors, and masters level students. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/",
+  "refresh_card": true,
+  "search_refresh": true,
+  "what_was": "VOLUNTEER OPPORTUNITY: Interns assist staff with mental health services, rape crisis services, safe shelter operations, and community education. Internships are available for associates, bachelors, and masters level students. Listed on Samaritan Scout 0.2 miles from Watertown, NY (Dan's 20-mile search). Details/sign-up: https://vacjc.com/get-involved/internships-and-volunteering/"
  },
  {
   "id": "JE-10485",
@@ -417257,7 +417633,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: http://www.ncortho.com/meet-the-providers/physical-medicine-rehab/"
+  "website_check": "found Dec 2026 no-website pass, own source: http://www.ncortho.com/meet-the-providers/physical-medicine-rehab/",
+  "pulled": true,
+  "pull_reason": "Closed July 31, 2026 (wwnytv.com/2026/07/31/nurses-patients-voice-frustration-north-star-cuts). For bones and joints see JE-6639 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "JE-10874",
@@ -419172,7 +419550,9 @@
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 32770",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.ncortho.com/in-the-news/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.ncortho.com/in-the-news/",
+  "pulled": true,
+  "pull_reason": "Closed July 31, 2026 (wwnytv.com/2026/07/31/nurses-patients-voice-frustration-north-star-cuts). For bones and joints see JE-6639 (Dec 29, 2026, Sarge; Tally DO FIRST fixes)"
  },
  {
   "id": "JE-10939",
@@ -443772,7 +444152,7 @@
   "county": "Jefferson",
   "address": "",
   "town": "",
-  "phone": "",
+  "phone": "1-800-898-7180 (automated case information, 24/7)",
   "website": "https://www.justice.gov/eoir/customer-service-initiatives",
   "source": "https://www.justice.gov/eoir/customer-service-initiatives",
   "checked_url": "https://www.justice.gov/eoir/customer-service-initiatives",
@@ -443789,7 +444169,10 @@
   "placed_by": "sarge-runt-dec24",
   "website_check": "Runt find (non-citizen), proven on official page https://www.justice.gov/eoir/customer-service-initiatives Dec 2026",
   "entry_note": "Program, not a walk-in place. Use the website to apply or find the office.",
-  "id": "JE-R052"
+  "id": "JE-R052",
+  "fix_note": "Dec 29, 2026 (Sarge, Tally DO FIRST fixes): phone from justice.gov/eoir/customer-service-initiatives.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "name": "Report federal immigration-enforcement actions / immigrant workers' rights",
@@ -460333,7 +460716,7 @@
   "county": "Broome",
   "town": "",
   "address": "Statewide program, administered by the NYS Department of State",
-  "phone": "(855) 350-4595; 518-474-0709",
+  "phone": "(855) 350-4595; 518-474-7306",
   "source": "https://dos.ny.gov",
   "description": "Cost-free NYS Department of State program that helps victims of domestic violence, sexual assault, stalking, or human trafficking keep their actual address hidden from their perpetrator by using a substitute address in place of their real home, school, or work address. Named on the OVS Help for Crime Victims page.",
   "hours": "",
@@ -460344,9 +460727,9 @@
   "title": "NYS Address Confidentiality Program — Department of State",
   "what": "Cost-free NYS Department of State program that helps victims of domestic violence, sexual assault, stalking, or human trafficking keep their actual address hidden from their perpetrator by using a substitute address in place of their real home, school, or work address. Named on the OVS Help for Crime Victims page.",
   "who": "Victims of domestic violence, sexual assault, stalking, or human trafficking in New York State, including Broome County.",
-  "website": "https://dos.ny.gov",
+  "website": "https://dos.ny.gov/apply-address-confidentiality-program",
   "email": "",
-  "apply": "Call (855) 350-4595 or 518-474-0709 for information.",
+  "apply": "Call (855) 350-4595 or 518-474-7306 for information.",
   "cost": "Free.",
   "cross": "",
   "cal": "",
@@ -460365,7 +460748,12 @@
    "state-programs--rights-complaints-and-safety"
   ],
   "copied_from": "broome:P-885",
-  "fix_note": "Statewide program copied Dec 24 for a situation door; call ahead"
+  "fix_note": "Statewide program copied Dec 24 for a situation door; call ahead Dec 29, 2026 (Sarge, Tally DO FIRST fixes): fax number removed; numbers and link from dos.ny.gov/apply-address-confidentiality-program.",
+  "phone_was": "(855) 350-4595; 518-474-0709",
+  "apply_was": "Call (855) 350-4595 or 518-474-0709 for information.",
+  "website_was": "https://dos.ny.gov",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-S0002",
@@ -470564,8 +470952,11 @@
   "date_checked": "2026-12-24",
   "checked_url": "https://www.samhsa.gov/data/data-we-collect/n-sumhss-national-substance-use-and-mental-health-services-survey/national-directories",
   "county": "Jefferson",
-  "fix_note": "SAMHSA 2025 National Directory (N-SUMHSS); call ahead",
-  "search_refresh": true
+  "fix_note": "SAMHSA 2025 National Directory (N-SUMHSS); call ahead Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "search_refresh": true,
+  "hide_street": true,
+  "refresh_card": true,
+  "town": "Evans Mills"
  },
  {
   "id": "JE-SA02",
@@ -470582,8 +470973,11 @@
   "date_checked": "2026-12-24",
   "checked_url": "https://www.samhsa.gov/data/data-we-collect/n-sumhss-national-substance-use-and-mental-health-services-survey/national-directories",
   "county": "Jefferson",
-  "fix_note": "SAMHSA 2025 National Directory (N-SUMHSS); call ahead",
-  "search_refresh": true
+  "fix_note": "SAMHSA 2025 National Directory (N-SUMHSS); call ahead Dec 29, 2026 (Sarge, Tally DO FIRST fixes): street withheld: a place where people live; the program's own page prints no street.",
+  "search_refresh": true,
+  "hide_street": true,
+  "refresh_card": true,
+  "town": "Watertown"
  },
  {
   "id": "JE-SA03",
@@ -471085,6 +471479,32 @@
   "website": "https://www.watertown-ny.gov/departments/PoliceDepartment/PoliceFAQ",
   "source": "https://www.watertown-ny.gov/departments/PoliceDepartment/PoliceFAQ",
   "fix_note": "Dec 28: added from Dan situation batch chunk 1 (Deeds relay).",
+  "refresh_card": true
+ },
+ {
+  "id": "JE-S0183",
+  "name": "New York State Domestic and Sexual Violence Hotline",
+  "title": "New York State Domestic and Sexual Violence Hotline",
+  "category": "Domestic violence services",
+  "county": "Jefferson",
+  "address": "Statewide by phone, text, and chat",
+  "phone": "800-942-6906; text 844-997-2121",
+  "website": "https://opdv.ny.gov/survivors-victims",
+  "source": "https://opdv.ny.gov/survivors-victims",
+  "description": "Free and confidential, 24 hours a day, in most languages. Call 800-942-6906, text 844-997-2121, or chat at opdv.ny.gov/chat.",
+  "what": "Free and confidential, 24 hours a day, in most languages. Call 800-942-6906, text 844-997-2121, or chat at opdv.ny.gov/chat.",
+  "hours": "24/7",
+  "cost": "Free.",
+  "lane": "Safety & Crisis Help",
+  "sub": "Domestic violence services",
+  "shelves": [
+   "safety-and-crisis-help--domestic-violence-services",
+   "safety-and-crisis-help--sexual-assault-support",
+   "safety-and-crisis-help--crisis-lines"
+  ],
+  "date_checked": "2026-12-29",
+  "added": "2026-12-29",
+  "placed_by": "Sarge (Tally DO FIRST fixes, Dec 29, 2026)",
   "refresh_card": true
  }
 ]
