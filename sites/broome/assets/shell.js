@@ -174,3 +174,8 @@ var stuffB=$('#stuffBtn'),qxB=$('#brh-quick-exit');
 if(stuffB&&qxB&&!$('#sh-tour-btn')){var tourB=document.createElement('button');tourB.type='button';tourB.className='brhg-pill';tourB.id='sh-tour-btn';tourB.textContent='Show me around';tourB.onclick=startTour;qxB.parentNode.insertBefore(tourB,qxB)}
 if(q)q.addEventListener('input',function(){if(/^(new here|how does this work|how do i use this|nuevo aqu[ií]|c[oó]mo funciona)/i.test(q.value.trim()))note('Want a quick tour? Tap Show me around at the top of the page.')});
 })();
+/* Dec 28 Sarge (Tally U24): one skip link per page, pointing at the main content */
+(function(){function go(){try{var L=[].slice.call(document.querySelectorAll('a[href^="#"]')).filter(function(a){return /skip to (main )?content/i.test(a.textContent)});
+if(L.length>1)L.slice(1).forEach(function(a){a.parentNode&&a.parentNode.removeChild(a)});
+if(!L.length){var m=document.querySelector('main')||document.querySelector('[role=main]');if(!m)return;if(!m.id)m.id='main';var a=document.createElement('a');a.href='#'+m.id;a.textContent='Skip to main content';a.className='brh-skip';a.style.cssText='position:absolute;left:-9999px;top:0;z-index:100000;background:#fff;color:#000;padding:8px 12px;border:2px solid #000';a.addEventListener('focus',function(){a.style.left='8px'});a.addEventListener('blur',function(){a.style.left='-9999px'});document.body.insertBefore(a,document.body.firstChild)}}catch(e){}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();

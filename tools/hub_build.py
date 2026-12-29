@@ -113,7 +113,7 @@ def card(r):
     r = public(r)
     t = tel(r.get('phone'))
     body = ''
-    if r.get('what') or r.get('description'): body += f'<p>{e(r.get("what") or r.get("description"))}</p>'
+    if r.get('what') or r.get('description'): body += f'<p>{e(clean_import(r.get("what") or r.get("description") or ""))}</p>' if clean_import(r.get("what") or r.get("description") or "") else ''
     if r.get('address'): body += f'<p>{e(r["address"])}</p>'
     s = r.get('sms') or {}
     sms_ok = bool(re.fullmatch(r'\d{3,10}', str(s.get('to', ''))))
@@ -237,7 +237,7 @@ def place_data(c, M):
         r = public(r0)
         x = {k: r.get(k) for k in keep if r.get(k)}
         if not x.get('apply') and str(r.get('how') or '').strip() and not re.search(r'\b(911|988|741741)\b', r['how']): x['apply'] = r['how'].strip()  # Dec 20 Otis: S19 records carry steps in 'how'; publish them
-        _w = (r.get('overview') or r.get('what') or '').strip()
+        _w = clean_import(r.get('overview') or r.get('what') or '').strip()
         _sub = bool(_w) and len(_w) >= 100 and not GENERIC_WHAT.search(_w)
         x['tier'] = 'deep' if (r.get('services') or r.get('hours') or r.get('schedule') or (r.get('who') or '').strip() or r.get('apply') or _sub) else 'basic'
         if r0.get('official'): x['official'] = r0['official']
@@ -364,14 +364,14 @@ def search_add(c, M):
         if r and not x.get('_added'):
             r = public(r); x['title'] = r.get('name') or r['id']
             if r.get('search_refresh') or r.get('date_checked') == '2026-12-24' or byid[x['id']].get('hide_street'):  # Dec 27: flagged text rebuilt street-free
-                x['text'] = ' '.join(v for v in [r.get('what'), r.get('who'), r.get('address')] if v)
+                x['text'] = ' '.join(v for v in [clean_import(r.get('what') or ''), r.get('who'), r.get('address')] if v)
             if r.get('shelves'): x['shelf'] = _shelf(r); x['href'] = f"sub/{r['shelves'][0]}.html#r-{r['id']}"
     have = {x['id'] for x in X}; n = 0
     for r0 in M:
         if r0['id'] in have or r0.get('pulled'): continue  # Dec 21 Otis: every live listing is searchable, not only ones flagged 'added'
         r = public(r0); sh = (r.get('shelves') or [''])[0]
         X.append({'id': r['id'], 'title': r.get('name') or r['id'], 'shelf': _shelf(r), 'href': f'sub/{sh}.html#r-{r["id"]}', 'img': '',
-                  'text': ' '.join(v for v in [r.get('what'), r.get('address'), r.get('town')] if v), 'canSave': True, '_added': 1}); n += 1
+                  'text': ' '.join(v for v in [clean_import(r.get('what') or ''), r.get('address'), r.get('town')] if v), 'canSave': True, '_added': 1}); n += 1
     json.dump(X, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return n
 
@@ -442,6 +442,14 @@ def strip_gone_cards(c, M):
             if t2 != t: open(f, 'w', encoding='utf-8').write(t2); pages += 1
     return {'cards_removed': n, 'pages': pages}
 
+def clean_import(t):
+    t = re.sub(r';?\s*Vivery/AccessFood(?:\s+locationId\s+\d+)?', '', t)
+    t = re.sub(r';?\s*EPA FRS Registry ID \d+', '', t)
+    t = re.sub(r';?\s*EPA programs?:[^;.]*', '', t)
+    t = re.sub(r';?\s*lat -?\d+\.\d+,?\s*lng -?\d+\.\d+', '', t)
+    t = re.sub(r'\|[0-9a-f-]{36}\.svg', '', t)
+    t = re.sub(r'\s*;\s*;+', ';', t).strip(' ;')
+    return t
 def build(c):
     M = json.load(open(mpath(c), encoding='utf-8'))
     L = []
@@ -449,6 +457,9 @@ def build(c):
         if r.get('pulled'): continue
         # old values (<field>_was) stay in the master for the desk; they never ship in public data
         x = {k: v for k, v in public(r).items() if k not in FIELDS_EXTRA and not k.endswith('_was')}
+        # Dec 28 Sarge (Tally U26): import codes and registry ids never ship in public text
+        for f in ('what', 'description', 'overview'):
+            if isinstance(x.get(f), str): x[f] = clean_import(x[f])
         L.append(x)
     json.dump(L, open(f'sites/{c}/data/{c}/listings.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     out = {'county': c, 'listings': len(L)}
