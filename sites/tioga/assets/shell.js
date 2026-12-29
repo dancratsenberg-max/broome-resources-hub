@@ -18,6 +18,8 @@ window.BRH_SHELL={note:note,root:ROOT};
 /* Quick Exit: every page, every copy of the button (shell, floating, and the older #qx ones in reused pieces) */
 function quickExit(e){if(e)e.preventDefault();try{window.speechSynthesis&&speechSynthesis.cancel()}catch(_){}try{document.body.style.display='none';document.title='Weather'}catch(_){}location.replace(QUICK_EXIT_URL)}
 $$('#brh-quick-exit,[data-quick-exit],#qx,#qexit,.qxf').forEach(function(b){b.addEventListener('click',quickExit,true)});
+/* Dec 28 Sarge (Tally My List item 3): Quick Exit links drawn later (My List windows) also leave with location.replace, so Back can't return */
+document.addEventListener('click',function(e){var t=e.target&&e.target.closest&&e.target.closest('[data-quick-exit]');if(t&&!t.__qxBound)quickExit(e)},true);
 /* reused pieces that carry their own Quick Exit: hide the extra copy, the shell's is always first on the page */
 $$('#qx,#qexit,.qxf').forEach(function(b){if(!b.closest('#brh-shell'))b.style.display='none'});
 
@@ -83,7 +85,21 @@ var rs=$('#restoreStuff');if(rs)rs.addEventListener('change',function(){var f=rs
 var pr=$('#printStuff');if(pr)pr.addEventListener('click',function(){location.href='/tools/my-list.html'}); // live print/export (export47.js) until the new My List print lands
 var fg=$('#forgetStuff'),armed=0;if(fg)fg.addEventListener('click',function(){if(!armed){armed=1;fg.textContent='Tap again to erase everything on this device';msg('This removes your list, notes and plans from this device. Download them first if you want to keep them.');setTimeout(function(){armed=0;fg.textContent='Forget this device'},6000);return}
   try{if(window.BRHMyList)BRHMyList.setSavedIds([])}catch(_){} /* clears the list through the store; tombstones stay so nothing comes back */
-  Object.keys(brhKeys()).forEach(function(k){if(['brh_mylist','brh_deleted_ids_v1','brh_help_finder_migrated'].indexOf(k)<0)localStorage.removeItem(k)});msg('Done. Your list, notes and plans are gone from this device.');count();armed=0;fg.textContent='Forget this device'});
+  brhWipe(true);msg('Done. Your list, notes and plans are gone from this device.');count();armed=0;fg.textContent='Forget this device'});
+
+/* Dec 28 Sarge (Tally My List audit item 1): Forget this device erases everything the Hub saved on this device -
+   every localStorage and sessionStorage key (fms-*, pyd-*, hub_county and the saved-ID record included), offline page copies,
+   and the Hub's IndexedDB stores - and tells other open Hub tabs to drop what they hold (they clear and reload). */
+function brhWipe(tell){
+  try{localStorage.clear()}catch(_){}
+  try{sessionStorage.clear()}catch(_){}
+  try{if(window.caches&&caches.keys)caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})})}catch(_){}
+  try{if(window.indexedDB&&indexedDB.databases)indexedDB.databases().then(function(ds){ds.forEach(function(d){if(d&&d.name)indexedDB.deleteDatabase(d.name)})})}catch(_){}
+  if(tell){try{var bc=new BroadcastChannel('brh-wipe');bc.postMessage('wipe');bc.close()}catch(_){}
+    [1500,4000,7000].forEach(function(t){setTimeout(function(){try{localStorage.clear();sessionStorage.clear()}catch(_){}},t)})}
+}
+try{var brhBC=new BroadcastChannel('brh-wipe');brhBC.onmessage=function(e){if(e&&e.data==='wipe'){window.__brhWiped=true;brhWipe(false);setTimeout(function(){brhWipe(false);location.reload()},300)}}}catch(_){}
+window.addEventListener('pagehide',function(){if(window.__brhWiped){try{localStorage.clear()}catch(_){}}});
 
 /* Tools panel: one list for the whole site, data/tools.json */
 var toolsP=null;function loadTools(){if(toolsP)return;toolsP=fetch(ROOT+'/data/tools.json').then(function(r){return r.json()}).then(function(d){

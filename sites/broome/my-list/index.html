@@ -375,7 +375,7 @@ body{padding-top:0!important} #topbar{position:relative;z-index:60} #ml-back{fon
   <button class="tb-b" id="bGuide" data-tip="Guide" aria-pressed="false" aria-label="Guide"><span class="orb" aria-hidden="true"></span></button>
   <button class="tb-b hide-m" id="bShow" data-tip="Show desktop" aria-label="Show desktop"><svg class="i"><use href="#i-desktop"/></svg></button>
   <div class="clock hide-m" id="tbClock"></div>
-  <a class="tb-b exit" href="https://www.google.com/" data-tip="Quick Exit" aria-label="Quick Exit"><svg class="i"><use href="#i-x"/></svg></a>
+  <a class="tb-b exit" data-quick-exit href="https://www.google.com/" data-tip="Quick Exit" aria-label="Quick Exit"><svg class="i"><use href="#i-x"/></svg></a>
  </nav>
 
  <header id="topbar">
@@ -405,7 +405,7 @@ body{padding-top:0!important} #topbar{position:relative;z-index:60} #ml-back{fon
    <form class="ask" id="sfind" style="margin-bottom:4px"><label class="sr" for="sq">Search apps and the Hub</label><input id="sq" placeholder="Type an app, a tool, or what's going on"></form>
    <h3>APPS ON YOUR DESKTOP</h3><div class="sgrid" id="sapps"></div>
    <h3>HUB TOOLS (open on the Hub)</h3><div class="slist" id="stools"></div>
-   <div class="sfoot"><span class="soft" style="font-size:14px">Kept on this device. No account needed.</span><div class="row"><a class="btn sm" href="/"><svg class="i"><use href="#i-left"/></svg>Back to the Hub</a><a class="btn sm hot" href="https://www.google.com/">Quick Exit</a></div></div>
+   <div class="sfoot"><span class="soft" style="font-size:14px">Kept on this device. No account needed.</span><div class="row"><a class="btn sm" href="/"><svg class="i"><use href="#i-left"/></svg>Back to the Hub</a><a class="btn sm hot" data-quick-exit href="https://www.google.com/">Quick Exit</a></div></div>
   </div>
 
   <div id="ctx" role="menu" aria-label="Desktop menu"></div>
