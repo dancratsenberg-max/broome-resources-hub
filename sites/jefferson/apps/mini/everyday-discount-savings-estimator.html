@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="/assets/private-search.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Annual Discount Savings Estimator — Resource Hubs</title>
+  <link rel="stylesheet" href="/assets/hub-glass.css">
+  <style>
+    :root { --bg:#f4f7fb; --card:#ffffff; --ink:#0f172a; --muted:#475569; --accent:#1d4ed8; --accent-soft:#eff6ff; --border:#dbe4f0; --ok:#15803d; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; padding:16px; }
+    .hub-wrap { max-width:760px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:20px; padding:22px; box-shadow:0 8px 28px rgba(15,23,42,.06); }
+    .hub-kicker { display:inline-block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.04em; color:var(--accent); background:var(--accent-soft); border-radius:9999px; padding:4px 10px; margin-bottom:8px; }
+    h1 { font-size:24px; margin:0 0 8px; line-height:1.2; }
+    .hub-desc { color:var(--muted); margin:0 0 18px; font-size:15px; }
+    .hub-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-bottom:14px; }
+    label { display:block; font-size:13px; font-weight:600; margin-bottom:4px; color:var(--ink); }
+    input[type="text"], input[type="number"], textarea, select { width:100%; padding:10px 12px; border:1px solid #cbd5e1; border-radius:12px; font-size:15px; font-family:inherit; background:#fff; color:var(--ink); }
+    textarea { min-height:76px; resize:vertical; }
+    .hub-actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+    button { border:none; border-radius:9999px; padding:10px 16px; font-size:14px; font-weight:600; cursor:pointer; background:var(--accent); color:#fff; }
+    button.sec { background:#e2e8f0; color:var(--ink); }
+    .hub-check-item { display:flex; align-items:flex-start; gap:10px; padding:10px 12px; border:1px solid var(--border); border-radius:12px; margin-bottom:8px; background:#fafcff; cursor:pointer; }
+    .hub-check-item input { margin-top:3px; width:18px; height:18px; accent-color:var(--accent); }
+    .hub-progress { font-size:13px; font-weight:700; color:var(--ok); margin-bottom:10px; }
+    .hub-result { margin-top:14px; padding:14px; border-radius:14px; background:var(--accent-soft); border:1px solid #bfdbfe; font-size:15px; }
+    .hub-pill-row { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+    .hub-pill { border:1px solid #cbd5e1; background:#fff; color:var(--ink); border-radius:9999px; padding:6px 12px; font-size:13px; font-weight:600; cursor:pointer; }
+    .hub-pill.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .hub-card { border:1px solid var(--border); border-radius:14px; padding:12px 14px; margin-bottom:10px; background:#fff; }
+    .hub-card h3 { margin:0 0 4px; font-size:16px; }
+    .hub-card p { margin:0; font-size:14px; color:var(--muted); }
+    .hub-note { margin-top:14px; font-size:13px; color:var(--muted); border-top:1px solid var(--border); padding-top:10px; }
+    .hub-status { font-size:13px; color:var(--ok); margin-left:8px; align-self:center; }
+    @media print { .hub-actions, .hub-pill-row { display:none !important; } body { background:#fff; padding:0; } .hub-wrap { border:none; box-shadow:none; } }
+  </style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NJH55Q8RT1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  function gaClean(a){try{var u=new URL(a);Array.from(u.searchParams.keys()).forEach(function(k){if(!/^(utm_[a-z_]+|gclid|fbclid)$/.test(k))u.searchParams.delete(k)});u.hash='';return u.href}catch(e){return ''}}
+  gtag('js', new Date());
+  gtag('config', 'G-NJH55Q8RT1', {page_location: gaClean(location.href), page_referrer: gaClean(document.referrer)});
+</script>
+<script defer src="/assets/ga-actions.js"></script>
+<script defer src="/assets/telemetry.js"></script>
+<script src="/assets/settings-lite.js"></script>
+</head>
+<body>
+  <p style="max-width:760px;margin:0 auto 10px"><a href="/apps/" style="color:#1d4ed8;font-weight:600">&lsaquo; All tools</a> &middot; <a href="/index.html" style="color:#1d4ed8">Home</a></p>
+<main class="hub-wrap">
+    <span class="hub-kicker">Seniors And Veterans Discounts</span>
+    <h1>Annual Discount Savings Estimator</h1>
+    <p class="hub-desc">See how small recurring senior, veteran, or student discounts add up across a full year.</p>
+    <div id="app-root"></div>
+    <div class="hub-actions">
+      <button type="button" id="btn-save">Save to My List</button>
+      <button type="button" class="sec" id="btn-copy">Copy Summary</button>
+      <button type="button" class="sec" id="btn-print">Print</button>
+      <button type="button" class="sec" id="btn-reset">Reset</button>
+      <span class="hub-status" id="status-msg" aria-live="polite"></span>
+    </div>
+    <p class="hub-note">Free county/library/military discounts with $0 card fees usually beat paid discount clubs. Saved privately in your browser only. For urgent or emergency needs, use the Hub homepage Help block.</p>
+  </main>
+  <script>
+    (function() {
+      const APP_ID = "everyday-discount-savings-estimator";
+      const APP_TITLE = "Annual Discount Savings Estimator";
+      const MODE = "calc";
+      const CONFIG = {"fields": [["monthlySpend", "Typical monthly spend at qualifying places ($)", 180, "0", "10"], ["pctOff", "Average discount (%)", 10, "0", "1"], ["timesPerYear", "Annual one-time passes/admission savings ($)", 40, "0", "5"], ["cardFee", "Annual membership/card cost if any ($)", 0, "0", "5"]], "calc_type": "annual_discount"};
+      const STORE_KEY = 'brh_batch2_' + APP_ID;
+      const root = document.getElementById('app-root');
+      const statusMsg = document.getElementById('status-msg');
+
+      function say(t) {
+        statusMsg.textContent = t;
+        setTimeout(() => { if (statusMsg.textContent === t) statusMsg.textContent = ''; }, 2600);
+      }
+
+      function loadState() {
+        try { return JSON.parse(localStorage.getItem(STORE_KEY) || '{}'); } catch (e) { return {}; }
+      }
+      function saveState(s) {
+        try { localStorage.setItem(STORE_KEY, JSON.stringify(s)); } catch (e) {}
+      }
+
+      let state = loadState();
+      let summaryText = APP_TITLE;
+
+      function render() {
+        root.innerHTML = '';
+        if (MODE === 'checklist') {
+          const items = CONFIG.items;
+          if (!Array.isArray(state.checks)) state.checks = [];
+          const done = state.checks.filter(Boolean).length;
+          const prog = document.createElement('div');
+          prog.className = 'hub-progress';
+          prog.id = 'check-progress';
+          prog.textContent = done + ' of ' + items.length + ' checked';
+          root.appendChild(prog);
+          items.forEach((txt, idx) => {
+            const lbl = document.createElement('label');
+            lbl.className = 'hub-check-item';
+            const cb = document.createElement('input');
+            cb.type = 'checkbox';
+            cb.id = 'chk-' + idx;
+            cb.checked = !!state.checks[idx];
+            cb.addEventListener('change', () => {
+              state.checks[idx] = cb.checked;
+              saveState(state);
+              const d = state.checks.filter(Boolean).length;
+              prog.textContent = d + ' of ' + items.length + ' checked';
+              updateChecklistSummary();
+            });
+            const span = document.createElement('span');
+            span.textContent = txt;
+            lbl.appendChild(cb);
+            lbl.appendChild(span);
+            root.appendChild(lbl);
+          });
+          updateChecklistSummary();
+        } else if (MODE === 'builder') {
+          CONFIG.fields.forEach(([key, labelText, ph]) => {
+            const wrap = document.createElement('div');
+            wrap.style.marginBottom = '10px';
+            const l = document.createElement('label');
+            l.htmlFor = 'fld-' + key;
+            l.textContent = labelText;
+            const ta = document.createElement('textarea');
+            ta.id = 'fld-' + key;
+            ta.placeholder = ph || '';
+            ta.value = state[key] || '';
+            ta.addEventListener('input', () => {
+              state[key] = ta.value;
+              saveState(state);
+              updateBuilderSummary();
+            });
+            wrap.appendChild(l);
+            wrap.appendChild(ta);
+            root.appendChild(wrap);
+          });
+          updateBuilderSummary();
+        } else if (MODE === 'calc') {
+          const grid = document.createElement('div');
+          grid.className = 'hub-row';
+          const out = document.createElement('div');
+          out.className = 'hub-result';
+          out.id = 'calc-output';
+          CONFIG.fields.forEach(([key, labelText, defVal, minV, stepV]) => {
+            const wrap = document.createElement('div');
+            const l = document.createElement('label');
+            l.htmlFor = 'num-' + key;
+            l.textContent = labelText;
+            const inp = document.createElement('input');
+            inp.type = 'number';
+            inp.id = 'num-' + key;
+            inp.min = minV;
+            inp.step = stepV;
+            inp.value = (state[key] !== undefined ? state[key] : defVal);
+            inp.addEventListener('input', () => {
+              state[key] = parseFloat(inp.value) || 0;
+              saveState(state);
+              computeCalc(out);
+            });
+            wrap.appendChild(l);
+            wrap.appendChild(inp);
+            grid.appendChild(wrap);
+          });
+          root.appendChild(grid);
+          root.appendChild(out);
+          computeCalc(out);
+        } else if (MODE === 'picker') {
+          if (!state.active) state.active = {};
+          Object.entries(CONFIG.filters).forEach(([group, opts]) => {
+            const lbl = document.createElement('label');
+            lbl.textContent = group;
+            root.appendChild(lbl);
+            const row = document.createElement('div');
+            row.className = 'hub-pill-row';
+            opts.forEach((opt) => {
+              const b = document.createElement('button');
+              b.type = 'button';
+              b.className = 'hub-pill' + (state.active[group] === opt ? ' active' : '');
+              b.textContent = opt;
+              b.addEventListener('click', () => {
+                state.active[group] = (state.active[group] === opt ? '' : opt);
+                saveState(state);
+                render();
+              });
+              row.appendChild(b);
+            });
+            root.appendChild(row);
+          });
+          const chosen = Object.values(state.active).filter(Boolean);
+          const list = CONFIG.items.filter(it => chosen.every(tag => it.tags.includes(tag)));
+          const hdr = document.createElement('div');
+          hdr.className = 'hub-progress';
+          hdr.textContent = list.length + ' matching option(s)';
+          root.appendChild(hdr);
+          if (!list.length) {
+            const empty = document.createElement('div');
+            empty.className = 'hub-card';
+            empty.textContent = 'No exact match for that filter combo — tap an active chip to broaden results.';
+            root.appendChild(empty);
+          } else {
+            list.forEach(it => {
+              const c = document.createElement('div');
+              c.className = 'hub-card';
+              const h = document.createElement('h3');
+              h.textContent = it.name;
+              const p = document.createElement('p');
+              p.textContent = it.note;
+              c.appendChild(h);
+              c.appendChild(p);
+              root.appendChild(c);
+            });
+          }
+          summaryText = APP_TITLE + '\nFilters: ' + (chosen.join(', ') || 'All') + '\n' + list.map(i => '- ' + i.name + ': ' + i.note).join('\n');
+        }
+      }
+
+      function updateChecklistSummary() {
+        summaryText = APP_TITLE + '\n' + CONFIG.items.map((t, i) => (state.checks[i] ? '[x] ' : '[ ] ') + t).join('\n');
+      }
+
+      function updateBuilderSummary() {
+        summaryText = APP_TITLE + '\n' + CONFIG.fields.map(([k, l]) => l + ': ' + (state[k] || '(blank)')).join('\n');
+      }
+
+      function computeCalc(out) {
+        const v = (k, d) => (state[k] !== undefined ? Number(state[k]) : d);
+        const f = Object.fromEntries(CONFIG.fields.map(x => [x[0], Number(x[2])]));
+        let html = '';
+        let txt = '';
+        if (CONFIG.calc_type === 'discount_plan') {
+          const gross = v('examFee', f.examFee) + v('extraFee', f.extraFee);
+          const disc = Math.max(0, Math.min(100, v('discountPct', f.discountPct)));
+          const after = gross * (1 - disc / 100);
+          const m = Math.max(1, Math.round(v('months', f.months)));
+          const perMo = after / m;
+          html = '<strong>Estimated subtotal:</strong> $' + gross.toFixed(2) + ' &nbsp;|&nbsp; <strong>After ' + disc + '% discount:</strong> $' + after.toFixed(2) + '<br><strong>Estimated monthly over ' + m + ' mo:</strong> $' + perMo.toFixed(2);
+          txt = APP_TITLE + ': Gross $' + gross.toFixed(2) + ', After ' + disc + '% discount $' + after.toFixed(2) + ', Monthly (' + m + ' mo) $' + perMo.toFixed(2);
+        } else if (CONFIG.calc_type === 'gap_balance') {
+          const total = v('serviceFee', f.serviceFee) + v('dispositionFee', f.dispositionFee) + v('otherFee', f.otherFee);
+          const avail = v('available', f.available);
+          const gap = Math.max(0, total - avail);
+          html = '<strong>Total estimated cost:</strong> $' + total.toFixed(2) + '<br><strong>Remaining gap:</strong> $' + gap.toFixed(2) + (gap === 0 ? ' (covered by available funds)' : '');
+          txt = APP_TITLE + ': Total $' + total.toFixed(2) + ', Available $' + avail.toFixed(2) + ', Gap $' + gap.toFixed(2);
+        } else if (CONFIG.calc_type === 'total_with_tip') {
+          const base = v('baseCut', f.baseCut) + v('washStyle', f.washStyle);
+          const tip = base * (Math.max(0, v('tipPct', f.tipPct)) / 100);
+          const tr = v('transitCost', f.transitCost);
+          const total = base + tip + tr;
+          html = '<strong>Service:</strong> $' + base.toFixed(2) + ' &nbsp;|&nbsp; <strong>Tip:</strong> $' + tip.toFixed(2) + ' &nbsp;|&nbsp; <strong>Transit:</strong> $' + tr.toFixed(2) + '<br><strong>All-in trip total:</strong> $' + total.toFixed(2);
+          txt = APP_TITLE + ': All-in total $' + total.toFixed(2) + ' (Service $' + base.toFixed(2) + ', Tip $' + tip.toFixed(2) + ', Transit $' + tr.toFixed(2) + ')';
+        } else if (CONFIG.calc_type === 'annual_discount') {
+          const yr = (v('monthlySpend', f.monthlySpend) * 12) * (Math.max(0, v('pctOff', f.pctOff)) / 100) + v('timesPerYear', f.timesPerYear) - v('cardFee', f.cardFee);
+          html = '<strong>Estimated net annual savings:</strong> $' + yr.toFixed(2) + ' / year';
+          txt = APP_TITLE + ': Estimated net annual savings $' + yr.toFixed(2) + '/yr';
+        } else if (CONFIG.calc_type === 'bulk_split') {
+          const total = v('orderCost', f.orderCost) + v('feesTax', f.feesTax);
+          const n = Math.max(1, Math.round(v('members', f.members)));
+          const share = total / n;
+          const saved = v('retailEach', f.retailEach) - share;
+          html = '<strong>Cost per person (' + n + '):</strong> $' + share.toFixed(2) + '<br><strong>Estimated savings vs. retail:</strong> $' + saved.toFixed(2) + ' each';
+          txt = APP_TITLE + ': $' + share.toFixed(2) + ' per person (' + n + ' ways), savings $' + saved.toFixed(2) + ' each vs. retail';
+        } else if (CONFIG.calc_type === 'stack_savings') {
+          const afterSale = Math.max(0, v('origPrice', f.origPrice) - v('saleOff', f.saleOff));
+          const afterPct = afterSale * (1 - Math.max(0, Math.min(100, v('pctDiscount', f.pctDiscount))) / 100);
+          const finalCost = Math.max(0, afterPct - v('voucherAmt', f.voucherAmt));
+          const saved = Math.max(0, v('origPrice', f.origPrice) - finalCost);
+          html = '<strong>Estimated final out-of-pocket:</strong> $' + finalCost.toFixed(2) + '<br><strong>Total saved:</strong> $' + saved.toFixed(2);
+          txt = APP_TITLE + ': Final $' + finalCost.toFixed(2) + ' (Total saved $' + saved.toFixed(2) + ')';
+        }
+        out.innerHTML = html;
+        summaryText = txt;
+      }
+
+      document.getElementById('btn-save').addEventListener('click', () => {
+        if (window.BRHMyList && typeof window.BRHMyList.add === 'function') {
+          window.BRHMyList.add({ title: APP_TITLE, type: 'tool', subtitle: summaryText.slice(0, 140), sourceApp: 'Hub tools' });
+          say('Saved to My List.');
+        } else {
+          saveState(state);
+          say('Saved locally on this device.');
+        }
+      });
+      document.getElementById('btn-copy').addEventListener('click', () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(summaryText).then(() => say('Copied.')).catch(() => say('Copy unavailable.'));
+        } else {
+          say('Select and copy text manually.');
+        }
+      });
+      document.getElementById('btn-print').addEventListener('click', () => window.print());
+      document.getElementById('btn-reset').addEventListener('click', () => {
+        state = {};
+        try { localStorage.removeItem(STORE_KEY); } catch (e) {}
+        render();
+        say('Cleared.');
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
