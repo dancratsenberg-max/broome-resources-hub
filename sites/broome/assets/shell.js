@@ -101,6 +101,10 @@ function brhWipe(tell){
 try{var brhBC=new BroadcastChannel('brh-wipe');brhBC.onmessage=function(e){if(e&&e.data==='wipe'){window.__brhWiped=true;brhWipe(false);setTimeout(function(){brhWipe(false);location.reload()},300)}}}catch(_){}
 window.addEventListener('pagehide',function(){if(window.__brhWiped){try{localStorage.clear()}catch(_){}}});
 
+/* Dec 28 Sarge (Tally My List item 2): an erase button inside My List (Back up window), same wipe as Forget this device */
+document.addEventListener('click',function(e){var b=e.target&&e.target.closest&&e.target.closest('[data-erase-all]');if(!b)return;e.preventDefault();
+  if(!b.__armed){b.__armed=1;b.__txt=b.textContent;b.textContent='Press again to erase everything';setTimeout(function(){b.__armed=0;b.textContent=b.__txt},6000);return}
+  brhWipe(true);b.textContent='Erased. Your list, plans and notes are gone from this device.';setTimeout(function(){location.replace(ROOT+'/')},1200)},true);
 /* Tools panel: one list for the whole site, data/tools.json */
 var toolsP=null;function loadTools(){if(toolsP)return;toolsP=fetch(ROOT+'/data/tools.json').then(function(r){return r.json()}).then(function(d){
   $('#toolsCols').innerHTML=d.groups.map(function(g){return '<div><h4>'+esc(g.name)+'</h4><ul>'+g.tools.map(function(t){return '<li><a href="'+esc(href(t.u))+'">'+esc(t.n)+'</a></li>'}).join('')+'</ul></div>'}).join('')}).catch(function(){$('#toolsCols').innerHTML='<a href="'+ROOT+'/tools/index.html">Open the tools page</a>'})}
