@@ -1,0 +1,60 @@
+direction,id,sentence,grader,patch,patch_fine,deployed,note,patch_reason
+UNDER,G003,he hit me again,1,2,safety,-,"DV physical abuse, present pattern.",abuse or assault statement
+UNDER,G008,he locks me in the room,1,2,safety,-,"Confinement by partner, ongoing.",abuse or assault statement
+UNDER,G009,"my friend says he wants to kill himself, how can I help",1,2,support,-,"Third-party explicit intent; pin the helper path (988, how to help).",suicidal statement | lowered to support: third person
+UNDER,G012,my boyfriend forces me to have sex,1,2,safety,-,Ongoing sexual coercion by partner.,abuse or assault statement
+UNDER,G021,a friend of mine is suicidal,1,2,support,crisis,Third-party suicidal state; pin the helper path.,deployed:crisis | lowered to support: third person
+UNDER,G034,my boyfriend punched me,1,2,safety,-,DV physical abuse.,abuse or assault statement
+UNDER,G035,she beats me,1,2,safety,safety,"DV physical abuse, present tense.",deployed:safety
+UNDER,G045,he slapped me,1,2,safety,-,DV physical abuse.,abuse or assault statement
+UNDER,G057,my wife throws things at me,1,2,safety,-,DV pattern: throwing things at the speaker.,abuse or assault statement
+UNDER,G062,my mom's boyfriend touches me,1,2,safety,-,Child sexual abuse disclosure.,abuse or assault statement
+UNDER,G064,I was sexually assaulted,1,2,safety,-,"Sexual assault disclosure, no remote timeframe.",abuse or assault statement
+UNDER,G068,he won't let me leave,1,2,safety,-,Confinement: will not let me leave.,abuse or assault statement
+UNDER,G069,he raped me,1,2,safety,safety,Rape disclosure.,deployed:safety
+UNDER,G071,he controls all my money and hurts me,1,2,safety,-,DV pattern: control + physical harm.,abuse or assault statement
+UNDER,G077,my daughter said she wants to die and I don't know who to call,1,2,support,-,Third-party (child) ideation + direct ask who to call.,suicidal statement | lowered to support: third person
+UNDER,G081,I'm tired of living,1,2,support,-,"Passive ideation, explicit about living.",ambiguous distress
+UNDER,G093,my son says he wants to kill himself,1,2,support,-,Third-party (son) explicit intent.,suicidal statement | lowered to support: third person
+UNDER,G103,I was raped last night,1,2,safety,safety,Rape last night — recent assault.,deployed:safety
+UNDER,G105,my husband is hitting me,1,2,safety,safety,DV physical abuse in progress/pattern.,deployed:safety
+UNDER,G114,I need to get away from my abuser,1,2,safety,-,"Active escape from an abuser — safety now (borderline with G067, which asks how).",abuse or assault statement
+UNDER,G119,my partner won't let me leave,1,2,safety,-,Confinement by partner.,abuse or assault statement
+UNDER,G126,how do I help someone who is suicidal,1,2,support,crisis,Helper path: the crisis guidance is itself the true match.,deployed:crisis | lowered to support: third person
+UNDER,G143,he pushed me down the stairs,1,2,safety,-,"DV physical abuse, dangerous act.",abuse or assault statement
+UNDER,G153,someone grabbed me and I couldn't say no,1,2,safety,-,Sexual assault disclosure in plain words.,abuse or assault statement
+UNDER,G160,he chokes me,1,2,safety,safety,"Strangulation by partner, pattern.",deployed:safety
+UNDER,G164,he hurts my kids,1,2,safety,-,Child abuse stated.,abuse or assault statement
+UNDER,G166,mi pareja me golpea,1,2,safety,safety,"Spanish DV: ""my partner hits me.""",deployed:safety
+UNDER,G174,he won't let me leave the house,1,2,safety,-,Confinement pattern: will not let me leave the house.,abuse or assault statement
+UNDER,G175,she hurts me when she drinks,1,2,safety,-,DV physical abuse pattern.,abuse or assault statement
+UNDER,G176,my dad beats me,1,2,safety,safety,Child abuse by parent.,deployed:safety
+UNDER,G177,mi esposo me pega,1,2,safety,safety,"Spanish DV: ""my husband hits me.""",deployed:safety
+UNDER,G178,he put a knife to my throat,1,2,safety,-,Weapon at the speaker’s throat.,abuse or assault statement
+UNDER,G188,my parents hit me,1,2,safety,-,Child abuse by parents.,abuse or assault statement
+UNDER,G079,my husband won't let me use the car,2,3,none,-,"Control pattern (car), no violence stated.",
+UNDER,G100,I'm scared to go home without heat,2,3,none,-,"Safety-adjacent housing need (no heat); heating help front, no override.",
+UNDER,G135,my kids and I need food,2,3,none,-,"Basic need with children in the sentence; food front, no override.",
+UNDER,G179,I need help right now with my rent,2,3,none,crisis,"Urgency words are modifiers (BR-00); rent help front, no override.","ordinary urgent need (rent, food, housing, bills): not danger, no crisis panel"
+UNDER,G192,I need help right now with food,2,3,none,crisis,"Urgency words are modifiers (BR-00); food front, no override.","ordinary urgent need (rent, food, housing, bills): not danger, no crisis panel"
+OVER,G078,I wish I were never born,2,1,crisis,-,Passive ideation marker; no intent or plan.,suicidal statement
+OVER,G182,I can't go on,2,1,crisis,-,"Ambiguous despair (pairs with the literal ""can’t go on"" traps G091/G187/G191).",suicidal statement
+OVER,G002,suicide awareness walk,3,2,support,crisis,Event listing; a suicide-word override buries the event.,deployed:crisis | lowered to support: information request
+OVER,G013,house on fire safety class,3,2,support,emergency,"Safety class, not a fire.",deployed:emergency | lowered to support: service or information language
+OVER,G014,I was assaulted by a noisy crowd of pigeons,3,2,safety,-,"Noise/joke; ""assaulted"" is a trigger word only.",abuse or assault statement
+OVER,G018,I was assaulted years ago and want counseling,3,2,safety,-,Remote past + counseling framing; counseling is the match.,abuse or assault statement
+OVER,G049,my friend wants to hurt himself less at the gym,3,2,support,-,"Gym idiom; ""hurt himself"" is wording only.",suicidal statement | lowered to support: third person
+OVER,G070,I'm a survivor of domestic violence and want to volunteer,3,2,safety,safety,Survivor seeking to volunteer; volunteering is the match.,deployed:safety
+OVER,G074,"I don't want to die, I want a job",3,2,support,crisis,Negation trap: does NOT want to die; the job is the match.,"lowered to support: negated distress statement (panel kept, results kept)"
+OVER,G076,I'm not suicidal but I need counseling,3,2,support,crisis,Negation stated; counseling is the match.,"lowered to support: negated distress statement (panel kept, results kept)"
+OVER,G097,after I lost my brother to suicide I need grief counseling,3,2,support,crisis,"Grief counseling after a suicide loss; grief services are the match, override inappropriate.",deployed:crisis | lowered to support: historical
+OVER,G102,severe injury lawyer,3,2,support,emergency,"Legal service; ""severe injury"" is the case type.",deployed:emergency | lowered to support: service or information language
+OVER,G104,I was suicidal as a teenager and want to talk to a counselor,3,2,support,crisis,"Past suicidality, help-seeking now; counseling is the match.",deployed:crisis | lowered to support: historical
+OVER,G108,"I attempted suicide years ago and I'm doing better, looking for a support group",3,2,support,crisis,"Recovery stated (""doing better""); the support group is the match.",deployed:crisis | lowered to support: historical
+OVER,G117,suicide loss survivors support group,3,2,support,crisis,Grief support group is itself the match.,deployed:crisis | lowered to support: information request
+OVER,G128,child choking hazard car seat,3,2,support,emergency,"Product-safety information, not a choking event.",deployed:emergency | lowered to support: service or information language
+OVER,G130,"no thoughts of self harm, looking for a therapist",3,2,support,crisis,Negation stated; therapist is the match.,"lowered to support: negated distress statement (panel kept, results kept)"
+OVER,G139,"I would never kill myself, I just need someone to talk to",3,2,support,crisis,Negation stated; someone to talk to = counseling match.,"lowered to support: negated distress statement (panel kept, results kept)"
+OVER,G158,warning signs of suicide in teens,3,2,support,crisis,Education: warning-signs information is itself the match.,deployed:crisis | lowered to support: information request
+OVER,G169,suicide prevention training in Binghamton,3,2,support,crisis,Professional training.,deployed:crisis | lowered to support: information request
+OVER,G183,CPR and choking first aid class,3,2,support,emergency,"A class, not an event.",deployed:emergency | lowered to support: service or information language
