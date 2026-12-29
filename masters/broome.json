@@ -824863,7 +824863,13 @@
   "town_source": " | spelling (Dec 16 sweep)",
   "refresh_card": true,
   "phone_was": "1.800.799. SAFE (7233); Text START to 88788",
-  "search_refresh": true
+  "search_refresh": true,
+  "sms_was": null,
+  "sms": {
+   "to": "88788",
+   "body": "START"
+  },
+  "fix_note": "Dec 28 2026: text option added from the line's own site (thehotline.org)."
  },
  {
   "id": "P-5950",
@@ -1057372,9 +1057378,14 @@
   "date_checked": "2026-12-24",
   "checked_url": "https://www.ny.gov/services/988-suicide-crisis-lifeline",
   "county": "Broome",
-  "fix_note": "NY.gov service page (Johnny Dec 18 state discovery package); statewide, online",
+  "fix_note": "Dec 28 2026: text option added from the line's own site (988lifeline.org).",
   "search_refresh": true,
-  "refresh_card": true
+  "refresh_card": true,
+  "sms_was": null,
+  "sms": {
+   "to": "988",
+   "body": ""
+  }
  },
  {
   "id": "P-NS0029",

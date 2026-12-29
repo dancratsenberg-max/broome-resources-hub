@@ -132,14 +132,4 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
 })();
 </script>
 <script src="/assets/signin-bar.js" defer></script>
-<script defer src="/assets/place-from.js?v=20261217ae"></script><script defer src="/mylist-store.js"></script>
-<script>/* Dec 28 Sarge (Tally My List item 19): place pages get the same Save to My List button the category pages have */
-(function(){var id=decodeURIComponent((location.pathname.match(/\/place\/([^\/?#]+)/)||[])[1]||'');if(!/^[A-Za-z]{1,3}-[0-9A-Za-z-]+$/.test(id))return;
-function put(){var out=document.getElementById('wk-out');if(!out||out.querySelector('.brh-place-save')||/Loading/.test(out.textContent.slice(0,40)))return;
-var b=document.createElement('button');b.type='button';b.className='brh-place-save';b.setAttribute('aria-live','polite');b.style.cssText='margin:10px 0;padding:8px 14px;border-radius:999px;border:1px solid #b8860b;background:#fffaf0;color:#14213d;font-weight:700;cursor:pointer';
-function lab(){var on=false;try{on=window.BRHMyList&&BRHMyList.isSaved(id)}catch(e){}b.textContent=on?'\u2605 Saved to My List':'\u2606 Save to My List';b.setAttribute('aria-pressed',on?'true':'false')}
-b.addEventListener('click',function(){try{if(!window.BRHMyList){b.textContent='Saving works on the Hub itself';return}if(BRHMyList.isSaved(id)){BRHMyList.remove&&BRHMyList.remove(id)}else{BRHMyList.add(id)}}catch(e){}lab()});
-lab();var h=out.querySelector('h1');if(h&&h.parentNode)h.parentNode.insertBefore(b,h.nextSibling);else out.insertBefore(b,out.firstChild)}
-var mo=new MutationObserver(put);function go(){var out=document.getElementById('wk-out');if(out){mo.observe(out,{childList:true,subtree:true});put()}}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();</script>
-</body></html>
+<script defer src="/assets/place-from.js?v=20261217ae"></script></body></html>
