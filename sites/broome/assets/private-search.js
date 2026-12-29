@@ -4,6 +4,9 @@
    - An old link or bookmark that still says ?q= works: the words are read, then wiped from the address before anything else runs.
    - Page scripts keep using new URLSearchParams(location.search).get('q'); it is answered from the private copy.
    In page scripts, never write location.href='...?q='+words. Write BRH_GO('...?q='+encodeURIComponent(words)). */
+/* Dec 29 Sarge (Deeds filing: pages.dev -> canonical): the production pages.dev copy sends people to the county site. Query dropped on purpose (search words never travel in an address). Preview hosts are left alone. */
+try{if(location.hostname==='broome-resources-hub.pages.dev'){location.replace('https://broome.resourcehubs.org'+location.pathname+location.hash)}}catch(e){}
+
 (function (w, d, l, h) {
   'use strict';
   var Native = w.URLSearchParams;
