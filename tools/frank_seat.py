@@ -20,6 +20,7 @@ for p in pages:
     for l in lines:
         m = re.match(r'\s*-\s*([a-z_ ]+?):\s*(.*)', l)
         if m: f[m.group(1).strip()] = m.group(2).strip()
+    f['name'] = re.sub(r'\s*\(card:[^)]*\)', '', f['name'])
     ids = [i.strip() for i in f['listing_ids'].split(',')]
     path = f'staging/orgs/{c}/spec/{slug}.json'
     if c not in ('broome', 'tioga', 'jefferson'):
