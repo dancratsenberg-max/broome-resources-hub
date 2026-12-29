@@ -5294,7 +5294,9 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "JE-0184 (The Coal Docks Restaurant And Bar): CLOSED (proven) — a local news report states it closed in spring 2024, and its building is now JE-0185 Hometown Meals To-Go ( (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-0185",
@@ -5979,7 +5981,7 @@
   "title": "Captain Jack's",
   "what": "Restaurant in Cape Vincent",
   "who": "",
-  "website": "http://captainjacks.food90.com/",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -5992,7 +5994,10 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "website_was": "http://captainjacks.food90.com/",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-0204",
@@ -11504,7 +11509,9 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://thejohnstonhouserestaurant.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "JE-0346 (The Johnston House Restaurant): CLOSED (proven) — a 2018 news report said it would not reopen and a directory says permanently closed. Its building address, 507  (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-0347",
@@ -19616,7 +19623,9 @@
    "Private events"
   ],
   "checked_url": "https://foxys1000islands.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-0543",
@@ -21983,7 +21992,10 @@
    "Private events"
   ],
   "checked_url": "https://foxys1000islands.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-0542. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-0542"
  },
  {
   "id": "JE-0600",
@@ -26301,7 +26313,9 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "JE-0710 (Rusted Route Bar And Grill): CLOSED (proven) — a 2019 news report of its shutdown plus a directory marking it closed. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-0711",
@@ -37549,7 +37563,9 @@
    ]
   },
   "checked_url": "https://hi-lite.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-0987",
@@ -56119,7 +56135,9 @@
    "Obstetrics and gynecology"
   ],
   "checked_url": "https://www.albanymed.org/location/the-joyce-stock-snuggery-childbirth-center/",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "In Glens Falls, outside Jefferson County. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-10445",
@@ -66892,7 +66910,9 @@
   },
   "overview": "The website says the Clover Hospitality website is unavailable. It directs visitors to contact the restaurant by phone or email and redirects them to eatlocalrestaurants.com to find nearby restaurants.",
   "checked_url": "https://www.thesacketsboathouse.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-1317",
@@ -67240,7 +67260,10 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-1316. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-1316"
  },
  {
   "id": "JE-1325",
@@ -71775,7 +71798,7 @@
   "title": "Trolley Ice Cream",
   "what": "Restaurant in Henderson",
   "who": "",
-  "website": "http://Icecream.com/",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -71803,7 +71826,10 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "website_was": "http://Icecream.com/",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-1439",
@@ -77992,7 +78018,7 @@
   "what": "Construction or contracting business in Le Ray",
   "who": "",
   "website": "http://www.atlantictesting.com/",
-  "email": "",
+  "email": "jmarcelletta@atlantictesting.com",
   "apply": "",
   "cost": "",
   "cross": "",
@@ -78001,12 +78027,18 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "professional-and-business-services--engineers"
+   "professional-and-business-services--engineers",
+   "professional-and-business-services--professional-and-business-services"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "",
   "checked_url": "https://www.atlantictesting.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "professional-and-business-services--engineers"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-1594",
@@ -78638,7 +78670,7 @@
   "title": "Taco Bell",
   "what": "Restaurant in Evans Mills",
   "who": "",
-  "website": "https://tacobell.nl/",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -78651,7 +78683,10 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "website_was": "https://tacobell.nl/",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-1611",
@@ -89067,7 +89102,9 @@
    ]
   },
   "website_dead": "http://flashbackbrewing.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "JE-1865 (Flashback Brewing): CLOSED proven — two sources mark it closed / no longer in business (a 2019 news report covered its opening). (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-1866",
@@ -89103,7 +89140,9 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (page not found)",
   "website_dead": "http://koreanaboston.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "JE-1866 (Suk Hui Hi's): CLOSED proven — two directories mark it closed. Address split: 1303 State St (Hub + one directory) against 1301 on another. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-1867",
@@ -91652,7 +91691,7 @@
   "title": "Pizza Pit",
   "what": "Restaurant in Watertown",
   "who": "",
-  "website": "https://www.papajohns.co.uk/?utm_source=papajohns.com&utm_medium=referral",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -91665,7 +91704,10 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "website_was": "https://www.papajohns.co.uk/?utm_source=papajohns.com&utm_medium=referral",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-1926",
@@ -95077,7 +95119,9 @@
   "placed_by": "",
   "checked_url": "https://lynaturalbrows.com/calendar",
   "fill_note": "detail read from the org's own site",
-  "overview": "LyNatural Brows is a brow business in Watertown. Its page is for booking an appointment."
+  "overview": "LyNatural Brows is a brow business in Watertown. Its page is for booking an appointment.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2007",
@@ -99820,7 +99864,9 @@
   "website_dead": "http://www.alteribakery.com",
   "refresh_card": true,
   "overview": "Alteri's is Watertown's Italian bakery house, founded in 1971 and run from the Waterman Drive plant since December 1999. The plant at 981 Waterman Drive is a wholesale bakery that supplies bread and baked goods to stores and institutions; no walk-in retail counter is documented there. The family's retail doors are Alteri's Italian-American Market and Alteri's La Bella Dolce Gelateria, both at 948 Bradley Street. Phone (315) 782-4381. The old website alteribakery.com no longer loads. Checked 2026-12-20.",
-  "entry_note": "R1 Batch 073"
+  "entry_note": "R1 Batch 073",
+  "pulled": true,
+  "pull_reason": "JE-2115 (Alteri's Bakery): the carded bakery at 981 Waterman Dr is CLOSED proven (two directories mark it permanently closed). The family now runs Alteri's Italian Americ (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-2116",
@@ -102050,7 +102096,9 @@
   "date_checked": "2026-12-14",
   "placed_by": "",
   "checked_url": "https://tiltedkilt.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "JE-2168 (Tilted Kilt): CLOSED proven — a detailed news report (Nov 26, 2016) says the owners closed the Arsenal St location permanently after six years; a directory updat (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-2169",
@@ -106648,7 +106696,10 @@
    "Wellness packages"
   ],
   "checked_url": "https://marcyspaaestheticsinc.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-2282. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-2282"
  },
  {
   "id": "JE-2282",
@@ -106660,7 +106711,7 @@
   "phone": "315-782-4920",
   "source": "https://booking.mangomint.com/marcyspaaestheticsinc",
   "description": "Hair or beauty salon in Watertown",
-  "hours": "",
+  "hours": "Monday–Saturday: 9:00am–7:00pm; Sunday: 9:00am–5:00pm",
   "schedule": null,
   "lane": "Personal Care",
   "sub": "Hair salons",
@@ -106678,10 +106729,16 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "personal-care--hair-salons"
+   "personal-care--hair-salons",
+   "personal-care--spas"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "shelves_was": [
+   "personal-care--hair-salons"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2283",
@@ -108299,7 +108356,7 @@
   "title": "The Coffee Shop",
   "what": "Restaurant in Watertown",
   "who": "",
-  "website": "http://www.thecoffeeshopnyc.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -108314,7 +108371,10 @@
   "date_checked": "",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (403)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "website_was": "http://www.thecoffeeshopnyc.com",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2323",
@@ -109089,7 +109149,9 @@
    "personal-care--hair-salons"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2343",
@@ -109278,7 +109340,9 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "JE-2347 (Mike's Pig Pen): CLOSED proven — a TV news report (Aug 2021) reported its closure after the pandemic. Its last address is the one TacoJoy (JE-2372) now uses. WRO (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-2348",
@@ -110455,7 +110519,10 @@
   "website_status": "pulled: link now goes to an unrelated, spam or out-of-state site, Dec 29 2026",
   "source_was": "https://www.manestreetsalonwi.com",
   "refresh_card": true,
-  "fix_note": "Dec 29 2026: old website no longer belongs to this place; removed, call ahead."
+  "fix_note": "Dec 29 2026: old website no longer belongs to this place; removed, call ahead.",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-2342. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-2342"
  },
  {
   "id": "JE-2372",
@@ -121372,7 +121439,7 @@
   "title": "Lovida Nails",
   "what": "Hair or beauty salon in Watertown",
   "who": "",
-  "website": "",
+  "website": "https://locality.com/place/nails-lovida-watertown-ny",
   "email": "",
   "apply": "",
   "cost": "",
@@ -121400,7 +121467,9 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2614",
@@ -121420,7 +121489,7 @@
   "title": "Papa John's Pizza",
   "what": "Restaurant in Watertown",
   "who": "",
-  "website": "https://www.papajohns.co.uk/?utm_source=papajohns.com&utm_medium=referral",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -121433,7 +121502,10 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "website_was": "https://www.papajohns.co.uk/?utm_source=papajohns.com&utm_medium=referral",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2615",
@@ -125350,7 +125422,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "500 Newell St, Watertown, NY 13601-2428",
-  "phone": "",
+  "phone": "315-405-4239",
   "source": "https://www.maggiesontheriver.com",
   "description": "Restaurant in Watertown",
   "hours": "",
@@ -125386,7 +125458,9 @@
    ]
   },
   "website_check": "could not check from our checker 2026-12-14 (401)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2710",
@@ -125438,7 +125512,10 @@
    "Private parties and events"
   ],
   "checked_url": "https://1812ale.com",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-2709. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-2709"
  },
  {
   "id": "JE-2711",
@@ -131304,7 +131381,9 @@
    ]
   },
   "website_dead": "https://mrricksbakery.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "JE-2852 (Mr Rick's Bakery): CLOSED (proven) — WWNY reported its permanent closing in August 2019, and Yelp and MapQuest both say closed. Directories give its last facts:  (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-2853",
@@ -137095,7 +137174,9 @@
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "https://www.watertownmenus.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "JE-2993 | Vito's Gourmet | row 3234 | CLOSED proven. Sandwich and deli shop that was on Watertown's Public Square, in the Paddock Arcade | 3 Public Sq, Watertown, NY 1360 (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-2994",
@@ -137264,7 +137345,7 @@
   "title": "Johnny D's",
   "what": "Restaurant in Watertown",
   "who": "",
-  "website": "http://www.johnnydsrestaurant.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -137295,7 +137376,10 @@
    ]
   },
   "website_check": "could not check from our checker 2026-12-14 (503)",
-  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+  "website_was": "http://www.johnnydsrestaurant.com",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2999",
@@ -138338,7 +138422,7 @@
   "title": "Lettuce Feed You Inc",
   "what": "Restaurant in Watertown",
   "who": "",
-  "website": "https://www.lettucefeedyou.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -138363,7 +138447,10 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2015-11-03 (DOS ID 4844072; listed as “LETTUCE FEED YOU, LLC”)."
    ]
-  }
+  },
+  "website_was": "https://www.lettucefeedyou.com",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3023",
@@ -141301,7 +141388,9 @@
   "date_checked": "",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (403)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "pulled": true,
+  "pull_reason": "JE-3096 (The Paddock Club): CLOSED (proven) — a news report states it closed in September 2026 after 21 years, final event Sept 19, lease not renewed. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-3097",
@@ -149073,7 +149162,9 @@
    "Social Security disability"
   ],
   "checked_url": "https://mcvlaw.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "JE-3287 (MCV Law): CLOSED (proven — Watertown office) — the firm's own site says its Watertown office closed in October 2026; it now serves clients from Syracuse (511 Eas (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-3288",
@@ -153137,7 +153228,7 @@
   "title": "Rooster's Tavern",
   "what": "Arts and entertainment business in Lorraine",
   "who": "",
-  "website": "https://www.redroosterharlem.com/",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -153151,7 +153242,9 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "website_was": "http://www.redroosterharlem.com/artists"
+  "website_was": "http://www.redroosterharlem.com/artists",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3386",
@@ -154124,7 +154217,10 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-0986. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-0986"
  },
  {
   "id": "JE-3412",
@@ -156807,7 +156903,9 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "website_was": "https://www.tgifridays.com/locations/2728/fridays-watertown-new-york/"
+  "website_was": "https://www.tgifridays.com/locations/2728/fridays-watertown-new-york/",
+  "pulled": true,
+  "pull_reason": "JE-3481 | TGI Fridays | row 3258 | CLOSED proven. TGI Fridays chain restaurant that was in the Towne Center plaza off Arsenal Street | 21890 Towne Center Dr, Watertown, N (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-3483",
@@ -157684,7 +157782,7 @@
   "title": "Mrbeast Burger",
   "what": "Restaurant in Watertown",
   "who": "",
-  "website": "https://seasideonthepier.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -157697,7 +157795,10 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "website_was": "https://seasideonthepier.com",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3519",
@@ -157782,7 +157883,10 @@
   "date_checked": "2026-12-14",
   "placed_by": "",
   "checked_url": "https://www.olivegarden.com/locations/ny/watertown/watertown/1823?cmpid=br:og_ag:ie_ch:soc_ca:OGFB_sn:facebook_gt:watertown-ny-1823_pl:locurl_rd:1668",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-3787. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-3787"
  },
  {
   "id": "JE-3521",
@@ -158464,7 +158568,9 @@
    "Delivery"
   ],
   "checked_url": "https://www.bobevans.com/locations/watertown?utm_source=Yext&utm_medium=Listings&utm_campaign=Organic&y_source=1_MzY0NzIxOC03MTUtbG9jYXRpb24ud2Vic2l0ZQ==",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "JE-3537 (Bob Evans): CLOSED proven — remove from the live list . Its address is now the Popeyes at JE-3536. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-3539",
@@ -159651,7 +159757,10 @@
     }
    ]
   },
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-2613. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-2613"
  },
  {
   "id": "JE-3599",
@@ -160445,7 +160554,9 @@
     }
    ]
   },
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3622",
@@ -160779,7 +160890,9 @@
   "date_checked": "",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (520)",
-  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+  "pulled": true,
+  "pull_reason": "JE-3629 (Ponderosa): CLOSED proven — remove from the live list . The card's t.co link does not load and its phone appears nowhere. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-3630",
@@ -162207,7 +162320,9 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "JE-3666 (Denny's): CLOSED proven — remove from the live list . The card's URL points to a NY location list that no longer includes Watertown. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-3667",
@@ -162519,7 +162634,7 @@
   "what": "Accountant business in Watertown",
   "who": "",
   "website": "http://bcpllc.com",
-  "email": "",
+  "email": "eab@bcpllc.com",
   "apply": "",
   "cost": "",
   "cross": "",
@@ -162537,7 +162652,9 @@
   "overview": "The page is for Bowers Accountants & Advisors. The text does not describe its services or identify a location.",
   "address_was": "1120 Commerce Park Dr E, Watertown, NY 13601-2277",
   "date_checked_was": "2026-12-15",
-  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)"
+  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3674",
@@ -164819,7 +164936,9 @@
    ]
   },
   "checked_url": "https://www.winningpromotionsllc.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3731",
@@ -164937,7 +165056,10 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2021-06-01 (DOS ID 6026095; listed as “WINNING PROMOTIONS & EMBROIDERY LLC”)."
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-3730. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-3730"
  },
  {
   "id": "JE-3734",
@@ -167228,7 +167350,9 @@
    ]
   },
   "checked_url": "https://www.olivegarden.com/locations/ny/watertown/watertown/1823",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-3788",
@@ -168824,7 +168948,7 @@
   "what": "Park and picnic area in La Fargeville",
   "who": "",
   "website": "https://racecanam.com/",
-  "email": "",
+  "email": "canamspeedway@gmail.com",
   "apply": "",
   "cost": "",
   "cross": "",
@@ -168840,7 +168964,8 @@
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://www.chapmanscanam.com/",
   "refresh_card": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://racecanam.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://racecanam.com/",
+  "search_refresh": true
  },
  {
   "id": "JE-3825",
@@ -177654,7 +177779,7 @@
   "title": "River House",
   "what": "Restaurant in Alexandria Bay",
   "who": "",
-  "website": "http://www.riverhouserestaurant.net/",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -177667,7 +177792,10 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "website_was": "http://www.riverhouserestaurant.net/",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4048",
@@ -177738,7 +177866,7 @@
   "title": "Dockside Pub",
   "what": "Bar, brewery or winery in Alexandria Bay",
   "who": "",
-  "website": "http://www.thedocksidepub.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -177768,7 +177896,10 @@
     }
    ]
   },
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "website_was": "http://www.thedocksidepub.com",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4050",
@@ -179143,7 +179274,7 @@
   "title": "Whole Scoop",
   "what": "Restaurant in Alexandria Bay",
   "who": "",
-  "website": "http://thewholescoopicecream.com/",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -179172,7 +179303,10 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "website_was": "http://thewholescoopicecream.com/",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4086",
@@ -179499,7 +179633,8 @@
   "refresh_card": true,
   "town_was": "",
   "town_source": " | from own address: address names the town (Dec 16 sweep)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.totbtexmexbar.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.totbtexmexbar.com/",
+  "search_refresh": true
  },
  {
   "id": "JE-4096",
@@ -179575,7 +179710,10 @@
    "Craft cocktails"
   ],
   "checked_url": "https://www.totbtexmexbar.com",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-4095. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-4095"
  },
  {
   "id": "JE-4098",
@@ -180041,7 +180179,7 @@
   "title": "Thousand Islands Club, Llc",
   "what": "Restaurant in Alexandria Bay",
   "who": "",
-  "website": "https://www.timuseum.org",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -180064,7 +180202,10 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2012-01-25 (DOS ID 4192954; listed as “THOUSAND ISLANDS CLUB, LLC”)."
    ]
-  }
+  },
+  "website_was": "https://www.timuseum.org",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4109",
@@ -195421,7 +195562,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "1316 Washington St, Watertown",
-  "phone": "",
+  "phone": "(315) 803-1316",
   "source": "https://www.chrissybeanz.com/",
   "description": "BaseLocal's Best — bakeries & sweet shops. Chrissy Beanz Bakery & Café is the Watertown go-to for from scratch pastries, handcrafted coffees, and a brunch game that leans local with Sackets Harbor Coffee Roasters, Tug Hill Artisan Roasters cold brew, and HoBe Honey. Swing by when you want breakfast or lunch that feels like a hug with caffeine.",
   "hours": "",
@@ -195442,7 +195583,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "restaurants-and-dining--bakeries"
+   "restaurants-and-dining--bakeries",
+   "restaurants-and-dining--caf-s"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "",
@@ -195457,7 +195599,12 @@
    ]
   },
   "checked_url": "https://www.chrissybeanz.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "restaurants-and-dining--bakeries"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4565",
@@ -195477,7 +195624,7 @@
   "title": "The Morning Ritual Watertown",
   "what": "BaseLocal's Best — bakeries & sweet shops. The Morning Ritual Watertown makes house-made donuts with ingredients like real berries in its from-scratch glazes and local maple, alongside coffee, lattes, matcha, and chai. It’s a good local pick when your morning could use a little frosting and a lot less effort.",
   "who": "",
-  "website": "https://www.facebook.com/CarthageNY13619?mibextid=ZbWKwL",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -195490,7 +195637,10 @@
    "restaurants-and-dining--bakeries"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "website_was": "https://www.facebook.com/CarthageNY13619?mibextid=ZbWKwL",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4566",
@@ -209909,7 +210059,10 @@
    "professional-and-business-services--professional-and-business-services"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-1593. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-1593"
  },
  {
   "id": "JE-4926",
@@ -210324,7 +210477,10 @@
   "fill_note": "detail read from the org's own site",
   "address_was": "1120 Commerce Park Drive, Watertown, NY 13601",
   "date_checked_was": "2026-12-14",
-  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)"
+  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-3673. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-3673"
  },
  {
   "id": "JE-4935",
@@ -210456,7 +210612,7 @@
   "title": "Cam's New York Pizzeria",
   "what": "Category: Eateries; Membership: Start Member",
   "who": "",
-  "website": "https://camspizzeria.com/watertown/",
+  "website": "",
   "email": "stradermtsj1@yahoo.com",
   "apply": "",
   "cost": "",
@@ -210489,7 +210645,10 @@
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Cam's Pizzeria serves New York-style pizza.",
   "checked_url": "https://camspizzeria.com/watertown-opens/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "website_was": "https://camspizzeria.com/watertown/",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-4941",
@@ -213718,7 +213877,10 @@
   "town_source": "read from the listing address (Dec 14)",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "website_dead": "http://theupsstorelocal.com/6889",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-10611. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-10611"
  },
  {
   "id": "JE-5018",
@@ -214200,7 +214362,10 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2017-02-08 (DOS ID 5082382; listed as “WINNING PROMOTIONS, LLC”)."
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-3730. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-3730"
  },
  {
   "id": "JE-5030",
@@ -215558,7 +215723,7 @@
   "what": "Category: Health & Fitness. We are well trained professionals and love what we do! Offering facials, sauna, massage, sugaring, waxing, dermaplaning, HydraFacial, and Geneo Glo2. · 19 N. BROAD ST. · CARTHAGE, NY 13619 · 315-519-1076 · https://www.facebook.com/theevergreendayspa",
   "who": "",
   "website": "https://www.facebook.com/theevergreendayspa",
-  "email": "",
+  "email": "myndee@evergreendayspa.net",
   "apply": "",
   "cost": "",
   "cross": "",
@@ -215588,7 +215753,9 @@
   },
   "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
   "checked_url": "https://www.facebook.com/login/?next=https://www.facebook.com/theevergreendayspa",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-5067",
@@ -215919,7 +216086,10 @@
     }
    ]
   },
-  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-2006. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-2006"
  },
  {
   "id": "JE-5073",
@@ -215971,7 +216141,10 @@
     }
    ]
   },
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-3621. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-3621"
  },
  {
   "id": "JE-5074",
@@ -279235,7 +279408,10 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2020-07-01 (DOS ID 5778241; listed as “CHRISSY BEANZ LLC”)."
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-4564. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-4564"
  },
  {
   "id": "JE-6481",
@@ -279704,7 +279880,9 @@
    "restaurants-and-dining--restaurants"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "JE-6490 (Peace of Pie on Hartwell): the business is in Fair Play, South Carolina — not Jefferson County; the card carries a JE- ID and a blank town.  (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-6491",
@@ -280119,7 +280297,7 @@
   "title": "STEFANO’S PIZZERIA & RESTAURANT",
   "what": "Pizza Mexico, Adams, Pulaski",
   "who": "",
-  "website": "https://stefanospizzeria.com/",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -280134,7 +280312,10 @@
   "date_checked": "",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (403)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "website_was": "https://stefanospizzeria.com/",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-6502",
@@ -280188,7 +280369,7 @@
   "title": "Stefano's Pizzeria- (Fort Drum/Airfield Location)",
   "what": "Restaurant / cafe / food",
   "who": "",
-  "website": "http://www.stefanospizzeria.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -280204,7 +280385,10 @@
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_check": "could not check from our checker 2026-12-14 (403)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "website_was": "http://www.stefanospizzeria.com",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-6504",
@@ -285354,7 +285538,9 @@
   "website_status": "pulled: link belongs to a different organization, Dec 29 2026",
   "source_was": "http://gabrielbradford.com",
   "refresh_card": true,
-  "fix_note": "Dec 29 2026: old website belongs to a different organization; removed, call ahead."
+  "fix_note": "Dec 29 2026: old website belongs to a different organization; removed, call ahead.",
+  "pulled": true,
+  "pull_reason": "A practice in Jefferson, Georgia, not Jefferson County, NY. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-6622",
@@ -285388,7 +285574,9 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "JE-6622 (The Golden Law Firm): in New Hartford, Oneida County — outside Jefferson County; county flag for Sarge. (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-6623",
@@ -286794,7 +286982,9 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://home.army.mil/drum/units-tenants/fort-drum-veterinary-treatment-facility"
+  "website_check": "found Dec 2026 no-website pass, own source: https://home.army.mil/drum/units-tenants/fort-drum-veterinary-treatment-facility",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-6657",
@@ -286830,7 +287020,10 @@
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://home.army.mil/drum/units-tenants/fort-drum-veterinary-treatment-facility",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-6656. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-6656"
  },
  {
   "id": "JE-6658",
@@ -296146,7 +296339,10 @@
   "search_refresh": true,
   "website_was": "http://coughlinprinting.com",
   "refresh_card": true,
-  "fix_note": "Dec 29 2026: website set to the page Frank found (Dec 23 return, HUB INTAKE)."
+  "fix_note": "Dec 29 2026: website set to the page Frank found (Dec 23 return, HUB INTAKE).",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-3053. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-3053"
  },
  {
   "id": "JE-6895",
@@ -297878,7 +298074,9 @@
    "Memorial pieces",
    "Cover-ups"
   ],
-  "checked_url": "https://www.americantattoosociety.com/our-locations/american-tattoo-society-of-ft-drum/"
+  "checked_url": "https://www.americantattoosociety.com/our-locations/american-tattoo-society-of-ft-drum/",
+  "pulled": true,
+  "pull_reason": "JE-6940 (American Tattoo Society of Ft Drum): CLOSED (proven) — the studio's own page says it closed permanently in October 2026. Booked in CAN'T SETTLE with its facts; d (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-6941",
@@ -298270,7 +298468,9 @@
    "High skin fade",
    "Shadow fade"
   ],
-  "entry_note": "R1 Batch 077"
+  "entry_note": "R1 Batch 077",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-6951",
@@ -301275,7 +301475,10 @@
   "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
   "website_was": "https://www.evergreendayspa.net/",
   "refresh_card": true,
-  "fix_note": "Dec 29 2026: website set to the page Frank found (Dec 23 return, HUB INTAKE)."
+  "fix_note": "Dec 29 2026: website set to the page Frank found (Dec 23 return, HUB INTAKE).",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-5066. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-5066"
  },
  {
   "id": "JE-7038",
@@ -344970,7 +345173,10 @@
    "personal-care--hair-salons"
   ],
   "overview": "javy BarberShop is a state-licensed barbershop at 26000 US Route 11, Suite 6, Evans Mills. No phone number or hours are published for this shop, so the way to reach it is to visit.",
-  "entry_note": "R1 Batch 078"
+  "entry_note": "R1 Batch 078",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-6950. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-6950"
  },
  {
   "id": "JE-8250",
@@ -347208,7 +347414,10 @@
   "town_was": "LAFARGEVILLE",
   "town_source": " | spelling (Dec 16 sweep)",
   "refresh_card": true,
-  "description_was": "EPA FRS Registry ID 110019439197; EPA programs: FIS"
+  "description_was": "EPA FRS Registry ID 110019439197; EPA programs: FIS",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-3824. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-3824"
  },
  {
   "id": "JE-8308",
@@ -416705,7 +416914,8 @@
   "shelves": [
    "professional-and-business-services--notaries",
    "everyday-essentials--document-fees",
-   "starting-from-zero--id-and-birth-certificates"
+   "starting-from-zero--id-and-birth-certificates",
+   "professional-and-business-services--shipping-and-mail"
   ],
   "date_checked": "2026-12-14",
   "placed_by": "filing pass Dec 14 (unverified)",
@@ -416719,7 +416929,14 @@
   "fill_note": "detail read from the org's own site",
   "cross_shelved": [
    "starting-from-zero--id-and-birth-certificates"
-  ]
+  ],
+  "shelves_was": [
+   "professional-and-business-services--notaries",
+   "everyday-essentials--document-fees",
+   "starting-from-zero--id-and-birth-certificates"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10612",
@@ -417893,8 +418110,8 @@
   "name": "Henderson Shores Unique Area",
   "county": "Jefferson",
   "town": "Henderson",
-  "address": "",
-  "phone": "",
+  "address": "Radar Rd, Henderson, NY 13650 (Lake Ontario shore)",
+  "phone": "(315) 785-2263",
   "website": "https://dec.ny.gov/places/henderson-shores-unique-area",
   "what": "Public-access unique area managed by NYS DEC.",
   "description": "Public-access unique area managed by NYS DEC.",
@@ -417903,14 +418120,21 @@
   "category": "Parks & Outdoor Places",
   "source": "https://dec.ny.gov/places/henderson-shores-unique-area",
   "shelves": [
-   "parks-and-outdoor-places--public-parks"
+   "parks-and-outdoor-places--public-parks",
+   "parks-and-outdoor-places--rivers-lakes-and-wildlife-areas"
   ],
   "checked_url": "https://dec.ny.gov/places/henderson-shores-unique-area",
   "date_checked": "2026-12-23",
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 31246",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://dec.ny.gov/places/henderson-shores-unique-area"
+  "website_check": "found Dec 2026 no-website pass, own source: https://dec.ny.gov/places/henderson-shores-unique-area",
+  "hours": "Day use only, 5 AM–10 PM; NO camping",
+  "shelves_was": [
+   "parks-and-outdoor-places--public-parks"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10843",
@@ -435420,7 +435644,10 @@
   "source": "https://extapps.dec.ny.gov/docs/regions_pdf/ontarioplainsump.pdf",
   "schedule": null,
   "added": "2026-12-18",
-  "entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)"
+  "entry_note": "Added from Placements merged into master (Maxine audit, Dec 18)",
+  "pulled": true,
+  "pull_reason": "Second card for the same business as JE-10842. (Dec 29, 2026, Sarge; card fix from the wiki batches)",
+  "merged_into": "JE-10842"
  },
  {
   "id": "JE-10807",
@@ -435550,7 +435777,9 @@
   "phone_was": "6966 Olmstead Rd, Lowville, NY 13367 (Lewis County office; serves Jefferson County clients remotely)",
   "website_was": "https://blackwellbookkeeping.biz",
   "refresh_card": true,
-  "fix_note": "Dec 29 2026: website set to the page Frank found (Dec 23 return, HUB INTAKE)."
+  "fix_note": "Dec 29 2026: website set to the page Frank found (Dec 23 return, HUB INTAKE).",
+  "pulled": true,
+  "pull_reason": "JE-10756 (Blackwell Bookkeeping & Tax): in Lowville, Lewis County — outside Jefferson County and mis-shelved under Help starting a business; county flag for Sarge. The ca (Dec 29, 2026, Sarge; card fix from the wiki batches)"
  },
  {
   "id": "JE-10754",
