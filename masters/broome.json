@@ -122757,7 +122757,9 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Works in Waverly now; moved to the Tioga site as TI-NL0128. (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-1265",
@@ -186723,16 +186725,16 @@
   "county": "Broome",
   "town": "Johnson City",
   "address": "30 Harrison St #102, Johnson City, NY",
-  "phone": "607-729-7082",
+  "phone": "607-762-2200",
   "source": "http://www.accusitepetct.com",
-  "description": "Doctors office.",
+  "description": "PET/CT imaging center, part of UHS. Call ahead to confirm the address and booking line.",
   "hours": "",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Primary care",
   "delivery": null,
   "title": "Accusite PET CT Imaging Center",
-  "what": "Doctors office.",
+  "what": "PET/CT imaging center, part of UHS. Call ahead to confirm the address and booking line.",
   "who": "",
   "website": "",
   "email": "",
@@ -186744,14 +186746,22 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--primary-care"
+   "healthcare--imaging-and-laboratory"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "town_source": "read from the listing address (Dec 14)",
   "website_dead": "http://www.accusitepetct.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "healthcare--primary-care"
+  ],
+  "phone_was": "607-729-7082",
+  "description_was": "Doctors office.",
+  "what_was": "Doctors office.",
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.nyuhs.org/care-treatment/imaging"
  },
  {
   "id": "P-14168",
@@ -424389,7 +424399,9 @@
   ],
   "date_checked": "2026-12-23",
   "placed_by": "",
-  "website_check": "found Dec 2026 no-website pass, own source: https://magicgelusa.com/contact-us/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://magicgelusa.com/contact-us/",
+  "pulled": true,
+  "pull_reason": "A Watertown business; moved to the Jefferson site as JE-NL0134. (Dec 29, 2026, Sarge; Tally fixes)"
  },
  {
   "id": "P-19883",
@@ -652244,16 +652256,16 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "425 ROBINSON STREET, BINGHAMTON, NY 13904",
-  "phone": "(607)773-4027",
+  "phone": "607-724-1391 (main line) or 607-773-4027 (Adolescent Day Treatment)",
   "source": "",
-  "description": "EXEMPT",
+  "description": "State psychiatric center in Binghamton.",
   "hours": "",
   "schedule": null,
   "lane": "Mental Health",
   "sub": "Counseling",
   "delivery": null,
   "title": "NYS OMH GREATER BINGHAMTON HEALTH CTR",
-  "what": "EXEMPT",
+  "what": "State psychiatric center in Binghamton.",
   "who": "",
   "website": "https://omh.ny.gov/omhweb/facilities/bipc/index.htm",
   "email": "",
@@ -652267,7 +652279,7 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "official": {
    "registry": "NYS Office of Mental Health program directory",
@@ -652286,7 +652298,13 @@
    ]
   },
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://omh.ny.gov/omhweb/facilities/bipc/index.htm"
+  "website_check": "found Dec 2026 no-website pass, own source: https://omh.ny.gov/omhweb/facilities/bipc/index.htm",
+  "phone_was": "(607)773-4027",
+  "description_was": "EXEMPT",
+  "what_was": "EXEMPT",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://www.omh.ny.gov/omhweb/facilities/bipc/"
  },
  {
   "id": "P-25559",
@@ -719985,19 +720003,19 @@
   "category": "Counseling",
   "county": "Broome",
   "town": null,
-  "address": "200 Independence Avenue, S.W., Washington, DC 20201",
-  "phone": "(877)696-6775 (Main)",
+  "address": "",
+  "phone": "",
   "source": "",
-  "description": "Long Term Care Insurance Information/Counseling",
+  "description": "Federal website that explains long-term care, how to plan for it and how to pay for it.",
   "hours": "",
   "schedule": null,
   "lane": "Mental Health",
   "sub": "Counseling",
   "delivery": null,
   "title": "Understanding, Planning for, and Paying for Long-Term Care",
-  "what": "Long Term Care Insurance Information/Counseling",
+  "what": "Federal website that explains long-term care, how to plan for it and how to pay for it.",
   "who": "U.S. Department of Health and Human Services National Clearing House for Long-Term Care Information",
-  "website": "",
+  "website": "https://longtermcare.acl.gov/",
   "email": "",
   "apply": "",
   "cost": "",
@@ -720007,10 +720025,20 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
+   "seniors--senior-benefits"
+  ],
+  "date_checked": "2026-12-29",
+  "placed_by": "",
+  "shelves_was": [
    "mental-health--counseling"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "address_was": "200 Independence Avenue, S.W., Washington, DC 20201",
+  "phone_was": "(877)696-6775 (Main)",
+  "description_was": "Long Term Care Insurance Information/Counseling",
+  "what_was": "Long Term Care Insurance Information/Counseling",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://longtermcare.acl.gov/"
  },
  {
   "id": "P-27154",
@@ -961762,14 +961790,14 @@
   "address": "1550 Herkimer Rd, Utica, NY 13502",
   "phone": "315-732-2257",
   "source": "https://adkmanor.com",
-  "description": "",
+  "description": "Home care agency. Serves Broome, Tioga and Jefferson. Call ahead to confirm the phone.",
   "hours": "",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Primary care",
   "delivery": null,
   "title": "Adirondack Manor Home Care Agency",
-  "what": "",
+  "what": "Home care agency. Serves Broome, Tioga and Jefferson. Call ahead to confirm the phone.",
   "who": "",
   "website": "",
   "email": "",
@@ -961781,14 +961809,19 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--primary-care"
+   "rehabilitation-and-daily-care--home-health"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-29",
   "placed_by": "",
   "website_status": "the listed website did not load when checked Dec 15, 2026 (address no longer exists)",
   "town_source": "read from the listing address (Dec 14)",
   "website_dead": "https://adkmanor.com",
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "healthcare--primary-care"
+  ],
+  "search_refresh": true,
+  "fix_note": "Dec 29, 2026: corrected from https://profiles.health.ny.gov/home_care/view/13075"
  },
  {
   "id": "P-9333",
