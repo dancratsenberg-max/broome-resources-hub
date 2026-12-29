@@ -54,8 +54,8 @@ function saveAll(){var picks=BRHPicks.list().map(resolve);if(!window.BRHMyList){
   var P=JSON.parse(localStorage.getItem('brh_mylist_plans_v1')||'{}')||{},today=new Date().toISOString().slice(0,10);
   picks.forEach(function(x,i){var pid='broome:'+(x.lead?x.lead[0]:'r-'+x.t.toLowerCase().replace(/\W+/g,'-').slice(0,60));
    var o0=x.ready&&x.ready.options[0],add=function(text,pr,rid,step){if(!have[pid+'|'+text]){have[pid+'|'+text]=1;T.push({id:'plan-'+Date.now().toString(36)+'-'+i+'-'+step,text:text,done:false,due:'',priority:pr,resourceId:rid||'',planId:pid,stepId:step})}};
-   if(o0)add('Call '+o0.n+' (a place to start)','must',o0.id,'start');
-   add('Work on: '+x.t,o0?'need':'must',o0&&o0.id,'work');
+   if(o0)add('Call '+o0.n+' (a place to start)',i===0?'must':'need',o0.id,'start');
+   add('Work on: '+x.t,o0||i?'need':'must',o0&&o0.id,'work');
    var f=x.lead?D.folders[x.lead[2]]:x.ready&&x.ready.fi>=0?D.folders[x.ready.fi]:null;
    if(f&&f.topics.length)add('Look in '+f.topics.slice(0,2).map(topicName).join(' or ')+' for more places','should','','look');
    if(!P[pid])P[pid]={situationId:pid.split(':')[1],county:'broome',mode:'help',title:x.t,started:today,walls:{}}});

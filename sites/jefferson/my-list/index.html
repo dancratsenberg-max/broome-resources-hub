@@ -255,6 +255,9 @@ details.hlp p{margin:0 0 12px;color:var(--soft)}
  .docs{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Dec 28 Sarge (Tally item 16): Tools for your plan visible on a computer */
+@media (min-width:761px){#desk .pp-tools{position:absolute;right:18px;bottom:18px;z-index:5;max-width:420px;margin:0!important}}
 </style>
 <style>.sh-bar,.sh-small,.sh-foot,.sh-top,.sh-qx-float,.sh-preview-note,.sh-welcome,.sh-skip,.sh-es,.sh-lang{display:none!important}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -449,11 +452,11 @@ const realIds=()=>{try{return STORE()?BRHMyList.getSavedIds():(rd('brh_mylist',[
 const escT=s=>String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const htmlOf=d=>d.html||('<h1>'+escT(d.title||'Note')+'</h1>'+String(d.text||'').split(/\n{2,}/).map(p=>'<p>'+escT(p).replace(/\n/g,'<br>')+'</p>').join(''));
 const textOf=h=>{const x=document.createElement('div');x.innerHTML=h;return (x.innerText||x.textContent||'').trim()};
-let LOADED_DOCS=new Set();
+let LOADED_DOCS=new Set(),TASKIDS=new Set();
 function realLoad(){
  for(const k in L)delete L[k];
  S.saved=realIds();S.saved.forEach(id=>{L[id]={n:'Loading…',a:''}});
- const T=(rd(RK.tasks,[])||[]).filter(t=>t&&t.id&&t.text);
+ dedupT();const T=(rd(RK.tasks,[])||[]).filter(t=>t&&t.id&&t.text);TASKIDS=new Set(T.map(t=>String(t.id)));
  const tiers=[['must','Must','Today or tomorrow'],['need','Need','This week'],['should','Should','Makes the next weeks easier'],['want','Want','When you have room']];
  SIT.id='mylist';const plans=rd(RK.plans,{})||{},pl=Object.values(plans).sort((a,b)=>String(b.started||'').localeCompare(String(a.started||'')))[0];
  const npl=Object.keys(plans).length;SIT.title=npl>1?'My steps for '+npl+' situations':(pl&&pl.title||'My steps');
@@ -463,7 +466,7 @@ function realLoad(){
  SIT.tools=[['Read my letter','Photo of a letter, explained','i-doc','tools/read-my-letter/index.html'],['Find My Situation','Steps for what you are facing','i-list','situations/index.html'],['Ask the Hub','Say it your way','i-chat','ask/index.html'],['Help Me Write','Letters and forms in plain English','i-doc','apps/my-list/letter-helper.html']];
  SIT.next=[['Find another situation','situations/index.html'],['See all tools','tools/community-tools.html']];
  S.done={};T.forEach(t=>{if(t.done)S.done[String(t.id)]=true});
- S.stops=(rd(RK.cal,[])||[]).filter(c=>c&&c.date===DAY&&c.resourceId&&c.time).map(c=>({id:String(c.resourceId),t:c.time,e:c.end||c.time}));
+ S.stops=(rd(RK.cal,[])||[]).filter(c=>c&&c.date===DAY&&c.resourceId&&c.time).map(c=>({id:String(c.resourceId),t:c.time,e:c.end||c.time}));{const sk=new Set();S.stops=S.stops.filter(x=>{const k=x.id+'|'+x.t;if(sk.has(k))return false;sk.add(k);return true})}
  const D=(rd(RK.docs,[])||[]).filter(d=>d&&d.id);LOADED_DOCS=new Set(D.map(d=>String(d.id)));
  const st=D.find(d=>d.id==='brh-sticky');S.note=st?String(st.text||''):'';
  S.docs=D.filter(d=>d.id!=='brh-sticky').map(d=>({id:String(d.id),title:d.title||'Untitled page',html:htmlOf(d)}));
@@ -477,14 +480,15 @@ function realSave(){
  const st=STORE();if(st){const now=realIds();S.saved.filter(id=>!now.includes(id)).forEach(id=>st.add(id));now.filter(id=>!S.saved.includes(id)).forEach(id=>st.remove(id))}
  const T=rd(RK.tasks,[]);if(Array.isArray(T)){let ch=false;T.forEach(t=>{const d=!!S.done[String(t.id)];if(t&&t.id&&!!t.done!==d){t.done=d;ch=true}});if(ch)wr(RK.tasks,T)}
  const C=(rd(RK.cal,[])||[]).filter(c=>!(c&&c.planId==='mylist-day'&&c.date===DAY));
- S.stops.forEach(x=>{const r=L[x.id]||{};C.push({id:'day-'+DAY+'-'+x.id,resourceId:x.id,title:r.n||'Saved place',date:DAY,time:x.t,end:x.e,location:r.a||'',description:'Planned visit (My List, my day)',url:'',reminder:'',planId:'mylist-day'})});
+ S.stops.forEach(x=>{if(C.some(c=>c&&String(c.resourceId)===x.id&&c.date===DAY&&c.time===x.t))return;const r=L[x.id]||{};C.push({id:'day-'+DAY+'-'+x.id,resourceId:x.id,title:r.n||'Saved place',date:DAY,time:x.t,end:x.e,location:r.a||'',description:'Planned visit (My List, my day)',url:'',reminder:'',planId:'mylist-day'})});
  wr(RK.cal,C);
  const D=(rd(RK.docs,[])||[]).filter(d=>d&&!LOADED_DOCS.has(String(d.id))&&d.id!=='brh-sticky');
  S.docs.forEach(d=>D.push({id:d.id,title:d.title,text:textOf(d.html),html:d.html}));
  if(S.note)D.push({id:'brh-sticky',title:'Sticky note',text:S.note});
  LOADED_DOCS=new Set(D.map(d=>String(d.id)));wr(RK.docs,D);
  wr(RK.pins,S.pins)}
-function rebuildTiers(){const T=(rd(RK.tasks,[])||[]).filter(t=>t&&t.id&&t.text);
+function dedupT(){/* Dec 28 Sarge (Tally item 21): same step saved twice (papers, re-added plans) shows once */const A=rd(RK.tasks,[]);if(!Array.isArray(A))return;const seen=new Map(),out=[];let ch=false;A.forEach(t=>{if(!t||!t.id||!t.text){out.push(t);return}const k=String(t.text).toLowerCase().replace(/\s+/g,' ').replace(/[.\s]+$/,'').trim();const f=seen.get(k);if(f){if(t.done&&!f.done)f.done=true;if(t.due&&!f.due)f.due=t.due;ch=true;return}seen.set(k,t);out.push(t)});if(ch)wr(RK.tasks,out)}
+function rebuildTiers(){dedupT();const T=(rd(RK.tasks,[])||[]).filter(t=>t&&t.id&&t.text);TASKIDS=new Set(T.map(t=>String(t.id)));
  SIT.tiers=[['must','Must','Today or tomorrow'],['need','Need','This week'],['should','Should','Makes the next weeks easier'],['want','Want','When you have room']].map(([k,label,when])=>({k,label,when,steps:T.filter(t=>(t.priority||'need')===k).map(t=>({id:String(t.id),text:t.text,door:t.resourceId?String(t.resourceId):null,role:'Place for this step',gap:t.due?'Due '+t.due:''}))}))}
 function addTask(text,due,prio){const T=rd(RK.tasks,[])||[];const t={id:'t'+Date.now(),text:String(text).slice(0,300),done:false,priority:prio||'need',created:new Date().toISOString()};if(due)t.due=due;T.push(t);wr(RK.tasks,T);rebuildTiers()}
 function stepForm(def){return `<form class="row" data-g="addtask" style="margin:0 0 12px;gap:8px;align-items:flex-end;flex-wrap:wrap"><div style="flex:1 1 200px"><label for="newStep" style="font-weight:700;display:block">Add a step</label><input id="newStep" class="sel" style="width:100%" maxlength="300" placeholder="What do you need to do?" value="${esc(S.draft||'')}"></div><div><label for="newDue" style="display:block;font-size:13px">Due (optional)</label><input id="newDue" type="date" class="sel"></div><div><label for="newPrio" style="display:block;font-size:13px">Priority</label><select id="newPrio" class="sel"><option value="must"${def==='must'?' selected':''}>Must</option><option value="need"${(!def||def==='need')?' selected':''}>Need</option><option value="should"${def==='should'?' selected':''}>Should</option><option value="want"${def==='want'?' selected':''}>Want</option></select></div><button class="btn primary" type="submit" data-addtask="1">${ic('i-plus')}Add step</button></form>`+(S.draft?'<p class="soft" style="margin:-6px 0 12px">Review this suggested step before adding it. Priorities are your own choice, not eligibility rules.</p>':'')}
@@ -591,7 +595,7 @@ const toast=m=>notify('My List',m,'i-mark');
 function stepHTML(s){const r=s.door&&L[s.door];const op=S.open===s.id;
  return `<div class="step ${S.done[s.id]?'done':''}"><input type="checkbox" data-step="${s.id}" ${S.done[s.id]?'checked':''} aria-label="Done: ${esc(s.text)}"><div><div class="txt">${esc(s.text)}</div>
  <div class="door">${r?`<span class="role">${esc(s.role)}</span><b>${esc(r.n)}</b>${r.h?`<span>${esc(r.h)}</span>`:''}${r.p?`<span>${esc(r.p)}</span>`:''}`:`<span class="gap">${esc(s.gap||'')}</span>`}${s.tool?`<span>Tool: <b>${esc(s.tool)}</b></span>`:''}</div></div>
- <div class="acts">${r&&r.sch?`<button class="btn sm" data-day="${s.door}">Add to my day</button>`:''}${r?`<button class="btn sm" data-save="${s.door}">${S.saved.includes(s.door)?'Saved':'Save place'}</button>`:''}${s.walls?`<button class="btn sm detour" data-open="${s.id}" data-g="detour-${s.id}" aria-expanded="${op}">${ic('i-detour')}This didn't work</button>`:''}</div>${op?detour(s):''}</div>`}
+ <div class="acts">${r&&r.sch?`<button class="btn sm" data-day="${s.door}">Add to my day</button>`:''}${r?`<button class="btn sm" data-save="${s.door}">${S.saved.includes(s.door)?'Saved':'Save place'}</button>`:''}${TASKIDS.has(s.id)?`<button class="btn sm" data-tedit="${esc(s.id)}">Edit</button><button class="btn sm" data-tdate="${esc(s.id)}">${s.gap?'Change date':'Add a date'}</button><button class="btn sm" data-tdel="${esc(s.id)}">Delete</button>`:''}${s.walls?`<button class="btn sm detour" data-open="${s.id}" data-g="detour-${s.id}" aria-expanded="${op}">${ic('i-detour')}This didn't work</button>`:''}</div>${op?detour(s):''}</div>`}
 function detour(s){const pick=S.wall[s.id]||s.walls[0];const w=SIT.walls[pick];
  return `<div class="dc" data-g="dc"><h4>Here's the way around it</h4><div class="walls" role="group" aria-label="What happened">${s.walls.map(k=>`<button data-wall="${k}" data-for="${s.id}" aria-pressed="${k===pick}">${esc(SIT.walls[k].label)}</button>`).join('')}</div>
  <ol>${w.route.map(([t,u])=>{const id=u.startsWith('#door:')?u.slice(6):null;return `<li>${u?`<a href="${esc(href(u))}">${esc(t)}</a>`:esc(t)}${id&&L[id]?` <span class="soft">(${esc(L[id].n)})</span>`:''}</li>`}).join('')}</ol></div>`}
@@ -629,9 +633,9 @@ const WIDGETS={clock:['Today','i-sun'],next:['Next action','i-flag'],progress:['
  cal:['This month','i-cal'],media:['Local radio and games','i-tv'],timer:['Focus and calm timer','i-timer'],quick:['Quick settings','i-gear']};
 const ICONS=['plan','day','saved','calendar','docs','media','help'];
 const PINNED=['plan','day','saved','calendar','docs'];
-const HUBTOOLS=[['Letter Helper','Plain-English letters','i-doc','apps/my-list/letter-helper.html'],['Bus planner','Routes to any listing','i-bus','bus-planner.html'],
+const HUBTOOLS=[['Print my day','Your day on one page','i-doc','apps/my-day/'],['Papers checklist','What to bring','i-list','apps/papers-checklist/'],['Appointments & deadlines','Dates with reminders','i-list','apps/deadline-keeper/'],['Put my stops in order','Shortest order for errands','i-route','apps/trip-stitcher/'],['Letter Helper','Plain-English letters','i-doc','apps/my-list/letter-helper.html'],['Bus planner','Routes to any listing','i-bus','bus-planner.html'],
  ['Paper to Plan','Turn a paper checklist into a plan','i-list','guide/paper-to-plan'],['Community Navigator','Pick needs, get steps','i-route','guide/community-navigator'],
- ['Find My Situation','Start a new situation','i-layers','/situations/'],['Resume starter','Clean resume','i-doc','apps/tools/resume-builder-paste-nov26.html'],
+ ['Find My Situation','Start a new situation','i-layers','situations/'],['Resume starter','Clean resume','i-doc','apps/tools/resume-builder-paste-nov26.html'],
  ['Interview checklist','Get ready to interview','i-chat','mini/all--employment-and-careers--interview-checklist.html'],['Call prep','What to say','i-phone','apps/what-to-say/']];
 const CHANNELS=[['Radio','North Country Public Radio','News and weather for the North Country','https://www.ncpr.org/'],['News','WWNY TV 7','Local news from Watertown','https://www.wwnytv.com/'],['News','NNY360 (Watertown Daily Times)','Local news and sports','https://www.nny360.com/'],['Games','Section III high school','Schedules and scores','https://www.section3.org/'],['Weather','National Weather Service','Buffalo forecast and radar, covers Jefferson County','https://www.weather.gov/buf/']];
 /* presets: windows as fractions of the desktop; widgets as [id, column x]. Stacked in order. */
@@ -671,7 +675,7 @@ stretch(){const L2=[['Food assistance','topics/food-assistance.html'],['Grocery 
  docs(){const d=S.docs.find(x=>x.id===S.doc)||S.docs[0];return `<div class="ribbon" role="toolbar" aria-label="Document tools">
   <div class="grp"><button data-cmd="bold" aria-label="Bold"><b>B</b></button><button data-cmd="italic" aria-label="Italic"><i>I</i></button><button data-cmd="underline" aria-label="Underline"><u>U</u></button><button data-cmd="h1" aria-label="Heading">H</button></div>
   <div class="grp"><button data-cmd="insertUnorderedList" aria-label="Bullet list">• List</button><button data-cmd="check" aria-label="Checkbox line">☐ Check</button><button data-cmd="table" aria-label="Insert table">Table</button></div>
-  <div class="grp"><button data-cmd="read">Read aloud</button><button data-cmd="new">New page</button></div></div>
+  <div class="grp"><button data-cmd="read">Read aloud</button><button data-cmd="new">New page</button><button data-docdel="1">Delete this page</button></div></div>
   <div class="wbody"><div class="docs"><div class="doclist">${S.docs.map(x=>`<button data-doc="${x.id}" aria-current="${x.id===d.id}">${ic('i-doc')} ${esc(x.title)}</button>`).join('')}<p class="sample">Saved on this device as you type.</p></div><div class="page" id="page" contenteditable="true" spellcheck="true" aria-label="${esc(d.title)}">${d.html}</div></div></div>`},
  suggest(){return `<div class="set2"><div><h3>${ic('i-bulb')} You may not have thought of</h3>${B.thought()}</div><div><h3>${ic('i-link')} Who works together</h3>${B.works()}<h3 style="margin-top:16px">${ic('i-right')} What often comes next</h3>${B.nexts()}</div></div>`},
  media(){return `<p class="soft" style="margin-top:0">Local radio, games and weather. Each one opens the official page. Nothing plays by itself.</p><div class="chan">${CHANNELS.map(([k,n,d,u],i)=>`<a href="${u}" rel="noopener"><span class="tile" style="background:var(--a${i%4+1})">${ic(k==='Radio'?'i-voice':k==='Weather'?'i-cloud':'i-tv')}</span><span><b>${esc(n)}</b> · ${k}<small>${esc(d)}</small></span></a>`).join('')}</div><p class="sample">From Dan's Local Media Center notes (Dec 1). Live embeds only where the station allows it.</p>`},
@@ -841,6 +845,8 @@ document.addEventListener('click',e=>{
  if(d.accent){S.accent=d.accent;renderAll();return}
  if(d.toggle){const w=S.wd[d.toggle];if(w&&w.on)w.on=false;else{S.wd[d.toggle]={on:true,x:.56,y:.04};}S.preset='custom';renderAll();return}
  if(d.hide){S.wd[d.hide].on=false;S.preset='custom';renderAll();toast('Widget hidden. Turn it back on in Settings.');return}
+ if(d.tedit||d.tdate||d.tdel){/* Dec 28 Sarge (Tally item 20) */const T=rd(RK.tasks,[])||[],id=d.tedit||d.tdate||d.tdel,t=T.find(x=>x&&String(x.id)===id);if(!t)return;if(d.tdel){if(!confirm('Delete this step? \n'+t.text))return;wr(RK.tasks,T.filter(x=>x!==t));delete S.done[id]}else if(d.tedit){const v=prompt('Change this step:',t.text);if(v===null||!v.trim())return;t.text=v.trim().slice(0,300);const pr=prompt('Priority: must, need, should or want',t.priority||'need');if(pr&&/^(must|need|should|want)$/i.test(pr.trim()))t.priority=pr.trim().toLowerCase();wr(RK.tasks,T)}else{const v=prompt('Date for this step (like 2027-01-15). Leave empty to take the date off.',t.due||'');if(v===null)return;const z=v.trim();if(z&&!/^\d{4}-\d{2}-\d{2}$/.test(z)){alert('Please type the date like 2027-01-15.');return}if(z)t.due=z;else delete t.due;wr(RK.tasks,T)}rebuildTiers();save();renderAll();return}
+ if(d.docdel){const cur=S.docs.find(x=>x.id===S.doc)||S.docs[0];if(!cur)return;if(!confirm('Delete the page "'+cur.title+'" from this device?'))return;S.docs=S.docs.filter(x=>x!==cur);try{const D=(rd(RK.docs,[])||[]).filter(x=>x&&String(x.id)!==String(cur.id));wr(RK.docs,D);LOADED_DOCS.delete(String(cur.id))}catch(_){}if(!S.docs.length)S.docs.push({id:'d'+Date.now(),title:'New page',html:'<p></p>'});S.doc=S.docs[0].id;save();renderAll();return}
  if(d.doc){S.doc=d.doc;renderAll();return}
  if(d.cmd){const p=$('page');if(!p)return;p.focus();
   if(d.cmd==='h1')document.execCommand('formatBlock',false,'h1');else if(d.cmd==='check')document.execCommand('insertText',false,'☐ ');
