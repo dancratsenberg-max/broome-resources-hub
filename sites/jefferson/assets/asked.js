@@ -13,18 +13,24 @@
       '.asked h2,.asked h4{margin:0 0 8px;font-size:1.05em}.asked dl{margin:0}.asked dt{font-weight:700;margin:10px 0 2px}.asked dt:first-child{margin-top:0}' +
       '.asked dd{margin:0}.asked blockquote{margin:0;padding:0 0 0 10px;border-left:3px solid rgba(127,127,127,.5)}' +
       '.asked .asked-src{display:block;font-size:.92em;margin-top:2px}.asked .asked-src a{display:inline-block;padding:6px 0}' +
-      '.asked ul{margin:4px 0 0;padding-left:20px}.asked li{margin:3px 0}.asked .asked-ask{margin:12px 0 0;font-weight:700}' +
+      '.asked ul{margin:4px 0 0;padding-left:20px}.asked li{margin:3px 0}.asked .asked-ask{margin:12px 0 4px;font-weight:700}' +
       '.asked .asked-when{margin:10px 0 0;font-size:.92em}.asked-n{white-space:nowrap}';
     document.head.appendChild(s);
   }
   /* one box: C = {a: [[question index, their words, page address]], n: [question index]} */
   function box(D, C, tag) {
-    var a = C.a || [], n = C.n || [], h = '<' + tag + '>What people ask</' + tag + '>';
-    if (!a.length && !n.length) return null;
+    var a = C.a || [], n = C.n || [], rl = (C.r || []).filter(function (x) { return D.rules && D.rules[x[1]] && D.q[x[0]]; }), h = '<' + tag + '>What people ask</' + tag + '>';
+    if (!a.length && !n.length && !rl.length) return null;
     if (a.length) {
       h += '<dl>' + a.map(function (x) {
         var q = D.q[x[0]], u = String(x[2] || ''); if (!q || !/^https?:\/\//.test(u)) return '';
         return '<dt>' + esc(q) + '</dt><dd><blockquote>' + esc(x[1]) + '</blockquote><span class="asked-src">Their own website says this. <a href="' + esc(u) + '" rel="noopener noreferrer">See it on ' + esc(host(u)) + '</a></span></dd>';
+      }).join('') + '</dl>';
+    }
+    if (rl.length) {   /* a rule is answered once, from the official text, and shown on every place it applies to */
+      h += '<p class="asked-ask">The rule, the same at every place:</p><dl>' + rl.map(function (x) {
+        var R = D.rules[x[1]], u = String(R.u || ''); if (!/^https:\/\//.test(u)) return '';
+        return '<dt>' + esc(D.q[x[0]]) + '</dt><dd><blockquote>' + esc(R.w) + '</blockquote><span class="asked-src">From ' + esc(R.s) + (R.p ? ' (' + esc(R.p) + ')' : '') + '. <a href="' + esc(u) + '" rel="noopener noreferrer">See it on ' + esc(host(u)) + '</a></span></dd>';
       }).join('') + '</dl>';
     }
     if (n.length) {
@@ -105,7 +111,7 @@
         (function put(tries) {
           var h1 = document.querySelector('.wk h1');
           if (!h1 || !h1.textContent.trim()) { if (tries < 40) setTimeout(function () { put(tries + 1); }, 150); return; }
-          if (document.querySelector('.asked')) return;
+          if (document.querySelector('.asked') || document.querySelector('.wk dl.qa') || document.getElementById('questions')) return;   /* the Full page already has its own "Questions people ask" section from the card data: never show two */
           var facts = h1.parentNode.querySelector('.wk-box') || h1.parentNode.querySelector('dl.basic');
           if (facts && facts.parentNode) facts.parentNode.insertBefore(el, facts.nextSibling); else h1.parentNode.appendChild(el);
         })(0);

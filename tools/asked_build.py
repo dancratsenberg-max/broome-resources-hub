@@ -4,7 +4,14 @@
 Dan's idea: for every listing, ask what a person is looking for, and answer it. The workers' returns go through
 tools/qfill_parse.py and tools/wiki_fill_check.py first. This takes the checker's output and writes what the site shows.
 
-  python3 tools/asked_build.py <repo root> CHECKED.json [CHECKED.json ...] --returns <folder of the return .md files> [--date "Dec 30, 2026"] [--install]
+  python3 tools/asked_build.py <repo root> CHECKED.json [CHECKED.json ...] --returns <folder of the return .md files> [--rules RULES.json] [--date "Dec 30, 2026"] [--install]
+
+RULES (answer once, show everywhere it applies): RULES.json is a list of
+  {"id": "...", "questions": ["the RULE question as the returns word it", ...], "words": "the official text, word for word",
+   "url": "the official page", "source": "who publishes it", "scope": "where it applies, e.g. New York State"}
+A rule is shown on every card whose return asked one of its questions. It is shown ONLY when its words are found in the
+saved text of that page (the same Read pages store and the same found() test the answer check uses). Otherwise it is held and
+its address is listed for the next Read pages run. RULE questions with no rule yet are counted in asked-rules-needed.md.
 
 What goes on the site, and what does not:
   * Only rows the checker marked OK are shown as answers, and what is shown is the PROVIDER'S OWN WORDS (the quote the
@@ -40,6 +47,9 @@ YES = {
 }
 
 
+LABELS = {'free': 'free no cost', 'medicaid': 'takes accepts Medicaid', 'newpt': 'taking accepting new patients clients', 'video': 'video phone telehealth online virtual visits', 'walkin': 'walk in no appointment no sign-up', 'wheelchair': 'wheelchair accessible', 'noid': 'no ID needed'}
+
+
 def flags_for(question, words):
     if HEDGE.search(words): return []
     return [k for k, (qre, yre) in YES.items() if qre.search(question) and yre.search(words)]
@@ -63,18 +73,36 @@ def main():
     root = pathlib.Path(a[0]); install = '--install' in a; here = pathlib.Path(__file__).parent
     returns = pathlib.Path(a[a.index('--returns') + 1]) if '--returns' in a else None
     date = a[a.index('--date') + 1] if '--date' in a else datetime.date.today().strftime('%b %-d, %Y')
-    skip = {'--install', '--no-place'} | ({a[a.index('--returns') + 1], '--returns'} if returns else set()) | ({a[a.index('--date') + 1], '--date'} if '--date' in a else set())
+    rules_path = a[a.index('--rules') + 1] if '--rules' in a else None
+    skip = {'--install'} | ({a[a.index('--returns') + 1], '--returns'} if returns else set()) | ({a[a.index('--date') + 1], '--date'} if '--date' in a else set())
+    if rules_path: skip |= {'--rules', rules_path}
     rows = []
     for p in a[1:]:
         if p in skip: continue
         rows += json.loads(pathlib.Path(p).read_text(encoding='utf-8'))
     where = {}   # card -> (county, shelf page, title)
+    shelfname = {}
     for c in ('broome', 'tioga', 'jefferson'):
         for r in json.loads((root / 'sites' / c / 'phase20-search-index.json').read_text(encoding='utf-8')):
             m = re.match(r'sub/([a-z0-9-]+)\.html#r-(.+)$', r.get('href') or '')
-            if m and m.group(2) == r.get('id'): where.setdefault(r['id'], (c, m.group(1), r.get('title') or ''))
+            if m and m.group(2) == r.get('id'): where.setdefault(r['id'], (c, m.group(1), r.get('title') or '')); shelfname.setdefault(r['id'], r.get('shelf') or '')
     mk = {}
     why = collections.Counter(); held = []
+    nq = lambda t: re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
+    rules, rule_for, rule_held, need = [], {}, [], collections.Counter()
+    if rules_path:
+        sys.path.insert(0, str(root / 'tools'))
+        import wiki_fill_check as F
+        for R in json.loads(pathlib.Path(rules_path).read_text(encoding='utf-8')):
+            words, url = (R.get('words') or '').strip(), (R.get('url') or '').strip()
+            if not words or not re.match(r'https://', url) or not R.get('source') or not R.get('questions'): rule_held.append((R.get('id'), 'missing words, an https address, a source or questions')); continue
+            if CRISIS.search(words): rule_held.append((R.get('id'), 'crisis number in the words')); continue
+            text = F.page_text(url)
+            if text is None: rule_held.append((R.get('id'), 'page not read yet: ' + url)); continue
+            if not F.found(words, text): rule_held.append((R.get('id'), 'words are not on that page: ' + url)); continue
+            rules.append({'w': words[:600], 'u': url, 's': str(R['source'])[:80], 'p': str(R.get('scope') or '')[:80]})
+            for q in R['questions']: rule_for[nq(q)] = len(rules) - 1
+
     out = collections.defaultdict(lambda: {'q': [], 'c': {}})   # (county, shelf) -> {q: [question texts], c: {card: {a: [[qi, words, address]], n: [qi]}}}
     seen_quote = collections.defaultdict(set)
 
@@ -85,7 +113,7 @@ def main():
 
     for r in rows:
         v, card = r.get('verdict'), r.get('card')
-        if v not in ('OK', 'NOT STATED'): why['dropped by the check: ' + str(v)] += 1; continue
+        if v not in ('OK', 'NOT STATED', 'RULE'): why['dropped by the check: ' + str(v)] += 1; continue
         if card not in where: why['card is not on a shelf page'] += 1; continue
         county, shelf, title = where[card]
         if HOLDS.search(title): why["Dan's hold"] += 1; continue
@@ -95,7 +123,13 @@ def main():
             mk[f] = marks_of(p) if p.is_file() else {}
         marks = r.get('marks') or mk.get(f, {}).get(str(r.get('q', '')).split(':')[-1], set())
         marks = {k for k in MARKS if re.search(r'\b' + k + r'\b', marks)} if isinstance(marks, str) else set(marks)   # the parser now hands marks over as text ('PAGE FILTER')
-        if 'RULE' in marks: why['a RULE question (answered once, not per card)'] += 1; continue
+        if 'RULE' in marks or v == 'RULE':
+            qtext = (r.get('question') or '').strip(); ri = rule_for.get(nq(qtext))
+            if ri is None: why['a RULE question with no rule written yet'] += 1; need[qtext] += 1; continue
+            key = (county, shelf); C = out[key]['c'].setdefault(card, {'a': [], 'n': []})
+            pair = [qi(key, qtext), ri]
+            if pair not in C.setdefault('r', []): C['r'].append(pair)
+            why['rule shown'] += 1; continue
         if marks == {'CARD'}: why['CARD only (the listing already has it)'] += 1; continue
         question = (r.get('question') or '').strip()
         if not question: why['no question text'] += 1; continue
@@ -122,12 +156,18 @@ def main():
         cards = {}
         for card, C in D['c'].items():
             n = [i for _, i in sorted(set(C['n']))][:6]
-            if C['a'] or n:
+            if C['a'] or n or C.get('r'):
                 cards[card] = {'a': C['a'], 'n': n}
+                if C.get('r'): cards[card]['r'] = C['r']
                 if C.get('f'): cards[card]['f'] = C['f']
         if not cards: continue
         d = root / 'sites' / county / 'data' / 'asked'; d.mkdir(parents=True, exist_ok=True)
-        (d / (shelf + '.json')).write_text(json.dumps({'when': date, 'q': D['q'], 'c': cards}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        used = sorted({ri for x in cards.values() for _, ri in x.get('r', [])}); remap = {ri: i for i, ri in enumerate(used)}
+        for x in cards.values():
+            if x.get('r'): x['r'] = [[q_, remap[ri]] for q_, ri in x['r']]
+        doc = {'when': date, 'q': D['q'], 'c': cards}
+        if used: doc['rules'] = [rules[ri] for ri in used]
+        (d / (shelf + '.json')).write_text(json.dumps(doc, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         files[county] += 1; ncards[county] += len(cards); nans[county] += sum(len(x['a']) for x in cards.values())
         if install:
             dst = root / 'sites' / county / 'assets' / 'asked.js'
@@ -140,11 +180,32 @@ def main():
                     if s.count('</body>') != 1: sys.exit(f'</body> x{s.count("</body>")} in {pg}, nothing changed there')
                     s = s.replace('</body>', TAG + '\n</body>')
                 pg.write_text(s, encoding='utf-8')
+    # search: a place whose own website says a thing can be found by typing it ("counselor taking new patients").
+    # One row per card that has shown answers, in the same shape as /data/search-pages.json, read by /assets/search-pages.js.
+    srows = collections.defaultdict(list)
+    for (county, shelf), D in sorted(out.items()):
+        for card, C in D['c'].items():
+            if not C['a']: continue
+            kind = re.sub(r'[/&,]+', ' ', shelfname.get(card, ''))
+            fl = C.get('f', [])
+            sent = [kind + ' ' + LABELS[k] for k in fl] + [w for _, w, _ in C['a']]
+            first = next((w for qi_, w, _ in C['a'] if flags_for(D['q'][qi_], w)), C['a'][0][1])
+            srows[county].append({'t': where[card][2], 'h': 'sub/' + shelf + '.html#r-' + card, 'k': 'Place', 'x': 'Their own website says: "' + first[:150] + '"', 's': sent})
+    for c in ('broome', 'tioga', 'jefferson'):
+        f = root / 'sites' / c / 'data' / 'asked-search.json'
+        if srows[c]: f.write_text(json.dumps(srows[c], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        elif f.exists(): f.unlink()
+    print('search rows (places with shown answers):', {c: len(srows[c]) for c in ('broome', 'tioga', 'jefferson')})
     if install:
         for c in ('broome', 'tioga', 'jefferson'):
             shutil.copyfile(here / 'asked.js', root / 'sites' / c / 'assets' / 'asked.js')
+            if (here / 'search-pages.js').is_file():   # the search box script that also reads /data/asked-search.json
+                shutil.copyfile(here / 'search-pages.js', root / 'sites' / c / 'assets' / 'search-pages.js')
+                sh = root / 'sites' / c / 'search.html'; t = sh.read_text(encoding='utf-8')
+                t2 = re.sub(r'(/assets/search-pages\.js\?v=)[0-9a-z]+', r'\g<1>20261230c', t)
+                if t2 != t: sh.write_text(t2, encoding='utf-8')
             pv = root / 'sites' / c / 'place-view.html'
-            if pv.is_file() and '--no-place' not in a:   # the place page has its own 'Questions people ask' section (tools/place_view.html)
+            if pv.is_file():
                 s = pv.read_text(encoding='utf-8')
                 if 'asked.js' in s and TAG not in s: pv.write_text(re.sub(r'<script src="/assets/asked\.js[^"]*" defer></script>', TAG, s), encoding='utf-8')
                 elif 'asked.js' not in s:
@@ -154,6 +215,8 @@ def main():
     fl = collections.Counter(k for D in out.values() for C in D['c'].values() for k in C.get('f', []))
     print('filter flags set (yes only, from the provider words):', dict(fl))
     print('left out:', dict(why.most_common()))
+    print('rules:', len(rules), 'usable |', len(rule_held), 'held |', sum(need.values()), 'RULE questions on cards with no rule yet (', len(need), 'different )')
+    (here / 'asked-rules-needed.md').write_text('\n'.join(['# RULE questions the returns asked that have no rule written yet', '', 'How many cards asked it | the question', ''] + [f'{n} | {q}' for q, n in need.most_common()] + ['', '## Rules held (not shown)', ''] + [f'- {i}: {w}' for i, w in rule_held]), encoding='utf-8')
     rep = ['# asked_build: held for a look (not shown)', ''] + [f'- {w}: {c} | {q[:70]} | {x[:140]}' for w, c, q, x in held]
     (here / 'asked-held.md').write_text('\n'.join(rep), encoding='utf-8'); print('held rows listed in', here / 'asked-held.md', len(held))
 

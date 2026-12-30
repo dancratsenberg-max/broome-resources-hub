@@ -8,7 +8,7 @@ Reads only pages that are in the built site folder. Skips index pages and any pa
 import sys, re, json, html, pathlib, shutil
 KINDS = [('answers', 'Answer'), ('situations/guide', 'Step-by-step guide'), ('situation', 'Step-by-step guide'), ('guides', 'Guide'),
          ('health-topics', 'Health topic'), ('topics', 'Topic page'), ('mini', 'Tool'), ('apps/mini', 'Tool'), ('apps/tools', 'Tool')]
-TAG = '<script src="/assets/search-pages.js?v=20261229b" defer></script>'
+TAG = '<script src="/assets/search-pages.js?v=20261230c" defer></script>'
 ANCHOR = '<script src="/assets/search-plus.js'
 def clean(s): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
 def one(path, site, kind):

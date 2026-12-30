@@ -22,7 +22,7 @@ def parse(path):
         c += [''] * (5 - len(c))
         rows.append({'card': c[0], 'q': c[1], 'question': qs.get(c[1], ''), 'marks': marks.get(c[1], ''), 'answer': c[2], 'url': c[3], 'quote': c[4].strip().strip('"“”').strip(), 'file': path.split('/')[-1]})
     # list form (Sally): "- P-123 | Q1 — answer (https://page) — "copied words""; "Q4–Q5 — NOT STATED" covers a range
-    for m in re.finditer(r'(?m)^\s*[-*]?\s*([A-Z]+-[A-Za-z0-9]+)\s*\|\s*Q(\d+)(?:\s*[–-]\s*Q(\d+))?\s*[—–-]\s*(.+)$', t):
+    for m in re.finditer(r'(?m)^\s*[-*•·]?\s*([A-Z]+-[A-Za-z0-9]+)\s*\|\s*Q(\d+)(?:\s*[–-]\s*Q(\d+))?\s*[—–-]\s*(.+)$', t):
         card, a, b, rest = m.group(1), int(m.group(2)), int(m.group(3) or m.group(2)), m.group(4).strip()
         if '|' in rest and re.search(r'\|\s*(https?://|NOT STATED|$)', rest): continue   # a table row, already read above
         qm = re.findall(r'["“]([^"”]{6,})["”]', rest); quote = qm[-1].strip() if qm else ''

@@ -10,7 +10,9 @@ function norm(s){return String(s||'').toLowerCase().normalize('NFKD').replace(/[
 function stem(w){if(w.length<5)return w.length>3?w.replace(/s$/,''):w;var v=w.replace(/(ies)$/,'y').replace(/(ing|ed|es|s)$/,'');return v.length>3?v:w}
 function toks(s){return norm(s).split(' ').filter(function(w){return w.length>1&&!STOP[w]}).map(stem)}
 var rows=null,loading=null;
-function load(){if(rows)return Promise.resolve();if(!loading)loading=fetch('/data/search-pages.json').then(function(r){if(!r.ok)throw Error();return r.json()}).then(function(a){rows=(Array.isArray(a)?a:[]).filter(function(r){return r&&typeof r.t==='string'&&typeof r.h==='string'&&/^[a-z0-9][a-z0-9\/._-]*\.html$/i.test(r.h)}).map(function(r){return {r:r,T:toks(r.t),X:toks(r.x),S:(Array.isArray(r.s)?r.s:[]).map(toks)}})}).catch(function(){rows=[]});return loading}
+/* two lists: the Hub's own pages, and (Dec 30) places whose own website answers a resident question (/data/asked-search.json, made by tools/asked_build.py; fine if it is not there) */
+function get(u){return fetch(u).then(function(r){if(!r.ok)throw Error();return r.json()}).then(function(a){return Array.isArray(a)?a:[]}).catch(function(){return []})}
+function load(){if(rows)return Promise.resolve();if(!loading)loading=Promise.all([get('/data/search-pages.json'),get('/data/asked-search.json')]).then(function(L){rows=L[0].concat(L[1]).filter(function(r){return r&&typeof r.t==='string'&&typeof r.h==='string'&&/^[a-z0-9][a-z0-9\/._-]*\.html(#r-[A-Za-z0-9-]+)?$/i.test(r.h)}).map(function(r){return {r:r,T:toks(r.t),X:toks(r.x),S:(Array.isArray(r.s)?r.s:[]).map(toks)}})}).catch(function(){rows=[]});return loading}
 function crisis(v){try{var U=window.BRHUrgent;return !!(U&&U.kind&&U.kind(v))}catch(e){return false}}
 function hit(set,w){for(var i=0;i<set.length;i++){var v=set[i];if(v===w||(w.length>4&&v.length>4&&(v.indexOf(w)===0||w.indexOf(v)===0)))return true}return false}
 /* said(): the site's own list of things residents say (situations-all.json) is tied to each guide. A guide matches when ONE of its sentences holds the typed words. */
@@ -32,6 +34,6 @@ function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&am
 var seq=0,timer=null;
 function run(){var text=q.value.trim(),my=++seq;box.innerHTML='';if(!text||crisis(text))return;var ws=toks(text);if(!ws.length)return;
  load().then(function(){if(my!==seq)return;var hits=score(ws);if(!hits.length)return;
-  box.innerHTML='<p class="pg-head">Hub pages about this</p><ul>'+hits.map(function(a){var r=a[1];return '<li><a href="/'+esc(r.h)+'">'+esc(r.t)+'</a><span class="pg-kind">'+esc(r.k)+'</span>'+(r.x?'<p>'+esc(r.x)+'</p>':'')+'</li>'}).join('')+'</ul>'})}
+  box.innerHTML='<p class="pg-head">'+(hits.every(function(a){return a[1].k==='Place'})?'Places whose own website says so':'Hub pages about this')+'</p><ul>'+hits.map(function(a){var r=a[1];return '<li><a href="/'+esc(r.h)+'">'+esc(r.t)+'</a><span class="pg-kind">'+esc(r.k)+'</span>'+(r.x?'<p>'+esc(r.x)+'</p>':'')+'</li>'}).join('')+'</ul>'})}
 q.addEventListener('input',function(){clearTimeout(timer);timer=setTimeout(run,250)});if(q.value)run();
 })();
