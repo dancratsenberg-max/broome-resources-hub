@@ -109357,8 +109357,8 @@
   "name": "Green 2 Green Consulting Llc",
   "category": "Consultants",
   "county": "Jefferson",
-  "town": "Watertown",
-  "address": "18969 US Route 11, Watertown, NY 13601-6758",
+  "town": "Alexandria Bay",
+  "address": "71 Church St, Alexandria Bay, NY 13607",
   "phone": "315-277-7167",
   "source": "http://www.green2greenconsulting.com",
   "description": "Business consulting business in Watertown",
@@ -109368,7 +109368,7 @@
   "sub": "Consultants",
   "delivery": null,
   "title": "Green 2 Green Consulting Llc",
-  "what": "Business consulting business in Watertown",
+  "what": "Environmental, health and safety consulting. Service-disabled veteran-owned business, founded 2015.",
   "who": "",
   "website": "http://www.green2greenconsulting.com",
   "email": "trogers@green2greenconsulting.com",
@@ -109382,7 +109382,7 @@
   "shelves": [
    "professional-and-business-services--consultants"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "checked_url": "https://www.green2greenconsulting.com/",
   "fill_note": "detail read from the org's own site",
@@ -109395,7 +109395,12 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2015-12-07 (DOS ID 4859550; listed as “GREEN 2 GREEN CONSULTING LLC”)."
    ]
-  }
+  },
+  "address_was": "18969 US Route 11, Watertown, NY 13601-6758",
+  "town_was": "Watertown",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Address corrected from the company's own site (71 Church Street, Alexandria Bay), read Dec 30, 2026. Earlier card address was a Watertown route address."
  },
  {
   "id": "JE-2349",
@@ -340035,7 +340040,34 @@
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "(315) 785-3000",
   "refresh_card": true,
-  "verification": "County DSS brochure names 315-786-6721 as the Housing Program after-hours line (checked Dec 15, 2026; Maxine filing)."
+  "verification": "County DSS brochure names 315-786-6721 as the Housing Program after-hours line (checked Dec 15, 2026; Maxine filing).",
+  "qa": [
+   {
+    "q": "Can I get a bed tonight? Do I just show up or do I have to call first?",
+    "a": "Go to the Department of Social Services in person.",
+    "src": "https://www.jeffersoncountyny.gov/departments/socialservices/PermanentHousing",
+    "read": "Dec 30, 2026"
+   },
+   {
+    "q": "Who can stay: men, women, families with kids, teens?",
+    "a": "Individuals and families who are homeless in Jefferson County.",
+    "src": "https://www.jeffersoncountyny.gov/departments/socialservices/PermanentHousing",
+    "read": "Dec 30, 2026"
+   },
+   {
+    "q": "Do I need ID or a referral from DSS?",
+    "a": "For the longer-term housing programs, yes: openings are filled by referral through the Points North Coordinated Entry system. For emergency housing, go to DSS.",
+    "src": "https://www.jeffersoncountyny.gov/departments/socialservices/PermanentHousing",
+    "read": "Dec 30, 2026"
+   }
+  ],
+  "qa_ask": [
+   "What time do I have to be there, and what time do I have to leave in the morning?",
+   "Is it free?",
+   "Can I bring my pet? Is there a place for my stuff?",
+   "Is there food, a shower, laundry?",
+   "How long can I stay?"
+  ]
  },
  {
   "id": "JE-8025",

@@ -19,7 +19,7 @@ listing from small data shards (/place/d/<n>.json); _redirects maps /place/<id> 
 """
 import glob, html, csv, html, json, os, re, sys
 
-FIELDS_EXTRA = ['internal_note', 'entry_note', 'shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
+FIELDS_EXTRA = ['qa', 'qa_ask', 'internal_note', 'entry_note', 'shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
                 'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street',
                 'side_doors', 'search_refresh', 'pulled_was', 'email_source', 'name_was', 'hours_source', 'address_source']
 
@@ -231,7 +231,7 @@ def place_data(c, M):
         if r['id'] in GEO: grid.setdefault((int(GEO[r['id']][0] * 50), int(GEO[r['id']][1] * 37)), []).append(r)
     shards = {}
     keep = ['id', 'name', 'what', 'description', 'who', 'address', 'phone', 'hours', 'website', 'email', 'town',
-            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url', 'website_status', 'links', 'sms']
+            'lane', 'sub', 'category', 'apply', 'cost', 'source', 'date_checked', 'shelves', 'overview', 'services', 'checked_url', 'website_status', 'links', 'sms', 'qa', 'qa_ask']
     for r0 in M:
         if r0.get('pulled'): continue
         r = public(r0)
@@ -239,7 +239,7 @@ def place_data(c, M):
         if not x.get('apply') and str(r.get('how') or '').strip() and not re.search(r'\b(911|988|741741)\b', r['how']): x['apply'] = r['how'].strip()  # Dec 20 Otis: S19 records carry steps in 'how'; publish them
         _w = clean_import(r.get('overview') or r.get('what') or '').strip()
         _sub = bool(_w) and len(_w) >= 100 and not GENERIC_WHAT.search(_w)
-        x['tier'] = 'deep' if (r.get('services') or r.get('hours') or r.get('schedule') or (r.get('who') or '').strip() or r.get('apply') or _sub) else 'basic'
+        x['tier'] = 'deep' if (r.get('qa') or r.get('services') or r.get('hours') or r.get('schedule') or (r.get('who') or '').strip() or r.get('apply') or _sub) else 'basic'
         if r0.get('official'): x['official'] = r0['official']
         if r0.get('website_status'): x['website_status'] = r0['website_status']
         # verification is a crew record, not public: stays in the master only (Dec 29)

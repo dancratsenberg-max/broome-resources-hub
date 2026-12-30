@@ -16,6 +16,7 @@
 .wk-box dl{margin:0;padding:.3rem .7rem}.wk-box dt{font-weight:700;margin-top:.3rem}.wk-box dd{margin:0 0 .2rem;overflow-wrap:anywhere}
 .wk details{border-top:1px solid #c8ccd1;padding:.5rem 0}.wk summary{font-family:Georgia,serif;font-size:1.3rem;cursor:pointer}
 .wk .lead p{margin:.2rem 0 .7rem}.wk .thin{background:#fef6e7;border-left:4px solid #fc3;padding:.5rem .8rem}
+.wk dl.qa dt{font-weight:700;margin-top:.7rem}.wk dl.qa dd{margin:.15rem 0 0 0}.wk dl.qa small{color:#54595d}
 .wk .nav{border:1px solid #a2a9b1;border-radius:8px;margin:.6rem 0}.wk .nav summary{font-size:1rem;background:#eaecf0;padding:.35rem .7rem}
 .wk .nav ul{columns:2;margin:.4rem 1rem}.wk .tags a,.wk .tags span{display:inline-block;margin:.2rem .3rem 0 0;padding:.1rem .6rem;border:1px solid #a2a9b1;border-radius:99px;font-size:.88rem;text-decoration:none}
 .wk ol.refs{font-size:.85rem}.wk .call{display:inline-block;margin:.2rem 0;padding:.45rem 1rem;border-radius:99px;background:#0b3d91;color:#fff!important;font-weight:700;text-decoration:none}
@@ -113,7 +114,10 @@ fetch('/place/d/'+shard(id)+'.json').then(function(r){return r.ok?r.json():{}}).
  if(r.checked_url) refs+='<li><a href="'+esc(r.checked_url)+'" rel="nofollow noopener">'+esc(r.checked_url)+'</a> — the organization\'s own site, read '+esc(r.date_checked||'')+' for this page.</li>';
  refs+='<li>Hub listing record '+esc(r.id)+' ('+COUNTY+' County). '+(r.date_checked?'Last checked '+esc(r.date_checked)+'.':'Date last checked is not recorded on this record yet.')+'</li>';
  var svc=(r.services&&r.services.length)?'<ul>'+r.services.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>':'';
- var secs=[['overview','Overview',what?'<p>'+esc(what)+'</p>':'<p class="thin">No description yet.</p>']].concat(svc?[['services','Services',svc]]:[]).concat(who?[['who','Who qualifies','<p>'+esc(who)+'</p>']]:[]).concat([['get-in','How to get in',how||'<p>Call first to check hours and what to bring.</p>'],['refs','References','<ol class="refs">'+refs+'</ol>']]);
+ var qah='';
+ if(r.qa&&r.qa.length){qah='<dl class="qa">'+r.qa.map(function(x){var u=url(x.src);return '<dt>'+esc(x.q)+'</dt><dd>'+esc(x.a)+(u?' <small>From <a href="'+esc(u)+'" rel="nofollow noopener">their own page</a>'+(x.read?', read '+esc(x.read):'')+'.</small>':'')+'</dd>'}).join('')+'</dl>'}
+ if(r.qa_ask&&r.qa_ask.length){qah+='<p><b>Their site does not say. Ask when you call:</b></p><ul>'+r.qa_ask.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+ var secs=[['overview','Overview',what?'<p>'+esc(what)+'</p>':'<p class="thin">No description yet.</p>']].concat(svc?[['services','Services',svc]]:[]).concat(who?[['who','Who qualifies','<p>'+esc(who)+'</p>']]:[]).concat(qah?[['questions','Questions people ask',qah]]:[]).concat([['get-in','How to get in',how||'<p>Call first to check hours and what to bring.</p>'],['refs','References','<ol class="refs">'+refs+'</ol>']]);
  if(offhtml){var ri=secs.findIndex(function(s){return s[0]==='refs'||s[0]==='references'});secs.splice(ri<0?secs.length:ri,0,['official','Official record',offhtml]);}
  var rail='<nav class="wk-rail" aria-label="Contents"><b>Contents</b><a href="#top">(Top)</a>'+secs.map(function(s){return '<a href="#'+s[0]+'">'+s[1]+'</a>'}).join('')+'</nav>';
  var body=secs.map(function(s){return '<details id="'+s[0]+'" open><summary>'+s[1]+'</summary>'+s[2]+'</details>'}).join('');
