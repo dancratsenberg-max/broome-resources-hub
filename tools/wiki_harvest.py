@@ -84,6 +84,7 @@ def cmd_links(batch, job):
         for x in s.get('sources') or []:
             home = x.get('url')
             if not home or NOT_OWN.search(home): continue
+            if urlparse(home).path.strip('/').count('/') >= 1: continue   # a chain's own location page: that page is the source, not the corporate site
             t, _, _ = text_of(job, home)
             if not t: continue
             found = {}
