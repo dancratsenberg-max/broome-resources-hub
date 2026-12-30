@@ -1,6 +1,6 @@
 # qfill-safety-5-other
 
-Read 34 of 155 pages. Failed: 5. Not tried yet: 116.
+Read 47 of 155 pages. Failed: 7. Not tried yet: 101.
 
 - OK — http://mkautocenter.com/ → 001-mkautocenter-com.md
 - OK — https://usavetowingandrecovery.com → 002-usavetowingandrecovery-com.md
@@ -19,7 +19,7 @@ Read 34 of 155 pages. Failed: 5. Not tried yet: 116.
 - OK — https://www.riverchurchnny.com/breaking-the-chains.html → 015-riverchurchnny-com-breaking-the-chains-html.md
 - OK — https://bengaged.binghamton.edu/frn/home → 016-bengaged-binghamton-edu-frn-home.md
 - OK — https://binghamtonsa.org → 017-binghamtonsa-org.md
-- FAILED (page gone: error 400) — https://fns-prod.azureedge.us/disaster/individuals
+- OK — https://fns-prod.azureedge.us/disaster/individuals → 018-fns-prod-azureedge-us-disaster-individuals.md
 - OK — https://jeffersoncountyny.gov/directory/DogControl → 019-jeffersoncountyny-gov-directory-dogcontrol.md
 - OK — https://broomecountyny.gov/eh/rabies → 020-broomecountyny-gov-eh-rabies.md
 - OK — http://m.tiogacountyny.gov/departments/public-health/ → 021-m-tiogacountyny-gov-departments-public-health.md
@@ -41,21 +41,21 @@ Read 34 of 155 pages. Failed: 5. Not tried yet: 116.
 - OK — https://www.uwbroomevolunteers.org/need/detail/?need_id=1225406 → 037-uwbroomevolunteers-org-need-detail-need-id-1225406.md
 - OK — https://www.southerntierpsych.com/ → 038-southerntierpsych-com.md
 - OK — https://broomecountyny.gov/mh/broomeincludes/ → 039-broomecountyny-gov-mh-broomeincludes.md
-- waiting — https://stapinc.org
-- waiting — https://www.health.ny.gov/
-- waiting — https://www.health.ny.gov/diseases/aids/
-- waiting — https://broomecountyny.gov
-- waiting — https://broomecountyny.gov/eh/environmentalassessments/
-- waiting — https://www.broomecountyny.gov
-- waiting — https://www.plannedparenthood.org/planned-parenthood-north-country-new-york
-- waiting — https://www.health.ny.gov/diseases/aids/consumers/hiv_basics/index.htm
-- waiting — https://www.afsp.org
-- waiting — https://acrhealth.org/prevention-services/
-- waiting — https://obgynst.com
-- waiting — https://binghamtongynecology.com
-- waiting — https://www.doctorag.com/
-- waiting — https://www.nyuhs.org/locations/locations-profile/?id=28
-- waiting — https://greaterbinghamtonobgyn.com
+- OK — https://stapinc.org → 040-stapinc-org.md
+- OK — https://www.health.ny.gov/ → 041-health-ny-gov.md
+- OK — https://www.health.ny.gov/diseases/aids/ → 042-health-ny-gov-diseases-aids.md
+- OK — https://broomecountyny.gov → 043-broomecountyny-gov.md
+- OK — https://broomecountyny.gov/eh/environmentalassessments/ → 044-broomecountyny-gov-eh-environmentalassessments.md
+- OK — https://www.broomecountyny.gov → 045-broomecountyny-gov.md
+- OK — https://www.plannedparenthood.org/planned-parenthood-north-country-new-york → 046-plannedparenthood-org-planned-parenthood-north-country-new-york.md
+- OK — https://www.health.ny.gov/diseases/aids/consumers/hiv_basics/index.htm → 047-health-ny-gov-diseases-aids-consumers-hiv-basics-index-htm.md
+- OK — https://www.afsp.org → 048-afsp-org.md
+- OK — https://acrhealth.org/prevention-services/ → 049-acrhealth-org-prevention-services.md
+- FAILED (HTTP 422) — https://obgynst.com
+- FAILED (HTTP 422) — https://binghamtongynecology.com
+- OK — https://www.doctorag.com/ → 052-doctorag-com.md
+- OK — https://www.nyuhs.org/locations/locations-profile/?id=28 → 053-nyuhs-org-locations-locations-profile-id-28.md
+- FAILED (page gone: error 403) — https://greaterbinghamtonobgyn.com
 - waiting — https://www.nyuhs.org/choose-a-provider/hasmik-stepanyan-md
 - waiting — https://www.nyuhs.org/find-a-provider/profile/liliane-el-kassis
 - waiting — https://doctorag.com/staff.php

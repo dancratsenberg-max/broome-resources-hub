@@ -1,6 +1,6 @@
 # qfill-safety-1-crisis-shelter
 
-Read 148 of 163 pages. Failed: 15. Not tried yet: 0.
+Read 153 of 163 pages. Failed: 10. Not tried yet: 0.
 
 - OK — https://broomecountyny.gov/dss/ → 001-broomecountyny-gov-dss.md
 - FAILED (HTTP 422) — https://otda.ny.gov/programs/shelter/
@@ -45,9 +45,9 @@ Read 148 of 163 pages. Failed: 15. Not tried yet: 0.
 - OK — https://www.uhs.net → 041-uhs-net.md
 - OK — https://mhast.org → 042-mhast-org.md
 - OK — https://www.nyuhs.org/care-treatment/addiction-medicine/inpatient-treatment-inpatient-new%20horizons → 043-nyuhs-org-care-treatment-addiction-medicine-inpatient-treatment-inpatient-new-20.md
-- FAILED (page gone: error 403) — https://www.lgbthotline.org/
+- OK — https://www.lgbthotline.org/ → 044-lgbthotline-org.md
 - OK — https://www.mhast.org → 045-mhast-org.md
-- FAILED (HTTP 422) — https://ocfs.ny.gov/
+- OK — https://ocfs.ny.gov/ → 046-ocfs-ny-gov.md
 - OK — https://www.thetrevorproject.org/ → 047-thetrevorproject-org.md
 - OK — https://www.samhsa.gov/find-help/disaster-distress-helpline → 048-samhsa-gov-find-help-disaster-distress-helpline.md
 - OK — https://childhelp.org/contact/ → 049-childhelp-org-contact.md
@@ -95,7 +95,7 @@ Read 148 of 163 pages. Failed: 15. Not tried yet: 0.
 - OK — https://broomecountyny.gov/e911-2/basicemergencymedical/ → 091-broomecountyny-gov-e911-2-basicemergencymedical.md
 - OK — https://easternbroomees.org → 092-easternbroomees-org.md
 - FAILED (page gone: error 403) — https://chenangoambulance.weebly.com
-- FAILED (page gone: error 403) — https://maineems.net
+- OK — https://maineems.net → 094-maineems-net.md
 - OK — https://harpursferry.org → 095-harpursferry-org.md
 - OK — https://broomeambulance.com → 096-broomeambulance-com.md
 - OK — https://superiorems.com → 097-superiorems-com.md
@@ -128,7 +128,7 @@ Read 148 of 163 pages. Failed: 15. Not tried yet: 0.
 - OK — https://www.safehelpline.org → 124-safehelpline-org.md
 - OK — https://home.army.mil/drum/contact/crisis-phone-numbers → 125-home-army-mil-drum-contact-crisis-phone-numbers.md
 - OK — https://home.army.mil/imcom/garrisons → 126-home-army-mil-imcom-garrisons.md
-- FAILED (page gone: error 403) — https://rainn.org
+- OK — https://rainn.org → 127-rainn-org.md
 - OK — https://familycs.org → 128-familycs-org.md
 - OK — https://familycs.org/about/ → 129-familycs-org-about.md
 - OK — https://safehelpline.org → 130-safehelpline-org.md
@@ -147,7 +147,7 @@ Read 148 of 163 pages. Failed: 15. Not tried yet: 0.
 - OK — https://www.thehotline.org/ → 143-thehotline-org.md
 - OK — https://strongheartshelpline.org/ → 144-strongheartshelpline-org.md
 - OK — https://www.thedeafhotline.org/ → 145-thedeafhotline-org.md
-- FAILED (page gone: error 403) — https://www.rainn.org/
+- OK — https://www.rainn.org/ → 146-rainn-org.md
 - OK — https://troopers.ny.gov/campus-sexual-assault-victims-unit → 147-troopers-ny-gov-campus-sexual-assault-victims-unit.md
 - OK — https://www.binghamton.edu/centers/varcc/get-help → 148-binghamton-edu-centers-varcc-get-help.md
 - OK — https://ovc.ojp.gov → 149-ovc-ojp-gov.md

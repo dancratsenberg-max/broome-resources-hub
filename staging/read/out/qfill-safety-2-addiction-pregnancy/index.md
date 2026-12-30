@@ -1,6 +1,6 @@
 # qfill-safety-2-addiction-pregnancy
 
-Read 147 of 151 pages. Failed: 4. Not tried yet: 0.
+Read 148 of 151 pages. Failed: 3. Not tried yet: 0.
 
 - OK — https://broomecountyny.gov/bcstopdwi → 001-broomecountyny-gov-bcstopdwi.md
 - OK — http://www.strong-ministries.org → 002-strong-ministries-org.md
@@ -131,7 +131,7 @@ Read 147 of 151 pages. Failed: 4. Not tried yet: 0.
 - OK — https://samaritanhealth.com/staff/christa-rick-cnm/ → 127-samaritanhealth-com-staff-christa-rick-cnm.md
 - FAILED (HTTP 422) — https://www.circleoflifemidwifery.org/
 - OK — https://cocoonwellness.center → 129-cocoonwellness-center.md
-- FAILED (page gone: error 500) — https://ccebroomecounty.com/family-parenting
+- OK — https://ccebroomecounty.com/family-parenting → 130-ccebroomecounty-com-family-parenting.md
 - OK — https://www.health.ny.gov → 131-health-ny-gov.md
 - OK — https://www.binghamtonbirth.com/ → 132-binghamtonbirth-com.md
 - OK — https://birthright.org → 133-birthright-org.md

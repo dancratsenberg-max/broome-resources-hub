@@ -1,6 +1,6 @@
 # qfill-safety-4-support-groups
 
-Read 108 of 117 pages. Failed: 9. Not tried yet: 0.
+Read 111 of 117 pages. Failed: 6. Not tried yet: 0.
 
 - OK — https://www.aa.org → 001-aa-org.md
 - OK — https://aabinghamton.org → 002-aabinghamton-org.md
@@ -54,7 +54,7 @@ Read 108 of 117 pages. Failed: 9. Not tried yet: 0.
 - OK — https://www.bianys.org/ → 050-bianys-org.md
 - OK — https://cnyasa.org/programs → 051-cnyasa-org-programs.md
 - OK — https://www.nar-anon.org → 052-nar-anon-org.md
-- FAILED (page gone: error 403) — https://nynaranon.org
+- OK — https://nynaranon.org → 053-nynaranon-org.md
 - OK — https://www.ptopnys.org/ → 054-ptopnys-org.md
 - OK — https://www.pdf.org → 055-pdf-org.md
 - OK — https://www.comop.org/about-us/ → 056-comop-org-about-us.md
@@ -89,7 +89,7 @@ Read 108 of 117 pages. Failed: 9. Not tried yet: 0.
 - OK — https://www.stny.info/tcfbroome → 085-stny-info-tcfbroome.md
 - FAILED (HTTP 422) — https://find.griefshare.org/countries/us/states/ny/cities/owego
 - OK — https://nationalshare.org/ → 087-nationalshare-org.md
-- FAILED (HTTP 422) — https://pulse.binghamtonsa.org/
+- OK — https://pulse.binghamtonsa.org/ → 088-pulse-binghamtonsa-org.md
 - OK — https://mrc.binghamton.edu → 089-mrc-binghamton-edu.md
 - OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=37007 → 090-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-37007.md
 - OK — https://pflag.org/ → 091-pflag-org.md
@@ -107,7 +107,7 @@ Read 108 of 117 pages. Failed: 9. Not tried yet: 0.
 - OK — https://virtual-na.org/marathons/ → 103-virtual-na-org-marathons.md
 - OK — https://infinitymeeting.com/join-meeting → 104-infinitymeeting-com-join-meeting.md
 - OK — https://nny-na.org/tcana/ → 105-nny-na-org-tcana.md
-- FAILED (HTTP 422) — https://gamblersanonymous.org/find-a-meeting/
+- OK — https://gamblersanonymous.org/find-a-meeting/ → 106-gamblersanonymous-org-find-a-meeting.md
 - FAILED (page gone: error 403) — https://nicotine-anonymous.org/find-a-meeting
 - OK — https://emotionsanonymous.org/find-an-ea-meeting/ → 108-emotionsanonymous-org-find-an-ea-meeting.md
 - OK — https://www.sa.org/meetings/ → 109-sa-org-meetings.md
