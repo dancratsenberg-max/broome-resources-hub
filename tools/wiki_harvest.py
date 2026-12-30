@@ -44,7 +44,7 @@ def pages(batch):
         blob = json.dumps(s, ensure_ascii=False)
         lane = C.FENCE.search(' '.join([s.get('name', ''), s.get('slug', ''), s.get('area', '')]))
         hold = C.HOLDS.search(blob)
-        out.append((f, s, 'hold' if hold else 'safety lane' if lane else ''))
+        out.append((f, s, 'hold' if hold else 'safety lane' if lane and not os.environ.get('HARVEST_SAFETY_LANES') else ''))   # safety lanes: Sarge's own runs only
     return out
 
 
