@@ -12,6 +12,11 @@ RULES (answer once, show everywhere it applies): RULES.json is a list of
 A rule is shown on every card whose return asked one of its questions. It is shown ONLY when its words are found in the
 saved text of that page (the same Read pages store and the same found() test the answer check uses). Otherwise it is held and
 its address is listed for the next Read pages run. RULE questions with no rule yet are counted in asked-rules-needed.md.
+Where a rule shows: (1) on each card whose return asked one of its questions, and (2) once at the top of every shelf page
+named in the rule's optional "shelves": ["food-assistance--food-assistance", ...], for every place on that shelf.
+If the main input comes from the masters (tools/asked_from_masters.py), the RULE rows are not in it, because tools/qa_load.py
+leaves them off the cards. Pass the raw checked files as well with --rule-rows CHECKED.json (repeatable): ONLY their RULE-marked
+rows are read, so no answer is counted twice.
 
 What goes on the site, and what does not:
   * Only rows the checker marked OK are shown as answers, and what is shown is the PROVIDER'S OWN WORDS (the quote the
@@ -76,10 +81,16 @@ def main():
     rules_path = a[a.index('--rules') + 1] if '--rules' in a else None
     skip = {'--install'} | ({a[a.index('--returns') + 1], '--returns'} if returns else set()) | ({a[a.index('--date') + 1], '--date'} if '--date' in a else set())
     if rules_path: skip |= {'--rules', rules_path}
+    rule_row_files = [a[i + 1] for i, x in enumerate(a) if x == '--rule-rows' and i + 1 < len(a)]
+    skip |= {'--rule-rows'} | set(rule_row_files)
     rows = []
     for p in a[1:]:
         if p in skip: continue
         rows += json.loads(pathlib.Path(p).read_text(encoding='utf-8'))
+    for p in rule_row_files:
+        for r in json.loads(pathlib.Path(p).read_text(encoding='utf-8')):
+            if r.get('verdict') == 'RULE' or re.search(r'\bRULE\b', ' '.join(r['marks']) if isinstance(r.get('marks'), list) else str(r.get('marks') or '')):
+                rows.append(dict(r, verdict='RULE'))
     where = {}   # card -> (county, shelf page, title)
     shelfname = {}
     for c in ('broome', 'tioga', 'jefferson'):
@@ -90,6 +101,7 @@ def main():
     why = collections.Counter(); held = []
     nq = lambda t: re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
     rules, rule_for, rule_held, need = [], {}, [], collections.Counter()
+    shelf_rules = collections.defaultdict(list)
     if rules_path:
         sys.path.insert(0, str(root / 'tools'))
         import wiki_fill_check as F
@@ -100,7 +112,9 @@ def main():
             text = F.page_text(url)
             if text is None: rule_held.append((R.get('id'), 'page not read yet: ' + url)); continue
             if not F.found(words, text): rule_held.append((R.get('id'), 'words are not on that page: ' + url)); continue
-            rules.append({'w': words[:600], 'u': url, 's': str(R['source'])[:80], 'p': str(R.get('scope') or '')[:80]})
+            rules.append({'q': str(R['questions'][0])[:200], 'w': words[:600], 'u': url, 's': str(R['source'])[:80], 'p': str(R.get('scope') or '')[:80]})
+            for sh in R.get('shelves') or []:
+                if re.fullmatch(r'[a-z0-9-]+', str(sh)): shelf_rules[str(sh)].append(len(rules) - 1)
             for q in R['questions']: rule_for[nq(q)] = len(rules) - 1
 
     out = collections.defaultdict(lambda: {'q': [], 'c': {}})   # (county, shelf) -> {q: [question texts], c: {card: {a: [[qi, words, address]], n: [qi]}}}
@@ -152,6 +166,9 @@ def main():
     for c in ('broome', 'tioga', 'jefferson'):
         d = root / 'sites' / c / 'data' / 'asked'
         if d.is_dir(): shutil.rmtree(d)
+    for sh in shelf_rules:
+        for c in ('broome', 'tioga', 'jefferson'):
+            if (root / 'sites' / c / 'sub' / (sh + '.html')).is_file(): out[(c, sh)]   # make sure the shelf gets a file even with no card answers
     for (county, shelf), D in sorted(out.items()):
         cards = {}
         for card, C in D['c'].items():
@@ -160,13 +177,14 @@ def main():
                 cards[card] = {'a': C['a'], 'n': n}
                 if C.get('r'): cards[card]['r'] = C['r']
                 if C.get('f'): cards[card]['f'] = C['f']
-        if not cards: continue
+        if not cards and not shelf_rules.get(shelf): continue
         d = root / 'sites' / county / 'data' / 'asked'; d.mkdir(parents=True, exist_ok=True)
-        used = sorted({ri for x in cards.values() for _, ri in x.get('r', [])}); remap = {ri: i for i, ri in enumerate(used)}
+        used = sorted({ri for x in cards.values() for _, ri in x.get('r', [])} | set(shelf_rules.get(shelf, []))); remap = {ri: i for i, ri in enumerate(used)}
         for x in cards.values():
             if x.get('r'): x['r'] = [[q_, remap[ri]] for q_, ri in x['r']]
         doc = {'when': date, 'q': D['q'], 'c': cards}
         if used: doc['rules'] = [rules[ri] for ri in used]
+        if shelf_rules.get(shelf): doc['sr'] = [remap[ri] for ri in dict.fromkeys(shelf_rules[shelf])]
         (d / (shelf + '.json')).write_text(json.dumps(doc, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         files[county] += 1; ncards[county] += len(cards); nans[county] += sum(len(x['a']) for x in cards.values())
         if install:

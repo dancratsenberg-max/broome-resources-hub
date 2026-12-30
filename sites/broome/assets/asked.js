@@ -14,7 +14,7 @@
       '.asked dd{margin:0}.asked blockquote{margin:0;padding:0 0 0 10px;border-left:3px solid rgba(127,127,127,.5)}' +
       '.asked .asked-src{display:block;font-size:.92em;margin-top:2px}.asked .asked-src a{display:inline-block;padding:6px 0}' +
       '.asked ul{margin:4px 0 0;padding-left:20px}.asked li{margin:3px 0}.asked .asked-ask{margin:12px 0 4px;font-weight:700}' +
-      '.asked .asked-when{margin:10px 0 0;font-size:.92em}.asked-n{white-space:nowrap}';
+      '.asked .asked-when{margin:10px 0 0;font-size:.92em}.asked-n{white-space:nowrap}#asked-shelf-rules summary{cursor:pointer;min-height:44px;display:flex;align-items:center}#asked-shelf-rules dl{margin-top:8px}';
     document.head.appendChild(s);
   }
   /* one box: C = {a: [[question index, their words, page address]], n: [question index]} */
@@ -90,6 +90,16 @@
         }
       });
       chips(yes);
+      /* rules that are the same for every place on this shelf: shown once, above the list, folded shut */
+      var sr = (D.sr || []).map(function (i) { return D.rules && D.rules[i]; }).filter(function (R) { return R && R.q && /^https:\/\//.test(String(R.u || '')); });
+      var first = document.querySelector('details.lrow');
+      if (sr.length && first && first.parentNode && !document.getElementById('asked-shelf-rules')) {
+        var d = document.createElement('details'); d.id = 'asked-shelf-rules'; d.className = 'asked';
+        d.innerHTML = '<summary><b>Rules that are the same at every place here (' + sr.length + ')</b></summary><dl>' + sr.map(function (R) {
+          return '<dt>' + esc(R.q) + '</dt><dd><blockquote>' + esc(R.w) + '</blockquote><span class="asked-src">From ' + esc(R.s) + (R.p ? ' (' + esc(R.p) + ')' : '') + '. <a href="' + esc(R.u) + '" rel="noopener noreferrer">See it on ' + esc(host(R.u)) + '</a></span></dd>';
+        }).join('') + '</dl>';
+        var anchor = document.getElementById('asked-chips') || first; anchor.parentNode.insertBefore(d, anchor);
+      }
     }).catch(function () {});
     return;
   }

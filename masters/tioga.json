@@ -5165,20 +5165,20 @@
  {
   "id": "TI-0133",
   "name": "Sandroni Self Storage",
-  "category": "Trucking & freight",
+  "category": "Storage",
   "county": "Tioga",
   "town": "Waverly",
   "address": "48 Ellistown Rd, Waverly, NY 14892",
   "phone": "607-565-2116",
   "source": "http://www.sandroniselfstorage.com/",
-  "description": "Trucking / hauling business in Waverly, Tioga County.",
+  "description": "Self-storage.",
   "hours": "Open 7 days a week; storage units accessible 24/7",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Storage",
   "delivery": null,
   "title": "Sandroni Self Storage",
-  "what": "Trucking / hauling business in Waverly, Tioga County.",
+  "what": "Self-storage.",
   "who": "",
   "website": "http://www.sandroniselfstorage.com/",
   "email": "rsandroni@stny.rr.com",
@@ -5190,9 +5190,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--storage"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "overview": "Sandroni Self Storage offers secure storage units in Waverly with 24/7 access.",
   "services": [
@@ -5203,7 +5203,18 @@
    "Online payments"
   ],
   "checked_url": "https://www.sandroniselfstorage.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Waverly, Tioga County.",
+  "what_was": "Trucking / hauling business in Waverly, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Storage, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-0134",
@@ -9853,20 +9864,20 @@
  {
   "id": "TI-0250",
   "name": "Therese Walker",
-  "category": "Trucking & freight",
+  "category": "Web design",
   "county": "Tioga",
   "town": "Waverly",
   "address": "3 Cooper St, Waverly, NY 14892",
   "phone": "607-857-2312",
   "source": "https://www.twalkerdesigns.com/",
-  "description": "Trucking / hauling business in Waverly, Tioga County.",
+  "description": "Web design.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Professional & Business Services",
+  "sub": "Web design",
   "delivery": null,
   "title": "Therese Walker",
-  "what": "Trucking / hauling business in Waverly, Tioga County.",
+  "what": "Web design.",
   "who": "",
   "website": "https://www.twalkerdesigns.com/",
   "email": "",
@@ -9878,10 +9889,21 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
+   "professional-and-business-services--web-design"
+  ],
+  "date_checked": "2026-12-30",
+  "placed_by": "",
+  "shelves_was": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Waverly, Tioga County.",
+  "what_was": "Trucking / hauling business in Waverly, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Professional & Business Services > Web design, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-0251",
@@ -10031,20 +10053,20 @@
  {
   "id": "TI-0255",
   "name": "Dadant & Sons",
-  "category": "Trucking & freight",
+  "category": "",
   "county": "Tioga",
   "town": "Waverly",
   "address": "360 Route #34, Building B, Waverly, NY 14892",
   "phone": "607-249-6419",
   "source": "https://www.dadant.com/",
-  "description": "Trucking / hauling business in Waverly, Tioga County.",
+  "description": "Manufacturer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Manufacturing & Industry",
+  "sub": "",
   "delivery": null,
   "title": "Dadant & Sons",
-  "what": "Trucking / hauling business in Waverly, Tioga County.",
+  "what": "Manufacturer.",
   "who": "",
   "website": "https://www.dadant.com/",
   "email": "",
@@ -10056,9 +10078,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (403)",
   "official": {
@@ -10071,7 +10093,18 @@
     "Registered with the NYS Department of State as a foreign business corporation since 1982-09-13 (DOS ID 792434; listed as “DADANT & SONS, INC.”)."
    ]
   },
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Waverly, Tioga County.",
+  "what_was": "Trucking / hauling business in Waverly, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Manufacturing & Industry > , Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-0256",
@@ -15263,20 +15296,20 @@
  {
   "id": "TI-0386",
   "name": "CPK Storage - Spencer",
-  "category": "Trucking & freight",
+  "category": "Storage",
   "county": "Tioga",
   "town": "Spencer",
   "address": "210 N Main St, Spencer, NY 14883",
   "phone": "607-589-7988",
   "source": "https://www.cpkstorage.com/",
-  "description": "Trucking / hauling business in Spencer, Tioga County.",
+  "description": "Self-storage.",
   "hours": "Office Hours: Sunday Closed; Monday-Saturday By Appointment",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Storage",
   "delivery": null,
   "title": "CPK Storage - Spencer",
-  "what": "Trucking / hauling business in Spencer, Tioga County.",
+  "what": "Self-storage.",
   "who": "",
   "website": "https://www.cpkstorage.com/",
   "email": "",
@@ -15288,9 +15321,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--storage"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "checked_url": "https://www.cpkstorage.com/",
   "fill_note": "detail read from the org's own site",
@@ -15303,7 +15336,18 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2020-06-24 (DOS ID 5773795; listed as “CPK STORAGE, LLC”)."
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Spencer, Tioga County.",
+  "what_was": "Trucking / hauling business in Spencer, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Storage, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-0387",
@@ -17901,20 +17945,20 @@
  {
   "id": "TI-0456",
   "name": "Strong Storage Solutions",
-  "category": "Trucking & freight",
+  "category": "Storage",
   "county": "Tioga",
   "town": "Barton",
   "address": "212 Church St, Barton, NY 13734",
   "phone": "607-221-0634",
   "source": "http://www.StrongStorageSolutions.com/",
-  "description": "Trucking / hauling business in Barton, Tioga County.",
+  "description": "Self-storage.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Storage",
   "delivery": null,
   "title": "Strong Storage Solutions",
-  "what": "Trucking / hauling business in Barton, Tioga County.",
+  "what": "Self-storage.",
   "who": "",
   "website": "http://www.StrongStorageSolutions.com/",
   "email": "storage@strongstoragesolutions.com",
@@ -17926,16 +17970,27 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--storage"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "overview": "Strong Storage Solutions is a self-storage provider in Barton, NY.",
   "services": [
    "Self storage"
   ],
   "checked_url": "https://strongstoragesolutions.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Barton, Tioga County.",
+  "what_was": "Trucking / hauling business in Barton, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Storage, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-0457",
@@ -18246,20 +18301,20 @@
  {
   "id": "TI-0464",
   "name": "Jason",
-  "category": "Trucking & freight",
+  "category": "Motorcycle, RV & powersports",
   "county": "Tioga",
   "town": "Nichols",
   "address": "67 Sackett Creek Rd, Nichols, NY 13812-2201",
   "phone": "800-634-2357",
   "source": "http://www.jimsrv.com/",
-  "description": "Trucking / hauling business in Nichols, Tioga County.",
+  "description": "RV, motorcycle and powersports dealer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Automotive & Vehicles",
+  "sub": "Motorcycle, RV & powersports",
   "delivery": null,
   "title": "Jason",
-  "what": "Trucking / hauling business in Nichols, Tioga County.",
+  "what": "RV, motorcycle and powersports dealer.",
   "who": "",
   "website": "http://www.jimsrv.com/",
   "email": "",
@@ -18271,28 +18326,39 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
+   "automotive-and-vehicles--motorcycle-rv-and-powersports"
+  ],
+  "date_checked": "2026-12-30",
+  "placed_by": "",
+  "shelves_was": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Nichols, Tioga County.",
+  "what_was": "Trucking / hauling business in Nichols, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Automotive & Vehicles > Motorcycle, RV & powersports, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-0465",
   "name": "Sarah Gill Wilkins Rv of Nichols",
-  "category": "Trucking & freight",
+  "category": "Motorcycle, RV & powersports",
   "county": "Tioga",
   "town": "Nichols",
   "address": "67 Sackett Creek Rd, Nichols, NY 13812-2201",
   "phone": "607-699-3807",
   "source": "https://www.wilkinsrv.com/rv-search?s=true&lots=1323",
-  "description": "Trucking / hauling business in Nichols, Tioga County.",
+  "description": "RV, motorcycle and powersports dealer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Automotive & Vehicles",
+  "sub": "Motorcycle, RV & powersports",
   "delivery": null,
   "title": "Sarah Gill Wilkins Rv of Nichols",
-  "what": "Trucking / hauling business in Nichols, Tioga County.",
+  "what": "RV, motorcycle and powersports dealer.",
   "who": "",
   "website": "https://www.wilkinsrv.com/rv-search?s=true&lots=1323",
   "email": "",
@@ -18304,12 +18370,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "automotive-and-vehicles--motorcycle-rv-and-powersports"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (403)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Nichols, Tioga County.",
+  "what_was": "Trucking / hauling business in Nichols, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Automotive & Vehicles > Motorcycle, RV & powersports, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-0466",
@@ -31113,20 +31190,20 @@
  {
   "id": "TI-0791",
   "name": "Anything Artistic",
-  "category": "Trucking & freight",
+  "category": "Signs & printing",
   "county": "Tioga",
   "town": "Owego",
   "address": "68 North Ave, Owego, NY 13827",
   "phone": "607-738-0994",
   "source": "http://AnythingArtistic.biz/",
-  "description": "Trucking / hauling business in Owego, Tioga County.",
+  "description": "Signs and graphics.",
   "hours": "Monday-Friday 10:30 AM - 6:30 PM",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Professional & Business Services",
+  "sub": "Signs & printing",
   "delivery": null,
   "title": "Anything Artistic",
-  "what": "Trucking / hauling business in Owego, Tioga County.",
+  "what": "Signs and graphics.",
   "who": "Businesses and anyone interested in trying painting; no experience is required for painting classes.",
   "website": "http://AnythingArtistic.biz/",
   "email": "anythingartistic@yahoo.com",
@@ -31138,9 +31215,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "professional-and-business-services--signs-and-printing"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "overview": "Anything Artistic in Owego provides signs, graphic design, printing, and artwork. It also offers painting classes.",
   "services": [
@@ -31154,7 +31231,18 @@
    "Canvas prints and wraps"
   ],
   "checked_url": "https://anythingartistic.biz/services",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Owego, Tioga County.",
+  "what_was": "Trucking / hauling business in Owego, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Professional & Business Services > Signs & printing, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-0792",
@@ -42972,20 +43060,20 @@
  {
   "id": "TI-1086",
   "name": "ABC Storage",
-  "category": "Trucking & freight",
+  "category": "Storage",
   "county": "Tioga",
   "town": "Owego",
   "address": "4262 NY-38, Owego, NY 13827",
   "phone": "607-221-0360",
   "source": "http://www.abcstorageinc.com/",
-  "description": "Trucking / hauling business in Owego, Tioga County.",
+  "description": "Self-storage.",
   "hours": "Self-storage available 24/7.",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Storage",
   "delivery": null,
   "title": "ABC Storage",
-  "what": "Trucking / hauling business in Owego, Tioga County.",
+  "what": "Self-storage.",
   "who": "Individuals, businesses, and students",
   "website": "http://www.abcstorageinc.com/",
   "email": "",
@@ -42997,10 +43085,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight",
-   "wholesale-distribution-and-logistics--warehousing"
+   "home-property-and-trades--storage"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "ABC Storage provides self-storage in Owego and surrounding areas, with commercial and residential storage space.",
   "services": [
@@ -43021,7 +43108,19 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic business corporation since 2007-06-27 (DOS ID 3536594; listed as “ABC STORAGE INC.”)."
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight",
+   "wholesale-distribution-and-logistics--warehousing"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Owego, Tioga County.",
+  "what_was": "Trucking / hauling business in Owego, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Storage, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-1087",
@@ -48860,20 +48959,20 @@
  {
   "id": "TI-1236",
   "name": "Storage Rentals of America",
-  "category": "Trucking & freight",
+  "category": "Storage",
   "county": "Tioga",
   "town": "Owego",
   "address": "888 New York 434, Owego, NY 13827",
   "phone": "607-703-2370",
   "source": "https://www.sroa.com/find-storage/new-york/owego/owego-888-state-route-434",
-  "description": "Trucking / hauling business in Owego, Tioga County.",
+  "description": "Self-storage.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Storage",
   "delivery": null,
   "title": "Storage Rentals of America",
-  "what": "Trucking / hauling business in Owego, Tioga County.",
+  "what": "Self-storage.",
   "who": "",
   "website": "https://www.sroa.com/find-storage/new-york/owego/owego-888-state-route-434",
   "email": "l232@sroa.com",
@@ -48885,14 +48984,25 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight",
-   "wholesale-distribution-and-logistics--warehousing"
+   "home-property-and-trades--storage"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "Storage units in Owego, NY.",
   "checked_url": "https://www.sroa.com/find-storage/new-york/owego/owego-888-state-route-434",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight",
+   "wholesale-distribution-and-logistics--warehousing"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Owego, Tioga County.",
+  "what_was": "Trucking / hauling business in Owego, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Storage, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-1237",
@@ -54201,20 +54311,20 @@
  {
   "id": "TI-1372",
   "name": "Reliable Storage",
-  "category": "Trucking & freight",
+  "category": "Storage",
   "county": "Tioga",
   "town": "Owego",
   "address": "350 Pennsylvania Ave, Owego, NY 13732",
   "phone": "607-625-4270",
   "source": "http://reliablestorageny.com/",
-  "description": "Trucking / hauling business in Owego, Tioga County.",
+  "description": "Self-storage.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Storage",
   "delivery": null,
   "title": "Reliable Storage",
-  "what": "Trucking / hauling business in Owego, Tioga County.",
+  "what": "Self-storage.",
   "who": "People and businesses needing storage, including households, contractors, and vehicle owners.",
   "website": "http://reliablestorageny.com/",
   "email": "sales@reliablestorageny.com",
@@ -54226,10 +54336,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight",
-   "wholesale-distribution-and-logistics--warehousing"
+   "home-property-and-trades--storage"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "Reliable Storage offers clean, affordable, and secure self-storage units in Apalachin, New York, with a variety of unit sizes.",
   "services": [
@@ -54242,7 +54351,19 @@
    "Month-to-month contracts"
   ],
   "checked_url": "http://reliablestorageny.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight",
+   "wholesale-distribution-and-logistics--warehousing"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Owego, Tioga County.",
+  "what_was": "Trucking / hauling business in Owego, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Storage, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-1373",
@@ -55181,20 +55302,20 @@
  {
   "id": "TI-1395",
   "name": "A Wild Sign Company",
-  "category": "Trucking & freight",
+  "category": "Signs & printing",
   "county": "Tioga",
   "town": "Owego",
   "address": "3360 Day Hollow Rd, Owego, NY 13827",
   "phone": "607-748-3986",
   "source": "http://www.awildsignco.com/",
-  "description": "Trucking / hauling business in Owego, Tioga County.",
+  "description": "Signs and graphics.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Professional & Business Services",
+  "sub": "Signs & printing",
   "delivery": null,
   "title": "A Wild Sign Company",
-  "what": "Trucking / hauling business in Owego, Tioga County.",
+  "what": "Signs and graphics.",
   "who": "Businesses in the greater Central New York area.",
   "website": "http://www.awildsignco.com/",
   "email": "",
@@ -55206,9 +55327,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "professional-and-business-services--signs-and-printing"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "website_check": "could not check from our checker 2026-12-14 (ERR TimeoutError)",
   "overview": "A Wild Sign Company is a family-founded sign maker in Owego, established in 1992. It creates hand-crafted signs for businesses using traditional techniques and modern materials and finishes.",
@@ -55219,7 +55340,18 @@
    "Replacement signs"
   ],
   "checked_url": "https://awildsignco.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Owego, Tioga County.",
+  "what_was": "Trucking / hauling business in Owego, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Professional & Business Services > Signs & printing, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-1396",
@@ -63055,20 +63187,20 @@
  {
   "id": "TI-1594",
   "name": "Sydenstricker Nobbe Partners",
-  "category": "Trucking & freight",
+  "category": "Agricultural equipment",
   "county": "Tioga",
   "town": "Apalachin",
   "address": "8390 State Route 434, Apalachin, NY 13732-4108",
   "phone": "607-625-5570",
   "source": "https://www.machinefinder.com/ww/en-US/dealers/sydenstricker-nobbe-partners-inc-apalachin-ny-032697",
-  "description": "Trucking / hauling business in Apalachin, Tioga County.",
+  "description": "Equipment dealer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Agriculture & Farms",
+  "sub": "Agricultural equipment",
   "delivery": null,
   "title": "Sydenstricker Nobbe Partners",
-  "what": "Trucking / hauling business in Apalachin, Tioga County.",
+  "what": "Equipment dealer.",
   "who": "",
   "website": "https://www.machinefinder.com/ww/en-US/dealers/sydenstricker-nobbe-partners-inc-apalachin-ny-032697/categories/used-mowers_zero_turn",
   "email": "",
@@ -63080,9 +63212,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "agriculture-and-farms--agricultural-equipment"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_parent": "https://www.machinefinder.com/ww/en-US/dealers/sydenstricker-nobbe-partners-inc-apalachin-ny-032697",
@@ -63090,7 +63222,18 @@
   "services": [
    "Used zero-turn mowers"
   ],
-  "checked_url": "https://www.machinefinder.com/ww/en-US/dealers/sydenstricker-nobbe-partners-inc-apalachin-ny-032697/categories/used-mowers_zero_turn"
+  "checked_url": "https://www.machinefinder.com/ww/en-US/dealers/sydenstricker-nobbe-partners-inc-apalachin-ny-032697/categories/used-mowers_zero_turn",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking / hauling business in Apalachin, Tioga County.",
+  "what_was": "Trucking / hauling business in Apalachin, Tioga County.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Agriculture & Farms > Agricultural equipment, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "TI-1595",

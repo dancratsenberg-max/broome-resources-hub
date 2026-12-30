@@ -52339,7 +52339,23 @@
   "fill_note": "detail read from the org's own site",
   "cross_shelved": [
    "state-programs--health-coverage-and-care"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "How much: Is it free, or do I need insurance or a co-pay — and do they give out free supplies like blood sugar monitors or blood pressure cuffs?",
+    "a": "Delivered as free or low-cost workshops through local partners; free medical supplies are NOT STATED",
+    "src": "https://health.ny.gov/diseases/conditions/arthritis/ebsmp/",
+    "read": "Dec 30, 2026",
+    "words": "free or low-cost programs that can help you improve your health"
+   }
+  ],
+  "qa_ask": [
+   "Who: Do I already need a doctor's diagnosis to join, or can I come if I'm pre-diabetic, at risk, or a caregiver?",
+   "When: How many weeks does the program run, and when does the next session start?",
+   "How: How do I sign up — can I register myself, or does my doctor have to send a referral?",
+   "What if: What if I miss a class, don't have a doctor yet, or don't have a ride to get there?"
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-11040",
@@ -69856,20 +69872,20 @@
  {
   "id": "P-11536",
   "name": "ENDWELL RUG AND FLOOR",
-  "category": "Trucking & freight",
+  "category": "Flooring",
   "county": "Broome",
   "town": "Endwell",
   "address": "3646 GEORGE F HWY, ENDWELL, NY",
   "phone": "607-748-7366",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Flooring.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Flooring",
   "delivery": null,
   "title": "ENDWELL RUG AND FLOOR",
-  "what": "Trucking & hauling.",
+  "what": "Flooring.",
   "who": "",
   "website": "https://www.endwellrug.com",
   "email": "",
@@ -69881,9 +69897,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--flooring"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -69901,7 +69917,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.endwellrug.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.endwellrug.com",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Flooring, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11538",
@@ -72415,20 +72442,20 @@
  {
   "id": "P-11594",
   "name": "BELDEN MANUFACTURING",
-  "category": "Trucking & freight",
+  "category": "",
   "county": "Broome",
   "town": "Kirkwood",
   "address": "1813 RT 11, KIRKWOOD, NY",
   "phone": "607-238-0998",
   "source": "http://www.beldenmanufacturing.com/",
-  "description": "Trucking & hauling.",
+  "description": "Manufacturer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Manufacturing & Industry",
+  "sub": "",
   "delivery": null,
   "title": "BELDEN MANUFACTURING",
-  "what": "Trucking & hauling.",
+  "what": "Manufacturer.",
   "who": "Small and large businesses.",
   "website": "http://www.beldenmanufacturing.com/",
   "email": "beldenmftg@beldenmanufacturing.com",
@@ -72440,9 +72467,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Belden Manufacturing is a family-owned precision manufacturer serving small and large businesses. It provides sheet metal fabrication, CNC machining, welding, and assembly.",
@@ -72467,7 +72494,18 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic business corporation since 2023-11-21 (DOS ID 7188893; listed as “BELDEN MANUFACTURING, INC.”)."
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Manufacturing & Industry > , Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11595",
@@ -73316,20 +73354,20 @@
  {
   "id": "P-11612",
   "name": "WOODLAND SERVICES LLC",
-  "category": "Trucking & freight",
+  "category": "Tree care",
   "county": "Broome",
   "town": "Johnson City",
   "address": "100 FREDERICKS RD, JOHNSON CITY, NY",
   "phone": "607-748-6846",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Tree service.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Tree care",
   "delivery": null,
   "title": "WOODLAND SERVICES LLC",
-  "what": "Trucking & hauling.",
+  "what": "Tree service.",
   "who": "",
   "website": "https://www.woodlandtreeservicesny.com/get-tree-care-services",
   "email": "",
@@ -73341,9 +73379,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--tree-care"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -73362,7 +73400,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.woodlandtreeservicesny.com/get-tree-care-services"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.woodlandtreeservicesny.com/get-tree-care-services",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Tree care, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11613",
@@ -74696,20 +74745,20 @@
  {
   "id": "P-11643",
   "name": "CMP-NY",
-  "category": "Trucking & freight",
+  "category": "",
   "county": "Broome",
   "town": "Binghamton",
   "address": "90 BEIER ST, BINGHAMTON, NY",
   "phone": "607-352-1712",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Manufacturer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Manufacturing & Industry",
+  "sub": "",
   "delivery": null,
   "title": "CMP-NY",
-  "what": "Trucking & hauling.",
+  "what": "Manufacturer.",
   "who": "",
   "website": "https://www.cmpdifference.com/contact",
   "email": "",
@@ -74721,12 +74770,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.cmpdifference.com/contact"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.cmpdifference.com/contact",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Manufacturing & Industry > , Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11644",
@@ -75328,20 +75388,20 @@
  {
   "id": "P-11658",
   "name": "DUNKIN DONUTS",
-  "category": "Trucking & freight",
+  "category": "Restaurants",
   "county": "Broome",
   "town": "Endicott",
   "address": "1400 E MAIN ST, ENDICOTT, NY",
   "phone": "607-757-0180",
   "source": "https://www.dunkindonuts.com/locations/all/",
-  "description": "Trucking & hauling.",
+  "description": "Restaurant.",
   "hours": "Mon-Sun: 4:30 AM - 9:00 PM",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Restaurants & Dining",
+  "sub": "Restaurants",
   "delivery": null,
   "title": "DUNKIN DONUTS",
-  "what": "Trucking & hauling.",
+  "what": "Restaurant.",
   "who": "",
   "website": "https://www.dunkindonuts.com/locations/all/",
   "email": "",
@@ -75353,9 +75413,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "restaurants-and-dining--restaurants"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health food service permits",
@@ -75367,7 +75427,18 @@
     "Holds a NYS Department of Health food service permit (food service establishment); last inspected 2026-02-19."
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Restaurants & Dining > Restaurants, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11659",
@@ -75730,20 +75801,20 @@
  {
   "id": "P-11666",
   "name": "STARKRETE STAMPED COATINGS",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Endicott",
   "address": "2701 NORTH STREET, ENDICOTT, NY",
   "phone": "607-321-0117",
   "source": "https://www.starkrete.com/",
-  "description": "Trucking & hauling.",
+  "description": "Contractor.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "STARKRETE STAMPED COATINGS",
-  "what": "Trucking & hauling.",
+  "what": "Contractor.",
   "who": "",
   "website": "https://www.starkrete.com/stamped-concrete",
   "email": "",
@@ -75755,13 +75826,24 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_parent": "https://www.starkrete.com/",
-  "checked_url": "https://www.starkrete.com/stamped-concrete"
+  "checked_url": "https://www.starkrete.com/stamped-concrete",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11667",
@@ -76687,20 +76769,20 @@
  {
   "id": "P-11687",
   "name": "CONKLIN CYCLE CENTER INC",
-  "category": "Trucking & freight",
+  "category": "Motorcycle, RV & powersports",
   "county": "Broome",
   "town": "Binghamton",
   "address": "784 CONKLIN RD, BINGHAMTON, NY",
   "phone": "607-724-1411",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "RV, motorcycle and powersports dealer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Automotive & Vehicles",
+  "sub": "Motorcycle, RV & powersports",
   "delivery": null,
   "title": "CONKLIN CYCLE CENTER INC",
-  "what": "Trucking & hauling.",
+  "what": "RV, motorcycle and powersports dealer.",
   "who": "",
   "website": "https://www.conklincyclecenter.com/",
   "email": "",
@@ -76712,9 +76794,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "automotive-and-vehicles--motorcycle-rv-and-powersports"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -76727,7 +76809,18 @@
     "Registered with the NYS Department of State as a domestic business corporation since 1986-11-05 (DOS ID 1124105; listed as “CONKLIN CYCLE CENTER, INC.”)."
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.conklincyclecenter.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.conklincyclecenter.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Automotive & Vehicles > Motorcycle, RV & powersports, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11688",
@@ -78169,20 +78262,20 @@
  {
   "id": "P-11719",
   "name": "KELLYSTONE PARK",
-  "category": "Trucking & freight",
+  "category": "Campgrounds",
   "county": "Broome",
   "town": "Nineveh",
   "address": "51 HAWKINS ROAD, NINEVEH, NY",
   "phone": "607-639-1090",
   "source": "http://kellystone-park.com/",
-  "description": "Trucking & hauling.",
+  "description": "Campground.",
   "hours": "Mo, Tu, We, Th, Su 08:00-18:00; Fr, Sa 08:00-20:00",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Parks & Outdoor Places",
+  "sub": "Campgrounds",
   "delivery": null,
   "title": "KELLYSTONE PARK",
-  "what": "Trucking & hauling.",
+  "what": "Campground.",
   "who": "Families, campers, and people planning celebrations.",
   "website": "http://kellystone-park.com/",
   "email": "",
@@ -78194,9 +78287,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "parks-and-outdoor-places--campgrounds"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health food service permits",
@@ -78221,7 +78314,18 @@
    "Hiking trails"
   ],
   "checked_url": "https://kellystone-park.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Parks & Outdoor Places > Campgrounds, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-1172",
@@ -78561,20 +78665,20 @@
  {
   "id": "P-11727",
   "name": "EMPIRE GOLF CARS",
-  "category": "Trucking & freight",
+  "category": "Auto dealerships",
   "county": "Broome",
   "town": "Binghamton",
   "address": "21 BEETHOVEN ST, BINGHAMTON, NY",
   "phone": "607-206-4100",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Vehicle dealer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Automotive & Vehicles",
+  "sub": "Auto dealerships",
   "delivery": null,
   "title": "EMPIRE GOLF CARS",
-  "what": "Trucking & hauling.",
+  "what": "Vehicle dealer.",
   "who": "",
   "website": "https://www.empiregolfcars.com/About-Us/Binghamton-Location",
   "email": "",
@@ -78586,12 +78690,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "automotive-and-vehicles--auto-dealerships"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.empiregolfcars.com/About-Us/Binghamton-Location"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.empiregolfcars.com/About-Us/Binghamton-Location",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Automotive & Vehicles > Auto dealerships, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11728",
@@ -79152,20 +79267,20 @@
  {
   "id": "P-11738",
   "name": "ALDO TOMASSETTI & SON",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Binghamton",
   "address": "1 WALES AVE APT 1, BINGHAMTON, NY",
   "phone": "607-759-3189",
   "source": "https://atsconstructionny.com/about.html",
-  "description": "Trucking & hauling.",
+  "description": "Contractor.",
   "hours": "Mon–Fri, 9 AM–5 PM",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "ALDO TOMASSETTI & SON",
-  "what": "Trucking & hauling.",
+  "what": "Contractor.",
   "who": "Residential and commercial property owners",
   "website": "https://atsconstructionny.com/about.html",
   "email": "",
@@ -79177,9 +79292,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "ATS Construction provides commercial and residential construction services in the Greater Binghamton area.",
@@ -79194,7 +79309,18 @@
    "Retaining walls"
   ],
   "checked_url": "https://atsconstructionny.com/contact.php",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11739",
@@ -79700,20 +79826,20 @@
  {
   "id": "P-11749",
   "name": "SERVPRO OF BROOME COUNTY SERVPRO OF TOMPKINS & TIOGA COUNTY",
-  "category": "Trucking & freight",
+  "category": "Damage restoration",
   "county": "Broome",
   "town": "Binghamton",
   "address": "134 CONKLIN AVE, BINGHAMTON, NY",
   "phone": "607-722-2262",
   "source": "https://www.servpro.com/locations/ny/servpro-of-broome-cortland-chenango-tompkins-tioga-chemung-schuyler-counties",
-  "description": "Trucking & hauling.",
+  "description": "Damage restoration.",
   "hours": "Mo,Tu,We,Th,Fr,Sa,Su 24 hours",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Damage restoration",
   "delivery": null,
   "title": "SERVPRO OF BROOME COUNTY SERVPRO OF TOMPKINS & TIOGA COUNTY",
-  "what": "Trucking & hauling.",
+  "what": "Damage restoration.",
   "who": "",
   "website": "https://www.servpro.com/locations/ny/servpro-of-broome-cortland-chenango-tompkins-tioga-chemung-schuyler-counties",
   "email": "",
@@ -79725,13 +79851,24 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--damage-restoration"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.servpro.com/locations/ny/servpro-of-broome-cortland-chenango-tompkins-tioga-chemung-schuyler-counties",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Damage restoration, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-1175",
@@ -80516,7 +80653,7 @@
   "shelves": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -80535,7 +80672,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.sandbagsunlimited.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.sandbagsunlimited.com/",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-11765",
@@ -82024,20 +82163,20 @@
  {
   "id": "P-11794",
   "name": "RAYMOND EARTHWORKS LLC",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Endicott",
   "address": "1251 DAY HOLLOW RD, ENDICOTT, NY",
   "phone": "607-206-5096",
   "source": "https://www.raymondearthworksllc.com/",
-  "description": "Trucking & hauling.",
+  "description": "Contractor.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "RAYMOND EARTHWORKS LLC",
-  "what": "Trucking & hauling.",
+  "what": "Contractor.",
   "who": "",
   "website": "https://www.raymondearthworksllc.com/",
   "email": "",
@@ -82049,9 +82188,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.raymondearthworksllc.com/",
@@ -82071,7 +82210,18 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11796",
@@ -84483,20 +84633,20 @@
  {
   "id": "P-11846",
   "name": "GALLOPING HORSE GRAPHICS INC",
-  "category": "Trucking & freight",
+  "category": "Signs & printing",
   "county": "Broome",
   "town": "Binghamton",
   "address": "514 CHENANGO ST, BINGHAMTON, NY",
   "phone": "505-821-2093",
   "source": "https://gallopinghorsegraphics.com/",
-  "description": "Trucking & hauling.",
+  "description": "Signs and graphics.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Professional & Business Services",
+  "sub": "Signs & printing",
   "delivery": null,
   "title": "GALLOPING HORSE GRAPHICS INC",
-  "what": "Trucking & hauling.",
+  "what": "Signs and graphics.",
   "who": "",
   "website": "https://gallopinghorsegraphics.com/",
   "email": "",
@@ -84508,29 +84658,40 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
+   "professional-and-business-services--signs-and-printing"
+  ],
+  "date_checked": "2026-12-30",
+  "placed_by": "",
+  "town_source": "read from the listing address (Dec 14)",
+  "shelves_was": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "",
-  "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Professional & Business Services > Signs & printing, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11847",
   "name": "VSNY VAN LINES INC",
-  "category": "Trucking & freight",
+  "category": "Moving companies",
   "county": "Broome",
   "town": "Conklin",
   "address": "9 SHAW RD, CONKLIN, NY",
   "phone": "516-641-0744",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Moving company.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Moving companies",
   "delivery": null,
   "title": "VSNY VAN LINES INC",
-  "what": "Trucking & hauling.",
+  "what": "Moving company.",
   "who": "",
   "website": "https://www.vsnyvanlines.com/",
   "email": "",
@@ -84542,9 +84703,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--moving-companies"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -84563,7 +84724,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.vsnyvanlines.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.vsnyvanlines.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Moving companies, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11848",
@@ -85925,20 +86097,20 @@
  {
   "id": "P-11875",
   "name": "SKUBAN TREE SPECIALIST LLC",
-  "category": "Trucking & freight",
+  "category": "Tree care",
   "county": "Broome",
   "town": "Binghamton",
   "address": "2934 HANCE RD, BINGHAMTON, NY",
   "phone": "607-669-4402",
   "source": "https://www.skubantreespecialist.com/",
-  "description": "Trucking & hauling.",
+  "description": "Tree service.",
   "hours": "Mon-Sun 8am - 7pm",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Tree care",
   "delivery": null,
   "title": "SKUBAN TREE SPECIALIST LLC",
-  "what": "Trucking & hauling.",
+  "what": "Tree service.",
   "who": "",
   "website": "https://www.skubantreespecialist.com/",
   "email": "dskuban@skubantreespecialist.com",
@@ -85950,9 +86122,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--tree-care"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.skubantreespecialist.com/",
@@ -85966,7 +86138,18 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2008-08-08 (DOS ID 3706796; listed as “SKUBAN TREE SPECIALIST, LLC”)."
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Tree care, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11876",
@@ -86585,20 +86768,20 @@
  {
   "id": "P-11889",
   "name": "GREATER BINGHAMTON LIMOUSINE SERVICE",
-  "category": "Trucking & freight",
+  "category": "Charter services",
   "county": "Broome",
   "town": "Vestal",
   "address": "408 BROOK HILL AVE, VESTAL, NY",
   "phone": "607-221-1076",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Limousine and charter service.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Transportation & Getting Around",
+  "sub": "Charter services",
   "delivery": null,
   "title": "GREATER BINGHAMTON LIMOUSINE SERVICE",
-  "what": "Trucking & hauling.",
+  "what": "Limousine and charter service.",
   "who": "",
   "website": "https://greaterbinghamtonlimo.com/",
   "email": "",
@@ -86610,12 +86793,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "transportation-and-getting-around--charter-services"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://greaterbinghamtonlimo.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://greaterbinghamtonlimo.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Transportation & Getting Around > Charter services, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-1189",
@@ -88628,20 +88822,20 @@
  {
   "id": "P-11926",
   "name": "T&Z PARTY BUS",
-  "category": "Trucking & freight",
+  "category": "Charter services",
   "county": "Broome",
   "town": "Binghamton",
   "address": "570 CONKLIN RD, BINGHAMTON, NY",
   "phone": "607-343-3113",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Limousine and charter service.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Transportation & Getting Around",
+  "sub": "Charter services",
   "delivery": null,
   "title": "T&Z PARTY BUS",
-  "what": "Trucking & hauling.",
+  "what": "Limousine and charter service.",
   "who": "",
   "website": "https://tandzpartybus.com/",
   "email": "",
@@ -88653,12 +88847,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "transportation-and-getting-around--charter-services"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://tandzpartybus.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://tandzpartybus.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Transportation & Getting Around > Charter services, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11927",
@@ -88935,20 +89140,20 @@
  {
   "id": "P-11933",
   "name": "JAX SIGNS",
-  "category": "Trucking & freight",
+  "category": "Signs & printing",
   "county": "Broome",
   "town": "Endicott",
   "address": "108 ODELL AVE, ENDICOTT, NY",
   "phone": "607-748-6353",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Signs and graphics.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Professional & Business Services",
+  "sub": "Signs & printing",
   "delivery": null,
   "title": "JAX SIGNS",
-  "what": "Trucking & hauling.",
+  "what": "Signs and graphics.",
   "who": "",
   "website": "https://jax-signs.com",
   "email": "",
@@ -88960,12 +89165,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "professional-and-business-services--signs-and-printing"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://jax-signs.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://jax-signs.com",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Professional & Business Services > Signs & printing, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11934",
@@ -89484,20 +89700,20 @@
  {
   "id": "P-11948",
   "name": "ELLIS BROS",
-  "category": "Trucking & freight",
+  "category": "Furniture",
   "county": "Broome",
   "town": "Binghamton",
   "address": "26 COURT ST, BINGHAMTON, NY",
   "phone": "607-722-6401",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Furniture store.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Shopping & Retail",
+  "sub": "Furniture",
   "delivery": null,
   "title": "ELLIS BROS",
-  "what": "Trucking & hauling.",
+  "what": "Furniture store.",
   "who": "",
   "website": "https://www.ellisbrothersfurniture.com/contacts/",
   "email": "",
@@ -89509,12 +89725,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "shopping-and-retail--furniture"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.ellisbrothersfurniture.com/contacts/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.ellisbrothersfurniture.com/contacts/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Shopping & Retail > Furniture, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11949",
@@ -90469,20 +90696,20 @@
  {
   "id": "P-11968",
   "name": "TALLMADGE TIRE SERVICE OF BINGHAMTON NY INC",
-  "category": "Trucking & freight",
+  "category": "Tires",
   "county": "Broome",
   "town": "Binghamton",
   "address": "224 EAST SERVICE ROAD, BINGHAMTON, NY",
   "phone": "607-722-6100",
   "source": "https://tallmadgetirebinghamton.com/",
-  "description": "Trucking & hauling.",
+  "description": "Tire service.",
   "hours": "Open 24/7 (24/7 roadside service)",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Automotive & Vehicles",
+  "sub": "Tires",
   "delivery": null,
   "title": "TALLMADGE TIRE SERVICE OF BINGHAMTON NY INC",
-  "what": "Trucking & hauling.",
+  "what": "Tire service.",
   "who": "Owners and operators of fleets, including trucks, buses, tractors, farm equipment, and off-road construction vehicles.",
   "website": "https://tallmadgetirebinghamton.com/",
   "email": "",
@@ -90494,9 +90721,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "automotive-and-vehicles--tires"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS DMV licensed facilities list",
@@ -90520,7 +90747,18 @@
    "24/7 roadside services"
   ],
   "checked_url": "https://tallmadgetirebinghamton.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Automotive & Vehicles > Tires, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11969",
@@ -90915,20 +91153,20 @@
  {
   "id": "P-11977",
   "name": "ECONOMY AUTO",
-  "category": "Trucking & freight",
+  "category": "Auto dealerships",
   "county": "Broome",
   "town": "Deposit",
   "address": "347 NY-10, Deposit, NY",
   "phone": "607-467-5010",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Vehicle dealer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Automotive & Vehicles",
+  "sub": "Auto dealerships",
   "delivery": null,
   "title": "ECONOMY AUTO",
-  "what": "Trucking & hauling.",
+  "what": "Vehicle dealer.",
   "who": "",
   "website": "https://www.economyautony.com/",
   "email": "",
@@ -90940,12 +91178,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "automotive-and-vehicles--auto-dealerships"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.economyautony.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.economyautony.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Automotive & Vehicles > Auto dealerships, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-11978",
@@ -93023,20 +93272,20 @@
  {
   "id": "P-12022",
   "name": "DAVIS OUTDOOR JOBS LLC",
-  "category": "Trucking & freight",
+  "category": "Landscaping",
   "county": "Broome",
   "town": "Vestal",
   "address": "704 ECHO RD, VESTAL, NY",
   "phone": "607-727-0445",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Landscaping and lawn care.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Landscaping",
   "delivery": null,
   "title": "DAVIS OUTDOOR JOBS LLC",
-  "what": "Trucking & hauling.",
+  "what": "Landscaping and lawn care.",
   "who": "",
   "website": "https://davisoutdoorjobs.com/",
   "email": "",
@@ -93048,9 +93297,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--landscaping"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -93068,7 +93317,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://davisoutdoorjobs.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://davisoutdoorjobs.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Landscaping, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12023",
@@ -93581,20 +93841,20 @@
  {
   "id": "P-12035",
   "name": "TAYLOR RENTAL BINGHAMTON",
-  "category": "Trucking & freight",
+  "category": "Party rentals",
   "county": "Broome",
   "town": "Binghamton",
   "address": "1043 UPPER FRONT ST, BINGHAMTON, NY",
   "phone": "607-773-1462",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Party and equipment rental.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Event Venues & Services",
+  "sub": "Party rentals",
   "delivery": null,
   "title": "TAYLOR RENTAL BINGHAMTON",
-  "what": "Trucking & hauling.",
+  "what": "Party and equipment rental.",
   "who": "",
   "website": "https://taylorrentalofbing.com/locations",
   "email": "",
@@ -93606,12 +93866,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "event-venues-and-services--party-rentals"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://taylorrentalofbing.com/locations"
+  "website_check": "found Dec 2026 no-website pass, own source: https://taylorrentalofbing.com/locations",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Event Venues & Services > Party rentals, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12036",
@@ -93665,20 +93936,20 @@
  {
   "id": "P-12037",
   "name": "EARTHGUARD",
-  "category": "Trucking & freight",
+  "category": "Landscaping",
   "county": "Broome",
   "town": "Binghamton",
   "address": "438 DIMMOCK HILL RD, BINGHAMTON, NY",
   "phone": "607-729-5822",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Landscaping and lawn care.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Landscaping",
   "delivery": null,
   "title": "EARTHGUARD",
-  "what": "Trucking & hauling.",
+  "what": "Landscaping and lawn care.",
   "who": "",
   "website": "https://www.earthguardlawncare.com/",
   "email": "",
@@ -93690,12 +93961,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--landscaping"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.earthguardlawncare.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.earthguardlawncare.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Landscaping, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12038",
@@ -93813,20 +94095,20 @@
  {
   "id": "P-12041",
   "name": "BINGHAMTON AGWAY",
-  "category": "Trucking & freight",
+  "category": "Hardware",
   "county": "Broome",
   "town": "Binghamton",
   "address": "145 BROAD AVENUE, BINGHAMTON, NY",
   "phone": "607-723-7409",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Hardware, building and garden supply.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Shopping & Retail",
+  "sub": "Hardware",
   "delivery": null,
   "title": "BINGHAMTON AGWAY",
-  "what": "Trucking & hauling.",
+  "what": "Hardware, building and garden supply.",
   "who": "",
   "website": "https://binghamtonagway.com",
   "email": "",
@@ -93838,12 +94120,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "shopping-and-retail--hardware"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://binghamtonagway.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://binghamtonagway.com",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Shopping & Retail > Hardware, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12042",
@@ -96123,20 +96416,20 @@
  {
   "id": "P-12090",
   "name": "ROCK SOLID STONE & OIL INC.",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Port Crane",
   "address": "708 PLEASANT HILL RD, PORT CRANE, NY",
   "phone": "607-325-7717",
   "source": "https://www.chipsealny.com/",
-  "description": "Trucking & hauling.",
+  "description": "Contractor.",
   "hours": "Monday - Saturday: 7:00 AM - 6:00 PM",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "ROCK SOLID STONE & OIL INC.",
-  "what": "Trucking & hauling.",
+  "what": "Contractor.",
   "who": "Homeowners, farms, and businesses",
   "website": "https://www.chipsealny.com/",
   "email": "stacy@chipsealny.com",
@@ -96148,9 +96441,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Rock Solid Stone & Oil provides oil-and-stone paving for driveways and roads in the Southern Tier and Finger Lakes.",
@@ -96178,7 +96471,18 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12091",
@@ -97433,20 +97737,20 @@
  {
   "id": "P-12115",
   "name": "DBA GREEN ACRES OR TURF MASTER",
-  "category": "Trucking & freight",
+  "category": "Hardware",
   "county": "Broome",
   "town": "Vestal",
   "address": "144 N JENSEN RD, VESTAL, NY",
   "phone": "607-729-2921",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Hardware, building and garden supply.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Shopping & Retail",
+  "sub": "Hardware",
   "delivery": null,
   "title": "DBA GREEN ACRES OR TURF MASTER",
-  "what": "Trucking & hauling.",
+  "what": "Hardware, building and garden supply.",
   "who": "",
   "website": "https://greenacresgarden.com/",
   "email": "",
@@ -97458,12 +97762,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "shopping-and-retail--hardware"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://greenacresgarden.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://greenacresgarden.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Shopping & Retail > Hardware, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12116",
@@ -97888,20 +98203,20 @@
  {
   "id": "P-12126",
   "name": "AJG ASSOCIATES LLC",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Johnson City",
   "address": "19 AVENUE D STE 2, JOHNSON CITY, NY",
   "phone": "607-203-1387",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Contractor.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "AJG ASSOCIATES LLC",
-  "what": "Trucking & hauling.",
+  "what": "Contractor.",
   "who": "",
   "website": "https://ajgassociates.com/",
   "email": "",
@@ -97913,9 +98228,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -97933,7 +98248,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://ajgassociates.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://ajgassociates.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12127",
@@ -100076,20 +100402,20 @@
  {
   "id": "P-12170",
   "name": "TAYLOR TRUE VALUE RENTAL",
-  "category": "Trucking & freight",
+  "category": "Party rentals",
   "county": "Broome",
   "town": "Vestal",
   "address": "136 N JENSEN RD, VESTAL, NY",
   "phone": "607-729-7156",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Party and equipment rental.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Event Venues & Services",
+  "sub": "Party rentals",
   "delivery": null,
   "title": "TAYLOR TRUE VALUE RENTAL",
-  "what": "Trucking & hauling.",
+  "what": "Party and equipment rental.",
   "who": "",
   "website": "https://taylorrentalvestal.com",
   "email": "",
@@ -100101,12 +100427,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "event-venues-and-services--party-rentals"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://taylorrentalvestal.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://taylorrentalvestal.com",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Event Venues & Services > Party rentals, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12171",
@@ -101584,20 +101921,20 @@
  {
   "id": "P-12200",
   "name": "UNIQUE OUTDOOR SOLUTIONS",
-  "category": "Trucking & freight",
+  "category": "Landscaping",
   "county": "Broome",
   "town": "Deposit",
   "address": "96 TOWN SHED RD, DEPOSIT, NY",
   "phone": "607-343-3279",
   "source": "https://landscaperdepositny.com/",
-  "description": "Trucking & hauling.",
+  "description": "Landscaping and lawn care.",
   "hours": "Mo 08:00-17:00, Tu 08:00-17:00, We 08:00-17:00, Th 08:00-17:00, Fr 08:00-17:00, Sa Closed, Su Closed",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Landscaping",
   "delivery": null,
   "title": "UNIQUE OUTDOOR SOLUTIONS",
-  "what": "Trucking & hauling.",
+  "what": "Landscaping and lawn care.",
   "who": "",
   "website": "https://landscaperdepositny.com/",
   "email": "",
@@ -101609,9 +101946,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--landscaping"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -101628,7 +101965,18 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Landscaping, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12201",
@@ -102603,20 +102951,20 @@
  {
   "id": "P-12220",
   "name": "TOMPKINS BACKYARD ESSENTIALS LLC",
-  "category": "Trucking & freight",
+  "category": "Landscaping",
   "county": "Broome",
   "town": "Vestal",
   "address": "89 ANDREWS RD, VESTAL, NY",
   "phone": "607-296-9466",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Landscaping and lawn care.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Landscaping",
   "delivery": null,
   "title": "TOMPKINS BACKYARD ESSENTIALS LLC",
-  "what": "Trucking & hauling.",
+  "what": "Landscaping and lawn care.",
   "who": "",
   "website": "https://www.tompkinsbackyardessentials.com/contact",
   "email": "",
@@ -102628,9 +102976,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--landscaping"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -102649,7 +102997,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.tompkinsbackyardessentials.com/contact"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.tompkinsbackyardessentials.com/contact",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Landscaping, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12221",
@@ -104734,20 +105093,20 @@
  {
   "id": "P-12268",
   "name": "THE DRAIN BRAIN",
-  "category": "Trucking & freight",
+  "category": "Plumbing",
   "county": "Broome",
   "town": "Binghamton",
   "address": "5 CAMPBELL ROAD COURT, BINGHAMTON, NY",
   "phone": "607-343-1207",
   "source": "http://www.drainbrainofnypa.com/index.html",
-  "description": "Trucking & hauling.",
+  "description": "Drain and sewer cleaning.",
   "hours": "24-hour emergency service, 7 days a week",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Plumbing",
   "delivery": null,
   "title": "THE DRAIN BRAIN",
-  "what": "Trucking & hauling.",
+  "what": "Drain and sewer cleaning.",
   "who": "Residential, commercial, and industrial customers",
   "website": "http://www.drainbrainofnypa.com/index.html",
   "email": "",
@@ -104759,9 +105118,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--plumbing"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "The Drain Brain of NY & PA specializes in drain and sewer cleaning throughout the Southern Tier of New York and Pennsylvania. It serves residential, commercial, and industrial customers.",
@@ -104774,25 +105133,36 @@
    "Pipe defect investigation and documentation"
   ],
   "checked_url": "https://drainbrainofnypa.com/about.html",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Plumbing, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12269",
   "name": "ROB SALAMIDA CO INC",
-  "category": "Trucking & freight",
+  "category": "",
   "county": "Broome",
   "town": "Johnson City",
   "address": "71 PRATT AVE, JOHNSON CITY, NY",
   "phone": "607-797-0541",
   "source": "https://www.salamidas.com/",
-  "description": "Trucking & hauling.",
+  "description": "Manufacturer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Manufacturing & Industry",
+  "sub": "",
   "delivery": null,
   "title": "ROB SALAMIDA CO INC",
-  "what": "Trucking & hauling.",
+  "what": "Manufacturer.",
   "who": "",
   "website": "https://www.salamidas.com/",
   "email": "",
@@ -104804,9 +105174,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -104824,7 +105194,18 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Manufacturing & Industry > , Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-1227",
@@ -105127,20 +105508,20 @@
  {
   "id": "P-12276",
   "name": "NORTHEAST MILLWRIGHTS INC",
-  "category": "Trucking & freight",
+  "category": "",
   "county": "Broome",
   "town": "Conklin",
   "address": "1370 MILLBURN DR, CONKLIN, NY",
   "phone": "607-775-0723",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Manufacturer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Manufacturing & Industry",
+  "sub": "",
   "delivery": null,
   "title": "NORTHEAST MILLWRIGHTS INC",
-  "what": "Trucking & hauling.",
+  "what": "Manufacturer.",
   "who": "",
   "website": "http://nemillwrights.com/contact/",
   "email": "",
@@ -105152,9 +105533,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -105172,25 +105553,36 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: http://nemillwrights.com/contact/"
+  "website_check": "found Dec 2026 no-website pass, own source: http://nemillwrights.com/contact/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Manufacturing & Industry > , Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12277",
   "name": "JOEYS ITALIAN ICE INC",
-  "category": "Trucking & freight",
+  "category": "Restaurants",
   "county": "Broome",
   "town": "Endicott",
   "address": "200 OAK HILL AVE, ENDICOTT, NY",
   "phone": "607-484-9716",
   "source": "http://www.joeyspizzaendicott.com/",
-  "description": "Trucking & hauling.",
+  "description": "Restaurant.",
   "hours": "Takeout and downstairs dining: Monday closed; Tuesday–Thursday 11–9; Friday–Saturday 11–10; Sunday 4–9. Upstairs dining: Monday–Tuesday closed; Wednesday 5–9 June 10–August 31; Thursday 4–9; Friday–Saturday 4–10; Sunday 4–9. Italian ice window: Monday 4–9 (12–9 starting June 22); Tuesday–Thursday 12–9; Friday–Saturday 12–10; Sunday 12–9.",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Restaurants & Dining",
+  "sub": "Restaurants",
   "delivery": null,
   "title": "JOEYS ITALIAN ICE INC",
-  "what": "Trucking & hauling.",
+  "what": "Restaurant.",
   "who": "",
   "website": "http://www.joeyspizzaendicott.com/",
   "email": "joeyspizzeria.italianice@gmail.com",
@@ -105202,9 +105594,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "restaurants-and-dining--restaurants"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS Liquor Authority active licenses",
@@ -105239,7 +105631,18 @@
    "Catering"
   ],
   "checked_url": "https://www.joeyspizzaendicott.com/contact-us-hours-of-operation/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Restaurants & Dining > Restaurants, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12278",
@@ -106022,20 +106425,20 @@
  {
   "id": "P-12293",
   "name": "WAREHOUSE CARPET AND FURNITURE OUTLET INC",
-  "category": "Trucking & freight",
+  "category": "Flooring",
   "county": "Broome",
   "town": "Johnson City",
   "address": "500 REYNOLDS ROAD, JOHNSON CITY, NY",
   "phone": "607-797-5040",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Flooring.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Flooring",
   "delivery": null,
   "title": "WAREHOUSE CARPET AND FURNITURE OUTLET INC",
-  "what": "Trucking & hauling.",
+  "what": "Flooring.",
   "who": "",
   "website": "https://warehousecpt.com",
   "email": "",
@@ -106047,9 +106450,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--flooring"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -106068,7 +106471,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://warehousecpt.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://warehousecpt.com",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Flooring, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12294",
@@ -106754,20 +107168,20 @@
  {
   "id": "P-12308",
   "name": "NEW HOLLAND BINGHAMPTON",
-  "category": "Trucking & freight",
+  "category": "Agricultural equipment",
   "county": "Broome",
   "town": "Binghamton",
   "address": "267 POPLAR HILL ROAD, BINGHAMTON, NY",
   "phone": "607-729-9353",
   "source": "https://www.nhbing.com/",
-  "description": "Trucking & hauling.",
+  "description": "Equipment dealer.",
   "hours": "Mon-Fri 8:00 AM - 5:00 PM; Sat 8:00 AM - 12:00 PM",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Agriculture & Farms",
+  "sub": "Agricultural equipment",
   "delivery": null,
   "title": "NEW HOLLAND BINGHAMPTON",
-  "what": "Trucking & hauling.",
+  "what": "Equipment dealer.",
   "who": "",
   "website": "https://www.nhbing.com/",
   "email": "",
@@ -106779,13 +107193,24 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "agriculture-and-farms--agricultural-equipment"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_check": "could not check from our checker 2026-12-14 (403)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Agriculture & Farms > Agricultural equipment, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12309",
@@ -106915,20 +107340,20 @@
  {
   "id": "P-12311",
   "name": "DIRIENZO BROS BAKERY INC",
-  "category": "Trucking & freight",
+  "category": "Bakeries",
   "county": "Broome",
   "town": "Binghamton",
   "address": "152 HENRY STREET, BINGHAMTON, NY",
   "phone": "607-724-1728",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Bakery.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Restaurants & Dining",
+  "sub": "Bakeries",
   "delivery": null,
   "title": "DIRIENZO BROS BAKERY INC",
-  "what": "Trucking & hauling.",
+  "what": "Bakery.",
   "who": "",
   "website": "https://dirienzobakery.com/",
   "email": "",
@@ -106940,9 +107365,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "restaurants-and-dining--bakeries"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS Agriculture & Markets retail food store licenses",
@@ -106962,7 +107387,18 @@
   },
   "town_source": "read from the listing address (Dec 14)",
   "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
-  "website_check": "found Dec 2026 no-website pass, own source: https://dirienzobakery.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://dirienzobakery.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Restaurants & Dining > Bakeries, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12312",
@@ -108164,20 +108600,20 @@
  {
   "id": "P-12338",
   "name": "EVENFLO GUTTER PROS",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Endicott",
   "address": "512 IRVING AVE, ENDICOTT, NY",
   "phone": "607-752-0020",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Contractor.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "EVENFLO GUTTER PROS",
-  "what": "Trucking & hauling.",
+  "what": "Contractor.",
   "who": "",
   "website": "https://evenflogutter.com/",
   "email": "",
@@ -108189,9 +108625,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -108210,7 +108646,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://evenflogutter.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://evenflogutter.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12339",
@@ -110721,20 +111168,20 @@
  {
   "id": "P-12390",
   "name": "GREENE'S ACE HOME CENTER",
-  "category": "Trucking & freight",
+  "category": "Hardware",
   "county": "Broome",
   "town": "Whitney Point",
   "address": "2563 WEST MIAN ST, WHITNEY POINT, NY",
   "phone": "607-692-3400",
   "source": "https://www.acehardware.com/store-details/11099",
-  "description": "Trucking & hauling.",
+  "description": "Hardware, building and garden supply.",
   "hours": "Mon-Fri 7:30 AM - 7:00 PM; Sat 8:00 AM - 5:00 PM; Sun 9:00 AM - 3:00 PM",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Shopping & Retail",
+  "sub": "Hardware",
   "delivery": null,
   "title": "GREENE'S ACE HOME CENTER",
-  "what": "Trucking & hauling.",
+  "what": "Hardware, building and garden supply.",
   "who": "",
   "website": "https://www.acehardware.com/store-details/11099",
   "email": "",
@@ -110746,13 +111193,24 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "shopping-and-retail--hardware"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_check": "could not check from our checker 2026-12-14 (403)",
-  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it"
+  "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Shopping & Retail > Hardware, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12391",
@@ -110812,20 +111270,20 @@
  {
   "id": "P-12392",
   "name": "RASMUSSEN RENTS",
-  "category": "Trucking & freight",
+  "category": "Rent or borrow tools and equipment",
   "county": "Broome",
   "town": "Binghamton",
   "address": "63 STATE ROUTE 369, BINGHAMTON, NY",
   "phone": "315-837-4257",
   "source": "https://www.rasmussenrents.com/",
-  "description": "Trucking & hauling.",
+  "description": "Construction and heavy equipment rental.",
   "hours": "7:00 am - 4:00 pm; Winter Hours: 7:00 am - 3:00 pm (Dec 1 - Mar 1)",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "",
+  "sub": "Rent or borrow tools and equipment",
   "delivery": null,
   "title": "RASMUSSEN RENTS",
-  "what": "Trucking & hauling.",
+  "what": "Construction and heavy equipment rental.",
   "who": "Contractors and homeowners.",
   "website": "https://www.rasmussenrents.com/",
   "email": "don@rasmussenrents.com",
@@ -110837,9 +111295,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--rent-or-borrow-tools-and-equipment"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Rasmussen Rents offers daily and weekly rentals of heavy equipment and construction tools. It serves Central New York, the Southern Tier, and Salisbury, NC.",
@@ -110850,7 +111308,18 @@
    "Small tools"
   ],
   "checked_url": "https://www.rasmussenrents.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to  > Rent or borrow tools and equipment, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12393",
@@ -113010,20 +113479,20 @@
  {
   "id": "P-12438",
   "name": "BELKNAP LUMBER INC",
-  "category": "Trucking & freight",
+  "category": "Hardware",
   "county": "Broome",
   "town": "Binghamton",
   "address": "7 BELKNAP AVE, BINGHAMTON, NY",
   "phone": "607-729-1583",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Hardware, building and garden supply.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Shopping & Retail",
+  "sub": "Hardware",
   "delivery": null,
   "title": "BELKNAP LUMBER INC",
-  "what": "Trucking & hauling.",
+  "what": "Hardware, building and garden supply.",
   "who": "",
   "website": "http://www.belknaplumber.com/contact/",
   "email": "",
@@ -113035,9 +113504,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "shopping-and-retail--hardware"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -113050,7 +113519,18 @@
     "Registered with the NYS Department of State as a domestic business corporation since 1956-02-21 (DOS ID 101767; listed as “BELKNAP LUMBER, INC.”)."
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: http://www.belknaplumber.com/contact/"
+  "website_check": "found Dec 2026 no-website pass, own source: http://www.belknaplumber.com/contact/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Shopping & Retail > Hardware, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12439",
@@ -114157,20 +114637,20 @@
  {
   "id": "P-12464",
   "name": "ARCADIAN GREENS",
-  "category": "Trucking & freight",
+  "category": "Landscaping",
   "county": "Broome",
   "town": "Vestal",
   "address": "786 JONES RD, VESTAL, NY",
   "phone": "607-621-2787",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Landscaping and lawn care.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Landscaping",
   "delivery": null,
   "title": "ARCADIAN GREENS",
-  "what": "Trucking & hauling.",
+  "what": "Landscaping and lawn care.",
   "who": "",
   "website": "https://arcadiangreens.com/",
   "email": "",
@@ -114182,9 +114662,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--landscaping"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -114202,7 +114682,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://arcadiangreens.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://arcadiangreens.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Landscaping, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12465",
@@ -114540,20 +115031,20 @@
  {
   "id": "P-12472",
   "name": "LOUIS N PICCIANO & SON INC",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Binghamton",
   "address": "33 FREDERICK ST, BINGHAMTON, NY",
   "phone": "607-729-1111",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Contractor.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "LOUIS N PICCIANO & SON INC",
-  "what": "Trucking & hauling.",
+  "what": "Contractor.",
   "who": "",
   "website": "http://www.lnpsi.com/contacts.htm",
   "email": "",
@@ -114565,9 +115056,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -114580,7 +115071,18 @@
     "Registered with the NYS Department of State as a foreign business corporation since 1990-01-02 (DOS ID 1410777; listed as “LOUIS N. PICCIANO & SON, INC.”)."
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: http://www.lnpsi.com/contacts.htm"
+  "website_check": "found Dec 2026 no-website pass, own source: http://www.lnpsi.com/contacts.htm",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12473",
@@ -114774,20 +115276,20 @@
  {
   "id": "P-12477",
   "name": "ENDICOTT-UNION INC",
-  "category": "Trucking & freight",
+  "category": "Medical rides",
   "county": "Broome",
   "town": "Endicott",
   "address": "1312 MONROE ST, ENDICOTT, NY",
   "phone": "607-444-3098",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Non-emergency medical rides.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Transportation & Getting Around",
+  "sub": "Medical rides",
   "delivery": null,
   "title": "ENDICOTT-UNION INC",
-  "what": "Trucking & hauling.",
+  "what": "Non-emergency medical rides.",
   "who": "",
   "website": "https://www.endicottuniontransportation.net/",
   "email": "",
@@ -114799,9 +115301,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "transportation-and-getting-around--medical-rides"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -114820,7 +115322,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.endicottuniontransportation.net/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.endicottuniontransportation.net/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Transportation & Getting Around > Medical rides, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12478",
@@ -116399,20 +116912,20 @@
  {
   "id": "P-12510",
   "name": "MIDWAY SALES",
-  "category": "Trucking & freight",
+  "category": "Furniture",
   "county": "Broome",
   "town": "Lisle",
   "address": "3106 US HWY 11, LISLE, NY",
   "phone": "607-692-2180",
   "source": "https://midwaysalesny.com/",
-  "description": "Trucking & hauling.",
+  "description": "Furniture store.",
   "hours": "Mon, Tue, Wed, Thu, Fri, Sat: 09:00-17:00, Sun: Closed",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Shopping & Retail",
+  "sub": "Furniture",
   "delivery": null,
   "title": "MIDWAY SALES",
-  "what": "Trucking & hauling.",
+  "what": "Furniture store.",
   "who": "",
   "website": "https://midwaysalesny.com/",
   "email": "",
@@ -116424,9 +116937,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "shopping-and-retail--furniture"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Midway Sales is a family-owned business offering Amish-made indoor and outdoor furniture and outdoor structures. It has a showroom and outdoor display lot, and offers custom ordering.",
@@ -116441,7 +116954,18 @@
    "Custom orders"
   ],
   "checked_url": "https://midwaysalesny.com/about",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Shopping & Retail > Furniture, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12511",
@@ -116884,20 +117408,20 @@
  {
   "id": "P-12521",
   "name": "TOWN OF MAINE HIGHWAY DEPT",
-  "category": "Trucking & freight",
+  "category": "Public works",
   "county": "Broome",
   "town": "Maine",
   "address": "12 NANTICOKE RD, MAINE, NY",
   "phone": "607-862-9209",
   "source": "https://townofmaineny.gov/departments/",
-  "description": "Trucking & hauling.",
+  "description": "Highway department.",
   "hours": "Monday – Thursday 6am – 4pm",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Government & Public Services",
+  "sub": "Public works",
   "delivery": null,
   "title": "TOWN OF MAINE HIGHWAY DEPT",
-  "what": "Trucking & hauling.",
+  "what": "Highway department.",
   "who": "",
   "website": "https://townofmaineny.gov/departments/",
   "email": "mainehwy1@hotmail.com",
@@ -116909,10 +117433,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight",
-   "who-do-i-call--roads-potholes-and-plowing"
+   "government-and-public-services--public-works"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://townofmaineny.gov/departments/",
@@ -116934,7 +117457,19 @@
   },
   "cross_shelved": [
    "who-do-i-call--roads-potholes-and-plowing"
-  ]
+  ],
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight",
+   "who-do-i-call--roads-potholes-and-plowing"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Government & Public Services > Public works, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12522",
@@ -119038,20 +119573,20 @@
  {
   "id": "P-12568",
   "name": "TRIPLE E POWER & LIGHT LLC",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Vestal",
   "address": "1500 CAMPUS DR, VESTAL, NY",
   "phone": "607-725-1981",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Contractor.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "TRIPLE E POWER & LIGHT LLC",
-  "what": "Trucking & hauling.",
+  "what": "Contractor.",
   "who": "",
   "website": "https://tripleepowerlight.com/",
   "email": "",
@@ -119063,9 +119598,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -119084,7 +119619,18 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://tripleepowerlight.com/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://tripleepowerlight.com/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12569",
@@ -119608,7 +120154,7 @@
  {
   "id": "P-12579",
   "name": "TOMMY'S APPLIANCE SERVICE & REPAIR",
-  "category": "Trucking & freight",
+  "category": "Appliance repair",
   "county": "Broome",
   "town": "Endicott",
   "address": "317 HARRISON AVE, ENDICOTT, NY",
@@ -119617,8 +120163,8 @@
   "description": "Fixes stoves, fridges, washers and other appliances.",
   "hours": "Mon–Fri 09:00–17:00, Sat–Sun closed",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Appliance repair",
   "delivery": null,
   "title": "TOMMY'S APPLIANCE SERVICE & REPAIR",
   "what": "Fixes stoves, fridges, washers and other appliances.",
@@ -119633,9 +120179,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--appliance-repair"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Tommy's Appliance provides appliance repair in the Binghamton, Johnson City, Vestal, Endicott, and surrounding areas.",
@@ -119662,7 +120208,14 @@
    ]
   },
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Appliance repair, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12580",
@@ -120391,20 +120944,20 @@
  {
   "id": "P-12595",
   "name": "BEER TREE BREW FACTORY",
-  "category": "Trucking & freight",
+  "category": "Restaurants",
   "county": "Broome",
   "town": "Johnson City",
   "address": "511 REYNOLDS RD, JOHNSON CITY, NY",
   "phone": "607-729-8500",
   "source": "https://www.beertreebrew.com/factory",
-  "description": "Trucking & hauling.",
+  "description": "Restaurant.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Restaurants & Dining",
+  "sub": "Restaurants",
   "delivery": null,
   "title": "BEER TREE BREW FACTORY",
-  "what": "Trucking & hauling.",
+  "what": "Restaurant.",
   "who": "",
   "website": "https://www.beertreebrew.com/factory",
   "email": "",
@@ -120416,9 +120969,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "restaurants-and-dining--restaurants"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS Liquor Authority active licenses",
@@ -120442,7 +120995,18 @@
     }
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Restaurants & Dining > Restaurants, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12596",
@@ -120737,7 +121301,21 @@
   "fill_note": "detail read from the org's own site",
   "town_was": "DC",
   "town_source": " | spelling (Dec 16 sweep)",
-  "refresh_card": true
+  "refresh_card": true,
+  "qa": [
+   {
+    "q": "What: Which health conditions does this program cover, and is it a group class, one-on-one coaching, or a support group?",
+    "a": "Covers lupus through support groups, health educators, webinars, and financial aid lists",
+    "src": "https://lupus.org",
+    "read": "Dec 30, 2026",
+    "words": "run lupus support groups nationwide"
+   }
+  ],
+  "qa_ask": [
+   "When: How many weeks does the program run, and when does the next session start?",
+   "How much: Is it free, or do I need insurance or a co-pay — and do they give out free supplies like blood sugar monitors or blood pressure cuffs?",
+   "What if: What if I miss a class, don't have a doctor yet, or don't have a ride to get there?"
+  ]
  },
  {
   "id": "P-12600",
@@ -120868,20 +121446,20 @@
  {
   "id": "P-12602",
   "name": "DORON PRECISION SYSTEMS INC",
-  "category": "Trucking & freight",
+  "category": "",
   "county": "Broome",
   "town": "Binghamton",
   "address": "150 CORPORATE DRIVE, BINGHAMTON, NY",
   "phone": "607-772-1610",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Manufacturer.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Manufacturing & Industry",
+  "sub": "",
   "delivery": null,
   "title": "DORON PRECISION SYSTEMS INC",
-  "what": "Trucking & hauling.",
+  "what": "Manufacturer.",
   "who": "",
   "website": "https://doronprecision.com/contact-us/",
   "email": "",
@@ -120893,12 +121471,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://doronprecision.com/contact-us/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://doronprecision.com/contact-us/",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Manufacturing & Industry > , Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-12603",
@@ -201654,7 +202243,7 @@
  {
   "id": "P-14519",
   "name": "King Monument Company",
-  "category": "Trucking & freight",
+  "category": "Memorial services",
   "county": "Broome",
   "town": "Binghamton",
   "address": "93 Glenwood Ave, Binghamton, NY",
@@ -201663,8 +202252,8 @@
   "description": "Funeral service in Binghamton.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "End-of-Life & Remembrance",
+  "sub": "Memorial services",
   "delivery": null,
   "title": "King Monument Company",
   "what": "Funeral service in Binghamton.",
@@ -201679,9 +202268,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "end-of-life-and-remembrance--memorial-services"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.kingmonumentcompany.com/",
@@ -201696,7 +202285,15 @@
     "Registered with the NYS Department of State as a domestic limited liability company since 2021-11-01 (DOS ID 6316732; listed as “KING MONUMENT COMPANY, LLC”)."
    ]
   },
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to End-of-Life & Remembrance > Memorial services, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-1452",
@@ -249776,7 +250373,7 @@
  {
   "id": "P-15699",
   "name": "Smith Site Development",
-  "category": "Trucking & freight",
+  "category": "General contractors",
   "county": "Broome",
   "town": "Binghamton",
   "address": "1249 Front St, Binghamton, NY",
@@ -249785,8 +250382,8 @@
   "description": "Contractor in Binghamton.",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "General contractors",
   "delivery": null,
   "title": "Smith Site Development",
   "what": "Contractor in Binghamton.",
@@ -249801,9 +250398,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--general-contractors"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.smithsitedevelopment.com/",
@@ -249817,7 +250414,16 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic limited liability company since 2005-01-26 (DOS ID 3155896; listed as “SMITH SITE DEVELOPMENT, LLC”)."
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > General contractors, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-157",
@@ -590043,7 +590649,7 @@
   "shelves": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "overview": "THRUWAY provides supply chain strategies and solutions for fasteners, hardware, and Class-C components, serving global OEMs.",
   "services": [
@@ -590060,7 +590666,8 @@
   "fill_note": "detail read from the org's own site",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "Town Of Vestal",
-  "refresh_card": true
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "P-23972",
@@ -671912,7 +672519,22 @@
   "website_was": "http://msrofcny.org/",
   "fix_note": "website corrected Dec 24 from Benny check against own source; call ahead",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "What: Which health conditions does this program cover, and is it a group class, one-on-one coaching, or a support group?",
+    "a": "Covers Multiple Sclerosis through support groups, educational programs, a lending library, and client services",
+    "src": "https://msrofcny.org/",
+    "read": "Dec 30, 2026",
+    "words": "Multiple Sclerosis Resources of Central New York, Inc., is dedicated to creating awareness and providing resources to improve the lives of individuals with multiple sclerosis and their families."
+   }
+  ],
+  "qa_ask": [
+   "Who: Can I get materials or a leader who speaks my language?",
+   "Where: Do I have to go in person, or can I join online or by phone from home?",
+   "When: How many weeks does the program run, and when does the next session start?",
+   "How much: Is it free, or do I need insurance or a co-pay — and do they give out free supplies like blood sugar monitors or blood pressure cuffs?"
+  ]
  },
  {
   "id": "P-25992",
@@ -673965,7 +674587,29 @@
   "placed_by": "",
   "overview": "The site identifies the organization as the Huntington’s Disease Society of America.",
   "checked_url": "https://hdsa.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "qa": [
+   {
+    "q": "Who: Do I already need a doctor's diagnosis to join, or can I come if I'm pre-diabetic, at risk, or a caregiver?",
+    "a": "Open to people with HD, at-risk individuals, youth, caregivers, and families",
+    "src": "https://hdsa.org",
+    "read": "Dec 30, 2026",
+    "words": "free for individuals, their loved ones, and families impacted by Huntington's disease"
+   },
+   {
+    "q": "Where: Do I have to go in person, or can I join online or by phone from home?",
+    "a": "Provides virtual telehealth counseling alongside regional support groups and events",
+    "src": "https://hdsa.org",
+    "read": "Dec 30, 2026",
+    "words": "FREE TELEHEALTH COUNSELING FOR HD FAMILIES"
+   }
+  ],
+  "qa_ask": [
+   "Who: Can I get materials or a leader who speaks my language?",
+   "When: How many weeks does the program run, and when does the next session start?",
+   "What if: What if I miss a class, don't have a doctor yet, or don't have a ride to get there?"
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-2604",
@@ -713149,7 +713793,27 @@
   "placed_by": "",
   "overview": "The MS Focus Lending Library is a program of the Multiple Sclerosis Foundation. The site identifies it as a lending library but provides no further details in the supplied text.",
   "checked_url": "https://msfocus.org/Get-Educated/MS-Focus-Lending-Library.aspx",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "qa": [
+   {
+    "q": "What: Which health conditions does this program cover, and is it a group class, one-on-one coaching, or a support group?",
+    "a": "Loans books, DVDs, CDs, and videos on MS care, diet, exercise, and caregiving by mail",
+    "src": "https://msfocus.org/Get-Educated/MS-Focus-Lending-Library.aspx",
+    "read": "Dec 30, 2026",
+    "words": "books, DVDs, and CDs are all available for loan -- at no charge to you -- through the mail"
+   },
+   {
+    "q": "How much: Is it free, or do I need insurance or a co-pay — and do they give out free supplies like blood sugar monitors or blood pressure cuffs?",
+    "a": "Loans are free (\"at no charge to you\"); medical devices are NOT STATED",
+    "src": "https://msfocus.org/Get-Educated/MS-Focus-Lending-Library.aspx",
+    "read": "Dec 30, 2026",
+    "words": "at no charge to you"
+   }
+  ],
+  "qa_ask": [
+   "What if: What if I miss a class, don't have a doctor yet, or don't have a ride to get there?"
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-26988",
@@ -716060,7 +716724,27 @@
   "placed_by": "",
   "overview": "The site identifies the Amputee Coalition.",
   "checked_url": "https://amputee-coalition.org/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "qa": [
+   {
+    "q": "Who: Do I already need a doctor's diagnosis to join, or can I come if I'm pre-diabetic, at risk, or a caregiver?",
+    "a": "Welcomes adults, kids and teens (ages 10–19 for youth mentoring, 10–17 for camp), veterans, caregivers, and people facing amputation",
+    "src": "https://amputee-coalition.org",
+    "read": "Dec 30, 2026",
+    "words": "We proudly serve: Individuals and children who have limb loss or limb difference."
+   },
+   {
+    "q": "How much: Is it free, or do I need insurance or a co-pay — and do they give out free supplies like blood sugar monitors or blood pressure cuffs?",
+    "a": "Core guides, peer support, and educational services are free",
+    "src": "https://amputee-coalition.org",
+    "read": "Dec 30, 2026",
+    "words": "The Amputee Coalition provides essential resources, peer support, and educational programs free of charge"
+   }
+  ],
+  "qa_ask": [
+   "What if: What if I miss a class, don't have a doctor yet, or don't have a ride to get there?"
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-27056",
@@ -739920,7 +740604,7 @@
  {
   "id": "P-3073",
   "name": "Fire Water Pros",
-  "category": "Trucking & freight",
+  "category": "Damage restoration",
   "county": "Broome",
   "town": "Johnson City",
   "address": "168 Harry L Dr, Johnson City, NY",
@@ -739929,8 +740613,8 @@
   "description": "24/7 emergency restoration, 365 days/yr — water, fire, mold, sewage and flood damage; IICRC standards",
   "hours": "",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Home, Property & Trades",
+  "sub": "Damage restoration",
   "delivery": null,
   "title": "Fire Water Pros",
   "what": "24/7 emergency restoration, 365 days/yr — water, fire, mold, sewage and flood damage; IICRC standards",
@@ -739945,9 +740629,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "home-property-and-trades--damage-restoration"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "The page identifies mold remediation and removal.",
@@ -739972,7 +740656,16 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Home, Property & Trades > Damage restoration, Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-3074",
@@ -925181,7 +925874,7 @@
  {
   "id": "P-8241",
   "name": "Valu Auto of Binghamton LLC",
-  "category": "Trucking & freight",
+  "category": "",
   "county": "Broome",
   "town": "Binghamton",
   "address": "113 Bevier Street, Binghamton, NY 13904",
@@ -925190,8 +925883,8 @@
   "description": "Intrastate freight carrier (USDOT 4383332). Carrier registration only - retail/repair services not confirmed.",
   "hours": "Monday-Friday 8:00am-5:00pm; Saturday 9:00am-12:00pm",
   "schedule": null,
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Banking & Personal Finance",
+  "sub": "",
   "delivery": null,
   "title": "Valu Auto of Binghamton LLC",
   "what": "Intrastate freight carrier (USDOT 4383332). Carrier registration only - retail/repair services not confirmed.",
@@ -925206,9 +925899,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "automotive-and-vehicles--towing"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -925232,7 +925925,16 @@
    "Vehicle repair"
   ],
   "checked_url": "https://val-uauto.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Banking & Personal Finance > , Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-8242",
@@ -1018103,20 +1018805,20 @@
  {
   "id": "P-27840",
   "name": "U SAVE AUTO RENTAL REPAIR",
-  "category": "Trucking & freight",
+  "category": "",
   "county": "Broome",
   "town": "Binghamton",
   "address": "339 FRONT STREET, BINGHAMTON, NY",
   "phone": "607-772-0999",
   "source": "",
-  "description": "Trucking & hauling.",
+  "description": "Towing.",
   "hours": "",
   "schedule": [],
-  "lane": "Wholesale, Distribution & Logistics",
-  "sub": "Trucking & freight",
+  "lane": "Banking & Personal Finance",
+  "sub": "",
   "delivery": null,
   "title": "U SAVE AUTO RENTAL REPAIR",
-  "what": "Trucking & hauling.",
+  "what": "Towing.",
   "who": "",
   "website": "https://usavetowingandrecovery.com",
   "email": "",
@@ -1018128,9 +1018830,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "wholesale-distribution-and-logistics--trucking-and-freight"
+   "automotive-and-vehicles--towing"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS DMV licensed facilities list",
@@ -1018146,7 +1018848,17 @@
   "town_was": "BINGHAMTON",
   "town_source": " | spelling (Dec 16 sweep)",
   "refresh_card": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://usavetowingandrecovery.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://usavetowingandrecovery.com",
+  "shelves_was": [
+   "wholesale-distribution-and-logistics--trucking-and-freight"
+  ],
+  "lane_was": "Wholesale, Distribution & Logistics",
+  "sub_was": "Trucking & freight",
+  "category_was": "Trucking & freight",
+  "description_was": "Trucking & hauling.",
+  "what_was": "Trucking & hauling.",
+  "search_refresh": true,
+  "fix_note": "Moved off Trucking & freight to Banking & Personal Finance > , Dec 30, 2026: its own website shows a different kind of business (Part 2 flags list). Not re-read by Sarge."
  },
  {
   "id": "P-27841",
