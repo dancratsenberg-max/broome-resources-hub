@@ -16,8 +16,18 @@ def slug(u):
     s = re.sub(r'^https?://(www\.)?', '', u); s = re.sub(r'[^A-Za-z0-9]+', '-', s).strip('-').lower()
     return s[:80] or 'page'
 def read(url):
-    req = urllib.request.Request('https://r.jina.ai/' + url, headers={'Accept': 'text/plain', 'User-Agent': 'ResourceHubs-reader/1.0', **({'Authorization': 'Bearer ' + KEY} if KEY else {})})
-    with urllib.request.urlopen(req, timeout=90) as r: return r.read().decode('utf-8', 'replace')
+    global KEY, PAUSE
+    def get(key):
+        req = urllib.request.Request('https://r.jina.ai/' + url, headers={'Accept': 'text/plain', 'User-Agent': 'ResourceHubs-reader/1.0', **({'Authorization': 'Bearer ' + key} if key else {})})
+        with urllib.request.urlopen(req, timeout=90) as r: return r.read().decode('utf-8', 'replace')
+    try: return get(KEY)
+    except urllib.error.HTTPError as e:
+        # 401/402 with the key means the key is used up or refused (Dec 30 2026). No spending: drop to the free, keyless,
+        # slower mode for the rest of the run instead of failing every page.
+        if KEY and e.code in (401, 402):
+            print('reader key refused (HTTP %d): going on without it, 20 pages a minute' % e.code)
+            KEY = ''; PAUSE = 3.2; time.sleep(PAUSE); return get('')
+        raise
 _C4 = None
 def read_c4(url):
     """Crawl4AI, open source, run inside the GitHub job: real browser, no key, no credits."""
@@ -39,6 +49,7 @@ def run(listfile, budget):
     urls = [l.strip() for l in lines if l.strip() and not l.strip().startswith('#')]
     urls = [u if re.match(r'https?://', u) else 'https://' + u for u in urls]
     idx_path = os.path.join(out, 'index.json'); idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {}
+    idx = {u: v for u, v in idx.items() if v.get('note') not in ('HTTP 401', 'HTTP 402')}
     done = 0
     for i, u in enumerate(urls, 1):
         if idx.get(u, {}).get('ok') or budget <= 0: continue
