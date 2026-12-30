@@ -125,11 +125,6 @@
   "when": "2026-12-30T17:31:39Z",
   "note": ""
  },
- "https://broomecountyny.gov/webform/feedback": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:17:49Z"
- },
  "https://broomecountyny.gov/e911": {
   "ok": true,
   "file": "020-broomecountyny-gov-e911.md",
@@ -584,16 +579,6 @@
   "chars": 12993,
   "when": "2026-12-30T17:35:57Z",
   "note": ""
- },
- "https://opdv.ny.gov/protecting-vulnerable-new-yorkers-governor-hochul-signs-legislation-strengthen-public-safety-and": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:17:52Z"
- },
- "https://opdv.ny.gov/governor-hochul-signs-kyras-law-strengthening-child-safety-protections-new-york": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:17:56Z"
  },
  "https://opdv.ny.gov/about-gender-based-violence": {
   "ok": true,
@@ -1120,16 +1105,6 @@
   "when": "2026-12-30T17:40:59Z",
   "note": ""
  },
- "https://www.upstate.edu/emergencyinfo": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:17:59Z"
- },
- "https://www.upstate.edu/about/contact.php": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:02Z"
- },
  "https://www.upstate.edu/poison/about/servicearea.php": {
   "ok": true,
   "file": "164-upstate-edu-poison-about-servicearea-php.md",
@@ -1186,16 +1161,6 @@
   "when": "2026-12-30T17:41:34Z",
   "note": ""
  },
- "https://familycs.org/our-services/mental-health-services": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:06Z"
- },
- "https://familycs.org/our-services/vocational-incentives-program": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:09Z"
- },
  "https://familycs.org/our-services/peer-services-2": {
   "ok": true,
   "file": "174-familycs-org-our-services-peer-services-2.md",
@@ -1209,11 +1174,6 @@
   "chars": 269,
   "when": "2026-12-30T17:41:57Z",
   "note": ""
- },
- "https://familycs.org/prevention-services/school-based-programming": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:12Z"
  },
  "https://www.pathwaystosafety.org/get-help-now": {
   "ok": true,
@@ -1339,6 +1299,62 @@
   "file": "194-dos-ny-gov-community-services-block-grant.md",
   "chars": 11079,
   "when": "2026-12-30T17:43:27Z",
+  "note": ""
+ },
+ "https://broomecountyny.gov/webform/feedback": {
+  "ok": false,
+  "file": "",
+  "chars": 5995,
+  "when": "2026-12-30T21:59:35Z",
+  "note": "page gone: error 404"
+ },
+ "https://opdv.ny.gov/protecting-vulnerable-new-yorkers-governor-hochul-signs-legislation-strengthen-public-safety-and": {
+  "ok": false,
+  "file": "",
+  "chars": 1983,
+  "when": "2026-12-30T21:59:44Z",
+  "note": "page gone: error 403"
+ },
+ "https://opdv.ny.gov/governor-hochul-signs-kyras-law-strengthening-child-safety-protections-new-york": {
+  "ok": false,
+  "file": "",
+  "chars": 1927,
+  "when": "2026-12-30T21:59:53Z",
+  "note": "page gone: error 403"
+ },
+ "https://www.upstate.edu/emergencyinfo": {
+  "ok": false,
+  "file": "",
+  "chars": 1574,
+  "when": "2026-12-30T22:00:10Z",
+  "note": "page gone: error 403"
+ },
+ "https://www.upstate.edu/about/contact.php": {
+  "ok": false,
+  "file": "",
+  "chars": 1586,
+  "when": "2026-12-30T22:00:18Z",
+  "note": "page gone: error 403"
+ },
+ "https://familycs.org/our-services/mental-health-services": {
+  "ok": true,
+  "file": "172-familycs-org-our-services-mental-health-services.md",
+  "chars": 8025,
+  "when": "2026-12-30T22:00:31Z",
+  "note": ""
+ },
+ "https://familycs.org/our-services/vocational-incentives-program": {
+  "ok": true,
+  "file": "173-familycs-org-our-services-vocational-incentives-program.md",
+  "chars": 1810,
+  "when": "2026-12-30T22:00:40Z",
+  "note": ""
+ },
+ "https://familycs.org/prevention-services/school-based-programming": {
+  "ok": true,
+  "file": "176-familycs-org-prevention-services-school-based-programming.md",
+  "chars": 1683,
+  "when": "2026-12-30T22:00:49Z",
   "note": ""
  }
 }

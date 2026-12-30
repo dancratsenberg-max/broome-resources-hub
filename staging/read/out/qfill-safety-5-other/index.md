@@ -1,11 +1,11 @@
 # qfill-safety-5-other
 
-Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
+Read 141 of 155 pages. Failed: 14. Not tried yet: 0.
 
 - OK — http://mkautocenter.com/ → 001-mkautocenter-com.md
 - OK — https://usavetowingandrecovery.com → 002-usavetowingandrecovery-com.md
 - OK — https://hucklessoutherntiertowing.com → 003-hucklessoutherntiertowing-com.md
-- FAILED (HTTP 401) — https://thrivenny.com/residential/
+- OK — https://thrivenny.com/residential/ → 004-thrivenny-com-residential.md
 - OK — https://afspwalks.donordrive.com/Binghamton → 005-afspwalks-donordrive-com-binghamton.md
 - OK — https://rightsandrecovery.org → 006-rightsandrecovery-org.md
 - OK — https://www.pivot2health.com/ → 007-pivot2health-com.md
@@ -33,9 +33,9 @@ Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
 - OK — https://www.nyuhs.org/location-search/uhs-primary-care-clinton-street → 029-nyuhs-org-location-search-uhs-primary-care-clinton-street.md
 - OK — https://www.guthrie.org/ → 030-guthrie-org.md
 - OK — https://www.evolutionmentalhealthcounseling.com → 031-evolutionmentalhealthcounseling-com.md
-- FAILED (HTTP 401) — https://omh.ny.gov/omhweb/aboutomh/
+- FAILED (page gone: error 403) — https://omh.ny.gov/omhweb/aboutomh/
 - OK — https://www.samhsa.gov/ → 033-samhsa-gov.md
-- FAILED (HTTP 401) — https://www.omh.ny.gov/omhweb
+- FAILED (page gone: error 403) — https://www.omh.ny.gov/omhweb
 - OK — https://www.juliajohnsoncounseling.com → 035-juliajohnsoncounseling-com.md
 - OK — https://matthew-lamphere.clientsecure.me/ → 036-matthew-lamphere-clientsecure-me.md
 - OK — https://www.uwbroomevolunteers.org/need/detail/?need_id=1225406 → 037-uwbroomevolunteers-org-need-detail-need-id-1225406.md
@@ -55,14 +55,14 @@ Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
 - FAILED (HTTP 422) — https://binghamtongynecology.com
 - OK — https://www.doctorag.com/ → 052-doctorag-com.md
 - OK — https://www.nyuhs.org/locations/locations-profile/?id=28 → 053-nyuhs-org-locations-locations-profile-id-28.md
-- FAILED (HTTP 401) — https://greaterbinghamtonobgyn.com
+- FAILED (page gone: error 403) — https://greaterbinghamtonobgyn.com
 - OK — https://www.nyuhs.org/choose-a-provider/hasmik-stepanyan-md → 055-nyuhs-org-choose-a-provider-hasmik-stepanyan-md.md
 - OK — https://www.nyuhs.org/find-a-provider/profile/liliane-el-kassis → 056-nyuhs-org-find-a-provider-profile-liliane-el-kassis.md
 - OK — https://doctorag.com/staff.php → 057-doctorag-com-staff-php.md
 - OK — https://www.guthrie.org/locations/binghamton-riverside-drive-womens-health?utm_source=facebook&utm_medium=listing&utm_campaign=yext → 058-guthrie-org-locations-binghamton-riverside-drive-womens-health-utm-source-facebo.md
 - OK — https://www.health.ny.gov/diseases/aids/general/about/nyscondom.htm → 059-health-ny-gov-diseases-aids-general-about-nyscondom-htm.md
 - OK — https://www.southerntierwomenshealth.com/contact-us → 060-southerntierwomenshealth-com-contact-us.md
-- FAILED (HTTP 401) — https://womensobgynassociates.com/
+- OK — https://womensobgynassociates.com/ → 061-womensobgynassociates-com.md
 - OK — https://www.nyuhs.org/choose-a-provider/helene-longacre-md → 062-nyuhs-org-choose-a-provider-helene-longacre-md.md
 - OK — https://www.urmc.rochester.edu/people/112359021-mohsen-r-naassana → 063-urmc-rochester-edu-people-112359021-mohsen-r-naassana.md
 - OK — https://www.women2womenobg.com/ → 064-women2womenobg-com.md
@@ -72,7 +72,7 @@ Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
 - OK — https://www.nyuhs.org/choose-a-provider/jane-polhamus-fnp-c → 068-nyuhs-org-choose-a-provider-jane-polhamus-fnp-c.md
 - OK — https://www.nyuhs.org/choose-a-provider/melissa-most-np → 069-nyuhs-org-choose-a-provider-melissa-most-np.md
 - OK — https://providers.guthrie.org/provider/amelia-lunger/4226664 → 070-providers-guthrie-org-provider-amelia-lunger-4226664.md
-- FAILED (HTTP 401) — https://fpscny.org
+- OK — https://fpscny.org → 071-fpscny-org.md
 - OK — https://guthrie.org/locations/vestal-shippers-road-womens-health → 072-guthrie-org-locations-vestal-shippers-road-womens-health.md
 - OK — http://www.plannedparenthood.org/ → 073-plannedparenthood-org.md
 - OK — https://www.plannedparenthood.org/health-center/new-york/watertown/13601/centro-watertown-3328-91210/gender-affirming-care → 074-plannedparenthood-org-health-center-new-york-watertown-13601-centro-watertown-33.md
@@ -93,17 +93,17 @@ Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
 - OK — https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance → 089-jeffersoncountyny-gov-departments-socialservices-temporary-assistance.md
 - OK — https://bchumanesoc.com → 090-bchumanesoc-com.md
 - OK — https://voaupny.org → 091-voaupny-org.md
-- FAILED (HTTP 401) — https://www.ofbonline.org
+- FAILED (HTTP 422) — https://www.ofbonline.org
 - OK — https://ovc.ojp.gov/program/elder-fraud-abuse/national-elder-fraud-hotline → 093-ovc-ojp-gov-program-elder-fraud-abuse-national-elder-fraud-hotline.md
 - OK — https://ag.ny.gov/publications/identity-theft → 094-ag-ny-gov-publications-identity-theft.md
 - OK — https://lsc.gov → 095-lsc-gov.md
 - OK — https://www.lasmny.org/domestic-violence-sexual-assult → 096-lasmny-org-domestic-violence-sexual-assult.md
 - OK — https://strong-ministries.org → 097-strong-ministries-org.md
-- FAILED (HTTP 401) — https://familycs.org/champ-2/
+- OK — https://familycs.org/champ-2/ → 098-familycs-org-champ-2.md
 - OK — https://champny.org → 099-champny-org.md
 - OK — https://www.health.ny.gov/health_care/medicaid/redesign/behavioral_health/ → 100-health-ny-gov-health-care-medicaid-redesign-behavioral-health.md
 - OK — https://www.ontrackny.org/find-a-team → 101-ontrackny-org-find-a-team.md
-- FAILED (HTTP 401) — https://otda.ny.gov
+- FAILED (HTTP 422) — https://otda.ny.gov
 - OK — https://www.identitytheft.gov/ → 103-identitytheft-gov.md
 - OK — http://www.omh.ny.gov/omhweb/facilities/elpc → 104-omh-ny-gov-omhweb-facilities-elpc.md
 - OK — http://www.gobroomecounty.com → 105-gobroomecounty-com.md
@@ -114,12 +114,12 @@ Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
 - OK — http://cnyresourcerecoverynorth.com/ → 110-cnyresourcerecoverynorth-com.md
 - OK — http://www.mercyhousesoutherntier.com → 111-mercyhousesoutherntier-com.md
 - FAILED (HTTP 422) — http://www.tccasa.org
-- FAILED (HTTP 401) — https://broomecouncil.net/our-services/chow
+- OK — https://broomecouncil.net/our-services/chow → 113-broomecouncil-net-our-services-chow.md
 - OK — http://www.bhsn.org/ → 114-bhsn-org.md
 - OK — https://www.lifespan-roch.org/helplineforconcernedpersons → 115-lifespan-roch-org-helplineforconcernedpersons.md
 - OK — https://ocfs.ny.gov/main/ → 116-ocfs-ny-gov-main.md
-- FAILED (HTTP 401) — https://www.upstate.edu/id/healthcare/ihs/
-- FAILED (HTTP 401) — https://www.SmallAddictionsRC.com/
+- FAILED (page gone: error 403) — https://www.upstate.edu/id/healthcare/ihs/
+- FAILED (page gone: error 403) — https://www.SmallAddictionsRC.com/
 - OK — https://www.va.gov → 119-va-gov.md
 - OK — https://www.publichealth.va.gov/VET-HOME/index.asp → 120-publichealth-va-gov-vet-home-index-asp.md
 - OK — https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/ → 121-va-gov-syracuse-health-care-locations-watertown-va-clinic.md
@@ -129,13 +129,13 @@ Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
 - OK — https://www.uwbroomevolunteers.org/need/detail/?need_id=1247840 → 125-uwbroomevolunteers-org-need-detail-need-id-1247840.md
 - OK — https://teamrubiconusa.org/ → 126-teamrubiconusa-org.md
 - OK — https://www.fna.usda.gov/disaster/factsheet → 127-fna-usda-gov-disaster-factsheet.md
-- FAILED (HTTP 401) — http://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/livestock-forage/index
+- FAILED (page gone: error 403) — http://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/livestock-forage/index
 - OK — https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-disaster-assistance-fund-program → 129-rd-usda-gov-programs-services-single-family-housing-programs-single-family-housi.md
 - OK — https://www.hud.gov/program_offices/housing/sfh/ins/203h-dft → 130-hud-gov-program-offices-housing-sfh-ins-203h-dft.md
 - OK — https://bja.ojp.gov/program/comprehensive-opioid-stimulant-and-substance-abuse-program-cossap/news-info → 131-bja-ojp-gov-program-comprehensive-opioid-stimulant-and-substance-abuse-program-c.md
 - OK — http://www.sba.gov/Disaster → 132-sba-gov-disaster.md
 - OK — https://www.broomecountyny.gov/senior/eaop → 133-broomecountyny-gov-senior-eaop.md
-- FAILED (HTTP 401) — https://otda.ny.gov/programs/bria/trafficking.asp
+- FAILED (HTTP 422) — https://otda.ny.gov/programs/bria/trafficking.asp
 - OK — https://acf.gov/orr/programs/refugees/services-survivors-torture → 135-acf-gov-orr-programs-refugees-services-survivors-torture.md
 - OK — https://bhw.hrsa.gov/funding/apply-loan-repayment/star-lrp → 136-bhw-hrsa-gov-funding-apply-loan-repayment-star-lrp.md
 - OK — https://oasas.ny.gov/recovery-friendly-workplace-tax-credit → 137-oasas-ny-gov-recovery-friendly-workplace-tax-credit.md
@@ -150,7 +150,7 @@ Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
 - OK — https://www.ny.gov/services/locate-victim-assistance-program → 146-ny-gov-services-locate-victim-assistance-program.md
 - OK — https://www.ny.gov/services/get-notified-through-victim-information-and-notification-everyday → 147-ny-gov-services-get-notified-through-victim-information-and-notification-everyda.md
 - OK — https://www.ny.gov/services/order-free-harm-reduction-supplies → 148-ny-gov-services-order-free-harm-reduction-supplies.md
-- FAILED (HTTP 401) — https://dol.ny.gov/disaster-unemployment
+- FAILED (page gone: error 403) — https://dol.ny.gov/disaster-unemployment
 - OK — http://www.acl.gov → 150-acl-gov.md
 - OK — https://www.nyaaf.org/ → 151-nyaaf-org.md
 - OK — https://thrivenny.com/programs/opioid-overdose-prevention-program-oopp/ → 152-thrivenny-com-programs-opioid-overdose-prevention-program-oopp.md

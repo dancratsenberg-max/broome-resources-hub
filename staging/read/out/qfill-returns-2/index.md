@@ -7,8 +7,8 @@ Read 18 of 20 pages. Failed: 2. Not tried yet: 0.
 - OK — https://acrhealth.org/support/ → 003-acrhealth-org-support.md
 - OK — https://cce.cornell.edu/jefferson/preserving-your-harvest → 004-cce-cornell-edu-jefferson-preserving-your-harvest.md
 - OK — https://cce.cornell.edu/jefferson/programs-and-education → 005-cce-cornell-edu-jefferson-programs-and-education.md
-- FAILED (HTTP 401) — https://cce.cornell.edu/jefferson/programs-and-education/nutrition
-- FAILED (HTTP 401) — https://communitybetterment.org/umc-blessing-box.html
+- FAILED (page gone: error 500) — https://cce.cornell.edu/jefferson/programs-and-education/nutrition
+- FAILED (page gone: error 403) — https://communitybetterment.org/umc-blessing-box.html
 - OK — https://foodbankst.org/ → 008-foodbankst-org.md
 - OK — https://haymemoriallibrary.org/ → 009-haymemoriallibrary-org.md
 - OK — https://haymemoriallibrary.org/community-resources/ → 010-haymemoriallibrary-org-community-resources.md

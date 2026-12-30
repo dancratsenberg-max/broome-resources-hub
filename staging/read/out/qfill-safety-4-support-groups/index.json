@@ -307,11 +307,6 @@
   "when": "2026-12-30T16:26:01Z",
   "note": ""
  },
- "https://coda.org": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:56Z"
- },
  "https://ca.org/get-help/": {
   "ok": true,
   "file": "046-ca-org-get-help.md",
@@ -459,11 +454,6 @@
   "when": "2026-12-30T16:28:28Z",
   "note": ""
  },
- "http://www.dpao.org/services.htm": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:59Z"
- },
  "https://www.intherooms.com/": {
   "ok": true,
   "file": "068-intherooms-com.md",
@@ -589,11 +579,6 @@
   "chars": 1364,
   "when": "2026-12-30T16:30:42Z",
   "note": ""
- },
- "https://find.griefshare.org/countries/us/states/ny/cities/owego": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:19:03Z"
  },
  "https://nationalshare.org/": {
   "ok": true,
@@ -770,11 +755,6 @@
   "when": "2026-12-30T16:36:58Z",
   "note": ""
  },
- "https://www.sossobriety.org/on-line-groups": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:19:06Z"
- },
  "https://www.intherooms.com": {
   "ok": true,
   "file": "113-intherooms-com.md",
@@ -785,7 +765,7 @@
  "https://Cost/eligibility:Freetojoin.Onlineonly\u2014notalocalclubhouse.Platformaccountan": {
   "ok": false,
   "note": "'ascii' codec can't encode character '\\u2014' in position 51: ordinal not in range(128)",
-  "when": "2026-12-30T21:19:09Z"
+  "when": "2026-12-30T22:03:02Z"
  },
  "https://meetings.smartrecovery.org/meetings/9553": {
   "ok": true,
@@ -807,5 +787,31 @@
   "chars": 16631,
   "when": "2026-12-30T16:37:26Z",
   "note": ""
+ },
+ "https://coda.org": {
+  "ok": false,
+  "file": "",
+  "chars": 1486,
+  "when": "2026-12-30T22:02:27Z",
+  "note": "page gone: error 403"
+ },
+ "http://www.dpao.org/services.htm": {
+  "ok": false,
+  "file": "",
+  "chars": 6193,
+  "when": "2026-12-30T22:02:49Z",
+  "note": "page gone: error 404"
+ },
+ "https://find.griefshare.org/countries/us/states/ny/cities/owego": {
+  "ok": false,
+  "note": "HTTP 422",
+  "when": "2026-12-30T22:02:54Z"
+ },
+ "https://www.sossobriety.org/on-line-groups": {
+  "ok": false,
+  "file": "",
+  "chars": 164,
+  "when": "2026-12-30T22:02:58Z",
+  "note": "page gone: error 404"
  }
 }

@@ -46,7 +46,7 @@ Read 112 of 117 pages. Failed: 5. Not tried yet: 0.
 - OK — https://elunanetwork.org/eluna-resource-center/ → 042-elunanetwork-org-eluna-resource-center.md
 - OK — https://bloodcancerunited.org/resources/patients/support-groups → 043-bloodcancerunited-org-resources-patients-support-groups.md
 - OK — https://www.cancer.org/support-programs-and-services.html → 044-cancer-org-support-programs-and-services-html.md
-- FAILED (HTTP 401) — https://coda.org
+- FAILED (page gone: error 403) — https://coda.org
 - OK — https://ca.org/get-help/ → 046-ca-org-get-help.md
 - OK — https://crystalmeth.org/meetings/ → 047-crystalmeth-org-meetings.md
 - OK — https://debtorsanonymous.org/meeting-search-virtual-first/ → 048-debtorsanonymous-org-meeting-search-virtual-first.md
@@ -68,7 +68,7 @@ Read 112 of 117 pages. Failed: 5. Not tried yet: 0.
 - OK — http://thefathersheart.online/ → 064-thefathersheart-online.md
 - OK — https://www.binghamton.edu/prideandjoyfamilies → 065-binghamton-edu-prideandjoyfamilies.md
 - OK — https://newlifenny.churchcenter.com/login?return=https%3A%2F%2Fnewlifenny.churchcenter.com%2Fgroups%2Fsmall-groups%2Fmomco-formerly-mops → 066-newlifenny-churchcenter-com-login-return-https-3a-2f-2fnewlifenny-churchcenter-c.md
-- FAILED (HTTP 401) — http://www.dpao.org/services.htm
+- FAILED (page gone: error 404) — http://www.dpao.org/services.htm
 - OK — https://www.intherooms.com/ → 068-intherooms-com.md
 - OK — https://afsp.org/chapter/western-new-york → 069-afsp-org-chapter-western-new-york.md
 - OK — https://iocdf.org/about/ → 070-iocdf-org-about.md
@@ -87,7 +87,7 @@ Read 112 of 117 pages. Failed: 5. Not tried yet: 0.
 - OK — https://www.jeffersonhospice.org → 083-jeffersonhospice-org.md
 - OK — https://compassionatefriends.org → 084-compassionatefriends-org.md
 - OK — https://www.stny.info/tcfbroome → 085-stny-info-tcfbroome.md
-- FAILED (HTTP 401) — https://find.griefshare.org/countries/us/states/ny/cities/owego
+- FAILED (HTTP 422) — https://find.griefshare.org/countries/us/states/ny/cities/owego
 - OK — https://nationalshare.org/ → 087-nationalshare-org.md
 - OK — https://pulse.binghamtonsa.org/ → 088-pulse-binghamtonsa-org.md
 - OK — https://mrc.binghamton.edu → 089-mrc-binghamton-edu.md
@@ -113,7 +113,7 @@ Read 112 of 117 pages. Failed: 5. Not tried yet: 0.
 - OK — https://www.sa.org/meetings/ → 109-sa-org-meetings.md
 - OK — https://saa-recovery.org/meetings/ → 110-saa-recovery-org-meetings.md
 - OK — https://refugerecoverymeetings.org/ → 111-refugerecoverymeetings-org.md
-- FAILED (HTTP 401) — https://www.sossobriety.org/on-line-groups
+- FAILED (page gone: error 404) — https://www.sossobriety.org/on-line-groups
 - OK — https://www.intherooms.com → 113-intherooms-com.md
 - FAILED ('ascii' codec can't encode character '\u2014' in position 51: ordinal not in range(128)) — https://Cost/eligibility:Freetojoin.Onlineonly—notalocalclubhouse.Platformaccountan
 - OK — https://meetings.smartrecovery.org/meetings/9553 → 115-meetings-smartrecovery-org-meetings-9553.md

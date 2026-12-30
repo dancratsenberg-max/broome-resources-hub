@@ -41,11 +41,6 @@
   "when": "2026-12-18T02:13:38Z",
   "note": ""
  },
- "https://www.villageofdexterny.com/food-pantry.html": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:15:00Z"
- },
  "https://feedourvets.org": {
   "ok": true,
   "file": "008-feedourvets-org.md",
@@ -59,11 +54,6 @@
   "chars": 4277,
   "when": "2026-12-18T02:13:58Z",
   "note": ""
- },
- "https://carthagevem.org": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:15:03Z"
  },
  "https://www.lymecommunityfoundation.org/": {
   "ok": true,
@@ -79,16 +69,28 @@
   "when": "2026-12-30T15:24:18Z",
   "note": ""
  },
- "https://www.foodbankcny.org/get-help/find-food/": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:15:07Z"
- },
  "https://foodsense.foodbankcny.org/": {
   "ok": true,
   "file": "014-foodsense-foodbankcny-org.md",
   "chars": 2035,
   "when": "2026-12-18T02:14:34Z",
   "note": ""
+ },
+ "https://www.villageofdexterny.com/food-pantry.html": {
+  "ok": false,
+  "note": "HTTP 422",
+  "when": "2026-12-30T21:54:33Z"
+ },
+ "https://carthagevem.org": {
+  "ok": false,
+  "note": "HTTP 422",
+  "when": "2026-12-30T21:54:40Z"
+ },
+ "https://www.foodbankcny.org/get-help/find-food/": {
+  "ok": false,
+  "file": "",
+  "chars": 8277,
+  "when": "2026-12-30T21:54:48Z",
+  "note": "page gone: error 404"
  }
 }

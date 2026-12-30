@@ -34,11 +34,6 @@
   "when": "2026-12-30T16:09:04Z",
   "note": ""
  },
- "https://www.sskytherapy.com/appointment": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:26Z"
- },
  "https://brandywestbeytherapy.com/": {
   "ok": true,
   "file": "007-brandywestbeytherapy-com.md",
@@ -56,7 +51,7 @@
  "https://riverhospital.org/images/documents/patient-accounting/Appendix A - Provider List.pdf": {
   "ok": false,
   "note": "URL can't contain control characters. '/https://riverhospital.org/images/documents/patient-accounting/Appendix A - Provi",
-  "when": "2026-12-30T21:18:29Z"
+  "when": "2026-12-30T22:01:18Z"
  },
  "https://home.army.mil/drum/my-fort/all-services/CARES": {
   "ok": true,
@@ -85,11 +80,6 @@
   "chars": 14816,
   "when": "2026-12-30T16:10:06Z",
   "note": ""
- },
- "https://www.guthrie.org/classes-events/camp-hope-kids": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:32Z"
  },
  "https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=47124": {
   "ok": true,
@@ -175,11 +165,6 @@
   "when": "2026-12-30T16:11:35Z",
   "note": ""
  },
- "http://mhajc.org": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:36Z"
- },
  "https://www.jeffersoncountyny.gov/departments/communityservices": {
   "ok": true,
   "file": "028-jeffersoncountyny-gov-departments-communityservices.md",
@@ -257,11 +242,6 @@
   "when": "2026-12-30T16:13:30Z",
   "note": ""
  },
- "https://www.nypeerspecialist.org": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:39Z"
- },
  "https://mhast.org/programs-and-services/sunrise-wellness-center/": {
   "ok": true,
   "file": "040-mhast-org-programs-and-services-sunrise-wellness-center.md",
@@ -269,22 +249,12 @@
   "when": "2026-12-30T16:14:00Z",
   "note": ""
  },
- "https://foundation.strongstepsbh.com/about/": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:43Z"
- },
  "https://strongstepsbh.org/holiday-for-hope-giving-tree-guide/": {
   "ok": true,
   "file": "042-strongstepsbh-org-holiday-for-hope-giving-tree-guide.md",
   "chars": 16945,
   "when": "2026-12-30T16:14:13Z",
   "note": ""
- },
- "https://naminys.org": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:46Z"
  },
  "https://www.aspirehope.org/our-services": {
   "ok": true,
@@ -327,11 +297,6 @@
   "chars": 52309,
   "when": "2026-12-30T16:15:16Z",
   "note": ""
- },
- "https://www.yellowpages.com/clayton-ny/mip/transitional-living-services-of-northern-new-york-18265921": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:49Z"
  },
  "http://pwcnny.org/": {
   "ok": true,
@@ -641,11 +606,6 @@
   "when": "2026-12-30T16:19:56Z",
   "note": ""
  },
- "https://tlsnny.com": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:18:53Z"
- },
  "https://rehab.org/county/tioga-county": {
   "ok": true,
   "file": "096-rehab-org-county-tioga-county.md",
@@ -686,6 +646,54 @@
   "file": "101-tiogacountyny-com.md",
   "chars": 25753,
   "when": "2026-12-30T16:21:13Z",
+  "note": ""
+ },
+ "https://www.sskytherapy.com/appointment": {
+  "ok": false,
+  "file": "",
+  "chars": 1596,
+  "when": "2026-12-30T22:01:14Z",
+  "note": "page gone: error 403"
+ },
+ "https://www.guthrie.org/classes-events/camp-hope-kids": {
+  "ok": false,
+  "file": "",
+  "chars": 9710,
+  "when": "2026-12-30T22:01:27Z",
+  "note": "page gone: error 403"
+ },
+ "http://mhajc.org": {
+  "ok": false,
+  "note": "HTTP 422",
+  "when": "2026-12-30T22:01:31Z"
+ },
+ "https://www.nypeerspecialist.org": {
+  "ok": false,
+  "note": "HTTP 422",
+  "when": "2026-12-30T22:01:52Z"
+ },
+ "https://foundation.strongstepsbh.com/about/": {
+  "ok": false,
+  "note": "HTTP 422",
+  "when": "2026-12-30T22:01:59Z"
+ },
+ "https://naminys.org": {
+  "ok": false,
+  "file": "",
+  "chars": 1507,
+  "when": "2026-12-30T22:02:07Z",
+  "note": "page gone: error 403"
+ },
+ "https://www.yellowpages.com/clayton-ny/mip/transitional-living-services-of-northern-new-york-18265921": {
+  "ok": false,
+  "note": "HTTP 403",
+  "when": "2026-12-30T22:02:11Z"
+ },
+ "https://tlsnny.com": {
+  "ok": true,
+  "file": "095-tlsnny-com.md",
+  "chars": 10511,
+  "when": "2026-12-30T22:02:19Z",
   "note": ""
  }
 }

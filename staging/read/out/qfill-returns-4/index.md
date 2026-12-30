@@ -1,7 +1,7 @@
 # qfill-returns-4
 
-Read 0 of 3 pages. Failed: 3. Not tried yet: 0.
+Read 3 of 3 pages. Failed: 0. Not tried yet: 0.
 
-- FAILED (HTTP 401) — http://www.teals.com
-- FAILED (HTTP 401) — http://frontlinetrailersales.com/
-- FAILED (HTTP 401) — https://www.pittohio.com/
+- OK — http://www.teals.com → 001-teals-com.md
+- OK — http://frontlinetrailersales.com/ → 002-frontlinetrailersales-com.md
+- OK — https://www.pittohio.com/ → 003-pittohio-com.md

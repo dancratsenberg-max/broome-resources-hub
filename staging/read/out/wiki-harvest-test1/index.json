@@ -13,11 +13,6 @@
   "when": "2026-12-30T14:13:08Z",
   "note": ""
  },
- "https://blackrivermedicalcenter.com": {
-  "ok": false,
-  "note": "HTTP 401",
-  "when": "2026-12-30T21:22:37Z"
- },
  "https://samaritanhealth.com/?sh_office=samaritan-keep-home-133-pratt-st": {
   "ok": true,
   "file": "004-samaritanhealth-com-sh-office-samaritan-keep-home-133-pratt-st.md",
@@ -66,5 +61,10 @@
   "chars": 819,
   "when": "2026-12-30T14:14:03Z",
   "note": ""
+ },
+ "https://blackrivermedicalcenter.com": {
+  "ok": false,
+  "note": "HTTP 422",
+  "when": "2026-12-30T22:11:29Z"
  }
 }
