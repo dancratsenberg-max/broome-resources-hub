@@ -34,7 +34,7 @@ NOTES = [
 ]
 STORED = re.compile(r'(?i)stored cop(?:y|ies)')
 FENCE = re.compile(r'(?i)\bcrisis\b|suicid|domestic violence|\babuse[dr]?\b|\bshelter\b|overdose|naloxone|narcan|harm reduction|syringe|needle exchange|addiction|substance use|detox|\brecovery\b|mental health|psychiatr|\bHIV\b|traffick|\bvictim|sexual assault|\brape\b|eating disorder|abortion|reproductive|pregnancy (?:test|option)|disaster|evacuat|confidential(?:ity)? (?:address|program|location)|\bin danger\b|stalk|order of protection|runaway')
-HOLDS = re.compile(r'(?i)rise-ny\.org|anewhopecenter\.org|vacjc\.com|veterans crisis line|victims assistance center of jefferson|\bCVAC\b|crime victims assistance center')
+HOLDS = re.compile(r'(?i)rise-ny\.org|anewhopecenter\.org|vacjc\.com|veterans crisis line|victims assistance center|\bVACJC\b|\bCVAC\b|crime victims assistance center|a new hope (center|house)|new hope center|(?-i:\bRISE\b)|\brise[- ]ny\b')
 PLAIN = {'action': 'no clickable outside link in the body (put the official apply/contact link in "Start here", not only in Sources)',
          'steps': 'no "Step by step" section (id: steps)',
          'bring': 'no "What to bring or expect" (id: bring), and no question to ask when calling',
