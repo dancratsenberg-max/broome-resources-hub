@@ -351426,7 +351426,23 @@
   "address_was": "425 ROBINSON STREET, BINGHAMTON, NY",
   "what_was": "Employers & industry — environmental compliance.",
   "search_refresh": true,
-  "fix_note": "Name, ZIP and 'what' corrected from the state's own facility page omh.ny.gov/omhweb/facilities/bipc/ (read Dec 30, 2026): the page names it Greater Binghamton Health Center; the old 'what' line was about a different subject. Flagged by Gus's question-fill return."
+  "fix_note": "Name, ZIP and 'what' corrected from the state's own facility page omh.ny.gov/omhweb/facilities/bipc/ (read Dec 30, 2026): the page names it Greater Binghamton Health Center; the old 'what' line was about a different subject. Flagged by Gus's question-fill return.",
+  "qa": [
+   {
+    "q": "Do they see kids, teens, couples, families?",
+    "a": "Adults and children. There are inpatient units for adults 18 and up and for young people ages 5 to 17.",
+    "src": "https://omh.ny.gov/omhweb/facilities/bipc/",
+    "read": "Dec 30, 2026",
+    "words": "Our inpatient services include 68 beds in three distinct units for adults 18-65+. We also have 13 beds for young people, ages 5-17.",
+    "own": true
+   }
+  ],
+  "qa_ask": [
+   "Are they taking new patients? How long is the wait?",
+   "Do they take Medicaid, Medicare or my insurance? Is there a sliding scale?",
+   "How much is a visit if I pay myself?",
+   "Can I do it by video or phone?"
+  ]
  },
  {
   "id": "P-17942",
@@ -443171,7 +443187,60 @@
   },
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "qa": [
+   {
+    "q": "Are they taking new patients? How long is the wait?",
+    "a": "Yes. New people can join; you register once, and the registration is renewed each year.",
+    "src": "https://mhast.org/programs-and-services/sunrise-wellness-center/",
+    "read": "Dec 30, 2026",
+    "words": "For first time users, a one-time registration is required (updated annually).",
+    "own": true
+   },
+   {
+    "q": "Do they take Medicaid, Medicare or my insurance? Is there a sliding scale?",
+    "a": "The groups are free. For its other support services, MHAST bills your insurance and says you will never get a bill.",
+    "src": "https://mhast.org/news-and-information/faq/",
+    "read": "Dec 30, 2026",
+    "words": "Yes, MHAST accepts insurance and will bill your insurance company for supportive services we provide to you.",
+    "own": true
+   },
+   {
+    "q": "How much is a visit if I pay myself?",
+    "a": "Nothing. The groups are free.",
+    "src": "https://mhast.org/programs-and-services/sunrise-wellness-center/",
+    "read": "Dec 30, 2026",
+    "words": "All Sunrise Wellness groups are FREE, just call ahead to sign up.",
+    "own": true
+   },
+   {
+    "q": "Do they see kids, teens, couples, families?",
+    "a": "Adults 18 and older.",
+    "src": "https://mhast.org/programs-and-services/sunrise-wellness-center/",
+    "read": "Dec 30, 2026",
+    "words": "The Sunrise Wellness Program offers a variety of free groups for adults ages 18+ focusing on mental health wellness and recovery.",
+    "own": true
+   },
+   {
+    "q": "Can they prescribe medication, or is it talk only?",
+    "a": "Talk and activity groups only. They are run by certified peer specialists, and the page names no prescribing.",
+    "src": "https://mhast.org/programs-and-services/sunrise-wellness-center/",
+    "read": "Dec 30, 2026",
+    "words": "Each staff member is certified as a Peer Specialist in NYS",
+    "own": true
+   },
+   {
+    "q": "How do I make the first appointment? Do I need a referral?",
+    "a": "Call or text 607-644-2557 to sign up for a group. The page names no referral.",
+    "src": "https://mhast.org/programs-and-services/sunrise-wellness-center/",
+    "read": "Dec 30, 2026",
+    "words": "To sign up or register for a group, please call or text: 607-644-2557.",
+    "own": true
+   }
+  ],
+  "qa_ask": [
+   "Can I do it by video or phone?"
+  ]
  },
  {
   "id": "P-20416",
@@ -663475,13 +663544,15 @@
     "q": "What do they teach (basic cooking on a budget, canning/preserving, diabetic/heart-healthy meals, kid-friendly snacks)?",
     "a": "Healthy recipes, cooking demonstrations, and food tastings featuring fruits and vegetables.",
     "src": "https://foodbankst.org/wp-content/uploads/15-FSTNY-0818-N.pdf",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "Our Just Say Yes to Fruits and Vegetables (JSY) nutrition educators offer guidance through healthy recipes, cooking demonstrations, food tastings"
    },
    {
     "q": "Do I have to live in a specific county or town?",
     "a": "Serves Broome, Chemung, Schuyler, Steuben, Tioga, and Tompkins counties.",
     "src": "https://foodbankst.org/",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "See where to find food in Broome, Chemung, Schuyler, Steuben, Tioga and Tompkins counties."
    }
   ],
   "qa_ask": [
@@ -711152,7 +711223,7 @@
  {
   "id": "P-26940",
   "name": "National Institute of Mental Health (NIMH) — mental health information",
-  "category": "Chronic disease programs",
+  "category": "Prevention education",
   "county": "Broome",
   "town": null,
   "address": "6001 Executive Boulevard, Room 6200, MSC 9663,, Bethesda, MD 20892",
@@ -711161,8 +711232,8 @@
   "description": "Mental Health Issues, Disease/Disability Information",
   "hours": "",
   "schedule": null,
-  "lane": "Healthcare",
-  "sub": "Chronic disease programs",
+  "lane": "Mental Health",
+  "sub": "Prevention education",
   "delivery": null,
   "title": "Mental Health Information",
   "what": "Mental Health Issues, Disease/Disability Information",
@@ -711177,8 +711248,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--chronic-disease-programs",
-   "federal-programs--health-coverage-and-care"
+   "federal-programs--mental-health-and-recovery",
+   "mental-health--prevention-education"
   ],
   "date_checked": "2026-12-30",
   "placed_by": "",
@@ -711200,7 +711271,14 @@
   "name_was": "Mental Health Information",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Phone corrected: 866-615-6464 is NIMH's own number per nimh.nih.gov/site-info/contact-nimh (Dec 30, 2026). The 800-622-4357 'Helpline' on the card is not NIMH's and is not on its contact page. Name made plain. National information source, not a local clinic."
+  "fix_note": "Phone corrected: 866-615-6464 is NIMH's own number per nimh.nih.gov/site-info/contact-nimh (Dec 30, 2026). The 800-622-4357 'Helpline' on the card is not NIMH's and is not on its contact page. Name made plain. National information source, not a local clinic. Moved off the Chronic disease shelf (it is a national mental health information source) to federal mental health and prevention education, Dec 30, 2026.",
+  "shelves_was": [
+   "healthcare--chronic-disease-programs",
+   "federal-programs--health-coverage-and-care"
+  ],
+  "lane_was": "Healthcare",
+  "sub_was": "Chronic disease programs",
+  "category_was": "Chronic disease programs"
  },
  {
   "id": "P-26941",
@@ -790146,7 +790224,23 @@
   "fix_note": "Dec 29, 2026: corrected from https://www.broomecountyny.gov/dss/reports",
   "hours_was": "Mon-Fri 6:30am-5:30pm own site",
   "description_was": "Provides emergency and long-term housing for homeless men ages 18 and older.",
-  "what_was": "Provides emergency and long-term housing for homeless men ages 18 and older."
+  "what_was": "Provides emergency and long-term housing for homeless men ages 18 and older.",
+  "qa": [
+   {
+    "q": "Who can stay: men, women, families with kids, teens?",
+    "a": "Men ages 18 and older. It is emergency and transitional housing for men only.",
+    "src": "https://ymcabroome.org/main/men-s-supportive-housing/",
+    "read": "Dec 30, 2026",
+    "words": "We provide emergency and transitional housing to men ages 18 and older.",
+    "own": true
+   }
+  ],
+  "qa_ask": [
+   "Can I get a bed tonight? Do I just show up or do I have to call first?",
+   "Do I need ID or a referral from DSS?",
+   "Is it free?",
+   "Can I bring my pet? Is there a place for my stuff?"
+  ]
  },
  {
   "id": "P-5030",
@@ -879606,25 +879700,33 @@
     "q": "Can I get a bed tonight? Do I just show up or do I have to call first?",
     "a": "Call first: (607) 729-9166. The page does not say whether a bed can be had the same day.",
     "src": "https://www.catholiccharitiesbc.org/programs/housing",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "For more information, please contact(607) 729-9166.",
+    "own": true
    },
    {
     "q": "Who can stay: men, women, families with kids, teens?",
     "a": "Runaway or homeless youth ages 16 to 21, male or female, including youth who are pregnant or parenting. Male or female, including pregnant and parenting youth, who meet the HUD definition of homelessness.",
     "src": "https://www.catholiccharitiesbc.org/programs/housing",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "Eligible youth include males and females, including pregnant and parenting youth, who meet the HUD definition of homelessness.",
+    "own": true
    },
    {
     "q": "Do I need ID or a referral from DSS?",
     "a": "The page names no referral or ID. Every youth in the program applies for temporary assistance through DSS.",
     "src": "https://www.catholiccharitiesbc.org/programs/housing",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "All youth apply for DSS temporary assistance.",
+    "own": true
    },
    {
     "q": "Is it free?",
     "a": "Yes. No fee.",
     "src": "https://www.catholiccharitiesbc.org/programs/housing",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "No fee for our program.",
+    "own": true
    }
   ],
   "qa_ask": [
@@ -996376,13 +996478,8 @@
     "q": "What do they provide (tools, water, soil, seeds, raised beds) and what do I have to buy myself?",
     "a": "Free seed packets (up to 5 per visit), plant cuttings (1 per species per visit), and 25 reservable themed Seed Boxes in March with seeds, starter soil, stakes, and egg-carton planters.",
     "src": "https://www.vestalpubliclibrary.org/grow",
-    "read": "Dec 30, 2026"
-   },
-   {
-    "q": "What are the rules on what I can grow (no tall plants, organic only, no invasive plants)?",
-    "a": "Only organic seeds or leftover commercial packets are accepted for donations.",
-    "src": "https://www.vestalpubliclibrary.org/grow",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "Borrow up to 5 packets of seed per visit"
    }
   ],
   "qa_ask": [
@@ -1015130,24 +1015227,6 @@
   "shelves": [],
   "date_checked": "",
   "placed_by": "",
-  "qa": [
-   {
-    "q": "What kind of food do they actually give out (canned goods, fresh produce, meat, dairy, hot meals)?",
-    "a": "They provide vouchers for fruits and vegetables at local markets, stands, grocers, and farm shares rather than handing out food directly.",
-    "src": "https://rhnscny.org/food/",
-    "read": "Dec 30, 2026"
-   },
-   {
-    "q": "Who is allowed to get food here?",
-    "a": "Patients referred by healthcare providers across the Southern Tier with qualifying heart or diabetes conditions can join the voucher program.",
-    "src": "https://rhnscny.org/food/",
-    "read": "Dec 30, 2026"
-   }
-  ],
-  "qa_ask": [
-   "What do I need to bring with me to get food?",
-   "Do they check income or require proof of low income?"
-  ],
   "refresh_card": true
  },
  {

@@ -44986,7 +44986,7 @@
  {
   "id": "JE-10172",
   "name": "National Institute of Mental Health (NIMH) — mental health information",
-  "category": "Chronic disease programs",
+  "category": "Prevention education",
   "county": "Jefferson",
   "town": null,
   "address": "6001 Executive Boulevard, Room 6200, MSC 9663,, Bethesda, MD 20892",
@@ -44995,8 +44995,8 @@
   "description": "Mental Health Issues, Disease/Disability Information",
   "hours": "",
   "schedule": null,
-  "lane": "Healthcare",
-  "sub": "Chronic disease programs",
+  "lane": "Mental Health",
+  "sub": "Prevention education",
   "delivery": null,
   "title": "Mental Health Information",
   "what": "Mental Health Issues, Disease/Disability Information",
@@ -45011,8 +45011,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--chronic-disease-programs",
-   "federal-programs--health-coverage-and-care"
+   "federal-programs--mental-health-and-recovery",
+   "mental-health--prevention-education"
   ],
   "date_checked": "2026-12-30",
   "placed_by": "",
@@ -45034,7 +45034,14 @@
   "name_was": "Mental Health Information",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Phone corrected: 866-615-6464 is NIMH's own number per nimh.nih.gov/site-info/contact-nimh (Dec 30, 2026). The 800-622-4357 'Helpline' on the card is not NIMH's. Name made plain."
+  "fix_note": "Phone corrected: 866-615-6464 is NIMH's own number per nimh.nih.gov/site-info/contact-nimh (Dec 30, 2026). The 800-622-4357 'Helpline' on the card is not NIMH's. Name made plain. Moved off the Chronic disease shelf (it is a national mental health information source) to federal mental health and prevention education, Dec 30, 2026.",
+  "shelves_was": [
+   "healthcare--chronic-disease-programs",
+   "federal-programs--health-coverage-and-care"
+  ],
+  "lane_was": "Healthcare",
+  "sub_was": "Chronic disease programs",
+  "category_was": "Chronic disease programs"
  },
  {
   "id": "JE-10173",
@@ -198732,26 +198739,6 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "qa": [
-   {
-    "q": "Who is allowed to get a garden plot here?",
-    "a": "Military families and eligible on-post housing residents at Fort Drum Mountain Community Homes.",
-    "src": "https://www.fortdrummch.com/fort-drum/fort-drum-mountain/amenities/",
-    "read": "Dec 30, 2026"
-   },
-   {
-    "q": "Do I have to live in that specific town, neighborhood, or county?",
-    "a": "Yes, it is an on-post housing amenity inside a guarded and gated community at Fort Drum.",
-    "src": "https://www.fortdrummch.com/fort-drum/fort-drum-mountain/amenities/",
-    "read": "Dec 30, 2026"
-   }
-  ],
-  "qa_ask": [
-   "What do they provide (tools, water, soil, seeds, raised beds) and what do I have to buy myself?",
-   "What are the rules on what I can grow (no tall plants, organic only, no invasive plants)?",
-   "What if I just want free fresh vegetables instead of gardening myself?",
-   "Is this just for seniors, low-income families, or veterans?"
-  ],
   "refresh_card": true
  },
  {
@@ -340074,19 +340061,25 @@
     "q": "Can I get a bed tonight? Do I just show up or do I have to call first?",
     "a": "Go to the Department of Social Services in person.",
     "src": "https://www.jeffersoncountyny.gov/departments/socialservices/PermanentHousing",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "If you are, or someone you know is currently homeless and in need of temporary emergency housing services, please visit the Department of Social Services.",
+    "own": true
    },
    {
     "q": "Who can stay: men, women, families with kids, teens?",
     "a": "Individuals and families who are homeless in Jefferson County.",
     "src": "https://www.jeffersoncountyny.gov/departments/socialservices/PermanentHousing",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "Our housing programs provide rental assistance and supportive services to homeless individuals in Jefferson County to help stabilize their housing and foster self-sufficiency to the extent possible.",
+    "own": true
    },
    {
     "q": "Do I need ID or a referral from DSS?",
     "a": "For the longer-term housing programs, yes: openings are filled by referral through the Points North Coordinated Entry system. For emergency housing, go to DSS.",
     "src": "https://www.jeffersoncountyny.gov/departments/socialservices/PermanentHousing",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "Vacancies within our five programs are filled through a referral process.",
+    "own": true
    }
   ],
   "qa_ask": [
@@ -388664,7 +388657,23 @@
   "phone_was": "315-786-4955",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Phone corrected from Samaritan's own page samaritanhealth.com/service/behavioral-health/inpatient-mental-health/ (read Dec 30, 2026), which lists 315-785-4661; the old number is not on that page. Flagged by Gus's question-fill return."
+  "fix_note": "Phone corrected from Samaritan's own page samaritanhealth.com/service/behavioral-health/inpatient-mental-health/ (read Dec 30, 2026), which lists 315-785-4661; the old number is not on that page. Flagged by Gus's question-fill return.",
+  "qa": [
+   {
+    "q": "Do they see kids, teens, couples, families?",
+    "a": "Adults 18 and over.",
+    "src": "https://samaritanhealth.com/service/behavioral-health/",
+    "read": "Dec 30, 2026",
+    "words": "We provide a full range of care for adults 18 and over.",
+    "own": true
+   }
+  ],
+  "qa_ask": [
+   "Are they taking new patients? How long is the wait?",
+   "Do they take Medicaid, Medicare or my insurance? Is there a sliding scale?",
+   "How much is a visit if I pay myself?",
+   "Can I do it by video or phone?"
+  ]
  },
  {
   "id": "JE-9381",

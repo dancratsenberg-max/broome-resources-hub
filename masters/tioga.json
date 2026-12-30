@@ -80455,7 +80455,8 @@
     "q": "Who can get food here—is it open to anyone who needs help?",
     "a": "Open to everyone; all are welcome.",
     "src": "https://valleypresby.org",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "All are welcome."
    }
   ],
   "qa_ask": [
@@ -142731,7 +142732,7 @@
  {
   "id": "TI-3828",
   "name": "National Institute of Mental Health (NIMH) — mental health information",
-  "category": "Chronic disease programs",
+  "category": "Prevention education",
   "county": "Tioga",
   "town": null,
   "address": "6001 Executive Boulevard, Room 6200, MSC 9663,, Bethesda, MD 20892",
@@ -142740,8 +142741,8 @@
   "description": "Mental Health Issues, Disease/Disability Information",
   "hours": "",
   "schedule": null,
-  "lane": "Healthcare",
-  "sub": "Chronic disease programs",
+  "lane": "Mental Health",
+  "sub": "Prevention education",
   "delivery": null,
   "title": "Mental Health Information",
   "what": "Mental Health Issues, Disease/Disability Information",
@@ -142756,8 +142757,8 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--chronic-disease-programs",
-   "federal-programs--health-coverage-and-care"
+   "federal-programs--mental-health-and-recovery",
+   "mental-health--prevention-education"
   ],
   "date_checked": "2026-12-30",
   "placed_by": "",
@@ -142778,7 +142779,14 @@
   "search_refresh": true,
   "refresh_card": true,
   "name_was": "Mental Health Information",
-  "fix_note": "Name made plain (was 'Mental Health Information'); phone already NIMH's own 866-615-6464."
+  "fix_note": "Name made plain (was 'Mental Health Information'); phone already NIMH's own 866-615-6464. Moved off the Chronic disease shelf (it is a national mental health information source) to federal mental health and prevention education, Dec 30, 2026.",
+  "shelves_was": [
+   "healthcare--chronic-disease-programs",
+   "federal-programs--health-coverage-and-care"
+  ],
+  "lane_was": "Healthcare",
+  "sub_was": "Chronic disease programs",
+  "category_was": "Chronic disease programs"
  },
  {
   "id": "TI-3829",
@@ -158255,13 +158263,15 @@
     "q": "Is there parking nearby to unload heavy bags of soil or tools?",
     "a": "Yes, the parking lot at the lower driveway holds up to 40 vehicles.",
     "src": "https://tioga.cce.cornell.edu/hilltop-community-farm",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "Our Parking Lot at the lower driveway accommodates parking up to 40 vehicles."
    },
    {
     "q": "What if I've never gardened before and don't know what I'm doing?",
     "a": "Yes, Master Gardener volunteers answer gardening and pest questions via the Growline and offer classes for beginners.",
     "src": "https://tioga.cce.cornell.edu/gardening",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "If you have a gardening question, call our Growline for expert advice and diagnosis."
    }
   ],
   "refresh_card": true
@@ -158355,20 +158365,6 @@
   "hours_checked": "2026-12-17",
   "hours_note": "Office hours.",
   "entry_note": "Runt Tioga food hours hunt (Dan approved Dec 17 2026)",
-  "qa": [
-   {
-    "q": "Do they cover special diets like diabetic, low-sodium, halal, kosher, or food allergies?",
-    "a": "FNEC class recipes use less fat and sugar; links to diabetic, heart-healthy, and gluten-free recipes.",
-    "src": "https://tioga.cce.cornell.edu/nutrition/recipes",
-    "read": "Dec 30, 2026"
-   }
-  ],
-  "qa_ask": [
-   "What do I get to take home (leftover food, free groceries, recipes, kitchen tools)?",
-   "What do I need to bring with me (apron, containers, ingredients, ID)?",
-   "Can I bring my kids with me, or is there childcare during class?",
-   "Is it an online class (Zoom) or in-person in a real kitchen?"
-  ],
   "refresh_card": true
  },
  {
@@ -159153,25 +159149,29 @@
     "q": "What do they teach (basic cooking on a budget, canning/preserving, diabetic/heart-healthy meals, kid-friendly snacks)?",
     "a": "Healthy eating on a budget, smart shopping for produce, meal planning, basic cooking, food safety, weight control, and physical activity.",
     "src": "https://tioga.cce.cornell.edu/nutrition/snap-ed-new-york-southern-finger-lakes-region",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "healthy eating on a budget, smart shopping for vegetables and fruit, healthy meal planning, basic cooking and food safety skills"
    },
    {
     "q": "Who is allowed to take the class?",
     "a": "Low-income people and qualifying communities eligible for SNAP or other means-tested federal assistance programs.",
     "src": "https://tioga.cce.cornell.edu/nutrition/snap-ed-new-york-southern-finger-lakes-region",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "low-income people who are eligible for SNAP or other means-tested federal assistance programs"
    },
    {
     "q": "Do I have to be on SNAP, WIC, or Medicaid—or prove low income—to join?",
     "a": "Must be eligible for SNAP or other means-tested federal assistance programs.",
     "src": "https://tioga.cce.cornell.edu/nutrition/snap-ed-new-york-southern-finger-lakes-region",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "eligible for SNAP or other means-tested federal assistance programs"
    },
    {
     "q": "Do I have to live in a specific county or town?",
     "a": "Covers 6 counties: Chemung, Schuyler, Steuben, Tioga, Tompkins, and Yates.",
     "src": "https://tioga.cce.cornell.edu/nutrition/snap-ed-new-york-southern-finger-lakes-region",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "cover 6 counties including Chemung, Schuyler, Steuben, Tioga, Tompkins, and Yates"
    }
   ],
   "qa_ask": [
@@ -172112,7 +172112,8 @@
     "q": "Who is allowed to take the class?",
     "a": "Resources and educational tools serve adults, children, families, seniors, teachers, and health-care professionals.",
     "src": "https://tioga.cce.cornell.edu/nutrition/myplate",
-    "read": "Dec 30, 2026"
+    "read": "Dec 30, 2026",
+    "words": "can be used by adults, children, families and seniors"
    }
   ],
   "qa_ask": [

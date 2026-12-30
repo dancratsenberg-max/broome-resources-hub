@@ -11,6 +11,8 @@ Only rows that come back OK are loaded as answers; NOT STATED rows become qa_ask
 Rows with 911/988/741741, crew words or hedges are refused, the same as on wiki pages. Hold cards are never touched.
 Fenced lanes are skipped unless QA_FENCED=1 (Sarge's own hand files). Questions marked only CARD or RULE are
 left out (the card already has those facts), and at most 4 ask-when-you-call lines go on a card.
+Each answer keeps the provider's own words ('words'). The place page shows those words; the short answer ('a') is shown
+only for Sarge's own hand files ('own'), because a worker's paraphrase can say more than the page does.
 Without --write it only reports."""
 import json, os, re, sys, collections, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -46,7 +48,9 @@ def main(path, write):
         if not os.environ.get('QA_FENCED') and C.FENCE.search(q + ' ' + a): stat['fenced subject in the answer: skipped'] += 1; continue
         bad = C.BANNED.search(q + ' ' + a) or C.CREW.search(C.REALNAMES.sub('', q + ' ' + a)) or C.HEDGE.search(a) or re.search(r'(?i)^the page says:', a)
         if bad: stat['refused: ' + (bad.group(0)[:20])] += 1; continue
-        new[x['card']]['qa'].append({'q': q, 'a': a, 'src': x['url'], 'read': today}); stat['answers loaded'] += 1
+        item = {'q': q, 'a': a, 'src': x['url'], 'read': today, 'words': str(x.get('quote') or '').strip()}
+        if os.environ.get('QA_FENCED'): item['own'] = True   # Sarge read the page and wrote the answer himself
+        new[x['card']]['qa'].append(item); stat['answers loaded'] += 1
     for card, d in new.items():
         c, r = where[card]
         answered = {x['q'] for x in d['qa']}
