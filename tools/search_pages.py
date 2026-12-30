@@ -7,7 +7,7 @@ Run after every build:  search_pages.py <repo root> [--install]
 Reads only pages that are in the built site folder. Skips index pages and any page marked noindex."""
 import sys, re, json, html, pathlib, shutil
 KINDS = [('answers', 'Answer'), ('situations/guide', 'Step-by-step guide'), ('situation', 'Step-by-step guide'), ('guides', 'Guide'),
-         ('health-topics', 'Health topic'), ('topics', 'Topic page'), ('mini', 'Tool')]
+         ('health-topics', 'Health topic'), ('topics', 'Topic page'), ('mini', 'Tool'), ('apps/mini', 'Tool'), ('apps/tools', 'Tool')]
 TAG = '<script src="/assets/search-pages.js?v=20261229a" defer></script>'
 ANCHOR = '<script src="/assets/search-plus.js'
 def clean(s): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
@@ -16,7 +16,7 @@ def one(path, site, kind):
     if re.search(r'<meta[^>]+name="robots"[^>]+noindex', s, re.I): return None
     m = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S | re.I) or re.search(r'<title>(.*?)</title>', s, re.S | re.I)
     if not m: return None
-    t = clean(m.group(1)).split(' · ')[0].strip()
+    t = re.split(r' [·—|-] Resource Hubs?', clean(m.group(1)))[0].split(' · ')[0].strip()
     if not t: return None
     d = re.search(r'<meta name="description" content="([^"]*)"', s, re.I)
     x = clean(d.group(1)) if d else ''
