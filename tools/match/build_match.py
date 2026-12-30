@@ -56,7 +56,7 @@ for c in ['broome', 'tioga', 'jefferson']:
     items = []
     for x in L:
         if not x.get('id') or not x.get('name'): continue
-        if str(x.get('status', '')).lower() in ('pulled', 'closed', 'removed'): continue
+        if x.get('pulled') or x.get('merged_into') or str(x.get('status', '')).lower() in ('pulled', 'closed', 'removed'): continue   # pulled cards carry pulled=True, not a status (Dec 30 2026)
         slug = byname.get(str(x.get('lane') or '').lower()) or byname.get(str(x.get('category') or '').lower())
         text = ' '.join(str(x.get(k) or '') for k in ('name', 'what', 'who', 'description', 'category', 'sub', 'cost', 'apply'))
         bits = 0
