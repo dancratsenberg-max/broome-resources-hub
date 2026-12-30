@@ -1,24 +1,24 @@
 {
  "name": "STAR and Enhanced STAR, money off your school taxes",
  "area": "Housing and shelter",
- "checked": "Dec 23, 2026",
- "lead": "**Own your home and live in it? You can get money back on school taxes. If you're 65 or older, you may get more.**[s1] Call the state: **518-457-2036**.",
+ "checked": "Dec 29, 2026",
+ "lead": "**Own your home and live in it? STAR cuts your school taxes, and at 65 you may get more.** You register with the state.[s1][s3]",
  "infobox": [
   [
    "Phone",
    "518-457-2036"
   ],
   [
-   "Hours",
-   "Mon to Fri, 8:30 AM to 4:30 PM"
+   "Enhanced income limit (2027)",
+   "$113,550"
   ],
   [
-   "65 or older",
-   "Enhanced STAR"
+   "Basic limit (credit)",
+   "$500,000"
   ],
   [
-   "Cost",
-   "Free to sign up"
+   "Taxes covered",
+   "School"
   ]
  ],
  "sections": [
@@ -26,24 +26,61 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**New to your home?** Sign up with the state, not your town. Do it [online](https://www.tax.ny.gov/pit/property/star/) or call.[s1]",
-    "**65 or older?** Ask for **Enhanced** STAR.",
-    "**Someone wants money to sign you up?** Say no. It's free."
+    "**Just bought, or not getting STAR? Register with the state** in the [Homeowner Benefit Portal](https://www.tax.ny.gov/pit/property/star/) as soon as it's your main home.[s1]",
+    "**No computer? Call 518-457-2036,** weekdays 8:30 to 4:30.[s5][s4]"
+   ]
+  },
+  {
+   "id": "at-a-glance",
+   "h": "In short",
+   "items": [
+    "**Enhanced STAR (School Tax Relief):** a bigger school tax break for homeowners 65 and up.[s3][s2]",
+    "**STAR applies to school taxes only** around here, not county or town taxes.[s3]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
+   "h": "Two levels",
+   "items": [
+    "**Basic STAR:** any age. For the credit, income $500,000 or less.[s2]",
+    "**Enhanced STAR, 2027:** 65 or older by December 31, 2027, with income of **$113,550 or less**.[s2]",
+    "**For the 2026 benefit** the Enhanced limit was $110,750.[s3]"
    ]
   },
   {
    "id": "who",
-   "h": "Who can get it",
+   "h": "Who qualifies",
    "items": [
-    "**Basic STAR:** any age, if the home is your main one and you make $500,000 or less.[s1]",
-    "**Enhanced STAR:** 65 or older, and $110,750 or less for 2026 to 2027. It goes up to $113,550 for 2027 to 2028.[s1]"
+    "**You own it and it's your main home** as of July 1.[s2]",
+    "**Manufactured homes and co-ops count.**[s2]",
+    "**Only the income of owners who live there, and their spouses,** is counted.[s2]",
+    "**Surviving spouse:** you can keep Enhanced if you were at least 62 by December 31 of the year your spouse died.[s2]"
    ]
   },
   {
-   "id": "more",
-   "h": "Ask your town too",
+   "id": "steps",
+   "h": "Step by step",
    "items": [
-    "Seniors, veterans and people with disabilities can get other cuts. Your town's assessor does those."
+    "**1. Sign in or make a state online account,** then open Real property tax, Homeowner Benefit Portal, and choose Register.[s1]",
+    "**2. Save your confirmation number.**[s1]",
+    "**3. The state picks Basic or Enhanced for you** and checks every year.[s1]",
+    "**Want it faster?** Sign up for direct deposit in the portal.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Names and Social Security numbers** of all owners and spouses.[s1]",
+    "**Your school district,** when you bought, and a recent school tax bill.[s1]",
+    "**Tax returns or income totals,** and bank details if you want direct deposit.[s1]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "Got a letter?",
+   "items": [
+    "**A STAR letter asking for your income** has a 45-day deadline. Answer it online or in the portal.[s4]"
    ]
   },
   {
@@ -54,17 +91,24 @@
     "[You might lose your home](https://broome.resourcehubs.org/situations/guide/foreclosure.html): free help now.",
     "[Your home needs fixing](https://broome.resourcehubs.org/situations/guide/home-repair-owner.html): who helps pay."
    ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Check didn't come?** Look up your area's payment date and your credit on the state's STAR pages, then call 518-457-2036.[s4]",
+    "**Registration stuck?** The portal shows the status and lets you fix problems.[s1]"
+   ]
   }
  ],
  "programs_title": "What's in our listings",
  "programs": [
   {
-   "name": "The state's page",
-   "text": "[s1]",
+   "name": "Enhanced STAR",
+   "text": "[s3]",
    "ids": [
     "P-7782"
-   ],
-   "phone": "518-457-2036"
+   ]
   }
  ],
  "locations": [
@@ -76,17 +120,39 @@
   }
  ],
  "help": [
-  "Sign up online or call."
+  "Call 518-457-2036.[s4]"
  ],
- "call_ahead": [
-  "Have your Social Security number and last tax return ready."
- ],
+ "call_ahead": [],
  "sources": [
   {
-   "t": "NYS Tax Department: STAR",
+   "t": "NYS Tax Department: register for STAR",
    "url": "https://www.tax.ny.gov/pit/property/star/",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Tax Department: STAR eligibility",
+   "url": "https://www.tax.ny.gov/pit/property/star/eligibility.htm",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Tax Department: types of STAR",
+   "url": "https://www.tax.ny.gov/pit/property/star/types.htm",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Tax Department: property tax phone help",
+   "url": "https://www.tax.ny.gov/help/contact/contactus-prop.htm",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Tax Department: register for the STAR credit",
+   "url": "https://www.tax.ny.gov/pdf/star/rp-5310-fs.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
  ],
  "aka": [
@@ -113,5 +179,9 @@
  ],
  "listing_ids": [
   "P-7782"
- ]
+ ],
+ "what_to_bring": [
+  "Owners' Social Security numbers, school district, tax bill and income.[s1]"
+ ],
+ "reverify_by": "Jun 1, 2027"
 }

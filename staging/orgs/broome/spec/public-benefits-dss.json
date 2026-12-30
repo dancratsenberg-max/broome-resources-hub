@@ -2,7 +2,7 @@
  "name": "Public benefits: applying for SNAP, cash assistance, Medicaid and HEAP at your county DSS",
  "aka": "DSS, social services, welfare, food stamps, SNAP, temporary assistance, public assistance, myBenefits, EBT",
  "area": "Money and benefits",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 29, 2026",
  "listing_ids": [
   "P-029",
   "P-18405",
@@ -11,7 +11,7 @@
   "P-075",
   "P-1348"
  ],
- "lead": "Your county Department of Social Services (DSS) is where you apply for SNAP (food benefits), Temporary Assistance (cash help with needs like rent and utilities), Medicaid and HEAP (heating help). You can apply online at myBenefits.ny.gov, or in person at DSS.[s1][s2][s6][s7]",
+ "lead": "Your county Department of Social Services (DSS) is where you apply for **SNAP** (food benefits), **Temporary Assistance** (cash help, including rent and utilities), **Medicaid** and **HEAP** (heating help). You can apply online at myBenefits.ny.gov or in person.[s1][s6]",
  "infobox": [
   [
    "Apply online",
@@ -36,114 +36,206 @@
  ],
  "programs": [
   {
-   "name": "Applying online or on paper",
-   "text": "New York's myBenefits website lets you check whether you may be eligible, then apply for SNAP and Temporary Assistance online. You can also print the application and mail or fax it to your county DSS, or apply in person.[s1] A Nutrition Navigator can help you fill out a SNAP application.[s1]",
+   "name": "Broome DSS",
+   "text": "**Broome County Department of Social Services:** 36–42 Main St., Binghamton, and 501 Reynolds Road, Johnson City. Mon–Fri 8 to 4.[s2] **Broome County DSS Assistance Programs** call center: (607) 778-1100, 11 a.m. to 3 p.m.[s3]",
    "ids": [
-    "P-1393",
+    "P-029",
+    "P-18405"
+   ]
+  },
+  {
+   "name": "myBenefits",
+   "text": "**myBenefits (New York State benefits portal):** check whether you may be eligible and apply online for SNAP and Temporary Assistance.[s1]",
+   "ids": [
     "P-171"
    ]
   },
   {
-   "name": "Broome County DSS",
-   "text": "Broome DSS has two locations: the Thomas P. Hoke Human Services Center, 36–42 Main Street, Binghamton, and the Career & Community Services Center, 501 Reynolds Road, Johnson City, which handles SNAP, Medicaid, HEAP, CASA and day care. Both are open Monday through Friday, 8 a.m. to 4 p.m.[s2] Call (607) 778-1100 for SNAP, Temporary Assistance, Medicaid and HEAP; the call center answers 11 a.m. to 3 p.m.[s2][s3] Medicaid application help needs no appointment; walk-ins are welcome.[s4]",
+   "name": "Cash help",
+   "text": "**Temporary Assistance (TA)** can cover shelter, heat, utilities and other essentials. Apply online or at DSS.[s3][s1]",
    "ids": [
-    "P-029",
-    "P-18405",
     "P-262"
    ]
   },
   {
-   "name": "Tioga County DSS",
-   "text": "Tioga DSS is at 1062 State Route 38, Owego (mailing address PO Box 240). Main phone (607) 687-8300, Monday through Friday, 9 a.m. to 5 p.m. Tioga DSS sends people to myBenefits.ny.gov to check eligibility.[s5]",
+   "name": "EBT card",
+   "text": "**EBT Card services:** balance, lost or stolen card, transaction problem or PIN: 1-888-328-6399.[s3]",
    "ids": [
-    "TI-DSS",
-    "TI-2598",
-    "TI-2944"
+    "P-075"
    ]
   },
   {
-   "name": "Jefferson County DSS",
-   "text": "Jefferson DSS is at 250 Arsenal Street, Watertown, (315) 785-3000. Hours are Monday through Friday, 8:30 a.m. to 5 p.m. from September to June, and 8:30 a.m. to 4 p.m. in July and August.[s6] You can apply online for Temporary Assistance, SNAP or HEAP at myBenefits.ny.gov, or print an application.[s6] You can apply for SNAP in person at DSS, 8:30 a.m. to 4:30 p.m. weekdays, or get help through the Food Bank of Central New York's outreach program.[s7]",
+   "name": "ebtEDGE",
+   "text": "**ebtEDGE (app and website)** is the other way to manage your card.[s3]",
    "ids": [
-    "JE-9478",
-    "JE-8818"
-   ]
-  },
-  {
-   "name": "Your EBT card",
-   "text": "For your balance, a lost or stolen card, a transaction problem or PIN help, call New York EBT customer service at 1-888-328-6399 or use ebtEDGE.[s3]",
-   "ids": [
-    "P-075",
     "P-1348"
    ]
+  },
+  {
+   "name": "Tioga DSS",
+   "text": "**Tioga DSS:** 1062 State Route 38, Owego, (607) 687-8300, Mon–Fri 9 to 5.[s5]",
+   "ids": []
+  },
+  {
+   "name": "Jefferson DSS",
+   "text": "**Jefferson DSS:** 250 Arsenal St., Watertown, (315) 785-3000. Mon–Fri 8:30 to 5, closing at 4 in July and August.[s6]",
+   "ids": []
   }
  ],
  "locations": [],
- "help": [
-  "Apply as soon as you can. Your application date can matter for when benefits start.",
-  "If you are denied, or your benefits are cut, you can ask for a fair hearing (see the fair hearings page).",
-  "If you can't get to the office, call DSS and ask how to apply by phone, mail or fax."
- ],
- "what_to_bring": [
-  "Photo ID, Social Security numbers for the people applying, and proof of address.",
-  "Proof of income for everyone in the household, such as pay stubs.",
-  "Rent, utility and child care bills, which can count toward your benefits.",
-  "If you're not sure you have everything, apply anyway and ask what's missing."
- ],
- "situations": [
-  "no-money-today",
-  "My SNAP was cut",
-  "My SNAP was gone the day after it loaded",
-  "medicaid-lost",
-  "utility-shutoff",
-  "food-no-id"
- ],
- "call_ahead": [
-  "Tioga and Jefferson walk-in hours for application help: not on the pages read.",
-  "Exactly which documents your case needs; DSS will tell you."
- ],
+ "help": [],
+ "what_to_bring": [],
+ "situations": [],
+ "call_ahead": "Phone hours and walk-in rules change; call before a long trip.",
  "sources": [
   {
    "t": "NYS OTDA — How to Apply (myBenefits online; in person; mail or fax; Nutrition Navigators)",
    "url": "https://otda.ny.gov/programs/apply/default.asp",
    "kind": "gov",
-   "checked": "2026-12-23"
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "Broome County DSS — Contact Us (locations, hours, call center 607-778-1100)",
    "url": "https://www.broomecountyny.gov/dss/contact",
    "kind": "gov",
-   "checked": "2026-12-23"
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "Broome County DSS — SNAP (forms, 607-778-1100, EBT customer service 1-888-328-6399)",
    "url": "https://www.broomecountyny.gov/dss/assistance/snap",
    "kind": "gov",
-   "checked": "2026-12-23"
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "Broome County DSS — Medicaid (walk-ins welcome)",
    "url": "https://www.broomecountyny.gov/dss/assistance/medicaid",
    "kind": "gov",
-   "checked": "2026-12-23"
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "Tioga County — Social Services (1062 State Rt 38; 607-687-8300; 9–5)",
    "url": "https://tiogacountyny.com/departments/social-services",
    "kind": "gov",
-   "checked": "2026-12-23"
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "Jefferson County — Social Services (250 Arsenal St; 315-785-3000; hours; apply online)",
    "url": "https://www.jeffersoncountyny.gov/SocialServices",
    "kind": "gov",
-   "checked": "2026-12-23"
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "Jefferson County DSS — SNAP (where and how to apply)",
    "url": "https://www.jeffersoncountyny.gov/departments/socialservices/snap",
    "kind": "gov",
-   "checked": "2026-12-23"
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "OTDA: request a fair hearing",
+   "url": "https://otda.ny.gov/hearings/request/default.asp",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "OTDA notice: fair hearing time limits",
+   "url": "https://www.otda.ny.gov/policy/directives/2016/INF/16-INF-15-Attachment-26.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY.gov: apply for SNAP",
+   "url": "https://www.ny.gov/services/apply-SNAP",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "OTDA: county day and after-hours numbers (2025)",
+   "url": "https://otda.ny.gov/policy/gis/2025/25DC042.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Broome DSS: after-hours emergency housing",
+   "url": "https://www.broomecountyny.gov/dss/reports",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "OTDA SNAP application instructions",
+   "url": "https://otda.ny.gov/programs/applications/4826A-LP.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "CHOW hotline",
+   "url": "https://broomecouncil.net/our-services/chow",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
   }
- ]
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Start here",
+   "items": [
+    "[Apply at myBenefits.ny.gov](https://mybenefits.ny.gov/).[s1]",
+    "**Or go in or call:** Broome (607) 778-1100, Tioga (607) 687-8300, Jefferson (315) 785-3000.[s3][s5][s6]",
+    "**Little or no money for food?** Say so. If you qualify for expedited SNAP, you must get your first benefit within five days.[s10]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Apply** online, or print the application and mail or fax it to your county DSS, or take it in.[s1]",
+    "**2. Want help with the SNAP form?** A Nutrition Navigator can help.[s1]",
+    "**3. Medicaid in Broome:** application help needs no appointment.[s4]",
+    "**4. Read every notice** you get back; it has your deadline for disagreeing.[s9]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "**For faster SNAP, tell them your rent and utility costs:** if they are more than your income and savings, you may qualify.[s13]",
+    "DSS will tell you which documents your case needs. You can send the application before you have everything.[s1]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "Emergency after hours",
+   "items": [
+    "**Broome emergency housing after hours:** 607-778-3885.[s12]",
+    "**After-hours county numbers on the state's list:** Broome 607-778-1911, Tioga 607-687-1010 (Sheriff), Jefferson 315-786-2601.[s11]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "If this is you",
+   "items": [
+    "[No money today](https://broome.resourcehubs.org/situations/guide/no-money-today.html)",
+    "[Utility shutoff](https://broome.resourcehubs.org/situations/guide/utility-shutoff.html)",
+    "[Lost Medicaid](https://broome.resourcehubs.org/situations/guide/medicaid-lost.html)"
+   ]
+  },
+  {
+   "id": "ifnot",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Turned down, cut off or reduced?** Ask for a fair hearing: **1-800-342-3334**, online, or by mail or fax.[s8]",
+    "**Deadlines:** 90 days from the notice for SNAP, 60 days for cash assistance and Medicaid. Ask sooner.[s9]",
+    "**Need food while you wait?** Call the CHOW hotline in Broome, (607) 723-8960.[s14]"
+   ]
+  },
+  {
+   "id": "related",
+   "h": "Related help",
+   "items": [
+    "[Food pantries](https://broome.resourcehubs.org/org/food-pantries.html)",
+    "[Fair hearings](https://broome.resourcehubs.org/org/nys-fair-hearings.html)",
+    "[SNAP was cut](https://broome.resourcehubs.org/situations/guide/snap-cut.html)"
+   ]
+  }
+ ],
+ "reverify_by": "Mar 29, 2027"
 }

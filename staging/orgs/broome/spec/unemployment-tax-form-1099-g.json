@@ -1,24 +1,24 @@
 {
  "name": "Your 1099-G, the tax form for unemployment",
  "area": "Money, debt and benefits",
- "checked": "Dec 23, 2026",
- "lead": "**Got unemployment this year? It counts as income, so you need this form to do your taxes.**[s2] The state **mails it to you in January**. It's also in your online account.",
+ "checked": "Dec 29, 2026",
+ "lead": "**Unemployment is taxable, and the 1099-G is the form that says how much you got.**[s1] Get it before you file.[s1]",
  "infobox": [
-  [
-   "Comes",
-   "In the mail by the end of January"
-  ],
-  [
-   "Online",
-   "labor.ny.gov/signin"
-  ],
   [
    "Cost",
    "Free"
   ],
   [
-   "Is it a bill?",
-   "No"
+   "Labor Dept",
+   "888-209-8124"
+  ],
+  [
+   "Refund form",
+   "518-457-5181"
+  ],
+  [
+   "Fraud",
+   "888-598-2077"
   ]
  ],
  "sections": [
@@ -26,18 +26,57 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**First step:** wait for it before you file. Moved this year? Fix your address with the Labor Department now.",
-    "**Want it faster?** [Sign in](https://www.labor.ny.gov/signin). Pick Unemployment Services, then the year. Last year it was there by mid January.[s1]",
-    "**The number's wrong?** Ask for a 1099-G Review. It's a [one-page form](https://forms.labor.ny.gov/UI/LO1099RQ.pdf). They send a fixed one or a letter that says why.[s1]"
+    "**Got unemployment in 2026?** Watch the mail in January, or [sign in](https://labor.ny.gov/signin) and choose Unemployment Services, then View/Print 1099-G. Last year's was online by mid-January.[s1]",
+    "**Got a state tax refund?** That is a different 1099-G. It isn't mailed: get it from the Tax Department's page from January 15, 2027.[s4]"
    ]
   },
   {
-   "id": "know",
-   "h": "Good to know",
+   "id": "at-a-glance",
+   "h": "In short",
    "items": [
-    "It isn't a bill.[s1]",
-    "The wrong address on it won't hurt you, if your Social Security number is right.[s1]",
-    "**Never got unemployment, but a form came?** Someone may have used your name. Report it to the Labor Department right away."
+    "**Form 1099-G** shows money the state paid you. Unemployment benefits are taxable income and go on your return.[s1]",
+    "**It isn't a bill.**[s1]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
+   "h": "The two kinds",
+   "items": [
+    "**Unemployment, from the Department of Labor:** what you were paid and any adjustments or tax withheld.[s1]",
+    "**State tax refund, from the Tax Department:** for people who got a New York income tax refund. Refunds of $10 or more are reported to the IRS.[s4]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who needs it",
+   "items": [
+    "**Anyone paid unemployment benefits during 2026** needs the Labor Department form to file.[s1]",
+    "**People who got a state refund** may need the Tax Department form for their federal return.[s4]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Get the right form** before you file.[s1][s4]",
+    "**2. Compare it** with what you were actually paid.[s1]",
+    "**3. Wrong number?** Ask for a 1099-G Review with the state's form. You get back a corrected 1099-G or a letter explaining it.[s1][s3]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**For the refund form:** a New York return from 2021 to 2025 and its total payments figure, to prove it's you.[s4]",
+    "**For the unemployment form:** your NY.gov login.[s1]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "Looks odd but may be fine",
+   "items": [
+    "**Old address on the form** doesn't hurt your return if the Social Security number is right.[s1]",
+    "**Box 2** can include cash you paid back on an overpayment, or tax refunds taken to repay it.[s1]"
    ]
   },
   {
@@ -48,13 +87,23 @@
     "[You lost your job](https://broome.resourcehubs.org/situations/guide/file-unemployment.html): how to file.",
     "[You need insurance after a job](https://broome.resourcehubs.org/situations/guide/insurance-after-job.html): what to do first."
    ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Can't sign in or no form?** Call the Labor Department, 888-209-8124.[s2]",
+    "**Never filed for unemployment but got a form or a notice?** Someone may have used your name. Report it at [on.ny.gov/uifraud](https://on.ny.gov/uifraud) or 888-598-2077.[s7][s6]",
+    "**Benefits paid by another state?** Report the fraud to the state that paid them, even if you live in New York.[s1]",
+    "**Refund form missing or different from your refund?** Tax Department 1099-G line, 518-457-5181, weekdays 8:30 to 4:30.[s5]"
+   ]
   }
  ],
  "programs_title": "What's in our listings",
  "programs": [
   {
-   "name": "The form",
-   "text": "[s1] [s2]",
+   "name": "Form 1099-G — Unemployment Benefits and State Tax Refunds[s1][s4]",
+   "text": "Two forms with one name.[s1][s4]",
    "ids": [
     "P-1325"
    ]
@@ -68,23 +117,52 @@
   }
  ],
  "help": [
-  "Sign in, or wait for the mail."
+  "Department of Labor, 888-209-8124.[s2]",
+  "Tax Department 1099-G line, 518-457-5181.[s5]"
  ],
- "call_ahead": [
-  "The state tax refund form has the same name. That one comes from the Tax Department."
- ],
+ "call_ahead": [],
  "sources": [
   {
-   "t": "New York Labor Department: 1099-G tax form",
+   "t": "NYS Department of Labor: 1099-G tax form",
    "url": "https://dol.ny.gov/unemployment/1099-g-tax-form",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "New York Labor Department: 1099-G forms mailed, January 21, 2026",
-   "url": "https://dol.ny.gov/news/new-york-state-department-labor-reminds-new-yorkers-1099-g-forms-will-be-mailed-0",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
+   "t": "NYS Department of Labor: phone and fraud contacts",
+   "url": "https://dol.ny.gov/ewf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Department of Labor: request to review a 1099-G",
+   "url": "https://dol.ny.gov/LO1099RQ-doc",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Tax Department: Form 1099-G",
+   "url": "https://www.tax.ny.gov/pit/file/1099g.htm",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Tax Department: phone help",
+   "url": "https://www.tax.ny.gov/help/contact/contactus-ind.htm",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Department of Labor: unemployment claimant handbook",
+   "url": "https://dol.ny.gov/system/files/documents/2025/01/unemployment-insurance-claimant-handbook-tc318.3.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Department of Labor: report unemployment fraud",
+   "url": "https://dol.ny.gov/pua-documentation",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
  ],
  "partners_title": "Free help with taxes",
@@ -108,5 +186,10 @@
  ],
  "listing_ids": [
   "P-1325"
- ]
+ ],
+ "what_to_bring": [
+  "NY.gov login.[s1]",
+  "A past New York return for the refund form.[s4]"
+ ],
+ "reverify_by": "Jan 20, 2027"
 }

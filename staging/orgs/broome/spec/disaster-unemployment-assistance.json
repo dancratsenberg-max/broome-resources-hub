@@ -1,24 +1,24 @@
 {
  "name": "Disaster unemployment, when a flood or storm takes your work",
  "area": "Money, debt and benefits",
- "checked": "Dec 24, 2026",
- "lead": "**Lost work because of a big disaster, and can't get regular unemployment? This can pay you for a while.** It even covers people who work for themselves.[s1] **It's not open right now.** It only opens after a disaster.",
+ "checked": "Dec 29, 2026",
+ "lead": "**If a declared disaster stops your work and regular unemployment won't cover you, this may.**[s1][s2] You have 30 days from the announcement.[s2]",
  "infobox": [
   [
-   "Right now",
-   "Not open"
-  ],
-  [
-   "Who runs it",
-   "New York State Department of Labor"
-  ],
-  [
-   "Phone",
+   "Claims phone",
    "888-209-8124"
   ],
   [
-   "Covers",
-   "Self-employed people, too"
+   "Deadline",
+   "30 days"
+  ],
+  [
+   "Appeal",
+   "60 days"
+  ],
+  [
+   "Open",
+   "Only after a declaration"
   ]
  ],
  "sections": [
@@ -26,17 +26,57 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**Lost your job for any other reason?** Don't wait for this. File for regular unemployment today.",
-    "**If a disaster is declared here,** file right away. There's a short deadline.",
-    "**When you call, say:** \"I lost work because of the **disaster**.\""
+    "**Lost work after a disaster?** File a regular unemployment claim first, by phone at **888-209-8124**. The state has to rule that out before disaster pay.[s3][s5]"
+   ]
+  },
+  {
+   "id": "at-a-glance",
+   "h": "In short",
+   "items": [
+    "**Temporary pay after a presidentially declared major disaster,** for people who can't get regular unemployment.[s1][s2]",
+    "**Only open when the state announces it** for a specific disaster.[s2][s3]",
+    "**Deadline: 30 days** from the announcement.[s2]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
+   "h": "What it is for",
+   "items": [
+    "**Weekly payments** while the disaster keeps you out of work.[s1][s2]"
    ]
   },
   {
    "id": "who",
-   "h": "Who it's for",
+   "h": "Who may qualify",
    "items": [
-    "Your job or business was stopped by the disaster itself.[s1]",
-    "You can't get regular unemployment.[s2]"
+    "**Your job or business was stopped by the disaster itself.**[s3]",
+    "**You can't get regular unemployment.**[s3]",
+    "**You are able and available to work,** unless the disaster injured you.[s3]",
+    "**You haven't turned down suitable work.**[s3]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. File a regular claim** and say it was the disaster.[s3]",
+    "**2. File the disaster application** within 30 days of the announcement.[s2]",
+    "**3. Answer every call and form** from the Labor Department quickly.[s5]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Proof you were working or self-employed.** It is due within 21 days of filing the disaster application.[s2]",
+    "**No paperwork yet?** File on time anyway, then send it.[s2]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "If you work for yourself",
+   "items": [
+    "**Can't get regular unemployment because you're self-employed?** File anyway and ask about the disaster program.[s1][s2]"
    ]
   },
   {
@@ -47,13 +87,23 @@
     "[You were fired or laid off](https://broome.resourcehubs.org/situations/guide/fired-laid-off.html): do this first.",
     "[You need cash now](https://broome.resourcehubs.org/situations/guide/emergency-cash.html): where to get help."
    ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Disaster pay denied?** The federal rule gives **60 days** from the date the decision was issued or mailed to appeal.[s2]",
+    "**Regular unemployment denied?** That clock is shorter: ask for a hearing within 30 days.[s4]",
+    "**Missed the 30 days?** A late application can count if you had good cause, but never after the disaster period ends.[s2]",
+    "**No disaster program announced?** File for regular unemployment and check the Labor Department's disaster page.[s1]"
+   ]
   }
  ],
  "programs_title": "What's in our listings",
  "programs": [
   {
    "name": "Disaster unemployment",
-   "text": "[s1]",
+   "text": "Only after a declaration.[s2]",
    "ids": [
     "P-S1908"
    ]
@@ -67,23 +117,39 @@
   }
  ],
  "help": [
-  "Proof of where you worked, and what you made. Tax papers work if you work for yourself."
+  "Telephone Claims Center, 888-209-8124.[s5]"
  ],
- "call_ahead": [
-  "Keep pictures and notes about what the disaster did to your work."
- ],
+ "call_ahead": [],
  "sources": [
   {
-   "t": "New York State: disaster unemployment",
+   "t": "NYS Department of Labor: Disaster Unemployment Assistance",
    "url": "https://dol.ny.gov/disaster-unemployment",
-   "kind": "public",
-   "checked": "Dec 24, 2026"
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "Federal rules: who can get it",
-   "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-625/section-625.4",
-   "kind": "public",
-   "checked": "Dec 24, 2026"
+   "t": "Federal rules for Disaster Unemployment Assistance, 20 CFR 625",
+   "url": "https://www.ecfr.gov/current/title-20/chapter-V/part-625",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Department of Labor: DUA application questions (written for Hurricane Ida)",
+   "url": "https://dol.ny.gov/disaster-unemployment-assistance-application-faqs",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Department of Labor: request a hearing",
+   "url": "https://dol.ny.gov/services/ui/hearing",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Department of Labor: claimant handbook, January 2026",
+   "url": "https://dol.ny.gov/system/files/documents/2026/01/ui-claimant-handbook_1-26.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
  ],
  "aka": [
@@ -111,5 +177,9 @@
  "listing_ids": [
   "P-S1908",
   "P-F0179"
- ]
+ ],
+ "what_to_bring": [
+  "Proof of work or self-employment.[s2]"
+ ],
+ "reverify_by": "Jun 1, 2027"
 }

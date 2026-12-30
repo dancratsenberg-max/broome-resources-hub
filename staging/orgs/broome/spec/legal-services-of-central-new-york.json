@@ -5,7 +5,7 @@
   "Legal Services"
  ],
  "area": "Legal help",
- "checked": "Dec 22, 2026",
+ "checked": "Dec 29, 2026",
  "lead": "**Free lawyers for housing, benefits, debt, health care and job problems.** If your landlord says you have to leave, call now: **877-777-6152**. The Binghamton office is **607-231-5988**.[s1] [s2]",
  "infobox": [
   [
@@ -39,13 +39,23 @@
  ],
  "sections": [
   {
-   "id": "evict",
+   "id": "start",
    "h": "You might lose your home",
    "items": [
     "**Call 877-777-6152 right away.** Follow the steps for a legal emergency.[s2]",
     "**Don't wait for court papers.** Call as soon as your landlord says you may have to go.[s2]",
     "**Any kind of rental counts** in Broome County.[s2]",
-    "**Go to court on your date,** even without a lawyer. If you don't go, you'll probably lose."
+    "**Go to court on your date.** If you're late or miss it, you may lose the case.[s12]"
+   ]
+  },
+  {
+   "id": "at-a-glance",
+   "h": "At a glance",
+   "items": [
+    "**Helpline:** 877-777-6152.[s6]",
+    "**Binghamton office:** 607-231-5988, 105 Court St, 2nd floor.[s1]",
+    "**Office hours:** Monday to Thursday, 8:30 to 5. Closed Fridays.[s1]",
+    "**Interpreters** are available.[s7]"
    ]
   },
   {
@@ -61,22 +71,39 @@
    ]
   },
   {
+   "id": "who",
+   "h": "Who qualifies",
+   "items": [
+    "**Broome residents who qualify by income.** One 2026 listing puts the limit at 200% of the poverty line.[s7][s8]",
+    "**Not sure you qualify?** Call anyway and let them decide.[s7]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Call 877-777-6152.** For an emergency, follow the phone prompts.[s7]",
+    "**2. Have your household income and savings ready.** They'll ask.[s7]",
+    "**3. Speak for yourself** if you can. They generally need the person with the legal problem, unless it's your child or ward.[s7]",
+    "**4. Or apply online** at lscny.org/intake-form.[s7]"
+   ]
+  },
+  {
    "id": "how",
    "h": "How to get help",
    "items": [
     "**Call 877-777-6152,** or [apply online](https://www.lscny.org/intake-form/).[s6]",
     "**Or go in:** 105 Court St, 2nd floor, Monday to Thursday.[s1]",
-    "**Have a deadline?** Say it first. Benefit appeals and court papers run out fast."
+    "**Have a deadline, court papers or a shutoff?** Call right away and say so first.[s7]"
    ]
   },
   {
    "id": "bring",
    "h": "What to bring",
    "items": [
-    "Every letter, notice and court paper.",
-    "Your lease, if it's about housing.",
-    "Proof of income or benefits.",
-    "Photos, texts and receipts."
+    "**Your lease, the notices and rent receipts.**[s12]",
+    "**Inspection reports and any witnesses,** if the home's condition matters.[s12]",
+    "**Court papers, letters from lawyers and your income details.**[s7]"
    ]
   },
   {
@@ -90,33 +117,53 @@
     "[Your boss didn't pay you](https://broome.resourcehubs.org/situations/guide/unpaid-wages.html): getting your money.",
     "[Your child needs help at school](https://broome.resourcehubs.org/situations/guide/special-education.html): how to ask."
    ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Can't get through, or turned down?** Try Legal Aid Society, 607-231-5900, weekdays 9 to 5.[s9]",
+    "**No lawyer and a court date coming?** The court Help Center gives free help to people without lawyers, 607-240-5954.[s10]",
+    "**Court date already set?** Go anyway, find your papers and make sure the clerk knows you're there.[s12]",
+    "**It's a debt lawsuit?** You have 20 days to answer if the papers were handed to you, 30 days if delivered another way.[s11]"
+   ]
   }
  ],
  "programs_title": "Programs",
  "programs": [
   {
-   "name": "Debt and consumer problems",
+   "name": "Legal Services of Central New York: debt and consumer[s4]",
    "text": "Collectors, scams and bad deals.[s4]",
    "ids": [
-    "P-21352"
+    "P-21352",
+    "P-144",
+    "P-20354"
    ],
    "phone": "877-777-6152"
   },
   {
-   "name": "Health care",
-   "text": "Getting covered, and fighting bills, from our listing.",
+   "name": "Healthcare Access, Legal Services of Central NY[s5]",
+   "text": "Getting covered and health care problems.[s5]",
    "ids": [
     "P-21380"
    ],
    "phone": "877-777-6152"
   },
   {
-   "name": "Work problems",
-   "text": "Unpaid wages, firing and discrimination, from our listing.",
+   "name": "Employment and Workers' Rights program[s5]",
+   "text": "Work problems.[s5]",
    "ids": [
     "P-23523"
    ],
    "phone": "877-777-6152"
+  },
+  {
+   "name": "Cancer Legal Advocacy and Services Project[s5]",
+   "text": "Legal help for people living with cancer.[s5]",
+   "ids": [
+    "P-25770"
+   ],
+   "phone": "607-231-5988"
   }
  ],
  "locations": [
@@ -129,18 +176,17 @@
   }
  ],
  "help": [
-  "Call 877-777-6152.",
-  "If you have a court date or a shutoff date, say so first."
+  "Call 877-777-6152. Say your court or shutoff date first.[s7]"
  ],
  "call_ahead": [
-  "Closed Fridays.[s1] Closed on Christmas Day and New Year's Day."
+  "Offices are closed Fridays.[s1]"
  ],
  "sources": [
   {
    "t": "Legal Services of Central New York: Offices",
    "url": "https://www.lscny.org/locations/",
    "kind": "org",
-   "checked": "Dec 22, 2026"
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "Legal Services of Central New York: Eviction",
@@ -171,6 +217,42 @@
    "url": "https://www.lscny.org/",
    "kind": "org",
    "checked": "Dec 22, 2026"
+  },
+  {
+   "t": "Legal Services of Central New York: Legal HelpLine",
+   "url": "https://www.lscny.org/legal-services/legal-helpline/",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "findhelp: Legal HelpLine, reviewed October 2026",
+   "url": "https://www.findhelp.org/provider/legal-services-of-central-new-york,-inc.---binghamton-ny/6177287945846784?postal=13748",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Legal Aid Society: Binghamton office",
+   "url": "https://www.lasmny.org/about/office-locations/binghamton/",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "New York courts: Sixth District Help Center",
+   "url": "https://www.nycourts.gov/courts/6th-judicial-district/6th-judicial-district-help-center",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Broome County Clerk: summons from a debt collector",
+   "url": "https://broomecountyny.gov/clerk/debtcollectionFAQs",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "New York courts: landlord-tenant basics outside New York City",
+   "url": "https://nycourts.gov/Courthelp/Homes/LTbasics.shtml",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
  ],
  "partners_title": "Who else can help",
@@ -209,5 +291,9 @@
   "P-144",
   "P-20354",
   "P-25770"
- ]
+ ],
+ "what_to_bring": [
+  "Letters, notices, court papers and proof of income.[s7]"
+ ],
+ "reverify_by": "Mar 31, 2027"
 }

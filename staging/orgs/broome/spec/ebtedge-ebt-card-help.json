@@ -1,8 +1,8 @@
 {
  "name": "EBT card help and ebtEDGE",
  "area": "Money, debt and benefits",
- "checked": "Dec 23, 2026",
- "lead": "**Lost your EBT card, or money's missing?** Call **888-328-6399** right now, day or night.[s1] Then lock the card with the ebtEDGE app, so nobody else can use it.[s2]",
+ "checked": "Dec 29, 2026",
+ "lead": "**Lost your EBT card, or money's missing?** Call **888-328-6399**, any hour, then lock and protect the card.[s3]",
  "infobox": [
   [
    "Phone",
@@ -17,12 +17,8 @@
    "ebtEDGE"
   ],
   [
-   "Languages",
-   "English and Spanish"
-  ],
-  [
-   "Broome DSS",
-   "607-778-1100"
+   "Stolen benefits",
+   "607-778-2519"
   ],
   [
    "Cost",
@@ -34,36 +30,63 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**Card gone or money stolen?** Call 888-328-6399 now.[s1] Then change your PIN.",
-    "**Lock your card every time you're done shopping.** Use the ebtEDGE app or [ebtedge.com](https://www.ebtedge.com/). Unlock it right before you pay.[s2]",
-    "**No food because of it?** Go to a food pantry today, and call DSS, 607-778-1100."
+    "**Card gone or money missing?** Call **888-328-6399** now and report it stolen. Ask for a new card.[s1][s2]",
+    "**Then change your PIN,** by phone, in the ebtEDGE app or at [ebtedge.com](https://www.ebtedge.com/).[s1]"
    ]
   },
   {
-   "id": "safe",
+   "id": "at-a-glance",
+   "h": "In short",
+   "items": [
+    "**EBT Card services:** one card line for SNAP and cash help, 888-328-6399.[s3][s2]",
+    "**ebtEDGE (app and website):** lock the card, change your PIN, watch your account.[s1][s2]",
+    "**EBT Skimming Protection:** card lock and stolen-benefit reporting through Broome County DSS and the state.[s2]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
+   "h": "Lock it so nobody can use it",
+   "items": [
+    "**Lock the card between shopping trips** in the app or online. Unlock it right before you pay.[s2][s3]",
+    "**A locked card stops SNAP, cash and HEAP cash.** It doesn't stop Medicaid.[s2]",
+    "**The helpline can unlock a card, not lock it.** Lock it in the app or online.[s2]",
+    "**A new card arrives unlocked.** Lock it again.[s2]",
+    "**Block out-of-state and online purchases** if you don't need them. Most fraud happens that way.[s1]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who this is for",
+   "items": [
+    "**Anyone in Broome with SNAP or cash benefits on an EBT card.**[s2][s3]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "If your money was stolen",
+   "items": [
+    "**1. Report the card stolen** at 888-328-6399 or ebtedge.com.[s2]",
+    "**2. Call the Broome County Case Integrity Unit, 607-778-2519.**[s2]",
+    "**3. Cash benefits can be replaced** if they were skimmed, cloned or phished. You have **30 days** from when you found out.[s1][s4]",
+    "**4. Apply with form LDSS-5215** from DSS, or online through myBenefits.[s1][s4]",
+    "**SNAP food money stolen now is not replaced.** Report it anyway so the card gets shut off.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Date you found out, the amount, and the charges you didn't make,** with store names and places if you have them.[s4]",
+    "**Your case number and the last 4 numbers of your card.**[s4]"
+   ]
+  },
+  {
+   "id": "else",
    "h": "Keep thieves out",
    "items": [
-    "**Wiggle the card reader** before you swipe. Fake ones come loose.",
-    "**Cover your hand** when you type your PIN.",
-    "**Don't use an easy PIN,** like 1234 or your birthday.",
-    "**Nobody from DSS will text or call for your PIN.** If they do, it's a scam. Hang up."
-   ]
-  },
-  {
-   "id": "back",
-   "h": "Can you get stolen money back?",
-   "items": [
-    "**Cash benefits:** sometimes, if your card was copied. Ask DSS for the form.[s3]",
-    "**SNAP:** there may be no way to get it back right now. Report it anyway, and ask DSS."
-   ]
-  },
-  {
-   "id": "do",
-   "h": "What the app and phone line do",
-   "items": [
-    "Show how much you have left.",
-    "Change your PIN.",
-    "Lock and unlock the card.[s2]"
+    "**Cover the keypad** when you type your PIN, and skip easy ones like 1234.[s1]",
+    "**A call, text or email asking for your PIN is a scam.** Staff never ask for it.[s1]",
+    "**Benefits questions:** Assistance Programs Call Center, 607-778-1100, weekdays 11 to 3.[s2]"
    ]
   },
   {
@@ -75,13 +98,21 @@
     "[Your SNAP was cut](https://broome.resourcehubs.org/situations/guide/snap-cut.html): what you can do.",
     "[Someone scammed you](https://broome.resourcehubs.org/situations/guide/scammed.html): what to do now."
    ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Turned down for stolen cash benefits?** Ask for a fair hearing: **800-342-3334** or online.[s5]",
+    "**Don't wait.** The state gives 60 days from the notice for cash assistance decisions.[s6]"
+   ]
   }
  ],
  "programs_title": "What's in our listings",
  "programs": [
   {
    "name": "Card line and app",
-   "text": "Day or night.[s1]",
+   "text": "[s3]",
    "ids": [
     "P-075",
     "P-1348"
@@ -94,7 +125,7 @@
    "ids": [
     "P-953"
    ],
-   "phone": "888-328-6399"
+   "phone": "607-778-2519"
   }
  ],
  "locations": [
@@ -106,30 +137,45 @@
   }
  ],
  "help": [
-  "Call 888-328-6399.",
-  "For the stolen money form, call or go to Broome County DSS."
+  "Call 888-328-6399.[s3]"
  ],
- "call_ahead": [
-  "DSS closes on holidays. The card line doesn't."
- ],
+ "call_ahead": [],
  "sources": [
   {
-   "t": "NYS OTDA: EBT",
-   "url": "https://otda.ny.gov/programs/ebt/",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
+   "t": "NYS OTDA: EBT scam alert",
+   "url": "https://otda.ny.gov/workingfamilies/EBT-scam-alert.asp",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "NYC 311: Electronic benefit theft",
-   "url": "https://portal.311.nyc.gov/article?kanumber=KA-03716",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
+   "t": "Broome County DSS: assistance programs",
+   "url": "https://www.broomecountyny.gov/dss/assistance",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "Albany County: SNAP benefits theft",
-   "url": "https://albanycountyny.gov/Home/Components/News/News/2832/16",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
+   "t": "NYS OTDA: EBT brochure (LDSS-5004)",
+   "url": "https://otda.ny.gov/programs/publications/5004.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS OTDA: request to replace stolen benefits (LDSS-5215)",
+   "url": "https://otda.ny.gov/policy/directives/2023/ADM/23-ADM-07-Attachment-1.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS OTDA: how to ask for a fair hearing",
+   "url": "https://otda.ny.gov/programs/apply/",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS OTDA: fair hearing questions",
+   "url": "https://otda.ny.gov/hearings/faq.asp",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
  ],
  "aka": [
@@ -158,5 +204,9 @@
   "P-075",
   "P-1348",
   "P-953"
- ]
+ ],
+ "what_to_bring": [
+  "Your case number, card's last 4 numbers and the dates of the theft.[s4]"
+ ],
+ "reverify_by": "Mar 1, 2027"
 }

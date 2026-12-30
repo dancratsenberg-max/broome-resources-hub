@@ -3,7 +3,7 @@
  "aka": "Lifeline, Affordable Broadband Act, Internet Assist",
  "area": "Phones & internet",
  "county": "Broome, Tioga, Jefferson",
- "checked": "Dec 22, 2026",
+ "checked": "Dec 29, 2026",
  "listing_ids": [
   "P-091",
   "P-7784",
@@ -29,149 +29,283 @@
   "P-R003",
   "P-NS0052"
  ],
- "lead": "There are three ways to cut the cost of a phone or home internet. **Lifeline** is a federal discount of up to $9.25 a month on phone or internet service.[s1] New York's **Affordable Broadband Act** makes most internet providers offer qualifying households a plan of $15 a month (at least 25 Mbps) or $20 a month (at least 200 Mbps).[s2] Some providers also run their own **discount plans**, such as Spectrum Internet Assist.[s4]",
+ "lead": "Three ways can lower a phone or home internet bill: the federal Lifeline discount, New York's low-cost internet law, and company discount plans. Lifeline takes up to $9.25 a month off phone or internet, one per household.[s3]",
  "infobox": [
   [
    "Lifeline",
-   "up to $9.25/month off phone or internet; one per household; (800) 234-9473"
+   "Up to $9.25 a month; help line (800) 234-9473, 9 AM–9 PM daily.[s2]"
   ],
   [
-   "NY Affordable Broadband Act",
-   "$15/mo (25 Mbps) or $20/mo (200 Mbps) home internet for qualifying households"
+   "NY internet law",
+   "No more than $15 a month, or $20 for a high-speed plan, if you qualify.[s6]"
   ],
   [
-   "Find a provider",
-   "mapmybroadband.dps.ny.gov (search by ZIP)"
+   "SafeLink",
+   "(800) 723-3546.[s12]"
   ],
   [
-   "Help enrolling",
-   "Call 211"
+   "Assurance",
+   "1-888-321-5880, 7 AM–7 PM Central.[s14]"
   ]
  ],
  "programs": [
   {
-   "name": "Lifeline (federal)",
-   "text": "Lifeline gives up to a $9.25 monthly discount on phone or internet service. You qualify with income at or below 135% of the Federal Poverty Guidelines, or if you get SNAP, Medicaid, federal public housing assistance, SSI, or the Veterans and Survivors Pension. Only one Lifeline benefit is allowed per household. You apply through the National Verifier. For questions, call (800) 234-9473.[s1]",
+   "name": "Lifeline discount",
+   "text": "**FCC Lifeline Program** (also listed as **Lifeline — phone and internet discount program** and **Lifeline phone and internet discount (federal Lifeline Support Center)**): apply through the National Verifier online or by mail, or through a participating company. Call (800) 234-9473 to ask for a paper form.[s3]",
    "ids": [
     "P-091",
     "P-7784",
     "JE-11496"
-   ],
-   "phone": "(800) 234-9473"
+   ]
   },
   {
-   "name": "Lifeline phone companies (free phone and plan)",
-   "text": "Lifeline is delivered through phone companies. SafeLink Wireless Customer Care is 1-800-723-3546.[s7] Assurance Wireless Customer Care is 1-888-321-5880.[s8] Hub cards also list TruConnect. Each one checks eligibility through Lifeline, and only one Lifeline benefit is allowed per household.[s1] Call the company to ask what phone and plan it gives in your area.",
+   "name": "SafeLink (free phone)",
+   "text": "**SafeLink Wireless and Assurance Wireless (free Lifeline phone service)**, **SafeLink Wireless (Lifeline)** and **SafeLink Wireless Free Phone Program**: SafeLink is (800) 723-3546.[s12]",
    "ids": [
     "P-223",
     "P-9446",
-    "P-25954",
+    "P-25954"
+   ]
+  },
+  {
+   "name": "SafeLink, other number",
+   "text": "**Lifeline Telephone - Cell Phone**: listings show (800) 977-3768 and (800) 723-3546, and both are SafeLink numbers.[s13][s12]",
+   "ids": [
+    "P-27018",
+    "JE-10252",
+    "TI-3908"
+   ]
+  },
+  {
+   "name": "Assurance Wireless",
+   "text": "**Assurance Wireless: Free Phone**, also listed as **ASSURANCE WIRELESS - LIFELINE**: Customer Care 1-888-321-5880, every day 7 AM–7 PM Central time.[s14]",
+   "ids": [
     "P-26467",
     "JE-9636",
-    "JE-9885",
+    "JE-9885"
+   ]
+  },
+  {
+   "name": "TruConnect",
+   "text": "**TruConnect Lifeline (free or low-cost phone service)**: apply at [truconnect.com](https://truconnect.com/). First check it serves your ZIP with the Companies Near Me tool.[s4]",
+   "ids": [
     "P-27077",
     "TI-3967",
-    "JE-10311",
-    "P-27018",
+    "JE-10311"
+   ]
+  },
+  {
+   "name": "Verizon Lifeline",
+   "text": "**Lifeline Telephone and Linkup Assistance - Cell Phone**: these listings show (800) 922-0204, which is Verizon's general mobile customer service.[s11] Verizon's mobile Lifeline list includes Jefferson County but not Broome or Tioga; after approval call 800-417-3849 to check your address.[s10]",
+   "ids": [
     "P-27171",
-    "TI-3908",
     "TI-4064",
-    "JE-10252",
     "JE-10407"
    ]
   },
   {
-   "name": "New York Affordable Broadband Act ($15 or $20 home internet)",
-   "text": "Internet providers in New York, with limited exceptions, must offer qualifying households either $15 a month for at least 25 Mbps or $20 a month for at least 200 Mbps. A provider doesn't have to offer both.[s2] To find the providers at your address, search mapmybroadband.dps.ny.gov by ZIP code. Look for 'low cost', 'reduced cost' or 'Affordable Broadband Act' on the provider's site, then check your eligibility directly with that company.[s2][s3] Outside New York City you can also call 211 for help enrolling.[s5] This is for home internet only: mobile and dial-up service don't count.[s6]",
+   "name": "NY $15 internet",
+   "text": "**NYS Affordable Broadband Act — low-cost internet plans** (also listed as **NYS Affordable Broadband Program**): providers must offer qualifying households 25 Mbps for no more than $15 a month, or at least 200 Mbps for no more than $20. Taxes and equipment fees are included; mobile and dial-up do not count.[s6]",
    "ids": [
-    "JE-11497"
+    "JE-11497",
+    "P-R003"
    ]
   },
   {
-   "name": "Spectrum Internet Assist",
-   "text": "Spectrum's discount plan for qualifying households: Internet Assist runs 50 Mbps for $25.00 a month, and Discounted Internet Assist is $15.00 a month, per Spectrum's own pricing disclosure.[s4] Who qualifies and what proof is needed is on Spectrum's Internet Assist page. Call ahead to confirm.",
+   "name": "Spectrum",
+   "text": "**Spectrum Internet Assist**: a 50 Mbps plan for qualifying households.[s7] A 2024 state settlement requires $15 a month for New Yorkers in the National School Lunch Program or on SSI.[s8] Ask Spectrum your price, since its page also mentions $25.[s7]",
    "ids": [
     "P-9448"
    ]
   },
   {
    "name": "Verizon Forward",
-   "text": "Verizon's internet discount program, listed on a Hub card (1-800-VERIZON). Call ahead to confirm who qualifies and what it costs.",
+   "text": "**Verizon Forward — Internet Discount Program**: in New York, up to $20 a month off standalone home internet. Lifeline, SNAP, Medicaid, WIC or income at or below 200% of poverty guidelines can qualify you. 1-800-VERIZON.[s9]",
    "ids": [
     "P-8340"
+   ]
+  },
+  {
+   "name": "State listing",
+   "text": "**Free Cell Phone Service**: New York's Lifeline page tells you how to apply and how to find companies by ZIP code.[s4]",
+   "ids": [
+    "P-NS0052"
    ]
   }
  ],
  "locations": [],
- "help": [
-  "Phone: apply for Lifeline through the National Verifier, or call a Lifeline phone company and it will run the check.[s1]",
-  "Home internet: look up your address at mapmybroadband.dps.ny.gov, then ask that provider for its Affordable Broadband Act plan.[s2]",
-  "Stuck? Call 211.[s5]"
- ],
- "what_to_bring": [
-  "Proof of a qualifying benefit (SNAP, Medicaid, SSI, public housing, Veterans Pension) or proof of income.[s1]",
-  "Your service address."
- ],
- "situations": [
-  "free-phone",
-  "home-internet",
-  "get-computer",
-  "computer-skills"
- ],
+ "help": [],
+ "what_to_bring": [],
+ "situations": [],
  "call_ahead": [
-  "Lifeline phone companies change their plans and devices. Ask each one what it gives right now.",
-  "Which Affordable Broadband Act plan (the $15 or the $20 one) each local provider offers.",
-  "Spectrum Internet Assist eligibility and the $15 tier: check with Spectrum.",
-  "Verizon Forward terms."
+  "Ask each phone company what phone, minutes and data it gives at your address; plans vary by company.[s4]",
+  "Ask Spectrum which price applies to you before you sign up.[s7]"
  ],
  "sources": [
   {
-   "t": "FCC — Lifeline Support for Affordable Communications",
-   "url": "https://www.fcc.gov/lifeline-consumers",
+   "t": "Lifeline Support (USAC): how to qualify, 2026 income limits",
+   "url": "https://www.lifelinesupport.org/?p=1188",
    "kind": "gov",
-   "checked": "Dec 22, 2026"
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "NYS ConnectALL — Consumer Resources (Affordable Broadband Act)",
-   "url": "https://broadband.ny.gov/consumer-resources",
+   "t": "Lifeline Support (USAC): get help",
+   "url": "https://www.lifelinesupport.org/get-help/",
    "kind": "gov",
-   "checked": "Dec 22, 2026 (search result)"
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "NYS ConnectALL — ABA flyer",
-   "url": "https://broadband.ny.gov/system/files/documents/2025/07/nys-aba-flyer-digital-english.pdf",
+   "t": "FCC: Lifeline for consumers",
+   "url": "https://www.fcc.gov/lifeline-consumer",
    "kind": "gov",
-   "checked": "Dec 22, 2026 (search result)"
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "Spectrum — Residential Broadband Internet Services and Pricing disclosure",
-   "url": "https://www.spectrum.com/policies/spectrum-broadband-disclosure",
+   "t": "NYS Department of Public Service: Lifeline Telephone Service",
+   "url": "https://dps.ny.gov/lifeline-telephone-service",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS DPS: Lifeline brochure",
+   "url": "https://dps.ny.gov/system/files/documents/2024/11/lifeline-brochure.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS Governor and AG: affordable home internet (Nov 9, 2026)",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-and-attorney-general-james-improve-access-affordable-home-internet-vulnerable",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Spectrum: Internet Assist",
+   "url": "https://www.spectrum.com/internet/spectrum-internet-assist",
    "kind": "org",
-   "checked": "Dec 22, 2026 (search result)"
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "NY Governor — ConnectALL release (211 for enrollment help)",
-   "url": "https://governor.ny.gov/news/governor-hochul-us-senators-schumer-and-gillibrand-and-us-representative-tonko-announce-more",
+   "t": "NYS Governor: Spectrum settlement, $15 program",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-announces-settlement-provide-discounted-broadband-low-income-new-yorkers",
    "kind": "gov",
-   "checked": "Dec 22, 2026 (search result)"
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "ACCESS NYC — Affordable Broadband Act",
-   "url": "https://access.nyc.gov/programs/affordable-broadband-act/",
-   "kind": "gov",
-   "checked": "Dec 22, 2026 (search result; mobile and dial-up excluded)"
-  },
-  {
-   "t": "SafeLink Wireless — Terms and Conditions (Customer Care)",
-   "url": "https://media.tracfone.com/wps/wcm/connect/phones/safelink/sltermsandcondition",
+   "t": "Verizon: Verizon Forward",
+   "url": "https://www.verizon.com/discounts/verizon-forward/?kbid=118342",
    "kind": "org",
-   "checked": "Dec 23, 2026"
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "Assurance Wireless — Contact Customer Care",
+   "t": "Verizon: Lifeline availability by state",
+   "url": "https://www.verizon.com/solutions-and-services/lifeline-availability/",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Verizon Community: customer service numbers",
+   "url": "https://community.verizon.com/t5/Announcements/Verizon-Customer-Service-Hours-of-Operation/m-p/1740142",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYC311: SafeLink Wireless",
+   "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02961",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "LawHelpNY: free cell phone service",
+   "url": "https://lawhelpny.org/resource/adult-home-residents-can-get-free-cell-phone-service",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Assurance Wireless: Contact Customer Care",
    "url": "https://www.assurancewireless.com/help-center/contact",
    "kind": "org",
-   "checked": "Dec 23, 2026"
+   "checked": "Dec 29, 2026"
   }
- ]
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Start here",
+   "items": [
+    "[Check if you qualify and apply for Lifeline](https://www.lifelinesupport.org/) or call (800) 234-9473.[s2]",
+    "Home internet: [check your eligibility at broadband.ny.gov](https://broadband.ny.gov/consumer-resources).[s6]"
+   ]
+  },
+  {
+   "id": "at-a-glance",
+   "h": "At a glance",
+   "items": [
+    "Lifeline covers one benefit per household, on phone or internet.[s3]",
+    "New York's internet law is a separate thing with its own rules and price caps.[s6]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
+   "h": "What it offers",
+   "items": [
+    "A monthly discount of up to $9.25 on service.[s3]",
+    "Capped-price home internet at $15 or $20 a month.[s6]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who can get it",
+   "items": [
+    "Lifeline by income: at or below 135% of the 2026 poverty guidelines: 1 person $21,546; 2 $29,214; 3 $36,882; 4 $44,550; 5 $52,218.[s1]",
+    "Lifeline by program: SNAP, Medicaid, SSI, federal public housing assistance or Veterans Pension and Survivors Benefit.[s4]",
+    "New York also counts HEAP, Family Assistance or Safety Net, and school lunch; apply through your phone company if that is your route.[s4]",
+    "NY internet law: someone at home gets Medicaid, SNAP, HEAP or another utility affordability benefit, free or reduced school lunch, or SCRIE/DRIE; others may qualify by income.[s6]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "1. Pick your route: a federal program or income goes through the National Verifier; a state program goes through your phone company.[s4]",
+    "2. Find companies in your ZIP code with the Companies Near Me tool.[s4]",
+    "3. For internet, ask the company for its Affordable Broadband Act plan by name.[s6]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to bring",
+   "items": [
+    "Proof of the qualifying program, or proof of income such as last year's tax return, a benefits statement or pay stubs.[s10]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "Where else to turn",
+   "items": [
+    "Questions about Lifeline in New York: Department of Public Service, 1-800-342-3377.[s5]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "Situations this connects to",
+   "items": [
+    "[Free phone](https://broome.resourcehubs.org/situations/guide/free-phone.html) · [Home internet](https://broome.resourcehubs.org/situations/guide/home-internet.html) · [Get a computer](https://broome.resourcehubs.org/situations/guide/get-computer.html) · [Computer skills](https://broome.resourcehubs.org/situations/guide/computer-skills.html)"
+   ]
+  },
+  {
+   "id": "sources",
+   "h": "Sources",
+   "items": []
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "Turned down or stuck on the application? Call the Lifeline Support Center at (800) 234-9473; you can also email LifelineSupport@usac.org.[s2]",
+    "Problem with your phone, bill or service? Contact the company; you can also file a complaint from the Lifeline help page.[s2]",
+    "Verizon mobile Lifeline not at your address? Use Companies Near Me to pick another company.[s4]"
+   ]
+  }
+ ],
+ "reverify_by": "Mar 29, 2027"
 }

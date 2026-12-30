@@ -3,60 +3,63 @@
  "aka": "health insurance complaint, complain about my health plan, Medicaid managed care complaint, HMO complaint, plan won't pay, denied coverage, Medicare appeal, fast appeal, discharged too soon from hospital, Medicare quality of care complaint, QIO, Livanta, Commence Health, insurance ombudsman, patient advocate",
  "area": "Medication & Coverage",
  "county": "Broome, Tioga, Jefferson",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 29, 2026",
  "listing_ids": [
   "P-7497",
   "P-8714",
   "P-25978"
  ],
- "lead": "If your health plan won't cover care you need, or you think you are being sent home from the hospital too soon, there are free state and federal offices that take complaints and appeals. Which one to call depends on your coverage: Medicare, Medicaid managed care or a private health plan.",
+ "lead": "**Care refused, cut off or ending too soon? There are free state and federal offices that take appeals.**[s8][s1] Which one depends on your coverage.[s9]",
  "infobox": [
   [
-   "Medicare (quality of care, fast appeals)",
-   "Commence Health, 1-866-815-5440"
+   "Medicare fast appeal",
+   "1-866-815-5440"
   ],
   [
-   "Managed care plans in NY",
-   "NYS Department of Health complaint line, 1-800-206-8125"
+   "NY managed care",
+   "1-800-206-8125"
   ],
   [
-   "Mental health or addiction coverage",
-   "CHAMP helpline, 888-614-5400"
+   "Any plan",
+   "1-800-428-9071"
+  ],
+  [
+   "Mental health coverage",
+   "888-614-5400"
   ]
  ],
  "programs": [
   {
-   "name": "Medicare quality-of-care complaints and fast appeals (Commence Health)",
-   "text": "Commence Health (formerly Livanta) is the Beneficiary and Family Centered Care Quality Improvement Organization that reviews quality-of-care complaints and appeals for people with Medicare.[s1] New York's helpline is (866) 815-5440.[s2] If you are in the hospital and disagree with a decision to discharge you, the BFCC-QIO handles the fast appeal and notifies the hospital and, if you have one, your Medicare health plan.[s3]",
+   "name": "Commence Health, Medicare quality-of-care QIO (BFCC-QIO)[s10]",
+   "text": "Fast appeals and quality complaints.[s1][s11]",
    "ids": [
     "P-7497"
-   ]
+   ],
+   "phone": "866-815-5440"
   },
   {
-   "name": "NYS Department of Health managed care complaint line",
-   "text": "For problems with managed care plans, including commercial health plans and Medicaid managed care, call 1-800-206-8125.[s4] Complaints can cover trouble getting care or the type of doctor needed, billing concerns or a plan refusing to pay for a covered service, and access and availability.[s5] You can also email managedcarecomplaint@health.ny.gov.[s5]",
+   "name": "NYSDOH Managed Care Complaint Helpline[s4]",
+   "text": "For managed care members.[s4]",
    "ids": [
     "P-8714"
-   ]
+   ],
+   "phone": "800-206-8125"
   },
   {
-   "name": "Attorney General Health Care Bureau helpline",
-   "text": "For problems such as denied coverage for treatment, tests, devices or prescriptions, or being wrongly charged for out-of-network care, call 1-800-428-9071 or file a complaint online; an intake specialist assigns an advocate or refers the complaint to the right agency.[s6]",
-   "ids": []
-  },
-  {
-   "name": "Mental health and addiction coverage (CHAMP)",
-   "text": "CHAMP is New York's independent health insurance ombudsman program for substance use disorder and mental health care; the helpline is free and confidential, 888-614-5400.[s7] See the CHAMP insurance help page.",
-   "ids": []
+   "name": "Managed Care Complaint Line[s4]",
+   "text": "Use the statewide number.[s4]",
+   "ids": [
+    "P-25978"
+   ],
+   "phone": "800-206-8125"
   }
  ],
  "locations": [],
  "help": [
-  "Help paying medical bills or getting the most from your coverage: see the medical bills help page.",
-  "Medicare counseling: see the Medicare counseling and cost help page."
+  "Commence Health, 1-866-815-5440, for Medicare fast appeals.[s10]"
  ],
  "what_to_bring": [
-  "Your insurance card, the denial or discharge notice, and any letters from your plan."
+  "The denial or discharge notice and your insurance card.[s1][s5]"
  ],
  "situations": [
   "medical-bills-help",
@@ -66,46 +69,165 @@
  "call_ahead": [],
  "sources": [
   {
-   "t": "CMS — Beneficiary and Family Centered Care (BFCC)-QIOs",
-   "url": "https://cms.gov/bfcc",
-   "kind": "own",
-   "checked": "2026-12-23"
+   "t": "Medicare.gov: fast appeal in a hospital and other settings",
+   "url": "https://medicare.gov/claims-appeals/your-right-to-a-fast-appeal/getting-a-fast-appeal-in-a-hospital",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "IPRO — BFCC-QIO contacts by state",
-   "url": "https://qi.ipro.org/bfcc/",
-   "kind": "directory-lead",
-   "checked": "2026-12-23"
-  },
-  {
-   "t": "Medicare.gov — Fast appeals",
+   "t": "Medicare.gov: fast appeals",
    "url": "https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/fast-appeals",
-   "kind": "own",
-   "checked": "2026-12-23"
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "NYS DOH — Consumer Health Care Information (complaint lines)",
-   "url": "https://healthweb-back.health.ny.gov/health_care/consumer_information/",
-   "kind": "own",
-   "checked": "2026-12-23"
+   "t": "Medicare.gov: 5 things to know when filing an appeal",
+   "url": "https://Medicare.gov/claims-appeals/file-an-appeal/5-things-to-know-when-filing-an-appeal",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "NYS DOH — Managed Care Complaints and Appeals",
-   "url": "https://healthweb-back.health.ny.gov/health_care/managed_care/complaints/index.htm",
-   "kind": "own",
-   "checked": "2026-12-23"
+   "t": "NYS DOH: phone numbers for patients and providers",
+   "url": "https://www.health.ny.gov/health_care/managed_care/contact/helplines.htm",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "NYS Attorney General — Health care helpline",
+   "t": "NYS DOH: Medicaid managed care model member handbook",
+   "url": "https://www.health.ny.gov/health_care/managed_care/medicaid/mmc_model_member_handbook.htm",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY Department of Financial Services: external appeal application",
+   "url": "https://www.dfs.ny.gov/complaints/file_external_appeal/application-english",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS DOH: notice with fair hearing rights (DOH-5288)",
+   "url": "https://www.health.ny.gov/forms/doh-5288.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY Attorney General: health care helpline",
    "url": "https://ag.ny.gov/publications/health-care-helpline",
-   "kind": "own",
-   "checked": "2026-12-23"
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   },
   {
-   "t": "Community Service Society — CHAMP",
-   "url": "https://www.cssny.org/programs/entry/champ",
-   "kind": "own",
-   "checked": "2026-12-23"
+   "t": "NY State: get help if your behavioral health rights are violated",
+   "url": "https://ny.gov/real-care-real-access-behavioral-health-services/get-help-if-your-rights-have-been-violated",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Commence Health phone for New York (PSS caregiver guide)",
+   "url": "https://pssusa.org/?p=10639",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "CMS: Beneficiary and Family Centered Care QIOs",
+   "url": "https://cms.gov/bfcc",
+   "kind": "gov",
+   "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "NYC Health: behavioral health insurance help (CHAMP)",
+   "url": "https://www.nyc.gov/site/doh/health/health-topics/health-insurance-behavioral.page",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NYS DOH: managed care complaints and appeals",
+   "url": "https://healthweb-back.health.ny.gov/health_care/managed_care/complaints/index.htm",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
- ]
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**Being sent home from the hospital too soon?** Ask for a fast appeal **no later than the day you're due to leave.** Call Commence Health, **1-866-815-5440**.[s1][s10]",
+    "**Plan said no?** Read the letter for its deadline, then appeal to the plan.[s5]",
+    "**Not sure which office?** Read [Medicare's fast appeal page](https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/fast-appeals), or pick your coverage below.[s2]"
+   ]
+  },
+  {
+   "id": "at-a-glance",
+   "h": "Deadlines that matter",
+   "items": [
+    "**Hospital discharge (Medicare):** by the planned discharge day.[s1]",
+    "**Nursing home, home care or hospice ending (Medicare):** by noon the day before the end date on your notice.[s1]",
+    "**External appeal in New York:** 4 months from the plan's final denial.[s6][s5]",
+    "**Medicaid fair hearing:** 60 days from the date of the notice, unless your notice gives a different date.[s7]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
+   "h": "Who to call, by coverage",
+   "items": [
+    "**Medicare:** Commence Health reviews quality-of-care complaints and fast appeals, **1-866-815-5440**.[s10][s1][s11]",
+    "**Medicaid managed care or an HMO:** NYS Department of Health **Managed Care Complaint Line, 1-800-206-8125**.[s4][s9]",
+    "**Child Health Plus:** 1-800-698-4543. **Essential Plan:** 1-855-355-5777.[s9]",
+    "**Other private insurance:** the Department of Financial Services, 1-800-342-3736.[s9]",
+    "**Any plan:** the Attorney General's Health Care Bureau, **1-800-428-9071**.[s8]",
+    "**Mental health or addiction care:** CHAMP, **888-614-5400**. Free and confidential.[s9][s12]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Who it is for",
+   "items": [
+    "**Anyone in a New York health plan or on Medicare** whose care or payment is refused or cut off.[s8][s2]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Keep the notice.** For Medicare hospital stays it's the Important Message from Medicare.[s1]",
+    "**2. Appeal to your plan.** A doctor's support helps; ask for a fast decision if waiting could seriously harm your health.[s3]",
+    "**3. Still denied?** Ask the state for an external appeal. Help: 1-800-400-8882.[s6]",
+    "**4. On Medicaid?** You can also ask for a fair hearing, 800-342-3334. To keep services going meanwhile, act by the earlier date on your notice.[s7]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**The denial or discharge notice.** It has your deadline.[s1][s7]",
+    "**Your insurance card,** which lists the plan's complaint phone line.[s13]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "Money if you win or lose",
+   "items": [
+    "**Asked on time in a hospital?** Even if you lose, you're not charged for the stay through noon the day after the decision, apart from coinsurance or deductibles.[s1]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[Insurance said no](https://broome.resourcehubs.org/situations/guide/insurance-appeal.html): how to fight it.",
+    "[A medical bill you can't pay](https://broome.resourcehubs.org/situations/guide/medical-bill.html): where to get help."
+   ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Missed the fast appeal deadline?** You can ask your Medicare plan for a fast reconsideration. Services are covered only if it decides for you.[s2]",
+    "**Can't get the plan to act?** File a complaint with the Department of Health, 1-800-206-8125, or email managedcarecomplaint@health.ny.gov.[s4][s5]",
+    "**Stuck anyway?** Call the Attorney General's helpline, 1-800-428-9071.[s8]"
+   ]
+  }
+ ],
+ "reverify_by": "Mar 31, 2027"
 }

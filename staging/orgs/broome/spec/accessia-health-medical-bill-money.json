@@ -1,16 +1,16 @@
 {
  "name": "Accessia Health: money for certain long-term illnesses",
  "area": "Health and chronic illness",
- "checked": "Dec 24, 2026",
- "lead": "**They help pay for medicine, insurance, travel and medical bills, but only for certain illnesses.**[s1] Asthma, heart failure, kidney stones, MS and sickle cell are on the list.[s1] Call **800-366-7741**.",
+ "checked": "Dec 29, 2026",
+ "lead": "**Accessia Health helps pay medicine copays, insurance premiums, travel and medical costs, for certain illnesses only.**[s2] It costs you nothing.[s3]",
  "infobox": [
   [
    "Phone",
    "800-366-7741"
   ],
   [
-   "How much",
-   "$2,000 to $10,000 a year"
+   "Travel help",
+   "up to $500 a year"
   ],
   [
    "Free lawyers",
@@ -26,39 +26,59 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**First step:** look up your illness on their [program list](https://accessiahealth.org/patient-programs/). It tells you if it's open today.",
-    "**\"At capacity\"?** Get on the waitlist. Most of them are full right now, and they open and close.[s1]"
+    "**First step:** look up your illness on their [program list](https://accessiahealth.org/patient-programs/). It shows whether the program is open.[s1]",
+    "**Then** fill out the prescreen form, or call **800-366-7741**.[s2]"
    ]
   },
   {
-   "id": "what",
+   "id": "at-a-glance",
+   "h": "At a glance",
+   "items": [
+    "**Cost to you:** none.[s3]",
+    "**Who:** people with certain rare or long-term illnesses who meet money and insurance rules.[s2]",
+    "**Money resets:** January 1. Unused money does not carry over.[s2]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
    "h": "What it can pay for",
    "items": [
-    "Your part of the medicine cost, and your insurance bill every month.[s2]",
-    "Up to $500 a year for travel to the doctor.[s2]",
-    "Other medical costs, if they say yes first.[s2]"
+    "**Medicine copays and health insurance premiums.**[s2]",
+    "**Travel to care,** up to $500 a year.[s2]",
+    "**Other medical costs** they approve, such as visits, lab tests and medical equipment.[s3][s2]"
    ]
   },
   {
    "id": "who",
    "h": "Who can get it",
    "items": [
-    "You need the right illness, and your income has to be under their limit.[s2]",
-    "You have to legally live in the U.S. and get your care here.[s2]"
+    "**You need** an illness on their list, and you have to meet their income and insurance rules.[s2]",
+    "**You must** live legally in the U.S. or its territories and get care from a U.S. provider.[s2]"
    ]
   },
   {
-   "id": "law",
-   "h": "Free lawyers for disability",
+   "id": "steps",
+   "h": "Step by step",
    "items": [
-    "They help with SSDI and SSI for some illnesses, like hemophilia, pulmonary fibrosis and Pompe disease.[s3] **888-700-7010**."
+    "**1. Check your program** is listed and open.[s1]",
+    "**2. Apply:** prescreen form, patient portal account, or 800-366-7741.[s2]",
+    "**3. Send proof** through the portal, by email to assistance@accessiahealth.org, or by fax to 804-744-9388.[s2]",
+    "**4. After approval,** send claims within 4 months of the date of care. No payment for 4 months closes the help, and you'd reapply.[s2]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Proof of income.** Give adjusted gross income, line 11 of your Form 1040. No tax return? Report total income for the year.[s2]",
+    "**Medical records** showing your illness.[s2]"
    ]
   },
   {
    "id": "else",
-   "h": "Your illness isn't on it?",
+   "h": "Free lawyers for disability claims",
    "items": [
-    "Search fundfinder.org. It's free, and it tells you when money opens up.[s2]"
+    "**Accessia's lawyers** help some people with SSDI and SSI claims.[s5] They cover some illnesses, such as hemophilia, pulmonary fibrosis and Pompe disease. **888-700-7010**.[s4]"
    ]
   },
   {
@@ -69,13 +89,22 @@
     "[You live with a long-term illness](https://broome.resourcehubs.org/situations/guide/chronic-conditions.html): more help.",
     "[You can't work because of your health](https://broome.resourcehubs.org/situations/guide/ssi-ssdi.html): how to apply."
    ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Program closed or illness not listed?** Sign up for [FundFinder](https://www.panfoundation.org/?p=32431), a free app that alerts you when disease funds open.[s6]",
+    "**Try another fund:** you can search disease funds and join a waitlist.[s7]",
+    "**Turned down for a medical expense?** Those decisions can't be appealed. Use the other funds, and see [help with a medical bill](https://broome.resourcehubs.org/situations/guide/medical-bill.html).[s2]"
+   ]
   }
  ],
  "programs_title": "What's in our listings",
  "programs": [
   {
-   "name": "Accessia Health",
-   "text": "[s2]",
+   "name": "Accessia Health patient assistance programs[s1]",
+   "text": "Help with copays, premiums, travel and medical costs.[s2]",
    "ids": [
     "P-27173"
    ],
@@ -84,31 +113,51 @@
  ],
  "locations": [],
  "help": [
-  "Your insurance card.",
-  "Your tax form. They want line 11 of the 1040.[s2]",
-  "Your doctor's name, to prove the illness.[s1]"
+  "Accessia Health, 800-366-7741.[s2]"
  ],
- "call_ahead": [
-  "Some programs close for 2027. Check the list before you count on it.[s2]"
- ],
+ "call_ahead": [],
  "sources": [
   {
    "t": "Accessia Health: patient programs",
    "url": "https://accessiahealth.org/patient-programs/",
-   "kind": "org",
+   "kind": "own",
    "checked": "Dec 24, 2026"
   },
   {
-   "t": "Accessia Health: questions",
+   "t": "Accessia Health: frequently asked questions",
    "url": "https://accessiahealth.org/faqs/",
-   "kind": "org",
+   "kind": "own",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Accessia Health: financial assistance",
+   "url": "https://accessiahealth.org/financial-assistance",
+   "kind": "own",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Accessia Health: legal assistance",
+   "url": "https://accessiahealth.org/legal-assistance/",
+   "kind": "own",
    "checked": "Dec 24, 2026"
   },
   {
-   "t": "Accessia Health: legal help",
-   "url": "https://accessiahealth.org/legal-assistance/",
+   "t": "Accessia Health: home page",
+   "url": "https://accessiahealth.org/",
+   "kind": "own",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "PAN Foundation (now part of Patient Advocate Foundation): FundFinder",
+   "url": "https://www.panfoundation.org/?p=32431",
    "kind": "org",
-   "checked": "Dec 24, 2026"
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "PAN Foundation: find a disease fund",
+   "url": "https://panfoundation.org/find-disease-fund/",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
   }
  ],
  "aka": [
@@ -139,5 +188,9 @@
  "listing_ids": [
   "P-27173"
  ],
- "county": "broome"
+ "county": "broome",
+ "what_to_bring": [
+  "Proof of income and medical records.[s2]"
+ ],
+ "reverify_by": "Mar 31, 2027"
 }

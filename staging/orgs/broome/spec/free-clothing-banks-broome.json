@@ -1,24 +1,20 @@
 {
  "name": "Free clothes, every clothing bank in one list",
  "area": "Food and basic needs",
- "checked": "Dec 23, 2026",
- "lead": "**The county lists more than a dozen places that give away clothes.**[s1] Call the one closest to you, and ask when they're open and if you need to bring anything.",
+ "checked": "Dec 29, 2026",
+ "lead": "**The county lists more than a dozen places that give away clothes.**[s1] Call the one closest to you and ask when they're open.",
  "infobox": [
   [
    "Need it today?",
-   "Call 2-1-1"
-  ],
-  [
-   "Cost",
-   "Free"
+   "Call 2-1-1[s6]"
   ],
   [
    "Before you go",
-   "Call. Hours change"
+   "Call. Hours are short[s2]"
   ],
   [
    "Baby clothes",
-   "Birthright, 607-798-7661"
+   "Birthright, 607-798-7661[s1]"
   ]
  ],
  "sections": [
@@ -26,45 +22,64 @@
    "id": "start",
    "h": "Where to start",
    "items": [
-    "**First step:** call before you go. Most are run by volunteers, and they're only open a few hours.",
-    "**Say what you need:** sizes, a winter coat, boots, or clothes for work.",
-    "**No ride?** Tell them, and ask what they can do."
+    "**Call before you go.** Hours are short. One Binghamton volunteer said most other clothing centers open only once a month.[s2]",
+    "**Need a place near you?** Dial 2-1-1, or 1-800-901-2180.[s6]"
    ]
   },
   {
-   "id": "bing",
+   "id": "at-a-glance",
+   "h": "At a glance",
+   "items": [
+    "**Coats and everyday clothes, two mornings a week:** George's Garments, Binghamton.[s2]",
+    "**Baby and maternity:** Birthright, Johnson City, 607-798-7661.[s1]",
+    "**Children:** PALS Kids Closet, Binghamton, 607-772-0517.[s1]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
    "h": "Binghamton",
    "items": [
-    "**Katie's Clothing Closet,** Christ Church: 607-722-2308.[s1]",
-    "**Grace Tabernacle:** 607-729-3626.[s1]",
-    "**PAL Kids Closet,** for kids: 607-772-0517.[s1]"
+    "**George's Garments,** basement of SS. Cyril and Methodius church hall, 148 Clinton St. Mondays and Wednesdays, 10 a.m. to 12:30.[s2] Phone 607-724-1372.[s3]",
+    "**Katie's Clothing Closet,** Christ Church, 10 Henry St., 607-722-2308.[s3][s1]",
+    "**NoMa Community Center,** 30 Main St., 607-352-8452.[s3] It runs a clothing closet and hygiene pantry.[s4]",
+    "**Grace Tabernacle Clothing Bank:** 607-729-3626.[s1]",
+    "**PALS Kids Closet,** for children: 607-772-0517.[s1]"
    ]
   },
   {
-   "id": "end",
-   "h": "Endicott, Endwell and Vestal",
+   "id": "who",
+   "h": "Endicott, Endwell, Vestal and Johnson City",
    "items": [
-    "**Sharing Closet,** Endwell Church of Christ: 607-748-6602.[s1]",
+    "**Sharing Closet,** Endwell: 607-748-6602.[s1]",
     "**Clothing Center,** Endicott: 607-754-6060.[s1]",
-    "**First United Methodist,** Endicott: 607-748-7434.[s1]",
+    "**First United Methodist Church,** Endicott: 607-748-7434.[s1]",
     "**Mother Teresa's Closet,** Endicott: 607-741-0011.[s1]",
-    "**Caring Closet,** Vestal: 607-754-0056.[s1]"
+    "**Caring Closet,** Vestal: 607-754-0056.[s1]",
+    "**Sarah's Closet,** serving Johnson City and nearby: free gently used clothing.[s5]"
    ]
   },
   {
-   "id": "out",
+   "id": "steps",
    "h": "Out of town",
    "items": [
-    "**Maine:** Maine Federated Church, 607-862-3387.[s1]",
-    "**Chenango Bridge:** Project Concern, 607-648-2492.[s1]",
-    "**Whitney Point:** Cups of Cold Water, 607-692-4964, and St. Patrick's, 607-692-2321.[s1]"
+    "**Maine Federated Clothing Bank,** Maine: 607-862-3387.[s1]",
+    "**Project Concern,** Chenango Bridge: 607-648-2492.[s1]",
+    "**Cups of Cold Water,** Whitney Point: 607-692-4964.[s1]",
+    "**St. Patrick Church,** Whitney Point: 607-692-2321.[s1]"
    ]
   },
   {
-   "id": "baby",
-   "h": "Pregnant, or have a baby?",
+   "id": "bring",
+   "h": "What to have ready",
    "items": [
-    "**Birthright,** Johnson City: 607-798-7661.[s1]"
+    "Ask what to bring."
+   ]
+  },
+  {
+   "id": "else",
+   "h": "SUNY Broome students",
+   "items": [
+    "**Hornet Hope Center,** The Commons, TC 208 B and C: a food pantry and clothing closet on campus. Check its current hours before you go.[s7]"
    ]
   },
   {
@@ -75,13 +90,21 @@
     "[You have a job interview](https://broome.resourcehubs.org/situations/guide/interview-clothes.html): clothes for work.",
     "[You have a baby](https://broome.resourcehubs.org/situations/guide/baby-supplies.html): diapers and more."
    ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**No answer or closed?** Try the next place on the list. There are more than a dozen.[s1]",
+    "**Still stuck?** Dial 2-1-1, or 1-800-901-2180, and ask who has clothes open this week.[s6]"
+   ]
   }
  ],
  "programs_title": "What's in our listings",
  "programs": [
   {
    "name": "Sharing Closet, Endwell",
-   "text": "[s1]",
+   "text": "Call 607-748-6602.[s1]",
    "ids": [
     "P-18591"
    ],
@@ -89,7 +112,7 @@
   },
   {
    "name": "Maine clothing bank",
-   "text": "[s1]",
+   "text": "Call 607-862-3387.[s1]",
    "ids": [
     "P-27667"
    ],
@@ -98,30 +121,65 @@
  ],
  "locations": [
   {
-   "name": "Sharing Closet",
-   "address": "3600 Country Club Rd, Endwell, NY 13760 (behind the church)",
-   "phone": "607-748-6602",
-   "hours": "Call first"
-  },
-  {
-   "name": "Maine Federated Clothing Bank",
-   "address": "2615 Main St, Maine, NY 13802",
-   "phone": "607-862-3387",
-   "hours": "Call first"
+   "name": "George's Garments",
+   "address": "148 Clinton St, Binghamton, NY 13905",
+   "phone": "607-724-1372",
+   "hours": "Mon and Wed, 10 a.m. to 12:30"
   }
  ],
  "help": [
-  "Call, then go."
+  "Call first, then go.[s2]"
  ],
- "call_ahead": [
-  "Take what you'll use. Bring a bag."
- ],
+ "call_ahead": [],
  "sources": [
   {
+   "id": "s1",
    "t": "Broome County pocket guide, 2026",
    "url": "https://broomecountyny.gov/sites/default/files/dept/boac/pdfs/2026/_PocketGuide_2026.pdf",
-   "kind": "public",
-   "checked": "Dec 23, 2026"
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "id": "s2",
+   "t": "Catholic Sun: George's Garments, October 2024",
+   "url": "https://thecatholicsun.com/georges-garments-where-charity-is-one-size-fits-all-2/",
+   "kind": "news",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "id": "s3",
+   "t": "Broome-Tioga Works: community clothing closet resources",
+   "url": "https://broometiogaworks.com/?p=75",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "id": "s4",
+   "t": "Binghamton University: NoMa clothing closet listing",
+   "url": "https://communityopportunities.binghamton.edu/listings/1131",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "id": "s5",
+   "t": "Binghamton University: Sarah's Closet listing",
+   "url": "https://communityopportunities.binghamton.edu/listings/747",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "id": "s6",
+   "t": "Broome County: family resources, 2022",
+   "url": "https://broomecountyny.gov/sites/default/files/dept/fvpc/Family%20Resources%202022.docx%20(2).pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "id": "s7",
+   "t": "SUNY Broome: Hornet Hope Center",
+   "url": "https://sunybroome.edu/dos/suny-broome-hornet-hope-center/",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
   }
  ],
  "aka": [
@@ -155,5 +213,7 @@
  "listing_ids": [
   "P-2019",
   "P-23484"
- ]
+ ],
+ "what_to_bring": [],
+ "reverify_by": "Mar 31, 2027"
 }

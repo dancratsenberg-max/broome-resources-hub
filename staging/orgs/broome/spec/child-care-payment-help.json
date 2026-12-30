@@ -3,7 +3,7 @@
  "aka": "Day care subsidy, daycare assistance, CCAP",
  "area": "Children & families",
  "county": "Broome, Tioga, Jefferson",
- "checked": "Dec 22, 2026",
+ "checked": "Dec 29, 2026",
  "listing_ids": [
   "P-062",
   "TI-1859",
@@ -15,7 +15,7 @@
   "P-NS0120",
   "P-F0152"
  ],
- "lead": "New York's **Child Care Assistance Program (CCAP)** helps families pay some or all of the cost of child care while parents work, look for work, or go to school or training.[s5][s3] Each county's Department of Social Services runs it. Families pay a share on a sliding scale based on income.[s6]",
+ "lead": "**New York helps pay for child care for families who work, look for work, or are in school or training**, up to 85% of state median income. Apply through your county DSS.[s9][s10]",
  "infobox": [
   [
    "Broome",
@@ -49,8 +49,8 @@
    "ids": []
   },
   {
-   "name": "Tioga: DSS Daycare Assistance",
-   "text": "Available to households with income below 85% of the State Median Income who need child care to work, look for a job, or attend school or a training program.[s3] Tioga DSS is at 1062 State Rt 38, Owego (mailing address PO Box 240). Main phone 607-687-8300, Monday to Friday 9 AM–5 PM.[s4] Ask DSS for the current income chart; the county's last posted chart is from June 2024.[s3] The state also takes Child Care Assistance applications online.",
+   "name": "Tioga: DSS Daycare Assistance[s3]",
+   "text": "Available to households with income below 85% of the State Median Income who need child care to work, look for a job, or attend school or a training program.[s3] Tioga DSS is at 1062 State Rt 38, Owego. Main phone 607-687-8300, Monday to Friday 9 AM–5 PM.[s4] Ask DSS for the current income chart; the county's last posted chart is from June 2024.[s3] The state also takes Child Care Assistance applications online.",
    "ids": [
     "TI-1859",
     "TI-3014",
@@ -59,7 +59,7 @@
    "phone": "607-687-8300"
   },
   {
-   "name": "Jefferson: DSS Day Care Unit",
+   "name": "Jefferson: DSS Day Care Unit[s5]",
    "text": "The subsidy can help pay some or all of the cost of child care. You can apply through the state's Child Care Assistance Application portal. Or send a paper application by mail to Day Care Unit, 250 Arsenal Street, Watertown, NY 13601, by fax to 315-785-3346, or by the drop box at 250 Arsenal Street.[s5][s7] To ask if you're eligible or how to apply, call (315) 785-3324.[s5] Parents pay part of the cost on a sliding income scale.[s6]",
    "ids": [
     "JE-4598"
@@ -67,12 +67,12 @@
    "phone": "(315) 785-3324"
   },
   {
-   "name": "Jefferson: finding a provider (CAPC Child Care Resource and Referral)",
+   "name": "Jefferson: finding a provider (CAPC Child Care Resource and Referral)[s7]",
    "text": "The Community Action Planning Council's child care resource and referral staff give out lists of child care providers and help with legally exempt provider applications. Call 315-782-8475.[s5]",
    "ids": []
   },
   {
-   "name": "Military families: child care fee assistance",
+   "name": "Military families: child care fee assistance[s8]",
    "text": "Military families who use community child care may get help with fees. Child Care Aware of America runs Army Child Care Fee Assistance; Navy and Marine Corps families without access to an on-base provider may qualify for fee assistance, and Air Force and Space Force fee assistance for children 0–12 goes through the Department of the Air Force's military child care portal. Check your branch's section on the Child Care Aware site for eligibility and how to apply.[s8]",
    "ids": [
     "TI-O033"
@@ -81,19 +81,16 @@
  ],
  "locations": [],
  "help": [
-  "Call your county DSS child care unit: Broome 607-778-2628, Tioga 607-687-8300, Jefferson (315) 785-3324.[s1][s4][s5]"
+  "Call your county DSS child care unit: Broome 607-778-2628, Tioga 607-687-8300, Jefferson 315-785-3324.[s1][s4][s5]"
  ],
  "what_to_bring": [
-  "A completed, signed application, plus proof of income and of your work, school or training schedule. Your DSS will tell you what else your case needs."
+  "A completed application. Your DSS will ask for any other papers your case needs.[s2][s9]"
  ],
  "situations": [
   "childcare",
   "home-child-care-business"
  ],
- "call_ahead": [
-  "Current income limits: each county posts a chart that changes every June.",
-  "Whether your county has a waiting list right now."
- ],
+ "call_ahead": [],
  "sources": [
   {
    "t": "Broome County DSS — Day Care Unit",
@@ -142,6 +139,134 @@
    "url": "https://www.childcareaware.org/fee-assistancerespite/military-families/",
    "kind": "own",
    "checked": "2026-12-23"
+  },
+  {
+   "t": "NY OCFS: help paying for child care",
+   "url": "https://ocfs.ny.gov/programs/childcare/ccap/help.php",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY.gov: help paying for child care (income limits from June 2026)",
+   "url": "https://ny.gov/services/get-help-paying-child-care",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Governor: child care assistance portal",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-launches-digital-portal-help-new-york-state-deliver-free-or-low-cost-child",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY OCFS: child care decision notice with fair hearing rights (12/2025)",
+   "url": "https://ocfs.ny.gov/forms/samples-WM/LDSS-4779/OCFS-LDSS-4779-Sample.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY OTDA: request a fair hearing",
+   "url": "https://otda.ny.gov/hearings/request/",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY OTDA: reasons to ask for a fair hearing",
+   "url": "https://otda.ny.gov/programs/applications/4148A-DD.html",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY child care resource and referral directory 2021",
+   "url": "https://ccf.ny.gov/wp-content/uploads/2024/11/10-CCRR_Directory_2021.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY State Register: child care block grant eligibility (Oct 2023)",
+   "url": "https://dos.ny.gov/system/files/documents/2023/10/101823.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
- ]
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Where to start",
+   "items": [
+    "**Broome:** DSS Day Care Unit, 501 Reynolds Rd, Johnson City, **607-778-2628**, weekdays 8 to 4.[s1]",
+    "**Tioga:** DSS, 1062 State Rt 38, Owego, **607-687-8300**, weekdays 9 to 5.[s4]",
+    "**Jefferson:** DSS Day Care Unit, 250 Arsenal St, Watertown, **315-785-3324**.[s5]",
+    "**Apply** through your county, never by sending it to the state office.[s9]"
+   ]
+  },
+  {
+   "id": "at-a-glance",
+   "h": "In short",
+   "items": [
+    "**The Child Care Assistance Program (CCAP) helps pay for child care** while you work, look for work, or attend training or school.[s9]",
+    "**Income limit, June 2026 to May 2027 (85% of state median):** family of 2, $79,214.90; 3, $97,853.70; 4, $116,492.50; 5, $135,131.30.[s1][s10]",
+    "**Don't rule yourself out.** Income is only one factor, and some families qualify on other needs.[s9]",
+    "**Your share is small for many families:** the state said in 2024 that most families of four pay no more than $15 a week.[s11]"
+   ]
+  },
+  {
+   "id": "what-it-offers",
+   "h": "County by county",
+   "items": [
+    "**Child Care Assistance Eligibility in Broome:** working families, families on Temporary Assistance in work activities, and some with child protective or preventive services. Ages 6 weeks to 12 years.[s1]",
+    "**Broome's page also still says working families under 300% of the state income standard.** That differs from the 85% figure, so apply and let DSS decide.[s1][s10]",
+    "**Tioga Daycare Assistance:** households under 85% of state median income who need care to work, job hunt or attend school or training.[s3]",
+    "**Jefferson:** the subsidy can pay some or all of the cost. Apply online through the state portal or on paper.[s5][s7]",
+    "**Military families:** a separate fee assistance program may also help.[s8]",
+    "**Older lists call it the Child Care Block Grant (CCDBG or CCDF).** For help with child care costs, apply for Child Care Assistance through your county DSS.[s16][s9]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Check your county takes form OCFS-6025,** or use the state's online application.[s9]",
+    "**2. Send it to your county DSS** by mail, fax, email or in person. Jefferson also has a drop box at 250 Arsenal St and fax 315-785-3346.[s9][s7]",
+    "**3. Answer requests for more papers fast.** DSS asks for them after you apply.[s9]",
+    "**4. Read your notice.** It says if you have a family share, how much, and how to pay it.[s9]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**A completed application.** Broome says it needs that first to work out what else your case requires.[s2]",
+    "**Then whatever papers DSS asks for.** Ask your county which ones when you pick up or send the form.[s9]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "Need a provider?",
+   "items": [
+    "**Broome:** Family Enrichment Network child care referral, **607-723-8313**, ext. 829.[s2]",
+    "**Tioga:** Family Enrichment Network also serves Tioga, **607-723-8313**.[s15]",
+    "**Jefferson:** CAPC Child Care Resource and Referral, **315-782-8475**.[s7]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "How it can help, by situation",
+   "items": [
+    "[You need child care](https://broome.resourcehubs.org/situations/guide/childcare.html): options and costs.",
+    "[You want to start a home child care business](https://broome.resourcehubs.org/situations/guide/home-child-care-business.html): licensing and help."
+   ]
+  },
+  {
+   "id": "if-not-work",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Turned down, cut off, or your share seems too high?** Ask for a fair hearing: **1-800-342-3334**. You generally have **60 days** from the date on the notice.[s12][s14]",
+    "**Want it fixed faster?** You can also ask DSS for a conference. That is not the same as a fair hearing, so ask for both if you want both.[s12]",
+    "**Someone asks you to pay back money by phone or text?** In Broome, a real overpayment comes on a formal notice, OCFS-LDSS-7009. Call **607-778-2628** before paying.[s1]",
+    "**Can't get a fair hearing request in by phone?** Use the online or mail forms.[s13]"
+   ]
+  }
+ ],
+ "reverify_by": "Mar 29, 2027"
 }

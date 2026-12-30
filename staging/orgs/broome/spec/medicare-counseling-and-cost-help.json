@@ -3,7 +3,7 @@
  "aka": "HIICAP, Medicare Savings Programs, Extra Help",
  "area": "Health care and medical costs",
  "county": "Broome, Tioga, Jefferson",
- "checked": "Dec 22, 2026",
+ "checked": "Dec 29, 2026",
  "listing_ids": [
   "P-23034",
   "P-128",
@@ -41,8 +41,8 @@
  ],
  "programs": [
   {
-   "name": "HIICAP, Broome and Tioga: Action for Older Persons",
-   "text": "A no-cost, unbiased, confidential program for Medicare questions, serving residents of Broome and Tioga counties. Call 607-722-1251 to book a free counseling appointment or ask about upcoming seminars. Office: 609 East Main Street, Suite 11, Endicott; Monday to Friday, 8:30 AM to 4:00 PM.[s2] Broome County's Office for Aging contracts with Action for Older Persons to provide HIICAP in Broome.[s4]",
+   "name": "HIICAP: Broome and Tioga",
+   "text": "Action for Older Persons gives no-cost, unbiased, confidential Medicare counseling. Call 607-722-1251 to book a free counseling appointment or ask about upcoming seminars. Office: 609 East Main Street, Suite 11, Endicott; Monday to Friday, 8:30 AM to 4:00 PM.[s2] Broome County's Office for Aging contracts with Action for Older Persons to provide HIICAP in Broome.[s4]",
    "ids": [
     "P-23034",
     "P-128",
@@ -50,22 +50,22 @@
    ]
   },
   {
-   "name": "HIICAP, statewide helpline",
+   "name": "HIICAP statewide line",
    "text": "Free and objective information on Medicare and private health insurance. Call 1-800-701-0501, give your county, and you'll be connected to your local HIICAP program, usually the area agency on aging.[s1]",
    "ids": [
     "P-128"
    ]
   },
   {
-   "name": "HIICAP, Jefferson",
+   "name": "HIICAP: Jefferson",
    "text": "Jefferson County's Office for the Aging runs HIICAP; call (315) 785-3191.[s5] The county's department page doesn't list HIICAP, so if those lines don't connect, use the statewide helpline at 1-800-701-0501.[s1]",
    "ids": [
     "JE-4708"
    ]
   },
   {
-   "name": "Medicare Savings Programs (help with Medicare premiums)",
-   "text": "State programs that can help pay Medicare costs such as the Part B premium for people with lower incomes. Apply through your county Department of Social Services: Broome 607-778-1100 (ext. 5 per Broome's benefits guide), Tioga 607-687-8300, Jefferson 315-785-3000. In Broome, Action for Older Persons (607-722-1251) helps with the application form.[s4] The NY Medicaid Helpline is 1-800-541-2831.",
+   "name": "Medicare Savings Program",
+   "text": "Can pay Medicare costs such as the Part B premium. New York has no savings test.[s3] Apply through your county Department of Social Services: Broome 607-778-1100, Tioga 607-687-8300, Jefferson 315-785-3000.[s4] In Broome, Action for Older Persons (607-722-1251) helps with the form.[s4]",
    "ids": [
     "P-160",
     "TI-S1916",
@@ -73,8 +73,8 @@
    ]
   },
   {
-   "name": "Extra Help (Medicare Part D Low Income Subsidy)",
-   "text": "Federal help paying for Medicare drug plans. A HIICAP counselor can help you apply. In Broome, call Action for Older Persons at 607-722-1251.",
+   "name": "Extra Help (drug costs)",
+   "text": "Federal help with Medicare drug plan costs. Apply at [ssa.gov](https://www.ssa.gov/medicare/part-d-extra-help) or call Social Security at 1-800-772-1213 (TTY 1-800-325-0778).[s7] In Broome, Action for Older Persons (607-722-1251) can help.[s2]",
    "ids": [
     "P-514"
    ]
@@ -99,16 +99,8 @@
    "id": "P-23034"
   }
  ],
- "help": [
-  "Broome or Tioga: call Action for Older Persons at 607-722-1251 for a free Medicare counseling appointment.[s2]",
-  "Any county: call the HIICAP helpline at 1-800-701-0501 and give your county.[s1]",
-  "To apply for a Medicare Savings Program, contact your county DSS. A HIICAP counselor can help with the forms.[s4]"
- ],
- "what_to_bring": [
-  "Your red-white-and-blue Medicare card, and any other insurance cards.",
-  "A list of your prescriptions, with doses.",
-  "For Medicare Savings Program or Extra Help applications: proof of income and of savings or bank balances."
- ],
+ "help": [],
+ "what_to_bring": [],
  "situations": [
   "medicare-help",
   "medicare-savings",
@@ -117,11 +109,7 @@
   "insurance",
   "retirement"
  ],
- "call_ahead": [
-  "Medicare Savings Program income limits and what each level pays: the state's program page didn't load Dec 22, so ask DSS or a HIICAP counselor.",
-  "Jefferson HIICAP lines on the Hub card aren't on the county's department page.[s1]",
-  "Action for Older Persons asks for contributions to support HIICAP in Broome, but the service is no-cost.[s2][s4]"
- ],
+ "call_ahead": "Action for Older Persons asks for contributions, but the service is no-cost.",
  "sources": [
   {
    "t": "NYS Office for the Aging — HIICAP",
@@ -136,10 +124,10 @@
    "checked": "Dec 22, 2026 (search result)"
   },
   {
-   "t": "Hub cards for Medicare Savings Programs (DSS numbers, NY Medicaid Helpline)",
-   "url": "https://www.health.ny.gov/health_care/medicaid/program/medicare_savings_program/",
-   "kind": "gov",
-   "checked": "Not reopened Dec 22 (page did not load)"
+   "t": "Community Service Society: NY health program income limits, 2026 (Medicare Savings Program)",
+   "url": "https://bplc.cssny.org/files/attachment/8e8d983e-fe08-45e0-97b9-86d27a86c216/FEC%20-Health%20Programs.pdf",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "Broome County Office for Aging — Services for Seniors Guidebook and Financial Benefits Guide (Feb 2024)",
@@ -158,6 +146,78 @@
    "url": "https://www.medicarerights.org/programs/community-partners",
    "kind": "org",
    "checked": "Dec 23, 2026"
+  },
+  {
+   "t": "Social Security: Understanding Extra Help (August 2026)",
+   "url": "https://www.ssa.gov/pubs/EN-05-10508.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Oneida County Office for the Aging: HIICAP, what to bring",
+   "url": "https://oneidacountyny.gov/departments/office-for-aging-and-continuing-care/programs/hiicap/",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Medicare: key dates",
+   "url": "https://www.medicare.gov/publications/12192-remember-key-medicare-dates.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
- ]
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Start here",
+   "items": [
+    "**First step, free:** Broome or Tioga, call Action for Older Persons at 607-722-1251. Any county: call 1-800-701-0501 and give your county.[s2][s1]",
+    "**In a Medicare Advantage plan?** From January 1 to March 31 you can switch to another Advantage plan or to Original Medicare.[s9]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Income limits for the Savings Program (2026)",
+   "items": [
+    "**Monthly income up to $1,856 single or $2,509 couple:** the QMB level.[s3]",
+    "**Up to $2,494 single or $3,375 couple:** the QI level.[s3]",
+    "Limits change each year, so apply or ask even if you are close.[s3]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Book a free HIICAP appointment.**[s2]",
+    "**2. Apply for the Savings Program** at your county DSS.[s4]",
+    "**3. Apply for Extra Help** online or by phone with Social Security.[s7]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Ask when you book.** Another county's HIICAP (Oneida) asks for ID, Medicare and insurance cards, Social Security card and a medicine list with doses.[s8]"
+   ]
+  },
+  {
+   "id": "ifnot",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Can't reach your local counselor?** Call the statewide HIICAP line, 1-800-701-0501.[s1]",
+    "**Want another free opinion?** Medicare Rights Center, 800-333-4114.[s6]",
+    "**Plan questions any time:** 1-800-MEDICARE (1-800-633-4227), TTY 1-877-486-2048.[s9]"
+   ]
+  },
+  {
+   "id": "related",
+   "h": "Related help",
+   "items": [
+    "[Medicare help](https://broome.resourcehubs.org/situations/guide/medicare-help.html)",
+    "[Medicare savings](https://broome.resourcehubs.org/situations/guide/medicare-savings.html)",
+    "[Managing medicines](https://broome.resourcehubs.org/situations/guide/medicines-manage.html)"
+   ]
+  }
+ ],
+ "reverify_by": "Mar 29, 2027"
 }

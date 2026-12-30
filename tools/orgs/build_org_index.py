@@ -93,10 +93,10 @@ def connect_sitemap(c, slugs):
         u = re.sub(r'\.html$', '', u)
         return u
     seen, out = set(), []
-    for m in re.finditer(r'<url><loc>([^<]+)</loc></url>', t):
+    for m in re.finditer(r'<url><loc>([^<]+)</loc>(<lastmod>[^<]*</lastmod>)?</url>', t):  # Dec 30: keep dated entries (answers, health topics)
         u = fix(m)
         if u not in seen:
-            seen.add(u); out.append(f'  <url><loc>{u}</loc></url>')
+            seen.add(u); out.append(f'  <url><loc>{u}</loc>{m.group(2) or ""}</url>')
     t = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(out) + '\n</urlset>\n'
     open(p, 'w', encoding='utf-8').write(t)
     open(os.path.join(ROOT, 'sites', c, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {host}/sitemap.xml\n')

@@ -3,7 +3,7 @@
  "aka": "Hospital financial assistance, charity care, surprise bills, Community Health Advocates",
  "area": "Health",
  "county": "Broome, Tioga, Jefferson",
- "checked": "Dec 22, 2026",
+ "checked": "Dec 29, 2026",
  "listing_ids": [
   "P-28767",
   "P-26228",
@@ -44,20 +44,20 @@
  ],
  "programs": [
   {
-   "name": "New York's Hospital Financial Aid Law",
+   "name": "State hospital aid law",
    "text": "Every hospital in New York must have a financial aid program. In most cases a hospital must offer aid if your household income is no more than 400% of the federal poverty level.[s1] Hospitals must waive all charges for patients earning less than 200% of the poverty level. You can apply at any time, from the day you get care through billing and collections, using the state's standard application.[s2] A hospital can't send your bill to a debt collector while it reviews your application.[s1] Hospitals can't sue patients earning up to 400% of the poverty level to collect unpaid medical bills.[s4]",
    "ids": []
   },
   {
-   "name": "Broome: UHS Financial Assistance (Charity Care)",
-   "text": "UHS's financial assistance page lists 607-770-0025, the same number as UHS's billing customer service line, for Binghamton General, Wilson and the other UHS hospitals.[s5] UHS's plain-language flyer gives (607) 763-6127 for its financial assistance staff, weekdays 8 AM–4:30 PM, and offices at the hospitals.[s6] Some outside doctors who work with UHS (anesthesia, radiology, pathology and some surgeons) aren't covered by the program.[s6]",
+   "name": "Broome: UHS",
+   "text": "For Binghamton General, Wilson and other UHS hospitals, ask for financial assistance at 607-770-0025 (also UHS billing customer service).[s5] UHS's flyer also gives (607) 763-6127, weekdays 8 AM–4:30 PM, and offices at the hospitals.[s6] Some outside doctors who work with UHS (anesthesia, radiology, pathology and some surgeons) aren't covered.[s6]",
    "ids": [
     "P-28767"
    ],
    "phone": "607-770-0025"
   },
   {
-   "name": "Broome and Tioga: Guthrie and Guthrie Lourdes",
+   "name": "Guthrie and Lourdes",
    "text": "Guthrie's financial assistance policy covers its hospitals, including Guthrie Lourdes Hospital, and the Guthrie Medical Group. Questions and paper applications go through Guthrie's Financial Counseling Office at (570) 887-2051.[s7] Guthrie's Lourdes page also offers a Lourdes Patient Financial Counselor at 607-584-5522 for questions about Lourdes charges.[s8]",
    "ids": [
     "P-26228",
@@ -65,13 +65,13 @@
    ]
   },
   {
-   "name": "Jefferson: Samaritan Medical Center Financial Assistance",
+   "name": "Jefferson: Samaritan",
    "text": "Samaritan's Financial Assistance Program can discount bills for people without insurance, among others.[s9] Mail the application to Samaritan Medical Center, Attn: Financial Counseling Team, 104 Paddock Street, Watertown, NY 13601. For help, call the financial assistance office at 315-785-4308.[s10]",
    "ids": []
   },
   {
-   "name": "Community Health Advocates (free, statewide)",
-   "text": "Community Health Advocates gives free, confidential help to find and use health coverage, get low-cost or free care, fix billing problems, resolve medical debt and appeal insurance denials.[s3] The helpline is 1-888-614-5400, Monday to Friday 9 AM–4 PM. Have your notices, medical bills and insurance cards ready.[s11] Hub cards also list local CHA partner doors: Chenango Health Network for the Southern Tier, LawNY for Tioga, and ACR Health for Jefferson. ACR's appointment line is 315-475-2430.[s12]",
+   "name": "Free helpline (CHA)",
+   "text": "Community Health Advocates gives free, confidential help to find and use health coverage, get low-cost or free care, fix billing problems, resolve medical debt and appeal insurance denials.[s3] The helpline is 1-888-614-5400, Monday to Friday 9 AM–4 PM. Have your notices, medical bills and insurance cards ready.[s11] Ask the helpline about a local partner office, such as Chenango Health Network (Southern Tier), LawNY (Tioga) or ACR Health (Jefferson, 315-475-2430).[s12]",
    "ids": [
     "P-9273",
     "P-9680",
@@ -83,13 +83,13 @@
    "phone": "1-888-614-5400"
   },
   {
-   "name": "Surprise bills and out-of-network emergency bills",
+   "name": "Surprise bills",
    "text": "In New York you're protected from surprise bills when an out-of-network provider treats you at a hospital or surgery center that's in your plan's network. You only owe your in-network share.[s13] You can dispute a surprise bill or an emergency bill through the state's Independent Dispute Resolution process at the Department of Financial Services.[s14]",
    "ids": []
   },
   {
-   "name": "Help for people with serious illness",
-   "text": "Hub cards list national programs that help with bills for specific illnesses: Patient Advocate Foundation case management, the Leukemia & Lymphoma Society's Patient Financial Aid Program, and NMDP transplant grants. Each has its own rules.",
+   "name": "Serious illness",
+   "text": "**Serious health condition:** Patient Advocate Foundation case management, 1-800-532-5274, free.[s15] **Blood cancer:** Blood Cancer United, formerly the Leukemia & Lymphoma Society, 877-557-2672, has a Patient Aid Program that depends on funds.[s16] **Transplant or cell therapy:** NMDP has grants, 1-888-999-6743.[s17]",
    "ids": [
     "P-5062",
     "P-26927",
@@ -100,28 +100,20 @@
   }
  ],
  "locations": [],
- "help": [
-  "Ask the hospital for its financial assistance application, or call its financial assistance office (numbers above).",
-  "Stuck, or getting collection letters? Call Community Health Advocates at 1-888-614-5400.[s11]"
- ],
- "what_to_bring": [
-  "The bill, your insurance cards and any notices, plus proof of household income.[s11]"
- ],
+ "help": [],
+ "what_to_bring": [],
  "situations": [
   "medical-bill",
   "debt-collector",
   "insurance-appeal"
  ],
- "call_ahead": [
-  "UHS lists two financial assistance numbers, the page's 607-770-0025 and the flyer's 607-763-6127. Either should reach help; ask for financial assistance.",
-  "The local CHA partner offices come from Hub cards. Call the CHA helpline to be routed."
- ],
+ "call_ahead": "Which local partner office the helpline sends you to.",
  "sources": [
   {
    "t": "NYS Attorney General — Hospital financial assistance",
    "url": "https://ag.ny.gov/resources/individuals/health-care-insurance/hospital-financial-assistance",
    "kind": "gov",
-   "checked": "Dec 22, 2026 (search result)"
+   "checked": "Dec 29, 2026"
   },
   {
    "t": "NYS Attorney General — guidance on hospital financial aid (2026 release)",
@@ -200,6 +192,71 @@
    "url": "https://www.dfs.ny.gov/complaints/dispute_surprise_medical_bill",
    "kind": "gov",
    "checked": "Dec 22, 2026 (search result)"
+  },
+  {
+   "t": "Patient Advocate Foundation: case management",
+   "url": "https://patientadvocate.org/?p=1098",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Blood Cancer United (formerly LLS): Patient Aid Program",
+   "url": "https://bloodcancerunited.org/financial-assistance/patient-aid-program",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NMDP Patient Support Center",
+   "url": "https://network.nmdp.org/services-support/patient-support/patient-support-center",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
   }
- ]
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Start here",
+   "items": [
+    "**First step:** ask the hospital for its financial assistance application, even if you are not sure you qualify. [State rules in plain words](https://ag.ny.gov/resources/individuals/health-care-insurance/hospital-financial-assistance).[s1]",
+    "**Want help with it?** Community Health Advocates, free: 1-888-614-5400, Monday to Friday 9 AM–4 PM.[s11]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. Get the form.** It is the state's standard application, from the hospital's financial assistance or billing office or website. There is no deadline.[s1]",
+    "**2. Send proof** of income, household size and who you are, plus your bills and insurance information. They can't ask about your house or car, or turn you down just for lacking bank statements or tax returns.[s1]",
+    "**3. Expect a written answer** within 30 days of a complete application.[s1]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Proof of income, household size and identity.**[s1]",
+    "**The bill and your insurance information.**[s1]"
+   ]
+  },
+  {
+   "id": "ifnot",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Denied, or the discount is too small?** You can appeal. The written decision must say how.[s1]",
+    "**Sent to a collector?** Not allowed while your application or appeal window is open, or before six months from the first bill.[s1]",
+    "**Hospital won't offer aid, wrongly turns you down, or sues you?** File a health care complaint with the Attorney General: 1-800-428-9071.[s1]",
+    "**Surprise or emergency out-of-network bill?** [Dispute it with the state](https://www.dfs.ny.gov/complaints/dispute_surprise_medical_bill).[s14]"
+   ]
+  },
+  {
+   "id": "related",
+   "h": "Related help",
+   "items": [
+    "[A medical bill you can't pay](https://broome.resourcehubs.org/situations/guide/medical-bill.html)",
+    "[A debt collector is calling](https://broome.resourcehubs.org/situations/guide/debt-collector.html)",
+    "[Insurance appeals](https://broome.resourcehubs.org/situations/guide/insurance-appeal.html)"
+   ]
+  }
+ ],
+ "reverify_by": "Mar 29, 2027"
 }

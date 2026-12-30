@@ -3,9 +3,10 @@
  "aka": "home health, visiting nurse, skilled nursing at home, home health agency, CHHA, certified home health agency, home care after hospital, homebound",
  "area": "Health",
  "county": "Broome, Tioga, Jefferson",
- "checked": "Dec 23, 2026",
+ "checked": "Dec 29, 2026",
  "listing_ids": [
   "P-1163",
+  "P-18204",
   "P-7431",
   "P-26400",
   "TI-3686",
@@ -37,7 +38,7 @@
   "JE-4690",
   "P-7947"
  ],
- "lead": "Home health care means a nurse or therapist comes to your home, often after a hospital stay or when it's very hard to leave the house. If you qualify, Medicare pays for covered home health services and you pay nothing.[s1] A health care provider has to order the care, and a Medicare-certified home health agency has to provide it.[s2] If what you need is help with bathing, dressing and housework, see the home care aides page instead.",
+ "lead": "Home health care means a nurse or therapist comes to your home, often after a hospital stay or when it's very hard to leave the house. If you qualify, Medicare pays for covered home health services and you pay nothing.[s1] A health care provider has to order the care, and a Medicare-certified home health agency has to provide it.[s2] If what you need is help with bathing, dressing and housework, see the aide agencies further down.",
  "infobox": [
   [
    "Who orders it",
@@ -63,81 +64,39 @@
    "ids": []
   },
   {
-   "name": "Broome County agencies",
-   "text": "Guthrie Home Care Vestal is at 4102 Old Vestal Road, Vestal, 607-772-1598.[s5] UHS Home Care is at 601 Riverside Drive, Johnson City, 607-763-5600.[s6] Two agencies share that address: UHS Twin Tier Home Health is the Medicare-certified home health agency, and Professional Home Care is a licensed home care agency that also handles equipment and supplies. Twin Tier Home Health's Medicare listing number is 607-763-8946. UHS's Heart at Home program, for people with congestive heart failure, is part of Twin Tier.[s10] Ask either agency whether it serves your town.",
+   "name": "Broome: nurse visits",
+   "text": "**Guthrie Home Care Vestal** (formerly Lourdes at Home), 4102 Old Vestal Road, 607-772-1598. Needs a skilled need and a doctor's referral.[s5][s11] **UHS Twin Tier Home Health**, 601 Riverside Drive, Johnson City, 607-763-8946. A certified agency; also needs a referral.[s11][s12] **UHS Home Care** main number, 607-763-5600.[s6] **Heart at Home** is a UHS program for heart patients; ask at that number.[s13]",
    "ids": [
     "P-1163",
-    "P-7431",
-    "P-26400"
+    "P-18204",
+    "P-26400",
+    "TI-3686"
    ]
   },
   {
-   "name": "Tioga County",
-   "text": "The State Health Department lists UHS Twin Tier Home Health (see Broome, above) as serving Tioga County.[s10] Guthrie Home Health has an office in Waverly; see the Guthrie Home Health Waverly page for its numbers.[s7] Medicare's Care Compare tool lists agencies that serve your ZIP code.[s8]",
+   "name": "Tioga: nurse visits",
+   "text": "The state lists **Twin Tier Home Health** (UHS Home Care, 607-763-8946) as serving Tioga.[s10][s11] **Guthrie Home Health** has a Waverly office; its page has the numbers.[s7]",
    "ids": [
     "TI-3686"
    ]
   },
   {
-   "name": "Jefferson County",
-   "text": "Jefferson County lists two Medicare-certified home health agencies: Jefferson County Public Health, 315-786-3720, and Samaritan Home Health, 315-782-0415.[s9] If you have Medicaid (managed or straight), you may qualify for home care services through the Jefferson County Department of Social Services.[s9]",
+   "name": "Jefferson: nurse visits",
+   "text": "**Jefferson County Public Health** certified home care, 315-786-3720; Long Term Health Care, 315-786-3773.[s17] **Samaritan Home Health**, 315-782-0415.[s9][s17]",
    "ids": [
     "JE-4691",
     "JE-9368",
     "JE-3129",
     "JE-10592",
-    "JE-4820",
     "JE-4692"
-   ]
-  },
-  {
-   "name": "Licensed home care agencies (aides)",
-   "text": "The other agencies listed here mainly provide home health aides and personal care, paid by Medicaid, long-term care insurance or out of pocket. For how to get an aide through Medicaid, CDPAP or EISEP, see the home care aides page. Call each agency to ask about cost, insurance and waitlists.",
-   "ids": [
-    "P-1249",
-    "P-17140",
-    "P-17086",
-    "P-17108",
-    "P-17111",
-    "P-853",
-    "P-25747",
-    "P-17114",
-    "P-7430",
-    "P-17117",
-    "P-28543",
-    "TI-4753",
-    "JE-3061",
-    "JE-3796",
-    "JE-4688",
-    "JE-3528",
-    "JE-1559",
-    "JE-10501",
-    "JE-7472",
-    "JE-4690"
    ]
   }
  ],
  "locations": [],
- "help": [
-  "Ask your doctor or the hospital discharge planner for a home health referral. They place the order.[s2]",
-  "If home health services are ending, the agency should give you a written notice. You can ask about an appeal.[s8]"
- ],
- "what_to_bring": [
-  "Insurance cards (Medicare, Medicaid or plan card).",
-  "A list of your medicines and doctors.",
-  "Your hospital discharge papers, if you were just in the hospital."
- ],
- "situations": [
-  "home-care-aides-and-cdpap",
-  "medicare-counseling-and-cost-help",
-  "medical-equipment-loan-closets",
-  "therapy-pt-ot-speech-chiropractic",
-  "hospice-and-end-of-life-care"
- ],
- "call_ahead": [
-  "Which towns each agency serves.",
-  "Each aide agency's cost and insurance."
- ],
+ "help": [],
+ "what_to_bring": [],
+ "situations": [],
+ "call_ahead": "Which towns each agency serves, cost, insurance and waitlists.",
  "sources": [
   {
    "t": "Medicare — Home health services (Part A and B; you pay nothing; skilled nursing examples)",
@@ -194,9 +153,181 @@
    "checked": "2026-12-23"
   },
   {
-   "t": "Resource Hub listing research notes, December 2026",
-   "kind": "crew packet (DAN APPROVED)",
-   "checked": "2026-12-23"
+   "t": "NY State Health Department: certified home health agencies and counties served",
+   "url": "https://profiles.health.ny.gov/home_care/counties_served?type=CHHA",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Broome Office for Aging: home health care agencies (June 2025)",
+   "url": "http://broomecountyny.gov/wp-content/uploads/dept/senior/OFA%20Masters/HOME%20HEALTH%20CARE%20AGENCIES%20Chart%20June%202025.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY State Health Department: home care providers in Broome",
+   "url": "https://profiles.health.ny.gov/home_health/counties_served/Broome",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "UHS: skilled nursing at home",
+   "url": "https://www.nyuhs.org/care-treatment/home-care/skilled-nursing-at-home",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY health facility record: St. Louise Manor home care",
+   "url": "https://opengovny.com/health-facility/12926",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Better Business Bureau: iCare Adult Services",
+   "url": "https://prod.bbb.org/us/ny/port-crane/category/senior-services",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NY State Health Department: home care agency directory",
+   "url": "https://profiles.health.ny.gov/directory/home_healths",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Jefferson Office for the Aging: Guide to Services 2026",
+   "url": "https://www.jeffersoncountyny.gov/media/Office%20for%20Aging/guide-to-services-2026.pdf",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Jefferson County NY Connects",
+   "url": "https://www.jeffersoncountyny.gov/departments/Officefortheaging/ny-connects",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Jefferson DSS: adult home care services",
+   "url": "https://www.jeffersoncountyny.gov/departments/SocialServices/adult-services",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "U.S. Care Systems",
+   "url": "http://uscaresystems.com/",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "CareGivers: Watertown home care",
+   "url": "https://caregivershomecare.com/locations/home-care-in-watertown-ny",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Yellow Pages: Watertown home health listings",
+   "url": "https://www.yellowpages.com/watertown-ny/home-health-agencies",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "NPI provider record: Carthage Care at Home",
+   "url": "https://npifinder.com/1982742631/carthage-care-at-home",
+   "kind": "org",
+   "checked": "Dec 29, 2026"
+  },
+  {
+   "t": "Jefferson County: home healthcare services (referral forms)",
+   "url": "https://www.jeffersoncountyny.gov/home-healthcare-services",
+   "kind": "gov",
+   "checked": "Dec 29, 2026"
   }
- ]
+ ],
+ "sections": [
+  {
+   "id": "start",
+   "h": "Start here",
+   "items": [
+    "**Ask your doctor or the hospital discharge planner for a home health referral.** A provider has to order it.[s2]",
+    "**Don't know where to begin? Broome:** NY Connects, 607-778-2278.[s11]"
+   ]
+  },
+  {
+   "id": "who",
+   "h": "Paying for an aide",
+   "items": [
+    "**Jefferson, with Medicaid:** DSS home care, 315-782-3242. It authorizes aides from U.S. Care Systems and CareGivers, or you hire your own through CDPAP.[s19]",
+    "**Jefferson, 60+ without Medicaid:** ask the Office for the Aging about EISEP, (315) 785-3191.[s17]",
+    "**Broome:** NY Connects can point you to programs that help with cost, 607-778-2278.[s11]"
+   ]
+  },
+  {
+   "id": "steps",
+   "h": "Step by step",
+   "items": [
+    "**1. See your provider face to face.** They certify that you need home health.[s2]",
+    "**2. Check you qualify for Medicare:** you need part-time or intermittent skilled care and be homebound.[s3]",
+    "**3. Pick a certified agency.** Ask if it serves your town.[s8]",
+    "**4. Ask what Medicare will pay** before care starts.[s4]"
+   ]
+  },
+  {
+   "id": "bring",
+   "h": "What to have ready",
+   "items": [
+    "**Your provider's order** for home health, needed before care starts, and your insurance card.[s2]",
+    "**Jefferson County Public Health:** its referral form, plus a face-to-face form if you have Medicare.[s24]"
+   ]
+  },
+  {
+   "id": "else",
+   "h": "Home aide agencies (bathing, dressing, housework)",
+   "items": [
+    "**Broome: All Metro Health Care,** 607-777-9891.[s11]",
+    "**Broome: CareGivers,** Johnson City, 607-770-1125.[s11]",
+    "**Broome: Interim HealthCare,** Johnson City, 607-722-6461. Its home care is licensed.[s11][s12]",
+    "**Broome and Tioga: Stafkings,** 607-772-8080.[s11][s12]",
+    "**Broome: UMH At Home** (United Methodist at Home), 607-775-6410.[s11]",
+    "**Broome: St. Louise Manor** licensed home care, 607-724-4000.[s14]",
+    "**Broome: Professional Home Care** (UHS), Johnson City, 607-763-5600. It is a licensed agency.[s6][s12]",
+    "**Broome: iCare Adult Services,** 607-283-5176.[s15]",
+    "**Broome: At Home Care Partners,** Oneonta, 607-432-7924. Listed by the state for Broome.[s12][s16]",
+    "**Jefferson: CareGivers,** Watertown, (315) 788-3269.[s21][s17]",
+    "**Jefferson: U.S. Care Systems,** (315) 755-2258.[s20]",
+    "**Jefferson: Seniors Helping Seniors,** (315) 405-4950.[s17][s18]",
+    "**Jefferson: Carthage Care at Home,** 315-771-6570.[s23]",
+    "**Jefferson: Marra's Homecare,** 315-788-8280, is listed with oxygen and medical equipment. Ask if it sends aides.[s22]"
+   ]
+  },
+  {
+   "id": "situations",
+   "h": "If this is you",
+   "items": [
+    "[Home care](https://broome.resourcehubs.org/situations/guide/home-care.html)",
+    "[Leaving the hospital](https://broome.resourcehubs.org/situations/guide/hospital-discharge.html)",
+    "[Caring for someone](https://broome.resourcehubs.org/situations/guide/caregiver.html)",
+    "[Medicare help](https://broome.resourcehubs.org/situations/guide/medicare-help.html)"
+   ]
+  },
+  {
+   "id": "ifnot",
+   "h": "What if this doesn't work?",
+   "items": [
+    "**Services ending?** The agency should give a written notice. Ask about an appeal.[s8]",
+    "**Agency is full or won't take you?** Try another from the county list, or call NY Connects in Broome, 607-778-2278.[s11]",
+    "**Not homebound?** Medicare home health requires it.[s3] For aide help, use the agencies listed above."
+   ]
+  },
+  {
+   "id": "related",
+   "h": "Related help",
+   "items": [
+    "[Home care aides and CDPAP](https://broome.resourcehubs.org/org/home-care-aides-and-cdpap.html)",
+    "[Medicare counseling](https://broome.resourcehubs.org/org/medicare-counseling-and-cost-help.html)",
+    "[Equipment loan closets](https://broome.resourcehubs.org/org/medical-equipment-loan-closets.html)",
+    "[Hospice and end-of-life care](https://broome.resourcehubs.org/org/hospice-and-end-of-life-care.html)"
+   ]
+  }
+ ],
+ "reverify_by": "Mar 29, 2027"
 }
