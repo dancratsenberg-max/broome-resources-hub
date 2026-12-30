@@ -31,6 +31,24 @@ def parse(path):
         for n in range(a, b + 1):
             q = f'Q{n}'
             rows.append({'card': card, 'q': q, 'question': qs.get(q, ''), 'marks': marks.get(q, ''), 'answer': ans, 'url': url if '://' in url or not url else 'https://' + url, 'quote': quote, 'file': path.split('/')[-1]})
+    # headed-bullet form (Sally, Dec 30 evening): a header line "174 · P-14444 · Name", then "- Q1 (label): answer — "words"",
+    # with the site name on the next line or not at all. No address given: 'url' stays empty and the check treats it as a lead
+    # unless CARD_SITE fills it in (see qa_site below).
+    cur = None; L = t.split('\n')
+    for i, line in enumerate(L):
+        h = re.match(r'^\s*(?:#+\s*)?(?:\d+\s*[·.\-–]\s*)?([A-Z]{1,3}-[A-Za-z0-9]+)\s*[·—–-]\s+\S', line)
+        if h and '|' not in line: cur = h.group(1); continue
+        m = re.match(r'^\s*[-*•·]\s*Q(\d+)(?:\s*[–-]\s*Q?(\d+))?\s*(?:\([^)]*\))?\s*[:—–-]\s*(.+)$', line)
+        if not (m and cur): continue
+        a, b, rest = int(m.group(1)), int(m.group(2) or m.group(1)), m.group(3).strip()
+        qm = re.findall(r'["“]([^"”]{6,})["”]', rest); quote = qm[-1].strip() if qm else ''
+        um = re.search(r'\((https?://[^\s)]+)\)', rest); url = um.group(1) if um else ''
+        nxt = L[i + 1].strip() if i + 1 < len(L) else ''
+        if not url and re.fullmatch(r'(?:[A-Za-z0-9-]+\.)+[A-Za-z]{2,}', nxt): url = 'https://' + nxt.lower()
+        ans = re.split(r'\s+[—–]\s+["“]', rest)[0].strip()
+        for n in range(a, b + 1):
+            q = f'Q{n}'
+            rows.append({'card': cur, 'q': q, 'question': qs.get(q, ''), 'marks': marks.get(q, ''), 'answer': ans, 'url': url, 'quote': quote, 'file': path.split('/')[-1]})
     return rows
 if __name__ == '__main__':
     out = []
