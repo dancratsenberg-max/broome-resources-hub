@@ -9,8 +9,9 @@ ANSWERS.json is a list of rows: {"card": "JE-0022", "q": "Q3", "answer": "...", 
   OK           the quote is on that page, on the card's own site
   NOT STATED   the filler said the site does not say (kept: it becomes the call-ahead question)
   RULE         a rights or benefits question, answered once from the state's text, not per card
-  NO QUOTE     an answer with no quoted words or no page address: dropped
-  NOT ON PAGE  the page was read and the quoted words are not there: dropped
+  LEAD         an answer with no copied words from the site: not used; the site gets harvested and the question re-asked from its text
+  NOT ON PAGE  the site's pages were read and the quoted words are on none of them: dropped
+               (a full page address is not required: the site name is enough, every page read from that site is searched)
   NOT OWN SITE the page is not on the card's own site (directory, review site, another place): dropped
   NOT READ     the page has not been read yet (or showed a robot check): put it on a harvest list, then check again
 Exit code 1 if any row is NOT ON PAGE or NOT OWN SITE."""
@@ -33,6 +34,13 @@ def page_text(url):
     if not f: return None
     t = open(f, encoding='utf-8').read()
     return None if H.BLOCKED.search(t[:1500]) else t
+
+
+def site_pages(url):
+    """every address already read from the same site as url"""
+    page_text('')                                  # fill the index
+    h = H.host(url)
+    return [u for u in _TEXT if H.host(u) == h]
 
 
 def norm(s):
@@ -71,11 +79,22 @@ def check(rows):
         a, u, q = str(x.get('answer') or '').strip(), str(x.get('url') or '').strip(), str(x.get('quote') or '').strip()
         if a.upper().startswith('NOT STATED') or not a: v = 'NOT STATED'
         elif a.upper() == 'RULE': v = 'RULE'
-        elif not u.startswith('http') or len(q) < 8: v = 'NO QUOTE'
-        elif not own_site(x.get('card'), u, M): v = 'NOT OWN SITE'
+        elif len(q) < 8: v = 'LEAD'          # an answer with no copied words: a lead to check, never an answer (ruling Dec 30)
         else:
-            t = page_text(u)
-            v = 'NOT READ' if t is None else 'OK' if found(q, t) else 'NOT ON PAGE'
+            if u and not u.startswith('http'): u = 'https://' + u          # AI Mode often gives the site only ("example.org")
+            card_sites = [str((M.get(x.get('card')) or {}).get(k) or '') for k in ('website', 'source', 'checked_url')]
+            if not u: u = next((s for s in card_sites if s.startswith('http')), '')
+            if not u: v = 'LEAD'
+            elif not own_site(x.get('card'), u, M): v = 'NOT OWN SITE'
+            else:
+                t = page_text(u)
+                if t is not None and found(q, t): v = 'OK'
+                else:
+                    # the full page address is not required: look for the words on every page we have read from that site
+                    hit = next((pu for pu in site_pages(u) if found(q, page_text(pu) or '')), None)
+                    if hit: v, x = 'OK', dict(x, url=hit)
+                    elif t is None and not site_pages(u): v = 'NOT READ'
+                    else: v = 'NOT ON PAGE'
         out.append(dict(x, verdict=v))
     return out
 
@@ -85,7 +104,7 @@ if __name__ == '__main__':
     res = check(json.load(open(sys.argv[1], encoding='utf-8')))
     c = collections.Counter(r['verdict'] for r in res)
     L = [f'# Question-fill check: {len(res)} answers', '', ' · '.join(f'{k} {v}' for k, v in c.most_common()), '']
-    for v in ('NOT ON PAGE', 'NOT OWN SITE', 'NO QUOTE', 'NOT READ'):
+    for v in ('NOT ON PAGE', 'NOT OWN SITE', 'LEAD', 'NOT READ'):
         for r in res:
             if r['verdict'] == v: L.append(f'- {v}: {r.get("card")} {r.get("q")}: "{str(r.get("answer"))[:70]}" | {r.get("url")} | "{str(r.get("quote"))[:90]}"')
     need = sorted({r['url'] for r in res if r['verdict'] == 'NOT READ'})
