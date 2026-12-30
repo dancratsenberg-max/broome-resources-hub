@@ -87,7 +87,12 @@ for _slug, _sp in ALLSPECS.items():
 
 def render(sp, slug=None):
     ids = sp.get('listing_ids', [])
-    ib = ''.join(f'<tr><th>{e(k)}</th><td>{rich(v) if not str(v).startswith("http") else f"<a href=\"{e(v)}\">{e(re.sub(r"^https?://(www\\.)?", "", v).rstrip("/"))}</a>"}</td></tr>' for k, v in sp['infobox'])
+    def _ibv(v):  # Dec 30: a web address followed by words links only the address
+        v = str(v); m = re.match(r'(https?://[^\s,;]+)(.*)$', v, re.S)
+        if not m: return rich(v)
+        u = m.group(1).rstrip('.'); rest = m.group(2)
+        return f'<a href="{e(u)}">{e(re.sub(r"^https?://(www\\.)?", "", u).rstrip("/"))}</a>' + (rich(rest) if rest.strip() else '')
+    ib = ''.join(f'<tr><th>{e(k)}</th><td>{_ibv(v)}</td></tr>' for k, v in [((r.get('k', ''), r.get('v', '')) if isinstance(r, dict) else r) for r in sp['infobox']])
     secs = []
     toc = []
     def add(id_, h, body):
@@ -127,7 +132,7 @@ def render(sp, slug=None):
     if sp.get('help'):
         add('help', 'How to get help', '<ol>' + ''.join(f'<li>{rich(i)}</li>' for i in sp['help']) + '</ol>')
     if sp.get('call_ahead'):
-        secs.append('<div class="call"><b>Call ahead:</b> ' + ' '.join(rich(c) for c in sp['call_ahead']) + '</div>')
+        secs.append('<div class="call"><b>Call ahead:</b> ' + ' '.join(rich(c) for c in ([sp['call_ahead']] if isinstance(sp['call_ahead'], str) else sp['call_ahead'])) + '</div>')
     rel = {}
     for i in ids:
         rel.update(guides.get(i, {}))
