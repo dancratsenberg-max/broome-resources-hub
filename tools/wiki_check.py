@@ -39,7 +39,7 @@ PLAIN = {'action': 'no clickable outside link in the body (put the official appl
          'steps': 'no "Step by step" section (id: steps)',
          'bring': 'no "What to bring or expect" (id: bring), and no question to ask when calling',
          'fallback': 'no "What if this doesn\'t work?" section (id: if-not-work)',
-         'situations': 'no link to a Hub situation guide (/situations/guide/...)',
+         'situations': 'no situation guide is attached to its cards (name the situations it answers in your log so they get attached)',
          'named': 'a card on listing_ids is never named in the body; every card gets its own line',
          'cited': 'body lines with no [sN] source mark, or a mark that points at no source',
          'sources': 'no source with a web address',
