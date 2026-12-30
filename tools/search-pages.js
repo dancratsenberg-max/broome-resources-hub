@@ -10,15 +10,24 @@ function norm(s){return String(s||'').toLowerCase().normalize('NFKD').replace(/[
 function stem(w){if(w.length<5)return w.length>3?w.replace(/s$/,''):w;var v=w.replace(/(ies)$/,'y').replace(/(ing|ed|es|s)$/,'');return v.length>3?v:w}
 function toks(s){return norm(s).split(' ').filter(function(w){return w.length>1&&!STOP[w]}).map(stem)}
 var rows=null,loading=null;
-function load(){if(rows)return Promise.resolve();if(!loading)loading=fetch('/data/search-pages.json').then(function(r){if(!r.ok)throw Error();return r.json()}).then(function(a){rows=(Array.isArray(a)?a:[]).filter(function(r){return r&&typeof r.t==='string'&&typeof r.h==='string'&&/^[a-z0-9][a-z0-9\/._-]*\.html$/i.test(r.h)}).map(function(r){return {r:r,T:toks(r.t),X:toks(r.x)}})}).catch(function(){rows=[]});return loading}
+function load(){if(rows)return Promise.resolve();if(!loading)loading=fetch('/data/search-pages.json').then(function(r){if(!r.ok)throw Error();return r.json()}).then(function(a){rows=(Array.isArray(a)?a:[]).filter(function(r){return r&&typeof r.t==='string'&&typeof r.h==='string'&&/^[a-z0-9][a-z0-9\/._-]*\.html$/i.test(r.h)}).map(function(r){return {r:r,T:toks(r.t),X:toks(r.x),S:(Array.isArray(r.s)?r.s:[]).map(toks)}})}).catch(function(){rows=[]});return loading}
 function crisis(v){try{var U=window.BRHUrgent;return !!(U&&U.kind&&U.kind(v))}catch(e){return false}}
 function hit(set,w){for(var i=0;i<set.length;i++){var v=set[i];if(v===w||(w.length>4&&v.length>4&&(v.indexOf(w)===0||w.indexOf(v)===0)))return true}return false}
-function score(ws){var res=[];rows.forEach(function(p){var inT=0,inX=0;ws.forEach(function(w){if(hit(p.T,w))inT++;else if(hit(p.X,w))inX++});if(!inT)return;
+/* said(): the site's own list of things residents say (situations-all.json) is tied to each guide. A guide matches when ONE of its sentences holds the typed words. */
+function said(p,ws){var best=0,need=ws.length<=2?ws.length:Math.ceil(ws.length*0.6);for(var i=0;i<p.S.length;i++){var st=p.S[i],n=0;for(var j=0;j<ws.length;j++)if(hit(st,ws[j]))n++;if(n>=need){var v=n*2+2*n/Math.max(st.length,1);if(v>best)best=v}}return best}
+function score(ws){var res=[];rows.forEach(function(p){var inT=0,inX=0;ws.forEach(function(w){if(hit(p.T,w))inT++;else if(hit(p.X,w))inX++});
+  var cover0=inT/Math.max(p.T.length,1),need0=ws.length<=2?ws.length:Math.ceil(ws.length*0.6);
+  if(!inT||(inT+inX<need0&&cover0<1)||(ws.length>1&&inT<2&&cover0<1)){var sv=p.S.length?said(p,ws):0;if(sv)res.push([sv,p.r,1]);return}
   var cover=inT/p.T.length,need=ws.length<=2?ws.length:Math.ceil(ws.length*0.6);
   if(inT+inX<need&&cover<1)return;               /* most of what was typed is on the page, or the whole title was typed */
   if(ws.length>1&&inT<2&&cover<1)return;          /* one shared word is not a match */
   res.push([inT*3+inX+cover*4+(p.r.k==='Answer'||p.r.k==='Step-by-step guide'?1.5:0),p.r])});
- res.sort(function(a,b){return b[0]-a[0]||a[1].t.length-b[1].t.length});return res.slice(0,5)}
+ res.sort(function(a,b){return b[0]-a[0]||a[1].t.length-b[1].t.length});
+ var out=[],ns=0;res.forEach(function(a){if(out.length>=5)return;if(a[2]){if(ns>=3)return;ns++}out.push(a)});   /* at most 3 matched only by a resident sentence */
+ if(out.length)return out;
+ /* nothing matched: a specific word (one that only a few guides' sentences use) can still point to its guide, e.g. "dementia", "diapers". At most 2. */
+ var cand=[];ws.forEach(function(w){if(w.length<5)return;var pg=[];rows.forEach(function(p){var n=0;for(var i=0;i<p.S.length;i++)if(p.S[i].indexOf(w)>=0)n++;if(n)pg.push([n,p.r])});if(pg.length&&pg.length<=6)cand=cand.concat(pg)});
+ cand.sort(function(a,b){return b[0]-a[0]});var seen={};return cand.filter(function(a){if(seen[a[1].h])return false;seen[a[1].h]=1;return true}).slice(0,2)}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 var seq=0,timer=null;
 function run(){var text=q.value.trim(),my=++seq;box.innerHTML='';if(!text||crisis(text))return;var ws=toks(text);if(!ws.length)return;
