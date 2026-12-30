@@ -1,0 +1,6 @@
+# Second-pass TIO B010 (TSP-289–293) — VERIFIED situation doors (2 of 5) — Rita — Dec 29, 2026
+
+Second pass on Tioga SIT unverified leads, researched by Frank, desk-booked by Rita Dec 29, 2026, KeeperGate. Doors below proved on provider/official page in second pass; check date Dec 29, 2026 per door. Remaining 3 filed Unverified/Tioga. Guardrails: no 911/988 in job lines below (no crisis/mental-health/overdose page); no Veterans Crisis Line/741741/838255; no home addresses/confidential locations/staff names; Dan's holds withheld by reference, none named; hard-reject pairs absent.
+
+- TSP-290 [TIO-SIT-B012 JOB-25] My housing fell through the day I was supposed to move in — Tioga County DSS, 607-687-8300 (Monday to Friday); Broome County DSS, 607-778-1100; Jefferson County DSS, 315-785-3000. Source: county DSS official pages (tiogacountyny.gov/departments/social-services, gobroomecounty.com/social-services, jeffersoncountyny.gov) — checked Dec 29, 2026.
+- TSP-293 [TIO-SIT-B012 JOB-31] I need help figuring out which court or office handles my problem — Tioga County Family Court clerk, 607-687-8600; Broome County Family Court clerk, 607-778-2130; Jefferson County Family Court clerk, 315-785-3100; NYS CourtHelp court locator (courthelp.ny.gov). Source: county clerk official pages and CourtHelp official page — checked Dec 29, 2026.

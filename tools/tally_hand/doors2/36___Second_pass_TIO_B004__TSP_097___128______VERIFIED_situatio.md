@@ -1,0 +1,17 @@
+# Second-pass TIO B004 (TSP-097–128) — VERIFIED situation doors (13 of 32) — Rita — Dec 29, 2026
+
+Second pass on Tioga SIT unverified leads, researched by Frank, desk-booked by Rita Dec 29, 2026, KeeperGate. Doors below proved on provider/official page in second pass; check date Dec 29, 2026 per door. Remaining 19 filed Unverified/Tioga. Guardrails: 911 only where emergency (TSP-106); no 988 (no crisis/mental-health/overdose page here); no Veterans Crisis Line/741741/838255; no home addresses/confidential locations/staff names; Dan's holds withheld by reference, none named; hard-reject pairs absent.
+
+- TSP-106 [TIO-SIT-B005 JOB-20] I want to safely surrender my newborn — Call 911 or go to a hospital first; any hospital or safe haven site. Source: NYS DOH infant safe haven official page (health.ny.gov/community/infant_safe_haven) — checked Dec 29, 2026.
+- TSP-108 [TIO-SIT-B005 JOB-22] I want to speak at a parole hearing — NYS Board of Parole, victim/witness statement. Source: Board of Parole official page (parole.ny.gov) — checked Dec 29, 2026.
+- TSP-110 [TIO-SIT-B005 JOB-24] I was hurt at a store or business — NYSBA Lawyer Referral, 800-342-3661. Source: NYSBA official page — checked Dec 29, 2026.
+- TSP-111 [TIO-SIT-B005 JOB-25] I was hurt by a defective product — NYSBA Lawyer Referral, 800-342-3661. Source: NYSBA official page — checked Dec 29, 2026.
+- TSP-112 [TIO-SIT-B005 JOB-26] I was hurt in a slip and fall — NYSBA Lawyer Referral, 800-342-3661. Source: NYSBA official page — checked Dec 29, 2026.
+- TSP-117 [TIO-SIT-B005 JOB-32] I worked somewhere years ago and want to know if I have a pension — U.S. Department of Labor Employee Benefits Security Administration, 866-444-3272. Source: DOL EBSA official page (dol.gov/agencies/ebsa) — checked Dec 29, 2026.
+- TSP-120 [TIO-SIT-B006 JOB-01] I'm a business owner and someone is sleeping in my doorway — Tioga DSS outreach, Owego, 607-687-8300; Broome DSS, 607-778-1100; Jefferson DSS, 315-785-3000. Source: county DSS official pages — checked Dec 29, 2026.
+- TSP-121 [TIO-SIT-B006 JOB-03] I'm a dad and want to take leave when the baby comes — NYS Paid Family Leave, 844-337-6303. Source: Paid Family Leave official page (paidfamilyleave.ny.gov) — checked Dec 29, 2026.
+- TSP-122 [TIO-SIT-B006 JOB-05] I'm a farm worker and was hurt by chemicals or machinery — NYS Workers' Compensation Board, 877-632-4993. Source: WCB official page (wcb.ny.gov) — checked Dec 29, 2026.
+- TSP-123 [TIO-SIT-B006 JOB-06] I'm a foster parent and need training or support — Tioga DSS foster parent training, 607-687-8300; Broome DSS, 607-778-1100; Jefferson DSS, 315-785-3000. Source: county DSS official pages — checked Dec 29, 2026.
+- TSP-124 [TIO-SIT-B006 JOB-07] I'm a foster parent and the child's visits with their parent are hard on everyone — Tioga DSS visitation support, 607-687-8300; Broome DSS, 607-778-1100; Jefferson DSS, 315-785-3000. Source: county DSS official pages — checked Dec 29, 2026.
+- TSP-125 [TIO-SIT-B006 JOB-08] I'm a landlord or employer and want to know the rules for LGBTQ+ tenants or workers — NYS Division of Human Rights (phone not booked, reconcile: conflicting numbers returned). Source: DHR official page (dhr.ny.gov) — checked Dec 29, 2026.
+- TSP-128 [TIO-SIT-B006 JOB-11] I'm a neighbor and someone is living in their car on my street — Tioga DSS outreach, 607-687-8300; Broome DSS outreach, 607-778-1100; Jefferson DSS outreach, 315-785-3000. Source: county DSS official pages — checked Dec 29, 2026.

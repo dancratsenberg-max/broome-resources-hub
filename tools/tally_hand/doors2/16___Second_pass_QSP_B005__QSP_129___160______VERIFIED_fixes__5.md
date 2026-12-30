@@ -1,0 +1,9 @@
+# Second-pass QSP B005 (QSP-129–160) — VERIFIED fixes (5 of 32) — Rita — Dec 29, 2026
+
+Second pass on Annabelle Jefferson B001–B012 unverified/thin doors, researched by Frank, desk-booked by Rita Dec 29, 2026, KeeperGate. Each fix names the guide Sarge has; fix bolded. Check date Dec 29, 2026 per door. Remaining 27 filed Unverified/Jefferson. Guardrails: no 911/988 in Verified job lines; no crisis-line bans breached; no home addresses/confidential locations/staff names; Dan's holds withheld by reference, none named; hard-reject pairs absent.
+
+- QSP-131 [JEF-SIT-B009 JOB-20] I'm a parent of a child in juvenile detention — guide: 2026-12-29 — Annabelle to Sarge — JEF-SIT-B009 situation guides (32).md — **Fix: Jefferson County Family Court / assigned counsel door.** Source: nycourts.gov — checked Dec 29, 2026.
+- QSP-133 [JEF-SIT-B009 JOB-23] I'm a parent working nights and need help with homework time — guide: 2026-12-29 — Annabelle to Sarge — JEF-SIT-B009 situation guides (32).md — **Fix: Flower Memorial Library, 315-785-7705.** Source: flowerlib.org — checked Dec 29, 2026.
+- QSP-144 [JEF-SIT-B010 JOB-13] I'm at the ER and staff won't let my support person stay — guide: 2026-12-29 — Annabelle to Sarge — JEF-SIT-B010 situation guides (32).md — **Fix: NYS Attorney General Health Care Helpline door (phone reconcile-flagged, not booked).** Source: ag.ny.gov/health-care — checked Dec 29, 2026.
+- QSP-146 [JEF-SIT-B010 JOB-16] I'm behind on my phone or internet bill — guide: 2026-12-29 — Annabelle to Sarge — JEF-SIT-B010 situation guides (32).md — **Fix: Lifeline discount door through your phone/internet provider.** Source: official Lifeline program page confirmed in return — checked Dec 29, 2026.
+- QSP-155 [JEF-SIT-B011 JOB-05] I'm in recovery and my eating is out of control — guide: 2026-12-29 — Annabelle to Sarge — JEF-SIT-B011 situation guides (32).md — **Fix: Overeaters Anonymous free meetings door.** Source: oa.org — checked Dec 29, 2026.

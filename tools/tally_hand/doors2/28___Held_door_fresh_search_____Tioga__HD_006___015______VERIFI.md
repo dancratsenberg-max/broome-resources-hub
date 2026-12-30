@@ -1,0 +1,6 @@
+# Held-door fresh search — Tioga (HD-006–015) — VERIFIED non-held situation doors (2 of 10) — Rita — Dec 29, 2026
+
+Fresh search for non-held doors on the 10 Tioga held-door-only jobs excluded from the second pass, researched by Frank, desk-booked by Rita Dec 29, 2026, KeeperGate. Doors below proved on provider/official page; check date Dec 29, 2026 per door. Remaining 8 filed Unverified/Tioga. Held doors withheld by reference, none named. Guardrails: 988 only on the mental-health line below; no Veterans Crisis Line/741741/838255 in job lines; no home addresses/confidential locations/staff names; hard-reject pairs absent.
+
+- HD-007 [TIO-SIT-B008 JOB-32] My loved one was murdered — Call or text 988 for crisis support; NYS Office of Victim Services, 1-800-247-8035; Tioga County Mental Hygiene, 607-687-8650. Source: OVS official page (ovs.ny.gov), Tioga County Mental Hygiene official page (tiogacountyny.gov/departments/mental-hygiene), 988lifeline.org — checked Dec 29, 2026.
+- HD-014 [TIO-SIT-B012 JOB-26] I'm moving out of the home we shared — If you are in immediate danger, call 911; NYS Office of Victim Services (relocation, moving and storage costs), 1-800-247-8035; LawNY Ithaca, 607-273-3667. Source: OVS official page (ovs.ny.gov), LawNY official page (lawny.org) — checked Dec 29, 2026.

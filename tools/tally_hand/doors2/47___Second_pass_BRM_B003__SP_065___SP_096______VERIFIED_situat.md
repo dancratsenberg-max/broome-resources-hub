@@ -1,0 +1,16 @@
+# Second-pass BRM B003 (SP-065–SP-096) — VERIFIED situation doors (12 of 32) — Rita — Dec 29, 2026
+
+Second pass over Broome SIT unverified leads (queue second-pass-brm-queue.md Block B003), researched by Frank, desk-booked conservatively by Rita Dec 29, 2026. Only these 12 settled on the provider's own/official page; the other 20 remain lead/NOT FOUND and are filed in Unverified — Broome. Guardrails: 911/988 on crisis, mental-health and overdose pages only (none in this batch); no Veterans Crisis Line, 741741 or 838255; no home addresses, confidential locations or staff names; Dan's holds withheld by reference, none named; hard-reject pairs absent.
+
+- SP-069 [BRM-SIT-B015 JOB-20] — I want to learn to drive — NYS DMV driver education and licensing — the statewide door for permits and driver education. Source: https://dmv.ny.gov/ — checked Dec 29, 2026.
+- SP-076 [BRM-SIT-B015 JOB-27] — I want to plant a tree or place a bench in their memory — Broome County Parks memorial trees/benches, 607-778-2193. Source: https://www.gobroomecounty.com/parks — checked Dec 29, 2026.
+- SP-077 [BRM-SIT-B015 JOB-28] — I want to send care packages to deployed troops — USO care packages, 1-888-484-3876 — the national door for deployed troops. Source: https://www.uso.org/ — checked Dec 29, 2026.
+- SP-079 [BRM-SIT-B015 JOB-30] — I want to serve on a disability advisory board — Southern Tier Independence Center (STIC), 135 E Frederick St, Binghamton, 607-724-2111 — connects people with disabilities to advisory boards. Source: https://stic.org/ — checked Dec 29, 2026.
+- SP-080 [BRM-SIT-B015 JOB-31] — I want to sing in a choir — Binghamton Downtown Singers, no-audition community choir. Source: https://binghamtondowntownsingers.org/ — checked Dec 29, 2026.
+- SP-082 [BRM-SIT-B016 JOB-02] — I want to start a small business and don't know the first step — Small Business Development Center at Binghamton University, 607-777-4024. Source: https://sbtierny.com/ — checked Dec 29, 2026.
+- SP-084 [BRM-SIT-B016 JOB-04] — I want to start a small business from home on a low income — SBDC at Binghamton University, 607-777-4024; Opportunities for Broome, 607-723-7411. Sources: https://sbtierny.com/ — checked Dec 29, 2026.
+- SP-086 [BRM-SIT-B016 JOB-06] — I want to start my own business with a disability — SBDC at Binghamton University, 607-777-4024; Southern Tier Independence Center, 607-724-2111. Sources: https://sbtierny.com/ ; https://stic.org/ — checked Dec 29, 2026.
+- SP-089 [BRM-SIT-B016 JOB-11] — I want to turn my side hustle into a real business — SBDC at Binghamton University, 607-777-4024; SUNY Broome. Source: https://sbtierny.com/ — checked Dec 29, 2026.
+- SP-091 [BRM-SIT-B016 JOB-13] — I want to write a letter to the editor or speak up — Press & Sun-Bulletin letters to the editor. Source: https://www.pressconnects.com/ — checked Dec 29, 2026.
+- SP-094 [BRM-SIT-B016 JOB-18] — I was bitten by a dog — Broome County Health Department, dog bite reporting, 607-778-2847. Source: https://www.gobroomecounty.com/health — checked Dec 29, 2026.
+- SP-095 [BRM-SIT-B016 JOB-19] — I was bitten by a dog and want to know my rights — NYS Bar Association Lawyer Referral, 1-800-342-3661. Source: https://nysba.org/ — checked Dec 29, 2026.

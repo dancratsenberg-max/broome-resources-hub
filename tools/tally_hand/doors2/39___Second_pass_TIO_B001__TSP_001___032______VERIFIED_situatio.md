@@ -1,0 +1,12 @@
+# Second-pass TIO B001 (TSP-001–032) — VERIFIED situation doors (8 of 32) — Rita — Dec 29, 2026
+
+Second pass on Tioga SIT unverified leads, researched by Frank, desk-booked by Rita Dec 29, 2026, KeeperGate. Doors below proved on provider/official page in second pass; check date Dec 29, 2026 per door. Remaining 24 filed Unverified/Tioga. Guardrails: 911/988 crisis/mental-health/overdose only (none printed here); no Veterans Crisis Line/741741/838255; no home addresses/confidential locations/staff names; Dan's holds withheld by reference, none named; hard-reject pairs absent.
+
+- TSP-006 [TIO-SIT-B001 JOB-12] I have a speech disability and need a communication device — TRAID assistive technology / communication devices — 800-624-2366. Source: traidny.org (NY TRAID program) — checked Dec 29, 2026.
+- TSP-009 [TIO-SIT-B001 JOB-16] I have to be out by 8 and nothing is open yet — County DSS same-day shelter door — Tioga DSS 607-687-8300; Broome DSS 607-778-1100; Jefferson DSS 315-785-3000. Source: county DSS official pages — checked Dec 29, 2026.
+- TSP-010 [TIO-SIT-B001 JOB-18] I just got housed and don't know how to keep it — County DSS housing-stability door — Tioga DSS 607-687-8300; Broome DSS 607-778-1100; Jefferson DSS 315-785-3000. Source: county DSS official pages — checked Dec 29, 2026.
+- TSP-012 [TIO-SIT-B001 JOB-22] I lost my spouse and my income dropped — County DSS benefits door after spouse's death — Tioga DSS 607-687-8300; Broome DSS 607-778-1100; Jefferson DSS 315-785-3000. Source: county DSS official pages — checked Dec 29, 2026.
+- TSP-025 [TIO-SIT-B002 JOB-07] I need a place that allows a live-in aide — Tioga Opportunities Housing, 607-687-0707, with HUD housing door. Source: Tioga Opportunities / HUD official pages — checked Dec 29, 2026.
+- TSP-026 [TIO-SIT-B002 JOB-10] I need a plan for my dialysis if there's a storm — NYSEG utility door for dialysis storm/outage planning (medical-equipment / life-support notification via utility). Source: NYSEG official page — checked Dec 29, 2026.
+- TSP-029 [TIO-SIT-B002 JOB-15] I need a public restroom or drinking water — Public libraries for restroom/drinking water — Coburn Free Library, Owego, 607-687-0130; Flower Memorial Library, Watertown, 315-785-7705; Broome public libraries. Source: library official pages — checked Dec 29, 2026.
+- TSP-031 [TIO-SIT-B002 JOB-19] I need a safe route to school for my kids — NYSED Pupil Transportation door / school district transportation office for safe route to school. Source: NYSED official page — checked Dec 29, 2026.

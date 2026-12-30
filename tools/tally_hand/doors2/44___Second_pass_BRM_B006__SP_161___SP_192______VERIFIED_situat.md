@@ -1,0 +1,21 @@
+# Second-pass BRM B006 (SP-161–SP-192) — VERIFIED situation doors (17 of 32) — Rita — Dec 29, 2026
+
+Second pass over Broome SIT unverified leads (queue second-pass-brm-queue.md Block B006), researched by Frank, desk-booked conservatively by Rita Dec 29, 2026. Only these 17 settled on the provider's own/official page; the other 15 remain lead/NOT FOUND (incl. SP-164/SP-181 Pride and Joy phone reconcile-flag) and are filed in Unverified — Broome. SP-174 Trevor Project booked as program page only, no crisis line booked. SP-176 verified with no phone booked (reconcile flag). Guardrails: 911/988 on crisis, mental-health and overdose pages only; no Veterans Crisis Line, 741741 or 838255; no home addresses, confidential locations or staff names; Dan's holds withheld by reference, none named; hard-reject pairs absent.
+
+- SP-161 [BRM-SIT-B019 JOB-21] — I'm going to a protest and want to stay safe — NYCLU know-your-rights. Source: https://www.nyclu.org/ — checked Dec 29, 2026.
+- SP-168 [BRM-SIT-B019 JOB-32] — I'm leaving and need to take my pet — Broome County Humane Society safekeeping program, 607-754-8722. Source: https://www.broomehumane.com/ — checked Dec 29, 2026.
+- SP-169 [BRM-SIT-B020 JOB-01] — I'm LGBTQ+ and live rural and feel alone — LGBT National Hotline, 888-843-4564. Source: https://www.lgbthotline.org/ — checked Dec 29, 2026.
+- SP-172 [BRM-SIT-B020 JOB-04] — I'm LGBTQ+ and struggling with who I am — LGBT National Coming Out Support Hotline, 888-688-5428; call or text 988 (mental-health/crisis). Source: https://www.lgbthotline.org/ — checked Dec 29, 2026.
+- SP-174 [BRM-SIT-B020 JOB-06] — I'm LGBTQ+ and was kicked out by my family — Trevor Project (program page only — no crisis line booked per guardrails); emergency call 911, crisis call or text 988. Source: https://www.thetrevorproject.org/ — checked Dec 29, 2026.
+- SP-176 [BRM-SIT-B020 JOB-08] — I'm living in a house that's still in a dead relative's name — Legal Aid Society of Mid-New York (no phone booked — reconcile flag). Source: https://lasmny.org/ — checked Dec 29, 2026.
+- SP-177 [BRM-SIT-B020 JOB-09] — I'm living with HIV and need care and support — NYSDOH AIDS Institute. Source: https://www.health.ny.gov/ — checked Dec 29, 2026.
+- SP-178 [BRM-SIT-B020 JOB-11] — I'm married to someone of the opposite sex and just realized I'm gay — LGBT National Coming Out Support Hotline. Source: https://www.lgbthotline.org/ — checked Dec 29, 2026.
+- SP-180 [BRM-SIT-B020 JOB-13] — I'm new here and don't know which numbers to call for what — United Way 2-1-1, 1-800-901-2180. Source: https://www.211.org/ — checked Dec 29, 2026.
+- SP-183 [BRM-SIT-B020 JOB-16] — I'm on the registry and need to know my reporting rules — NYS Division of Criminal Justice Services. Source: https://www.criminaljustice.ny.gov/ — checked Dec 29, 2026.
+- SP-184 [BRM-SIT-B020 JOB-17] — I'm parenting a young adult who won't move out — Broome County Family Court. Source: https://www.nycourts.gov/ — checked Dec 29, 2026.
+- SP-185 [BRM-SIT-B020 JOB-18] — I'm pregnant and can't stop throwing up — Your OB / UHS Wilson ER, 607-763-6311; call 911 if you cannot stay hydrated or feel faint. Source: https://www.uhs.net/ — checked Dec 29, 2026.
+- SP-186 [BRM-SIT-B020 JOB-21] — I'm pregnant and my job is too physical — NYS Division of Human Rights, 844-697-3471. Source: https://dhr.ny.gov/ — checked Dec 29, 2026.
+- SP-187 [BRM-SIT-B020 JOB-22] — I'm pregnant and my landlord or employer is treating me differently — NYS Division of Human Rights, 844-697-3471. Source: https://dhr.ny.gov/ — checked Dec 29, 2026.
+- SP-190 [BRM-SIT-B020 JOB-27] — I'm struggling with gender dysphoria — NYS Medicaid, 800-541-2831; LGBT National Hotline; call or text 988 (mental-health/crisis). Source: https://www.health.ny.gov/ ; https://www.lgbthotline.org/ — checked Dec 29, 2026.
+- SP-191 [BRM-SIT-B020 JOB-30] — I'm the only family member and the hospital needs a decision tonight — Hospital social worker / patient advocate. Source: https://www.health.ny.gov/ — checked Dec 29, 2026.
+- SP-192 [BRM-SIT-B020 JOB-31] — I'm thinking about bankruptcy — US Bankruptcy Court, Northern District of New York. Source: https://www.uscourts.gov/ — checked Dec 29, 2026.
