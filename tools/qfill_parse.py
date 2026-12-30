@@ -12,12 +12,15 @@ def parse(path):
     qs = {}
     for m in re.finditer(r'(?m)^\s*(Q\d+)\.\s*(.+?)\s*(?:[—-]\s*(?:CARD|PAGE|RULE|FILTER)[A-Z ,/\[\]]*)?\s*$', t):
         qs.setdefault(m.group(1), re.sub(r'\s*\[(?:CARD|PAGE|RULE|FILTER)(?:[ ,/]+(?:CARD|PAGE|RULE|FILTER))*\]', '', m.group(2)).strip())
+    marks = {}
+    for m in re.finditer(r'(?m)^\s*(Q\d+)\.\s*(.+)$', t):
+        marks.setdefault(m.group(1), ' '.join(sorted(set(re.findall(r'\b(CARD|PAGE|RULE|FILTER)\b', m.group(2))))))
     rows = []
     for line in t.split('\n'):
         c = [x.strip() for x in line.strip().strip('|').split('|')]
         if len(c) < 3 or not re.fullmatch(r'[A-Z]+-[A-Za-z0-9]+', c[0]) or not re.fullmatch(r'Q\d+', c[1]): continue
         c += [''] * (5 - len(c))
-        rows.append({'card': c[0], 'q': c[1], 'question': qs.get(c[1], ''), 'answer': c[2], 'url': c[3], 'quote': c[4].strip().strip('"“”').strip(), 'file': path.split('/')[-1]})
+        rows.append({'card': c[0], 'q': c[1], 'question': qs.get(c[1], ''), 'marks': marks.get(c[1], ''), 'answer': c[2], 'url': c[3], 'quote': c[4].strip().strip('"“”').strip(), 'file': path.split('/')[-1]})
     return rows
 if __name__ == '__main__':
     out = []

@@ -3099,7 +3099,8 @@
     "Holds a NYS Department of Health food service permit (food service establishment); last inspected 2026-11-10."
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "refresh_card": true
  },
  {
   "id": "P-069",
@@ -226648,7 +226649,8 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "refresh_card": true
  },
  {
   "id": "P-15148",
@@ -663467,7 +663469,27 @@
   "address_was": "389 Upper Oakwood Avenue, Elmira, NY 14901",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Dec 29, 2026: corrected from https://communityopportunities.binghamton.edu/organizations/283"
+  "fix_note": "Dec 29, 2026: corrected from https://communityopportunities.binghamton.edu/organizations/283",
+  "qa": [
+   {
+    "q": "What do they teach (basic cooking on a budget, canning/preserving, diabetic/heart-healthy meals, kid-friendly snacks)?",
+    "a": "Healthy recipes, cooking demonstrations, and food tastings featuring fruits and vegetables.",
+    "src": "https://foodbankst.org/wp-content/uploads/15-FSTNY-0818-N.pdf",
+    "read": "Dec 30, 2026"
+   },
+   {
+    "q": "Do I have to live in a specific county or town?",
+    "a": "Serves Broome, Chemung, Schuyler, Steuben, Tioga, and Tompkins counties.",
+    "src": "https://foodbankst.org/",
+    "read": "Dec 30, 2026"
+   }
+  ],
+  "qa_ask": [
+   "What do I get to take home (leftover food, free groceries, recipes, kitchen tools)?",
+   "What do I need to bring with me (apron, containers, ingredients, ID)?",
+   "Do they cover special diets like diabetic, low-sodium, halal, kosher, or food allergies?",
+   "Who is allowed to take the class?"
+  ]
  },
  {
   "id": "P-25808",
@@ -708731,7 +708753,8 @@
   ],
   "date_checked": "",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "refresh_card": true
  },
  {
   "id": "P-26879",
@@ -708768,7 +708791,8 @@
   "overview": "VINES’s Community Compost Program is listed as a program in Binghamton, New York.",
   "checked_url": "https://vinesgardens.org/programs/communitygardens/compost/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "refresh_card": true
  },
  {
   "id": "P-2688",
@@ -708851,7 +708875,8 @@
   "website_parent": "https://vinesgardens.org/",
   "overview": "The page is titled “Binghamton Farm Share Around the Corner.”",
   "checked_url": "https://vinesgardens.org/binghamton-farm-share-around-the-corner/",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "refresh_card": true
  },
  {
   "id": "P-26881",
@@ -708889,7 +708914,8 @@
   "overview": "Green Thumb Workshop Series is a VINES workshop series. The provided site text identifies the series but gives no further details about its activities.",
   "checked_url": "https://vinesgardens.org/programs/green-thumb-educational-series/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "refresh_card": true
  },
  {
   "id": "P-26882",
@@ -746893,7 +746919,8 @@
    "Cooking skills and recipes",
    "Guidance on physical activity and healthy eating"
   ],
-  "checked_url": "https://cce.cornell.edu/broome-county/expanded-food-nutrition-education-program-efnep"
+  "checked_url": "https://cce.cornell.edu/broome-county/expanded-food-nutrition-education-program-efnep",
+  "refresh_card": true
  },
  {
   "id": "P-376",
@@ -748583,7 +748610,8 @@
    "Workforce development"
   ],
   "checked_url": "https://cce.cornell.edu/broome-county/programs-education",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true
  },
  {
   "id": "P-407",
@@ -996342,7 +996370,26 @@
    "food-assistance--community-gardens-and-growing"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "qa": [
+   {
+    "q": "What do they provide (tools, water, soil, seeds, raised beds) and what do I have to buy myself?",
+    "a": "Free seed packets (up to 5 per visit), plant cuttings (1 per species per visit), and 25 reservable themed Seed Boxes in March with seeds, starter soil, stakes, and egg-carton planters.",
+    "src": "https://www.vestalpubliclibrary.org/grow",
+    "read": "Dec 30, 2026"
+   },
+   {
+    "q": "What are the rules on what I can grow (no tall plants, organic only, no invasive plants)?",
+    "a": "Only organic seeds or leftover commercial packets are accepted for donations.",
+    "src": "https://www.vestalpubliclibrary.org/grow",
+    "read": "Dec 30, 2026"
+   }
+  ],
+  "qa_ask": [
+   "Do I have to live in that specific town, neighborhood, or county?",
+   "Is it on a bus route?"
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-27360",
@@ -1015082,7 +1015129,26 @@
   "fallbackFor": "",
   "shelves": [],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "qa": [
+   {
+    "q": "What kind of food do they actually give out (canned goods, fresh produce, meat, dairy, hot meals)?",
+    "a": "They provide vouchers for fruits and vegetables at local markets, stands, grocers, and farm shares rather than handing out food directly.",
+    "src": "https://rhnscny.org/food/",
+    "read": "Dec 30, 2026"
+   },
+   {
+    "q": "Who is allowed to get food here?",
+    "a": "Patients referred by healthcare providers across the Southern Tier with qualifying heart or diabetes conditions can join the voucher program.",
+    "src": "https://rhnscny.org/food/",
+    "read": "Dec 30, 2026"
+   }
+  ],
+  "qa_ask": [
+   "What do I need to bring with me to get food?",
+   "Do they check income or require proof of low income?"
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-27772",
