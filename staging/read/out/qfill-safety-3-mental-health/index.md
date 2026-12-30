@@ -7,7 +7,7 @@ Read 92 of 101 pages. Failed: 9. Not tried yet: 0.
 - OK — https://chowc.org/our-programs/ → 003-chowc-org-our-programs.md
 - OK — https://www.sorestcounseling.com/services → 004-sorestcounseling-com-services.md
 - OK — https://samaritancounseling.org/our-counselors/ → 005-samaritancounseling-org-our-counselors.md
-- FAILED (page gone: error 403) — https://www.sskytherapy.com/appointment
+- FAILED (HTTP 401) — https://www.sskytherapy.com/appointment
 - OK — https://brandywestbeytherapy.com/ → 007-brandywestbeytherapy-com.md
 - OK — https://presentlyprocessing.com/meet-us/ → 008-presentlyprocessing-com-meet-us.md
 - FAILED (URL can't contain control characters. '/https://riverhospital.org/images/documents/patient-accounting/Appendix A - Provi) — https://riverhospital.org/images/documents/patient-accounting/Appendix A - Provider List.pdf
@@ -15,7 +15,7 @@ Read 92 of 101 pages. Failed: 9. Not tried yet: 0.
 - OK — https://nacg.org/ → 011-nacg-org.md
 - OK — https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp → 012-ptsd-va-gov-appvid-mobile-ptsdcoach-app-asp.md
 - OK — https://guthrie.org → 013-guthrie-org.md
-- FAILED (page gone: error 403) — https://www.guthrie.org/classes-events/camp-hope-kids
+- FAILED (HTTP 401) — https://www.guthrie.org/classes-events/camp-hope-kids
 - OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=47124 → 015-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-47124.md
 - OK — https://www.guthrie.org/services-treatments/advanced-care-traumatic-experiences → 016-guthrie-org-services-treatments-advanced-care-traumatic-experiences.md
 - OK — https://www.guthrie.org/locations/hospice-vestal → 017-guthrie-org-locations-hospice-vestal.md
@@ -28,7 +28,7 @@ Read 92 of 101 pages. Failed: 9. Not tried yet: 0.
 - OK — https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline → 024-mchb-hrsa-gov-programs-impact-national-maternal-mental-health-hotline.md
 - OK — https://guthrie.tricare.mil/Health-Services/Primary-Care → 025-guthrie-tricare-mil-health-services-primary-care.md
 - OK — https://health.mil/inTransition → 026-health-mil-intransition.md
-- FAILED (HTTP 422) — http://mhajc.org
+- FAILED (HTTP 401) — http://mhajc.org
 - OK — https://www.jeffersoncountyny.gov/departments/communityservices → 028-jeffersoncountyny-gov-departments-communityservices.md
 - OK — https://omh.ny.gov/omhweb/facilities/slpc/ → 029-omh-ny-gov-omhweb-facilities-slpc.md
 - OK — https://www.tiogacountyny.com → 030-tiogacountyny-com.md
@@ -40,18 +40,18 @@ Read 92 of 101 pages. Failed: 9. Not tried yet: 0.
 - OK — https://nysba.org/lawyer-assistance-program/ → 036-nysba-org-lawyer-assistance-program.md
 - OK — https://giveanhour.org/peersupport/ → 037-giveanhour-org-peersupport.md
 - OK — https://catholiccharitiesbc.org/programs/adults → 038-catholiccharitiesbc-org-programs-adults.md
-- FAILED (HTTP 422) — https://www.nypeerspecialist.org
+- FAILED (HTTP 401) — https://www.nypeerspecialist.org
 - OK — https://mhast.org/programs-and-services/sunrise-wellness-center/ → 040-mhast-org-programs-and-services-sunrise-wellness-center.md
-- FAILED (HTTP 422) — https://foundation.strongstepsbh.com/about/
+- FAILED (HTTP 401) — https://foundation.strongstepsbh.com/about/
 - OK — https://strongstepsbh.org/holiday-for-hope-giving-tree-guide/ → 042-strongstepsbh-org-holiday-for-hope-giving-tree-guide.md
-- FAILED (page gone: error 403) — https://naminys.org
+- FAILED (HTTP 401) — https://naminys.org
 - OK — https://www.aspirehope.org/our-services → 044-aspirehope-org-our-services.md
 - OK — https://www.catholiccharitiesbc.org/programs/mental-health → 045-catholiccharitiesbc-org-programs-mental-health.md
 - OK — https://www.ftnys.org → 046-ftnys-org.md
 - OK — https://lgbthotline.org/national-hotline/ → 047-lgbthotline-org-national-hotline.md
 - OK — https://translifeline.org/la-extension-en-espanol-de-la-linea-directa-de-trans-lifeline-se-lanza-el-1-de-julio-trans-lifelines-hotline-is-going-bilingual/ → 048-translifeline-org-la-extension-en-espanol-de-la-linea-directa-de-trans-lifeline-.md
 - OK — https://www.nami.org → 049-nami-org.md
-- FAILED (HTTP 403) — https://www.yellowpages.com/clayton-ny/mip/transitional-living-services-of-northern-new-york-18265921
+- FAILED (HTTP 401) — https://www.yellowpages.com/clayton-ny/mip/transitional-living-services-of-northern-new-york-18265921
 - OK — http://pwcnny.org/ → 051-pwcnny-org.md
 - OK — https://www.namistlawrencejeffersoncountiesny.org/contact → 052-namistlawrencejeffersoncountiesny-org-contact.md
 - OK — https://rehab.org/service/warm-line → 053-rehab-org-service-warm-line.md
@@ -96,7 +96,7 @@ Read 92 of 101 pages. Failed: 9. Not tried yet: 0.
 - OK — https://samaritanhealth.com/service/behavioral-health/ → 092-samaritanhealth-com-service-behavioral-health.md
 - OK — https://samaritanhealth.com/staff/sadaqat-n-khan-md/ → 093-samaritanhealth-com-staff-sadaqat-n-khan-md.md
 - OK — https://omh.ny.gov/omhweb/facilities/elpc/ → 094-omh-ny-gov-omhweb-facilities-elpc.md
-- FAILED (HTTP 422) — https://tlsnny.com
+- FAILED (HTTP 401) — https://tlsnny.com
 - OK — https://rehab.org/county/tioga-county → 096-rehab-org-county-tioga-county.md
 - OK — https://www.yourlifeyourvoice.org/Pages/home.aspx → 097-yourlifeyourvoice-org-pages-home-aspx.md
 - OK — https://chowc.org/ → 098-chowc-org.md

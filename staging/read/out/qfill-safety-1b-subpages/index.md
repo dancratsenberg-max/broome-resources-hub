@@ -20,7 +20,7 @@ Read 186 of 194 pages. Failed: 8. Not tried yet: 0.
 - OK — https://broomecountyny.gov/services-menu → 016-broomecountyny-gov-services-menu.md
 - OK — https://broomecountyny.gov/contact-menu → 017-broomecountyny-gov-contact-menu.md
 - OK — https://broomecountyny.gov/building-locations → 018-broomecountyny-gov-building-locations.md
-- FAILED (page gone: error 404) — https://broomecountyny.gov/webform/feedback
+- FAILED (HTTP 401) — https://broomecountyny.gov/webform/feedback
 - OK — https://broomecountyny.gov/e911 → 020-broomecountyny-gov-e911.md
 - OK — https://www.togetherforyouth.org/programs/detention-services → 021-togetherforyouth-org-programs-detention-services.md
 - OK — https://www.togetherforyouth.org/programs/evidence-based-informed-practices → 022-togetherforyouth-org-programs-evidence-based-informed-practices.md
@@ -86,8 +86,8 @@ Read 186 of 194 pages. Failed: 8. Not tried yet: 0.
 - OK — https://www.salvationarmyusa.org/about-us → 082-salvationarmyusa-org-about-us.md
 - OK — https://www.salvationarmyusa.org/about-us/service-to-all → 083-salvationarmyusa-org-about-us-service-to-all.md
 - OK — https://www.salvationarmyusa.org → 084-salvationarmyusa-org.md
-- FAILED (page gone: error 403) — https://opdv.ny.gov/protecting-vulnerable-new-yorkers-governor-hochul-signs-legislation-strengthen-public-safety-and
-- FAILED (page gone: error 403) — https://opdv.ny.gov/governor-hochul-signs-kyras-law-strengthening-child-safety-protections-new-york
+- FAILED (HTTP 401) — https://opdv.ny.gov/protecting-vulnerable-new-yorkers-governor-hochul-signs-legislation-strengthen-public-safety-and
+- FAILED (HTTP 401) — https://opdv.ny.gov/governor-hochul-signs-kyras-law-strengthening-child-safety-protections-new-york
 - OK — https://opdv.ny.gov/about-gender-based-violence → 087-opdv-ny-gov-about-gender-based-violence.md
 - OK — https://opdv.ny.gov/about-sexual-assault → 088-opdv-ny-gov-about-sexual-assault.md
 - OK — https://opdv.ny.gov/about-domestic-violence → 089-opdv-ny-gov-about-domestic-violence.md
@@ -163,8 +163,8 @@ Read 186 of 194 pages. Failed: 8. Not tried yet: 0.
 - OK — https://www.aspca.org/veterinary-services → 159-aspca-org-veterinary-services.md
 - OK — https://www.aspca.org/about-us → 160-aspca-org-about-us.md
 - OK — https://www.aspca.org/get-involved/advocacy-center → 161-aspca-org-get-involved-advocacy-center.md
-- FAILED (page gone: error 403) — https://www.upstate.edu/emergencyinfo
-- FAILED (page gone: error 403) — https://www.upstate.edu/about/contact.php
+- FAILED (HTTP 401) — https://www.upstate.edu/emergencyinfo
+- FAILED (HTTP 401) — https://www.upstate.edu/about/contact.php
 - OK — https://www.upstate.edu/poison/about/servicearea.php → 164-upstate-edu-poison-about-servicearea-php.md
 - OK — https://www.upstate.edu/poison/contact-us/tell-us-about-your-call.php → 165-upstate-edu-poison-contact-us-tell-us-about-your-call-php.md
 - OK — https://www.upstate.edu/poison/contact-us/tell-us-about-your-call-hcp.php → 166-upstate-edu-poison-contact-us-tell-us-about-your-call-hcp-php.md
@@ -173,11 +173,11 @@ Read 186 of 194 pages. Failed: 8. Not tried yet: 0.
 - OK — https://safehelpline.org/app → 169-safehelpline-org-app.md
 - OK — https://safehelpline.org/information-for-survivors → 170-safehelpline-org-information-for-survivors.md
 - OK — https://safehelpline.org/information-for-Men → 171-safehelpline-org-information-for-men.md
-- FAILED (page gone: error 403) — https://familycs.org/our-services/mental-health-services
-- FAILED (page gone: error 403) — https://familycs.org/our-services/vocational-incentives-program
+- FAILED (HTTP 401) — https://familycs.org/our-services/mental-health-services
+- FAILED (HTTP 401) — https://familycs.org/our-services/vocational-incentives-program
 - OK — https://familycs.org/our-services/peer-services-2 → 174-familycs-org-our-services-peer-services-2.md
 - OK — https://familycs.org/our-services/peer-services → 175-familycs-org-our-services-peer-services.md
-- FAILED (page gone: error 403) — https://familycs.org/prevention-services/school-based-programming
+- FAILED (HTTP 401) — https://familycs.org/prevention-services/school-based-programming
 - OK — https://www.pathwaystosafety.org/get-help-now → 177-pathwaystosafety-org-get-help-now.md
 - OK — https://www.guthrie.org/locations/guthrie-lourdes-hospital-laboratory-services → 178-guthrie-org-locations-guthrie-lourdes-hospital-laboratory-services.md
 - OK — https://www.guthrie.org/locations/lourdes-hospital-breast-care-center-2 → 179-guthrie-org-locations-lourdes-hospital-breast-care-center-2.md

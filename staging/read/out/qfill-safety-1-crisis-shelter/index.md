@@ -3,9 +3,9 @@
 Read 154 of 163 pages. Failed: 9. Not tried yet: 0.
 
 - OK — https://broomecountyny.gov/dss/ → 001-broomecountyny-gov-dss.md
-- FAILED (HTTP 422) — https://otda.ny.gov/programs/shelter/
-- FAILED (HTTP 422) — https://otda.ny.gov/programs/temporary-assistance
-- FAILED (HTTP 422) — https://ocfs.ny.gov/programs/youth/rhy/programs.php
+- FAILED (HTTP 401) — https://otda.ny.gov/programs/shelter/
+- FAILED (HTTP 401) — https://otda.ny.gov/programs/temporary-assistance
+- FAILED (HTTP 401) — https://ocfs.ny.gov/programs/youth/rhy/programs.php
 - OK — https://mybenefits.ny.gov → 005-mybenefits-ny-gov.md
 - OK — https://broomecountyny.gov/dss → 006-broomecountyny-gov-dss.md
 - OK — https://togetherforyouth.org → 007-togetherforyouth-org.md
@@ -20,7 +20,7 @@ Read 154 of 163 pages. Failed: 9. Not tried yet: 0.
 - OK — https://ymcabroome.org/main/men-s-supportive-housing/ → 016-ymcabroome-org-main-men-s-supportive-housing.md
 - OK — https://www.catholiccharitiesbc.org/programs/housing → 017-catholiccharitiesbc-org-programs-housing.md
 - OK — https://daniellehouse.org/ → 018-daniellehouse-org.md
-- FAILED (page gone: error 503) — https://binghamtonhopefoundation.com/
+- FAILED (HTTP 401) — https://binghamtonhopefoundation.com/
 - OK — https://www.ywcabinghamton.org/ → 020-ywcabinghamton-org.md
 - OK — https://www.binghamton-ny.gov/government/departments/hud-administration-housing/community-housing-resources → 021-binghamton-ny-gov-government-departments-hud-administration-housing-community-ho.md
 - OK — https://health.ny.gov → 022-health-ny-gov.md
@@ -94,7 +94,7 @@ Read 154 of 163 pages. Failed: 9. Not tried yet: 0.
 - OK — https://www.unionems.com/ → 090-unionems-com.md
 - OK — https://broomecountyny.gov/e911-2/basicemergencymedical/ → 091-broomecountyny-gov-e911-2-basicemergencymedical.md
 - OK — https://easternbroomees.org → 092-easternbroomees-org.md
-- FAILED (page gone: error 403) — https://chenangoambulance.weebly.com
+- FAILED (HTTP 401) — https://chenangoambulance.weebly.com
 - OK — https://maineems.net → 094-maineems-net.md
 - OK — https://harpursferry.org → 095-harpursferry-org.md
 - OK — https://broomeambulance.com → 096-broomeambulance-com.md
@@ -107,11 +107,11 @@ Read 154 of 163 pages. Failed: 9. Not tried yet: 0.
 - OK — https://blackriverambulance.org → 103-blackriverambulance-org.md
 - OK — http://www.irambulance.org/ → 104-irambulance-org.md
 - OK — https://carthageambulanceny.weebly.com/ → 105-carthageambulanceny-weebly-com.md
-- FAILED (HTTP 422) — http://www.southjeffersonrescue.org/
+- FAILED (HTTP 401) — http://www.southjeffersonrescue.org/
 - OK — https://twambulance.com → 107-twambulance-com.md
 - OK — http://www.emvas.org/ → 108-emvas-org.md
 - OK — https://jeffersoncountyny.gov → 109-jeffersoncountyny-gov.md
-- FAILED (HTTP 422) — https://candorems.org
+- FAILED (HTTP 401) — https://candorems.org
 - OK — https://nicholsfire.com → 111-nicholsfire-com.md
 - OK — https://gvems.com → 112-gvems-com.md
 - OK — https://mhast.org/ → 113-mhast-org.md
@@ -158,7 +158,7 @@ Read 154 of 163 pages. Failed: 9. Not tried yet: 0.
 - OK — https://www.jeffersoncountyny.gov/departments/socialservices/adult-services → 154-jeffersoncountyny-gov-departments-socialservices-adult-services.md
 - OK — https://www.resolution-center.net/casa → 155-resolution-center-net-casa.md
 - OK — https://jeffersoncountyny.gov/stop-dwi → 156-jeffersoncountyny-gov-stop-dwi.md
-- FAILED (page gone: error 404) — https://home.army.mil/drum/about/Garrison/directorate-human-resources/soldier-and-family-readiness-division-sfrd/SFRC/family-advocacy-program-fap
+- FAILED (HTTP 401) — https://home.army.mil/drum/about/Garrison/directorate-human-resources/soldier-and-family-readiness-division-sfrd/SFRC/family-advocacy-program-fap
 - OK — https://childfindofamerica.org/contact/ → 158-childfindofamerica-org-contact.md
 - OK — https://www.tiogacountyny.com/departments/social-services/ → 159-tiogacountyny-com-departments-social-services.md
 - OK — https://www.tiogacountyny.com/departments/social-services → 160-tiogacountyny-com-departments-social-services.md

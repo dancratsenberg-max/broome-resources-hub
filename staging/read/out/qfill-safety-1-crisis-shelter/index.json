@@ -8,18 +8,18 @@
  },
  "https://otda.ny.gov/programs/shelter/": {
   "ok": false,
-  "note": "HTTP 422",
-  "when": "2026-12-30T20:38:02Z"
+  "note": "HTTP 401",
+  "when": "2026-12-30T21:17:19Z"
  },
  "https://otda.ny.gov/programs/temporary-assistance": {
   "ok": false,
-  "note": "HTTP 422",
-  "when": "2026-12-30T20:38:06Z"
+  "note": "HTTP 401",
+  "when": "2026-12-30T21:17:22Z"
  },
  "https://ocfs.ny.gov/programs/youth/rhy/programs.php": {
   "ok": false,
-  "note": "HTTP 422",
-  "when": "2026-12-30T20:38:11Z"
+  "note": "HTTP 401",
+  "when": "2026-12-30T21:17:26Z"
  },
  "https://mybenefits.ny.gov": {
   "ok": true,
@@ -121,10 +121,8 @@
  },
  "https://binghamtonhopefoundation.com/": {
   "ok": false,
-  "file": "",
-  "chars": 226,
-  "when": "2026-12-30T20:38:16Z",
-  "note": "page gone: error 503"
+  "note": "HTTP 401",
+  "when": "2026-12-30T21:17:29Z"
  },
  "https://www.ywcabinghamton.org/": {
   "ok": true,
@@ -639,10 +637,8 @@
  },
  "https://chenangoambulance.weebly.com": {
   "ok": false,
-  "file": "",
-  "chars": 1626,
-  "when": "2026-12-30T20:38:27Z",
-  "note": "page gone: error 403"
+  "note": "HTTP 401",
+  "when": "2026-12-30T21:17:32Z"
  },
  "https://maineems.net": {
   "ok": true,
@@ -675,7 +671,7 @@
  "https://townofcolesville.org(townpublic-safetypage;noowndomainfound)": {
   "ok": false,
   "note": "HTTP 422",
-  "when": "2026-12-30T20:38:30Z"
+  "when": "2026-12-30T21:17:36Z"
  },
  "http://jeffersoncountyny.gov/ems": {
   "ok": true,
@@ -728,8 +724,8 @@
  },
  "http://www.southjeffersonrescue.org/": {
   "ok": false,
-  "note": "HTTP 422",
-  "when": "2026-12-30T20:38:34Z"
+  "note": "HTTP 401",
+  "when": "2026-12-30T21:17:39Z"
  },
  "https://twambulance.com": {
   "ok": true,
@@ -754,8 +750,8 @@
  },
  "https://candorems.org": {
   "ok": false,
-  "note": "HTTP 422",
-  "when": "2026-12-30T20:38:38Z"
+  "note": "HTTP 401",
+  "when": "2026-12-30T21:17:42Z"
  },
  "https://nicholsfire.com": {
   "ok": true,
@@ -1081,10 +1077,8 @@
  },
  "https://home.army.mil/drum/about/Garrison/directorate-human-resources/soldier-and-family-readiness-division-sfrd/SFRC/family-advocacy-program-fap": {
   "ok": false,
-  "file": "",
-  "chars": 5873,
-  "when": "2026-12-30T20:38:48Z",
-  "note": "page gone: error 404"
+  "note": "HTTP 401",
+  "when": "2026-12-30T21:17:46Z"
  },
  "https://childfindofamerica.org/contact/": {
   "ok": true,

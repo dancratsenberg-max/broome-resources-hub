@@ -102,7 +102,7 @@ Read 148 of 151 pages. Failed: 3. Not tried yet: 0.
 - OK — https://www.frsinc.org/services-6 → 098-frsinc-org-services-6.md
 - OK — https://oasas.ny.gov/recovery-residences-young-adults → 099-oasas-ny-gov-recovery-residences-young-adults.md
 - OK — https://www.oxfordhouse.org → 100-oxfordhouse-org.md
-- FAILED (HTTP 422) — https://thrivenny.com/residential
+- FAILED (HTTP 401) — https://thrivenny.com/residential
 - OK — https://rhrehab.org/about-2/ → 102-rhrehab-org-about-2.md
 - OK — https://acrhealth.org/ → 103-acrhealth-org.md
 - OK — https://www.stapinc.org → 104-stapinc-org.md
@@ -129,7 +129,7 @@ Read 148 of 151 pages. Failed: 3. Not tried yet: 0.
 - OK — https://associationofperinatalnetworks.org/history → 125-associationofperinatalnetworks-org-history.md
 - OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=36534 → 126-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-36534.md
 - OK — https://samaritanhealth.com/staff/christa-rick-cnm/ → 127-samaritanhealth-com-staff-christa-rick-cnm.md
-- FAILED (HTTP 422) — https://www.circleoflifemidwifery.org/
+- FAILED (HTTP 401) — https://www.circleoflifemidwifery.org/
 - OK — https://cocoonwellness.center → 129-cocoonwellness-center.md
 - OK — https://ccebroomecounty.com/family-parenting → 130-ccebroomecounty-com-family-parenting.md
 - OK — https://www.health.ny.gov → 131-health-ny-gov.md
