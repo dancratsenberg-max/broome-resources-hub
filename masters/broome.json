@@ -81037,9 +81037,11 @@
   "shelves": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-30",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Not a place: the card's name is 'SALES REP' at a house address (registry leftover). Flagged by Gus, Dec 30, 2026."
  },
  {
   "id": "P-11777",
@@ -116281,9 +116283,11 @@
   "shelves": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-30",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Not a place: the card's name is 'SELF' at a house address (registry leftover). Flagged by Gus, Dec 30, 2026."
  },
  {
   "id": "P-12508",
@@ -119956,7 +119960,7 @@
   "shelves": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -119973,7 +119977,9 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "pulled": true,
+  "pull_reason": "Not a place: the card's name is literally 'NOT A BUSINESS' (registry leftover). Flagged by Gus, Dec 30, 2026."
  },
  {
   "id": "P-12586",
@@ -279349,7 +279355,7 @@
   "shelves": [
    "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "Lin-Joy provides home textile product development and manufacturing for brands, retailers, wholesalers, and distributors.",
@@ -279363,7 +279369,9 @@
    "Packaging and delivery"
   ],
   "checked_url": "https://www.lin-joy.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Not a local place: the address on the card is a street in Shanghai, China, filed under Deposit, NY. Flagged by Gus, Dec 30, 2026."
  },
  {
   "id": "P-16412",
@@ -635302,7 +635310,7 @@
   "town": "Sanford",
   "address": "2276 Old Route 17",
   "phone": "530-500-2267",
-  "source": "http://www.camposwego.com",
+  "source": "",
   "description": "",
   "hours": "",
   "schedule": null,
@@ -635312,7 +635320,7 @@
   "title": "Camp Oswego",
   "what": "",
   "who": "",
-  "website": "http://www.camposwego.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -635324,11 +635332,15 @@
   "shelves": [
    "parks-and-outdoor-places--campgrounds"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "Town Of Sanford",
-  "refresh_card": true
+  "refresh_card": true,
+  "website_was": "http://www.camposwego.com",
+  "source_was": "http://www.camposwego.com",
+  "search_refresh": true,
+  "fix_note": "Website link removed Dec 30, 2026: Hollis's question-fill return reports camposwego.com now shows an unrelated gambling site. Link stays off until the campground's own current site is found."
  },
  {
   "id": "P-25114",

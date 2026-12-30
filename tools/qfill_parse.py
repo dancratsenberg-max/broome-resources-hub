@@ -10,10 +10,10 @@ def parse(path):
     t = re.sub(r'<(https?://[^>\s]+)>', r'\1', t)
     t = re.sub(r'(?<=\S) +(Q\d+\. )', r'\n\1', t)
     qs = {}
-    for m in re.finditer(r'(?m)^\s*(Q\d+)\.\s*(.+?)\s*(?:[—-]\s*(?:CARD|PAGE|RULE|FILTER)[A-Z ,/\[\]]*)?\s*$', t):
+    for m in re.finditer(r'(?m)^\s*(Q\d+)[.:]?\s+(.+?)\s*(?:[—-]?\s*(?:CARD|PAGE|RULE|FILTER)[A-Z ,/\[\]]*)?\s*$', t):
         qs.setdefault(m.group(1), re.sub(r'\s*\[(?:CARD|PAGE|RULE|FILTER)(?:[ ,/]+(?:CARD|PAGE|RULE|FILTER))*\]', '', m.group(2)).strip())
     marks = {}
-    for m in re.finditer(r'(?m)^\s*(Q\d+)\.\s*(.+)$', t):
+    for m in re.finditer(r'(?m)^\s*(Q\d+)[.:]?\s+(.+)$', t):
         marks.setdefault(m.group(1), ' '.join(sorted(set(re.findall(r'\b(CARD|PAGE|RULE|FILTER)\b', m.group(2))))))
     rows = []
     for line in t.split('\n'):
@@ -21,6 +21,16 @@ def parse(path):
         if len(c) < 3 or not re.fullmatch(r'[A-Z]+-[A-Za-z0-9]+', c[0]) or not re.fullmatch(r'Q\d+', c[1]): continue
         c += [''] * (5 - len(c))
         rows.append({'card': c[0], 'q': c[1], 'question': qs.get(c[1], ''), 'marks': marks.get(c[1], ''), 'answer': c[2], 'url': c[3], 'quote': c[4].strip().strip('"“”').strip(), 'file': path.split('/')[-1]})
+    # list form (Sally): "- P-123 | Q1 — answer (https://page) — "copied words""; "Q4–Q5 — NOT STATED" covers a range
+    for m in re.finditer(r'(?m)^\s*[-*]?\s*([A-Z]+-[A-Za-z0-9]+)\s*\|\s*Q(\d+)(?:\s*[–-]\s*Q(\d+))?\s*[—–-]\s*(.+)$', t):
+        card, a, b, rest = m.group(1), int(m.group(2)), int(m.group(3) or m.group(2)), m.group(4).strip()
+        if '|' in rest and re.search(r'\|\s*(https?://|NOT STATED|$)', rest): continue   # a table row, already read above
+        qm = re.findall(r'["“]([^"”]{6,})["”]', rest); quote = qm[-1].strip() if qm else ''
+        um = re.search(r'\((https?://[^\s)]+|(?:[a-z0-9-]+\.)+[a-z]{2,}[^\s)]*)', rest); url = um.group(1) if um else ''
+        ans = re.split(r'\s*\((?:https?://|(?:[a-z0-9-]+\.)+[a-z]{2,})|\s+[—–]\s+["“]', rest)[0].strip()
+        for n in range(a, b + 1):
+            q = f'Q{n}'
+            rows.append({'card': card, 'q': q, 'question': qs.get(q, ''), 'marks': marks.get(q, ''), 'answer': ans, 'url': url if '://' in url or not url else 'https://' + url, 'quote': quote, 'file': path.split('/')[-1]})
     return rows
 if __name__ == '__main__':
     out = []

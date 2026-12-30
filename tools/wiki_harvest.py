@@ -34,7 +34,10 @@ MAX_TEXT = 12000        # characters of each page kept in the worker's file
 
 
 def host(u):
-    return re.sub(r'^www\.', '', urlparse(u).netloc.lower())
+    try: n = urlparse(u).netloc
+    except ValueError:   # a malformed address (Google Docs exports give '[https\\://x](https://x)') must not stop a whole run
+        m = re.search(r'https?://([^/\s)\]>]+)', str(u).replace('\\', '')); n = m.group(1) if m else ''
+    return re.sub(r'^www\.', '', n.lower())
 
 
 def pages(batch):
