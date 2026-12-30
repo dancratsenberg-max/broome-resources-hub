@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
+        with: { ref: main }   # always the newest main: a run that waited in line must not re-read lists the run before it just saved
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Install Crawl4AI if a list asks for it
