@@ -1,6 +1,6 @@
 # qfill-safety-3-mental-health
 
-Read 91 of 101 pages. Failed: 10. Not tried yet: 0.
+Read 92 of 101 pages. Failed: 9. Not tried yet: 0.
 
 - OK — https://chjc.org → 001-chjc-org.md
 - OK — https://www.tiogacountyny.gov/departments/mental-hygiene/ → 002-tiogacountyny-gov-departments-mental-hygiene.md
@@ -73,7 +73,7 @@ Read 91 of 101 pages. Failed: 10. Not tried yet: 0.
 - OK — https://mahonpsychiatry.com → 069-mahonpsychiatry-com.md
 - OK — https://radiantpsych.com → 070-radiantpsych-com.md
 - OK — https://www.ninapesantemd.com → 071-ninapesantemd-com.md
-- FAILED (HTTP 422) — https://oakdalepsychology.com
+- OK — https://oakdalepsychology.com → 072-oakdalepsychology-com.md
 - OK — https://www.nyuhs.org/location-search/uhs-outpatient-mental-health-clinic → 073-nyuhs-org-location-search-uhs-outpatient-mental-health-clinic.md
 - OK — https://www.preventivepsychiatriccare.com/ → 074-preventivepsychiatriccare-com.md
 - OK — https://www.nyuhs.org/choose-a-provider/edward-major-md → 075-nyuhs-org-choose-a-provider-edward-major-md.md

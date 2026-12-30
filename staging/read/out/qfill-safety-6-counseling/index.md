@@ -1,126 +1,126 @@
 # qfill-safety-6-counseling
 
-Read 0 of 284 pages. Failed: 0. Not tried yet: 284.
+Read 97 of 284 pages. Failed: 22. Not tried yet: 165.
 
-- waiting — https://childrenandfamilycounselingservices.com/
-- waiting — https://www.catholiccharitiesbc.org/
-- waiting — https://aspectpsychiatricservices.com/index.php
-- waiting — https://omh.ny.gov/omhweb/pros/index.html
-- waiting — https://omh.ny.gov/omhweb/childservice/support-services.htm
-- waiting — https://omh.ny.gov/omhweb/licensing/definitions.htm
-- waiting — https://www.health.ny.gov/health_care/medicaid/redesign/behavioral_health/children/cftss_prep_billing.htm
-- waiting — https://omh.ny.gov/omhweb/bho/harp.html
-- waiting — https://omh.ny.gov/omhweb/bho/ccbhc.html
-- waiting — https://www.stic-cil.org/children-family-counseling
-- waiting — https://www.markvogelphd.com/services
-- waiting — https://cpsapalachin.com/
-- waiting — https://meetings.smartrecovery.org/
-- waiting — https://www.ny.gov/programs/real-care-real-access-behavioral-health-services
-- waiting — https://www.binghamton.edu/programs/employee-assistance/
-- waiting — https://www.hhs.gov/about/agencies/asa/foh/bhs/employee-assistant-program/index.html
-- waiting — https://www.mssny.org/cph/
-- waiting — https://www.dhses.ny.gov/responder-wellness
-- waiting — https://www.nyuhs.org/why-choose-us/employee-assistance-program-eap
-- waiting — https://oer.ny.gov/eap
-- waiting — https://preventivefamilycare.com/wellsville-ny/
-- waiting — https://northernrivers.org/our-services/foster-care-services
-- waiting — https://www.journeythroughpsych.com/contact
-- waiting — https://www.asadonbrown.com
-- waiting — https://rappaportlmhc.com
-- waiting — http://www.broomecountyhypnosis.com/
-- waiting — http://www.samaritancounseling.org/
-- waiting — https://rogers-hypnosis.com/
-- waiting — http://www.confluencepsych.com
-- waiting — https://www.drmichaelhall.com/
-- waiting — https://valerierosenfeld.com
-- waiting — https://www.professionalpsychotherapy.com
-- waiting — https://mccabecounseling.com
-- waiting — https://www.uhs.net/locations/locations-profile
-- waiting — http://www.catholiccharitiesbc.org
-- waiting — https://www.hypnosisforhealing.info
-- waiting — https://tms-ny.com
-- waiting — https://www.guthrie.org/locations/binghamton-mental-health?utm_source=facebook&utm_medium=listing&utm_campaign=yext
-- waiting — http://www.metrointerfaith.org/
-- waiting — http://Parlorcitywellness.com/
-- waiting — https://thehopecenterny.com/binghamton/
-- waiting — https://www.nyuhs.org/location-search/uhs-spine-care-pain-relief-johnson-city
-- waiting — http://www.thebridgetherapy.org
-- waiting — https://www.binghamton.edu/index.php
-- waiting — https://www.guthrie.org/locations/binghamton-riverside-drive-womens-health
-- waiting — http://www.urmindmatters.com/
-- waiting — http://www.drvincemonastra.com
-- waiting — https://thehopecenterny.com
-- waiting — https://mdjphd.com
-- waiting — https://healthcare.ascension.org/doctors/1528128071/marilyn-geller-vestal-ny
-- waiting — https://www.suerappmsw.net/
-- waiting — https://mhast.org/programs-and-services/supportive-crisis-stabilization-center/
-- waiting — http://www.thevestalcenter.com
-- waiting — https://www.intuitivestrengths.com
-- waiting — http://www.thehopecenterny.com/
-- waiting — https://www.intuitivestrengths.com/
-- waiting — https://neurosciencesgroup.com/
-- waiting — https://catholiccharitiesbcorg.presencehost.net/programs/mental_health/ace.html
-- waiting — https://www.chowc.org
-- waiting — https://chowc.org
-- waiting — https://www.nyuhs.org/care-treatment/behavioral-health/psychiatric-services
-- waiting — https://omh.ny.gov/omhweb/facilities/bipc/employment.htm
-- waiting — https://www.helio.health/in-community/critical-time-intervention-cti/
-- waiting — http://stapinc.org
-- waiting — https://www.comop.org/about-us/our-offices/new-york/
-- waiting — https://ywcabinghamton.org/
-- waiting — https://unyed.com
-- waiting — https://www.nyuhs.org/location-search/uhs-diabetes-and-endocrinology-center
-- waiting — https://ontrackny.org
-- waiting — https://www.binghamton.edu/psychology/contact.html
-- waiting — https://endwellmentalhealth.com/
-- waiting — https://seedpg.com/seed-planning-group-full-contact-list/
-- waiting — https://faithwardadvisors.com
-- waiting — https://downtoearthwholefoods.com/contact
-- waiting — https://nyproblemgamblinghelp.org/
-- waiting — https://www.achieveny.org/
-- waiting — https://nyshra.org/
-- waiting — https://www.btboces.org/CompassAcademy.aspx
-- waiting — https://www.va.gov/syracuse-health-care/locations/binghamton-va-clinic/
-- waiting — https://www.gobroomecounty.com/hd/healthy-broome/environmental-health
-- waiting — https://www.nyuhs.org/care-treatment/addiction-medicine/inpatient-services-uhs-binghamton-general-hospital-new-horizons
-- waiting — https://mhast.org/programs-and-services/
-- waiting — https://mhast.org/contact-us/
-- waiting — https://www.msfocus.org
-- waiting — https://www.stic-cil.org/peer
-- waiting — https://www.cancer.org
-- waiting — https://www.ncoa.org/
-- waiting — https://www.actionforolderpersons.org
-- waiting — https://www.parkinson.org/resources-support/helpline
-- waiting — https://www.gobroomecounty.com/senior
-- waiting — https://www.catholiccharitiesbc.org/programs/youth-and-family
-- waiting — https://www.gobroomecounty.com/hd
-- waiting — https://metrointerfaith.org/services/counseling-services/
-- waiting — https://www.blessedhope22.adventistchurchconnect.org
-- waiting — https://www.ontrackny.org/
-- waiting — https://acbcservices.org/dual-recovery-project
-- waiting — http://www.ontrackny.org
-- waiting — https://broomecountyny.gov/substance-use/
-- waiting — https://www.gobroomecounty.com/mh/spoa
-- waiting — http://www.gobroomecounty.com/mh/
-- waiting — https://www.nyuhs.org/location-search/uhs-binghamton-ny-comprehensive-psychiatric-emergency-program-cpep
-- waiting — http://www.catholiccharitiesbc.org/
-- waiting — http://www.omh.ny.gov/omhweb/facilities/bipc
-- waiting — http://www.nfcc.org/
-- waiting — https://anad.org/get-support/about-our-support-groups/
-- waiting — https://www.nysenior.org/
-- waiting — https://fcaa.org/debt-counseling/
-- waiting — https://fcaa.org/financial-education/
-- waiting — http://www.integrityseniorservices.com
-- waiting — https://bloodcancerunited.org/financial-assistance
-- waiting — https://longtermcare.acl.gov/
-- waiting — https://juliajohnsoncounseling.com
-- waiting — https://www.guthrie.org/services-treatments/behavioral-health
-- waiting — https://universal.nyulangone.org/locations/steven-a-cohen-military-family-center
-- waiting — https://livingfreeny.com/
-- waiting — http://www.mhast.org/
-- waiting — https://www.nyleap.org/new-ourteam
-- waiting — https://www.nyuhs.org/choose-a-provider/christopher-yanusas-phd
-- waiting — http://tamarakingsley.com/
+- OK — https://childrenandfamilycounselingservices.com/ → 001-childrenandfamilycounselingservices-com.md
+- OK — https://www.catholiccharitiesbc.org/ → 002-catholiccharitiesbc-org.md
+- OK — https://aspectpsychiatricservices.com/index.php → 003-aspectpsychiatricservices-com-index-php.md
+- OK — https://omh.ny.gov/omhweb/pros/index.html → 004-omh-ny-gov-omhweb-pros-index-html.md
+- OK — https://omh.ny.gov/omhweb/childservice/support-services.htm → 005-omh-ny-gov-omhweb-childservice-support-services-htm.md
+- OK — https://omh.ny.gov/omhweb/licensing/definitions.htm → 006-omh-ny-gov-omhweb-licensing-definitions-htm.md
+- OK — https://www.health.ny.gov/health_care/medicaid/redesign/behavioral_health/children/cftss_prep_billing.htm → 007-health-ny-gov-health-care-medicaid-redesign-behavioral-health-children-cftss-pre.md
+- OK — https://omh.ny.gov/omhweb/bho/harp.html → 008-omh-ny-gov-omhweb-bho-harp-html.md
+- OK — https://omh.ny.gov/omhweb/bho/ccbhc.html → 009-omh-ny-gov-omhweb-bho-ccbhc-html.md
+- OK — https://www.stic-cil.org/children-family-counseling → 010-stic-cil-org-children-family-counseling.md
+- FAILED (HTTP 422) — https://www.markvogelphd.com/services
+- OK — https://cpsapalachin.com/ → 012-cpsapalachin-com.md
+- OK — https://meetings.smartrecovery.org/ → 013-meetings-smartrecovery-org.md
+- OK — https://www.ny.gov/programs/real-care-real-access-behavioral-health-services → 014-ny-gov-programs-real-care-real-access-behavioral-health-services.md
+- OK — https://www.binghamton.edu/programs/employee-assistance/ → 015-binghamton-edu-programs-employee-assistance.md
+- OK — https://www.hhs.gov/about/agencies/asa/foh/bhs/employee-assistant-program/index.html → 016-hhs-gov-about-agencies-asa-foh-bhs-employee-assistant-program-index-html.md
+- OK — https://www.mssny.org/cph/ → 017-mssny-org-cph.md
+- OK — https://www.dhses.ny.gov/responder-wellness → 018-dhses-ny-gov-responder-wellness.md
+- OK — https://www.nyuhs.org/why-choose-us/employee-assistance-program-eap → 019-nyuhs-org-why-choose-us-employee-assistance-program-eap.md
+- OK — https://oer.ny.gov/eap → 020-oer-ny-gov-eap.md
+- OK — https://preventivefamilycare.com/wellsville-ny/ → 021-preventivefamilycare-com-wellsville-ny.md
+- OK — https://northernrivers.org/our-services/foster-care-services → 022-northernrivers-org-our-services-foster-care-services.md
+- OK — https://www.journeythroughpsych.com/contact → 023-journeythroughpsych-com-contact.md
+- FAILED (HTTP 422) — https://www.asadonbrown.com
+- FAILED (HTTP 422) — https://rappaportlmhc.com
+- FAILED (HTTP 422) — http://www.broomecountyhypnosis.com/
+- OK — http://www.samaritancounseling.org/ → 027-samaritancounseling-org.md
+- FAILED (page gone: error 403) — https://rogers-hypnosis.com/
+- OK — http://www.confluencepsych.com → 029-confluencepsych-com.md
+- OK — https://www.drmichaelhall.com/ → 030-drmichaelhall-com.md
+- FAILED (HTTP 422) — https://valerierosenfeld.com
+- FAILED (page gone: error 403) — https://www.professionalpsychotherapy.com
+- OK — https://mccabecounseling.com → 033-mccabecounseling-com.md
+- FAILED (HTTP 422) — https://www.uhs.net/locations/locations-profile
+- OK — http://www.catholiccharitiesbc.org → 035-catholiccharitiesbc-org.md
+- OK — https://www.hypnosisforhealing.info → 036-hypnosisforhealing-info.md
+- OK — https://tms-ny.com → 037-tms-ny-com.md
+- OK — https://www.guthrie.org/locations/binghamton-mental-health?utm_source=facebook&utm_medium=listing&utm_campaign=yext → 038-guthrie-org-locations-binghamton-mental-health-utm-source-facebook-utm-medium-li.md
+- FAILED (page gone: error 403) — http://www.metrointerfaith.org/
+- OK — http://Parlorcitywellness.com/ → 040-parlorcitywellness-com.md
+- OK — https://thehopecenterny.com/binghamton/ → 041-thehopecenterny-com-binghamton.md
+- OK — https://www.nyuhs.org/location-search/uhs-spine-care-pain-relief-johnson-city → 042-nyuhs-org-location-search-uhs-spine-care-pain-relief-johnson-city.md
+- OK — http://www.thebridgetherapy.org → 043-thebridgetherapy-org.md
+- OK — https://www.binghamton.edu/index.php → 044-binghamton-edu-index-php.md
+- OK — https://www.guthrie.org/locations/binghamton-riverside-drive-womens-health → 045-guthrie-org-locations-binghamton-riverside-drive-womens-health.md
+- OK — http://www.urmindmatters.com/ → 046-urmindmatters-com.md
+- FAILED (page gone: error 403) — http://www.drvincemonastra.com
+- OK — https://thehopecenterny.com → 048-thehopecenterny-com.md
+- OK — https://mdjphd.com → 049-mdjphd-com.md
+- FAILED (page gone: error 404) — https://healthcare.ascension.org/doctors/1528128071/marilyn-geller-vestal-ny
+- OK — https://www.suerappmsw.net/ → 051-suerappmsw-net.md
+- OK — https://mhast.org/programs-and-services/supportive-crisis-stabilization-center/ → 052-mhast-org-programs-and-services-supportive-crisis-stabilization-center.md
+- OK — http://www.thevestalcenter.com → 053-thevestalcenter-com.md
+- FAILED (page gone: error 403) — https://www.intuitivestrengths.com
+- OK — http://www.thehopecenterny.com/ → 055-thehopecenterny-com.md
+- FAILED (page gone: error 403) — https://www.intuitivestrengths.com/
+- OK — https://neurosciencesgroup.com/ → 057-neurosciencesgroup-com.md
+- FAILED (page gone: error 404) — https://catholiccharitiesbcorg.presencehost.net/programs/mental_health/ace.html
+- OK — https://www.chowc.org → 059-chowc-org.md
+- OK — https://chowc.org → 060-chowc-org.md
+- OK — https://www.nyuhs.org/care-treatment/behavioral-health/psychiatric-services → 061-nyuhs-org-care-treatment-behavioral-health-psychiatric-services.md
+- OK — https://omh.ny.gov/omhweb/facilities/bipc/employment.htm → 062-omh-ny-gov-omhweb-facilities-bipc-employment-htm.md
+- OK — https://www.helio.health/in-community/critical-time-intervention-cti/ → 063-helio-health-in-community-critical-time-intervention-cti.md
+- OK — http://stapinc.org → 064-stapinc-org.md
+- FAILED (page gone: error 403) — https://www.comop.org/about-us/our-offices/new-york/
+- OK — https://ywcabinghamton.org/ → 066-ywcabinghamton-org.md
+- OK — https://unyed.com → 067-unyed-com.md
+- OK — https://www.nyuhs.org/location-search/uhs-diabetes-and-endocrinology-center → 068-nyuhs-org-location-search-uhs-diabetes-and-endocrinology-center.md
+- OK — https://ontrackny.org → 069-ontrackny-org.md
+- OK — https://www.binghamton.edu/psychology/contact.html → 070-binghamton-edu-psychology-contact-html.md
+- OK — https://endwellmentalhealth.com/ → 071-endwellmentalhealth-com.md
+- OK — https://seedpg.com/seed-planning-group-full-contact-list/ → 072-seedpg-com-seed-planning-group-full-contact-list.md
+- OK — https://faithwardadvisors.com → 073-faithwardadvisors-com.md
+- OK — https://downtoearthwholefoods.com/contact → 074-downtoearthwholefoods-com-contact.md
+- OK — https://nyproblemgamblinghelp.org/ → 075-nyproblemgamblinghelp-org.md
+- FAILED (page gone: error 403) — https://www.achieveny.org/
+- OK — https://nyshra.org/ → 077-nyshra-org.md
+- OK — https://www.btboces.org/CompassAcademy.aspx → 078-btboces-org-compassacademy-aspx.md
+- OK — https://www.va.gov/syracuse-health-care/locations/binghamton-va-clinic/ → 079-va-gov-syracuse-health-care-locations-binghamton-va-clinic.md
+- OK — https://www.gobroomecounty.com/hd/healthy-broome/environmental-health → 080-gobroomecounty-com-hd-healthy-broome-environmental-health.md
+- OK — https://www.nyuhs.org/care-treatment/addiction-medicine/inpatient-services-uhs-binghamton-general-hospital-new-horizons → 081-nyuhs-org-care-treatment-addiction-medicine-inpatient-services-uhs-binghamton-ge.md
+- OK — https://mhast.org/programs-and-services/ → 082-mhast-org-programs-and-services.md
+- OK — https://mhast.org/contact-us/ → 083-mhast-org-contact-us.md
+- FAILED (page gone: error 500) — https://www.msfocus.org
+- OK — https://www.stic-cil.org/peer → 085-stic-cil-org-peer.md
+- OK — https://www.cancer.org → 086-cancer-org.md
+- OK — https://www.ncoa.org/ → 087-ncoa-org.md
+- FAILED (page gone: error 403) — https://www.actionforolderpersons.org
+- OK — https://www.parkinson.org/resources-support/helpline → 089-parkinson-org-resources-support-helpline.md
+- OK — https://www.gobroomecounty.com/senior → 090-gobroomecounty-com-senior.md
+- OK — https://www.catholiccharitiesbc.org/programs/youth-and-family → 091-catholiccharitiesbc-org-programs-youth-and-family.md
+- OK — https://www.gobroomecounty.com/hd → 092-gobroomecounty-com-hd.md
+- FAILED (page gone: error 403) — https://metrointerfaith.org/services/counseling-services/
+- FAILED (HTTP 422) — https://www.blessedhope22.adventistchurchconnect.org
+- OK — https://www.ontrackny.org/ → 095-ontrackny-org.md
+- OK — https://acbcservices.org/dual-recovery-project → 096-acbcservices-org-dual-recovery-project.md
+- OK — http://www.ontrackny.org → 097-ontrackny-org.md
+- OK — https://broomecountyny.gov/substance-use/ → 098-broomecountyny-gov-substance-use.md
+- OK — https://www.gobroomecounty.com/mh/spoa → 099-gobroomecounty-com-mh-spoa.md
+- OK — http://www.gobroomecounty.com/mh/ → 100-gobroomecounty-com-mh.md
+- OK — https://www.nyuhs.org/location-search/uhs-binghamton-ny-comprehensive-psychiatric-emergency-program-cpep → 101-nyuhs-org-location-search-uhs-binghamton-ny-comprehensive-psychiatric-emergency-.md
+- OK — http://www.catholiccharitiesbc.org/ → 102-catholiccharitiesbc-org.md
+- OK — http://www.omh.ny.gov/omhweb/facilities/bipc → 103-omh-ny-gov-omhweb-facilities-bipc.md
+- OK — http://www.nfcc.org/ → 104-nfcc-org.md
+- OK — https://anad.org/get-support/about-our-support-groups/ → 105-anad-org-get-support-about-our-support-groups.md
+- OK — https://www.nysenior.org/ → 106-nysenior-org.md
+- OK — https://fcaa.org/debt-counseling/ → 107-fcaa-org-debt-counseling.md
+- OK — https://fcaa.org/financial-education/ → 108-fcaa-org-financial-education.md
+- OK — http://www.integrityseniorservices.com → 109-integrityseniorservices-com.md
+- FAILED (page gone: error 403) — https://bloodcancerunited.org/financial-assistance
+- OK — https://longtermcare.acl.gov/ → 111-longtermcare-acl-gov.md
+- OK — https://juliajohnsoncounseling.com → 112-juliajohnsoncounseling-com.md
+- OK — https://www.guthrie.org/services-treatments/behavioral-health → 113-guthrie-org-services-treatments-behavioral-health.md
+- FAILED (page gone: error 500) — https://universal.nyulangone.org/locations/steven-a-cohen-military-family-center
+- OK — https://livingfreeny.com/ → 115-livingfreeny-com.md
+- OK — http://www.mhast.org/ → 116-mhast-org.md
+- OK — https://www.nyleap.org/new-ourteam → 117-nyleap-org-new-ourteam.md
+- OK — https://www.nyuhs.org/choose-a-provider/christopher-yanusas-phd → 118-nyuhs-org-choose-a-provider-christopher-yanusas-phd.md
+- OK — http://tamarakingsley.com/ → 119-tamarakingsley-com.md
 - waiting — https://www.artfrenzphd.com/
 - waiting — https://mindfulhealthandwellnessllc.com
 - waiting — https://www.nyuhs.org/news-search/prioritizing-mental-health-not-selfish

@@ -1,6 +1,6 @@
 # qfill-safety-1b-subpages
 
-Read 185 of 194 pages. Failed: 9. Not tried yet: 0.
+Read 186 of 194 pages. Failed: 8. Not tried yet: 0.
 
 - OK — https://pivot2health.com/programs → 001-pivot2health-com-programs.md
 - OK — https://pivot2health.com/about → 002-pivot2health-com-about.md
@@ -184,7 +184,7 @@ Read 185 of 194 pages. Failed: 9. Not tried yet: 0.
 - OK — https://criminaljustice.ny.gov/sex-offender-registry-overview → 180-criminaljustice-ny-gov-sex-offender-registry-overview.md
 - OK — https://ovs.ny.gov/rights-crime-victims → 181-ovs-ny-gov-rights-crime-victims.md
 - OK — https://ovs.ny.gov/compensation-program-updates → 182-ovs-ny-gov-compensation-program-updates.md
-- FAILED (HTTP 422) — https://strongheartshelpline.org/about/jobs
+- OK — https://strongheartshelpline.org/about/jobs → 183-strongheartshelpline-org-about-jobs.md
 - OK — https://www.thedeafhotline.org/about-abuse → 184-thedeafhotline-org-about-abuse.md
 - OK — https://www.missingkids.org/gethelpnow/exploitation-resources → 185-missingkids-org-gethelpnow-exploitation-resources.md
 - OK — https://www.missingkids.org/gethelpnow/csam-resources → 186-missingkids-org-gethelpnow-csam-resources.md
