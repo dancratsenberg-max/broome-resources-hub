@@ -200847,7 +200847,7 @@
   "id": "TI-G005",
   "name": "Abandoned Infant Protection Act",
   "shelves": [
-   "pregnancy-and-new-parents--pregnancy-and-new-parents"
+   "pregnancy-and-new-parents--maternal-health"
   ],
   "phone": "1-866-505-SAFE (7233)",
   "address": "",
@@ -200857,7 +200857,12 @@
   "description": "Provides information about safely and anonymously surrendering a newborn under New York State law.",
   "date_checked": "2026-12-24",
   "checked_url": "https://ocfs.ny.gov/programs/safe/",
-  "fix_note": "Door hunt Dec 24: found on its own page; call ahead"
+  "fix_note": "Door hunt Dec 24: found on its own page; call ahead",
+  "shelves_was": [
+   "pregnancy-and-new-parents--pregnancy-and-new-parents"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-G007",
@@ -201153,7 +201158,7 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "pregnancy-and-new-parents--pregnancy-and-new-parents",
+   "pregnancy-and-new-parents--maternal-health",
    "state-programs--children-and-families"
   ],
   "date_checked": "",
@@ -201162,7 +201167,13 @@
    "state-programs--children-and-families"
   ],
   "copied_from": "broome:P-117",
-  "fix_note": "Statewide program copied Dec 24 for a situation door; call ahead"
+  "fix_note": "Statewide program copied Dec 24 for a situation door; call ahead",
+  "shelves_was": [
+   "pregnancy-and-new-parents--pregnancy-and-new-parents",
+   "state-programs--children-and-families"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-S0003",
@@ -202599,7 +202610,7 @@
   "id": "TI-H013",
   "name": "New York Abortion Access Fund",
   "shelves": [
-   "pregnancy-and-new-parents--pregnancy-and-new-parents"
+   "pregnancy-and-new-parents--maternal-health"
   ],
   "phone": "",
   "address": "",
@@ -202609,7 +202620,12 @@
   "description": "It supports New Yorkers and people traveling to New York State with financial assistance, case management, and connections to resources for abortion care.",
   "date_checked": "2026-12-24",
   "checked_url": "https://www.nyaaf.org/",
-  "fix_note": "Door hunt Dec 24 (pass 11): found on its own page; call ahead"
+  "fix_note": "Door hunt Dec 24 (pass 11): found on its own page; call ahead",
+  "shelves_was": [
+   "pregnancy-and-new-parents--pregnancy-and-new-parents"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-H014",
@@ -213884,7 +213900,9 @@
  },
  {
   "name": "CDC: Where to Write for Vital Records",
-  "shelves": [],
+  "shelves": [
+   "legal-help-and-rights--vital-records"
+  ],
   "phone": "",
   "address": "",
   "hours": "",
@@ -213898,11 +213916,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Federal guide with the birth-record office for every state, and what to do if born outside the U.S."
+  "what": "Federal guide with the birth-record office for every state, and what to do if born outside the U.S.",
+  "shelves_was": []
  },
  {
   "name": "Tioga County Food Course (Tioga County Public Health)",
-  "shelves": [],
+  "shelves": [
+   "government-and-public-services--licenses-and-permits"
+  ],
   "phone": "(607) 687-8565 (food course questions); 607-687-8600 (main)",
   "address": "1062 State Route 38, Owego, NY 13827",
   "hours": "",
@@ -213916,11 +213937,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Free county course and quiz for Tioga food workers, accepted in place of ServSafe. The card lasts two years."
+  "what": "Free county course and quiz for Tioga food workers, accepted in place of ServSafe. The card lasts two years.",
+  "shelves_was": []
  },
  {
   "name": "Mothers' Milk Bank Northeast",
-  "shelves": [],
+  "shelves": [
+   "pregnancy-and-new-parents--lactation-support"
+  ],
   "phone": "617-527-6263",
   "address": "",
   "hours": "",
@@ -213934,11 +213958,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Nonprofit milk bank that sells screened, pasteurized donor milk with home delivery. New York families need a prescription."
+  "what": "Nonprofit milk bank that sells screened, pasteurized donor milk with home delivery. New York families need a prescription.",
+  "shelves_was": []
  },
  {
   "name": "NYSED Office of the Professions (licenses) and World Education Services (diplomas)",
-  "shelves": [],
+  "shelves": [
+   "government-and-public-services--licenses-and-permits"
+  ],
   "phone": "518-474-3817 (state licenses); (800) 937-3895 (World Education Services)",
   "address": "",
   "hours": "",
@@ -213952,11 +213979,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "State office explains licensing for foreign-trained workers. World Education Services compares a foreign diploma to a US one, for a fee."
+  "what": "State office explains licensing for foreign-trained workers. World Education Services compares a foreign diploma to a US one, for a fee.",
+  "shelves_was": []
  },
  {
   "name": "VNS Health bereavement groups in Spanish and Chinese (online)",
-  "shelves": [],
+  "shelves": [
+   "meetings-and-support-groups--grief-groups"
+  ],
   "phone": "1-212-609-1900",
   "address": "",
   "hours": "",
@@ -213970,11 +214000,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Free grief groups by Zoom in Spanish and Chinese, run by a New York hospice."
+  "what": "Free grief groups by Zoom in Spanish and Chinese, run by a New York hospice.",
+  "shelves_was": []
  },
  {
   "name": "GoodRx for Pets",
-  "shelves": [],
+  "shelves": [
+   "pets-and-animals--low-cost-vet-care"
+  ],
   "phone": "877-503-0295 (GoodRx for Pets; Mon-Fri 8-7, Sat 9-5)",
   "address": "",
   "hours": "",
@@ -213988,11 +214021,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Discount prices and home delivery on pet medicine, including human drugs vets often prescribe. The vet must approve the prescription."
+  "what": "Discount prices and home delivery on pet medicine, including human drugs vets often prescribe. The vet must approve the prescription.",
+  "shelves_was": []
  },
  {
   "name": "Triple Cities Hiking Club",
-  "shelves": [],
+  "shelves": [
+   "parks-and-outdoor-places--hiking-trails"
+  ],
   "phone": "",
   "address": "PO Box 22, Johnson City, NY 13790 (mail)",
   "hours": "",
@@ -214006,11 +214042,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Hiking club for Greater Binghamton \"and beyond\" since 1947. Group hikes year-round; $5 a year per household."
+  "what": "Hiking club for Greater Binghamton \"and beyond\" since 1947. Group hikes year-round; $5 a year per household.",
+  "shelves_was": []
  },
  {
   "name": "Senior Planet tech hotline (AARP / OATS)",
-  "shelves": [],
+  "shelves": [
+   "education-and-learning--digital-skills"
+  ],
   "phone": "888-713-3495 (free tech help line)",
   "address": "",
   "hours": "",
@@ -214024,11 +214063,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Free phone help with phones, tablets, email and computers, plus free one-on-one tutoring over Zoom. Made for people 60 and up."
+  "what": "Free phone help with phones, tablets, email and computers, plus free one-on-one tutoring over Zoom. Made for people 60 and up.",
+  "shelves_was": []
  },
  {
   "name": "The Valley Chorus",
-  "shelves": [],
+  "shelves": [
+   "arts-culture-and-hands-on--live-music"
+  ],
   "phone": "",
   "address": "Rehearses at Waverly High School, 5 Frederick Street, Waverly, NY 14892",
   "hours": "",
@@ -214042,11 +214084,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "No-audition community chorus for adults in the Twin Tiers. Rehearses Monday evenings; new members join in the first three rehearsals each season."
+  "what": "No-audition community chorus for adults in the Twin Tiers. Rehearses Monday evenings; new members join in the first three rehearsals each season.",
+  "shelves_was": []
  },
  {
   "name": "NYS Department of Health: Health Advice on Eating Fish You Catch",
-  "shelves": [],
+  "shelves": [
+   "outdoor-adventure--fishing-access"
+  ],
   "phone": "(518) 402-7530 or (800) 458-1158 (Department of Health fish advice)",
   "address": "",
   "hours": "",
@@ -214060,11 +214105,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Which fish from each New York water are safe to eat, and how often. Stricter advice for children and anyone who may get pregnant."
+  "what": "Which fish from each New York water are safe to eat, and how often. Stricter advice for children and anyone who may get pregnant.",
+  "shelves_was": []
  },
  {
   "name": "QTBIPOC support group (online), Institute for Human Identity",
-  "shelves": [],
+  "shelves": [
+   "meetings-and-support-groups--lgbtq-support"
+  ],
   "phone": "",
   "address": "",
   "hours": "",
@@ -214078,11 +214126,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Free online group for queer and trans Black, Indigenous and people of color. Wednesdays 6 to 7 PM."
+  "what": "Free online group for queer and trans Black, Indigenous and people of color. Wednesdays 6 to 7 PM.",
+  "shelves_was": []
  },
  {
   "name": "Waverly Glen Park pickleball courts (Village of Waverly Recreation)",
-  "shelves": [],
+  "shelves": [
+   "sports-and-active-recreation--courts-and-fields"
+  ],
   "phone": "",
   "address": "Waverly Glen Park, Waverly, NY; village office 32 Ithaca Street, Waverly, NY 14892",
   "hours": "",
@@ -214096,11 +214147,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Two outdoor pickleball courts at Waverly Glen Park, plus one indoor court you reserve through the village main office."
+  "what": "Two outdoor pickleball courts at Waverly Glen Park, plus one indoor court you reserve through the village main office.",
+  "shelves_was": []
  },
  {
   "name": "U.S. Probation and Pretrial Services, Northern District of NY: Binghamton office",
-  "shelves": [],
+  "shelves": [
+   "coming-home-reentry--parole-and-probation"
+  ],
   "phone": "607-773-3202 (Binghamton office)",
   "address": "15 Henry Street, Binghamton, NY 13901",
   "hours": "",
@@ -214114,11 +214168,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Federal probation office that supervises Tioga residents on federal supervised release. Call it to reach your officer or ask about conditions."
+  "what": "Federal probation office that supervises Tioga residents on federal supervised release. Call it to reach your officer or ask about conditions.",
+  "shelves_was": []
  },
  {
   "name": "NYS DOCCS Volunteer Services",
-  "shelves": [],
+  "shelves": [
+   "volunteering-and-giving--volunteer-opportunities-and-networks"
+  ],
   "phone": "518-402-1700 (Office of Ministerial, Family and Volunteer Services)",
   "address": "",
   "hours": "",
@@ -214132,11 +214189,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "State prison volunteer program: tutoring, recovery groups, parenting, reentry and post-release support. Offered at all state prisons."
+  "what": "State prison volunteer program: tutoring, recovery groups, parenting, reentry and post-release support. Offered at all state prisons.",
+  "shelves_was": []
  },
  {
   "name": "DPAA and Service Casualty Offices (help for families of the missing)",
-  "shelves": [],
+  "shelves": [
+   "federal-programs--veterans"
+  ],
   "phone": "Army 928-998-9208; Navy 800-443-9298; Air Force 800-531-5501; Marines 866-210-3421, option 1; civilians (State Dept.) 771-204-6068",
   "address": "",
   "hours": "",
@@ -214150,7 +214210,8 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Federal offices that answer families about a relative missing in action, share case files and explain family DNA samples."
+  "what": "Federal offices that answer families about a relative missing in action, share case files and explain family DNA samples.",
+  "shelves_was": []
  },
  {
   "name": "Penn York Medical Supplies — Home Medical Equipment",

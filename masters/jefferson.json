@@ -14108,7 +14108,7 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--pharmacies"
+   "medication-and-coverage--pharmacies"
   ],
   "date_checked": "2026-12-21",
   "placed_by": "",
@@ -14151,7 +14151,9 @@
   "moved_from": [
    "banking-and-personal-finance--lending-institutions",
    "lending-and-credit--lending-institutions"
-  ]
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-0410",
@@ -113429,7 +113431,7 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--pharmacies"
+   "medication-and-coverage--pharmacies"
   ],
   "date_checked": "2026-12-21",
   "placed_by": "",
@@ -113472,7 +113474,9 @@
   "website_was": "https://location.westernunion.com/us/ny/watertown/32d1987192c6ed676509bc4d9c532f91",
   "overview": "Kinney Drugs #15 is a pharmacy and retail store at 1304 Washington Street, Watertown. Phone (315) 782-5700. Store hours are Monday to Friday 8 AM to 9 PM, Saturday 8 AM to 8 PM and Sunday 9 AM to 6 PM; the pharmacy counter closes 1 to 1:30 PM on weekdays for lunch. Pharmacy services include immunizations, free prescription delivery, refills by app, online or phone, veterinary prescriptions, free medication disposal and Medicare Part D plan comparisons. The store also sells food and household goods, over-the-counter medicines and personal care items, and has lottery, Western Union, bill pay and money orders. It accepts SNAP/EBT. Checked 2026-12-20.",
   "date_checked_was": "2026-12-14",
-  "entry_note": "R1 Batch 072"
+  "entry_note": "R1 Batch 072",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-2436",
@@ -433659,7 +433663,7 @@
   "sub": "Second-chance & low-fee accounts",
   "category": "Second-chance & low-fee accounts",
   "shelves": [
-   "banking-and-personal-finance--check-cashing"
+   "banking-and-personal-finance--banks"
   ],
   "source": "https://www.walmart.com/cp/check-cashing/632047",
   "schedule": null,
@@ -433671,7 +433675,9 @@
   "moved_from": [
    "banking-and-personal-finance--second-chance-and-low-fee-accounts"
   ],
-  "date_checked": "2026-12-22"
+  "date_checked": "2026-12-22",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10717",
@@ -433691,7 +433697,7 @@
   "sub": "Second-chance & low-fee accounts",
   "category": "Second-chance & low-fee accounts",
   "shelves": [
-   "banking-and-personal-finance--check-cashing"
+   "banking-and-personal-finance--banks"
   ],
   "source": "https://www.walmart.com/cp/check-cashing/632047",
   "schedule": null,
@@ -433703,7 +433709,9 @@
   "moved_from": [
    "banking-and-personal-finance--second-chance-and-low-fee-accounts"
   ],
-  "date_checked": "2026-12-22"
+  "date_checked": "2026-12-22",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-10825",
@@ -462793,7 +462801,7 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "safety-and-crisis-help--safety-and-crisis-help"
+   "safety-and-crisis-help--disaster-relief"
   ],
   "date_checked": "2026-12-26",
   "placed_by": "",
@@ -462829,7 +462837,10 @@
   "checked_url": "https://www.redcross.org/local/new-york/eastern-new-york/about-us/locations/watertown-office.html",
   "town_was": "Endicott",
   "who_was": "Residents of Broome, Chenango, Tioga, and Tompkins counties",
-  "search_refresh": true
+  "search_refresh": true,
+  "shelves_was": [
+   "safety-and-crisis-help--safety-and-crisis-help"
+  ]
  },
  {
   "id": "JE-S0009",
@@ -464221,7 +464232,7 @@
   "id": "JE-H011",
   "name": "Address Confidentiality Program",
   "shelves": [
-   "safety-and-crisis-help--safety-and-crisis-help"
+   "safety-and-crisis-help--victim-advocacy"
   ],
   "phone": "1-855-350-4595",
   "address": "Address Confidentiality Program, P.O. Box 1110, Albany, NY 12201-1110",
@@ -464231,7 +464242,12 @@
   "description": "The program serves eligible participants and provides a substitute address and free mail forwarding to help keep their real address safe.",
   "date_checked": "2026-12-24",
   "checked_url": "https://dos.ny.gov/ACP",
-  "fix_note": "Door hunt Dec 24 (pass 11): found on its own page; call ahead"
+  "fix_note": "Door hunt Dec 24 (pass 11): found on its own page; call ahead",
+  "shelves_was": [
+   "safety-and-crisis-help--safety-and-crisis-help"
+  ],
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-H012",
@@ -473314,7 +473330,12 @@
   "website": "https://foodbankcny.org/senior-programs/",
   "source": "https://foodbankcny.org/senior-programs/",
   "fix_note": "Dec 28: added from Dan situation batch chunk 1 (Deeds relay).",
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": null,
+  "shelves": [
+   "seniors--senior-meals"
+  ],
+  "search_refresh": true
  },
  {
   "id": "JE-11553",
@@ -473329,7 +473350,12 @@
   "website": "https://www.watertown-ny.gov/departments/PoliceDepartment/PoliceFAQ",
   "source": "https://www.watertown-ny.gov/departments/PoliceDepartment/PoliceFAQ",
   "fix_note": "Dec 28: added from Dan situation batch chunk 1 (Deeds relay).",
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": null,
+  "shelves": [
+   "automotive-and-vehicles--towing"
+  ],
+  "search_refresh": true
  },
  {
   "id": "JE-S0183",
@@ -475560,7 +475586,9 @@
  },
  {
   "name": "VA free cable gun lock (veterans) and Project ChildSafe finder (everyone)",
-  "shelves": [],
+  "shelves": [
+   "federal-programs--veterans"
+  ],
   "phone": "800-698-2411 (VA general line)",
   "address": "",
   "hours": "",
@@ -475574,11 +475602,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Every veteran can get a free cable gun lock at any VA clinic, no paperwork. Others can check projectchildsafe.org/get-a-safety-kit for a police pickup spot."
+  "what": "Every veteran can get a free cable gun lock at any VA clinic, no paperwork. Others can check projectchildsafe.org/get-a-safety-kit for a police pickup spot.",
+  "shelves_was": []
  },
  {
   "name": "CDC: Where to Write for Vital Records",
-  "shelves": [],
+  "shelves": [
+   "legal-help-and-rights--vital-records"
+  ],
   "phone": "",
   "address": "",
   "hours": "",
@@ -475592,11 +475623,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Federal guide with the birth-record office for every state, and what to do if born outside the U.S."
+  "what": "Federal guide with the birth-record office for every state, and what to do if born outside the U.S.",
+  "shelves_was": []
  },
  {
   "name": "GoodRx for Pets",
-  "shelves": [],
+  "shelves": [
+   "pets-and-animals--low-cost-vet-care"
+  ],
   "phone": "877-503-0295 (GoodRx for Pets; Mon-Fri 8-7, Sat 9-5)",
   "address": "",
   "hours": "",
@@ -475610,11 +475644,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Discount prices and home delivery on pet medicine, including human drugs vets often prescribe. The vet must approve the prescription."
+  "what": "Discount prices and home delivery on pet medicine, including human drugs vets often prescribe. The vet must approve the prescription.",
+  "shelves_was": []
  },
  {
   "name": "Adirondack Mountain Club, Black River Chapter",
-  "shelves": [],
+  "shelves": [
+   "parks-and-outdoor-places--hiking-trails"
+  ],
   "phone": "315-775-8375 (chapter line); blackriveradk@gmail.com",
   "address": "PO Box 156, Natural Bridge, NY 13665 (mail)",
   "hours": "",
@@ -475628,11 +475665,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Hiking club for Jefferson and Lewis counties. Volunteer-led hikes, bike rides, paddles and ski trips, from easy walks to High Peaks."
+  "what": "Hiking club for Jefferson and Lewis counties. Volunteer-led hikes, bike rides, paddles and ski trips, from easy walks to High Peaks.",
+  "shelves_was": []
  },
  {
   "name": "Buck & Buck adaptive clothing (mail order)",
-  "shelves": [],
+  "shelves": [
+   "rehabilitation-and-daily-care--medical-equipment"
+  ],
   "phone": "1-800-458-0600 (Mon-Fri 9-5 Eastern)",
   "address": "",
   "hours": "",
@@ -475646,11 +475686,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Sells adaptive clothes and shoes for wheelchair users, arthritis, dementia and incontinence. Ships anywhere in the US; paid."
+  "what": "Sells adaptive clothes and shoes for wheelchair users, arthritis, dementia and incontinence. Ships anywhere in the US; paid.",
+  "shelves_was": []
  },
  {
   "name": "Jefferson County Family Court",
-  "shelves": [],
+  "shelves": [
+   "government-and-public-services--courts"
+  ],
   "phone": "315-570-2970 (Family Court clerk)",
   "address": "163 Arsenal Street, Watertown, NY 13601",
   "hours": "",
@@ -475664,11 +475707,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Court where a grandparent can file a petition asking for visitation. Open weekdays 8:30 a.m. to 4:30 p.m."
+  "what": "Court where a grandparent can file a petition asking for visitation. Open weekdays 8:30 a.m. to 4:30 p.m.",
+  "shelves_was": []
  },
  {
   "name": "City of Watertown Parks & Recreation: Adult Leagues",
-  "shelves": [],
+  "shelves": [
+   "sports-and-active-recreation--sports-leagues"
+  ],
   "phone": "315-785-7775 (Parks & Recreation)",
   "address": "William T. Field Drive, Watertown, NY 13601",
   "hours": "",
@@ -475682,11 +475728,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "City adult leagues: Sunday softball, coed softball, men's rec league, May to August, and coed kickball in fall."
+  "what": "City adult leagues: Sunday softball, coed softball, men's rec league, May to August, and coed kickball in fall.",
+  "shelves_was": []
  },
  {
   "name": "NYS Department of Health: Health Advice on Eating Fish You Catch",
-  "shelves": [],
+  "shelves": [
+   "outdoor-adventure--fishing-access"
+  ],
   "phone": "(518) 402-7530 or (800) 458-1158 (Department of Health fish advice)",
   "address": "",
   "hours": "",
@@ -475700,11 +475749,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Which fish from each New York water are safe to eat, and how often. Stricter advice for children and anyone who may get pregnant."
+  "what": "Which fish from each New York water are safe to eat, and how often. Stricter advice for children and anyone who may get pregnant.",
+  "shelves_was": []
  },
  {
   "name": "Watertown Family YMCA: Blood Pressure Self-Monitoring program",
-  "shelves": [],
+  "shelves": [
+   "healthcare--chronic-disease-programs"
+  ],
   "phone": "315-782-3100 (Downtown Y)",
   "address": "146 Arsenal Street, Watertown, NY 13601",
   "hours": "",
@@ -475718,11 +475770,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Free program for adults with high blood pressure. The Y can help with a home monitor if you need one. No membership needed."
+  "what": "Free program for adults with high blood pressure. The Y can help with a home monitor if you need one. No membership needed.",
+  "shelves_was": []
  },
  {
   "name": "Attorney Grievance Committee, Fourth Department, Fifth Judicial District",
-  "shelves": [],
+  "shelves": [
+   "state-programs--rights-complaints-and-safety"
+  ],
   "phone": "(315) 401-3344",
   "address": "224 Harrison Street, Suite 408, Syracuse, NY 13202",
   "hours": "",
@@ -475736,11 +475791,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Takes complaints about lawyers in Jefferson, Lewis, Oswego, Oneida, Herkimer and Onondaga counties. Free; send it signed, in writing."
+  "what": "Takes complaints about lawyers in Jefferson, Lewis, Oswego, Oneida, Herkimer and Onondaga counties. Free; send it signed, in writing.",
+  "shelves_was": []
  },
  {
   "name": "U.S. Probation and Pretrial Services, Northern District of NY: Syracuse office",
-  "shelves": [],
+  "shelves": [
+   "coming-home-reentry--parole-and-probation"
+  ],
   "phone": "315-234-8700 (Syracuse office)",
   "address": "100 South Clinton Street, Syracuse, NY 13261",
   "hours": "",
@@ -475754,11 +475812,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Federal probation office that supervises Jefferson County residents on federal supervised release. Call it to reach your officer."
+  "what": "Federal probation office that supervises Jefferson County residents on federal supervised release. Call it to reach your officer.",
+  "shelves_was": []
  },
  {
   "name": "NYS DOCCS Volunteer Services",
-  "shelves": [],
+  "shelves": [
+   "volunteering-and-giving--volunteer-opportunities-and-networks"
+  ],
   "phone": "518-402-1700 (Office of Ministerial, Family and Volunteer Services)",
   "address": "",
   "hours": "",
@@ -475772,11 +475833,14 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "State prison volunteer program: tutoring, recovery groups, parenting, reentry and post-release support. Offered at all state prisons."
+  "what": "State prison volunteer program: tutoring, recovery groups, parenting, reentry and post-release support. Offered at all state prisons.",
+  "shelves_was": []
  },
  {
   "name": "Immigration, Refugees and Citizenship Canada: entering Canada with an impaired-driving conviction",
-  "shelves": [],
+  "shelves": [
+   "legal-help-and-rights--immigration-and-citizenship"
+  ],
   "phone": "",
   "address": "",
   "hours": "",
@@ -475790,7 +475854,8 @@
   "added": "2026-12-29",
   "refresh_card": true,
   "search_refresh": true,
-  "what": "Explains the ways in after a DUI: deemed rehabilitation, criminal rehabilitation, or a temporary resident permit, and who can apply for each."
+  "what": "Explains the ways in after a DUI: deemed rehabilitation, criminal rehabilitation, or a temporary resident permit, and who can apply for each.",
+  "shelves_was": []
  },
  {
   "name": "Town of Clayton EV Charging — Cerow Recreation Park",
