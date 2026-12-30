@@ -45,6 +45,7 @@ def site_pages(url):
 
 def norm(s):
     s = (s or '').lower().replace('’', "'").replace('‘', "'").replace('“', '"').replace('”', '"').replace('–', '-').replace('—', '-')
+    s = re.sub(r'!\[[^\]]*\]\([^)]*\)', ' ', s)              # images go, the same way the extractor drops them
     s = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', s)          # markdown links -> their words
     s = re.sub(r'[*_#>`|\\]', ' ', s)
     return re.sub(r'[^a-z0-9$%:/.@\'-]+', ' ', s).strip()

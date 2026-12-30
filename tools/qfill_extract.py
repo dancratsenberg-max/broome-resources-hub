@@ -51,7 +51,7 @@ def sentences(text):
     t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', t)
     out, seen = [], set()
     for line in t.split('\n'):
-        line = re.sub(r'^[#>*\-\s|]+', '', line).replace('**', '').replace('__', '').strip()
+        line = re.sub(r'^[#>*\-\s|]+', '', line).replace('**', ' ').replace('__', ' ').strip()
         if not line or JUNK.search(line): continue
         for s in re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"“])', line):
             s = s.strip()
