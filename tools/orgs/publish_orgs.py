@@ -63,6 +63,19 @@ for f in g:
     title = re.search(r'<title>(.*?) ·', t)
     for i in set(re.findall(r'/place/(P-\d+)', t)):
         guides.setdefault(i, {})[os.path.basename(f)] = H.unescape(title.group(1)) if title else os.path.basename(f)
+# Tioga and Jefferson guides carry their places in data, not as links in the page: read the same attachment data
+# the starter packs use, so every attached card's org page gets its guides with no hand-linking (Dec 30 2026).
+_spf, _sgf = f'sites/{county}/data/sit-places-{county}.json', f'sites/{county}/data/situation-guides-{county}.json'
+if county != 'broome' and os.path.exists(_spf) and os.path.exists(_sgf):
+    _sg = json.load(open(_sgf, encoding='utf-8'))
+    _titles = {}
+    for f in g:
+        _m = re.search(r'<title>(.*?) ·', open(f, encoding='utf-8').read())
+        _titles[os.path.basename(f)] = H.unescape(_m.group(1)) if _m else os.path.basename(f)
+    for _sid, _ids in json.load(open(_spf, encoding='utf-8')).get('places', {}).items():
+        _fn = os.path.basename(_sg.get(_sid) or '')
+        if _fn in _titles:
+            for i in _ids: guides.setdefault(i, {})[_fn] = _titles[_fn]
 
 # Two-way org links: a spec's "partners" list names other org pages by slug; each named page gets a backlink.
 ALLSPECS = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob(f'staging/orgs/{county}/spec/*.json')}
@@ -138,7 +151,8 @@ def render(sp, slug=None):
         rel.update(guides.get(i, {}))
     if rel:
         add('guides', 'Situation guides that send people here',
-            '<div class="chips">' + ''.join(f'<a href="/situations/guide/{fn}">{e(t)}</a>' for fn, t in sorted(rel.items(), key=lambda x: x[1])) + '</div>')
+            (lambda ch: '<div class="chips">' + ''.join(ch[:12]) + '</div>' + (f'<details><summary>See all {len(ch)} guides</summary><div class="chips">' + ''.join(ch[12:]) + '</div></details>' if len(ch) > 12 else ''))(
+                [f'<a href="/situations/guide/{fn}">{e(t)}</a>' for fn, t in sorted(rel.items(), key=lambda x: x[1])]))
     places = [i for i in ids if i in M and not M[i].get('pulled')] + [i for i in sp.get('related_ids', []) if i in M and not M[i].get('pulled')]
     if places:
         add('places', 'Hub listings for this organization',

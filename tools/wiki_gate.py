@@ -112,7 +112,9 @@ def grade(s, masters, county=None):
     if not (sec_ids & FALL_IDS or FALL_TXT.search(body)):
         gaps.append('fallback')
     sit_txt = body + json.dumps(s.get('situations') or [])
-    if not SIT.search(sit_txt):
+    # the publisher adds "Situation guides that send people here" on its own for every attached card, so those count
+    auto = county and any(i in attached(county) for i in (s.get('listing_ids') or []))
+    if not (SIT.search(sit_txt) or s.get('situations') or auto):
         gaps.append('situations')
     low = body.lower()
     ids = list(dict.fromkeys((s.get('listing_ids') or []) + (s.get('own_ids') or [])))
@@ -144,6 +146,21 @@ def grade(s, masters, county=None):
     else:
         g = 'FULL'
     return g, gaps, unnamed, len(ids)
+
+_ATT = {}
+def attached(c):
+    """listing ids that some situation guide on this county's site already links to (same test the publisher uses)"""
+    if c not in _ATT:
+        ids = set()
+        for f in glob.glob(f'{ROOT}/sites/{c}/situations/guide/*.html'):
+            ids.update(re.findall(r'/place/([A-Z]+-[A-Za-z0-9]+)', open(f, encoding='utf-8').read()))
+        spf, sgf = f'{ROOT}/sites/{c}/data/sit-places-{c}.json', f'{ROOT}/sites/{c}/data/situation-guides-{c}.json'
+        if c != 'broome' and os.path.exists(spf) and os.path.exists(sgf):
+            sg = json.load(open(sgf, encoding='utf-8'))
+            for sid, pl in json.load(open(spf, encoding='utf-8')).get('places', {}).items():
+                if os.path.exists(f'{ROOT}/sites/{c}/' + (sg.get(sid) or 'x')): ids.update(pl)
+        _ATT[c] = ids
+    return _ATT[c]
 
 def masters_for(c):
     D = json.load(open(f'masters/{c}.json', encoding='utf-8'))
