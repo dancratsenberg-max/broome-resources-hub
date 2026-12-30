@@ -58,7 +58,7 @@ def own_site(card, url, masters):
     sites = [str(r.get(k) or '') for k in ('website', 'source', 'checked_url')]
     hosts = {H.host(s) for s in sites if s.startswith('http')}
     h = H.host(url)
-    if H.NOT_OWN.search(url): return False
+    if H.NOT_OWN.search(url) or 'resourcehubs.org' in h or h.endswith('pages.dev'): return False   # our own site is never a source
     return (not hosts) or any(h == x or h.endswith('.' + x) or x.endswith('.' + h) for x in hosts)
 
 
