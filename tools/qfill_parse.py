@@ -5,9 +5,13 @@ Reads the numbered question list (Q1. text ...) and every table row: card | Qn |
 import json, re, sys
 def parse(path):
     t = open(path, encoding='utf-8').read().replace('\\#', '#').replace('\\!', '!').replace('\\-', '-').replace('\\.', '.')
+    # Google Docs exports (Gus): \<https://...\> around addresses, \_ \[ \] \* escapes, and the whole question list on one line
+    t = re.sub(r'\\([<>_\[\]*&])', r'\1', t)
+    t = re.sub(r'<(https?://[^>\s]+)>', r'\1', t)
+    t = re.sub(r'(?<=\S) +(Q\d+\. )', r'\n\1', t)
     qs = {}
     for m in re.finditer(r'(?m)^\s*(Q\d+)\.\s*(.+?)\s*(?:[—-]\s*(?:CARD|PAGE|RULE|FILTER)[A-Z ,/\[\]]*)?\s*$', t):
-        qs.setdefault(m.group(1), re.sub(r'\s*\[(CARD|PAGE|RULE|FILTER)\]', '', m.group(2)).strip())
+        qs.setdefault(m.group(1), re.sub(r'\s*\[(?:CARD|PAGE|RULE|FILTER)(?:[ ,/]+(?:CARD|PAGE|RULE|FILTER))*\]', '', m.group(2)).strip())
     rows = []
     for line in t.split('\n'):
         c = [x.strip() for x in line.strip().strip('|').split('|')]
