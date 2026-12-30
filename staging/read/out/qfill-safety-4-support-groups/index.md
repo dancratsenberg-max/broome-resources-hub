@@ -1,6 +1,6 @@
 # qfill-safety-4-support-groups
 
-Read 111 of 117 pages. Failed: 6. Not tried yet: 0.
+Read 112 of 117 pages. Failed: 5. Not tried yet: 0.
 
 - OK — https://www.aa.org → 001-aa-org.md
 - OK — https://aabinghamton.org → 002-aabinghamton-org.md
@@ -108,7 +108,7 @@ Read 111 of 117 pages. Failed: 6. Not tried yet: 0.
 - OK — https://infinitymeeting.com/join-meeting → 104-infinitymeeting-com-join-meeting.md
 - OK — https://nny-na.org/tcana/ → 105-nny-na-org-tcana.md
 - OK — https://gamblersanonymous.org/find-a-meeting/ → 106-gamblersanonymous-org-find-a-meeting.md
-- FAILED (page gone: error 403) — https://nicotine-anonymous.org/find-a-meeting
+- OK — https://nicotine-anonymous.org/find-a-meeting → 107-nicotine-anonymous-org-find-a-meeting.md
 - OK — https://emotionsanonymous.org/find-an-ea-meeting/ → 108-emotionsanonymous-org-find-an-ea-meeting.md
 - OK — https://www.sa.org/meetings/ → 109-sa-org-meetings.md
 - OK — https://saa-recovery.org/meetings/ → 110-saa-recovery-org-meetings.md

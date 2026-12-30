@@ -1,6 +1,6 @@
 # qfill-safety-5-other
 
-Read 131 of 155 pages. Failed: 24. Not tried yet: 0.
+Read 136 of 155 pages. Failed: 19. Not tried yet: 0.
 
 - OK — http://mkautocenter.com/ → 001-mkautocenter-com.md
 - OK — https://usavetowingandrecovery.com → 002-usavetowingandrecovery-com.md
@@ -15,7 +15,7 @@ Read 131 of 155 pages. Failed: 24. Not tried yet: 0.
 - OK — https://www.stapinc.org/ → 011-stapinc-org.md
 - OK — https://stapinc.org/support-services-for-people-living-with-hiv/ → 012-stapinc-org-support-services-for-people-living-with-hiv.md
 - OK — https://nhsc.hrsa.gov/loan-repayment/nhsc-sud-workforce-loan-repayment-program → 013-nhsc-hrsa-gov-loan-repayment-nhsc-sud-workforce-loan-repayment-program.md
-- FAILED (page gone: error 403) — https://www.nysenate.gov/legislation/resolutions/2013/k255
+- OK — https://www.nysenate.gov/legislation/resolutions/2013/k255 → 014-nysenate-gov-legislation-resolutions-2013-k255.md
 - OK — https://www.riverchurchnny.com/breaking-the-chains.html → 015-riverchurchnny-com-breaking-the-chains-html.md
 - OK — https://bengaged.binghamton.edu/frn/home → 016-bengaged-binghamton-edu-frn-home.md
 - OK — https://binghamtonsa.org → 017-binghamtonsa-org.md
@@ -91,7 +91,7 @@ Read 131 of 155 pages. Failed: 24. Not tried yet: 0.
 - OK — https://www.greaterops.org/programs/shelter-plus-care → 087-greaterops-org-programs-shelter-plus-care.md
 - OK — https://www.broomecountyny.gov/dss/assistance/ta → 088-broomecountyny-gov-dss-assistance-ta.md
 - OK — https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance → 089-jeffersoncountyny-gov-departments-socialservices-temporary-assistance.md
-- FAILED (page gone: error 403) — https://bchumanesoc.com
+- OK — https://bchumanesoc.com → 090-bchumanesoc-com.md
 - OK — https://voaupny.org → 091-voaupny-org.md
 - FAILED (HTTP 422) — https://www.ofbonline.org
 - OK — https://ovc.ojp.gov/program/elder-fraud-abuse/national-elder-fraud-hotline → 093-ovc-ojp-gov-program-elder-fraud-abuse-national-elder-fraud-hotline.md
@@ -111,7 +111,7 @@ Read 131 of 155 pages. Failed: 24. Not tried yet: 0.
 - OK — https://broomecountyny.gov/e911/bcart → 107-broomecountyny-gov-e911-bcart.md
 - OK — http://www.disaster-cleanup.com/ → 108-disaster-cleanup-com.md
 - OK — http://adelaidellc.com → 109-adelaidellc-com.md
-- FAILED (HTTP 422) — http://cnyresourcerecoverynorth.com/
+- OK — http://cnyresourcerecoverynorth.com/ → 110-cnyresourcerecoverynorth-com.md
 - OK — http://www.mercyhousesoutherntier.com → 111-mercyhousesoutherntier-com.md
 - FAILED (HTTP 422) — http://www.tccasa.org
 - FAILED (page gone: error 403) — https://broomecouncil.net/our-services/chow
@@ -128,7 +128,7 @@ Read 131 of 155 pages. Failed: 24. Not tried yet: 0.
 - OK — https://www.uwbroomevolunteers.org/need/detail/?need_id=1156885 → 124-uwbroomevolunteers-org-need-detail-need-id-1156885.md
 - OK — https://www.uwbroomevolunteers.org/need/detail/?need_id=1247840 → 125-uwbroomevolunteers-org-need-detail-need-id-1247840.md
 - OK — https://teamrubiconusa.org/ → 126-teamrubiconusa-org.md
-- FAILED (page gone: error 400) — https://www.fna.usda.gov/disaster/factsheet
+- OK — https://www.fna.usda.gov/disaster/factsheet → 127-fna-usda-gov-disaster-factsheet.md
 - FAILED (page gone: error 403) — http://www.fsa.usda.gov/programs-and-services/disaster-assistance-program/livestock-forage/index
 - OK — https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-disaster-assistance-fund-program → 129-rd-usda-gov-programs-services-single-family-housing-programs-single-family-housi.md
 - OK — https://www.hud.gov/program_offices/housing/sfh/ins/203h-dft → 130-hud-gov-program-offices-housing-sfh-ins-203h-dft.md
@@ -139,7 +139,7 @@ Read 131 of 155 pages. Failed: 24. Not tried yet: 0.
 - OK — https://acf.gov/orr/programs/refugees/services-survivors-torture → 135-acf-gov-orr-programs-refugees-services-survivors-torture.md
 - OK — https://bhw.hrsa.gov/funding/apply-loan-repayment/star-lrp → 136-bhw-hrsa-gov-funding-apply-loan-repayment-star-lrp.md
 - OK — https://oasas.ny.gov/recovery-friendly-workplace-tax-credit → 137-oasas-ny-gov-recovery-friendly-workplace-tax-credit.md
-- FAILED (page gone: error 403) — https://www.fsa.usda.gov/resources/disaster-recovery/noninsured-disaster-assistance-program-nap
+- OK — https://www.fsa.usda.gov/resources/disaster-recovery/noninsured-disaster-assistance-program-nap → 138-fsa-usda-gov-resources-disaster-recovery-noninsured-disaster-assistance-program-.md
 - OK — https://www.efsp.unitedway.org/efsp/website/websiteContents/latestNews.cfm → 139-efsp-unitedway-org-efsp-website-websitecontents-latestnews-cfm.md
 - OK — https://www.ny.gov/services/find-job-office-mental-health → 140-ny-gov-services-find-job-office-mental-health.md
 - OK — https://www.ny.gov/services/find-reproductive-health-services → 141-ny-gov-services-find-reproductive-health-services.md

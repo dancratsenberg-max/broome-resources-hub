@@ -1,6 +1,6 @@
 # qfill-safety-6-counseling
 
-Read 97 of 284 pages. Failed: 22. Not tried yet: 165.
+Read 243 of 284 pages. Failed: 41. Not tried yet: 0.
 
 - OK — https://childrenandfamilycounselingservices.com/ → 001-childrenandfamilycounselingservices-com.md
 - OK — https://www.catholiccharitiesbc.org/ → 002-catholiccharitiesbc-org.md
@@ -12,7 +12,7 @@ Read 97 of 284 pages. Failed: 22. Not tried yet: 165.
 - OK — https://omh.ny.gov/omhweb/bho/harp.html → 008-omh-ny-gov-omhweb-bho-harp-html.md
 - OK — https://omh.ny.gov/omhweb/bho/ccbhc.html → 009-omh-ny-gov-omhweb-bho-ccbhc-html.md
 - OK — https://www.stic-cil.org/children-family-counseling → 010-stic-cil-org-children-family-counseling.md
-- FAILED (HTTP 422) — https://www.markvogelphd.com/services
+- OK — https://www.markvogelphd.com/services → 011-markvogelphd-com-services.md
 - OK — https://cpsapalachin.com/ → 012-cpsapalachin-com.md
 - OK — https://meetings.smartrecovery.org/ → 013-meetings-smartrecovery-org.md
 - OK — https://www.ny.gov/programs/real-care-real-access-behavioral-health-services → 014-ny-gov-programs-real-care-real-access-behavioral-health-services.md
@@ -89,7 +89,7 @@ Read 97 of 284 pages. Failed: 22. Not tried yet: 165.
 - OK — https://www.stic-cil.org/peer → 085-stic-cil-org-peer.md
 - OK — https://www.cancer.org → 086-cancer-org.md
 - OK — https://www.ncoa.org/ → 087-ncoa-org.md
-- FAILED (page gone: error 403) — https://www.actionforolderpersons.org
+- OK — https://www.actionforolderpersons.org → 088-actionforolderpersons-org.md
 - OK — https://www.parkinson.org/resources-support/helpline → 089-parkinson-org-resources-support-helpline.md
 - OK — https://www.gobroomecounty.com/senior → 090-gobroomecounty-com-senior.md
 - OK — https://www.catholiccharitiesbc.org/programs/youth-and-family → 091-catholiccharitiesbc-org-programs-youth-and-family.md
@@ -111,7 +111,7 @@ Read 97 of 284 pages. Failed: 22. Not tried yet: 165.
 - OK — https://fcaa.org/debt-counseling/ → 107-fcaa-org-debt-counseling.md
 - OK — https://fcaa.org/financial-education/ → 108-fcaa-org-financial-education.md
 - OK — http://www.integrityseniorservices.com → 109-integrityseniorservices-com.md
-- FAILED (page gone: error 403) — https://bloodcancerunited.org/financial-assistance
+- OK — https://bloodcancerunited.org/financial-assistance → 110-bloodcancerunited-org-financial-assistance.md
 - OK — https://longtermcare.acl.gov/ → 111-longtermcare-acl-gov.md
 - OK — https://juliajohnsoncounseling.com → 112-juliajohnsoncounseling-com.md
 - OK — https://www.guthrie.org/services-treatments/behavioral-health → 113-guthrie-org-services-treatments-behavioral-health.md
@@ -121,168 +121,168 @@ Read 97 of 284 pages. Failed: 22. Not tried yet: 165.
 - OK — https://www.nyleap.org/new-ourteam → 117-nyleap-org-new-ourteam.md
 - OK — https://www.nyuhs.org/choose-a-provider/christopher-yanusas-phd → 118-nyuhs-org-choose-a-provider-christopher-yanusas-phd.md
 - OK — http://tamarakingsley.com/ → 119-tamarakingsley-com.md
-- waiting — https://www.artfrenzphd.com/
-- waiting — https://mindfulhealthandwellnessllc.com
-- waiting — https://www.nyuhs.org/news-search/prioritizing-mental-health-not-selfish
-- waiting — https://cdn.website.thryv.com/e6fc1c9849894ee68b6568f49a65f181/files/uploaded/5_oakdale%20all%20doctors%20authorization-03-06-172768.pdf
-- waiting — https://www.gobroomecounty.com/mh/communityservicesboard/
-- waiting — https://www.wpcsd.org
-- waiting — https://www.binghamton.edu/apps/directory/person/profile/harding
-- waiting — https://www.hcaserves.com/our-services/clinic-therapy-services/
-- waiting — https://www.viremhc.com/
-- waiting — https://www.evolutionmentalhealthcounseling.com/
-- waiting — https://www.oakdalepsychology.com/
-- waiting — https://evolutionmentalhealthcounseling.com/
-- waiting — https://samaritancounseling.org/contact/
-- waiting — https://www.thrivingintherapy.com/
-- waiting — https://aspectpsychiatricservices.com/mission-vision.php
-- waiting — https://childrenandfamilycounselingservices.com/blog/finding-balance-in-an-off-balance-world
-- waiting — https://oughten-house.com/wp-content/uploads/2018/12/Evolution-_Life-Design.pdf
-- waiting — https://www.gobroomecounty.com/mh/HEALingCommunitiesStudy/
-- waiting — https://cornerstonefamilyhealthcare.org/doctor/kayla-johnson-lmsw/
-- waiting — https://www.binghamton.edu/social-work/contact.html
-- waiting — https://www.cvcsd.stier.org/Downloads/FINAL_CV Policy Handbook 2024-25_.pdf?v=-8
-- waiting — https://www.binghamton.edu/psychology/labs/anxiety/
-- waiting — https://www.tiogacountyny.com/media/alkphq52/tcmh-mental-health-alternative-provider-guide-october-2025.pdf
-- waiting — https://www.binghamton.edu/campus-recreation/about-us/
-- waiting — https://www.binghamton.edu/counseling/self-help/eating-balance.html
-- waiting — http://eberharttherapy.com/
-- waiting — https://my.omh.ny.gov/bi/pd
-- waiting — https://www.associatesofpsychotherapyllc.com/
-- waiting — https://tms-ny.com/contact-us/
-- waiting — https://www.mountaintopcounselingpllc.com/contact
-- waiting — https://mattspotteklmhcncc.com/
-- waiting — https://mhast.org/programs-and-services/mobile-crisis-services/
-- waiting — https://mhast.org/programs-and-services/crisis-respite-supportive-residence/
-- waiting — https://catholiccharitiesbc.org
-- waiting — https://absmentalhealth.com
-- waiting — https://www.va.gov/careers-employment/education-and-career-counseling/
-- waiting — https://www.moneymanagement.org/
-- waiting — http://entertainmentcommunity.org/am-i-eligible-help
-- waiting — https://www.nfcc.org
-- waiting — https://fcaa.org/
-- waiting — https://www.consumercredit.com/
-- waiting — https://www.cambridge-credit.org/
-- waiting — https://www.apprisen.com/
-- waiting — https://www.incharge.org/
-- waiting — https://www.moneyfit.org
-- waiting — https://www.familycredit.org/
-- waiting — https://www.consolidatedcredit.org/
-- waiting — https://www.myfinancialgoals.org/
-- waiting — https://www.weconnecthealth.io/
-- waiting — https://www.greaterops.org/programs/permanent-supportive-housing
-- waiting — https://www.binghamton.edu/psychology/labs/psychological-clinic/index.html
-- waiting — https://www.vestalcounseling.com/
-- waiting — https://www.catholiccharitiesbc.org/programs/adults
-- waiting — https://elmcrest.org/children-and-family-treatment-and-support-services-cftss/
-- waiting — https://www.glovehouse.org/
-- waiting — https://elmandoakhealth.com/contact/
-- waiting — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=36882
-- waiting — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=37087
-- waiting — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=47468
-- waiting — https://tworivers.church/
-- waiting — https://www.vbocregion2.com
-- waiting — https://www.woundedwarriorproject.org/programs/warriors-to-work
-- waiting — https://www.taps.org
-- waiting — https://pva.org
-- waiting — http://trueperspectivementalhealthcounseling.com/
-- waiting — https://www.justice.gov/ust/list-credit-counseling-agencies-approved-pursuant-11-usc-111
-- waiting — https://www.va.gov/binghamton-vet-center/
-- waiting — https://tworivers.center/services/
-- waiting — https://intuitivestrengths.com
-- waiting — https://sprucehollowcounseling.com/about/
-- waiting — https://TheBridgeTherapy.org
-- waiting — https://www.mindflowmindcare.com/
-- waiting — https://binghamtonschools.org/page/mental-health
-- waiting — https://sunybroome.edu/counseling/links-and-resources/
-- waiting — https://www.drkarak.com/
-- waiting — https://vestalcounseling.com
-- waiting — https://www.psychologytoday.com/us/therapists/cindy-tesch-endicott-ny/823038
-- waiting — https://www.jfgb.org
-- waiting — https://calmingcornerlcswpllc.com
-- waiting — https://www.psychologytoday.com/us/therapists/rachel-rappaport-endwell-ny/440547
-- waiting — http://www.wwillowstherapy.com/
-- waiting — https://www.chjc.org/programs-services/youth-family-support-services/
-- waiting — http://www.tlsnny.com
-- waiting — https://thrivenny.com/programs/supportive-housing-program/
-- waiting — https://www.thrivenny.com
-- waiting — http://mentalhealthjc.org
-- waiting — https://www.jeffersoncountyny.gov/departments/CommunityServices
-- waiting — https://www.thearcjslc.org
-- waiting — https://samaritanhealth.com/?sh_office=samaritan-keep-home-133-pratt-st
-- waiting — https://www.jeffersonhospice.org/
-- waiting — https://acrhealth.org/contact/
-- waiting — https://www.hcrhealth.com
-- waiting — http://www.citizenadvocates.net/
-- waiting — https://thrivenny.com/programs/critical-time-intervention-cti-program/
-- waiting — https://thrivenny.com/programs/childrens-health-home-care-management/
-- waiting — https://thrivenny.com/programs/childrens-non-medicaid-care-management/
-- waiting — https://www.nocofamilyhealth.org
-- waiting — http://www.clearpointcreditcounselingsolutions.org/
-- waiting — https://www.nfcacares.org
-- waiting — https://hillside.com/services/care-management-services-for-children/
-- waiting — https://www.earnin.com/
-- waiting — https://www.hhs.gov/about/contact-us/index.html
-- waiting — https://www.carthagehospital.com/location/carthage-behavioral-health/
-- waiting — https://www.carthagehospital.com/about/news/hospital-names-employees-of-quarter/
-- waiting — https://www.va.gov/syracuse-health-care/news-releases/watertown-vet-center-moved-to-new-location-adds-additional-staff/
-- waiting — https://chjc.org/wp-content/uploads/2019/11/Annual-Report.pdf
-- waiting — https://www.lcgh.net/new-page-81
-- waiting — https://www.chjc.org/wp-content/uploads/2026/07/Annual-Impact-Report-2024-2025.pdf
-- waiting — https://www.nocofamilyhealth.org/family-medicine-behavioral-health/
-- waiting — https://cdn.prod.website-files.com/63beca3c2f025b01bd65e449/67a6558021500edd6e592eb1_NNYCS%20Newsletter%20Families%20JC%20JAN%2025%20(1).pdf
-- waiting — https://myemail.constantcontact.com/Celebrating-Our-Greatest-Asset.html?soid=1139774639647&aid=cuUgfrZJaAQ
-- waiting — https://www.nocofamilyhealth.org/wp-content/uploads/2022/12/2020-Annual-Report-Final-11-24-20-1.pdf
-- waiting — https://www.regents.nysed.gov/sites/regents/files/1025brca8.pdf
-- waiting — https://rkapsych.com/author/tknudsen/
-- waiting — https://www.nocofamilyhealth.org/wp-content/uploads/2022/12/2120-Year-End-Report-FINAL-12-17-2021.pdf
-- waiting — https://familywellnesspsychiatry.com/contact-us/
-- waiting — https://citizenadvocates.net/
-- waiting — http://www.creeksidecounselingservices.com/
-- waiting — http://taracolecounseling.com
-- waiting — https://squareup.com/us/en
-- waiting — http://www.pivot2eap.com/
-- waiting — http://nnychildrenshome.com
-- waiting — http://fcsnny.org
-- waiting — https://northcountryhypnosis.com
-- waiting — http://www.harvesthousecounseling.com/
-- waiting — http://www.rkapsych.com/
-- waiting — https://guthrie.tricare.mil/
-- waiting — http://www.fcsfl.org/
-- waiting — https://healthymindsp.wixsite.com/healthymind
-- waiting — https://rkapsych.com
-- waiting — https://mentalhealthjc.org
-- waiting — https://www.carthagehospital.com
-- waiting — https://thrivenny.com/outpatient/
-- waiting — https://www.contactsyracuse.org/counseling-hotline/
-- waiting — https://www.nationaleatingdisorders.org/resource-center/
-- waiting — https://www.psychologytoday.com/us/therapists?tr=Hdr_Brand
-- waiting — https://www.cancer.gov
-- waiting — https://pwcnny.org
-- waiting — https://mchb.hrsa.gov/national-maternal-mental-health-hotline
-- waiting — https://www.psychologytoday.com/us
-- waiting — https://riverhospital.org
-- waiting — https://www.chjc.org/
-- waiting — https://watertownurbanmission.org
-- waiting — https://cabvi.org/vision-services/programs/vocational-training/
-- waiting — https://www.chjc.org/programs-services/youth-family-support-services/cftss/
-- waiting — https://www.chjc.org/programs-services/youth-health-wellness/single-point-of-access-spoa-for-children/
-- waiting — http://www.omh.ny.gov/omhweb/facilities/slpc
-- waiting — https://thrivenny.com/programs/child-and-youth-program/
-- waiting — https://thrivenny.com/programs/adult-health-home-care-management/
-- waiting — https://www.militaryonesource.mil/resources/tools/mflc-locator/
-- waiting — https://www.psychologytoday.com/profile/457103
-- waiting — https://www.essence-experience.com
-- waiting — http://snowdropmentalhealthcounseling.com/
-- waiting — https://www.tiogacountyny.com/departments/mental-hygiene/
-- waiting — https://counselingsolutionspllc.com
-- waiting — http://www.maryreeves-therapy.com
-- waiting — https://heahearetreat.com
-- waiting — https://steven-paro.clientsecure.me/
-- waiting — https://catholiccharitiestt.org
-- waiting — https://www.clinicalassociates.org/eapservices
-- waiting — https://www.glovehouse.org/programs-and-services/tioga-seneca-counties-respite-services
-- waiting — https://www.tiogacountyny.gov/departments/mental-hygiene
-- waiting — https://www.liberty-resources.org
-- waiting — https://www.tiogacountyny.gov/programs-agencies/osf-revenue-and-expenditures/contacts/sarah-begeal/
-- waiting — https://cpsapalachin.com/dr-stephanie-lockshin
+- FAILED (page gone: error 403) — https://www.artfrenzphd.com/
+- OK — https://mindfulhealthandwellnessllc.com → 121-mindfulhealthandwellnessllc-com.md
+- OK — https://www.nyuhs.org/news-search/prioritizing-mental-health-not-selfish → 122-nyuhs-org-news-search-prioritizing-mental-health-not-selfish.md
+- OK — https://cdn.website.thryv.com/e6fc1c9849894ee68b6568f49a65f181/files/uploaded/5_oakdale%20all%20doctors%20authorization-03-06-172768.pdf → 123-cdn-website-thryv-com-e6fc1c9849894ee68b6568f49a65f181-files-uploaded-5-oakdale-.md
+- OK — https://www.gobroomecounty.com/mh/communityservicesboard/ → 124-gobroomecounty-com-mh-communityservicesboard.md
+- OK — https://www.wpcsd.org → 125-wpcsd-org.md
+- OK — https://www.binghamton.edu/apps/directory/person/profile/harding → 126-binghamton-edu-apps-directory-person-profile-harding.md
+- FAILED (page gone: error 403) — https://www.hcaserves.com/our-services/clinic-therapy-services/
+- OK — https://www.viremhc.com/ → 128-viremhc-com.md
+- OK — https://www.evolutionmentalhealthcounseling.com/ → 129-evolutionmentalhealthcounseling-com.md
+- OK — https://www.oakdalepsychology.com/ → 130-oakdalepsychology-com.md
+- OK — https://evolutionmentalhealthcounseling.com/ → 131-evolutionmentalhealthcounseling-com.md
+- OK — https://samaritancounseling.org/contact/ → 132-samaritancounseling-org-contact.md
+- OK — https://www.thrivingintherapy.com/ → 133-thrivingintherapy-com.md
+- OK — https://aspectpsychiatricservices.com/mission-vision.php → 134-aspectpsychiatricservices-com-mission-vision-php.md
+- FAILED (page gone: error 404) — https://childrenandfamilycounselingservices.com/blog/finding-balance-in-an-off-balance-world
+- OK — https://oughten-house.com/wp-content/uploads/2018/12/Evolution-_Life-Design.pdf → 136-oughten-house-com-wp-content-uploads-2018-12-evolution-life-design-pdf.md
+- OK — https://www.gobroomecounty.com/mh/HEALingCommunitiesStudy/ → 137-gobroomecounty-com-mh-healingcommunitiesstudy.md
+- FAILED (page gone: error 403) — https://cornerstonefamilyhealthcare.org/doctor/kayla-johnson-lmsw/
+- OK — https://www.binghamton.edu/social-work/contact.html → 139-binghamton-edu-social-work-contact-html.md
+- FAILED (URL can't contain control characters. '/https://www.cvcsd.stier.org/Downloads/FINAL_CV Policy Handbook 2024-25_.pdf?v=-8) — https://www.cvcsd.stier.org/Downloads/FINAL_CV Policy Handbook 2024-25_.pdf?v=-8
+- OK — https://www.binghamton.edu/psychology/labs/anxiety/ → 141-binghamton-edu-psychology-labs-anxiety.md
+- OK — https://www.tiogacountyny.com/media/alkphq52/tcmh-mental-health-alternative-provider-guide-october-2025.pdf → 142-tiogacountyny-com-media-alkphq52-tcmh-mental-health-alternative-provider-guide-o.md
+- OK — https://www.binghamton.edu/campus-recreation/about-us/ → 143-binghamton-edu-campus-recreation-about-us.md
+- OK — https://www.binghamton.edu/counseling/self-help/eating-balance.html → 144-binghamton-edu-counseling-self-help-eating-balance-html.md
+- OK — http://eberharttherapy.com/ → 145-eberharttherapy-com.md
+- OK — https://my.omh.ny.gov/bi/pd → 146-my-omh-ny-gov-bi-pd.md
+- OK — https://www.associatesofpsychotherapyllc.com/ → 147-associatesofpsychotherapyllc-com.md
+- OK — https://tms-ny.com/contact-us/ → 148-tms-ny-com-contact-us.md
+- OK — https://www.mountaintopcounselingpllc.com/contact → 149-mountaintopcounselingpllc-com-contact.md
+- OK — https://mattspotteklmhcncc.com/ → 150-mattspotteklmhcncc-com.md
+- OK — https://mhast.org/programs-and-services/mobile-crisis-services/ → 151-mhast-org-programs-and-services-mobile-crisis-services.md
+- OK — https://mhast.org/programs-and-services/crisis-respite-supportive-residence/ → 152-mhast-org-programs-and-services-crisis-respite-supportive-residence.md
+- OK — https://catholiccharitiesbc.org → 153-catholiccharitiesbc-org.md
+- OK — https://absmentalhealth.com → 154-absmentalhealth-com.md
+- OK — https://www.va.gov/careers-employment/education-and-career-counseling/ → 155-va-gov-careers-employment-education-and-career-counseling.md
+- OK — https://www.moneymanagement.org/ → 156-moneymanagement-org.md
+- OK — http://entertainmentcommunity.org/am-i-eligible-help → 157-entertainmentcommunity-org-am-i-eligible-help.md
+- OK — https://www.nfcc.org → 158-nfcc-org.md
+- OK — https://fcaa.org/ → 159-fcaa-org.md
+- OK — https://www.consumercredit.com/ → 160-consumercredit-com.md
+- OK — https://www.cambridge-credit.org/ → 161-cambridge-credit-org.md
+- OK — https://www.apprisen.com/ → 162-apprisen-com.md
+- OK — https://www.incharge.org/ → 163-incharge-org.md
+- OK — https://www.moneyfit.org → 164-moneyfit-org.md
+- OK — https://www.familycredit.org/ → 165-familycredit-org.md
+- OK — https://www.consolidatedcredit.org/ → 166-consolidatedcredit-org.md
+- OK — https://www.myfinancialgoals.org/ → 167-myfinancialgoals-org.md
+- OK — https://www.weconnecthealth.io/ → 168-weconnecthealth-io.md
+- OK — https://www.greaterops.org/programs/permanent-supportive-housing → 169-greaterops-org-programs-permanent-supportive-housing.md
+- OK — https://www.binghamton.edu/psychology/labs/psychological-clinic/index.html → 170-binghamton-edu-psychology-labs-psychological-clinic-index-html.md
+- OK — https://www.vestalcounseling.com/ → 171-vestalcounseling-com.md
+- OK — https://www.catholiccharitiesbc.org/programs/adults → 172-catholiccharitiesbc-org-programs-adults.md
+- OK — https://elmcrest.org/children-and-family-treatment-and-support-services-cftss/ → 173-elmcrest-org-children-and-family-treatment-and-support-services-cftss.md
+- OK — https://www.glovehouse.org/ → 174-glovehouse-org.md
+- OK — https://elmandoakhealth.com/contact/ → 175-elmandoakhealth-com-contact.md
+- OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=36882 → 176-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-36882.md
+- OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=37087 → 177-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-37087.md
+- OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=47468 → 178-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-47468.md
+- OK — https://tworivers.church/ → 179-tworivers-church.md
+- OK — https://www.vbocregion2.com → 180-vbocregion2-com.md
+- OK — https://www.woundedwarriorproject.org/programs/warriors-to-work → 181-woundedwarriorproject-org-programs-warriors-to-work.md
+- OK — https://www.taps.org → 182-taps-org.md
+- OK — https://pva.org → 183-pva-org.md
+- OK — http://trueperspectivementalhealthcounseling.com/ → 184-trueperspectivementalhealthcounseling-com.md
+- FAILED (page gone: error 401) — https://www.justice.gov/ust/list-credit-counseling-agencies-approved-pursuant-11-usc-111
+- OK — https://www.va.gov/binghamton-vet-center/ → 186-va-gov-binghamton-vet-center.md
+- FAILED (HTTP 422) — https://tworivers.center/services/
+- FAILED (page gone: error 403) — https://intuitivestrengths.com
+- FAILED (HTTP 422) — https://sprucehollowcounseling.com/about/
+- OK — https://TheBridgeTherapy.org → 190-thebridgetherapy-org.md
+- OK — https://www.mindflowmindcare.com/ → 191-mindflowmindcare-com.md
+- OK — https://binghamtonschools.org/page/mental-health → 192-binghamtonschools-org-page-mental-health.md
+- OK — https://sunybroome.edu/counseling/links-and-resources/ → 193-sunybroome-edu-counseling-links-and-resources.md
+- OK — https://www.drkarak.com/ → 194-drkarak-com.md
+- OK — https://vestalcounseling.com → 195-vestalcounseling-com.md
+- OK — https://www.psychologytoday.com/us/therapists/cindy-tesch-endicott-ny/823038 → 196-psychologytoday-com-us-therapists-cindy-tesch-endicott-ny-823038.md
+- OK — https://www.jfgb.org → 197-jfgb-org.md
+- OK — https://calmingcornerlcswpllc.com → 198-calmingcornerlcswpllc-com.md
+- OK — https://www.psychologytoday.com/us/therapists/rachel-rappaport-endwell-ny/440547 → 199-psychologytoday-com-us-therapists-rachel-rappaport-endwell-ny-440547.md
+- OK — http://www.wwillowstherapy.com/ → 200-wwillowstherapy-com.md
+- OK — https://www.chjc.org/programs-services/youth-family-support-services/ → 201-chjc-org-programs-services-youth-family-support-services.md
+- OK — http://www.tlsnny.com → 202-tlsnny-com.md
+- OK — https://thrivenny.com/programs/supportive-housing-program/ → 203-thrivenny-com-programs-supportive-housing-program.md
+- FAILED (HTTP 422) — https://www.thrivenny.com
+- FAILED (HTTP 422) — http://mentalhealthjc.org
+- OK — https://www.jeffersoncountyny.gov/departments/CommunityServices → 206-jeffersoncountyny-gov-departments-communityservices.md
+- OK — https://www.thearcjslc.org → 207-thearcjslc-org.md
+- OK — https://samaritanhealth.com/?sh_office=samaritan-keep-home-133-pratt-st → 208-samaritanhealth-com-sh-office-samaritan-keep-home-133-pratt-st.md
+- OK — https://www.jeffersonhospice.org/ → 209-jeffersonhospice-org.md
+- OK — https://acrhealth.org/contact/ → 210-acrhealth-org-contact.md
+- OK — https://www.hcrhealth.com → 211-hcrhealth-com.md
+- OK — http://www.citizenadvocates.net/ → 212-citizenadvocates-net.md
+- FAILED (HTTP 422) — https://thrivenny.com/programs/critical-time-intervention-cti-program/
+- OK — https://thrivenny.com/programs/childrens-health-home-care-management/ → 214-thrivenny-com-programs-childrens-health-home-care-management.md
+- OK — https://thrivenny.com/programs/childrens-non-medicaid-care-management/ → 215-thrivenny-com-programs-childrens-non-medicaid-care-management.md
+- OK — https://www.nocofamilyhealth.org → 216-nocofamilyhealth-org.md
+- OK — http://www.clearpointcreditcounselingsolutions.org/ → 217-clearpointcreditcounselingsolutions-org.md
+- FAILED (page gone: error 403) — https://www.nfcacares.org
+- OK — https://hillside.com/services/care-management-services-for-children/ → 219-hillside-com-services-care-management-services-for-children.md
+- OK — https://www.earnin.com/ → 220-earnin-com.md
+- OK — https://www.hhs.gov/about/contact-us/index.html → 221-hhs-gov-about-contact-us-index-html.md
+- OK — https://www.carthagehospital.com/location/carthage-behavioral-health/ → 222-carthagehospital-com-location-carthage-behavioral-health.md
+- OK — https://www.carthagehospital.com/about/news/hospital-names-employees-of-quarter/ → 223-carthagehospital-com-about-news-hospital-names-employees-of-quarter.md
+- OK — https://www.va.gov/syracuse-health-care/news-releases/watertown-vet-center-moved-to-new-location-adds-additional-staff/ → 224-va-gov-syracuse-health-care-news-releases-watertown-vet-center-moved-to-new-loca.md
+- OK — https://chjc.org/wp-content/uploads/2019/11/Annual-Report.pdf → 225-chjc-org-wp-content-uploads-2019-11-annual-report-pdf.md
+- FAILED (page gone: error 404) — https://www.lcgh.net/new-page-81
+- OK — https://www.chjc.org/wp-content/uploads/2026/07/Annual-Impact-Report-2024-2025.pdf → 227-chjc-org-wp-content-uploads-2026-07-annual-impact-report-2024-2025-pdf.md
+- OK — https://www.nocofamilyhealth.org/family-medicine-behavioral-health/ → 228-nocofamilyhealth-org-family-medicine-behavioral-health.md
+- OK — https://cdn.prod.website-files.com/63beca3c2f025b01bd65e449/67a6558021500edd6e592eb1_NNYCS%20Newsletter%20Families%20JC%20JAN%2025%20(1).pdf → 229-cdn-prod-website-files-com-63beca3c2f025b01bd65e449-67a6558021500edd6e592eb1-nny.md
+- OK — https://myemail.constantcontact.com/Celebrating-Our-Greatest-Asset.html?soid=1139774639647&aid=cuUgfrZJaAQ → 230-myemail-constantcontact-com-celebrating-our-greatest-asset-html-soid-11397746396.md
+- OK — https://www.nocofamilyhealth.org/wp-content/uploads/2022/12/2020-Annual-Report-Final-11-24-20-1.pdf → 231-nocofamilyhealth-org-wp-content-uploads-2022-12-2020-annual-report-final-11-24-2.md
+- OK — https://www.regents.nysed.gov/sites/regents/files/1025brca8.pdf → 232-regents-nysed-gov-sites-regents-files-1025brca8-pdf.md
+- OK — https://rkapsych.com/author/tknudsen/ → 233-rkapsych-com-author-tknudsen.md
+- OK — https://www.nocofamilyhealth.org/wp-content/uploads/2022/12/2120-Year-End-Report-FINAL-12-17-2021.pdf → 234-nocofamilyhealth-org-wp-content-uploads-2022-12-2120-year-end-report-final-12-17.md
+- OK — https://familywellnesspsychiatry.com/contact-us/ → 235-familywellnesspsychiatry-com-contact-us.md
+- OK — https://citizenadvocates.net/ → 236-citizenadvocates-net.md
+- OK — http://www.creeksidecounselingservices.com/ → 237-creeksidecounselingservices-com.md
+- OK — http://taracolecounseling.com → 238-taracolecounseling-com.md
+- FAILED (page gone: error 403) — https://squareup.com/us/en
+- OK — http://www.pivot2eap.com/ → 240-pivot2eap-com.md
+- OK — http://nnychildrenshome.com → 241-nnychildrenshome-com.md
+- OK — http://fcsnny.org → 242-fcsnny-org.md
+- FAILED (HTTP 422) — https://northcountryhypnosis.com
+- OK — http://www.harvesthousecounseling.com/ → 244-harvesthousecounseling-com.md
+- OK — http://www.rkapsych.com/ → 245-rkapsych-com.md
+- OK — https://guthrie.tricare.mil/ → 246-guthrie-tricare-mil.md
+- OK — http://www.fcsfl.org/ → 247-fcsfl-org.md
+- OK — https://healthymindsp.wixsite.com/healthymind → 248-healthymindsp-wixsite-com-healthymind.md
+- OK — https://rkapsych.com → 249-rkapsych-com.md
+- FAILED (HTTP 422) — https://mentalhealthjc.org
+- OK — https://www.carthagehospital.com → 251-carthagehospital-com.md
+- OK — https://thrivenny.com/outpatient/ → 252-thrivenny-com-outpatient.md
+- OK — https://www.contactsyracuse.org/counseling-hotline/ → 253-contactsyracuse-org-counseling-hotline.md
+- FAILED (page gone: error 403) — https://www.nationaleatingdisorders.org/resource-center/
+- OK — https://www.psychologytoday.com/us/therapists?tr=Hdr_Brand → 255-psychologytoday-com-us-therapists-tr-hdr-brand.md
+- OK — https://www.cancer.gov → 256-cancer-gov.md
+- OK — https://pwcnny.org → 257-pwcnny-org.md
+- OK — https://mchb.hrsa.gov/national-maternal-mental-health-hotline → 258-mchb-hrsa-gov-national-maternal-mental-health-hotline.md
+- OK — https://www.psychologytoday.com/us → 259-psychologytoday-com-us.md
+- OK — https://riverhospital.org → 260-riverhospital-org.md
+- OK — https://www.chjc.org/ → 261-chjc-org.md
+- OK — https://watertownurbanmission.org → 262-watertownurbanmission-org.md
+- OK — https://cabvi.org/vision-services/programs/vocational-training/ → 263-cabvi-org-vision-services-programs-vocational-training.md
+- OK — https://www.chjc.org/programs-services/youth-family-support-services/cftss/ → 264-chjc-org-programs-services-youth-family-support-services-cftss.md
+- OK — https://www.chjc.org/programs-services/youth-health-wellness/single-point-of-access-spoa-for-children/ → 265-chjc-org-programs-services-youth-health-wellness-single-point-of-access-spoa-for.md
+- OK — http://www.omh.ny.gov/omhweb/facilities/slpc → 266-omh-ny-gov-omhweb-facilities-slpc.md
+- FAILED (HTTP 422) — https://thrivenny.com/programs/child-and-youth-program/
+- OK — https://thrivenny.com/programs/adult-health-home-care-management/ → 268-thrivenny-com-programs-adult-health-home-care-management.md
+- OK — https://www.militaryonesource.mil/resources/tools/mflc-locator/ → 269-militaryonesource-mil-resources-tools-mflc-locator.md
+- OK — https://www.psychologytoday.com/profile/457103 → 270-psychologytoday-com-profile-457103.md
+- FAILED (HTTP 422) — https://www.essence-experience.com
+- OK — http://snowdropmentalhealthcounseling.com/ → 272-snowdropmentalhealthcounseling-com.md
+- OK — https://www.tiogacountyny.com/departments/mental-hygiene/ → 273-tiogacountyny-com-departments-mental-hygiene.md
+- FAILED (page gone: error 403) — https://counselingsolutionspllc.com
+- OK — http://www.maryreeves-therapy.com → 275-maryreeves-therapy-com.md
+- OK — https://heahearetreat.com → 276-heahearetreat-com.md
+- OK — https://steven-paro.clientsecure.me/ → 277-steven-paro-clientsecure-me.md
+- OK — https://catholiccharitiestt.org → 278-catholiccharitiestt-org.md
+- FAILED (HTTP 422) — https://www.clinicalassociates.org/eapservices
+- OK — https://www.glovehouse.org/programs-and-services/tioga-seneca-counties-respite-services → 280-glovehouse-org-programs-and-services-tioga-seneca-counties-respite-services.md
+- OK — https://www.tiogacountyny.gov/departments/mental-hygiene → 281-tiogacountyny-gov-departments-mental-hygiene.md
+- OK — https://www.liberty-resources.org → 282-liberty-resources-org.md
+- OK — https://www.tiogacountyny.gov/programs-agencies/osf-revenue-and-expenditures/contacts/sarah-begeal/ → 283-tiogacountyny-gov-programs-agencies-osf-revenue-and-expenditures-contacts-sarah-.md
+- OK — https://cpsapalachin.com/dr-stephanie-lockshin → 284-cpsapalachin-com-dr-stephanie-lockshin.md
