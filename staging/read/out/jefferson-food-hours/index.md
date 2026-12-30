@@ -1,6 +1,6 @@
 # jefferson-food-hours
 
-Read 10 of 14 pages. Failed: 4. Not tried yet: 0.
+Read 11 of 14 pages. Failed: 3. Not tried yet: 0.
 
 - OK — https://www.capcjc.org/programs/ → 001-capcjc-org-programs.md
 - OK — https://www.capcjc.org → 002-capcjc-org.md
@@ -13,6 +13,6 @@ Read 10 of 14 pages. Failed: 4. Not tried yet: 0.
 - OK — https://www.ucdevelopment.org → 009-ucdevelopment-org.md
 - FAILED (HTTP 422) — https://carthagevem.org
 - OK — https://www.lymecommunityfoundation.org/ → 011-lymecommunityfoundation-org.md
-- FAILED (page gone: error 404) — https://empire.salvationarmy.org/EmpireNY/watertown
+- OK — https://empire.salvationarmy.org/EmpireNY/watertown → 012-empire-salvationarmy-org-empireny-watertown.md
 - FAILED (page gone: error 404) — https://www.foodbankcny.org/get-help/find-food/
 - OK — https://foodsense.foodbankcny.org/ → 014-foodsense-foodbankcny-org.md

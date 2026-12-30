@@ -1,0 +1,155 @@
+# qfill-safety-2-addiction-pregnancy
+
+Read 127 of 151 pages. Failed: 6. Not tried yet: 18.
+
+- OK — https://broomecountyny.gov/bcstopdwi → 001-broomecountyny-gov-bcstopdwi.md
+- OK — http://www.strong-ministries.org → 002-strong-ministries-org.md
+- OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=47098 → 003-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-47098.md
+- OK — https://broomecountyny.gov/mh/alcohol&substanceuseservices → 004-broomecountyny-gov-mh-alcohol-substanceuseservices.md
+- OK — https://thrivenny.com/housing → 005-thrivenny-com-housing.md
+- OK — https://pivot2health.com/ → 006-pivot2health-com.md
+- OK — https://pivot2health.com → 007-pivot2health-com.md
+- OK — https://www.casa-trinity.org/ → 008-casa-trinity-org.md
+- OK — https://www.nysna.org/nursing-practice/statewide-peer-assistance-nurses → 009-nysna-org-nursing-practice-statewide-peer-assistance-nurses.md
+- OK — https://oasas.ny.gov/hopeline → 010-oasas-ny-gov-hopeline.md
+- OK — https://www.omh.ny.gov/omhweb/facilities/bipc/ → 011-omh-ny-gov-omhweb-facilities-bipc.md
+- OK — http://www.nyuhs.org → 012-nyuhs-org.md
+- OK — https://www.tullyhill.com → 013-tullyhill-com.md
+- OK — https://broomecountyny.gov/mh/alcohol%26substanceuseservices → 014-broomecountyny-gov-mh-alcohol-26substanceuseservices.md
+- OK — https://www.samhsa.gov/medication-assisted-treatment/find-treatment/treatment-practitioner-locator → 015-samhsa-gov-medication-assisted-treatment-find-treatment-treatment-practitioner-l.md
+- OK — https://drugfree.org/pregnancy-and-postpartum-substance-use-support/ → 016-drugfree-org-pregnancy-and-postpartum-substance-use-support.md
+- OK — https://mattersnetwork.org → 017-mattersnetwork-org.md
+- OK — https://www.helio.health/map-location/binghamton-evaluation-center/ → 018-helio-health-map-location-binghamton-evaluation-center.md
+- OK — https://drugfree.org → 019-drugfree-org.md
+- OK — https://www.nyuhs.org → 020-nyuhs-org.md
+- OK — https://webapps.oasas.ny.gov/providerDirectory/index.cfm/ → 021-webapps-oasas-ny-gov-providerdirectory-index-cfm.md
+- OK — https://www.samaritanhealth.com → 022-samaritanhealth-com.md
+- OK — https://aajci.org/meeting_finder/ → 023-aajci-org-meeting-finder.md
+- OK — https://www.gamblersanonymous.org → 024-gamblersanonymous-org.md
+- OK — https://abcdrna.org → 025-abcdrna-org.md
+- OK — https://www.tiogacountyny.com/departments/mental-hygiene → 026-tiogacountyny-com-departments-mental-hygiene.md
+- OK — https://tiogacountyny.com/departments/mental-hygiene/ → 027-tiogacountyny-com-departments-mental-hygiene.md
+- OK — https://casa-trinity.org → 028-casa-trinity-org.md
+- OK — https://tiogacountyny.com → 029-tiogacountyny-com.md
+- OK — https://oasas.ny.gov/ → 030-oasas-ny-gov.md
+- FAILED (HTTP 422) — https://nationaldrughelpline.com
+- OK — https://nyproblemgamblinghelp.org → 032-nyproblemgamblinghelp-org.md
+- OK — https://anchorrecoverycenter.com/find-help-now → 033-anchorrecoverycenter-com-find-help-now.md
+- OK — https://www.helio.health/treatment/inpatient-detoxification/ → 034-helio-health-treatment-inpatient-detoxification.md
+- OK — https://www.helio.health/about/locations/binghamton/ → 035-helio-health-about-locations-binghamton.md
+- OK — https://www.frsinc.org/addiction-stabilization-center → 036-frsinc-org-addiction-stabilization-center.md
+- OK — https://oasas.ny.gov/harm-reduction → 037-oasas-ny-gov-harm-reduction.md
+- OK — https://truthpharm.org → 038-truthpharm-org.md
+- OK — https://stapinc.org/ → 039-stapinc-org.md
+- OK — https://nextdistro.org/faq → 040-nextdistro-org-faq.md
+- OK — https://www.ACRHealth.org → 041-acrhealth-org.md
+- OK — https://www.tiogacountyny.com/departments/public-health/ → 042-tiogacountyny-com-departments-public-health.md
+- OK — https://tiogacountysheriff.com → 043-tiogacountysheriff-com.md
+- OK — https://frsinc.org → 044-frsinc-org.md
+- OK — http://binghamtonarc.salvationarmy.org/binghamtonarc → 045-binghamtonarc-salvationarmy-org-binghamtonarc.md
+- OK — https://www.nyuhs.org/ → 046-nyuhs-org.md
+- OK — https://thrivenny.com → 047-thrivenny-com.md
+- OK — https://acbcservices.org/family-navigation-2 → 048-acbcservices-org-family-navigation-2.md
+- OK — https://www.nyuhs.org/location-search/uhs-addiction-medicine → 049-nyuhs-org-location-search-uhs-addiction-medicine.md
+- OK — http://www.familycs.org/ → 050-familycs-org.md
+- OK — https://www.bicyclehealth.com/ → 051-bicyclehealth-com.md
+- OK — https://www.nyuhs.org/care-treatment/addiction-medicine/medication-assisted-treatment-program-methadone-clinic → 052-nyuhs-org-care-treatment-addiction-medicine-medication-assisted-treatment-progra.md
+- OK — https://ophelia.com/how-it-works → 053-ophelia-com-how-it-works.md
+- OK — https://acbcservices.org/ → 054-acbcservices-org.md
+- OK — https://oasas.ny.gov/prevention/gambling → 055-oasas-ny-gov-prevention-gambling.md
+- OK — https://oasas.ny.gov/location/central-problem-gambling-resource-center → 056-oasas-ny-gov-location-central-problem-gambling-resource-center.md
+- OK — https://www.op.nysed.gov/about/professional-assistance-program → 057-op-nysed-gov-about-professional-assistance-program.md
+- OK — https://www.frsinc.org/residential-reintegration-for-men → 058-frsinc-org-residential-reintegration-for-men.md
+- OK — https://www.frsinc.org/reintegration-scattered-site → 059-frsinc-org-reintegration-scattered-site.md
+- OK — https://www.helio.health/ → 060-helio-health.md
+- OK — https://familycs.org/ → 061-familycs-org.md
+- OK — https://oasas.ny.gov → 062-oasas-ny-gov.md
+- OK — https://webapps.oasas.ny.gov → 063-webapps-oasas-ny-gov.md
+- OK — https://acbcservices.org → 064-acbcservices-org.md
+- OK — https://www.carsny.org → 065-carsny-org.md
+- OK — https://findtreatment.gov → 066-findtreatment-gov.md
+- OK — https://www.workithealth.com → 067-workithealth-com.md
+- OK — https://www.samhsa.gov/find-help → 068-samhsa-gov-find-help.md
+- OK — https://www.catholiccharitiesbc.org → 069-catholiccharitiesbc-org.md
+- OK — https://nyproblemgamblinghelp.org/finger-lakes/ → 070-nyproblemgamblinghelp-org-finger-lakes.md
+- OK — https://acbcservices.org/outpatient-program-2/ → 071-acbcservices-org-outpatient-program-2.md
+- OK — https://sunybroome.edu → 072-sunybroome-edu.md
+- OK — http://broomecountyny.gov/wp-content/uploads/dept/hd/pdfs/healthybroome/Broome%20County%20Community%20Resource%20Guide.pdf → 073-broomecountyny-gov-wp-content-uploads-dept-hd-pdfs-healthybroome-broome-20county.md
+- OK — http://www.oasas.ny.gov/providerDirectory/index.cfm?search_type=1 → 074-oasas-ny-gov-providerdirectory-index-cfm-search-type-1.md
+- OK — https://samaritanhealth.com → 075-samaritanhealth-com.md
+- OK — https://citizenadvocates.net/24-7-mental-health-and-addiction-watertown/ → 076-citizenadvocates-net-24-7-mental-health-and-addiction-watertown.md
+- OK — https://www.samaritanhealth.com/ → 077-samaritanhealth-com.md
+- OK — http://guthrie.tricare.mil/Portals/67/Fort%20Drum%20MEDDAC%20Beneficiary%20Services%20Guide%202025.pdf → 078-guthrie-tricare-mil-portals-67-fort-20drum-20meddac-20beneficiary-20services-20g.md
+- OK — https://carsny.org → 079-carsny-org.md
+- OK — https://nyuhs.org → 080-nyuhs-org.md
+- OK — https://health.ny.gov/community/opioid_epidemic/ → 081-health-ny-gov-community-opioid-epidemic.md
+- FAILED (HTTP 422) — https://neverusealone.com/
+- OK — https://healthweb-back.health.ny.gov/diseases/aids/general/opioid_overdose_prevention → 083-healthweb-back-health-ny-gov-diseases-aids-general-opioid-overdose-prevention.md
+- OK — https://truthpharm.org/programs-services-2/eductation/for-families-and-communities/ → 084-truthpharm-org-programs-services-2-eductation-for-families-and-communities.md
+- OK — https://broomecountyny.gov/BOAC/Help-is-Available → 085-broomecountyny-gov-boac-help-is-available.md
+- OK — https://broomecountyny.gov/boac/meetings → 086-broomecountyny-gov-boac-meetings.md
+- OK — https://acrhealth.org/harm-reduction/ → 087-acrhealth-org-harm-reduction.md
+- OK — https://opendoormissionandthereddoor.weebly.com/about.html → 088-opendoormissionandthereddoor-weebly-com-about-html.md
+- OK — https://tiogacountyny.gov → 089-tiogacountyny-gov.md
+- OK — https://tiogaasap.org/ → 090-tiogaasap-org.md
+- OK — https://tiogaasap.org/opioid-workgroup/ → 091-tiogaasap-org-opioid-workgroup.md
+- OK — https://oasas.ny.gov/projectcope → 092-oasas-ny-gov-projectcope.md
+- OK — https://www.tiogacountyny.gov/departments/public-health/ → 093-tiogacountyny-gov-departments-public-health.md
+- OK — https://for-ny.org → 094-for-ny-org.md
+- FAILED (HTTP 422) — http://www.hopeadultandteenchallenge.org/
+- OK — https://truthpharm.org/calendar-events/ → 096-truthpharm-org-calendar-events.md
+- OK — https://thephoenix.org → 097-thephoenix-org.md
+- OK — https://www.frsinc.org/services-6 → 098-frsinc-org-services-6.md
+- OK — https://oasas.ny.gov/recovery-residences-young-adults → 099-oasas-ny-gov-recovery-residences-young-adults.md
+- OK — https://www.oxfordhouse.org → 100-oxfordhouse-org.md
+- FAILED (HTTP 422) — https://thrivenny.com/residential
+- OK — https://rhrehab.org/about-2/ → 102-rhrehab-org-about-2.md
+- OK — https://acrhealth.org/ → 103-acrhealth-org.md
+- OK — https://www.stapinc.org → 104-stapinc-org.md
+- OK — https://stapinc.org/syringe-exchange-program/ → 105-stapinc-org-syringe-exchange-program.md
+- OK — https://acrhealth.org → 106-acrhealth-org.md
+- OK — https://stapinc.org/syringe-exchange-program → 107-stapinc-org-syringe-exchange-program.md
+- OK — https://www.gobroomecounty.com/sites/default/files/dept/hd/images/Healthy%20Families%20Broome%20-%20Prenatal%20Brochure.pdf → 108-gobroomecounty-com-sites-default-files-dept-hd-images-healthy-20families-20broom.md
+- OK — https://drum.armymwr.com/programs/army-community-services → 109-drum-armymwr-com-programs-army-community-services.md
+- OK — https://www.ncppc.org → 110-ncppc-org.md
+- OK — https://installations.militaryonesource.mil → 111-installations-militaryonesource-mil.md
+- OK — https://www.guthrie.org/services-treatments/parents-and-children-together-pact → 112-guthrie-org-services-treatments-parents-and-children-together-pact.md
+- OK — https://healthyfamiliesnewyork.org/ → 113-healthyfamiliesnewyork-org.md
+- OK — https://mothersandbabies.org → 114-mothersandbabies-org.md
+- OK — https://www.unitedpresbyterian.net/Helping-Hands-Caring-Heart → 115-unitedpresbyterian-net-helping-hands-caring-heart.md
+- OK — https://www.carenetnny.com/ → 116-carenetnny-com.md
+- OK — https://www.binghamton.edu/services/union/services/ → 117-binghamton-edu-services-union-services.md
+- OK — https://www.health.ny.gov/prevention/nutrition/wic/ → 118-health-ny-gov-prevention-nutrition-wic.md
+- OK — https://www.wicstrong.com/agency/north-country/ → 119-wicstrong-com-agency-north-country.md
+- OK — https://www.simplifed.com/tricare → 120-simplifed-com-tricare.md
+- OK — https://www.nocofamilyhealth.org/ → 121-nocofamilyhealth-org.md
+- OK — https://tiogaopp.org/women-infants-children-wic/ → 122-tiogaopp-org-women-infants-children-wic.md
+- OK — https://www.health.ny.gov/health_care/medicaid/program/doula/ → 123-health-ny-gov-health-care-medicaid-program-doula.md
+- OK — https://www.nyuhs.org/locations/locations-profile/?id=31 → 124-nyuhs-org-locations-locations-profile-id-31.md
+- OK — https://associationofperinatalnetworks.org/history → 125-associationofperinatalnetworks-org-history.md
+- OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=36534 → 126-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-36534.md
+- OK — https://samaritanhealth.com/staff/christa-rick-cnm/ → 127-samaritanhealth-com-staff-christa-rick-cnm.md
+- FAILED (HTTP 422) — https://www.circleoflifemidwifery.org/
+- OK — https://cocoonwellness.center → 129-cocoonwellness-center.md
+- FAILED (page gone: error 500) — https://ccebroomecounty.com/family-parenting
+- OK — https://www.health.ny.gov → 131-health-ny-gov.md
+- OK — https://www.binghamtonbirth.com/ → 132-binghamtonbirth-com.md
+- OK — https://birthright.org → 133-birthright-org.md
+- waiting — https://lifechoicescenter.org
+- waiting — https://ncppc.org
+- waiting — https://ncppc.org/
+- waiting — https://samaritanhealth.com/service/maternity/maternity-classes/
+- waiting — https://omh.ny.gov/omhweb/perinatal-mental-health/
+- waiting — https://postpartumny.org/
+- waiting — https://mothersandbabies.org/programs/family-support-services/
+- waiting — https://www.nyuhs.org/locations/locations-profile/?id=58
+- waiting — https://cocoonwellness.center/
+- waiting — https://www.guthrie.org
+- waiting — https://www.guthrie.org/locations/vestal-shippers-road-obgyn
+- waiting — https://carthagehospital.com
+- waiting — https://www.ccejefferson.org/
+- waiting — https://www.carthagehospital.com/
+- waiting — https://www.carthagehospital.com/locations/womens-way-to-wellness/
+- waiting — https://www.guthrie.org/MOM
+- waiting — https://mothersandbabies.org/programs/safe-sleep-support/
+- waiting — https://www.health.ny.gov/diseases/conditions/safesleep/

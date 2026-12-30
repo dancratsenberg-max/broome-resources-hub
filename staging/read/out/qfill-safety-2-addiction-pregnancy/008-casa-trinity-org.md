@@ -1,0 +1,293 @@
+<!-- read 2026-12-30 from https://www.casa-trinity.org/ via Jina Reader -->
+Title: Home - CASA-Trinity
+
+URL Source: https://www.casa-trinity.org/
+
+Final URL: https://casa-trinity.org/
+
+Markdown Content:
+*   [Follow](https://www.facebook.com/CASATrinity "Follow on Facebook")
+*   [Follow](https://twitter.com/CasaTrinity "Follow on X")
+*   [Follow](https://www.youtube.com/channel/UCzjB-KKLcUCxHnd49Zdu6ow/featured "Follow on Youtube")
+*   [Follow](https://www.linkedin.com/company/casa-trinity/ "Follow on LinkedIn")
+
+
+
+#### Crisis Phone Numbers
+
+[![Image 6: Casa-logo-white](https://casa-trinity.org/wp-content/uploads/2022/03/Casa-logo-white.png)](https://casa-trinity.org/)
+
+*   [](https://casa-trinity.org/)
+*   [About Us](https://casa-trinity.org/)
+    *   [Our History](https://casa-trinity.org/about-us/our-history/)
+    *   [Mission, Vision, and Values](https://casa-trinity.org/about-us/mission-vision-values-ready-health-here/)
+    *   [Careers & Volunteering](https://casa-trinity.org/about-us/careers-volunteering/)
+    *   [Corporate Compliance](https://casa-trinity.org/corporate-compliance/)
+    *   [Events](https://casa-trinity.org/about-us/events/)
+    *   [Our Locations](https://casa-trinity.org/about-us/our-locations/)
+        *   [Dansville, NY](https://casa-trinity.org/about-us/our-locations/dansville-ny/)
+        *   [Elmira, NY](https://casa-trinity.org/about-us/our-locations/elmira-ny/)
+        *   [Geneseo, NY](https://casa-trinity.org/about-us/our-locations/geneseo-ny/)
+        *   [Hornell, NY](https://casa-trinity.org/about-us/our-locations/hornell-ny/)
+        *   [Olean, NY](https://casa-trinity.org/about-us/our-locations/olean-ny/)
+        *   [Owego, NY](https://casa-trinity.org/about-us/our-locations/owego-ny/)
+        *   [Salamanca, NY](https://casa-trinity.org/about-us/our-locations/salamanca-ny/)
+
+    *   [Our Executive Leadership Team](https://casa-trinity.org/about-us/our-executive-leadership-team/)
+    *   [Our Directors & Clinic Supervisors](https://casa-trinity.org/about-us/our-directors-clinic-supervisors/)
+    *   [Brochures and Flyers](https://casa-trinity.org/links/brochures-and-flyers/)
+    *   [Billing & Accepted Insurances](https://casa-trinity.org/about-us/in-network-insurance-plans/)
+    *   [Donations & Fundraising](https://casa-trinity.org/about-us/donations-fundraising-accepts/)
+    *   [Links](https://casa-trinity.org/links/)
+        *   [Referrals and Forms](https://casa-trinity.org/links/referrals-and-forms/)
+        *   [Glossary of Terms](https://casa-trinity.org/links/glossary-of-terms/)
+
+    *   [FAQs](https://casa-trinity.org/about-us/faqs/)
+    *   [Our Blog](https://casa-trinity.org/about-us/our-blog/)
+
+*   [Prevention](https://casa-trinity.org/)
+    *   [Prevention Education](https://casa-trinity.org/prevention/prevention-education-offerings/)
+        *   [Cattaraugus County Prevention Offerings](https://casa-trinity.org/prevention/prevention-education-offerings/cattaraugus-county-prevention-education-offerings/)
+        *   [Chemung County Prevention Offerings](https://casa-trinity.org/prevention/prevention-education-offerings/chemung-county-prevention-offerings/)
+        *   [Livingston County Prevention Offerings](https://casa-trinity.org/prevention/prevention-education-offerings/livingston-county-prevention-offerings/)
+        *   [Tioga County Prevention Offerings](https://casa-trinity.org/prevention/prevention-education-offerings/tioga-county-prevention-offerings/)
+
+    *   [Parents and Adults](https://casa-trinity.org/prevention/parents-and-adults/)
+    *   [Community Wellness](https://casa-trinity.org/prevention/community-wellness/)
+    *   [Prevention Podcast & Campaigns](https://casa-trinity.org/prevention/prevention-podcast-campaigns/)
+    *   [Medication & Sharps Drop Boxes](https://casa-trinity.org/prevention/medication-safety-important-safer-households-who-why/)
+    *   [Harm Reduction Education and Offerings](https://casa-trinity.org/prevention/harm-reduction-education-and-offerings/)
+
+*   [Treatment](https://casa-trinity.org/)
+    *   [Outpatient Clinics](https://casa-trinity.org/treatment/outpatient-clinics/)
+    *   [Inpatient Programs](https://casa-trinity.org/treatment/inpatient-programs/)
+    *   [Residential Programs and Supportive Living](https://casa-trinity.org/treatment/residential-programs-and-supportive-living/)
+    *   [Mental Health](https://casa-trinity.org/treatment/mental-health-clinic/)
+    *   [Impaired Driving Program (IDP)](https://casa-trinity.org/treatment/impaired-driving-program-idp/)
+    *   [Jail Programs](https://casa-trinity.org/treatment/jail-programs/)
+    *   [Medication Assisted Therapy & Methadone](https://casa-trinity.org/treatment/medication-assisted-therapy-methadone/)
+    *   [Medical Records](https://casa-trinity.org/medical-records-2/)
+
+*   [Recovery](https://casa-trinity.org/)
+    *   [Adventures in Recovery (AIR)](https://casa-trinity.org/recovery/adventures-in-recovery-air/)
+    *   [Peer Recovery Specialists](https://casa-trinity.org/recovery/peer-recovery-specialists/)
+    *   [AIR Youth Clubhouse](https://casa-trinity.org/recovery/our-air-youth-clubhouses/)
+    *   [Recovery Meetings](https://casa-trinity.org/recovery/recovery-meetings/)
+
+*   [Outreach](https://casa-trinity.org/)
+    *   [Community Resources](https://casa-trinity.org/community-resources/)
+        *   [Tip Lines](https://casa-trinity.org/prevention/tip-lines/)
+        *   [Crisis Phone Numbers](https://casa-trinity.org/links/crisis-phone-numbers/)
+        *   [Resources We Love](https://casa-trinity.org/links/resources-we-love/)
+
+    *   [Dutch’s Pantry](https://casa-trinity.org/dutchs-pantry/)
+    *   [The Centers](https://casa-trinity.org/outreach/the-centers/)
+    *   [Peer Community Response Program](https://casa-trinity.org/outreach/peer-community-response-program/)
+    *   [Community Coalitions](https://casa-trinity.org/outreach/community-coalitions/)
+
+*   [Contact](https://casa-trinity.org/contact/)
+
+*   [](https://casa-trinity.org/)
+*   [About Us](https://casa-trinity.org/)
+    *   [Our History](https://casa-trinity.org/about-us/our-history/)
+    *   [Mission, Vision, and Values](https://casa-trinity.org/about-us/mission-vision-values-ready-health-here/)
+    *   [Careers & Volunteering](https://casa-trinity.org/about-us/careers-volunteering/)
+    *   [Corporate Compliance](https://casa-trinity.org/corporate-compliance/)
+    *   [Events](https://casa-trinity.org/about-us/events/)
+    *   [Our Locations](https://casa-trinity.org/about-us/our-locations/)
+        *   [Dansville, NY](https://casa-trinity.org/about-us/our-locations/dansville-ny/)
+        *   [Elmira, NY](https://casa-trinity.org/about-us/our-locations/elmira-ny/)
+        *   [Geneseo, NY](https://casa-trinity.org/about-us/our-locations/geneseo-ny/)
+        *   [Hornell, NY](https://casa-trinity.org/about-us/our-locations/hornell-ny/)
+        *   [Olean, NY](https://casa-trinity.org/about-us/our-locations/olean-ny/)
+        *   [Owego, NY](https://casa-trinity.org/about-us/our-locations/owego-ny/)
+        *   [Salamanca, NY](https://casa-trinity.org/about-us/our-locations/salamanca-ny/)
+
+    *   [Our Executive Leadership Team](https://casa-trinity.org/about-us/our-executive-leadership-team/)
+    *   [Our Directors & Clinic Supervisors](https://casa-trinity.org/about-us/our-directors-clinic-supervisors/)
+    *   [Brochures and Flyers](https://casa-trinity.org/links/brochures-and-flyers/)
+    *   [Billing & Accepted Insurances](https://casa-trinity.org/about-us/in-network-insurance-plans/)
+    *   [Donations & Fundraising](https://casa-trinity.org/about-us/donations-fundraising-accepts/)
+    *   [Links](https://casa-trinity.org/links/)
+        *   [Referrals and Forms](https://casa-trinity.org/links/referrals-and-forms/)
+        *   [Glossary of Terms](https://casa-trinity.org/links/glossary-of-terms/)
+
+    *   [FAQs](https://casa-trinity.org/about-us/faqs/)
+    *   [Our Blog](https://casa-trinity.org/about-us/our-blog/)
+
+*   [Prevention](https://casa-trinity.org/)
+    *   [Prevention Education](https://casa-trinity.org/prevention/prevention-education-offerings/)
+        *   [Cattaraugus County Prevention Offerings](https://casa-trinity.org/prevention/prevention-education-offerings/cattaraugus-county-prevention-education-offerings/)
+        *   [Chemung County Prevention Offerings](https://casa-trinity.org/prevention/prevention-education-offerings/chemung-county-prevention-offerings/)
+        *   [Livingston County Prevention Offerings](https://casa-trinity.org/prevention/prevention-education-offerings/livingston-county-prevention-offerings/)
+        *   [Tioga County Prevention Offerings](https://casa-trinity.org/prevention/prevention-education-offerings/tioga-county-prevention-offerings/)
+
+    *   [Parents and Adults](https://casa-trinity.org/prevention/parents-and-adults/)
+    *   [Community Wellness](https://casa-trinity.org/prevention/community-wellness/)
+    *   [Prevention Podcast & Campaigns](https://casa-trinity.org/prevention/prevention-podcast-campaigns/)
+    *   [Medication & Sharps Drop Boxes](https://casa-trinity.org/prevention/medication-safety-important-safer-households-who-why/)
+    *   [Harm Reduction Education and Offerings](https://casa-trinity.org/prevention/harm-reduction-education-and-offerings/)
+
+*   [Treatment](https://casa-trinity.org/)
+    *   [Outpatient Clinics](https://casa-trinity.org/treatment/outpatient-clinics/)
+    *   [Inpatient Programs](https://casa-trinity.org/treatment/inpatient-programs/)
+    *   [Residential Programs and Supportive Living](https://casa-trinity.org/treatment/residential-programs-and-supportive-living/)
+    *   [Mental Health](https://casa-trinity.org/treatment/mental-health-clinic/)
+    *   [Impaired Driving Program (IDP)](https://casa-trinity.org/treatment/impaired-driving-program-idp/)
+    *   [Jail Programs](https://casa-trinity.org/treatment/jail-programs/)
+    *   [Medication Assisted Therapy & Methadone](https://casa-trinity.org/treatment/medication-assisted-therapy-methadone/)
+    *   [Medical Records](https://casa-trinity.org/medical-records-2/)
+
+*   [Recovery](https://casa-trinity.org/)
+    *   [Adventures in Recovery (AIR)](https://casa-trinity.org/recovery/adventures-in-recovery-air/)
+    *   [Peer Recovery Specialists](https://casa-trinity.org/recovery/peer-recovery-specialists/)
+    *   [AIR Youth Clubhouse](https://casa-trinity.org/recovery/our-air-youth-clubhouses/)
+    *   [Recovery Meetings](https://casa-trinity.org/recovery/recovery-meetings/)
+
+*   [Outreach](https://casa-trinity.org/)
+    *   [Community Resources](https://casa-trinity.org/community-resources/)
+        *   [Tip Lines](https://casa-trinity.org/prevention/tip-lines/)
+        *   [Crisis Phone Numbers](https://casa-trinity.org/links/crisis-phone-numbers/)
+        *   [Resources We Love](https://casa-trinity.org/links/resources-we-love/)
+
+    *   [Dutch’s Pantry](https://casa-trinity.org/dutchs-pantry/)
+    *   [The Centers](https://casa-trinity.org/outreach/the-centers/)
+    *   [Peer Community Response Program](https://casa-trinity.org/outreach/peer-community-response-program/)
+    *   [Community Coalitions](https://casa-trinity.org/outreach/community-coalitions/)
+
+*   [Contact](https://casa-trinity.org/contact/)
+
+# [Hope Begins Here](https://casa-trinity.org/about-us/mission-vision-values-ready-health-here/)
+
+Serving five counties, where we offer a full circle approach to treating the whole person and not just their disease.
+
+[About CASA-Trinity](https://casa-trinity.org/about-us/mission-vision-values-ready-health-here/)
+
+# [Our Mission & Vision](https://casa-trinity.org/about-us/mission-vision-values-ready-health-here/)
+
+[Learn More](https://casa-trinity.org/about-us/mission-vision-values-ready-health-here/)
+
+# [Youth Engagement](https://casa-trinity.org/recovery/our-air-youth-clubhouses/)
+
+Offering safe spaces and programming to youth that help to increase resilience and reduce risk factors.
+
+[Learn More](https://casa-trinity.org/recovery/our-air-youth-clubhouses/)
+
+# [Our Locations](https://casa-trinity.org/about-us/our-locations/)
+
+[Learn More](https://casa-trinity.org/about-us/our-locations/)
+
+# [Prevention](https://casa-trinity.org/?page_id=240227)
+
+[Learn More](https://casa-trinity.org/?page_id=240227)
+
+# [Treatment](https://casa-trinity.org/treatment/)
+
+[Learn More](https://casa-trinity.org/treatment/)
+
+# [Recovery](https://casa-trinity.org/recovery/)
+
+[Learn More](https://casa-trinity.org/recovery/)
+
+# [Outreach](https://casa-trinity.org/outreach/)
+
+[Learn More](https://casa-trinity.org/outreach/)
+
+[Previous](https://casa-trinity.org/#)[Next](https://casa-trinity.org/#)
+
+[1](https://casa-trinity.org/#)[2](https://casa-trinity.org/#)[3](https://casa-trinity.org/#)[4](https://casa-trinity.org/#)[5](https://casa-trinity.org/#)[6](https://casa-trinity.org/#)[7](https://casa-trinity.org/#)[8](https://casa-trinity.org/#)
+
+[Video 3](https://www.youtube.com/watch?v=BZzpvm2WUHg)
+
+### _As Seen On:_
+
+![Image 7: Network Logos](https://casa-trinity.org/wp-content/uploads/2026/02/Network-Logos-.png)
+
+# Listening to Our Clients: Trauma-Informed Care in Practice
+
+Our clients shared honest feedback on how trauma-informed care shows up in our programs, offering insight into the impact of our services and the importance of compassionate, responsive care.
+
+[Previous](https://casa-trinity.org/#)[Next](https://casa-trinity.org/#)
+
+[1](https://casa-trinity.org/#)[2](https://casa-trinity.org/#)[3](https://casa-trinity.org/#)[4](https://casa-trinity.org/#)[5](https://casa-trinity.org/#)
+
+![Image 8: Prevention-teens](https://casa-trinity.org/wp-content/uploads/2022/07/Prevention-teens.jpg)
+
+### Prevention
+
+We offer relationship and resilience building programs to schools and parents.
+
+[Learn More](https://casa-trinity.org/prevention/prevention-education-offerings/)
+
+![Image 9: Outpatient-Clinics](https://casa-trinity.org/wp-content/uploads/2022/07/Outpatient-Clinics.jpg)
+
+### Treatment
+
+We provide various levels of care and offer a full circle approach to each of our clients.
+
+[Learn More](https://casa-trinity.org/treatment/)
+
+![Image 10: Mission & Vision](https://casa-trinity.org/wp-content/uploads/2022/07/Mission-Vision.jpg)
+
+### Recovery
+
+Each of our sites offer Peer Support and wellness activities to build connection though recovery communities.
+
+[Learn More](https://casa-trinity.org/recovery/)
+
+![Image 11: Peer-Recovery](https://casa-trinity.org/wp-content/uploads/2022/07/Peer-Recovery.jpg)
+
+### Outreach
+
+Meeting people where they are is so important to us, which is why we have a team that is dedicated to just that.
+
+[Learn More](https://casa-trinity.org/outreach/)
+
+[Online Stigma Glossary from our friends at NYS OASAS](https://oasas.ny.gov/stigma-glossary)
+
+### Talk With a Peer
+
+You are not alone and taking the first step can be hard. We are here for you 24/7, friend.
+
+[Call someone today](tel:6073670472)
+
+[Text someone today](sms:6073670472)
+
+![Image 12: Casa-logo-white](https://casa-trinity.org/wp-content/uploads/2022/03/Casa-logo-white.png)
+
+*   [Follow](https://www.facebook.com/CASATrinity "Follow on Facebook")
+*   [Follow](https://twitter.com/CasaTrinity "Follow on X")
+*   [Follow](https://www.youtube.com/channel/UCzjB-KKLcUCxHnd49Zdu6ow/featured "Follow on Youtube")
+*   [Follow](https://www.linkedin.com/company/casa-trinity/ "Follow on LinkedIn")
+
+[![Image 13: Unite-Us-Network-Partner-Badge](https://casa-trinity.org/wp-content/uploads/2022/07/Unite-Us-Network-Partner-Badge-1.png)](https://www.uniteus.com/)
+
+[![Image 14: FLIPA Logo (3)](https://casa-trinity.org/wp-content/uploads/2024/01/FLIPA-Logo-3.png)](https://www.forwardleadingipa.org/)
+
+#### Locations
+
+[Dansville, NY](https://casa-trinity.org/about-us/our-locations/dansville-ny/)  
+[Elmira, NY](https://casa-trinity.org/about-us/our-locations/elmira-ny/)  
+[Geneseo, NY](https://casa-trinity.org/about-us/our-locations/geneseo-ny/)  
+[Hornell, NY](https://casa-trinity.org/about-us/our-locations/hornell-ny/)  
+[Olean, NY](https://casa-trinity.org/about-us/our-locations/olean-ny/)  
+[Owego, NY](https://casa-trinity.org/about-us/our-locations/owego-ny/)  
+[Salamanca, NY](https://casa-trinity.org/about-us/our-locations/salamanca-ny/)
+
+#### Services
+
+[Prevention](https://casa-trinity.org/prevention/)  
+[Treatment](https://casa-trinity.org/treatment/)  
+[Recovery](https://casa-trinity.org/recovery/)  
+[Outreach](https://casa-trinity.org/outreach/)
+
+#### Quick Links
+
+[COVID-19](https://casa-trinity.org/covid-19-protocols/)  
+[Parents](https://casa-trinity.org/prevention/parents-and-adults/)  
+[Schools](https://casa-trinity.org/prevention/prevention-education-offerings/)  
+[Community](https://casa-trinity.org/outreach/community-coalitions/)
+
+Copyright © 2026 CASA-Trinity | All Rights Reserved
+
+[Sitemap](https://casa-trinity.org/sitemap_index.xml)| [Privacy Policy](https://casa-trinity.org/privacy-policy/)
