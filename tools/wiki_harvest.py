@@ -28,6 +28,7 @@ SKIP = re.compile(r'(?i)\.(pdf|jpe?g|png|gif|zip|docx?|xlsx?|mp4|ics)(\?|$)|/(wp
                   r'account|donate|shop|product|blog/|news/|event|calendar|privacy|terms)|mailto:|tel:|#|\?(share|replytocom)')
 NOT_OWN = re.compile(r'(?i)facebook\.com|instagram\.com|linktr\.ee|twitter\.com|x\.com|youtube\.com|yelp\.|google\.|'
                      r'mapquest|opengovny|bizapedia|opencorporates|npino|manta\.com|chamberofcommerce\.com|dnb\.com|linkedin\.com')
+BLOCKED = re.compile(r'(?i)one moment, please|just a moment|checking your browser|enable javascript and cookies|verify you are human|access denied|attention required|are you a robot|captcha')
 PER_PROVIDER = 5        # sub-pages read per provider in pass 2
 MAX_TEXT = 12000        # characters of each page kept in the worker's file
 
@@ -58,6 +59,8 @@ def text_of(job, url):
     if not r or not r.get('ok'):
         return None, (r or {}).get('note', 'not read yet'), ''
     t = open(os.path.join(d, r['file']), encoding='utf-8').read()
+    if BLOCKED.search(t[:1500]) or len(re.sub(r'\s+', ' ', t)) < 300:
+        return None, 'the site showed a robot check or an empty page instead of its content', ''
     return t, '', r.get('when', '')[:10]
 
 
@@ -104,6 +107,7 @@ def clean(t):
     t = re.sub(r'<!--.*?-->', '', t, flags=re.S)
     t = re.sub(r'!\[[^\]]*\]\([^)]*\)', '', t)                      # images
     t = re.sub(r'\[([^\]]*)\]\((?:[^)]*)\)', r'\1', t)              # keep link words, drop addresses
+    t = re.sub(r'(?m)^#{1,6} ', '#### ', t)                          # the page's own headings sit under our address headings
     t = re.sub(r'\n{3,}', '\n\n', t).strip()
     return t[:MAX_TEXT] + ('\n\n[cut here: the page is longer; open the address above for the rest]' if len(t) > MAX_TEXT else '')
 
@@ -113,11 +117,13 @@ def cmd_attach(batch, job):
     n = 0
     for f, s, stop in pages(batch):
         if stop: continue
-        homes = [x['url'] for x in s.get('sources') or [] if x.get('url') and not NOT_OWN.search(x['url'])]
-        got, failed = [], []
+        homes = [x['url'] for x in s.get('sources') or [] if x.get('url') and not x.get('harvested') and not NOT_OWN.search(x['url'])]
+        got, failed, seen = [], [], set()
         for home in homes:
             for job_, urls in ((job, [home]), (job + '-2', [u for u in idx2 if host(u) == host(home)])):
                 for u in urls:
+                    if u in seen: continue
+                    seen.add(u)
                     t, why, when = text_of(job_, u)
                     if t: got.append((u, when, clean(t)))
                     else: failed.append((u, why))
@@ -131,12 +137,15 @@ def cmd_attach(batch, job):
             L += ['## Could not be read (open these yourself, or leave them out)'] + [f'- {u}: {why}' for u, why in failed] + ['']
         open(f[:-5] + '.sources.md', 'w', encoding='utf-8').write('\n'.join(L))
         have = {x.get('url') for x in s.get('sources') or []}
+        s['sources'] = [x for x in s.get('sources') or [] if not x.get('harvested')]   # an earlier attach is replaced, not doubled
+        have = {x.get('url') for x in s['sources']}
         for u, when, t in got:
             if u not in have:
                 title = (re.search(r'(?m)^Title: (.+)$', t) or re.search(r'(?m)^# (.+)$', t))
-                s.setdefault('sources', []).append({'t': (title.group(1).strip()[:90] if title else host(u)), 'url': u, 'kind': 'org', 'checked': ''})
+                s.setdefault('sources', []).append({'t': (title.group(1).strip()[:90] if title else host(u)), 'url': u, 'kind': 'org', 'checked': '', 'harvested': True})
         note = f'Source text is in {os.path.basename(f)[:-5]}.sources.md ({len(got)} of the provider\'s own pages, with the date each was read). Read that first.'
-        if s.get('_todo') is not None and note not in s['_todo']: s['_todo'].insert(0, note)
+        if s.get('_todo') is not None:
+            s['_todo'] = [note] + [x for x in s['_todo'] if not x.startswith('Source text is in ')]
         json.dump(s, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
         n += 1
     print('pages with source text attached', n)
