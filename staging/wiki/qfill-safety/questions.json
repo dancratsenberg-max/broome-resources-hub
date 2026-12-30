@@ -1,0 +1,101 @@
+{
+ "_note": "Question lists for the safety lanes, written by Sarge (Dec 30 2026), in the resident's words. Marks: CARD basic fact, PAGE needs the place's own site, RULE needs a law or agency rule (answered once from the state's text), FILTER a yes/no to narrow a search. 'find' is what the extractor looks for in the provider's own page text; a question with no 'find' is written by hand.",
+ "families": {
+  "crisis-line": {
+   "kinds": ["Crisis lines", "Hotlines", "Warmlines", "Crisis services", "Mobile crisis"],
+   "questions": [
+    {"q": "Is someone there right now, day or night?", "w": "When", "marks": ["CARD", "FILTER"], "find": "24_7"},
+    {"q": "Can I text or chat instead of calling?", "w": "Where", "marks": ["PAGE", "FILTER"], "find": "text_chat"},
+    {"q": "Is it free? Do I need insurance?", "w": "How much", "marks": ["CARD", "FILTER"], "find": "free"},
+    {"q": "Do I have to give my name? Is it private?", "w": "Who", "marks": ["PAGE", "FILTER"], "find": "confidential"},
+    {"q": "Will they send someone to me, or is it only a phone line?", "w": "What", "marks": ["PAGE"], "find": "mobile"},
+    {"q": "Can I call about someone else, like my kid or my friend?", "w": "Who", "marks": ["PAGE"], "find": "for_others"},
+    {"q": "Do they speak Spanish or another language? Is there help if I'm deaf?", "w": "Who", "marks": ["PAGE", "FILTER"], "find": "language"},
+    {"q": "What happens after I call?", "w": "How", "marks": ["PAGE"]},
+    {"q": "What if nobody picks up?", "w": "What if", "marks": ["PAGE"]}
+   ]
+  },
+  "shelter": {
+   "kinds": ["Shelters tonight", "Emergency shelter", "Warming centers", "Code Blue", "Transitional housing"],
+   "questions": [
+    {"q": "Can I get a bed tonight? Do I just show up or do I have to call first?", "w": "How", "marks": ["PAGE", "FILTER"], "find": "walkin_or_call"},
+    {"q": "What time do I have to be there, and what time do I have to leave in the morning?", "w": "When", "marks": ["CARD"], "find": "hours"},
+    {"q": "Who can stay: men, women, families with kids, teens?", "w": "Who", "marks": ["PAGE", "FILTER"], "find": "who_serves"},
+    {"q": "Do I need ID or a referral from DSS?", "w": "How", "marks": ["PAGE", "RULE", "FILTER"], "find": "id_referral"},
+    {"q": "Is it free?", "w": "How much", "marks": ["CARD", "FILTER"], "find": "free"},
+    {"q": "Can I bring my pet? Is there a place for my stuff?", "w": "What", "marks": ["PAGE", "FILTER"], "find": "pets"},
+    {"q": "Is there food, a shower, laundry?", "w": "What", "marks": ["PAGE"], "find": "meals_showers"},
+    {"q": "How long can I stay?", "w": "When", "marks": ["PAGE"], "find": "length_of_stay"},
+    {"q": "What if they are full?", "w": "What if", "marks": ["PAGE", "RULE"]},
+    {"q": "What if it's after 5 and DSS is closed?", "w": "What if", "marks": ["RULE"]}
+   ]
+  },
+  "abuse-victim": {
+   "kinds": ["Victim advocacy", "Domestic violence", "Sexual assault", "Child abuse", "Elder abuse", "Trafficking"],
+   "questions": [
+    {"q": "Is there a hotline I can call any time?", "w": "When", "marks": ["CARD", "FILTER"], "find": "24_7"},
+    {"q": "Is it private? Will anyone find out I called?", "w": "Who", "marks": ["PAGE", "FILTER"], "find": "confidential"},
+    {"q": "Is it free?", "w": "How much", "marks": ["CARD", "FILTER"], "find": "free"},
+    {"q": "Is there a safe place I can stay, with my kids?", "w": "What", "marks": ["PAGE"], "find": "safe_shelter"},
+    {"q": "Can they help me with court, an order of protection, or the police?", "w": "What", "marks": ["PAGE"], "find": "court_advocacy"},
+    {"q": "Do I have to leave, or report it, to get help?", "w": "Who", "marks": ["PAGE"]},
+    {"q": "Can I text or chat if it isn't safe to talk?", "w": "Where", "marks": ["PAGE", "FILTER"], "find": "text_chat"},
+    {"q": "Do they help men, LGBTQ people, people who aren't citizens?", "w": "Who", "marks": ["PAGE"], "find": "who_serves"},
+    {"q": "What if I'm not ready to leave yet?", "w": "What if", "marks": ["PAGE"]}
+   ]
+  },
+  "addiction": {
+   "kinds": ["Outpatient treatment", "Detox", "Inpatient treatment", "Residential treatment", "Medication treatment", "Recovery centers", "Harm reduction", "Peer support"],
+   "questions": [
+    {"q": "Can I walk in today, or is there a wait?", "w": "How", "marks": ["PAGE", "FILTER"], "find": "walkin_or_call"},
+    {"q": "Do they take Medicaid or my insurance? What if I have none?", "w": "How much", "marks": ["PAGE", "FILTER"], "find": "insurance"},
+    {"q": "Do they give Suboxone, methadone or other medication?", "w": "What", "marks": ["PAGE", "FILTER"], "find": "medication"},
+    {"q": "Is it detox, live-in, or do I go home at night?", "w": "What", "marks": ["PAGE"], "find": "level_of_care"},
+    {"q": "What are the hours? Are there evening groups if I work?", "w": "When", "marks": ["CARD"], "find": "hours"},
+    {"q": "Do I have to be clean before I come in?", "w": "Who", "marks": ["PAGE"]},
+    {"q": "Is it private? Will my job or family find out?", "w": "Who", "marks": ["PAGE", "RULE"], "find": "confidential"},
+    {"q": "Do they see teens? Pregnant women? Veterans?", "w": "Who", "marks": ["PAGE", "FILTER"], "find": "who_serves"},
+    {"q": "Can my family get help too?", "w": "What", "marks": ["PAGE"], "find": "family"},
+    {"q": "What if I relapse or miss an appointment?", "w": "What if", "marks": ["PAGE"]}
+   ]
+  },
+  "mental-health": {
+   "kinds": ["Counseling", "Psychiatry", "Clinics", "Outpatient mental health", "Family support", "Children's mental health"],
+   "questions": [
+    {"q": "Are they taking new patients? How long is the wait?", "w": "When", "marks": ["PAGE", "FILTER"], "find": "new_patients"},
+    {"q": "Do they take Medicaid, Medicare or my insurance? Is there a sliding scale?", "w": "How much", "marks": ["PAGE", "FILTER"], "find": "insurance"},
+    {"q": "How much is a visit if I pay myself?", "w": "How much", "marks": ["PAGE"], "find": "fee"},
+    {"q": "Can I do it by video or phone?", "w": "Where", "marks": ["PAGE", "FILTER"], "find": "telehealth"},
+    {"q": "Do they see kids, teens, couples, families?", "w": "Who", "marks": ["PAGE", "FILTER"], "find": "who_serves"},
+    {"q": "Can they prescribe medication, or is it talk only?", "w": "What", "marks": ["PAGE", "FILTER"], "find": "medication"},
+    {"q": "How do I make the first appointment? Do I need a referral?", "w": "How", "marks": ["PAGE"], "find": "id_referral"},
+    {"q": "What are the hours? Evenings or weekends?", "w": "When", "marks": ["CARD"], "find": "hours"},
+    {"q": "What if I need help before my first appointment?", "w": "What if", "marks": ["PAGE"]}
+   ]
+  },
+  "meetings": {
+   "kinds": ["AA", "NA", "Al-Anon", "Support groups", "Grief support", "Peer groups"],
+   "questions": [
+    {"q": "When and where does it meet?", "w": "When", "marks": ["CARD"], "find": "hours"},
+    {"q": "Can I just show up? Do I have to sign up or say anything?", "w": "How", "marks": ["PAGE", "FILTER"], "find": "walkin_or_call"},
+    {"q": "Is it free?", "w": "How much", "marks": ["CARD", "FILTER"], "find": "free"},
+    {"q": "Is there an online or phone meeting?", "w": "Where", "marks": ["PAGE", "FILTER"], "find": "telehealth"},
+    {"q": "Is it open to anyone, or only people with the problem?", "w": "Who", "marks": ["PAGE", "FILTER"], "find": "open_closed"},
+    {"q": "Is it private?", "w": "Who", "marks": ["PAGE"], "find": "confidential"},
+    {"q": "What if this meeting isn't for me?", "w": "What if", "marks": ["PAGE"]}
+   ]
+  },
+  "pregnancy": {
+   "kinds": ["Reproductive health", "Pregnancy help", "Prenatal care", "Birth and new baby"],
+   "questions": [
+    {"q": "What do they actually do here: tests, prenatal care, birth control, abortion, adoption, baby supplies?", "w": "What", "marks": ["PAGE"], "find": "services_repro"},
+    {"q": "Is it a medical clinic with a doctor or nurse?", "w": "What", "marks": ["PAGE", "FILTER"], "find": "medical_staff"},
+    {"q": "Is it free? Do they take Medicaid?", "w": "How much", "marks": ["PAGE", "FILTER"], "find": "insurance"},
+    {"q": "Can I walk in or do I need an appointment?", "w": "How", "marks": ["PAGE", "FILTER"], "find": "walkin_or_call"},
+    {"q": "Is it private? Can a teen go without a parent?", "w": "Who", "marks": ["PAGE", "RULE"], "find": "confidential"},
+    {"q": "What are the hours?", "w": "When", "marks": ["CARD"], "find": "hours"},
+    {"q": "What if I can't pay or have no insurance?", "w": "What if", "marks": ["PAGE", "RULE"]}
+   ]
+  }
+ }
+}
