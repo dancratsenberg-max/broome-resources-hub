@@ -1,46 +1,46 @@
 # qfill-safety-5-other
 
-Read 0 of 155 pages. Failed: 0. Not tried yet: 155.
+Read 34 of 155 pages. Failed: 5. Not tried yet: 116.
 
-- waiting — http://mkautocenter.com/
-- waiting — https://usavetowingandrecovery.com
-- waiting — https://hucklessoutherntiertowing.com
-- waiting — https://thrivenny.com/residential/
-- waiting — https://afspwalks.donordrive.com/Binghamton
-- waiting — https://rightsandrecovery.org
-- waiting — https://www.pivot2health.com/
-- waiting — https://www.nrcil.net
-- waiting — https://ag.ny.gov/intergov-affairs/victim-rights
-- waiting — https://opwdd.ny.gov/nystartcsidd
-- waiting — https://www.stapinc.org/
-- waiting — https://stapinc.org/support-services-for-people-living-with-hiv/
-- waiting — https://nhsc.hrsa.gov/loan-repayment/nhsc-sud-workforce-loan-repayment-program
-- waiting — https://www.nysenate.gov/legislation/resolutions/2013/k255
-- waiting — https://www.riverchurchnny.com/breaking-the-chains.html
-- waiting — https://bengaged.binghamton.edu/frn/home
-- waiting — https://binghamtonsa.org
-- waiting — https://fns-prod.azureedge.us/disaster/individuals
-- waiting — https://jeffersoncountyny.gov/directory/DogControl
-- waiting — https://broomecountyny.gov/eh/rabies
-- waiting — http://m.tiogacountyny.gov/departments/public-health/
-- waiting — https://www.nimh.nih.gov/health
-- waiting — https://news.va.gov/146475/get-suicide-crisis-care-now-even-not-in-va-care
-- waiting — https://www.nyeatingdisorders.org/
-- waiting — https://omh.ny.gov/omhweb/facilities/bipc/index.htm
-- waiting — https://samaritanhealth.com/service/behavioral-health/inpatient-mental-health/
-- waiting — https://www.cancer.org/support-programs-and-services/road-to-recovery.html
-- waiting — https://www.ny.gov/911-assistance-programs
-- waiting — https://www.nyuhs.org/location-search/uhs-primary-care-clinton-street
-- waiting — https://www.guthrie.org/
-- waiting — https://www.evolutionmentalhealthcounseling.com
-- waiting — https://omh.ny.gov/omhweb/aboutomh/
-- waiting — https://www.samhsa.gov/
-- waiting — https://www.omh.ny.gov/omhweb
-- waiting — https://www.juliajohnsoncounseling.com
-- waiting — https://matthew-lamphere.clientsecure.me/
-- waiting — https://www.uwbroomevolunteers.org/need/detail/?need_id=1225406
-- waiting — https://www.southerntierpsych.com/
-- waiting — https://broomecountyny.gov/mh/broomeincludes/
+- OK — http://mkautocenter.com/ → 001-mkautocenter-com.md
+- OK — https://usavetowingandrecovery.com → 002-usavetowingandrecovery-com.md
+- OK — https://hucklessoutherntiertowing.com → 003-hucklessoutherntiertowing-com.md
+- FAILED (HTTP 422) — https://thrivenny.com/residential/
+- OK — https://afspwalks.donordrive.com/Binghamton → 005-afspwalks-donordrive-com-binghamton.md
+- OK — https://rightsandrecovery.org → 006-rightsandrecovery-org.md
+- OK — https://www.pivot2health.com/ → 007-pivot2health-com.md
+- OK — https://www.nrcil.net → 008-nrcil-net.md
+- OK — https://ag.ny.gov/intergov-affairs/victim-rights → 009-ag-ny-gov-intergov-affairs-victim-rights.md
+- OK — https://opwdd.ny.gov/nystartcsidd → 010-opwdd-ny-gov-nystartcsidd.md
+- OK — https://www.stapinc.org/ → 011-stapinc-org.md
+- OK — https://stapinc.org/support-services-for-people-living-with-hiv/ → 012-stapinc-org-support-services-for-people-living-with-hiv.md
+- OK — https://nhsc.hrsa.gov/loan-repayment/nhsc-sud-workforce-loan-repayment-program → 013-nhsc-hrsa-gov-loan-repayment-nhsc-sud-workforce-loan-repayment-program.md
+- FAILED (page gone: error 403) — https://www.nysenate.gov/legislation/resolutions/2013/k255
+- OK — https://www.riverchurchnny.com/breaking-the-chains.html → 015-riverchurchnny-com-breaking-the-chains-html.md
+- OK — https://bengaged.binghamton.edu/frn/home → 016-bengaged-binghamton-edu-frn-home.md
+- OK — https://binghamtonsa.org → 017-binghamtonsa-org.md
+- FAILED (page gone: error 400) — https://fns-prod.azureedge.us/disaster/individuals
+- OK — https://jeffersoncountyny.gov/directory/DogControl → 019-jeffersoncountyny-gov-directory-dogcontrol.md
+- OK — https://broomecountyny.gov/eh/rabies → 020-broomecountyny-gov-eh-rabies.md
+- OK — http://m.tiogacountyny.gov/departments/public-health/ → 021-m-tiogacountyny-gov-departments-public-health.md
+- OK — https://www.nimh.nih.gov/health → 022-nimh-nih-gov-health.md
+- OK — https://news.va.gov/146475/get-suicide-crisis-care-now-even-not-in-va-care → 023-news-va-gov-146475-get-suicide-crisis-care-now-even-not-in-va-care.md
+- OK — https://www.nyeatingdisorders.org/ → 024-nyeatingdisorders-org.md
+- OK — https://omh.ny.gov/omhweb/facilities/bipc/index.htm → 025-omh-ny-gov-omhweb-facilities-bipc-index-htm.md
+- OK — https://samaritanhealth.com/service/behavioral-health/inpatient-mental-health/ → 026-samaritanhealth-com-service-behavioral-health-inpatient-mental-health.md
+- OK — https://www.cancer.org/support-programs-and-services/road-to-recovery.html → 027-cancer-org-support-programs-and-services-road-to-recovery-html.md
+- OK — https://www.ny.gov/911-assistance-programs → 028-ny-gov-911-assistance-programs.md
+- OK — https://www.nyuhs.org/location-search/uhs-primary-care-clinton-street → 029-nyuhs-org-location-search-uhs-primary-care-clinton-street.md
+- OK — https://www.guthrie.org/ → 030-guthrie-org.md
+- OK — https://www.evolutionmentalhealthcounseling.com → 031-evolutionmentalhealthcounseling-com.md
+- FAILED (page gone: error 403) — https://omh.ny.gov/omhweb/aboutomh/
+- OK — https://www.samhsa.gov/ → 033-samhsa-gov.md
+- FAILED (page gone: error 403) — https://www.omh.ny.gov/omhweb
+- OK — https://www.juliajohnsoncounseling.com → 035-juliajohnsoncounseling-com.md
+- OK — https://matthew-lamphere.clientsecure.me/ → 036-matthew-lamphere-clientsecure-me.md
+- OK — https://www.uwbroomevolunteers.org/need/detail/?need_id=1225406 → 037-uwbroomevolunteers-org-need-detail-need-id-1225406.md
+- OK — https://www.southerntierpsych.com/ → 038-southerntierpsych-com.md
+- OK — https://broomecountyny.gov/mh/broomeincludes/ → 039-broomecountyny-gov-mh-broomeincludes.md
 - waiting — https://stapinc.org
 - waiting — https://www.health.ny.gov/
 - waiting — https://www.health.ny.gov/diseases/aids/

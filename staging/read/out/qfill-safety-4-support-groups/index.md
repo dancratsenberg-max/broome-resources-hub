@@ -1,121 +1,121 @@
 # qfill-safety-4-support-groups
 
-Read 0 of 117 pages. Failed: 0. Not tried yet: 117.
+Read 108 of 117 pages. Failed: 9. Not tried yet: 0.
 
-- waiting — https://www.aa.org
-- waiting — https://aabinghamton.org
-- waiting — http://www.aabinghamton.org
-- waiting — https://www.foodaddicts.org/meetings-print-search
-- waiting — https://www.celebraterecovery.com
-- waiting — https://aabinghamton.org/meetings.php
-- waiting — https://www.aabinghamton.org
-- waiting — http://aabinghamton.org/
-- waiting — https://319aagroup.org
-- waiting — https://aa-intergroup.org
-- waiting — https://aabinghamton.org/
-- waiting — https://sobrietyneversleeps.org
-- waiting — https://aajci.org
-- waiting — https://na.org
-- waiting — https://district0660.org/meetings/owego-noon-campfire-group
-- waiting — https://district0660.org/meetings/better-than-yesterday-group
-- waiting — https://district0660.org/meetings/owego-monday-nite-group-omg
-- waiting — https://district0660.org/meetings/tuesday-dinner-hour-group
-- waiting — https://district0660.org/meetings/nichols-sober-sane-group
-- waiting — https://district0660.org/meetings/keep-it-simple-group
-- waiting — https://district0660.org/meetings/owego-aa-zoom
-- waiting — https://district0660.org/meetings/thursday-night-owego
-- waiting — https://district0660.org/meetings/new-meeting-friday-830-am
-- waiting — https://district0660.org/meetings/birds-of-a-feather
-- waiting — https://district0660.org/meetings/rule-62-group
-- waiting — https://district0660.org
-- waiting — https://district0660.org/meetings/north-of-the-border-group
-- waiting — https://www.aaelmira.org
-- waiting — https://adultchildren.org
-- waiting — https://nynafg.com/
-- waiting — https://www.nynafg.com/
-- waiting — https://al-anon.org/
-- waiting — https://al-anon.org/newcomers/teen-corner-alateen/
-- waiting — https://celebraterecovery.com
-- waiting — https://www.msfacts.org
-- waiting — https://www.lls.org/support-resources/support-groups
-- waiting — https://www.alz.org/help-support/community/support-groups
-- waiting — https://elunanetwork.org
-- waiting — https://www.lorenzoshouse.org/clubs
-- waiting — https://www.stroke.org/en/stroke-groups/stroke-support-group-vestal
-- waiting — https://www.alz.org/centralnewyork/support
-- waiting — https://elunanetwork.org/eluna-resource-center/
-- waiting — https://bloodcancerunited.org/resources/patients/support-groups
-- waiting — https://www.cancer.org/support-programs-and-services.html
-- waiting — https://coda.org
-- waiting — https://ca.org/get-help/
-- waiting — https://crystalmeth.org/meetings/
-- waiting — https://debtorsanonymous.org/meeting-search-virtual-first/
-- waiting — https://unitedspinal.org/group/southern-tiers-spinal-cord-injury-support-group/
-- waiting — https://www.bianys.org/
-- waiting — https://cnyasa.org/programs
-- waiting — https://www.nar-anon.org
-- waiting — https://nynaranon.org
-- waiting — https://www.ptopnys.org/
-- waiting — https://www.pdf.org
-- waiting — https://www.comop.org/about-us/
-- waiting — https://www.bianys.org
-- waiting — http://www.helpafterloss.com
-- waiting — https://bianys.org/get-support/support-groups-and-programs
-- waiting — https://binghamton.edu/prideandjoyfamilies
-- waiting — https://palgroup.org
-- waiting — https://gam-anon.org/
-- waiting — https://familiesanonymous.org/meetings/meeting-directories/
-- waiting — http://thefathersheart.online/
-- waiting — https://www.binghamton.edu/prideandjoyfamilies
-- waiting — https://newlifenny.churchcenter.com/login?return=https%3A%2F%2Fnewlifenny.churchcenter.com%2Fgroups%2Fsmall-groups%2Fmomco-formerly-mops
-- waiting — http://www.dpao.org/services.htm
-- waiting — https://www.intherooms.com/
-- waiting — https://afsp.org/chapter/western-new-york
-- waiting — https://iocdf.org/about/
-- waiting — https://stvsg.org
-- waiting — https://www.cancer.org/support-programs-and-services/acs-cares.html
-- waiting — https://www.racker.org/programs-services/community-support-services/financial-support/
-- waiting — http://www.aspirehope.org
-- waiting — https://www.familyrn.org
-- waiting — https://www.griefshare.org
-- waiting — https://www.compassionatefriends.org
-- waiting — https://www.nyuhs.org/events-search/1331
-- waiting — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=46948
-- waiting — http://broomecountyny.gov/wp-content/uploads/dept/senior/OFA%20Senior%20News/Final_SeniorNews_July2026_web.pdf
-- waiting — https://www.compassionatefriends.org/chapter/broome-county-chapter/
-- waiting — https://www.upstatecenter.org/
-- waiting — https://www.jeffersonhospice.org
-- waiting — https://compassionatefriends.org
-- waiting — https://www.stny.info/tcfbroome
-- waiting — https://find.griefshare.org/countries/us/states/ny/cities/owego
-- waiting — https://nationalshare.org/
-- waiting — https://pulse.binghamtonsa.org/
-- waiting — https://mrc.binghamton.edu
-- waiting — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=37007
-- waiting — https://pflag.org/
-- waiting — https://www.binghamton.edu/centers/lgbtq/
-- waiting — https://uubinghamton.org
-- waiting — https://www.idyouth.org/about-identity
-- waiting — https://lgbthotline.org/transteens/
-- waiting — https://lifering.org/online-meetings/
-- waiting — https://meetings.womenforsobriety.org/
-- waiting — https://oa.org/meetings/22157/
-- waiting — https://marijuana-anonymous.org
-- waiting — https://binghamton.edu/programs/employee-assistance/resources.html
-- waiting — https://oa.org/meetings/50333/
-- waiting — https://nny-na.org/?current-meeting-list=3
-- waiting — https://virtual-na.org/marathons/
-- waiting — https://infinitymeeting.com/join-meeting
-- waiting — https://nny-na.org/tcana/
-- waiting — https://gamblersanonymous.org/find-a-meeting/
-- waiting — https://nicotine-anonymous.org/find-a-meeting
-- waiting — https://emotionsanonymous.org/find-an-ea-meeting/
-- waiting — https://www.sa.org/meetings/
-- waiting — https://saa-recovery.org/meetings/
-- waiting — https://refugerecoverymeetings.org/
-- waiting — https://www.sossobriety.org/on-line-groups
-- waiting — https://www.intherooms.com
-- waiting — https://Cost/eligibility:Freetojoin.Onlineonly—notalocalclubhouse.Platformaccountan
-- waiting — https://meetings.smartrecovery.org/meetings/9553
-- waiting — https://meetings.smartrecovery.org
-- waiting — https://celebraterecovery.com/
+- OK — https://www.aa.org → 001-aa-org.md
+- OK — https://aabinghamton.org → 002-aabinghamton-org.md
+- OK — http://www.aabinghamton.org → 003-aabinghamton-org.md
+- OK — https://www.foodaddicts.org/meetings-print-search → 004-foodaddicts-org-meetings-print-search.md
+- OK — https://www.celebraterecovery.com → 005-celebraterecovery-com.md
+- OK — https://aabinghamton.org/meetings.php → 006-aabinghamton-org-meetings-php.md
+- OK — https://www.aabinghamton.org → 007-aabinghamton-org.md
+- OK — http://aabinghamton.org/ → 008-aabinghamton-org.md
+- OK — https://319aagroup.org → 009-319aagroup-org.md
+- OK — https://aa-intergroup.org → 010-aa-intergroup-org.md
+- OK — https://aabinghamton.org/ → 011-aabinghamton-org.md
+- OK — https://sobrietyneversleeps.org → 012-sobrietyneversleeps-org.md
+- OK — https://aajci.org → 013-aajci-org.md
+- OK — https://na.org → 014-na-org.md
+- OK — https://district0660.org/meetings/owego-noon-campfire-group → 015-district0660-org-meetings-owego-noon-campfire-group.md
+- OK — https://district0660.org/meetings/better-than-yesterday-group → 016-district0660-org-meetings-better-than-yesterday-group.md
+- OK — https://district0660.org/meetings/owego-monday-nite-group-omg → 017-district0660-org-meetings-owego-monday-nite-group-omg.md
+- OK — https://district0660.org/meetings/tuesday-dinner-hour-group → 018-district0660-org-meetings-tuesday-dinner-hour-group.md
+- OK — https://district0660.org/meetings/nichols-sober-sane-group → 019-district0660-org-meetings-nichols-sober-sane-group.md
+- OK — https://district0660.org/meetings/keep-it-simple-group → 020-district0660-org-meetings-keep-it-simple-group.md
+- OK — https://district0660.org/meetings/owego-aa-zoom → 021-district0660-org-meetings-owego-aa-zoom.md
+- OK — https://district0660.org/meetings/thursday-night-owego → 022-district0660-org-meetings-thursday-night-owego.md
+- OK — https://district0660.org/meetings/new-meeting-friday-830-am → 023-district0660-org-meetings-new-meeting-friday-830-am.md
+- OK — https://district0660.org/meetings/birds-of-a-feather → 024-district0660-org-meetings-birds-of-a-feather.md
+- OK — https://district0660.org/meetings/rule-62-group → 025-district0660-org-meetings-rule-62-group.md
+- OK — https://district0660.org → 026-district0660-org.md
+- OK — https://district0660.org/meetings/north-of-the-border-group → 027-district0660-org-meetings-north-of-the-border-group.md
+- OK — https://www.aaelmira.org → 028-aaelmira-org.md
+- OK — https://adultchildren.org → 029-adultchildren-org.md
+- OK — https://nynafg.com/ → 030-nynafg-com.md
+- OK — https://www.nynafg.com/ → 031-nynafg-com.md
+- OK — https://al-anon.org/ → 032-al-anon-org.md
+- OK — https://al-anon.org/newcomers/teen-corner-alateen/ → 033-al-anon-org-newcomers-teen-corner-alateen.md
+- OK — https://celebraterecovery.com → 034-celebraterecovery-com.md
+- OK — https://www.msfacts.org → 035-msfacts-org.md
+- OK — https://www.lls.org/support-resources/support-groups → 036-lls-org-support-resources-support-groups.md
+- OK — https://www.alz.org/help-support/community/support-groups → 037-alz-org-help-support-community-support-groups.md
+- OK — https://elunanetwork.org → 038-elunanetwork-org.md
+- OK — https://www.lorenzoshouse.org/clubs → 039-lorenzoshouse-org-clubs.md
+- OK — https://www.stroke.org/en/stroke-groups/stroke-support-group-vestal → 040-stroke-org-en-stroke-groups-stroke-support-group-vestal.md
+- OK — https://www.alz.org/centralnewyork/support → 041-alz-org-centralnewyork-support.md
+- OK — https://elunanetwork.org/eluna-resource-center/ → 042-elunanetwork-org-eluna-resource-center.md
+- OK — https://bloodcancerunited.org/resources/patients/support-groups → 043-bloodcancerunited-org-resources-patients-support-groups.md
+- OK — https://www.cancer.org/support-programs-and-services.html → 044-cancer-org-support-programs-and-services-html.md
+- FAILED (page gone: error 403) — https://coda.org
+- OK — https://ca.org/get-help/ → 046-ca-org-get-help.md
+- OK — https://crystalmeth.org/meetings/ → 047-crystalmeth-org-meetings.md
+- OK — https://debtorsanonymous.org/meeting-search-virtual-first/ → 048-debtorsanonymous-org-meeting-search-virtual-first.md
+- OK — https://unitedspinal.org/group/southern-tiers-spinal-cord-injury-support-group/ → 049-unitedspinal-org-group-southern-tiers-spinal-cord-injury-support-group.md
+- OK — https://www.bianys.org/ → 050-bianys-org.md
+- OK — https://cnyasa.org/programs → 051-cnyasa-org-programs.md
+- OK — https://www.nar-anon.org → 052-nar-anon-org.md
+- FAILED (page gone: error 403) — https://nynaranon.org
+- OK — https://www.ptopnys.org/ → 054-ptopnys-org.md
+- OK — https://www.pdf.org → 055-pdf-org.md
+- OK — https://www.comop.org/about-us/ → 056-comop-org-about-us.md
+- OK — https://www.bianys.org → 057-bianys-org.md
+- OK — http://www.helpafterloss.com → 058-helpafterloss-com.md
+- OK — https://bianys.org/get-support/support-groups-and-programs → 059-bianys-org-get-support-support-groups-and-programs.md
+- OK — https://binghamton.edu/prideandjoyfamilies → 060-binghamton-edu-prideandjoyfamilies.md
+- OK — https://palgroup.org → 061-palgroup-org.md
+- OK — https://gam-anon.org/ → 062-gam-anon-org.md
+- OK — https://familiesanonymous.org/meetings/meeting-directories/ → 063-familiesanonymous-org-meetings-meeting-directories.md
+- OK — http://thefathersheart.online/ → 064-thefathersheart-online.md
+- OK — https://www.binghamton.edu/prideandjoyfamilies → 065-binghamton-edu-prideandjoyfamilies.md
+- OK — https://newlifenny.churchcenter.com/login?return=https%3A%2F%2Fnewlifenny.churchcenter.com%2Fgroups%2Fsmall-groups%2Fmomco-formerly-mops → 066-newlifenny-churchcenter-com-login-return-https-3a-2f-2fnewlifenny-churchcenter-c.md
+- FAILED (page gone: error 404) — http://www.dpao.org/services.htm
+- OK — https://www.intherooms.com/ → 068-intherooms-com.md
+- OK — https://afsp.org/chapter/western-new-york → 069-afsp-org-chapter-western-new-york.md
+- OK — https://iocdf.org/about/ → 070-iocdf-org-about.md
+- OK — https://stvsg.org → 071-stvsg-org.md
+- OK — https://www.cancer.org/support-programs-and-services/acs-cares.html → 072-cancer-org-support-programs-and-services-acs-cares-html.md
+- OK — https://www.racker.org/programs-services/community-support-services/financial-support/ → 073-racker-org-programs-services-community-support-services-financial-support.md
+- OK — http://www.aspirehope.org → 074-aspirehope-org.md
+- OK — https://www.familyrn.org → 075-familyrn-org.md
+- OK — https://www.griefshare.org → 076-griefshare-org.md
+- OK — https://www.compassionatefriends.org → 077-compassionatefriends-org.md
+- OK — https://www.nyuhs.org/events-search/1331 → 078-nyuhs-org-events-search-1331.md
+- OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=46948 → 079-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-46948.md
+- OK — http://broomecountyny.gov/wp-content/uploads/dept/senior/OFA%20Senior%20News/Final_SeniorNews_July2026_web.pdf → 080-broomecountyny-gov-wp-content-uploads-dept-senior-ofa-20senior-20news-final-seni.md
+- OK — https://www.compassionatefriends.org/chapter/broome-county-chapter/ → 081-compassionatefriends-org-chapter-broome-county-chapter.md
+- OK — https://www.upstatecenter.org/ → 082-upstatecenter-org.md
+- OK — https://www.jeffersonhospice.org → 083-jeffersonhospice-org.md
+- OK — https://compassionatefriends.org → 084-compassionatefriends-org.md
+- OK — https://www.stny.info/tcfbroome → 085-stny-info-tcfbroome.md
+- FAILED (HTTP 422) — https://find.griefshare.org/countries/us/states/ny/cities/owego
+- OK — https://nationalshare.org/ → 087-nationalshare-org.md
+- FAILED (HTTP 422) — https://pulse.binghamtonsa.org/
+- OK — https://mrc.binghamton.edu → 089-mrc-binghamton-edu.md
+- OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=37007 → 090-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-37007.md
+- OK — https://pflag.org/ → 091-pflag-org.md
+- OK — https://www.binghamton.edu/centers/lgbtq/ → 092-binghamton-edu-centers-lgbtq.md
+- OK — https://uubinghamton.org → 093-uubinghamton-org.md
+- OK — https://www.idyouth.org/about-identity → 094-idyouth-org-about-identity.md
+- OK — https://lgbthotline.org/transteens/ → 095-lgbthotline-org-transteens.md
+- OK — https://lifering.org/online-meetings/ → 096-lifering-org-online-meetings.md
+- OK — https://meetings.womenforsobriety.org/ → 097-meetings-womenforsobriety-org.md
+- OK — https://oa.org/meetings/22157/ → 098-oa-org-meetings-22157.md
+- OK — https://marijuana-anonymous.org → 099-marijuana-anonymous-org.md
+- OK — https://binghamton.edu/programs/employee-assistance/resources.html → 100-binghamton-edu-programs-employee-assistance-resources-html.md
+- OK — https://oa.org/meetings/50333/ → 101-oa-org-meetings-50333.md
+- OK — https://nny-na.org/?current-meeting-list=3 → 102-nny-na-org-current-meeting-list-3.md
+- OK — https://virtual-na.org/marathons/ → 103-virtual-na-org-marathons.md
+- OK — https://infinitymeeting.com/join-meeting → 104-infinitymeeting-com-join-meeting.md
+- OK — https://nny-na.org/tcana/ → 105-nny-na-org-tcana.md
+- FAILED (HTTP 422) — https://gamblersanonymous.org/find-a-meeting/
+- FAILED (page gone: error 403) — https://nicotine-anonymous.org/find-a-meeting
+- OK — https://emotionsanonymous.org/find-an-ea-meeting/ → 108-emotionsanonymous-org-find-an-ea-meeting.md
+- OK — https://www.sa.org/meetings/ → 109-sa-org-meetings.md
+- OK — https://saa-recovery.org/meetings/ → 110-saa-recovery-org-meetings.md
+- OK — https://refugerecoverymeetings.org/ → 111-refugerecoverymeetings-org.md
+- FAILED (page gone: error 404) — https://www.sossobriety.org/on-line-groups
+- OK — https://www.intherooms.com → 113-intherooms-com.md
+- FAILED ('ascii' codec can't encode character '\u2014' in position 51: ordinal not in range(128)) — https://Cost/eligibility:Freetojoin.Onlineonly—notalocalclubhouse.Platformaccountan
+- OK — https://meetings.smartrecovery.org/meetings/9553 → 115-meetings-smartrecovery-org-meetings-9553.md
+- OK — https://meetings.smartrecovery.org → 116-meetings-smartrecovery-org.md
+- OK — https://celebraterecovery.com/ → 117-celebraterecovery-com.md

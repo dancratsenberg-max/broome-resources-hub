@@ -1,105 +1,105 @@
 # qfill-safety-3-mental-health
 
-Read 0 of 101 pages. Failed: 0. Not tried yet: 101.
+Read 91 of 101 pages. Failed: 10. Not tried yet: 0.
 
-- waiting — https://chjc.org
-- waiting — https://www.tiogacountyny.gov/departments/mental-hygiene/
-- waiting — https://chowc.org/our-programs/
-- waiting — https://www.sorestcounseling.com/services
-- waiting — https://samaritancounseling.org/our-counselors/
-- waiting — https://www.sskytherapy.com/appointment
-- waiting — https://brandywestbeytherapy.com/
-- waiting — https://presentlyprocessing.com/meet-us/
-- waiting — https://riverhospital.org/images/documents/patient-accounting/Appendix A - Provider List.pdf
-- waiting — https://home.army.mil/drum/my-fort/all-services/CARES
-- waiting — https://nacg.org/
-- waiting — https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp
-- waiting — https://guthrie.org
-- waiting — https://www.guthrie.org/classes-events/camp-hope-kids
-- waiting — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=47124
-- waiting — https://www.guthrie.org/services-treatments/advanced-care-traumatic-experiences
-- waiting — https://www.guthrie.org/locations/hospice-vestal
-- waiting — https://www.woundedwarriorproject.org/programs/project-odyssey
-- waiting — http://WWW.Riverhospital.org/
-- waiting — https://www.mhanational.org/finding-help/
-- waiting — https://www.guthrie.org/locations/binghamton-mental-health
-- waiting — https://www.gobroomecounty.com/mh
-- waiting — https://omh.ny.gov
-- waiting — https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline
-- waiting — https://guthrie.tricare.mil/Health-Services/Primary-Care
-- waiting — https://health.mil/inTransition
-- waiting — http://mhajc.org
-- waiting — https://www.jeffersoncountyny.gov/departments/communityservices
-- waiting — https://omh.ny.gov/omhweb/facilities/slpc/
-- waiting — https://www.tiogacountyny.com
-- waiting — https://www.dougy.org
-- waiting — https://www.dbsalliance.org
-- waiting — https://www.ptsd.va.gov/gethelp/peer_support.asp
-- waiting — https://www.nyleap.org/
-- waiting — https://memberbenefits.nysut.org/news-events/news/2025/september/peer-support-line
-- waiting — https://nysba.org/lawyer-assistance-program/
-- waiting — https://giveanhour.org/peersupport/
-- waiting — https://catholiccharitiesbc.org/programs/adults
-- waiting — https://www.nypeerspecialist.org
-- waiting — https://mhast.org/programs-and-services/sunrise-wellness-center/
-- waiting — https://foundation.strongstepsbh.com/about/
-- waiting — https://strongstepsbh.org/holiday-for-hope-giving-tree-guide/
-- waiting — https://naminys.org
-- waiting — https://www.aspirehope.org/our-services
-- waiting — https://www.catholiccharitiesbc.org/programs/mental-health
-- waiting — https://www.ftnys.org
-- waiting — https://lgbthotline.org/national-hotline/
-- waiting — https://translifeline.org/la-extension-en-espanol-de-la-linea-directa-de-trans-lifeline-se-lanza-el-1-de-julio-trans-lifelines-hotline-is-going-bilingual/
-- waiting — https://www.nami.org
-- waiting — https://www.yellowpages.com/clayton-ny/mip/transitional-living-services-of-northern-new-york-18265921
-- waiting — http://pwcnny.org/
-- waiting — https://www.namistlawrencejeffersoncountiesny.org/contact
-- waiting — https://rehab.org/service/warm-line
-- waiting — https://rehab.org/service/warm-line/
-- waiting — http://www.rehab.org/
-- waiting — https://www.stic-cil.org/
-- waiting — https://www.ptsd.va.gov/appvid/mobile/coping_coach_app.asp
-- waiting — https://rhnscny.org/food/
-- waiting — https://broomecountyny.gov/mh
-- waiting — https://afsp.org
-- waiting — https://afsp.org/chapter/greater-central-new-york/
-- waiting — https://tiogacountyny.com/programs-agencies/suicide-prevention-coalition/
-- waiting — https://casa-trinity.org/prevention/prevention-education-offerings/tioga-county-prevention-offerings/
-- waiting — https://tiogaasap.org/trainings/
-- waiting — https://Tioga.CredibleMind.com
-- waiting — https://www.nami.org/programs/nami-basics/
-- waiting — http://www.psychiatry.life/
-- waiting — https://www.guthrie.org/provider/michael-lavin-md
-- waiting — https://mahonpsychiatry.com
-- waiting — https://radiantpsych.com
-- waiting — https://www.ninapesantemd.com
-- waiting — https://oakdalepsychology.com
-- waiting — https://www.nyuhs.org/location-search/uhs-outpatient-mental-health-clinic
-- waiting — https://www.preventivepsychiatriccare.com/
-- waiting — https://www.nyuhs.org/choose-a-provider/edward-major-md
-- waiting — https://www.nyuhs.org/choose-a-provider/inna-k-factourovich-md
-- waiting — https://www.nyuhs.org/gurpreet-singh-guliani-md
-- waiting — https://www.nyuhs.org/choose-a-provider/amanda-fuller-np
-- waiting — https://omh.ny.gov/omhweb/facilities/bipc/
-- waiting — https://www.nyuhs.org/find-a-provider/profile/miriam-mikaya
-- waiting — https://rayzpsychiatry.com/
-- waiting — https://www.nyuhs.org/choose-a-provider/purushothama-muthukanagaraj-md
-- waiting — https://www.nyuhs.org/choose-a-provider/bharath-kondapavuluri-md
-- waiting — https://www.nyuhs.org/why-choose-us/academic-affairs/psychiatry-residency
-- waiting — http://www.robinsonstreetbooks.com
-- waiting — https://www.talkspace.com/online-therapy/veterans
-- waiting — https://southerntierpsych.com
-- waiting — https://samaritanhealth.com/staff/maritza-santana-garcia-md/
-- waiting — https://www.carthagehospital.com/locations/carthage-behavioral-health/
-- waiting — https://samaritanhealth.com/specialties/psychiatry/
-- waiting — https://samaritanhealth.com/service/behavioral-health/outpatient-mental-health/
-- waiting — https://samaritanhealth.com/service/behavioral-health/
-- waiting — https://samaritanhealth.com/staff/sadaqat-n-khan-md/
-- waiting — https://omh.ny.gov/omhweb/facilities/elpc/
-- waiting — https://tlsnny.com
-- waiting — https://rehab.org/county/tioga-county
-- waiting — https://www.yourlifeyourvoice.org/Pages/home.aspx
-- waiting — https://chowc.org/
-- waiting — https://elmcrest.org/
-- waiting — https://www.binghamton.edu/ccpa/communityschools/implementation/smh.html
-- waiting — https://www.tiogacountyny.com/
+- OK — https://chjc.org → 001-chjc-org.md
+- OK — https://www.tiogacountyny.gov/departments/mental-hygiene/ → 002-tiogacountyny-gov-departments-mental-hygiene.md
+- OK — https://chowc.org/our-programs/ → 003-chowc-org-our-programs.md
+- OK — https://www.sorestcounseling.com/services → 004-sorestcounseling-com-services.md
+- OK — https://samaritancounseling.org/our-counselors/ → 005-samaritancounseling-org-our-counselors.md
+- FAILED (page gone: error 403) — https://www.sskytherapy.com/appointment
+- OK — https://brandywestbeytherapy.com/ → 007-brandywestbeytherapy-com.md
+- OK — https://presentlyprocessing.com/meet-us/ → 008-presentlyprocessing-com-meet-us.md
+- FAILED (URL can't contain control characters. '/https://riverhospital.org/images/documents/patient-accounting/Appendix A - Provi) — https://riverhospital.org/images/documents/patient-accounting/Appendix A - Provider List.pdf
+- OK — https://home.army.mil/drum/my-fort/all-services/CARES → 010-home-army-mil-drum-my-fort-all-services-cares.md
+- OK — https://nacg.org/ → 011-nacg-org.md
+- OK — https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp → 012-ptsd-va-gov-appvid-mobile-ptsdcoach-app-asp.md
+- OK — https://guthrie.org → 013-guthrie-org.md
+- FAILED (page gone: error 403) — https://www.guthrie.org/classes-events/camp-hope-kids
+- OK — https://nyconnects.ny.gov/consumersite/listing_info.php?listing_id=47124 → 015-nyconnects-ny-gov-consumersite-listing-info-php-listing-id-47124.md
+- OK — https://www.guthrie.org/services-treatments/advanced-care-traumatic-experiences → 016-guthrie-org-services-treatments-advanced-care-traumatic-experiences.md
+- OK — https://www.guthrie.org/locations/hospice-vestal → 017-guthrie-org-locations-hospice-vestal.md
+- OK — https://www.woundedwarriorproject.org/programs/project-odyssey → 018-woundedwarriorproject-org-programs-project-odyssey.md
+- OK — http://WWW.Riverhospital.org/ → 019-www-riverhospital-org.md
+- OK — https://www.mhanational.org/finding-help/ → 020-mhanational-org-finding-help.md
+- OK — https://www.guthrie.org/locations/binghamton-mental-health → 021-guthrie-org-locations-binghamton-mental-health.md
+- OK — https://www.gobroomecounty.com/mh → 022-gobroomecounty-com-mh.md
+- OK — https://omh.ny.gov → 023-omh-ny-gov.md
+- OK — https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline → 024-mchb-hrsa-gov-programs-impact-national-maternal-mental-health-hotline.md
+- OK — https://guthrie.tricare.mil/Health-Services/Primary-Care → 025-guthrie-tricare-mil-health-services-primary-care.md
+- OK — https://health.mil/inTransition → 026-health-mil-intransition.md
+- FAILED (HTTP 422) — http://mhajc.org
+- OK — https://www.jeffersoncountyny.gov/departments/communityservices → 028-jeffersoncountyny-gov-departments-communityservices.md
+- OK — https://omh.ny.gov/omhweb/facilities/slpc/ → 029-omh-ny-gov-omhweb-facilities-slpc.md
+- OK — https://www.tiogacountyny.com → 030-tiogacountyny-com.md
+- OK — https://www.dougy.org → 031-dougy-org.md
+- OK — https://www.dbsalliance.org → 032-dbsalliance-org.md
+- OK — https://www.ptsd.va.gov/gethelp/peer_support.asp → 033-ptsd-va-gov-gethelp-peer-support-asp.md
+- OK — https://www.nyleap.org/ → 034-nyleap-org.md
+- OK — https://memberbenefits.nysut.org/news-events/news/2025/september/peer-support-line → 035-memberbenefits-nysut-org-news-events-news-2025-september-peer-support-line.md
+- OK — https://nysba.org/lawyer-assistance-program/ → 036-nysba-org-lawyer-assistance-program.md
+- OK — https://giveanhour.org/peersupport/ → 037-giveanhour-org-peersupport.md
+- OK — https://catholiccharitiesbc.org/programs/adults → 038-catholiccharitiesbc-org-programs-adults.md
+- FAILED (HTTP 422) — https://www.nypeerspecialist.org
+- OK — https://mhast.org/programs-and-services/sunrise-wellness-center/ → 040-mhast-org-programs-and-services-sunrise-wellness-center.md
+- FAILED (HTTP 422) — https://foundation.strongstepsbh.com/about/
+- OK — https://strongstepsbh.org/holiday-for-hope-giving-tree-guide/ → 042-strongstepsbh-org-holiday-for-hope-giving-tree-guide.md
+- FAILED (page gone: error 403) — https://naminys.org
+- OK — https://www.aspirehope.org/our-services → 044-aspirehope-org-our-services.md
+- OK — https://www.catholiccharitiesbc.org/programs/mental-health → 045-catholiccharitiesbc-org-programs-mental-health.md
+- OK — https://www.ftnys.org → 046-ftnys-org.md
+- OK — https://lgbthotline.org/national-hotline/ → 047-lgbthotline-org-national-hotline.md
+- OK — https://translifeline.org/la-extension-en-espanol-de-la-linea-directa-de-trans-lifeline-se-lanza-el-1-de-julio-trans-lifelines-hotline-is-going-bilingual/ → 048-translifeline-org-la-extension-en-espanol-de-la-linea-directa-de-trans-lifeline-.md
+- OK — https://www.nami.org → 049-nami-org.md
+- FAILED (HTTP 403) — https://www.yellowpages.com/clayton-ny/mip/transitional-living-services-of-northern-new-york-18265921
+- OK — http://pwcnny.org/ → 051-pwcnny-org.md
+- OK — https://www.namistlawrencejeffersoncountiesny.org/contact → 052-namistlawrencejeffersoncountiesny-org-contact.md
+- OK — https://rehab.org/service/warm-line → 053-rehab-org-service-warm-line.md
+- OK — https://rehab.org/service/warm-line/ → 054-rehab-org-service-warm-line.md
+- OK — http://www.rehab.org/ → 055-rehab-org.md
+- OK — https://www.stic-cil.org/ → 056-stic-cil-org.md
+- OK — https://www.ptsd.va.gov/appvid/mobile/coping_coach_app.asp → 057-ptsd-va-gov-appvid-mobile-coping-coach-app-asp.md
+- OK — https://rhnscny.org/food/ → 058-rhnscny-org-food.md
+- OK — https://broomecountyny.gov/mh → 059-broomecountyny-gov-mh.md
+- OK — https://afsp.org → 060-afsp-org.md
+- OK — https://afsp.org/chapter/greater-central-new-york/ → 061-afsp-org-chapter-greater-central-new-york.md
+- OK — https://tiogacountyny.com/programs-agencies/suicide-prevention-coalition/ → 062-tiogacountyny-com-programs-agencies-suicide-prevention-coalition.md
+- OK — https://casa-trinity.org/prevention/prevention-education-offerings/tioga-county-prevention-offerings/ → 063-casa-trinity-org-prevention-prevention-education-offerings-tioga-county-preventi.md
+- OK — https://tiogaasap.org/trainings/ → 064-tiogaasap-org-trainings.md
+- OK — https://Tioga.CredibleMind.com → 065-tioga-crediblemind-com.md
+- OK — https://www.nami.org/programs/nami-basics/ → 066-nami-org-programs-nami-basics.md
+- OK — http://www.psychiatry.life/ → 067-psychiatry-life.md
+- OK — https://www.guthrie.org/provider/michael-lavin-md → 068-guthrie-org-provider-michael-lavin-md.md
+- OK — https://mahonpsychiatry.com → 069-mahonpsychiatry-com.md
+- OK — https://radiantpsych.com → 070-radiantpsych-com.md
+- OK — https://www.ninapesantemd.com → 071-ninapesantemd-com.md
+- FAILED (HTTP 422) — https://oakdalepsychology.com
+- OK — https://www.nyuhs.org/location-search/uhs-outpatient-mental-health-clinic → 073-nyuhs-org-location-search-uhs-outpatient-mental-health-clinic.md
+- OK — https://www.preventivepsychiatriccare.com/ → 074-preventivepsychiatriccare-com.md
+- OK — https://www.nyuhs.org/choose-a-provider/edward-major-md → 075-nyuhs-org-choose-a-provider-edward-major-md.md
+- OK — https://www.nyuhs.org/choose-a-provider/inna-k-factourovich-md → 076-nyuhs-org-choose-a-provider-inna-k-factourovich-md.md
+- OK — https://www.nyuhs.org/gurpreet-singh-guliani-md → 077-nyuhs-org-gurpreet-singh-guliani-md.md
+- OK — https://www.nyuhs.org/choose-a-provider/amanda-fuller-np → 078-nyuhs-org-choose-a-provider-amanda-fuller-np.md
+- OK — https://omh.ny.gov/omhweb/facilities/bipc/ → 079-omh-ny-gov-omhweb-facilities-bipc.md
+- OK — https://www.nyuhs.org/find-a-provider/profile/miriam-mikaya → 080-nyuhs-org-find-a-provider-profile-miriam-mikaya.md
+- OK — https://rayzpsychiatry.com/ → 081-rayzpsychiatry-com.md
+- OK — https://www.nyuhs.org/choose-a-provider/purushothama-muthukanagaraj-md → 082-nyuhs-org-choose-a-provider-purushothama-muthukanagaraj-md.md
+- OK — https://www.nyuhs.org/choose-a-provider/bharath-kondapavuluri-md → 083-nyuhs-org-choose-a-provider-bharath-kondapavuluri-md.md
+- OK — https://www.nyuhs.org/why-choose-us/academic-affairs/psychiatry-residency → 084-nyuhs-org-why-choose-us-academic-affairs-psychiatry-residency.md
+- OK — http://www.robinsonstreetbooks.com → 085-robinsonstreetbooks-com.md
+- OK — https://www.talkspace.com/online-therapy/veterans → 086-talkspace-com-online-therapy-veterans.md
+- OK — https://southerntierpsych.com → 087-southerntierpsych-com.md
+- OK — https://samaritanhealth.com/staff/maritza-santana-garcia-md/ → 088-samaritanhealth-com-staff-maritza-santana-garcia-md.md
+- OK — https://www.carthagehospital.com/locations/carthage-behavioral-health/ → 089-carthagehospital-com-locations-carthage-behavioral-health.md
+- OK — https://samaritanhealth.com/specialties/psychiatry/ → 090-samaritanhealth-com-specialties-psychiatry.md
+- OK — https://samaritanhealth.com/service/behavioral-health/outpatient-mental-health/ → 091-samaritanhealth-com-service-behavioral-health-outpatient-mental-health.md
+- OK — https://samaritanhealth.com/service/behavioral-health/ → 092-samaritanhealth-com-service-behavioral-health.md
+- OK — https://samaritanhealth.com/staff/sadaqat-n-khan-md/ → 093-samaritanhealth-com-staff-sadaqat-n-khan-md.md
+- OK — https://omh.ny.gov/omhweb/facilities/elpc/ → 094-omh-ny-gov-omhweb-facilities-elpc.md
+- FAILED (HTTP 422) — https://tlsnny.com
+- OK — https://rehab.org/county/tioga-county → 096-rehab-org-county-tioga-county.md
+- OK — https://www.yourlifeyourvoice.org/Pages/home.aspx → 097-yourlifeyourvoice-org-pages-home-aspx.md
+- OK — https://chowc.org/ → 098-chowc-org.md
+- OK — https://elmcrest.org/ → 099-elmcrest-org.md
+- OK — https://www.binghamton.edu/ccpa/communityschools/implementation/smh.html → 100-binghamton-edu-ccpa-communityschools-implementation-smh-html.md
+- OK — https://www.tiogacountyny.com/ → 101-tiogacountyny-com.md

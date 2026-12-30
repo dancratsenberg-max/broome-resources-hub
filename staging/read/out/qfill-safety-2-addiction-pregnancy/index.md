@@ -1,6 +1,6 @@
 # qfill-safety-2-addiction-pregnancy
 
-Read 127 of 151 pages. Failed: 6. Not tried yet: 18.
+Read 147 of 151 pages. Failed: 4. Not tried yet: 0.
 
 - OK — https://broomecountyny.gov/bcstopdwi → 001-broomecountyny-gov-bcstopdwi.md
 - OK — http://www.strong-ministries.org → 002-strong-ministries-org.md
@@ -83,7 +83,7 @@ Read 127 of 151 pages. Failed: 6. Not tried yet: 18.
 - OK — https://carsny.org → 079-carsny-org.md
 - OK — https://nyuhs.org → 080-nyuhs-org.md
 - OK — https://health.ny.gov/community/opioid_epidemic/ → 081-health-ny-gov-community-opioid-epidemic.md
-- FAILED (HTTP 422) — https://neverusealone.com/
+- OK — https://neverusealone.com/ → 082-neverusealone-com.md
 - OK — https://healthweb-back.health.ny.gov/diseases/aids/general/opioid_overdose_prevention → 083-healthweb-back-health-ny-gov-diseases-aids-general-opioid-overdose-prevention.md
 - OK — https://truthpharm.org/programs-services-2/eductation/for-families-and-communities/ → 084-truthpharm-org-programs-services-2-eductation-for-families-and-communities.md
 - OK — https://broomecountyny.gov/BOAC/Help-is-Available → 085-broomecountyny-gov-boac-help-is-available.md
@@ -96,7 +96,7 @@ Read 127 of 151 pages. Failed: 6. Not tried yet: 18.
 - OK — https://oasas.ny.gov/projectcope → 092-oasas-ny-gov-projectcope.md
 - OK — https://www.tiogacountyny.gov/departments/public-health/ → 093-tiogacountyny-gov-departments-public-health.md
 - OK — https://for-ny.org → 094-for-ny-org.md
-- FAILED (HTTP 422) — http://www.hopeadultandteenchallenge.org/
+- OK — http://www.hopeadultandteenchallenge.org/ → 095-hopeadultandteenchallenge-org.md
 - OK — https://truthpharm.org/calendar-events/ → 096-truthpharm-org-calendar-events.md
 - OK — https://thephoenix.org → 097-thephoenix-org.md
 - OK — https://www.frsinc.org/services-6 → 098-frsinc-org-services-6.md
@@ -135,21 +135,21 @@ Read 127 of 151 pages. Failed: 6. Not tried yet: 18.
 - OK — https://www.health.ny.gov → 131-health-ny-gov.md
 - OK — https://www.binghamtonbirth.com/ → 132-binghamtonbirth-com.md
 - OK — https://birthright.org → 133-birthright-org.md
-- waiting — https://lifechoicescenter.org
-- waiting — https://ncppc.org
-- waiting — https://ncppc.org/
-- waiting — https://samaritanhealth.com/service/maternity/maternity-classes/
-- waiting — https://omh.ny.gov/omhweb/perinatal-mental-health/
-- waiting — https://postpartumny.org/
-- waiting — https://mothersandbabies.org/programs/family-support-services/
-- waiting — https://www.nyuhs.org/locations/locations-profile/?id=58
-- waiting — https://cocoonwellness.center/
-- waiting — https://www.guthrie.org
-- waiting — https://www.guthrie.org/locations/vestal-shippers-road-obgyn
-- waiting — https://carthagehospital.com
-- waiting — https://www.ccejefferson.org/
-- waiting — https://www.carthagehospital.com/
-- waiting — https://www.carthagehospital.com/locations/womens-way-to-wellness/
-- waiting — https://www.guthrie.org/MOM
-- waiting — https://mothersandbabies.org/programs/safe-sleep-support/
-- waiting — https://www.health.ny.gov/diseases/conditions/safesleep/
+- OK — https://lifechoicescenter.org → 134-lifechoicescenter-org.md
+- OK — https://ncppc.org → 135-ncppc-org.md
+- OK — https://ncppc.org/ → 136-ncppc-org.md
+- OK — https://samaritanhealth.com/service/maternity/maternity-classes/ → 137-samaritanhealth-com-service-maternity-maternity-classes.md
+- OK — https://omh.ny.gov/omhweb/perinatal-mental-health/ → 138-omh-ny-gov-omhweb-perinatal-mental-health.md
+- OK — https://postpartumny.org/ → 139-postpartumny-org.md
+- OK — https://mothersandbabies.org/programs/family-support-services/ → 140-mothersandbabies-org-programs-family-support-services.md
+- OK — https://www.nyuhs.org/locations/locations-profile/?id=58 → 141-nyuhs-org-locations-locations-profile-id-58.md
+- OK — https://cocoonwellness.center/ → 142-cocoonwellness-center.md
+- OK — https://www.guthrie.org → 143-guthrie-org.md
+- OK — https://www.guthrie.org/locations/vestal-shippers-road-obgyn → 144-guthrie-org-locations-vestal-shippers-road-obgyn.md
+- OK — https://carthagehospital.com → 145-carthagehospital-com.md
+- OK — https://www.ccejefferson.org/ → 146-ccejefferson-org.md
+- OK — https://www.carthagehospital.com/ → 147-carthagehospital-com.md
+- OK — https://www.carthagehospital.com/locations/womens-way-to-wellness/ → 148-carthagehospital-com-locations-womens-way-to-wellness.md
+- OK — https://www.guthrie.org/MOM → 149-guthrie-org-mom.md
+- OK — https://mothersandbabies.org/programs/safe-sleep-support/ → 150-mothersandbabies-org-programs-safe-sleep-support.md
+- OK — https://www.health.ny.gov/diseases/conditions/safesleep/ → 151-health-ny-gov-diseases-conditions-safesleep.md
