@@ -111,10 +111,11 @@ var VOC=null;function vocab(){if(VOC||!rows)return VOC;VOC=new Map();rows.forEac
 var REAL={smell:1,smells:1,smelling:1,die:1,dying:1,dead:1,sick:1,hurt:1,hurts:1,hurting:1,scared:1,afraid:1,leak:1,leaking:1,burning:1,broke:1,broken:1,kicked:1,evicted:1,hungry:1,starving:1,freezing:1,cold:1,alone:1,lonely:1,crying:1,bleeding:1,pregnant:1,homeless:1,stuck:1,lost:1,stolen:1,robbed:1,drunk:1,high:1,withdrawal:1,dopesick:1,overdose:1,suicidal:1,abused:1,hit:1,hits:1,beat:1,beating:1,threatened:1,stalked:1,raped:1,locked:1,lockout:1,shutoff:1,mold:1,roaches:1,bedbugs:1,flooded:1,sparking:1};/*Dec 26 C-2/C-3: everyday words people really type are never 'fixed' ("i smell gas" was offered "i small gas")*/
 function fixWords(text){try{if(window.BRHUrgent&&window.BRHUrgent.kind&&window.BRHUrgent.kind(text))return {changed:false}}catch(e){}if(/[\u00f1\u00bf\u00a1\u00e1\u00e9\u00ed\u00f3\u00fa]|\b(?:necesito|quiero|busco|tengo|ayuda|para|donde|por favor|comida|hambre|despensa|alimentos?|refugio|albergue|renta|alquiler|vivienda|casa|apartamento|calefaccion|trabajo|empleo|abogad[oa]|medico|clinica|dentista|farmacia|transporte|ropa|panales|salud|escuela|ninos?)\b/i.test(text))return {changed:false}; /* Spanish: the main search's word map handles it; no English 'fixes' */var V=vocab(),raw=norm(text).split(' '),fixed=[],changed=false;if(!V)return {changed:false};
  raw.forEach(function(w){if(w.length<4||REAL[w]||STOP.has(w)||/\d/.test(w)||V.has(w)||V.has(stem(w))){fixed.push(w);return}
+  var RW=window.BRHRealWords;if(RW===undefined||(RW&&RW.has(w))){fixed.push(w);return} /* Dec 29 Sarge: real-words guard (list is loaded by phase20-search.js) */
   var best=null,bd=9,bc=0,lim=w.length<6?1:2;V.forEach(function(c,v){if(Math.abs(v.length-w.length)>lim||v[0]!==w[0]&&v[1]!==w[1])return;var d=dl(w,v);if(d<bd||(d===bd&&c>bc)){bd=d;best=v;bc=c}});
   if(best&&bd<=lim&&bc>=2){fixed.push(best);changed=true}else fixed.push(w)});
  return {changed:changed,text:fixed.join(' ')}}
-var FX={changed:false};
+var FX={changed:false};window.addEventListener('brh-realwords',function(){try{run()}catch(e){}});
 var seq=0,timer=null;
 function run(){var text=q.value.trim(),my=++seq;box.innerHTML='';out.classList.remove('sp-covered');if(!text||isCrisis(text)||words(text).length===0)return;
  Promise.all([load(),loadSits()]).then(function(){if(my!==seq)return;
