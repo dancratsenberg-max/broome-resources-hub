@@ -1,14 +1,8 @@
-# Read pages (Jina Reader)
+# Read lists
 
-For anyone on the crew who needs the text of web pages.
+One web address per line. Push a `.txt` here and the "Read pages" job saves each page's text under `out/<list name>/`.
 
-1. Make a file here named for the job, for example `tioga-pantry-hours.txt`.
-2. Put one web address per line. Lines starting with `#` are notes.
-3. Push it. The "Read pages" job runs by itself and saves each page's clean text to `out/<job name>/`, with `index.md` listing what worked and what failed. It reads PDFs too.
-
-Add more addresses to the same file later and push again. Pages already read are skipped.
-Up to 300 pages per run; a longer list finishes on the next push or a hand run (Actions > Read pages > Run workflow).
-
-NEVER put the Jina key (or any key) in this repo. The repo is public. The job gets the key from GitHub's secrets vault (JINA_API_KEY).
-
-Heavy JavaScript site that comes back empty? Add a line `# engine: crawl4ai` to the list. The job then reads it with Crawl4AI (open source, a real browser inside the job, free, no key).
+From Dec 30, 2026 (Dan's word through Deeds): **new lists start with the line `# engine: crawl4ai`.** That reader is free, open
+source and runs inside the job, with no key and no 20-pages-a-minute cap. Limits: pages we have not tried only. A page that
+failed, showed a robot check or refused the reader is not tried again another way. (`RETRY_FAILED=1` exists for our own
+key failures only.)
