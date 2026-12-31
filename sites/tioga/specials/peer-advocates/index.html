@@ -349,7 +349,7 @@ const svg=g=>`<svg viewBox="0 0 24 24" aria-hidden="true">${G[g]||G.box}</svg>`;
 const hue=k=>{let h=7;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;return [214,206,220,200,225,210][h%6]};
 function tiles(list,sel,img,unit){return list.map(t=>{const n=t.n??t.it.length,im=img?`<img src="${img+t.s}.jpg" alt="" loading="lazy" onload="this.classList.add('ok')">`:'';
  return `<div class="shelf${sel===t.s?' sel':''}"><button class="topic brhg-pill" data-t="${t.s}" aria-pressed="${sel===t.s}" style="--h:${hue(t.s)}"><span class="brhg-thumb"><span class="pic">${svg(t.g)}${im}</span></span><span class="lbl">${esc(t.l)}<small${n?'':' class="z"'}>${n?n.toLocaleString()+' '+(n===1?unit[0]:unit[1]):'Coming soon'}</small></span></button></div>`}).join('')}
-function card(r,tl){const[n,town,ph,d]=r;return `<div class="card brhg-panel"><button><div class="nm">${esc(n)}</div><div class="meta">${town?`<span>${esc(town)}</span>`:''}${ph?`<span>${esc(ph)}</span>`:''}${tl?`<span class="sh">${esc(tl)}</span>`:''}</div>${d?`<div class="sn">${esc(d)}</div>`:''}</button></div>`}
+function card(r,tl){const[n,town,ph,d]=r;const tel=String(ph||'').replace(/[^0-9]/g,'').slice(0,11);return `<div class="card brhg-panel"><div><div class="nm"><a href="/search.html?q=${encodeURIComponent(n)}" style="color:inherit">${esc(n)}</a></div><div class="meta">${town?`<span>${esc(town)}</span>`:''}${ph?(tel.length>=10?`<span><a href="tel:${tel}" style="color:inherit">${esc(ph)}</a></span>`:`<span>${esc(ph)}</span>`):''}${tl?`<span class="sh">${esc(tl)}</span>`:''}</div>${d?`<div class="sn">${esc(d)}</div>`:''}</div></div>`}
 const match=(r,q)=>!q||r.join(' ').toLowerCase().includes(q.toLowerCase());
 let lastF;const open=(t,h)=>{lastF=document.activeElement;$('#dlgt').textContent=t;$('#dlgb').innerHTML=h;$('#scrim').classList.add('on');$('#dlgx').focus()};
 const close=()=>{$('#scrim').classList.remove('on');lastF&&lastF.focus()};
@@ -371,7 +371,7 @@ $('#accBtn').onclick=()=>tog('#accBtn','#accP');$('#toolsBtn').onclick=()=>tog('
 const acc=store.get('brh-acc',{});
 document.querySelectorAll('#accP input').forEach(c=>{c.checked=!!acc[c.dataset.a];document.documentElement.classList.toggle('a-'+c.dataset.a,c.checked);c.onchange=()=>{if(c.checked&&(c.dataset.a==='big'||c.dataset.a==='small')){const o=c.dataset.a==='big'?'small':'big';const oc=document.querySelector(`#accP [data-a=${o}]`);oc.checked=false;acc[o]=false;document.documentElement.classList.remove('a-'+o)}acc[c.dataset.a]=c.checked;store.set('brh-acc',acc);document.documentElement.classList.toggle('a-'+c.dataset.a,c.checked);if(c.dataset.a==='night')document.documentElement.dataset.theme=c.checked?'dark':''}});
 if(acc.night)document.documentElement.dataset.theme='dark';
-$('#lang').onchange=e=>note(e.target.value==='en'?'':`On the live site this switches the whole page to ${e.target.value} using the hub's existing translator. The preview stays in English.`);
+$('#lang').onchange=e=>{if(e.target.value!=='en')location.href='/translator.html'};
 $('#mic').onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){note('Voice search needs Chrome, Edge or Safari. You can type instead.');return}try{const r=new SR();r.lang='en-US';$('#mic').classList.add('rec');r.onresult=e=>{$('#q').value=e.results[0][0].transcript;$('#q').dispatchEvent(new Event('input'))};r.onerror=()=>note('Voice search works on the live site. This preview is not allowed to use the microphone.');r.onend=()=>$('#mic').classList.remove('rec');r.start()}catch(err){$('#mic').classList.remove('rec');note('Voice search isn’t available in this browser. You can type instead.')}};
 function doors(cur){document.querySelectorAll('.door').forEach(d=>d.setAttribute('aria-selected',d.dataset.v===cur))}
 function reqForm(o){/* o: {fields:[[id,label,type,ph,wide,opts]], preview:fn(vals), steps:[], done:''} */
@@ -402,10 +402,10 @@ let st={topic:'',q:''};
 function render(){const tot=PEOPLE.reduce((a,t)=>a+t.it.length,0);
  
  $('#railH').textContent='People who help';$('#topics').innerHTML=tiles(PEOPLE,st.topic,IMG,['listing','listings']);
- document.querySelectorAll('#topics .tile').forEach(b=>b.onclick=()=>{st.topic=st.topic===b.dataset.t?'':b.dataset.t;render()});
+ document.querySelectorAll('#topics .tile,#topics .topic').forEach(b=>b.onclick=()=>{st.topic=st.topic===b.dataset.t?'':b.dataset.t;render()});
  const L=PEOPLE.filter(t=>!st.topic||t.s===st.topic),out=[];L.forEach(t=>t.it.forEach(r=>{if(match(r,st.q))out.push(card(r,t.l))}));
  const tl=st.topic?L[0].l:'';
- $('#view').innerHTML=`<h2 class="vh">Find someone to walk with you</h2><p class="vsub">These people's job is helping you get through forms, programs and next steps. Tap what fits.</p><div class="scan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l2-3h4l2 3"/></svg><div><b>Got a letter or paper you don\'t understand? <span class="tag2 ex">Coming soon</span></b><span class="t">Take a picture of it. The Hub shows who can help and adds the next steps to My List.</span></div><button class="brhg-pill brhg-pill--gold" id="scanB">Take a picture</button></div><div class="strip">${SIT.map((s,i)=>`<button class="brhg-pill" data-i="${i}"><b>${esc(s[0])}</b></button>`).join('')}</div>
+ $('#view').innerHTML=`<h2 class="vh">Find someone to walk with you</h2><p class="vsub">These people's job is helping you get through forms, programs and next steps. Tap what fits.</p><div class="scan"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l2-3h4l2 3"/></svg><div><b>Got a letter or paper you don\'t understand? </b><span class="t">Take a picture of it. The Hub shows who can help and adds the next steps to My List.</span></div><button class="brhg-pill brhg-pill--gold" id="scanB">Take a picture</button></div><div class="strip">${SIT.map((s,i)=>`<button class="brhg-pill" data-i="${i}"><b>${esc(s[0])}</b></button>`).join('')}</div>
  <div class="bar"><span>Showing ${out.length}${tl?' in '+esc(tl):''}${st.q?` for “${esc(st.q)}”`:''}</span>${st.topic||st.q?'<button class="lnk" id="clr">See all</button>':''}</div>${out.join('')||(st.topic&&!L[0].it.length?'<p class="empty">This topic is still being filled. Try “Not sure where to start”, or call 211.</p>':'<p class="empty">Nothing matches. Try fewer words.</p>')}`;
  $('#scanB').onclick=scanTool;document.querySelectorAll('.strip button').forEach(b=>b.onclick=()=>{const s=SIT[b.dataset.i];st.topic=s[1];st.q=s[2]||'';$('#q').value=st.q;render()});
  const c=$('#clr');if(c)c.onclick=()=>{st.topic='';st.q='';$('#q').value='';render()}}
@@ -415,22 +415,18 @@ function matcher(step,ans){const b=$('#dlgb');if(step<MQ.length){const[q,o]=MQ[s
  let t=ans[1];if(ans[0]==='f')t='family-resource-navigators';if(ans[0]==='o'&&t!=='benefits-navigators')t='care-managers';const T=PEOPLE.find(p=>p.s===t);
  b.innerHTML=`<p class="mq">Start with: ${esc(T.l)}</p>${T.it.slice(0,3).map(r=>card(r,T.l)).join('')}<div style="display:flex;gap:8px;margin-top:10px"><button class="brhg-pill brhg-pill--gold" id="mgo">Show all ${T.it.length}</button><button class="brhg-pill" id="mre">Start over</button></div>`;
  $('#mgo').onclick=()=>{st.topic=t;st.q='';close();render()};$('#mre').onclick=()=>matcher(0,[])}
-function scanTool(){open('Take a picture of a paper',`<p class="warn"><b>Coming soon.</b> It isn't built yet, and nothing you pick here leaves your device.</p><ol class="steps"><li>Take a picture of a letter, notice or form, or pick one you already have.</li><li>The app reads it and matches it to a Real-Life Situation, like “Medicaid renewal” or “eviction notice.”</li><li>It shows the peer advocates and navigators who handle that situation.</li><li>The steps go into My List so you don't lose them.</li></ol><label class="brhg-pill" style="cursor:pointer">Choose a picture<input type="file" accept="image/*" id="scanF" hidden></label> <span class="samp" id="scanM"></span>`);$('#scanF').onchange=e=>{const f=e.target.files[0];$('#scanM').textContent=f?'Got “'+f.name+'”. In the finished version, your options would show here.':''}}
+function scanTool(){location.href='/tools/read-my-letter/'}
 toolTiles([
- {id:'scan',t:'Take a picture of a paper',d:'Coming soon: see your options',g:'doc'},
- {id:'kit',t:'Peer Advocate Toolkit',d:'Guidance, shared plan, fallbacks',g:'doc'},
+ {id:'scan',t:'Read my letter',d:'Take a picture of a paper and get it in plain words',g:'doc'},
  {id:'match',t:'60-second matcher',d:'Three taps to the right helper',g:'clock'},
  {id:'call',t:'Call prep',d:'What to say when you call',g:'phone'},
  {id:'bring',t:'What to bring',d:'A checklist for your first meeting',g:'list'},
- {id:'alerts',t:'Rapid alerts for helpers',d:'Urgent updates by text or email',g:'bell'},
  {id:'bus',t:'Plan a trip there',d:'Bus routes to any listing',g:'bus'}],{
- scan:scanTool,
- kit:()=>open('Peer Advocate Toolkit',`<p>On the live site this opens the existing toolkit page inside this box.</p><p>Dan's Dec 4 plan adds three guidance boxes: <b>guidance</b> as the opener, a <b>checklist</b> as the plan you share with the person you're helping, and a <b>fallback menu</b> for when the first door closes.</p><p><a class="brhg-pill brhg-pill--gold" href="${SITE}guide/peer-advocacy-workspace.html">Open the toolkit</a></p>`),
+ scan:()=>{location.href='/tools/read-my-letter/'},
  match:()=>{open('60-second matcher','');matcher(0,[])},
  call:()=>open('Call prep',`<pre class="out">Hi, my name is ____. I'm calling because I need help with ____.\nI was told you might have someone who can walk me through it.\nDo I need an appointment, or can I come in?\nWhat should I bring?\nIs there a cost, and do I need Medicaid or insurance?</pre>`),
  bring:()=>open('What to bring',`<ul><li>A photo ID, if you have one</li><li>Your Medicaid, insurance or benefits card</li><li>Any letters you got about the problem, even the confusing ones</li><li>A list of your medicines and doctors</li><li>Proof of income and address, if it's about benefits or housing</li><li>Names and numbers of anyone already helping you</li></ul>`),
- alerts:()=>open('Rapid alerts for helpers',`<p class="warn"><b>Sketch only.</b> Nothing is set up and nothing is collected.</p><p>Dan's Dec 4 idea: a list for <b>peer advocates and care managers</b> that gets urgent changes fast, like a warming center opening or a program closing. Dan gets a text for anything alert-worthy. It needs the Hub's own phone/text number and a sign-up service.</p>`),
- bus:linkTool('Plan a trip there','On the live site this opens the Bus Planner inside this box.','bus-planner.html','Open Bus Planner')});
+ bus:linkTool('Plan a trip there','Plan a bus trip to any listing.','bus-planner.html','Open Bus Planner')});
 render();
 
 }
@@ -454,7 +450,7 @@ render();
  <p class="nx-note">For helpers: pick a person's life area and door on <a href="../../situations/index.html#find">Find My Situation</a> to pull up matching situations in seconds.</p>
  <!-- BUILD NOTE: the care-management section was never built (Sally Bucket 2 C-7; floor of four paths: DV, eviction defense,
       disability, veterans; college second). Runt's Dec 3 peer-advocate & care-manager sweeps (Tioga/Tioga/Jefferson/regional)
-      and the money-managers sweep are unfiled drafts ("Drafts wait for Dan's filing go"), so none of their bodies are shown.
+      and the money-managers sweep are unfiled drafts (drafts waiting to be filed), so none of their bodies are shown.
       The 60-second matcher stays paper-only; the situations page's door + life-area filter is the closest working piece. -->
 </section>
 

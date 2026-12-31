@@ -50,7 +50,7 @@
 
   function numbers(found) {
     const row = document.createElement('p');
-    [['tel:911', 'Call 911']].concat(found === 'poison' ? [['tel:18002221222', 'Poison Control 1-800-222-1222']] : []).concat([ ['tel:988', 'Call or text 988'], ['sms:741741?&body=HOME', 'Text HOME to 741741'], ['tel:211', 'Call 211']]).forEach((pair, i) => {
+    [['tel:911', 'Call 911']].concat(found === 'poison' ? [['tel:18002221222', 'Poison Control 1-800-222-1222']] : []).concat([ ['tel:988', 'Call or text 988'], ['tel:211', 'Call 211']]).forEach((pair, i) => {
       const a = document.createElement('a');
       a.href = pair[0];
       a.textContent = pair[1];
@@ -69,7 +69,7 @@
       panel.className = 'brh-urgent-search';
       panel.setAttribute('aria-label', 'Urgent help options');
       panel.setAttribute('aria-live', 'polite');
-      panel.style.cssText = 'padding:14px;margin:12px 0;border:2px solid currentColor;border-radius:10px';
+      panel.style.cssText = 'padding:14px;margin:12px 0;border:2px solid currentColor;border-radius:10px;position:relative;z-index:10060';/*Dec31: urgent box sits above the suggestion list, never under it*/
       const form = field.form;
       const anchor = form?.matches('form[action*="search"]') ? form : field;
       anchor.insertAdjacentElement('afterend', panel);
@@ -112,4 +112,4 @@
   window.addEventListener('load', () => { recheck(); setTimeout(recheck, 900); });
 })();
 
-;(function(){/* Dec 17: search brain (suggestions, typo fixes, best match) */if(document.querySelector("script[src*=\"search-brain.js\"]"))return;var s=document.createElement("script");s.src="/assets/search-brain.js?v=20261226a";s.defer=true;(document.head||document.documentElement).appendChild(s);})();
+;(function(){/* Dec 17: search brain (suggestions, typo fixes, best match) */if(document.querySelector("script[src*=\"search-brain.js\"]"))return;var s=document.createElement("script");s.src="/assets/search-brain.js?v=20261231a";s.defer=true;(document.head||document.documentElement).appendChild(s);})();

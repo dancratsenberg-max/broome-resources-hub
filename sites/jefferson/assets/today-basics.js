@@ -119,9 +119,9 @@
     if (!SEL_OFF && !openNow && !laterN) {
       // Dec 17 Sarge (Dan, looking at Jefferson at 9 PM): when today is over, show tomorrow right here instead of an empty page
       SEL_OFF = 1; var tmr = todayRows(D, 'Food & meals'); SEL_OFF = 0;
-      tmr.forEach(function (r) { r.st = 'tmr'; });
+      var tHol = holi(addDays(NOW.iso, 1)); tmr.forEach(function (r) { r.st = tHol ? 'holiday' : 'tmr'; });/*Dec31 Tally: tomorrow's holiday counts too*/
       h += '<p class="tb-211">No food place with listed hours is open the rest of today. <a href="tel:211">Call 211</a> and ask what may be open tonight.</p>';
-      if (tmr.length) h += '<section class="tb-sec tb-tomorrow" id="tb-tomorrow"><h2>Open tomorrow, ' + esc(dayName(addDays(NOW.iso, 1))) + '</h2><p class="tb-sub">Food places with listed hours tomorrow. Call before you go.</p><ul class="tb-list">' + tmr.sort(function (a, b) { return String(a.x.start).localeCompare(String(b.x.start)); }).map(placeCard).join('') + '</ul></section>';
+      if (tmr.length) h += '<section class="tb-sec tb-tomorrow" id="tb-tomorrow"><h2>Open tomorrow, ' + esc(dayName(addDays(NOW.iso, 1))) + '</h2><p class="tb-sub">' + (tHol ? esc(tHol) + ': many places are closed or keep different hours. These are regular weekly hours, so call before you go.' : 'Food places with listed hours tomorrow. Call before you go.') + '</p><ul class="tb-list">' + tmr.sort(function (a, b) { return String(a.x.start).localeCompare(String(b.x.start)); }).map(placeCard).join('') + '</ul></section>';
     }
     h += '<nav class="tb-jump" aria-label="On this page"><a href="#tb-food">Food &amp; meals</a><a href="#tb-soon">Free meals coming up</a><a href="#tb-basics">Clothing &amp; basics</a><a href="#tb-events">Happening today</a></nav>';
     h += section('tb-food', 'Food &amp; meals open ' + dayLbl, 'Pantries, community meals and food boxes with hours for ' + dayLbl + ', from each place\'s own listing.',

@@ -469,7 +469,13 @@ def build(c):
         F = json.load(open(fp, encoding='utf-8')); byid = {r['id']: r for r in M}; F2 = []; ch = 0
         for x in F:
             r = byid.get(x.get('id'))
-            if r is not None and r.get('pulled'): ch += 1; continue
+            if r is None or r.get('pulled'): ch += 1; continue   # Dec 31 Sarge (Tally): a place not in the master never shows as open
+            pr = public(r)   # Dec 31: name, description and phone follow the master, so old crew notes and junk names fall out
+            for k, f in (('name', 'name'), ('phone', 'phone'), ('town', 'town'), ('source', 'website')):
+                v = pr.get(f) or (pr.get('source') if k == 'source' else None)
+                if v and x.get(k) != v: x[k] = v; ch += 1
+            d = clean_import(pr.get('what') or pr.get('description') or '')
+            if d and x.get('description') != d: x['description'] = d; ch += 1
             if r is not None and 'schedule' in r and x.get('schedule') != r['schedule']:
                 x['schedule'] = r['schedule']; ch += 1
             if r is not None and r.get('hours') and x.get('hours') not in (None, r['hours']): x['hours'] = r['hours']

@@ -275,7 +275,7 @@ function sitBlock(s){
   return `<div class="sit"><div class="sithead"><h3>${esc(s.t)}</h3><a href="${esc(s.u)}" class="muted">${'Open this situation'} ›</a></div><div class="muted">${esc(s.f)}${s.d?' · '+esc(s.d):''}</div>${items||(s.hrn?'':'<p class="note">No listing behind this situation yet. That gap goes on the desk list.</p>')}</div>`}
 
 function crisisPanel(){return `<div class="card crisis" id="cp"><h2>You don't have to go through this alone</h2><p>Help is there right now, any time, free and private.</p>
-<div class="big"><div>In danger now<b>911</b></div><div>Jefferson Mobile Crisis (MHAST)<b>(607) 771-8888</b></div></div>
+<div class="big"><div>Call or text, any time<b><a href="tel:988" style="color:#fff">988</a> · <a href="sms:988" style="color:#fff">text</a></b></div><div>In danger now<b><a href="tel:911" style="color:#fff">911</a></b></div><div>Jefferson/Lewis Mobile Crisis, 24/7<b><a href="tel:+13157822327" style="color:#fff">315-782-2327</a></b></div></div>
 <p class="muted" style="color:#ffe1e6"><a href="/#crisis-help" style="color:#fff">More crisis help on the homepage</a> · The Trevor Project (LGBTQ+ youth): 866-488-7386</p>
 <button type="button" class="brhg-pill" id="showrest">Show other help too</button></div>`}
 function childPanel(){const K=window.HUB_CHILD||[];/*r55*/
@@ -323,7 +323,7 @@ function run(){
   kinds.forEach(k=>(H.extra[k]||[]).forEach(i=>{if(!seen.has(i.n)&&ex.length<5){seen.add(i.n);ex.push(i)}}));
   if(ex.length)html+=`<div class="brhg-glass card ${crisis?'hidden rest':''}"><h2>${L.more}</h2>${ex.map(li).join('')}</div>`;
   if(lang==='es'||isES)html+=`<div class="brhg-panel card ${crisis?'hidden rest':''}"><p class="muted">Los nombres de los lugares salen en inglés hasta que se arregle el traductor del Hub. Llame al 211 para ayuda gratis en su idioma.</p></div>`;
-  $('out').innerHTML=html;
+  $('out').innerHTML=html;if(crisis||safe){var _cp=document.querySelector('#out .crisis');if(_cp)try{_cp.scrollIntoView({block:'start'})}catch(e){}}/*Dec31: crisis answer in view right away*/
   const sr=$('showrest');if(sr)sr.onclick=()=>{document.querySelectorAll('.rest').forEach(e=>e.classList.remove('hidden'));sr.remove()};
   const sp=$('saveplan');if(sp)sp.onclick=()=>{syncSaved();let n=0;planIds.forEach(id=>{if(window.BRHMyList&&!saved.has(id)&&window.BRHMyList.add(id))n++});syncSaved();toast(n?('Saved '+n+' place'+(n===1?'':'s')+' to My List'):(planIds.length?'Those places are already in My List':'Nothing here could be saved to My List'))};
   trace([['Crisis check, on this device',crisis?'<span class="flag">Crisis words found. Crisis help shown first, everything else folded.</span>':safe?'<span class="flag">Safety words found. Safety help shown first.</span>':'<span class="ok">Clear</span>'],

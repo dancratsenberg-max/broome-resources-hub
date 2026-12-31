@@ -4191,7 +4191,17 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1916-04-05 (DOS ID 18112; listed as “THE FIRST PRESBYTERIAN CHURCH OF JOHNSON CITY”)."
    ]
-  }
+  },
+  "qa": [
+   {
+    "q": "Who is it for: ages, residents, income limits?",
+    "a": "It mainly serves people who live in Broome County and nearby areas.",
+    "src": "https://firstpresjc.com/this-day",
+    "read": "Dec 31, 2026",
+    "words": "This Day primarily serves residents of Broome County and surrounding areas."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-093",
@@ -257015,9 +257025,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "healthcare--pediatrics"
+   "healthcare--pediatrics",
+   "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "UHS Pediatrics Upper Front Street is a pediatric office in Binghamton. Its providers welcome new patients and offer same-day appointments.",
   "services": [
@@ -257029,7 +257040,21 @@
   "address_was": "1290 Front St, Binghamton",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "Are they taking new patients?",
+    "a": "Yes, and they offer same-day appointments.",
+    "src": "https://www.nyuhs.org/locations/locations-profile/?id=44",
+    "read": "Dec 30, 2026",
+    "words": "The pediatric providers at our Upper Front Street pediatric office are welcoming new patients and offering same day appointments.",
+    "own": true
+   }
+  ],
+  "shelves_was": [
+   "healthcare--pediatrics"
+  ],
+  "fix_note": "took the shelf and answer of P-22841, a double of this office made by Sarge Dec 30 (Sarge Dec 31)"
  },
  {
   "id": "P-15860",
@@ -461891,7 +461916,16 @@
   "hours_was": "Tue 11 AM–Noon",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Dec 29, 2026: corrected from https://www.calvarycommunity.us/ministries/food-pantry"
+  "fix_note": "Dec 29, 2026: corrected from https://www.calvarycommunity.us/ministries/food-pantry",
+  "qa": [
+   {
+    "q": "Who is it for: ages, residents, income limits?",
+    "a": "Anyone in need can use the pantry.",
+    "src": "https://www.calvarycommunity.us/ministries/food-pantry",
+    "read": "Dec 31, 2026",
+    "words": "Our pantry is open to anyone in need."
+   }
+  ]
  },
  {
   "id": "P-2090",
@@ -545108,7 +545142,7 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "2026-12-30",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "name_was": "UHS Pediatrics Chenango Bridge",
   "address_was": "91 Chenango Bridge Rd, Binghamton",
@@ -545127,7 +545161,10 @@
     "words": "The pediatric providers at our Upper Front Street pediatric office are welcoming new patients and offering same day appointments.",
     "own": true
    }
-  ]
+  ],
+  "pulled": true,
+  "pull_reason": "Dec 31 Sarge: double of P-1586 UHS Pediatrics Upper Front Street (same office, same phone); created by my Dec 30 rename, caught by Deeds. Merged.",
+  "merged_into": "P-1586"
  },
  {
   "id": "P-22842",
@@ -803706,7 +803743,7 @@
   "phone": "607-663-0406",
   "source": "https://gobroomecounty.com",
   "description": "Senior center operated by the Broome County Office for Aging; call for information on activities offered.",
-  "hours": "Open 9 AM–2 PM, Mondays, Wednesdays, and Fridays (CORRECTED Nov 12, 2026: the county's current dedicated Chenango Bridge page governs at 9 AM — broomecountyny.gov/senior/scc/chenangobridge; the 10 AM opening this line previously led with stands as the older form, carried by the OFA 2026 Directory and a November 2023 county brochure — neither is deleted; call ahead at 607-663-0406, since which opening a given week runs is not published beyond the dedicated page); lunch served around 11:30 AM; advance reservations required",
+  "hours": "Mondays, Wednesdays and Fridays, 9 AM–2 PM. Lunch around 11:30 AM; reserve your meal ahead at 607-663-0406.",
   "schedule": null,
   "lane": "Seniors",
   "sub": "Senior centers",
@@ -803714,7 +803751,7 @@
   "title": "Chenango Bridge Senior Center",
   "what": "Senior center operated by the Broome County Office for Aging; call for information on activities offered.",
   "who": "Older adults (lunch: age 60+ and spouses of any age).",
-  "website": "https://gobroomecounty.com",
+  "website": "https://broomecountyny.gov/senior/scc/chenangobridge/",
   "email": "ofa@broomecountyny.gov",
   "apply": "Call for information on activities offered; reservation required for lunch.",
   "cost": "Lunch by suggested contribution for 60+ and spouses; under 60 must pay; no one is denied lunch for inability or unwillingness to pay.",
@@ -803726,7 +803763,7 @@
   "shelves": [
    "seniors--senior-centers"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health food service permits",
@@ -803737,7 +803774,13 @@
    "facts": [
     "Holds a NYS Department of Health food service permit (sofa prep site-state office for the aging); last inspected 2026-01-14."
    ]
-  }
+  },
+  "hours_was": "Open 9 AM–2 PM, Mondays, Wednesdays, and Fridays (CORRECTED Nov 12, 2026: the county's current dedicated Chenango Bridge page governs at 9 AM — broomecountyny.gov/senior/scc/chenangobridge; the 10 AM opening this line previously led with stands as the older form, carried by the OFA 2026 Directory and a November 2023 county brochure — neither is deleted; call ahead at 607-663-0406, since which opening a given week runs is not published beyond the dedicated page); lunch served around 11:30 AM; advance reservations required",
+  "website_was": "https://gobroomecounty.com",
+  "fix_note": "hours checked against the county's own Chenango Bridge page (Mon/Wed/Fri 9–2); the Office for Aging 2026 directory's 10 AM opening is the older form and was not used; website now the county page instead of the tourism site (Sarge Dec 31)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "checked_url": "https://broomecountyny.gov/senior/scc/chenangobridge/"
  },
  {
   "id": "P-5300",
@@ -804226,7 +804269,7 @@
   "title": "Deposit Senior Center",
   "what": "Senior center operated by the Broome County Office for Aging; call for information on activities offered.",
   "who": "Older adults (lunch: age 60+ and spouses of any age).",
-  "website": "https://gobroomecounty.com",
+  "website": "https://broomecountyny.gov/senior/scc/deposit/",
   "email": "ofa@broomecountyny.gov",
   "apply": "Call for information on activities offered; reservation required for lunch.",
   "cost": "Lunch by suggested contribution for 60+ and spouses; under 60 must pay; no one is denied lunch for inability or unwillingness to pay.",
@@ -804238,8 +804281,13 @@
   "shelves": [
    "seniors--senior-centers"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-31",
+  "placed_by": "",
+  "website_was": "https://gobroomecounty.com",
+  "fix_note": "hours match the county's own Deposit page (Tue/Thu 10–2, lunch about 12:30, reservations required); the directory's 9 AM opening was not used; website now the county page instead of the tourism site (Sarge Dec 31)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "checked_url": "https://broomecountyny.gov/senior/scc/deposit/"
  },
  {
   "id": "P-5310",

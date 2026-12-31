@@ -199479,7 +199479,23 @@
   "entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
   "website_check": "found Dec 2026 no-website pass, own source: https://www.villageofevansmills.gov/evans-mills-food-pantry",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "Who is it for: ages, residents, income limits?",
+    "a": "It serves people who live in the Indian River School District.",
+    "src": "https://www.villageofevansmills.gov/evans-mills-food-pantry",
+    "read": "Dec 31, 2026",
+    "words": "serving residents of the Indian River School District"
+   },
+   {
+    "q": "How do I get in: walk in, call for an appointment, or do I need a referral?",
+    "a": "No appointment is needed.",
+    "src": "https://www.villageofevansmills.gov/evans-mills-food-pantry",
+    "read": "Dec 31, 2026",
+    "words": "does not require an appointment"
+   }
+  ]
  },
  {
   "id": "JE-4646",
@@ -406466,10 +406482,15 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.villageofevansmills.gov/evans-mills-food-pantry"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.villageofevansmills.gov/evans-mills-food-pantry",
+  "pulled": true,
+  "pull_reason": "Dec 31 Sarge: double of JE-4645 St. Mary's Church Food Pantry, Evans Mills (same pantry behind the church on South Main St, same village page). Merged.",
+  "merged_into": "JE-4645",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-9891",
@@ -464965,7 +464986,17 @@
   "description": "It serves anyone looking to stretch their grocery dollar with a monthly food co-op package of 12–15 staple grocery items for $20.50.",
   "date_checked": "2026-12-24",
   "checked_url": "https://foodbankcny.org/food-sense/",
-  "fix_note": "Door hunt Dec 24 (pass 11): found on its own page; call ahead"
+  "fix_note": "Door hunt Dec 24 (pass 11): found on its own page; call ahead",
+  "qa": [
+   {
+    "q": "Is it free, and if not, what does it cost?",
+    "a": "It is a monthly food co-op: each package of 12 to 15 staple grocery items costs $20.50, with no qualifications or sign-up requirements.",
+    "src": "https://foodbankcny.org/food-sense",
+    "read": "Dec 31, 2026",
+    "words": "Each package contains 12-15 staple grocery items for $20.50."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-H010",

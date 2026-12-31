@@ -58,6 +58,13 @@ for county in ['broome','tioga','jefferson']:
             byshelf.setdefault(u,{'shelf':shelf,'cat':catn,'ph':[]})['ph'].append(t.lower().rstrip('?.!'))
         for u,v in byshelf.items():
             sits.append({'k':'ev:'+u,'label':v['shelf'],'urgent':False,'guides':[],'q':v['shelf'],'u':u,'ev':v['cat'],'ph':sorted(set(v['ph']+[v['shelf'].lower()]))})
+    # Dec 31 Sarge (Tally's phone test): an emergency guide owns its phrases. 'my friend overdosed' must not tie with the general drug-and-alcohol guide.
+    for _own in ('Overdose emergency',):
+        _o=next((s for s in sits if s['label']==_own),None)
+        if not _o: continue
+        _set=set(_o['ph'])-{'naloxone','narcan','necesito narcan','need narcan'}
+        for s in sits:
+            if s is not _o: s['ph']=[p for p in s['ph'] if p not in _set]
     voc=collections.Counter()
     typo_words=set()
     for fr in frank:

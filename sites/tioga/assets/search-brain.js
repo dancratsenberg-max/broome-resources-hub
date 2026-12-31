@@ -7,7 +7,7 @@
   if(window.__brhBrain) return; window.__brhBrain=1;
   var B=null, loading=null;
   function load(){ if(B) return Promise.resolve(B); if(loading) return loading;
-    loading=fetch('/data/search-brain.json?v=20261226a').then(function(r){return r.json();}).then(function(d){
+    loading=fetch('/data/search-brain.json?v=20261231a').then(function(r){return r.json();}).then(function(d){
       d.vset={}; d.fq={}; d.vocab.forEach(function(w,i){d.vset[w]=1; d.fq[w]=(d.freq||[])[i]||1;}); d.dom={}; (d.domain||[]).forEach(function(w){d.dom[w]=1;}); d.tmap=d.tmap||{};
       d.byLen={}; d.vocab.forEach(function(w){(d.byLen[w.length]=d.byLen[w.length]||[]).push(w);});
       d.sits.forEach(function(s){s.phs=s.ph.map(function(p){return {p:p,t:toks(p)};}); s.lt=toks(s.label);});
@@ -87,7 +87,7 @@
       if(fq!==norm(q)) h+='<div class="bb-h">Did you mean</div><a href="/search.html?q='+encodeURIComponent(fq)+'">'+esc(fq)+'</a>';
       if(ms.length){h+='<div class="bb-h">Best matches</div>'+ms.map(function(s){return '<a class="'+(s.urgent?'bb-urg':'')+'" href="'+sitHref(s)+'">'+esc(s.label)+'<small>'+(s.guides.length?'Step-by-step guide: '+esc(s.guides[0][1]):'Places that help')+'</small></a>';}).join('');}
       if(gs.length){h+='<div class="bb-h">Guides</div>'+gs.map(function(g){return '<a href="/situations/guide/'+g.s+'.html">'+esc(g.t)+'</a>';}).join('');}
-      var ph=shelfHits(fq,3); if(ph.length){h+='<div class="bb-h">Places for this</div>'+ph.map(function(x){return '<a href="'+x.u+'">'+esc(x.l)+'<small>'+esc(x.c)+' · '+x.n+' places</small></a>';}).join('');}
+      var ph=(ms[0]&&ms[0].urgent)?[]:shelfHits(fq,3);/*Dec31: no shop shelves under an emergency*/ if(ph.length){h+='<div class="bb-h">Places for this</div>'+ph.map(function(x){return '<a href="'+x.u+'">'+esc(x.l)+'<small>'+esc(x.c)+' · '+x.n+' places</small></a>';}).join('');}
       h+='<div class="bb-h">Search</div><a href="/search.html?q='+encodeURIComponent(q)+'">Search all places for “'+esc(q)+'”</a>';
       box.innerHTML=h; box.hidden=false; sel=-1; }
     inp.addEventListener('input',function(){clearTimeout(t); t=setTimeout(function(){Promise.all([load(),loadTW()]).then(render);},90);});
@@ -113,7 +113,7 @@
       if(was) wrap.innerHTML+='<p class="bb-fix">Showing results for <b>'+esc(q)+'</b>. <a href="/search.html?q='+encodeURIComponent(was)+'&fix=0">Search for “'+esc(was)+'” instead</a></p>';
       /* Dec 24 audit F-021: sexual assault words go straight to the sexual assault shelf */
       if(/\b(rape|raped|raping|rapist|sexual(ly)? assault(ed)?|sexually abused|molested)\b/i.test(q)) wrap.innerHTML+='<section class="bb-best" aria-label="Best match"><h2>Sexual assault support</h2><p>Free, confidential help after a sexual assault, any time it happened.</p><div class="bb-row"><a class="bb-first" href="/sub/safety-and-crisis-help--sexual-assault-support.html">Open sexual assault support ›</a></div></section>';
-      var ph2=shelfHits(q,4); if(ph2.length) wrap.innerHTML+='<section class="bb-best" aria-label="Places for this"><h2>Places for this</h2><div class="bb-row">'+ph2.map(function(x){return '<a class="bb-first" href="'+x.u+'">'+esc(x.l)+' ('+x.n+') ›</a>';}).join(' ')+'</div></section>';
+      var ph2=(ms[0]&&ms[0].urgent)?[]:shelfHits(q,4); if(ph2.length) wrap.innerHTML+='<section class="bb-best" aria-label="Places for this"><h2>Places for this</h2><div class="bb-row">'+ph2.map(function(x){return '<a class="bb-first" href="'+x.u+'">'+esc(x.l)+' ('+x.n+') ›</a>';}).join(' ')+'</div></section>';
       var os=orgHits(q); if(os.length) wrap.innerHTML+='<section class="bb-best" aria-label="Organization"><h2>'+esc(os[0][1])+'</h2><p>Every program they run, how to reach them, and where they are.</p><div class="bb-row"><a class="bb-first" href="'+os[0][0]+'">Open the '+esc(os[0][2]||os[0][1])+' page ›</a></div></section>';
       if(ms.length){ var s=ms[0];
         wrap.innerHTML+='<section class="bb-best" aria-label="Best match"><h2>'+esc(s.label)+'</h2>'+
@@ -121,7 +121,7 @@
           (s.guides.length?'<p>Step-by-step: what to do first, who may qualify, what to bring, where to go.</p><div class="bb-row">'+s.guides.map(function(g,i){return '<a class="'+(i?'':'bb-first')+'" href="/situations/guide/'+g[0]+'.html">'+esc(g[1])+'</a>';}).join('')+'</div>'
                           :'<p>Places that help with this are below.</p>')+'</section>';
         if(ms[1]) wrap.innerHTML+='<p class="bb-fix">Also: '+ms.slice(1,3).map(function(x){return '<a href="'+sitHref(x)+'">'+esc(x.label)+'</a>';}).join(' · ')+'</p>'; }
-      var qi=document.getElementById('q'), sb=qi&&(qi.closest('.searchbar')||qi.closest('form')||qi.parentNode); if(wrap.innerHTML){ if(sb&&sb.parentNode) sb.parentNode.insertBefore(wrap,sb.nextSibling); else anchor.parentNode.insertBefore(wrap,anchor); }
+      var qi=document.getElementById('q'), sb=qi&&(qi.closest('.searchbar')||qi.closest('form')||qi.parentNode); if(wrap.innerHTML){ if(sb&&sb.parentNode) sb.parentNode.insertBefore(wrap,sb.nextSibling); else anchor.parentNode.insertBefore(wrap,anchor); } if(qi&&wrap.innerHTML){ var q0=qi.value; qi.addEventListener('input',function(){ if(qi.value.trim()!==q0.trim()&&wrap.parentNode) wrap.parentNode.removeChild(wrap); }); }/*Dec31 Tally: old Best match never sits under new words*/
     });
   }
 })();
