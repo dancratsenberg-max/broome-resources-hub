@@ -1764,7 +1764,23 @@
   ],
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "hours and schedule corrected to the library's own contact page (Mon–Tue close 5 PM under its temporary hours); the old schedule showed 8–4:30 weekdays (Sarge Dec 31, source https://www.thebcpl.org/contact-us)"
+  "fix_note": "hours and schedule corrected to the library's own contact page (Mon–Tue close 5 PM under its temporary hours); the old schedule showed 8–4:30 weekdays (Sarge Dec 31, source https://www.thebcpl.org/contact-us)",
+  "qa": [
+   {
+    "q": "Do I need a library card or an appointment to use a computer?",
+    "a": "No reservation is needed. With a library card you get 5 hours a day; without one, show ID for a 90-minute guest pass.",
+    "src": "https://www.thebcpl.org/services/technology",
+    "read": "Dec 31, 2026",
+    "words": "No reservation is required to use the computers."
+   },
+   {
+    "q": "Can I print from my phone without a library card?",
+    "a": "Yes, wireless printing does not require a card or guest pass. An email address is used to retrieve print jobs.",
+    "src": "https://www.thebcpl.org/services/technology",
+    "read": "Dec 31, 2026",
+    "words": "You do not need a library card or guest pass to access wireless printing print jobs."
+   }
+  ]
  },
  {
   "id": "P-036",
@@ -476256,7 +476272,30 @@
   "title_was": "Broome County Public Library — Free Fax & Scanning",
   "what_was": "Free fax services: the library's public scanner sends internet faxes for free (send only — faxes cannot be received at the library); free scanning to email, USB or Google Drive, plus wireless printing and public computers.",
   "cost_was": "",
-  "fix_note": "copying, printing prices and hours from the library's own technology and contact pages; card now covers copies too (Sarge Dec 31, sources https://www.thebcpl.org/services/technology and https://www.thebcpl.org/contact-us)"
+  "fix_note": "copying, printing prices and hours from the library's own technology and contact pages; card now covers copies too (Sarge Dec 31, sources https://www.thebcpl.org/services/technology and https://www.thebcpl.org/contact-us)",
+  "qa": [
+   {
+    "q": "Can I receive a fax here, or just send one?",
+    "a": "Outbound fax only, at no charge; receiving is not offered.",
+    "src": "https://www.thebcpl.org/services/technology",
+    "read": "Dec 31, 2026",
+    "words": "You can send faxes, but you cannot receive them at the library."
+   },
+   {
+    "q": "Can I make a color photocopy of a paper document?",
+    "a": "No. Paper photocopies are black and white only, at 25 cents per page. Color printing from a file is a separate service.",
+    "src": "https://www.thebcpl.org/services/technology",
+    "read": "Dec 31, 2026",
+    "words": "Our machine cannot make color copies."
+   },
+   {
+    "q": "Can I scan a document without paying?",
+    "a": "Scanning itself is free; printing the scan costs extra.",
+    "src": "https://www.thebcpl.org/services/technology",
+    "read": "Dec 31, 2026",
+    "words": "Scanning is free"
+   }
+  ]
  },
  {
   "id": "P-21344",
@@ -804795,7 +804834,23 @@
   "fix_note": "hours checked against the county's own Chenango Bridge page (Mon/Wed/Fri 9–2); the Office for Aging 2026 directory's 10 AM opening is the older form and was not used; website now the county page instead of the tourism site (Sarge Dec 31)",
   "refresh_card": true,
   "search_refresh": true,
-  "checked_url": "https://broomecountyny.gov/senior/scc/chenangobridge/"
+  "checked_url": "https://broomecountyny.gov/senior/scc/chenangobridge/",
+  "qa": [
+   {
+    "q": "Do I need to reserve a lunch?",
+    "a": "Yes. Call 607-663-0406 ahead to reserve.",
+    "src": "https://broomecountyny.gov/senior/scc/chenangobridge/",
+    "read": "Dec 31, 2026",
+    "words": "Advanced reservations are required for the meal program."
+   },
+   {
+    "q": "What time is lunch normally served?",
+    "a": "Around 11:30 AM on Mondays, Wednesdays and Fridays. Reserve ahead at 607-663-0406.",
+    "src": "https://broomecountyny.gov/senior/scc/chenangobridge/",
+    "read": "Dec 31, 2026",
+    "words": "lunch is served around 11:30 am"
+   }
+  ]
  },
  {
   "id": "P-5300",
@@ -805302,7 +805357,23 @@
   "fix_note": "hours match the county's own Deposit page (Tue/Thu 10–2, lunch about 12:30, reservations required); the directory's 9 AM opening was not used; website now the county page instead of the tourism site (Sarge Dec 31)",
   "refresh_card": true,
   "search_refresh": true,
-  "checked_url": "https://broomecountyny.gov/senior/scc/deposit/"
+  "checked_url": "https://broomecountyny.gov/senior/scc/deposit/",
+  "qa": [
+   {
+    "q": "Do I need to reserve a lunch?",
+    "a": "Yes. Call 607-467-3953 ahead to reserve.",
+    "src": "https://broomecountyny.gov/senior/scc/deposit/",
+    "read": "Dec 31, 2026",
+    "words": "Advanced reservations are required for the meal program."
+   },
+   {
+    "q": "What time is lunch normally served?",
+    "a": "Around 12:30 PM on Tuesdays and Thursdays. Reserve ahead at 607-467-3953.",
+    "src": "https://broomecountyny.gov/senior/scc/deposit/",
+    "read": "Dec 31, 2026",
+    "words": "a hot lunch is served around 12.30pm"
+   }
+  ]
  },
  {
   "id": "P-5310",
