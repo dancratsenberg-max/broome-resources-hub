@@ -1,0 +1,110 @@
+# qfill-pantries-1
+
+Read 94 of 106 pages. Failed: 12. Not tried yet: 0.
+
+- OK — http://216.92.126.3/detail.php?&tax=PH-2950&county[]=J&s=1&id=35553993 → 001-216-92-126-3-detail-php-tax-ph-2950-county-j-s-1-id-35553993.md
+- OK — http://carthagevem.org/food-pantry.html → 002-carthagevem-org-food-pantry-html.md
+- OK — http://hustroostfarm.com/ → 003-hustroostfarm-com.md
+- OK — http://www.bgcbinghamton.org/ → 004-bgcbinghamton-org.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — http://www.windsorbc.org/
+- OK — https://4cls.libguides.com/roadtrip/whitneypoint → 006-4cls-libguides-com-roadtrip-whitneypoint.md
+- FAILED (Blocked by anti-bot protection: Structural: no_content_elements, script_heavy_shell (7079 bytes, 51 chars visible)) — https://alexandriathriftstore.org
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://binghamton.salvationarmyny.org/
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://binghamtonfoodrescue.com
+- OK — https://blackriverny.gov → 010-blackriverny-gov.md
+- OK — https://broomecatholics.org → 011-broomecatholics-org.md
+- OK — https://centenarychenangostreet.wordpress.com → 012-centenarychenangostreet-wordpress-com.md
+- OK — https://citychurchag.org/ → 013-citychurchag-org.md
+- OK — https://easternusa.salvationarmy.org → 014-easternusa-salvationarmy-org.md
+- OK — https://easternusa.salvationarmy.org/empire/binghamton → 015-easternusa-salvationarmy-org-empire-binghamton.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://easternusa.salvationarmy.org/empire/binghamton/home/
+- OK — https://easternusa.salvationarmy.org/empire/sayre/ → 017-easternusa-salvationarmy-org-empire-sayre.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://easternusa.salvationarmy.org/empire/watertown/home/
+- OK — https://elocparishes.org/parish-ministries → 019-elocparishes-org-parish-ministries.md
+- OK — https://fairviewumcbinghamton.wordpress.com → 020-fairviewumcbinghamton-wordpress-com.md
+- OK — https://fairviewumcbinghamton.wordpress.com/ → 021-fairviewumcbinghamton-wordpress-com.md
+- OK — https://feedam.org/resource/200161 → 022-feedam-org-resource-200161.md
+- OK — https://feedingnys.org/hunters/ → 023-feedingnys-org-hunters.md
+- OK — https://firstpresjc.com/this-day/ → 024-firstpresjc-com-this-day.md
+- OK — https://foodbankcny.org/food-sense/ → 025-foodbankcny-org-food-sense.md
+- OK — https://foodbankcny.org/snap/ → 026-foodbankcny-org-snap.md
+- OK — https://fortdrumthriftshop.com → 027-fortdrumthriftshop-com.md
+- OK — https://greatergoodgrocery.org → 028-greatergoodgrocery-org.md
+- OK — https://greatergoodgrocery.org/ → 029-greatergoodgrocery-org.md
+- OK — https://ht-sscmbinghamton.org → 030-ht-sscmbinghamton-org.md
+- OK — https://ht-sscmbinghamton.org/contact → 031-ht-sscmbinghamton-org-contact.md
+- OK — https://islamicawarenesscenter.com → 032-islamicawarenesscenter-com.md
+- FAILED (Blocked by anti-bot protection: HTTP 403 with HTML content (379 bytes)) — https://mainstreetbaptist.net/contact/
+- OK — https://northendicottcatholic.org/ → 034-northendicottcatholic-org.md
+- OK — https://olgcendicott.org → 035-olgcendicott-org.md
+- OK — https://redeemerbgm.org → 036-redeemerbgm-org.md
+- OK — https://redeemerbgm.org/redeemer-church-calendar/ → 037-redeemerbgm-org-redeemer-church-calendar.md
+- OK — https://rivercatholics.org/ → 038-rivercatholics-org.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://saintsjohnandandrew.org/ministries/food-pantry/
+- FAILED (Blocked by anti-bot protection: HTTP 403 with HTML content (379 bytes)) — https://sarahjanechurch.org
+- OK — https://sites.google.com/uek12.org/familysupportcenter/food-center → 041-sites-google-com-uek12-org-familysupportcenter-food-center.md
+- OK — https://stasp.tilmaplatform.com/st-patricks → 042-stasp-tilmaplatform-com-st-patricks.md
+- OK — https://stjamesjc.org → 043-stjamesjc-org.md
+- OK — https://stjamesjc.org/mass-times → 044-stjamesjc-org-mass-times.md
+- OK — https://sunyjefferson.edu/student-life/health-wellness/basic-needs.php → 045-sunyjefferson-edu-student-life-health-wellness-basic-needs-php.md
+- OK — https://svecsd.org → 046-svecsd-org.md
+- OK — https://tcrm.org → 047-tcrm-org.md
+- OK — https://tcrm.org/index.php/donate/ → 048-tcrm-org-index-php-donate.md
+- FAILED (Unexpected error in _crawl_web at line 58 in run_async (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/python) — https://towncolesville.digitaltowpath.org:10004/content/CommunityCategories/Home/:item=1&field=groups;/content/CommunityGroups/View/3
+- OK — https://townofconklin.gov/volunteers-needed-for-free-food-distribution → 050-townofconklin-gov-volunteers-needed-for-free-food-distribution.md
+- OK — https://uccbinghamton.org → 051-uccbinghamton-org.md
+- OK — https://uek12.org → 052-uek12-org.md
+- OK — https://unioncenter.org/connect/contact-us → 053-unioncenter-org-connect-contact-us.md
+- FAILED (Blocked by anti-bot protection: HTTP 403 with HTML content (379 bytes)) — https://unioncentermc.com
+- OK — https://upcendicott.org/ → 055-upcendicott-org.md
+- OK — https://upcendicott.org/chow-food-pantry → 056-upcendicott-org-chow-food-pantry.md
+- OK — https://upcendicott.org/contact-us → 057-upcendicott-org-contact-us.md
+- OK — https://vestalcsd.org/85167_2 → 058-vestalcsd-org-85167-2.md
+- OK — https://villageofspencer.com → 059-villageofspencer-com.md
+- OK — https://waverlyschools.com → 060-waverlyschools-com.md
+- OK — https://www.calvarycommunity.us/ministries/food-pantry → 061-calvarycommunity-us-ministries-food-pantry.md
+- OK — https://www.ccsssp.com → 062-ccsssp-com.md
+- OK — https://www.ccsssp.com/ → 063-ccsssp-com.md
+- OK — https://www.cforks.org/forks-food-center → 064-cforks-org-forks-food-center.md
+- OK — https://www.christchurchbinghamton.org/get-help/ → 065-christchurchbinghamton-org-get-help.md
+- OK — https://www.cvcsd.stier.org/FamilyEssentialsFoodSupport.aspx → 066-cvcsd-stier-org-familyessentialsfoodsupport-aspx.md
+- OK — https://www.cvcsd.stier.org/SummerOfficeHours2026.aspx → 067-cvcsd-stier-org-summerofficehours2026-aspx.md
+- OK — https://www.cvcsd.stier.org/protected/ArticleView.aspx?iid=500P0B&dasi=2P0 → 068-cvcsd-stier-org-protected-articleview-aspx-iid-500p0b-dasi-2p0.md
+- OK — https://www.cvfp.org/ → 069-cvfp-org.md
+- OK — https://www.depositfoundation.com → 070-depositfoundation-com.md
+- OK — https://www.depositfoundation.com/friendship-table → 071-depositfoundation-com-friendship-table.md
+- OK — https://www.dottieskitchen.org/ → 072-dottieskitchen-org.md
+- OK — https://www.elocparishes.org/parish-ministries → 073-elocparishes-org-parish-ministries.md
+- OK — https://www.emmanuelchurchucc.org → 074-emmanuelchurchucc-org.md
+- OK — https://www.endwellumc.org/current-events/event-five-fknp5-ych4h-3gh48-6dp5p-h65s6-g7kll → 075-endwellumc-org-current-events-event-five-fknp5-ych4h-3gh48-6dp5p-h65s6-g7kll.md
+- OK — https://www.gsnypenn.org/ → 076-gsnypenn-org.md
+- OK — https://www.hcs.stier.org/ → 077-hcs-stier-org.md
+- OK — https://www.hohfmc.com → 078-hohfmc-com.md
+- OK — https://www.jcschools.com/ → 079-jcschools-com.md
+- OK — https://www.jcschools.com/departments_groups/community_schools/j_c_connects_news/st__james_food_pantry → 080-jcschools-com-departments-groups-community-schools-j-c-connects-news-st-james-fo.md
+- OK — https://www.lewiscountyopportunities.com/food-pantry-network → 081-lewiscountyopportunities-com-food-pantry-network.md
+- OK — https://www.mainefed.org/ → 082-mainefed-org.md
+- OK — https://www.memorialparkbaptist.com/food-pantry.html → 083-memorialparkbaptist-com-food-pantry-html.md
+- OK — https://www.northminsterpresbyterian.org/ → 084-northminsterpresbyterian-org.md
+- OK — https://www.olgcendicott.org/contact-us → 085-olgcendicott-org-contact-us.md
+- OK — https://www.olsvestal.org/food-pantry → 086-olsvestal-org-food-pantry.md
+- FAILED (Blocked by anti-bot protection: Structural: minimal_text, no_content_elements (271 bytes, 0 chars visible)) — https://www.sjhsyr.org/sites/default/files/hg_features/mercury_standard_layout/e734f68f981506564b68862cecb20707.pdf
+- OK — https://www.stfrancisbing.org/catherines-cupboard-food-pantry.html → 088-stfrancisbing-org-catherines-cupboard-food-pantry-html.md
+- OK — https://www.stmarks-cb.org → 089-stmarks-cb-org.md
+- OK — https://www.stmarks-cb.org/community-outreach.html → 090-stmarks-cb-org-community-outreach-html.md
+- OK — https://www.svsabers.org/protected/ArticleView.aspx?iid=522GUI&dasi=3YIY → 091-svsabers-org-protected-articleview-aspx-iid-522gui-dasi-3yiy.md
+- OK — https://www.tcmcvestal.com/ → 092-tcmcvestal-com.md
+- OK — https://www.templeconcord.com/social-action → 093-templeconcord-com-social-action.md
+- OK — https://www.thelandmarkchurch.com/ → 094-thelandmarkchurch-com.md
+- OK — https://www.thelandmarkchurch.com/events/christmas-food-help-day → 095-thelandmarkchurch-com-events-christmas-food-help-day.md
+- OK — https://www.thevalleybridge.com/ → 096-thevalleybridge-com.md
+- OK — https://www.thevalleybridge.com/about-us/our-food-ministry-the-mobile-food-pantry/ → 097-thevalleybridge-com-about-us-our-food-ministry-the-mobile-food-pantry.md
+- OK — https://www.thevalleybridge.com/get-help/food/ → 098-thevalleybridge-com-get-help-food.md
+- OK — https://www.tompkinscortland.edu/campus-life/panther-pantry-and-community-closet → 099-tompkinscortland-edu-campus-life-panther-pantry-and-community-closet.md
+- OK — https://www.townoftheresany.gov/food-pantry.html → 100-townoftheresany-gov-food-pantry-html.md
+- OK — https://www.trinitymemorial.org → 101-trinitymemorial-org.md
+- OK — https://www.trinitymemorial.org/ → 102-trinitymemorial-org.md
+- OK — https://www.uek12.org → 103-uek12-org.md
+- OK — https://www.valleychurchny.org/ → 104-valleychurchny-org.md
+- OK — https://www.villageofbrownvilleny.gov/food-pantry.html → 105-villageofbrownvilleny-gov-food-pantry-html.md
+- OK — https://www.villageofevansmills.gov/evans-mills-food-pantry → 106-villageofevansmills-gov-evans-mills-food-pantry.md
