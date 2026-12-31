@@ -1,8 +1,74 @@
 [
- {"id": "snap-seeds-and-plants",
-  "questions": ["Can I pay for a plot or seeds with SNAP / food stamps?"],
+ {
+  "id": "snap-seeds-and-plants",
+  "questions": [
+   "Can I pay for a plot or seeds with SNAP / food stamps?"
+  ],
   "words": "Seeds and plants, which produce food for the household to eat.",
   "url": "https://www.fns.usda.gov/snap/eligible-food-items",
   "source": "USDA Food and Nutrition Service, What Can SNAP Buy?",
-  "scope": "United States. Covers seeds and food plants; not plot fees or tools."}
+  "scope": "United States. Covers seeds and food plants; not plot fees or tools."
+ },
+ {
+  "id": "undocumented-ona-hotline",
+  "questions": [
+   "What if I'm undocumented?"
+  ],
+  "words": "Call the New Americans Hotline at 1-800-566-7636 for anonymous and multi-lingual referrals to ONA's programming.",
+  "url": "https://dos.ny.gov/know-your-rights",
+  "source": "NYS Department of State, Office for New Americans (Know Your Rights)",
+  "scope": "New York State. Anonymous referrals, including to free immigration legal help; not legal advice itself.",
+  "shelves": [
+   "legal-help-and-rights--immigration-and-citizenship"
+  ]
+ },
+ {
+  "id": "ny-standard-license-any-status",
+  "questions": [
+   "Can I get a driver's license if I'm undocumented or have no Social Security number?"
+  ],
+  "words": "It allows all New Yorkers age 16 and older to apply for a standard, not-for-federal purpose, non-commercial driver license or learner permit regardless of their citizenship or lawful status in the United States.",
+  "url": "https://dmv.ny.gov/driver-license/driver-licenses-and-green-light-law",
+  "source": "NYS DMV, Driver licenses and the Green Light Law",
+  "scope": "New York State standard (not REAL ID) licenses and permits.",
+  "shelves": [
+   "government-and-public-services--licenses-and-permits"
+  ]
+ },
+ {
+  "id": "nys-school-any-status",
+  "questions": [
+   "Can my child go to public school if we're undocumented?"
+  ],
+  "words": "All students ages 5 to 21 have the right to a free public education regardless of nationality, country of origin, or immigration status.",
+  "url": "https://www.nysed.gov/bilingual-ed/news/safeguarding-rights-new-york-state-immigrant-students",
+  "source": "NYS Education Department",
+  "scope": "New York State public schools (not private schools).",
+  "shelves": [
+   "education-and-learning--public-and-private-schools"
+  ]
+ },
+ {
+  "id": "emtala-er-anyone",
+  "questions": [
+   "Will the emergency room treat me if I have no insurance or papers?"
+  ],
+  "words": "Anyone with an emergency medical condition must be offered treatment to stabilize that condition.",
+  "url": "https://www.cms.gov/emtala",
+  "source": "Centers for Medicare & Medicaid Services (EMTALA)",
+  "scope": "United States hospital emergency departments.",
+  "shelves": [
+   "healthcare--hospitals"
+  ]
+ },
+ {
+  "id": "whatif-pantry-closed-call-211",
+  "questions": [
+   "What if it's an emergency right now and every pantry is closed?"
+  ],
+  "words": "Anyone can call 211 for specialists who help people find local services and assistance.",
+  "url": "https://helphubforfamilies.ny.gov/next-steps/211-or-311/",
+  "source": "New York State Help Hub for Families (ny.gov)",
+  "scope": "New York State outside New York City."
+ }
 ]
