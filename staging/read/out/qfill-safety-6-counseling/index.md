@@ -1,6 +1,6 @@
 # qfill-safety-6-counseling
 
-Read 257 of 284 pages. Failed: 27. Not tried yet: 0.
+Read 260 of 284 pages. Failed: 24. Not tried yet: 0.
 
 - OK — https://childrenandfamilycounselingservices.com/ → 001-childrenandfamilycounselingservices-com.md
 - OK — https://www.catholiccharitiesbc.org/ → 002-catholiccharitiesbc-org.md
@@ -85,7 +85,7 @@ Read 257 of 284 pages. Failed: 27. Not tried yet: 0.
 - OK — https://www.nyuhs.org/care-treatment/addiction-medicine/inpatient-services-uhs-binghamton-general-hospital-new-horizons → 081-nyuhs-org-care-treatment-addiction-medicine-inpatient-services-uhs-binghamton-ge.md
 - OK — https://mhast.org/programs-and-services/ → 082-mhast-org-programs-and-services.md
 - OK — https://mhast.org/contact-us/ → 083-mhast-org-contact-us.md
-- FAILED (page gone: error 500) — https://www.msfocus.org
+- OK — https://www.msfocus.org → 084-msfocus-org.md
 - OK — https://www.stic-cil.org/peer → 085-stic-cil-org-peer.md
 - OK — https://www.cancer.org → 086-cancer-org.md
 - OK — https://www.ncoa.org/ → 087-ncoa-org.md
@@ -268,7 +268,7 @@ Read 257 of 284 pages. Failed: 27. Not tried yet: 0.
 - OK — https://www.chjc.org/programs-services/youth-family-support-services/cftss/ → 264-chjc-org-programs-services-youth-family-support-services-cftss.md
 - OK — https://www.chjc.org/programs-services/youth-health-wellness/single-point-of-access-spoa-for-children/ → 265-chjc-org-programs-services-youth-health-wellness-single-point-of-access-spoa-for.md
 - OK — http://www.omh.ny.gov/omhweb/facilities/slpc → 266-omh-ny-gov-omhweb-facilities-slpc.md
-- FAILED (HTTP 422) — https://thrivenny.com/programs/child-and-youth-program/
+- OK — https://thrivenny.com/programs/child-and-youth-program/ → 267-thrivenny-com-programs-child-and-youth-program.md
 - OK — https://thrivenny.com/programs/adult-health-home-care-management/ → 268-thrivenny-com-programs-adult-health-home-care-management.md
 - OK — https://www.militaryonesource.mil/resources/tools/mflc-locator/ → 269-militaryonesource-mil-resources-tools-mflc-locator.md
 - OK — https://www.psychologytoday.com/profile/457103 → 270-psychologytoday-com-profile-457103.md
@@ -280,7 +280,7 @@ Read 257 of 284 pages. Failed: 27. Not tried yet: 0.
 - OK — https://heahearetreat.com → 276-heahearetreat-com.md
 - OK — https://steven-paro.clientsecure.me/ → 277-steven-paro-clientsecure-me.md
 - OK — https://catholiccharitiestt.org → 278-catholiccharitiestt-org.md
-- FAILED (HTTP 422) — https://www.clinicalassociates.org/eapservices
+- OK — https://www.clinicalassociates.org/eapservices → 279-clinicalassociates-org-eapservices.md
 - OK — https://www.glovehouse.org/programs-and-services/tioga-seneca-counties-respite-services → 280-glovehouse-org-programs-and-services-tioga-seneca-counties-respite-services.md
 - OK — https://www.tiogacountyny.gov/departments/mental-hygiene → 281-tiogacountyny-gov-departments-mental-hygiene.md
 - OK — https://www.liberty-resources.org → 282-liberty-resources-org.md
