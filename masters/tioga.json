@@ -209705,7 +209705,7 @@
   "name": "Healthy Families New York Home-Based Services",
   "shelves": [
    "state-programs--children-and-families",
-   "pregnancy-and-new-parents--pregnancy-and-new-parents"
+   "pregnancy-and-new-parents--home-visiting"
   ],
   "phone": "",
   "address": "",
@@ -209713,11 +209713,16 @@
   "website": "https://www.ny.gov/services/receive-home-based-services-healthy-families-new-york",
   "what": "Find home-based services for expectant families and new parents.",
   "description": "Find home-based services for expectant families and new parents. Start online at the state page.",
-  "date_checked": "2026-12-24",
+  "date_checked": "2026-12-30",
   "checked_url": "https://www.ny.gov/services/receive-home-based-services-healthy-families-new-york",
   "county": "Tioga",
-  "fix_note": "NY.gov service page (Johnny Dec 18 state discovery package); statewide, online",
-  "search_refresh": true
+  "fix_note": "second shelf pointed at a page Tioga does not have (Search Console 404); moved to Home visiting, which is what this program is (Sarge Dec 30)",
+  "search_refresh": true,
+  "shelves_was": [
+   "state-programs--children-and-families",
+   "pregnancy-and-new-parents--pregnancy-and-new-parents"
+  ],
+  "refresh_card": true
  },
  {
   "id": "TI-NS0135",
