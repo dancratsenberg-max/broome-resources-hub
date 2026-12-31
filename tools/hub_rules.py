@@ -10,7 +10,7 @@ import re
 
 HOLDS = re.compile(r'\bRISE\b|rise-ny\.org|a new hope center|anewhopecenter\.org|victims assistance center|\bVACJC\b|vacjc\.com', re.I)
 
-# What asked_build has always kept off question answers: Dan's holds plus CVAC.
+# What asked_build keeps off question answers: the holds plus CVAC.
 SITE_BLOCK = re.compile(HOLDS.pattern + r'|\bCVAC\b', re.I)
 
 # Numbers and names that may appear only in the hand-written crisis boxes, never in worker data or answers.
