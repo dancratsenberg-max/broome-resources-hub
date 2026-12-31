@@ -548,8 +548,8 @@
   "name": "All Saints Episcopal",
   "category": "Food pantries",
   "county": "Broome",
-  "town": "Vestal",
-  "address": "475 Main St",
+  "town": "Johnson City",
+  "address": "475 Main Street, Johnson City, NY 13790",
   "phone": "(607) 797-3354",
   "source": "https://www.allsaintsjcny.org/",
   "description": "475 Main St; food pantry (call ahead for hours).",
@@ -565,7 +565,7 @@
   "sub": "Food pantries",
   "delivery": null,
   "title": "All Saints Episcopal",
-  "what": "475 Main St; food pantry (call ahead for hours).",
+  "what": "Food pantry at All Saints Episcopal Church in Johnson City. Call ahead for hours.",
   "who": "",
   "website": "https://www.allsaintsjcny.org/",
   "email": "office@allsaintsjcny.org",
@@ -579,10 +579,10 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "overview": "All Saints' Episcopal Church is an Episcopal church in Johnson City, New York.",
-  "checked_url": "https://allsaintsjcny.org/",
+  "checked_url": "https://www.allsaintsjcny.org/",
   "fill_note": "detail read from the org's own site",
   "official": {
    "registry": "NYS Department of Health food service permits",
@@ -601,8 +601,12 @@
    ]
   },
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
-  "town_was": "Town Of Vestal",
-  "refresh_card": true
+  "town_was": "Vestal",
+  "refresh_card": true,
+  "address_was": "475 Main St",
+  "what_was": "475 Main St; food pantry (call ahead for hours).",
+  "search_refresh": true,
+  "fix_note": "town was Vestal; the church's own site (read Dec 30) gives 475 Main Street, Johnson City, NY 13790. Found by Annabelle in the pantry returns (Sarge Dec 30)"
  },
  {
   "id": "P-013",
@@ -544998,23 +545002,23 @@
  },
  {
   "id": "P-22841",
-  "name": "UHS Pediatrics Chenango Bridge",
+  "name": "UHS Pediatrics Upper Front Street",
   "category": "Primary care",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "91 Chenango Bridge Rd, Binghamton",
+  "address": "1290 Front Street, Binghamton, NY 13901",
   "phone": "607-648-6667",
   "source": "https://www.nyuhs.org/locations/locations-profile/?id=44",
   "description": "Pediatrics — pediatric primary care and childhood medicine, with same-day appointments and virtual healthcare",
-  "hours": "Mon-Fri 8:00AM-5:00PM; Sat-Sun Closed",
+  "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
   "schedule": null,
   "lane": "Healthcare",
   "sub": "Primary care",
   "delivery": null,
-  "title": "UHS Pediatrics Chenango Bridge",
+  "title": "UHS Pediatrics Upper Front Street",
   "what": "Pediatrics — pediatric primary care and childhood medicine, with same-day appointments and virtual healthcare",
   "who": "Children / new pediatric patients",
-  "website": "https://www.nyuhs.org/locations/locations-profile/?id=44",
+  "website": "https://www.nyuhs.org/location-search/uhs-pediatrics-upper-front-street",
   "email": "",
   "apply": "",
   "cost": "",
@@ -545026,8 +545030,26 @@
   "shelves": [
    "healthcare--primary-care"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-30",
+  "placed_by": "",
+  "name_was": "UHS Pediatrics Chenango Bridge",
+  "address_was": "91 Chenango Bridge Rd, Binghamton",
+  "website_was": "https://www.nyuhs.org/locations/locations-profile/?id=44",
+  "hours_was": "Mon-Fri 8:00AM-5:00PM; Sat-Sun Closed",
+  "refresh_card": true,
+  "search_refresh": true,
+  "checked_url": "https://www.nyuhs.org/locations/locations-profile/?id=44",
+  "fix_note": "UHS's own page for this office (read Dec 30) now shows UHS Pediatrics Upper Front Street, 1290 Front Street, same phone; the office moved from 91 Chenango Bridge Rd. Lead from Sally's returns, re-keyed by name (Sarge Dec 30)",
+  "qa": [
+   {
+    "q": "Are they taking new patients?",
+    "a": "Yes, and they offer same-day appointments.",
+    "src": "https://www.nyuhs.org/locations/locations-profile/?id=44",
+    "read": "Dec 30, 2026",
+    "words": "The pediatric providers at our Upper Front Street pediatric office are welcoming new patients and offering same day appointments.",
+    "own": true
+   }
+  ]
  },
  {
   "id": "P-22842",
