@@ -7,7 +7,9 @@
   "words": "Seeds and plants, which produce food for the household to eat.",
   "url": "https://www.fns.usda.gov/snap/eligible-food-items",
   "source": "USDA Food and Nutrition Service, What Can SNAP Buy?",
-  "scope": "United States. Covers seeds and food plants; not plot fees or tools."
+  "scope": "United States. Covers seeds and food plants; not plot fees or tools.",
+  "read": "Dec 30, 2026",
+  "check": "words found on the saved page (asked_build found() test)"
  },
  {
   "id": "undocumented-ona-hotline",
@@ -20,7 +22,9 @@
   "scope": "New York State. Anonymous referrals, including to free immigration legal help; not legal advice itself.",
   "shelves": [
    "legal-help-and-rights--immigration-and-citizenship"
-  ]
+  ],
+  "read": "Dec 31, 2026",
+  "check": "words found on the saved page (asked_build found() test)"
  },
  {
   "id": "ny-standard-license-any-status",
@@ -33,7 +37,9 @@
   "scope": "New York State standard (not REAL ID) licenses and permits.",
   "shelves": [
    "government-and-public-services--licenses-and-permits"
-  ]
+  ],
+  "read": "Dec 31, 2026",
+  "check": "words found on the saved page (asked_build found() test)"
  },
  {
   "id": "nys-school-any-status",
@@ -46,7 +52,9 @@
   "scope": "New York State public schools (not private schools).",
   "shelves": [
    "education-and-learning--public-and-private-schools"
-  ]
+  ],
+  "read": "Dec 31, 2026",
+  "check": "words found on the saved page (asked_build found() test)"
  },
  {
   "id": "emtala-er-anyone",
@@ -59,7 +67,9 @@
   "scope": "United States hospital emergency departments.",
   "shelves": [
    "healthcare--hospitals"
-  ]
+  ],
+  "read": "Dec 31, 2026",
+  "check": "words found on the saved page (asked_build found() test)"
  },
  {
   "id": "whatif-pantry-closed-call-211",
@@ -69,6 +79,40 @@
   "words": "Anyone can call 211 for specialists who help people find local services and assistance.",
   "url": "https://helphubforfamilies.ny.gov/next-steps/211-or-311/",
   "source": "New York State Help Hub for Families (ny.gov)",
-  "scope": "New York State outside New York City."
+  "scope": "New York State outside New York City.",
+  "read": "Dec 31, 2026",
+  "check": "words found on the saved page (asked_build found() test)"
+ },
+ {
+  "id": "pregnant-medicaid-any-status",
+  "questions": [
+   "Can I get Medicaid while pregnant if I'm undocumented?"
+  ],
+  "words": "Pregnant individuals who apply for ongoing coverage will continue to be entitled to full Medicaid coverage, regardless of their citizenship or immigration status, if otherwise eligible.",
+  "url": "https://www.health.ny.gov/health_care/medicaid/publications/docs/gis/23ma07.pdf",
+  "source": "NYS Department of Health, GIS 23 MA/07 (pregnant individuals: citizenship or immigration status)",
+  "scope": "New York State Medicaid for pregnant individuals; still has income and other rules (\"if otherwise eligible\").",
+  "shelves": [
+   "pregnancy-and-new-parents--prenatal-care",
+   "pregnancy-and-new-parents--maternal-health"
+  ],
+  "read": "Dec 31, 2026",
+  "check": "words found on the saved page (asked_build found() test)"
+ },
+ {
+  "id": "emergency-medicaid-eso",
+  "questions": [
+   "Can Medicaid help with an emergency if I'm undocumented?"
+  ],
+  "words": "An undocumented non-citizen must meet all eligibility requirements, including proof of identity, income, and State residency to be eligible for Medicaid ESO coverage of an emergency medical condition.",
+  "url": "https://www.health.ny.gov/health_care/medicaid/emergency_medical_condition_faq.htm",
+  "source": "NYS Department of Health, Medicaid Emergency Services Only (ESO) fact sheet",
+  "scope": "New York State. Covers treatment of an emergency medical condition only, not ongoing care.",
+  "shelves": [
+   "medication-and-coverage--insurance-enrollment",
+   "healthcare--hospitals"
+  ],
+  "read": "Dec 31, 2026",
+  "check": "words found on the saved page (asked_build found() test)"
  }
 ]

@@ -30,8 +30,8 @@ Writes sites/<county>/data/asked/<shelf page>.json (one small file per shelf pag
 into /assets/ and adds its script tag to the shelf pages that have a file. Safe to re-run: it rebuilds from the inputs."""
 import sys, re, json, pathlib, collections, shutil, datetime
 
-CRISIS = re.compile(r'(?<!\d)(988|911|741741|741-741)(?!\d)|veterans crisis line', re.I)
-HOLDS = re.compile(r'\bRISE\b|a new hope center|victims assistance center|\bCVAC\b', re.I)
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from hub_rules import CRISIS, SITE_BLOCK as HOLDS  # Dec 31: one shared copy of the hold and crisis rules (tools/hub_rules.py)
 STAFF = re.compile(r'\b(?:call|contact|e-?mail|ask for|see|reach|with)\s+(?:(?:Dr|Mr|Mrs|Ms)\.?\s+)?[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?\s+(?:at|by|on|via|,)\s|\bDr\.\s+[A-Z][a-z]+|\b[A-Z][a-z]+\s+(?:[A-Z]\.\s+)?[A-Z][a-z]+,?\s+(?:M\.?D\.?|D\.?O\.?|LCSW(?:-R)?|LMSW|LMHC|LMFT|Ph\.?D\.?|Psy\.?D\.?|NP|PMHNP|PA-C|R\.?N\.?|LPN)(?=[\s,.;)]|$)')
 EVENT = re.compile(r'/events?/(?:19|20)\d\d[/-]')
 TAG = '<script src="/assets/asked.js?v=20261230b" defer></script>'
