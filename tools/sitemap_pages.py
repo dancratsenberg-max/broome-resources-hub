@@ -24,4 +24,9 @@ for c in ('broome', 'tioga', 'jefferson'):
             rows.append(f'  <url><loc>{base}/{folder}/{p.stem}</loc>' + (f'<lastmod>{lm}</lastmod>' if lm else '') + '</url>')
         rows.append(f'  <url><loc>{base}/{folder}/</loc></url>')
     t = t.replace('</urlset>', '\n'.join(rows) + '\n</urlset>')
+    # Dec 30 evening (Search Console alerts): an address that _redirects sends somewhere else does not belong in a sitemap.
+    moved = {l.split()[0] for l in (site / '_redirects').read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#') and len(l.split()) >= 3 and l.split()[2] in ('301', '302') and ':' not in l.split()[0] and '*' not in l.split()[0]}
+    n0 = t.count('<url>')
+    for m in moved: t = re.sub(r'\s*<url><loc>' + re.escape(base + m) + r'</loc>(<lastmod>[^<]*</lastmod>)?</url>', '', t)
+    if n0 != t.count('<url>'): print(c, 'redirected addresses taken out of the sitemap:', n0 - t.count('<url>'))
     sm.write_text(t, encoding='utf-8'); print(c, 'added', len(rows), 'total', t.count('<url>'))
