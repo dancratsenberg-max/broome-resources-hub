@@ -11,5 +11,3 @@ How many cards asked it | the question
 1 | Why do I need a referral before they will schedule me?
 
 ## Rules held (not shown)
-
-- pregnant-medicaid-any-status: page not read yet: https://www.health.ny.gov/health_care/medicaid/how_do_i_apply.htm
