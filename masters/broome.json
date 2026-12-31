@@ -468332,15 +468332,11 @@
   ],
   "qa": [
    {
-    "q": "How much help can I get?",
-    "a": "Per the Broome County Office for Aging Weatherization & Home Repair guide (September 2026): Up to $200 toward a heating fuel expense, once every 12 months.",
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging Weatherization & Home Repair guide (September 2026): NYSEG or RG&E customers with an energy emergency (a shutoff notice or less than a 10-day fuel supply) who meet HEAP income guidelines and have used their HEAP benefits first. Active-duty military and veterans have exceptions.",
     "src": "https://broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/GUIDE%20to%20Weatherization%20%20Home%20Repair%20September%202026.pdf#page=4",
-    "read": "Dec 30, 2026",
-    "words": "Clients can only receive this benefit once every 12 months (365 days), from the date they last applied.",
-    "own": true,
-    "dir": "broome-ofa-weatherization-2026",
-    "dir_edition": "September 2026",
-    "dir_page": 4
+    "read": "Dec 31, 2026",
+    "words": "Must have an energy emergency, either an active disconnect notice OR less than 10-day supply of fuel"
    }
   ],
   "refresh_card": true
@@ -747044,7 +747040,17 @@
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://broomecountyny.gov/senior/fgp/",
   "fill_note": "detail read from the org's own site",
-  "overview": "This is the Foster Grandparent Program in Broome County. The page text does not say what the program offers."
+  "overview": "This is the Foster Grandparent Program in Broome County. The page text does not say what the program offers.",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): volunteers 55 and older who meet the income guidelines; volunteers earn a stipend plus mileage.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=32",
+    "read": "Dec 31, 2026",
+    "words": "Must be 55+ and income eligible."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-341",
@@ -817103,7 +817109,17 @@
   "hours_note": "From the organization's website (https://stic-cil.org), read 2026-12-18. Call ahead.",
   "hours_source": "https://stic-cil.org",
   "entry_note": "Watcher farm hours (Runt's method, Dan Dec 17)",
-  "address_source": "per the ICD Community Resources directory"
+  "address_source": "per the ICD Community Resources directory",
+  "qa": [
+   {
+    "q": "Is it free, and if not, what does it cost?",
+    "a": "Per the Broome County Office for Aging Weatherization & Home Repair guide (September 2026): consultations are free for individuals and families; businesses and organizations pay a fee.",
+    "src": "https://broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/GUIDE%20to%20Weatherization%20%20Home%20Repair%20September%202026.pdf#page=14",
+    "read": "Dec 31, 2026",
+    "words": "Consultations are free for individuals and families, with fees for businesses and organizations."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-5610",
@@ -965638,7 +965654,17 @@
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "1-877-777-6152",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): people 60 and older can apply for help preparing a simple will, power of attorney or health care proxy (not estate planning). Home visits can be arranged for people who can't get to the office.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=16",
+    "read": "Dec 31, 2026",
+    "words": "Persons age 60 and older may apply for preparation of a simple will, power of attorney, and/or health care proxy."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-9350",
