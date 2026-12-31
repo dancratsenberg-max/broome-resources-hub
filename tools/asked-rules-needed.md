@@ -8,7 +8,6 @@ How many cards asked it | the question
 4 | How much money can I make and still qualify?
 4 | What if I don't have an ID, proof of address, or Social Security number?
 3 | # Numbering note: in all three returns Google labeled his answers with shifted numbers (he numbers contact as Q6, eligibility as Q7, and so on). The tables below use the kind's numbered list; the desk mapped his answers by content, not by his labels. Disclosed here so Sarge's checker reads it the same way.
-1 | What if I'm undocumented?
 1 | Why do I need a referral before they will schedule me?
 
 ## Rules held (not shown)

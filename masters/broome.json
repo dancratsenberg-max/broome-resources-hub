@@ -1636,9 +1636,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "seniors--senior-transportation"
+   "seniors--senior-transportation",
+   "transportation-and-getting-around--public-buses-and-bus-stops"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_parent": "https://broomecountyny.gov/senior",
   "overview": "The Broome County Office for Aging Mini-Bus offers accessible transportation for people age 60 and older. Service covers Binghamton, Endicott, Endwell, Johnson City, and portions of Chenango Bridge, Conklin, Kirkwood, and Vestal.",
@@ -1647,7 +1648,37 @@
    "Help learning to schedule and use the bus",
    "A companion may ride with you for up to three trips"
   ],
-  "checked_url": "https://broomecountyny.gov/2018-ofa-mini-bus-sa/"
+  "checked_url": "https://broomecountyny.gov/2018-ofa-mini-bus-sa/",
+  "shelves_was": [
+   "seniors--senior-transportation"
+  ],
+  "qa": [
+   {
+    "q": "Is it free, and if not, what does it cost?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Suggested contribution of $2.50 each way. Reservations are required.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=30",
+    "read": "Dec 30, 2026",
+    "words": "Reservations are required; suggested contribution of $2.50 per one-way ride.",
+    "own": true,
+    "dir": "broome-ofa-directory-2026",
+    "dir_edition": "Eleventh Edition, January 2026",
+    "dir_page": 30
+   },
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Broome County seniors 60 and older with an Office for Aging ID card.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=30",
+    "read": "Dec 30, 2026",
+    "words": "Provides curb-to-curb transportation service for Broome County seniors aged 60 and older with Office for Aging ID card.",
+    "own": true,
+    "dir": "broome-ofa-directory-2026",
+    "dir_edition": "Eleventh Edition, January 2026",
+    "dir_page": 30
+   }
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Sarge): took in P-26286 (same program). Office for Aging Mini-Bus; its answers carried over."
  },
  {
   "id": "P-035",
@@ -441051,7 +441082,7 @@
   "shelves": [
    "legal-help-and-rights--legal-aid"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Legal Aid Society of Mid-New York provides civil legal aid and support. Its listed services include the Older Americans Project.",
   "services": [
@@ -441068,7 +441099,10 @@
   "town_was": "City Of Binghamton",
   "refresh_card": true,
   "phone_was": "1-877-777-6152",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-935. Legal Services for the Elderly, Legal Aid Society of Mid-New York, 105 Court St.",
+  "merged_into": "P-935"
  },
  {
   "id": "P-20348",
@@ -476144,9 +476178,11 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "seniors--daily-chores"
+   "seniors--daily-chores",
+   "seniors--seniors",
+   "rehabilitation-and-daily-care--personal-care-aides"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "Dec 20 Otis: department mailbox from the department's own page",
   "overview": "The page is titled “The Senior Helpers Program” and is on the Broome County website. The supplied site text does not describe the program’s services.",
   "checked_url": "https://broomecountyny.gov/senior/grow/",
@@ -476155,7 +476191,11 @@
   "town_was": "City Of Binghamton",
   "refresh_card": true,
   "email_source": "https://broomecountyny.gov/senior/",
-  "search_refresh": true
+  "search_refresh": true,
+  "shelves_was": [
+   "seniors--daily-chores"
+  ],
+  "fix_note": "Dec 31 (Sarge): took in P-506, P-6539, P-25986 (same program). Senior Helpers (formerly GROW), Broome County Office for Aging. The state-programs shelf was not carried: it is a county program."
  },
  {
   "id": "P-21342",
@@ -661022,12 +661062,15 @@
   "shelves": [
    "disability-and-accessibility--advocacy"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_parent": "https://www.stic-cil.org",
   "overview": "Accessibility Advice is a Southern Tier Independence Center service.",
   "checked_url": "https://www.stic-cil.org/accessibility-advice",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-561. STIC Accessibility Advice, 135 E Frederick St.",
+  "merged_into": "P-561"
  },
  {
   "id": "P-25721",
@@ -673108,9 +673151,12 @@
   "shelves": [
    "rehabilitation-and-daily-care--personal-care-aides"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-31",
   "placed_by": "",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-21341. Senior Helpers (formerly GROW), Broome County Office for Aging. The state-programs shelf was not carried: it is a county program.",
+  "merged_into": "P-21341"
  },
  {
   "id": "P-25988",
@@ -679396,7 +679442,7 @@
   "shelves": [
    "seniors--daily-chores"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "qa": [
@@ -679412,7 +679458,10 @@
     "dir_page": 36
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-27277. EISEP, Broome County Office for Aging; its answer carried over.",
+  "merged_into": "P-27277"
  },
  {
   "id": "P-26125",
@@ -686230,7 +686279,7 @@
   "shelves": [
    "transportation-and-getting-around--public-buses-and-bus-stops"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Broome County's site has a page titled “OFA Mini-Bus.” The provided site text does not state further details about the service.",
   "checked_url": "https://gobroomecounty.com/transit/ofa-home/",
@@ -686260,7 +686309,10 @@
     "dir_page": 30
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-034. Office for Aging Mini-Bus; its answers carried over.",
+  "merged_into": "P-034"
  },
  {
   "id": "P-26287",
@@ -794103,8 +794155,11 @@
   "shelves": [
    "seniors--daily-chores"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-31",
+  "placed_by": "",
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-21341. Senior Helpers (formerly GROW), Broome County Office for Aging. The state-programs shelf was not carried: it is a county program.",
+  "merged_into": "P-21341"
  },
  {
   "id": "P-5060",
@@ -817096,9 +817151,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "disability-and-accessibility--independent-living"
+   "disability-and-accessibility--independent-living",
+   "disability-and-accessibility--advocacy"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Southern Tier Independence Center lists ADA accessibility consultation among its contact options. The provided site text does not describe the service further.",
   "services": [
@@ -817119,7 +817175,12 @@
     "words": "Consultations are free for individuals and families, with fees for businesses and organizations."
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "disability-and-accessibility--independent-living"
+  ],
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Sarge): took in P-25720 (same program). STIC Accessibility Advice, 135 E Frederick St."
  },
  {
   "id": "P-5610",
@@ -857825,11 +857886,14 @@
    "seniors--seniors",
    "state-programs--older-adults"
   ],
-  "date_checked": "",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "cross_shelved": [
    "state-programs--older-adults"
-  ]
+  ],
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-21341. Senior Helpers (formerly GROW), Broome County Office for Aging. The state-programs shelf was not carried: it is a county program.",
+  "merged_into": "P-21341"
  },
  {
   "id": "P-654",
@@ -965648,9 +965712,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "legal-help-and-rights--tenant-rights"
+   "legal-help-and-rights--tenant-rights",
+   "legal-help-and-rights--legal-aid"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "1-877-777-6152",
@@ -965664,7 +965729,12 @@
     "words": "Persons age 60 and older may apply for preparation of a simple will, power of attorney, and/or health care proxy."
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "legal-help-and-rights--tenant-rights"
+  ],
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Sarge): took in P-20347 (same program). Legal Services for the Elderly, Legal Aid Society of Mid-New York, 105 Court St."
  },
  {
   "id": "P-9350",
@@ -995881,8 +995951,24 @@
   "shelves": [
    "seniors--daily-chores"
   ],
-  "date_checked": "",
-  "placed_by": ""
+  "date_checked": "2026-12-31",
+  "placed_by": "",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Broome County residents 60 or older who have trouble with daily activities like dressing, bathing, meals, shopping or housework.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=36",
+    "read": "Dec 30, 2026",
+    "words": "Any Broome County resident aged 60 or over who is experiencing difficulty with activities of daily living (dressing, bathing, meal preparation, eating, shopping, laundry, or housework) is eligible.",
+    "own": true,
+    "dir": "broome-ofa-directory-2026",
+    "dir_edition": "Eleventh Edition, January 2026",
+    "dir_page": 36
+   }
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Sarge): took in P-26124 (same program). EISEP, Broome County Office for Aging; its answer carried over."
  },
  {
   "id": "P-27278",
