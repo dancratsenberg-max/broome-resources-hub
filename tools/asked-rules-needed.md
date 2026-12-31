@@ -12,4 +12,4 @@ How many cards asked it | the question
 
 ## Rules held (not shown)
 
-- pregnant-medicaid-any-status: page not read yet: https://ohipdocs.health.ny.gov/ohipdocs/web/system/files/ohiprepos/shared_documents/2024-02/LDSS%204807%20Health%20Care%20Programs%20for%20New%20Yorkers.doc
+- pregnant-medicaid-any-status: page not read yet: https://www.health.ny.gov/health_care/medicaid/how_do_i_apply.htm
