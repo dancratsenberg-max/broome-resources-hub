@@ -683075,7 +683075,7 @@
  {
   "id": "P-26222",
   "name": "Mom's Meals (home-delivered meals, ships to New York)",
-  "category": "Food pantries",
+  "category": "Home-delivered meals",
   "county": "Broome",
   "town": null,
   "address": "3210 SE Corporate Woods Drive, Arkeny, IA 50021",
@@ -683085,7 +683085,7 @@
   "hours": "Hours of Operation: Monday - Friday: 7:00 AM - 6:00 PM CT",
   "schedule": null,
   "lane": "Food Assistance",
-  "sub": "Food pantries",
+  "sub": "Home-delivered meals",
   "delivery": null,
   "title": "Home-delivered Meals",
   "what": "Home Delivered Meals. Out-of-area listing.",
@@ -683100,9 +683100,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "food-assistance--food-pantries"
+   "food-assistance--home-delivered-meals"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "overview": "Mom’s Meals delivers meals to people at home. Its food-as-medicine services include medically tailored meals and nutrition support.",
   "services": [
@@ -683117,7 +683117,13 @@
   "checked_url": "https://www.momsmeals.com/",
   "fill_note": "detail read from the org's own site",
   "name_was": "Home-delivered Meals",
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "food-assistance--food-pantries"
+  ],
+  "category_was": "Food pantries",
+  "search_refresh": true,
+  "fix_note": "a meal delivery company, not a food pantry (found by Rita); moved to Home-delivered meals (Sarge Dec 30)"
  },
  {
   "id": "P-26223",
@@ -894098,20 +894104,20 @@
  {
   "id": "P-7484",
   "name": "North Fenton Seniors",
-  "category": "Food pantries",
+  "category": "Senior centers",
   "county": "Broome",
   "town": null,
   "address": "",
   "phone": "",
   "source": "",
-  "description": "North Fenton Seniors — senior club (Town of Fenton). Meets the 1st Tuesday of each month at the North Fenton Methodist Church, Route 79: meeting 11:30 AM, then dish-to-pass lunch and program (bring your own table service and cold drink; coffee provided). The group supports local food pantries and runs published trips (Oct 19–21, 2026: Sight & Sound Theater, Lancaster, PA). Contact: Ruth, 607-648-8425. Sources: Town o",
+  "description": "Senior club in the Town of Fenton. Meets the first Tuesday of each month at the North Fenton Methodist Church on Route 79: meeting at 11:30 AM, then a dish-to-pass lunch and program. Bring your own table service and a cold drink; coffee is provided. The group supports local food pantries. See the Town of Fenton senior citizens page for the current contact.",
   "hours": "",
   "schedule": null,
-  "lane": "Food Assistance",
-  "sub": "Food pantries",
+  "lane": "Seniors",
+  "sub": "Senior centers",
   "delivery": null,
   "title": "North Fenton Seniors",
-  "what": "North Fenton Seniors — senior club (Town of Fenton). Meets the 1st Tuesday of each month at the North Fenton Methodist Church, Route 79: meeting 11:30 AM, then dish-to-pass lunch and program (bring your own table service and cold drink; coffee provided). The group supports local food pantries and runs published trips (Oct 19–21, 2026: Sight & Sound Theater, Lancaster, PA). Contact: Ruth, 607-648-8425. Sources: Town o",
+  "what": "Senior club in the Town of Fenton. Meets the first Tuesday of each month at the North Fenton Methodist Church on Route 79: meeting at 11:30 AM, then a dish-to-pass lunch and program. Bring your own table service and a cold drink; coffee is provided. The group supports local food pantries. See the Town of Fenton senior citizens page for the current contact.",
   "who": "",
   "website": "https://www.townoffentonny.gov/senior_citizens/index.php",
   "email": "",
@@ -894123,11 +894129,20 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
+   "seniors--senior-centers"
+  ],
+  "date_checked": "2026-12-30",
+  "placed_by": "",
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.townoffentonny.gov/senior_citizens/index.php",
+  "shelves_was": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-23",
-  "placed_by": "",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.townoffentonny.gov/senior_citizens/index.php"
+  "category_was": "Food pantries",
+  "what_was": "North Fenton Seniors — senior club (Town of Fenton). Meets the 1st Tuesday of each month at the North Fenton Methodist Church, Route 79: meeting 11:30 AM, then dish-to-pass lunch and program (bring your own table service and cold drink; coffee provided). The group supports local food pantries and runs published trips (Oct 19–21, 2026: Sight & Sound Theater, Lancaster, PA). Contact: Ruth, 607-648-8425. Sources: Town o",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "not a food pantry (found by Rita); moved to Senior centers; a private contact name and a past trip removed from the description (Sarge Dec 30)",
+  "description_was": "North Fenton Seniors — senior club (Town of Fenton). Meets the 1st Tuesday of each month at the North Fenton Methodist Church, Route 79: meeting 11:30 AM, then dish-to-pass lunch and program (bring your own table service and cold drink; coffee provided). The group supports local food pantries and runs published trips (Oct 19–21, 2026: Sight & Sound Theater, Lancaster, PA). Contact: Ruth, 607-648-8425. Sources: Town o"
  },
  {
   "id": "P-7485",
