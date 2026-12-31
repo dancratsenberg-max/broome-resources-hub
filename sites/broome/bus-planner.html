@@ -175,10 +175,14 @@ function legs(fromId, toId, svcs, after) {
   });
   return out.sort((a, b) => a.arr - b.arr || a.dep - b.dep);
 }
+
+/* Dec 31 Sarge (Tally): BC Junction is one place with many bays. Plan from or to any of them. */
+function bcjGroup(id) { const n = stopName(id) || ''; if (!/^BC Junction/.test(n)) return [id]; return Object.keys(D.stops).filter(k => /^BC Junction/.test(stopName(k))); }
+function legsAny(a, b, svcs, after) { const out = []; for (const x of bcjGroup(a)) for (const y of bcjGroup(b)) { if (x === y) continue; legs(x, y, svcs, after).forEach(l => out.push(l)); } out.sort((p, q) => p.arr - q.arr || q.dep - p.dep); const seen = new Set(); return out.filter(l => { const k = l.rd.id + '|' + l.dep; if (seen.has(k)) return false; seen.add(k); return true; }); }
 function plan(fromId, toId, date, after) {
   const svcs = activeServices(date);
   if (!svcs.length) return { none: 'No buses run on that day.' };
-  const direct = legs(fromId, toId, svcs, after).slice(0, 3);
+  const direct = legsAny(fromId, toId, svcs, after).slice(0, 3);
   if (direct.length) return { direct };
   // one transfer: ride route A from `from` to a shared stop X, then route B from X to `to`
   const found = [];
@@ -186,13 +190,13 @@ function plan(fromId, toId, date, after) {
   D.routes.forEach(rdA => {
     for (const svcA of svcs) {
       const sA = rdA.services[svcA]; if (!sA) continue;
-      const fi = sA.stops.indexOf(fromId); if (fi < 0) continue;
+      const fG = bcjGroup(fromId); const fi = sA.stops.findIndex(z => fG.includes(z)); if (fi < 0) continue;
       for (const tripA of sA.trips) {
         const depA = tripA[fi]; if (depA == null || depA < after) continue;
         for (let xi = fi + 1; xi < sA.stops.length; xi++) {
           const X = sA.stops[xi], arrX = tripA[xi];
           if (arrX == null) continue;
-          const legB = legs(X, toId, svcs, arrX + 3).filter(l => l.rd !== rdA);
+          const legB = legsAny(X, toId, svcs, arrX + 3).filter(l => l.rd !== rdA);
           if (!legB.length) continue;
           const b = legB[0];
           const key = rdA.id + '|' + b.rd.id + '|' + X;
@@ -212,8 +216,8 @@ function plan(fromId, toId, date, after) {
 function legHtml(leg, fromId, toId) {
   const names = leg.stops.slice(leg.fi, leg.ti + 1).map(stopName);
   return '<p><strong>Route ' + leg.rd.short + ' — ' + leg.rd.long + '</strong>' + (leg.rd.headsign ? ' · toward ' + leg.rd.headsign : '') + '<br>' +
-    'Get on at <strong>' + stopName(fromId) + '</strong> at <strong>' + fmt(leg.dep) + '</strong><br>' +
-    'Get off at <strong>' + stopName(toId) + '</strong> at <strong>' + fmt(leg.arr) + '</strong></p>' +
+    'Get on at <strong>' + stopName(leg.stops[leg.fi]) + '</strong> at <strong>' + fmt(leg.dep) + '</strong><br>' +
+    'Get off at <strong>' + stopName(leg.stops[leg.ti]) + '</strong> at <strong>' + fmt(leg.arr) + '</strong></p>' +
     '<details><summary>Stops on this ride, in order (' + names.length + ')</summary><ol>' + names.map(n => '<li>' + n + '</li>').join('') + '</ol></details>';
 }
 /* Dec 28 Sarge (Tally item 15): Save this trip puts the bus and its time on the My List day/calendar (this device only) */
@@ -257,7 +261,7 @@ function run() {
 }
 fetch('bus-data.json').then(r => r.json()).then(data => {
   D = data;
-  const ids = Object.keys(D.stops).sort((a, b) => stopName(a).localeCompare(stopName(b)));
+  const ids = Object.keys(D.stops).filter(id => !/^BC Junction/.test(stopName(id)) || id === '1').sort((a, b) => stopName(a).localeCompare(stopName(b)));
   for (const sel of [$('from'), $('to')]) {
     ids.forEach(id => {
       const o = document.createElement('option');

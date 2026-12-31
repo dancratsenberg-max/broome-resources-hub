@@ -144768,12 +144768,18 @@
   "search_refresh": true,
   "qa": [
    {
-    "q": "Is it free, and if not, what does it cost?",
-    "a": "Free. Books, DVDs and CDs are loaned by mail at no charge.",
+    "q": "Can they mail items to my county?",
+    "a": "Materials can be mailed across the United States, including all three counties.",
     "src": "https://msfocus.org/Get-Educated/MS-Focus-Lending-Library.aspx",
-    "read": "Dec 30, 2026",
-    "words": "That is why we maintain a Lending Library, where books, DVDs, and CDs are all available for loan -- at no charge to you -- through the mail.",
-    "own": true
+    "read": "Dec 31, 2026",
+    "words": "Items can be sent across the United States"
+   },
+   {
+    "q": "Can I borrow more than one item?",
+    "a": "Multiple items may be requested; they are sent one at a time.",
+    "src": "https://msfocus.org/Get-Educated/MS-Focus-Lending-Library.aspx",
+    "read": "Dec 31, 2026",
+    "words": "Requested materials will be sent one item at a time."
    }
   ],
   "refresh_card": true
@@ -147325,7 +147331,17 @@
   "checked_url": "https://amputee-coalition.org/",
   "fill_note": "detail read from the org's own site",
   "search_refresh": true,
-  "hours_source": "own source per T-1 (Dec 20)"
+  "hours_source": "own source per T-1 (Dec 20)",
+  "qa": [
+   {
+    "q": "What does their free support include?",
+    "a": "Resources, peer support and educational programs for individuals, families and caregivers are free.",
+    "src": "https://amputee-coalition.org",
+    "read": "Dec 31, 2026",
+    "words": "essential resources, peer support, and educational programs free of charge"
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "TI-3946",

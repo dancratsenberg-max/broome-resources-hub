@@ -2,7 +2,7 @@
 
 How many cards asked it | the question
 
-14 | If there is a fee for ingredients, can I pay with SNAP or get a fee waiver?
+13 | If there is a fee for ingredients, can I pay with SNAP or get a fee waiver?
 4 | How often am I allowed to come back (once a week, once a month)?
 4 | How do I get food stamps (SNAP) instead of just a pantry?
 4 | How much money can I make and still qualify?
