@@ -5921,7 +5921,10 @@
    "PO Boxes"
   ],
   "checked_url": "https://tools.usps.com/locations/details/1356936?utm_source=website-url&utm_medium=search&utm_campaign=yext",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "merged_into": "JE-0191",
+  "pull_reason": "Dec 30 Sarge: double of JE-0191 (Post Office-Cape Vincent, same address, already has the local phone); sat on Trucking & freight by mistake."
  },
  {
   "id": "JE-0201",
@@ -37141,12 +37144,12 @@
  },
  {
   "id": "JE-0972",
-  "name": "Empire Hydrualics & Machine",
+  "name": "Empire Hydraulics & Machine, LLC",
   "category": "Machinery",
   "county": "Jefferson",
   "town": "Adams Center",
   "address": "13428 Victory Ln, Adams Center, NY 13606",
-  "phone": "315-659-8977",
+  "phone": "315-284-4012",
   "source": "",
   "description": "Industrial equipment manufacturer business in Adams Center",
   "hours": "",
@@ -37169,7 +37172,7 @@
   "shelves": [
    "manufacturing-and-industry--machinery"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -37181,7 +37184,12 @@
     "Registered with the NYS Department of State as a domestic limited liability company since 2015-10-14 (DOS ID 4833778; listed as “EMPIRE HYDRAULICS & MACHINE LLC”)."
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://empirehyd.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://empirehyd.com",
+  "name_was": "Empire Hydrualics & Machine",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "name and phone from empirehyd.com, read Dec 30 (Sarge Dec 30)",
+  "phone_was": "315-659-8977"
  },
  {
   "id": "JE-0973",
@@ -109750,7 +109758,10 @@
     "Registered with the NYS Department of State as a domestic professional service corporation since 1992-01-15 (DOS ID 1603358; listed as “GYMO, ARCHITECTURE, ENGINEERING & LAND SURVEYING D.P.C.”)."
    ]
   },
-  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: double of JE-4967 (GYMO Architecture, 18969 US Route 11); its web address gymopc.com is a parked page and it sat on Trucking & freight by mistake.",
+  "merged_into": "JE-4967"
  },
  {
   "id": "JE-2350",
@@ -425218,7 +425229,9 @@
   "date_checked": "",
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 36604",
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "JE-11049",
@@ -425281,7 +425294,9 @@
   "verification": "VERIFIED-WITH-CORRECTIONS by Candidate Checks (own-site check), sheet row 36643",
   "added": "2026-12-14",
   "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/staff/philip-a-witek-md/",
-  "phone_was": "not stated on site"
+  "phone_was": "not stated on site",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "JE-11051",
@@ -425706,7 +425721,9 @@
   "verification": "VERIFIED-WITH-CORRECTIONS by Candidate Checks (own-site check), sheet row 36968",
   "added": "2026-12-14",
   "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/staff/caitlin-winkler-pac/",
-  "phone_was": "not stated on site"
+  "phone_was": "not stated on site",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "JE-11064",
@@ -425888,7 +425905,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/staff/tasha-curry-fnp-c/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/staff/tasha-curry-fnp-c/",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "JE-11069",
@@ -426048,7 +426067,9 @@
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED-WITH-CORRECTIONS by Candidate Checks (own-site check), sheet row 37406",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/staff/russell-reeves-md/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/staff/russell-reeves-md/",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "JE-11075",
@@ -429174,7 +429195,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/staff/matthew-ben-md/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/staff/matthew-ben-md/",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "JE-11166",

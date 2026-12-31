@@ -128284,7 +128284,7 @@
   "title": "Art Of Dance With Miss Judy",
   "what": "Dance studio in Endicott.",
   "who": "",
-  "website": "https://njofficefurnituredepot.com",
+  "website": "",
   "email": "",
   "apply": "",
   "cost": "",
@@ -128296,7 +128296,7 @@
   "shelves": [
    "sports-and-active-recreation--dance-studios"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "website_check": "could not check from our checker 2026-12-14 (520)",
@@ -128310,7 +128310,11 @@
     "Registered with the NYS Department of State as a domestic business corporation since 1989-03-31 (DOS ID 1339889; listed as “THE ART OF DANCE WITH MISS JUDY, INC.”)."
    ]
   },
-  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it"
+  "website_status": "the website could not be read automatically when checked Dec 15, 2026 (the site did not answer normally); details here are not verified from it",
+  "website_was": "https://njofficefurnituredepot.com",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "website on the card was an unrelated New Jersey office furniture site (njofficefurnituredepot.com); link removed (Sarge Dec 30)"
  },
  {
   "id": "P-12762",
@@ -252701,12 +252705,12 @@
  },
  {
   "id": "P-15759",
-  "name": "Binghamton Material Handling",
+  "name": "Coric Equipment (formerly BMH, Binghamton Material Handling)",
   "category": "Manufacturing & Industry",
   "county": "Broome",
   "town": "Binghamton",
   "address": "295 Court St #2, Binghamton, NY",
-  "phone": "800-345-5271",
+  "phone": "866-678-0326",
   "source": "http://www.bmhinc.com/",
   "description": "Industrial equipment manufacturer in Binghamton.",
   "hours": "",
@@ -252729,7 +252733,7 @@
   "shelves": [
    "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "BMH is now Coric Equipment, continuing to serve the material handling and industrial equipment industry under a new name and brand.",
@@ -252749,7 +252753,12 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic business corporation since 1965-11-16 (DOS ID 192612; listed as “BINGHAMTON MATERIAL HANDLING, INC.”)."
    ]
-  }
+  },
+  "name_was": "Binghamton Material Handling",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "bmhinc.com read Dec 30: BMH is now Coric Equipment; phone from that page (Sarge Dec 30)",
+  "phone_was": "800-345-5271"
  },
  {
   "id": "P-1576",
@@ -282483,7 +282492,10 @@
   "name_was": "Guthrie Gastroenterology — Hepatology interest (Sadat Iqbal, MD) — LEAD POSTURE",
   "title_was": "Guthrie Gastroenterology — Hepatology interest (Sadat Iqbal, MD) — LEAD POSTURE",
   "date_checked_was": "2026-12-14",
-  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)"
+  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: double of P-24486 (same Guthrie gastroenterology office, 161 Riverside Dr, same phone) and named for one clinician; merged.",
+  "merged_into": "P-24486"
  },
  {
   "id": "P-16470",
@@ -807181,8 +807193,8 @@
   "category": "Electronics manufacturing",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "59 Court St, 2nd Floor, Binghamton, NY 13901 (own-site HQ) —",
-  "phone": "",
+  "address": "59 Court St, 2nd Floor, Binghamton, NY 13901",
+  "phone": "607-768-3340",
   "source": "http://www.electronic-links.com/",
   "description": "Designs, manufactures, and sells electrical connectors and copper/fiber-optic cable assemblies; machine vision / automation products.",
   "hours": "",
@@ -807205,7 +807217,7 @@
   "shelves": [
    "manufacturing-and-industry--electronics-manufacturing"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-30",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -807216,7 +807228,12 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic business corporation since 2002-08-28 (DOS ID 2806099; listed as “ELECTRONIC LINKS INTERNATIONAL, INC.”)."
    ]
-  }
+  },
+  "phone_was": "",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "phone and address from electronic-links.com, read Dec 30 (Sarge Dec 30)",
+  "address_was": "59 Court St, 2nd Floor, Binghamton, NY 13901 (own-site HQ) —"
  },
  {
   "id": "P-5393",
@@ -948341,7 +948358,10 @@
   "date_checked": "",
   "placed_by": "",
   "name_was": "ELECTRONIC LINKS INTERNATIONAL, INC. · 5 Riverside Drive, Apt 202, Binghamton 13905 (DOS process: 700 Security Mutual Bl",
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: double of P-5392 (Electronic Links International, same website); merged.",
+  "merged_into": "P-5392"
  },
  {
   "id": "P-876",
@@ -957597,7 +957617,9 @@
    "Gastroenterology"
   ],
   "checked_url": "https://providers.guthrie.org/provider/alan-s-lerman/4223823",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-9223",
@@ -1022784,7 +1022806,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/michael-j-farrell-md"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/michael-j-farrell-md",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28050",
@@ -1027133,7 +1027157,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://providers.guthrie.org/provider/jung-oh/4223893"
+  "website_check": "found Dec 2026 no-website pass, own source: https://providers.guthrie.org/provider/jung-oh/4223893",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28178",
@@ -1027632,7 +1027658,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/amanke-oranu-md"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/amanke-oranu-md",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28195",
@@ -1029672,7 +1029700,9 @@
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 35999",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/toseef-javaid-md"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/toseef-javaid-md",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28259",
@@ -1030470,7 +1030500,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/khadija-raza-md"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/khadija-raza-md",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28285",
@@ -1030979,7 +1031011,9 @@
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED-WITH-CORRECTIONS by Candidate Checks (own-site check), sheet row 37136",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/kristen-bishop-anp"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/kristen-bishop-anp",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28301",
@@ -1031003,7 +1031037,9 @@
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 37158",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/meghan-brunswick-basile-do"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/meghan-brunswick-basile-do",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28302",
@@ -1031395,7 +1031431,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/minhaz-ahmad-md"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/minhaz-ahmad-md",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28312",
@@ -1031651,7 +1031689,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/sharanya-reddy-nemakallu-md"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/sharanya-reddy-nemakallu-md",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28320",
@@ -1032040,7 +1032080,9 @@
   "date_checked": "",
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 38228",
-  "added": "2026-12-14"
+  "added": "2026-12-14",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28332",
@@ -1036552,7 +1036594,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/shannon-baransky-pa"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/shannon-baransky-pa",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28457",
@@ -1036597,7 +1036641,9 @@
     }
    ]
   },
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/tamara-macinski-np"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/choose-a-provider/tamara-macinski-np",
+  "pulled": true,
+  "pull_reason": "Dec 30 Sarge: card named for one clinician at a health system, not a place the public can walk into (Dan's rule Dec 29-30); the office itself stays listed where we have it."
  },
  {
   "id": "P-28458",
