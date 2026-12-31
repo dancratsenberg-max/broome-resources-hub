@@ -95,6 +95,26 @@ def main():
         open(os.path.join(ret, os.path.basename(f)), 'w', encoding='utf-8').write(t2)
     print(f'1. tidy: {len(files)} files copied to {os.path.relpath(ret, ROOT)}, {changed} needed straightening')
 
+    # 1b. ID gate (Sarge, Dec 30 night; Gus's call): a return is about OUR cards only if the place it names beside each
+    # card ID is the place that ID really is. One seat hung our IDs on a made-up list of clinics; 990 rows, all about the
+    # wrong cards. A file where the named places do not match the masters is bounced whole, before any quote is read.
+    M = {}
+    for c in ('broome', 'tioga', 'jefferson'):
+        for r in json.load(open(os.path.join(ROOT, 'masters', c + '.json'), encoding='utf-8')): M[r['id']] = r['name']
+    wd = lambda x: set(re.findall(r'[a-z]{4,}', x.lower())) - {'broome', 'county', 'tioga', 'jefferson', 'center', 'program', 'services', 'service'}
+    bounced = []
+    for f in sorted(glob.glob(os.path.join(ret, '*.md'))):
+        seen, bad, ex = set(), 0, []
+        for m in re.finditer(r'(?m)^[|\s#*-]*\d+\s*·\s*\**((?:P|TI|JE)-[A-Z0-9-]+)\**\s*·\s*([^|\n(]{4,70})', open(f, encoding='utf-8').read()):
+            i, name = m.group(1), m.group(2).strip()
+            if i in seen: continue
+            seen.add(i)
+            if i not in M or not (wd(name) & wd(M[i])): bad += 1; ex.append(f'{i} is called "{name[:40]}" but is "{M.get(i, "not a card")[:40]}"')
+        if len(seen) >= 3 and bad / len(seen) > 0.3:
+            bounced.append(os.path.basename(f)); os.rename(f, f + '.BOUNCED')
+            log += [f'BOUNCED (the places named do not match our cards for {bad} of {len(seen)} IDs): {os.path.basename(f)}'] + ['    ' + e for e in ex[:4]]
+    print(f'1b. ID gate: {len(bounced)} files bounced whole' + (': ' + '; '.join(bounced) if bounced else ''))
+
     # 2. parse
     import qfill_parse as P
     rows = []
