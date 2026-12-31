@@ -237876,7 +237876,30 @@
   },
   "website_dead": "https://watertownurbanmission.com/wum/food-pantry/",
   "refresh_card": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.watertownurbanmission.org/programs"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.watertownurbanmission.org/programs",
+  "qa": [
+   {
+    "q": "Is Food Sense free pantry food or a grocery purchase?",
+    "a": "A monthly discounted grocery box, not the free pantry.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "Food Sense provides a monthly box of 12-15 staple grocery items at a discounted price."
+   },
+   {
+    "q": "Do I need to qualify or subscribe to order Food Sense?",
+    "a": "No eligibility or subscription requirement.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "There are no qualifications, no subscriptions, and no requirements to participate in Food Sense."
+   },
+   {
+    "q": "Can I use EBT to pay for my grocery box?",
+    "a": "In-person orders take cash or EBT; credit cards are accepted for online ordering.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "Only cash or EBT payments are accepted in person and credit cards may be used for online ordering"
+   }
+  ]
  },
  {
   "id": "JE-5538",
@@ -345134,7 +345157,7 @@
   "shelves": [
    "medication-and-coverage--pharmacies"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Kinney Drugs #13 is a pharmacy and retail store at 1729 State Street in Watertown. The location offers prescription services, vaccines, and other pharmacy and store services.",
   "services": [
@@ -345170,7 +345193,8 @@
     }
    ]
   },
-  "refresh_card": true
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-8236",
@@ -427105,7 +427129,7 @@
    "medication-and-coverage--pharmacies"
   ],
   "checked_url": "https://ww.kinneydrugs.com/locations/",
-  "date_checked": "2026-12-24",
+  "date_checked": "2026-12-31",
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 38107",
   "added": "2026-12-14",
@@ -427132,7 +427156,12 @@
   },
   "name_was": "Jeffrey Miller, PHARMD",
   "address_was": "1729 State St, Watertown, NY 13601-3101",
-  "fix_note": "Dec 24 safety batch (Otis parts 5-13 + Maxine readback): NPPES: phone is Kinney Drugs; no personal name on cards"
+  "fix_note": "Dec 24 safety batch (Otis parts 5-13 + Maxine readback): NPPES: phone is Kinney Drugs; no personal name on cards",
+  "pulled": true,
+  "pull_reason": "Dec 31 Sarge (Tally's phone test): double of JE-8235 KINNEY DRUGS #13 (same address and phone). Merged.",
+  "merged_into": "JE-8235",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-11098",

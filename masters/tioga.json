@@ -30033,7 +30033,7 @@
   "shelves": [
    "medication-and-coverage--pharmacies"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -30054,7 +30054,9 @@
   "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
   "overview": "Walgreens is a pharmacy and retail store. The text does not provide details about this location’s specific offerings.",
   "checked_url": "https://www.walgreens.com/locator/walgreens-153+main+street-owego-ny-13827/id=19777",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-0763",
@@ -52302,7 +52304,7 @@
   "shelves": [
    "education-and-learning--libraries-and-library-programs"
   ],
-  "date_checked": "2026-12-27",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "lane_was": "Education & Learning",
   "sub_was": "Public & private schools",
@@ -52314,7 +52316,12 @@
    "education-and-learning--public-and-private-schools"
   ],
   "description_was": "Public school / school district in Apalachin, Tioga County.",
-  "fix_note": "Dec 27 Sarge: was shelved under Public & private schools; moved to Libraries & library programs."
+  "fix_note": "Dec 27 Sarge: was shelved under Public & private schools; moved to Libraries & library programs.",
+  "pulled": true,
+  "pull_reason": "Dec 31 Sarge: double of TI-2605 Apalachin Library (same 719 Main St address and phone). Merged.",
+  "merged_into": "TI-2605",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "TI-1321",
@@ -99524,7 +99531,7 @@
  },
  {
   "id": "TI-2605",
-  "name": "Apalachin Library Association",
+  "name": "Apalachin Library",
   "category": "Libraries & library programs",
   "county": "Tioga",
   "town": "Apalachin",
@@ -99537,8 +99544,8 @@
   "lane": "Education & Learning",
   "sub": "Libraries & library programs",
   "delivery": null,
-  "title": "Apalachin Library Association",
-  "what": "Public library outlet (IMLS PLS FY2024, outlet type code CE)",
+  "title": "Apalachin Library",
+  "what": "Public library: free library cards, books and DVDs from 32 Finger Lakes libraries, on-site computers, printers, copiers and a fax machine, 24-hour Wi-Fi, free notary service and meeting space.",
   "who": "",
   "website": "https://apalachinlibrary.org/",
   "email": "",
@@ -99550,11 +99557,13 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "education-and-learning--libraries-and-library-programs"
+   "education-and-learning--libraries-and-library-programs",
+   "technology-and-communications--printing-and-copying",
+   "public-facilities-and-utilities--public-computers"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
-  "checked_url": "https://apalachinlibrary.org/",
+  "checked_url": "https://apalachinlibrary.org/service/",
   "fill_note": "detail read from the org's own site",
   "official": {
    "registry": "IRS Exempt Organizations Business Master File (New York)",
@@ -99570,7 +99579,16 @@
      "date": "2026-12-14"
     }
    ]
-  }
+  },
+  "name_was": "Apalachin Library Association",
+  "title_was": "Apalachin Library Association",
+  "what_was": "Public library outlet (IMLS PLS FY2024, outlet type code CE)",
+  "shelves_was": [
+   "education-and-learning--libraries-and-library-programs"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "services from the library's own Services page (copiers, printers, fax), read Dec 31; took TI-1320's shelf (Sarge Dec 31)"
  },
  {
   "id": "TI-2606",
@@ -102455,7 +102473,7 @@
   "shelves": [
    "medication-and-coverage--pharmacies"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -102476,7 +102494,11 @@
   "town_was": "OWEGO",
   "town_source": " | spelling (Dec 16 sweep)",
   "refresh_card": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.walgreens.com/storelocator/find.jsp"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.walgreens.com/storelocator/find.jsp",
+  "pulled": true,
+  "pull_reason": "Dec 31 Sarge (Tally's phone test): double of TI-0762 Walgreens (same address and phone). Merged.",
+  "merged_into": "TI-0762",
+  "search_refresh": true
  },
  {
   "id": "TI-2666",
@@ -171322,7 +171344,7 @@
   "website": "https://coburnfreelibrary.org/computers-wi-fi-printing/",
   "email": "",
   "apply": "",
-  "cost": "",
+  "cost": "Printing from a library computer: 15 cents a page black and white, 25 cents color. Wireless printing is not available.",
   "cross": "",
   "cal": "",
   "connectorType": "",
@@ -171331,9 +171353,10 @@
   "shelves": [
    "public-facilities-and-utilities--public-computers",
    "technology-and-communications--public-wi-fi",
-   "starting-from-zero--computers-printing-and-charging"
+   "starting-from-zero--computers-printing-and-charging",
+   "technology-and-communications--printing-and-copying"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
   "overview": "Coburn Free Library's page is titled “Computers, Wi-Fi, & Printing.”",
   "services": [
@@ -171349,7 +171372,16 @@
   ],
   "cross_shelved": [
    "starting-from-zero--computers-printing-and-charging"
-  ]
+  ],
+  "shelves_was": [
+   "public-facilities-and-utilities--public-computers",
+   "technology-and-communications--public-wi-fi",
+   "starting-from-zero--computers-printing-and-charging"
+  ],
+  "cost_was": "",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "printing prices from the library's own page, read Dec 31; added to Printing & copying so Tioga's shelf has a walk-in place (the page does not mention photocopies) (Sarge Dec 31)"
  },
  {
   "id": "TI-4565",

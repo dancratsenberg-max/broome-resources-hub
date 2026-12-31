@@ -2186,7 +2186,7 @@
  {
   "id": "P-045",
   "name": "Bureau of Shelter Services / Shelter Oversight",
-  "category": "Shelters tonight",
+  "category": null,
   "county": "Broome",
   "town": "Binghamton",
   "address": "",
@@ -2195,8 +2195,8 @@
   "description": "The state office that oversees homeless shelters. Call with a complaint about a shelter. Need a place to sleep tonight? Call Broome DSS, 607-778-1100, or 607-778-3885 after hours.",
   "hours": "",
   "schedule": null,
-  "lane": "Emergency Shelter",
-  "sub": "Shelters tonight",
+  "lane": null,
+  "sub": null,
   "delivery": null,
   "title": "Bureau of Shelter Services / Shelter Oversight",
   "what": "The state office that oversees homeless shelters. Call with a complaint about a shelter. Need a place to sleep tonight? Call Broome DSS, 607-778-1100, or 607-778-3885 after hours.",
@@ -2211,10 +2211,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "emergency-shelter--shelters-tonight",
    "state-programs--housing-and-rent"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "cross_shelved": [
    "state-programs--housing-and-rent"
@@ -2223,7 +2222,15 @@
   "address_was": "Apply through Broome County DSS, 36-42 Main Street, Binghamton, NY 13905, or online.",
   "website_was": "https://mybenefits.ny.gov",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "shelves_was": [
+   "emergency-shelter--shelters-tonight",
+   "state-programs--housing-and-rent"
+  ],
+  "fix_note": "the state office that oversees shelters takes complaints; it is not a place to sleep tonight, so it is off the Shelters tonight shelf (Sarge Dec 31, Tally phone test)",
+  "category_was": "Shelters tonight",
+  "lane_was": "Emergency Shelter",
+  "sub_was": "Shelters tonight"
  },
  {
   "id": "P-047",
@@ -789099,7 +789106,7 @@
   "phone": "",
   "source": "",
   "description": "Alcoholics Anonymous (AA) marathon meeting on Zoom for WOMEN only, running around the clock.",
-  "hours": "24 hours a day, 7 days a week (listed under",
+  "hours": "24 hours a day, 7 days a week",
   "schedule": [
    {
     "day": 0,
@@ -789160,7 +789167,8 @@
   "town_was": "passcode Billw",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "town was a cut-off scrap of the address or a meeting note; re-read from the address (Sarge Dec 31)"
+  "fix_note": "town was a cut-off scrap of the address or a meeting note; re-read from the address (Sarge Dec 31)",
+  "hours_was": "24 hours a day, 7 days a week (listed under"
  },
  {
   "id": "P-4916",
@@ -883987,7 +883995,7 @@
  {
   "id": "P-720",
   "name": "Danielle House",
-  "category": "Shelters tonight",
+  "category": "Hotels",
   "county": "Broome",
   "town": "Binghamton",
   "address": "160 Riverside Dr., Binghamton, NY",
@@ -883996,8 +884004,8 @@
   "description": "Charitable, non-profit hospitality house, and member of the Healthcare Hospitality Network, created in response to the need for hospitality and emotional support for family members visiting seriously ill patients in Binghamton-area hospitals. Guests share hospitality with other families in similar circumstances.",
   "hours": "",
   "schedule": null,
-  "lane": "Emergency Shelter",
-  "sub": "Shelters tonight",
+  "lane": "Travel & Local Attractions",
+  "sub": "Hotels",
   "delivery": null,
   "title": "Danielle House",
   "what": "Charitable, non-profit hospitality house, and member of the Healthcare Hospitality Network, created in response to the need for hospitality and emotional support for family members visiting seriously ill patients in Binghamton-area hospitals. Guests share hospitality with other families in similar circumstances.",
@@ -884012,9 +884020,9 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "emergency-shelter--shelters-tonight"
+   "travel-and-local-attractions--hotels"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Danielle House is a charitable, nonprofit hospitality home in Binghamton. It provides hospitality and emotional support for family members visiting seriously ill patients in area hospitals.",
   "services": [
@@ -884039,7 +884047,16 @@
      "date": "2026-12-14"
     }
    ]
-  }
+  },
+  "shelves_was": [
+   "emergency-shelter--shelters-tonight"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "a hospitality house for families of hospital patients, not an emergency shelter; moved to the lodging shelf (Sarge Dec 31, Tally phone test)",
+  "category_was": "Shelters tonight",
+  "lane_was": "Emergency Shelter",
+  "sub_was": "Shelters tonight"
  },
  {
   "id": "P-7200",
