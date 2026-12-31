@@ -34,15 +34,15 @@ def own_pages(card, host_cards):
 
 QUESTIONS = [
  ('cost',  'Is it free, and if not, what does it cost?',
-  r'(?i)\b(free of charge|no (cost|charge|fee)|at no cost|free (to|for)\b|admission (is|:)|\$\s?\d|costs? \$|fees? (is|are|:)|per (visit|session|class|month|hour|person|day)\b|donation)'),
+  r'(?i)(\bfree of charge|\bno (cost|charge|fee)s?\b|\bat no (cost|charge)|\b(is|are|all) free\b|\bfree (to|for) (the public|all|anyone|residents|members|students|seniors|children|families|veterans)|\bfree and open|admission (is|:)|\$\s?\d|\bcosts? (is|are|ranges?)|\bfees? (is|are|:) |\bper (visit|session|class|month|hour|person|day)\b|suggested donation)'),
  ('pay',   'Do they take Medicaid, Medicare or insurance, or have a sliding fee?',
   r'(?i)\b(medicaid|medicare|sliding (fee|scale)|most (major )?insurances?|insurance (plans?|accepted)|accept(s|ed)? .{0,25}insurance|uninsured|regardless of (your |their )?ability to pay|payment plans?)'),
  ('how',   'How do I get in: walk in, call for an appointment, or do I need a referral?',
-  r'(?i)\b(walk[- ]?ins?|no appointment|by appointment|appointments? (is|are) (required|needed|necessary)|call .{0,30}(to schedule|for an appointment|to make an appointment)|referrals? (is|are)? ?(not )?(required|needed|necessary)|no referral|self[- ]refer|to (register|enroll|apply|sign up),? )'),
+  r'(?i)\b(walk[- ]?ins?|no appointment|by appointment|appointments? (is|are) (required|needed|necessary)|call .{0,30}(to schedule|for an appointment|to make an appointment)|referrals? (is|are)? ?(not )?(required|needed|necessary)|no referral|self[- ]refer|self[- ]referrals?)'),
  ('who',   'Who is it for: ages, residents, income limits?',
-  r'(?i)\b(ages? \d|\d+ (years|yrs) (of age|and (older|up|over))|\d+ and (older|up|over)|open to (the public|all|anyone|residents)|must (be|live|reside)|eligib(le|ility)|residents of|income (limit|guideline|eligib)|seniors? \(?\d|children (ages|under)|adults? (18|21))'),
+  r'(?i)\b(ages? \d|\d+ (years|yrs) (of age|and (older|up|over))|\d+ and (older|up|over)|open to (the public|all|anyone|residents)|must (be (at least|\d)|live in|reside in)|residents of|income (limit|guideline|eligib)|seniors? \(?\d|children (ages|under)|adults? (18|21))'),
 ]
-JUNK = re.compile(r'(?i)cookie|privacy policy|all rights reserved|subscribe|newsletter|sign up for (our|email)|javascript|skip to|©|terms of (use|service)|careers?|job (opening|posting)|donate now')
+JUNK = re.compile(r'(?i)feel free|free (to (call|contact|reach)|time|shipping|trial|consultation)|-free\b|donat(e|ion)s? (to|now|today|are|is|from)|wage|salary|per hour|\bhiring|cookie|privacy policy|all rights reserved|subscribe|newsletter|sign up for (our|email)|javascript|skip to|©|terms of (use|service)|careers?|job (opening|posting)|donate now')
 STAFF = re.compile(r'\b(Dr\.|M\.?D\.?|LCSW|LMSW|LMHC|NP|PA-C|Director|Coordinator|Manager)\b')
 
 
@@ -79,15 +79,13 @@ def main():
     random.shuffle(cards); rows = []; done = 0; seen = set()
     for r in cards:
         if done >= n: break
-        host = re.sub(r'^https?://(www\.)?', '', r['website']).split('/')[0].lower()
-        if host in seen: continue
         try:
             pile, urls = own_pages(r, host_cards)
             pages = [(u, Q.clean(F.page_text(u) or '')) for u in urls]
         except Exception: continue
         pages = [p for p in pages if len(p[1]) > 300]
         if not pages: continue
-        seen.add(host); done += 1
+        done += 1
         for key, q, rx in QUESTIONS:
             rx = re.compile(rx); best = None
             for u, t in pages:
