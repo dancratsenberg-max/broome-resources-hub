@@ -80603,7 +80603,7 @@
   "sub": "Food pantries",
   "delivery": null,
   "title": "Tioga Outreach Center - Food Pantry",
-  "what": "Food pantry at Catholic Charities' Tioga Outreach Center in Nichols. The center also gives emergency financial assistance, food and personal care items; financial help needs a call-ahead appointment. Community meals are paused Dec 18 – Jan 5.",
+  "what": "Food pantry at Catholic Charities' Tioga Outreach Center in Nichols. The center also gives emergency financial assistance, food and personal care items; financial help needs a call-ahead appointment. Community meals are paused Dec 18 – Jan 5. Diapers and personal care items are also offered there; call ahead.",
   "who": "All area residents in need of food",
   "website": "https://www.catholiccharitiestt.org/programs/tioga-outreach-services/food-pantry/",
   "email": "",
@@ -80615,9 +80615,11 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "food-assistance--food-pantries"
+   "food-assistance--food-pantries",
+   "everyday-essentials--diapers-and-infant-gear",
+   "everyday-essentials--hygiene-supplies"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_parent": "https://www.catholiccharitiestt.org/programs/",
   "overview": "The page is for Catholic Charities Tompkins/Tioga's Food Pantry.",
@@ -80630,7 +80632,7 @@
   "phone_was": "(607) 272-5062 ext. 307",
   "hours_was": "Sunday: Closed; Monday: Closed to the public, Open for emergencies and appointments; Tuesday: 9AM–12:15PM, 1PM–3:15PM; Wednesday: 9AM–12:15PM, 1PM–3:15PM; Thursday: 9AM–12:15PM, 1PM–3:15PM; Friday: 9AM–12:15PM, 1PM–3:15PM; Saturday: Closed",
   "how": "Walk in during pantry hours — no appointment needed for the food pantry. Call first if unsure.",
-  "what_was": "Food pantry: open Tue-Fri 9:00am-12:00pm and 1:00-3:00pm (operated with Catholic Charities).",
+  "what_was": "Food pantry at Catholic Charities' Tioga Outreach Center in Nichols. The center also gives emergency financial assistance, food and personal care items; financial help needs a call-ahead appointment. Community meals are paused Dec 18 – Jan 5.",
   "source_was": "https://www.catholiccharitiestt.org/programs/",
   "source_url": "https://catholiccharitiestt.org/programs/tioga-outreach-services/food-pantry/",
   "date_checked_was": "2026-12-14",
@@ -80646,7 +80648,11 @@
     "words": "Visits are limited to once per month unless referred by a community agency or school.",
     "own": true
    }
-  ]
+  ],
+  "shelves_was": [
+   "food-assistance--food-pantries"
+  ],
+  "fix_note": "Dec 31 (Sarge): took in TI-4112 (same place). Same Nichols pantry (932 W River Rd, same phone). Showers & laundry shelf not carried: the pantry has no showers."
  },
  {
   "id": "TI-2117",
@@ -117239,7 +117245,7 @@
    "government-and-public-services--county-offices",
    "child-care-children-and-youth--foster-care"
   ],
-  "date_checked": "2026-12-15",
+  "date_checked": "2026-12-31",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "This page is titled Foster Care & Adoption on the Tioga County, New York Government website. The text provided does not describe what it does.",
   "checked_url": "https://www.tiogacountyny.gov/programs-agencies/foster-care-adoption/",
@@ -117256,7 +117262,10 @@
     "words": "Foster parents are provided a monthly payment to cover room and board and foster children may receive Medicaid.",
     "own": true
    }
-  ]
+  ],
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of TI-4338. Same Tioga DSS Foster Care & Adoption office (same address and phone).",
+  "merged_into": "TI-4338"
  },
  {
   "id": "TI-3093",
@@ -156858,7 +156867,7 @@
    "everyday-essentials--hygiene-supplies",
    "starting-from-zero--showers-laundry-and-hygiene"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "filing pass Dec 14 (unverified)",
   "website_parent": "https://www.catholiccharitiestt.org",
   "overview": "Catholic Charities Tompkins/Tioga has a Food Pantry.",
@@ -156887,7 +156896,10 @@
     "own": true
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of TI-2116. Same Nichols pantry (932 W River Rd, same phone). Showers & laundry shelf not carried: the pantry has no showers.",
+  "merged_into": "TI-2116"
  },
  {
   "id": "TI-4113",
@@ -161828,9 +161840,10 @@
   "fallbackFor": "",
   "shelves": [
    "child-care-children-and-youth--foster-care",
-   "child-care-children-and-youth--adoption"
+   "child-care-children-and-youth--adoption",
+   "government-and-public-services--county-offices"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "Sarge Dec 15, 2026: Tioga record was on an unrelated shelf (systematic misfile in the TI-4290–4600 range found via Maxine filings); reclassified",
   "overview": "This is Tioga County's Foster Care & Adoption page. It is part of the Tioga County government website.",
   "checked_url": "https://www.tiogacountyny.gov/programs-agencies/foster-care-adoption/",
@@ -161849,7 +161862,13 @@
     "own": true
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "child-care-children-and-youth--foster-care",
+   "child-care-children-and-youth--adoption"
+  ],
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Sarge): took in TI-3092 (same place). Same Tioga DSS Foster Care & Adoption office (same address and phone)."
  },
  {
   "id": "TI-4339",

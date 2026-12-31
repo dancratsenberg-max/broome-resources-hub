@@ -253005,8 +253005,8 @@
   "category": "Manufacturing & Industry",
   "county": "Broome",
   "town": "Binghamton",
-  "address": "295 Court St #2, Binghamton, NY",
-  "phone": "866-678-0326",
+  "address": "295 Court St, Binghamton, NY 13904",
+  "phone": "(607) 723-3456",
   "source": "http://www.bmhinc.com/",
   "description": "Industrial equipment manufacturer in Binghamton.",
   "hours": "",
@@ -253015,9 +253015,9 @@
   "sub": "",
   "delivery": null,
   "title": "Binghamton Material Handling",
-  "what": "Industrial equipment manufacturer in Binghamton.",
+  "what": "Material handling equipment and services (Coric Equipment, formerly BMH) in Binghamton.",
   "who": "Material handling and industrial equipment industry",
-  "website": "http://www.bmhinc.com/",
+  "website": "https://www.coricind.com/locations",
   "email": "",
   "apply": "Visit coricind.com",
   "cost": "",
@@ -253029,7 +253029,7 @@
   "shelves": [
    "manufacturing-and-industry--manufacturing-and-industry"
   ],
-  "date_checked": "2026-12-30",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "BMH is now Coric Equipment, continuing to serve the material handling and industrial equipment industry under a new name and brand.",
@@ -253053,8 +253053,11 @@
   "name_was": "Binghamton Material Handling",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "bmhinc.com read Dec 30: BMH is now Coric Equipment; phone from that page (Sarge Dec 30)",
-  "phone_was": "800-345-5271"
+  "fix_note": "Dec 31 (Sarge): coricind.com/locations read Dec 31: Binghamton branch 295 Court St, Binghamton, NY 13904, 607.723.3456 (branch line replaces the 866 HQ number).",
+  "phone_was": "800-345-5271",
+  "address_was": "295 Court St #2, Binghamton, NY",
+  "website_was": "http://www.bmhinc.com/",
+  "what_was": "Industrial equipment manufacturer in Binghamton."
  },
  {
   "id": "P-1576",
@@ -786376,7 +786379,23 @@
   "name_was": "Leukemia & Lymphoma Society",
   "website_was": "https://gobroomecounty.com",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "Can I get a translator, ASL interpreter, or materials in my language? [Who",
+    "a": "Features an En español option and bilingual content (\"Bilingual content/Contenido bilingüe\" on Blood Cancer United).",
+    "src": "https://bloodcancerunited.org/financial-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Bilingual content/Contenido bilingüe"
+   },
+   {
+    "q": "Is it free, or do they take Medicaid, Medicare, and private insurance — and is there a sliding-fee scale or financial aid if I am uninsured? [How much",
+    "a": "Information, nurse navigation, and dietitian services are completely free (\"at absolutely no cost\" on Blood Cancer United), alongside patient aid, co-pay, and travel grants.",
+    "src": "https://bloodcancerunited.org/resources/patients/support-groups",
+    "read": "Dec 31, 2026",
+    "words": "at absolutely no cost"
+   }
+  ]
  },
  {
   "id": "P-4850",
@@ -803437,9 +803456,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "veterans--peer-support"
+   "veterans--peer-support",
+   "veterans--va-healthcare"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Binghamton Vet Center provides confidential, no-cost help for veterans, service members, and their families. It offers counseling and connections to additional support in VA and the community.",
   "services": [
@@ -803466,7 +803486,12 @@
     "own": true
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "shelves_was": [
+   "veterans--peer-support"
+  ],
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Sarge): took in P-7821, P-7831 (same place). Service lines of the same Vet Center (53 Chenango St), not separate places."
  },
  {
   "id": "P-5270",
@@ -819423,7 +819448,7 @@
   "title": "American Fitness, Inc. — Vestal",
   "what": "Fitness center.",
   "who": "",
-  "website": "https://americanfamfit.com/schedule",
+  "website": null,
   "email": "",
   "apply": "",
   "cost": "",
@@ -819435,7 +819460,7 @@
   "shelves": [
    "sports-and-active-recreation--gyms"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -819446,7 +819471,11 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic business corporation since 1992-03-03 (DOS ID 1617648; listed as “AMERICAN FITNESS, INC.”)."
    ]
-  }
+  },
+  "website_was": "https://americanfamfit.com/schedule",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Sarge): americanfamfit.com read Dec 31 is American Family Fitness, Lake City (386 area code), not this Vestal gym; website removed. Rest of card unchanged."
  },
  {
   "id": "P-5678",
@@ -910322,7 +910351,7 @@
   "shelves": [
    "veterans--va-healthcare"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Binghamton Vet Center provides confidential counseling at no cost to Veterans, service members, and their families. Counseling can address concerns including depression, anxiety, anger, relationship issues, trauma, PTSD, and the psychological effects of military sexual trauma.",
   "services": [
@@ -910354,7 +910383,10 @@
     "own": true
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-527. Service lines of the same Vet Center (53 Chenango St), not separate places.",
+  "merged_into": "P-527"
  },
  {
   "id": "P-7822",
@@ -910657,7 +910689,7 @@
   "shelves": [
    "veterans--va-healthcare"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Binghamton Vet Center provides confidential, no-cost counseling and support for veterans, service members, and their families. It offers counseling for mental health, relationship, and trauma-related needs and connects people with VA and community support.",
   "services": [
@@ -910688,7 +910720,10 @@
     "own": true
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of P-527. Service lines of the same Vet Center (53 Chenango St), not separate places.",
+  "merged_into": "P-527"
  },
  {
   "id": "P-7832",
@@ -1042819,7 +1042854,7 @@
   "address": "124 Front Street, Binghamton, NY 13905",
   "phone": "607-724-4308",
   "website": "https://www.ferregenetics.org/contact/",
-  "what": "Genetic counselor at Ferre Genetics.",
+  "what": "Community-based genetic counseling and testing service, a program of Ferre Institute.",
   "description": "Genetic counselor at Ferre Genetics.",
   "lane": "Healthcare",
   "sub": "Genetic Counseling",
@@ -1042829,11 +1042864,15 @@
    "healthcare--genetic-counseling"
   ],
   "checked_url": "https://ferregenetics.org/contact/",
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 40313",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.ferregenetics.org/contact/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.ferregenetics.org/contact/",
+  "what_was": "Genetic counselor at Ferre Genetics.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Sarge): ferregenetics.org read Dec 31 confirms 124 Front St, Binghamton 13905; description from the provider's own page (was a staff-style line)."
  },
  {
   "id": "P-28565",

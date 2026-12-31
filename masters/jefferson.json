@@ -83501,7 +83501,7 @@
   "shelves": [
    "veterans--va-healthcare"
   ],
-  "date_checked": "2026-12-24",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Watertown VA Clinic is an outpatient clinic providing primary care and specialty health services. Services include mental health care, women’s health care, radiology, and laboratory and pathology services.",
   "services": [
@@ -83528,7 +83528,10 @@
     "words": "Contact us to schedule, reschedule, or cancel your appointment.If a referral is required, you’ll need to contact your primary care provider first.",
     "own": true
    }
-  ]
+  ],
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of JE-3737. va.gov Watertown VA Clinic page (Dec 31) gives 1222 Arsenal Street, Suite 10A; the 144 Eastern Blvd card was outdated and the primary-care line card was a phone line of the same clinic.",
+  "merged_into": "JE-3737"
  },
  {
   "id": "JE-1726",
@@ -165684,7 +165687,7 @@
   "shelves": [
    "veterans--va-healthcare"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "The Watertown VA Clinic is an outpatient clinic providing primary care and specialty health services. Services include mental health care, women’s health care, radiology, and laboratory and pathology services.",
   "services": [
@@ -165737,7 +165740,8 @@
     "own": true
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "fix_note": "Dec 31 (Sarge): took in JE-1725, JE-11413 (same place). va.gov Watertown VA Clinic page (Dec 31) gives 1222 Arsenal Street, Suite 10A; the 144 Eastern Blvd card was outdated and the primary-care line card was a phone line of the same clinic."
  },
  {
   "id": "JE-3738",
@@ -440087,7 +440091,7 @@
   "source": "https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/",
   "checked_url": "https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/",
   "website": "https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22",
   "qa": [
@@ -440100,7 +440104,10 @@
     "own": true
    }
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "pulled": true,
+  "pull_reason": "Dec 31 (Sarge): double of JE-3737. va.gov Watertown VA Clinic page (Dec 31) gives 1222 Arsenal Street, Suite 10A; the 144 Eastern Blvd card was outdated and the primary-care line card was a phone line of the same clinic.",
+  "merged_into": "JE-3737"
  },
  {
   "id": "JE-11414",
