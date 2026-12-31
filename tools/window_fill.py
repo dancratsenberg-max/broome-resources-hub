@@ -42,7 +42,7 @@ QUESTIONS = [
  ('who',   'Who is it for: ages, residents, income limits?',
   r'(?i)\b(ages? \d|\d+ (years|yrs) (of age|and (older|up|over))|\d+ and (older|up|over)|open to (the public|all|anyone|residents)|must (be (at least|\d)|live in|reside in)|residents of|income (limit|guideline|eligib)|seniors? \(?\d|children (ages|under)|adults? (18|21))'),
 ]
-JUNK = re.compile(r'(?i)feel free|free (to (call|contact|reach)|time|shipping|trial|consultation)|-free\b|donat(e|ion)s? (to|now|today|are|is|from)|wage|salary|per hour|\bhiring|cookie|privacy policy|all rights reserved|subscribe|newsletter|sign up for (our|email)|javascript|skip to|©|terms of (use|service)|careers?|job (opening|posting)|donate now')
+JUNK = re.compile(r'(?i)crisis text line|veterans crisis line|suicide (and|&) crisis lifeline|feel free|free (to (call|contact|reach)|time|shipping|trial|consultation)|-free\b|donat(e|ion)s? (to|now|today|are|is|from)|wage|salary|per hour|\bhiring|cookie|privacy policy|all rights reserved|subscribe|newsletter|sign up for (our|email)|javascript|skip to|©|terms of (use|service)|careers?|job (opening|posting)|donate now')
 STAFF = re.compile(r'\b(Dr\.|M\.?D\.?|LCSW|LMSW|LMHC|NP|PA-C|Director|Coordinator|Manager)\b')
 
 

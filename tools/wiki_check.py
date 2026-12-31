@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import wiki_gate
 
 # same patterns the publisher refuses on (keep in step with tools/orgs/publish_orgs.py)
-BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-?4256|725-?8196|838255')
+BANNED = re.compile(r'(?<![\d-])(911|988|741741)(?![\d-])|722-?4256|725-?8196|838255|273-?8255')
 CREW = re.compile(r'(?i:Draft for Dan|DAN APPROVED|crew packet|\bdraft\b|crew note|for the desk|\bTODO\b)|\b(?:Sarge|Maxine|Sally|Juno|Vinny|Otis|Deeds|Benny|Runt|Gus|Annabelle|Hollis|Rita)\b|\bPENDING\b')
 REALNAMES = re.compile(r'Sally Ploof([- ]Hunter)?|Sally Piper R(?:oa)?d|Santa Rita|Otis (?:Elevator|Spunkmeyer)')
 HEDGE = re.compile(r"(?i)\bwe (?:did not|didn't|have not|haven't|could not|couldn't) (?:read|check|confirm|verify|find)|\bnot (?:yet )?(?:read|confirmed) by (?:us|the hub)")
