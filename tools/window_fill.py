@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""window_fill.py (Sarge, Dec 30 2026): find, on pages we already saved, the few sentences that could answer one plain question.
+
+Trial 2 showed a local model reading a whole page copies real sentences for the wrong question. This turns it around:
+for each card and each question, plain word-matching finds the sentence that mentions the thing asked about
+("sliding fee", "walk-in", "ages"), and keeps it with the sentence before and after. That small window is all anyone
+(a model, or a reader) is shown for that question. Fenced lanes and Dan's holds are left out before any text is read.
+
+  python3 tools/window_fill.py --cards 60 --out staging/wiki/qfill-qwen/trial-03-windows.json
+
+Writes one file. Never touches masters or the sites, never commits, never pushes, fetches nothing."""
+import json, os, re, sys, random
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+import wiki_fill_check as F, wiki_check as C, qwen_fill as Q
+
+QUESTIONS = [
+ ('cost',  'Is it free, and if not, what does it cost?',
+  r'(?i)\b(free of charge|no (cost|charge|fee)|at no cost|free (to|for)\b|admission (is|:)|\$\s?\d|costs? \$|fees? (is|are|:)|per (visit|session|class|month|hour|person|day)\b|donation)'),
+ ('pay',   'Do they take Medicaid, Medicare or insurance, or have a sliding fee?',
+  r'(?i)\b(medicaid|medicare|sliding (fee|scale)|most (major )?insurances?|insurance (plans?|accepted)|accept(s|ed)? .{0,25}insurance|uninsured|regardless of (your |their )?ability to pay|payment plans?)'),
+ ('how',   'How do I get in: walk in, call for an appointment, or do I need a referral?',
+  r'(?i)\b(walk[- ]?ins?|no appointment|by appointment|appointments? (is|are) (required|needed|necessary)|call .{0,30}(to schedule|for an appointment|to make an appointment)|referrals? (is|are)? ?(not )?(required|needed|necessary)|no referral|self[- ]refer|to (register|enroll|apply|sign up),? )'),
+ ('who',   'Who is it for: ages, residents, income limits?',
+  r'(?i)\b(ages? \d|\d+ (years|yrs) (of age|and (older|up|over))|\d+ and (older|up|over)|open to (the public|all|anyone|residents)|must (be|live|reside)|eligib(le|ility)|residents of|income (limit|guideline|eligib)|seniors? \(?\d|children (ages|under)|adults? (18|21))'),
+]
+JUNK = re.compile(r'(?i)cookie|privacy policy|all rights reserved|subscribe|newsletter|sign up for (our|email)|javascript|skip to|©|terms of (use|service)|careers?|job (opening|posting)|donate now')
+STAFF = re.compile(r'\b(Dr\.|M\.?D\.?|LCSW|LMSW|LMHC|NP|PA-C|Director|Coordinator|Manager)\b')
+
+
+def sentences(t):
+    out = []
+    for line in t.split('\n'):
+        if line.startswith('[page:'): continue
+        for s in re.split(r'(?<=[.!?])\s+(?=[A-Z"“])', line.strip()):
+            s = s.strip(' *#>-|')
+            if 30 <= len(s) <= 320: out.append(s)
+    return out
+
+
+def main():
+    a = sys.argv[1:]; n = int(a[a.index('--cards') + 1]) if '--cards' in a else 60
+    out = os.path.join(ROOT, a[a.index('--out') + 1] if '--out' in a else 'staging/wiki/qfill-qwen/trial-03-windows.json')
+    random.seed(37); cards = []
+    for c in ('broome', 'tioga', 'jefferson'):
+        for r in json.load(open(os.path.join(ROOT, 'masters', c + '.json'), encoding='utf-8')):
+            if r.get('pulled') or not r.get('website') or r.get('qa'): continue
+            if C.HOLDS.search(json.dumps(r, ensure_ascii=False)): continue
+            if C.FENCE.search(' '.join(str(r.get(k) or '') for k in ('name', 'lane', 'sub', 'shelves', 'category'))): continue
+            cards.append(r)
+    random.shuffle(cards); rows = []; done = 0; seen = set()
+    for r in cards:
+        if done >= n: break
+        host = re.sub(r'^https?://(www\.)?', '', r['website']).split('/')[0].lower()
+        if host in seen: continue
+        try: pages = [(u, Q.clean(F.page_text(u) or '')) for u in F.site_pages(r['website'])]
+        except Exception: continue
+        pages = [p for p in pages if len(p[1]) > 300]
+        if not pages: continue
+        seen.add(host); done += 1
+        for key, q, rx in QUESTIONS:
+            rx = re.compile(rx); best = None
+            for u, t in pages:
+                ss = sentences(t)
+                for i, s in enumerate(ss):
+                    if not rx.search(s) or JUNK.search(s) or C.BANNED.search(s) or STAFF.search(s) or C.FENCE.search(s): continue
+                    score = len(rx.findall(s)) * 10 - abs(len(s) - 140) / 40
+                    if best is None or score > best[0]: best = (score, u, s, ' '.join(ss[max(0, i - 1):i + 2]))
+            if best: rows.append({'card': r['id'], 'name': r['name'], 'kind': r.get('category'), 'q': key, 'question': q, 'url': best[1], 'pick': best[2], 'window': best[3]})
+    json.dump(rows, open(out, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    print(done, 'cards with saved pages,', len(rows), 'windows found;', {k: sum(1 for x in rows if x['q'] == k) for k, _, _ in QUESTIONS})
+
+
+if __name__ == '__main__':
+    main()
