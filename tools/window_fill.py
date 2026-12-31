@@ -14,6 +14,24 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import wiki_fill_check as F, wiki_check as C, qwen_fill as Q
 
+def canon(u):
+    u = re.sub(r'[?#].*$', '', (u or '').strip().lower()); u = re.sub(r'^https?://(www\.)?', '', u)
+    return u.rstrip('/')
+
+
+def own_pages(card, host_cards):
+    """The saved pages that are about THIS card, and which pile it is in.
+    'own page'  : the exact address on the card is saved, and it is not the site's front page -> only that page.
+    'own site'  : this card is the only live card on that website -> the whole saved site is about it.
+    'shared'    : a county, hospital or other shared site and the card has no page of its own saved -> nothing is read."""
+    w = card['website']; F.page_text(''); idx = {canon(u): u for u in F._TEXT}
+    c = canon(w); host = c.split('/')[0]
+    if '/' in c and c in idx: return 'own page', [idx[c]]
+    if host_cards.get(host, 0) == 1:
+        return 'own site', F.site_pages(w)
+    return 'shared', []
+
+
 QUESTIONS = [
  ('cost',  'Is it free, and if not, what does it cost?',
   r'(?i)\b(free of charge|no (cost|charge|fee)|at no cost|free (to|for)\b|admission (is|:)|\$\s?\d|costs? \$|fees? (is|are|:)|per (visit|session|class|month|hour|person|day)\b|donation)'),
@@ -48,12 +66,24 @@ def main():
             if C.HOLDS.search(json.dumps(r, ensure_ascii=False)): continue
             if C.FENCE.search(' '.join(str(r.get(k) or '') for k in ('name', 'lane', 'sub', 'shelves', 'category'))): continue
             cards.append(r)
+    allc = [r for c in ('broome', 'tioga', 'jefferson') for r in json.load(open(os.path.join(ROOT, 'masters', c + '.json'), encoding='utf-8')) if not r.get('pulled') and r.get('website')]
+    import collections
+    host_cards = collections.Counter(canon(r['website']).split('/')[0] for r in allc)
+    if '--piles' in a:
+        piles = collections.Counter(); fenced = collections.Counter()
+        for r in allc:
+            if not F.site_pages(r['website']): continue
+            k = own_pages(r, host_cards)[0]; piles[k] += 1
+            if C.HOLDS.search(json.dumps(r, ensure_ascii=False)) or C.FENCE.search(' '.join(str(r.get(x) or '') for x in ('name', 'lane', 'sub', 'shelves', 'category'))): fenced[k] += 1
+        print('cards with saved pages:', sum(piles.values()), dict(piles), '| of those, fenced or held (hand-written only):', dict(fenced)); return
     random.shuffle(cards); rows = []; done = 0; seen = set()
     for r in cards:
         if done >= n: break
         host = re.sub(r'^https?://(www\.)?', '', r['website']).split('/')[0].lower()
         if host in seen: continue
-        try: pages = [(u, Q.clean(F.page_text(u) or '')) for u in F.site_pages(r['website'])]
+        try:
+            pile, urls = own_pages(r, host_cards)
+            pages = [(u, Q.clean(F.page_text(u) or '')) for u in urls]
         except Exception: continue
         pages = [p for p in pages if len(p[1]) > 300]
         if not pages: continue
@@ -66,7 +96,7 @@ def main():
                     if not rx.search(s) or JUNK.search(s) or C.BANNED.search(s) or STAFF.search(s) or C.FENCE.search(s): continue
                     score = len(rx.findall(s)) * 10 - abs(len(s) - 140) / 40
                     if best is None or score > best[0]: best = (score, u, s, ' '.join(ss[max(0, i - 1):i + 2]))
-            if best: rows.append({'card': r['id'], 'name': r['name'], 'kind': r.get('category'), 'q': key, 'question': q, 'url': best[1], 'pick': best[2], 'window': best[3]})
+            if best: rows.append({'card': r['id'], 'name': r['name'], 'kind': r.get('category'), 'pile': pile, 'q': key, 'question': q, 'url': best[1], 'pick': best[2], 'window': best[3]})
     json.dump(rows, open(out, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     print(done, 'cards with saved pages,', len(rows), 'windows found;', {k: sum(1 for x in rows if x['q'] == k) for k, _, _ in QUESTIONS})
 
