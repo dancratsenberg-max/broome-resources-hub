@@ -22,6 +22,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import wiki_harvest as H
 
 _TEXT = {}
+DIRS = set()      # addresses of official directories that may be cited for any card they name
 def page_text(url):
     """text of an address from any Read pages job, or None"""
     if not _TEXT:
@@ -30,6 +31,10 @@ def page_text(url):
             for u, r in json.load(open(ip, encoding='utf-8')).items():
                 if r.get('ok') and r.get('file'):
                     _TEXT.setdefault(u.rstrip('/'), os.path.join(d, r['file']))
+        # official directories saved page by page (tools/dir_fill.py; Deeds's ruling Dec 30): address#page=N -> that page's text
+        for ip in glob.glob(os.path.join(ROOT, 'staging/directories/*/index.json')):
+            d = os.path.dirname(ip); ix = json.load(open(ip, encoding='utf-8')); DIRS.add(ix['url'])
+            for n, fn in ix['pages'].items(): _TEXT.setdefault(ix['url'] + '#page=' + n, os.path.join(d, fn))
     f = _TEXT.get((url or '').rstrip('/'))
     if not f: return None
     t = open(f, encoding='utf-8').read()
@@ -63,6 +68,8 @@ def found(quote, text):
 
 
 def own_site(card, url, masters):
+    page_text('')
+    if any(url.startswith(d + '#page=') for d in DIRS): return True     # an agency's official directory, cited by page
     r = masters.get(card) or {}
     sites = [str(r.get(k) or '') for k in ('website', 'source', 'checked_url')]
     hosts = {H.host(s) for s in sites if s.startswith('http')}

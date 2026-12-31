@@ -97010,7 +97010,18 @@
     "Licensed by the NYS Department of Health as a hospice; operator: Our Lady of Lourdes Memorial Hospital Inc."
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "Do they take Medicaid, Medicare or insurance?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Takes Medicare, Medicaid and many other insurance plans.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=37",
+    "read": "Dec 30, 2026",
+    "words": "The Hospice accepts Medicare and Medicaid, as well as many other insurance plans.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-1210",
@@ -97971,7 +97982,18 @@
   "what_was": "Dental clinic listed in the guide under \"Dentists Accepting Medicaid.\"",
   "source_was": "https://www.nyuhs.org/location-search/uhs-dental-center-binghamton",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+  "qa": [
+   {
+    "q": "Do they take Medicaid, Medicare or insurance?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Takes Medicaid and standard insurance.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=11",
+    "read": "Dec 30, 2026",
+    "words": "Accepts Medicaid, standard insurances.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-12120",
@@ -193021,7 +193043,26 @@
    "Additional services"
   ],
   "checked_url": "https://www.lasmny.org",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): People age 60 and older can apply for a simple will, power of attorney or health care proxy.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=16",
+    "read": "Dec 30, 2026",
+    "words": "Persons age 60 and older may apply for preparation of a simple will, power of attorney, and/or health care proxy.",
+    "own": true
+   },
+   {
+    "q": "Is it free, and if not, what does it cost?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Free legal help for people 60 or older on civil matters.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=22",
+    "read": "Dec 30, 2026",
+    "words": "Free legal services to seniors (60 or older) on a wide range of civil legal matters.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-1430",
@@ -443971,7 +444012,18 @@
   ],
   "checked_url": "https://accordny.com/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "Is it free, and if not, what does it cost?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Most services are low cost or free.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=23",
+    "read": "Dec 30, 2026",
+    "words": "As a nonprofit center, ACCORD offers most of these services at low or no cost.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-20417",
@@ -647203,7 +647255,17 @@
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "607-763-4464",
   "refresh_card": true,
-  "verification": "broomecountyny.gov/transit/bc-lift-ada-reserve (checked Dec 15, 2026; Maxine filing)."
+  "verification": "broomecountyny.gov/transit/bc-lift-ada-reserve (checked Dec 15, 2026; Maxine filing).",
+  "qa": [
+   {
+    "q": "Is it free, and if not, what does it cost?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): $3.00 each way.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=30",
+    "read": "Dec 30, 2026",
+    "words": "$3.00 fare per one-way ride.",
+    "own": true
+   }
+  ]
  },
  {
   "id": "P-25425",
@@ -673014,7 +673076,18 @@
   "town_source": "read from the listing address (Dec 14)",
   "cross_shelved": [
    "state-programs--food"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): People who meet the income limits.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=17",
+    "read": "Dec 30, 2026",
+    "words": "Provides funds used to purchase food to those who meet income eligibility guidelines.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-2600",
@@ -674619,7 +674692,18 @@
   ],
   "checked_url": "https://firstwardaction.org/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "Is it free, and if not, what does it cost?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Labor is free or a small hourly fee, depending on income.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=21",
+    "read": "Dec 30, 2026",
+    "words": "Provides labor free of charge, or for a nominal hourly fee, depending on income.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-26036",
@@ -676919,7 +677003,17 @@
   "fix_note": "Dec 29, 2026: corrected from https://www.aao.org/eyecare-america/volunteer-faqs",
   "website_was": "http://www.aao.org/eyecare-america",
   "description_was": "Eye Care Referrals",
-  "what_was": "Eye Care Referrals"
+  "what_was": "Eye Care Referrals",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): People 18 and older with no insurance or not enough.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=31",
+    "read": "Dec 30, 2026",
+    "words": "Its goal is to provide uninsured and underinsured individuals 18 years and older with access to medical eye exams.",
+    "own": true
+   }
+  ]
  },
  {
   "id": "P-26087",
@@ -683697,7 +683791,17 @@
   "address_was": "Action for Older Persons609 E Main St, Suite 11, Vestal, NY 13850",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): By appointment. The help is free.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=23",
+    "read": "Dec 30, 2026",
+    "words": "Free personal assistance available by appointment.",
+    "own": true
+   }
+  ]
  },
  {
   "id": "P-2624",
@@ -685523,7 +685627,26 @@
   "overview": "Broome County's site has a page titled “OFA Mini-Bus.” The provided site text does not state further details about the service.",
   "checked_url": "https://gobroomecounty.com/transit/ofa-home/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "Is it free, and if not, what does it cost?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Suggested contribution of $2.50 each way. Reservations are required.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=30",
+    "read": "Dec 30, 2026",
+    "words": "Reservations are required; suggested contribution of $2.50 per one-way ride.",
+    "own": true
+   },
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Broome County seniors 60 and older with an Office for Aging ID card.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=30",
+    "read": "Dec 30, 2026",
+    "words": "Provides curb-to-curb transportation service for Broome County seniors aged 60 and older with Office for Aging ID card.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-26287",
@@ -780780,7 +780903,18 @@
    "Geriatric medicine"
   ],
   "checked_url": "https://www.guthrie.org/locations/johnson-city-senior-care-geriatric-medicine",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "qa": [
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): You can refer yourself; providers, agencies and others can refer too.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=8",
+    "read": "Dec 30, 2026",
+    "words": "Self-referrals and referrals from providers, community agencies or individuals are accepted.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-4752",
@@ -786369,7 +786503,18 @@
    "healthcare--primary-care"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "qa": [
+   {
+    "q": "Do they take Medicaid, Medicare or insurance?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Takes select insurance, or you can pay out of pocket.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=10",
+    "read": "Dec 30, 2026",
+    "words": "This program accepts select insurances or patients can pay out of pocket.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-4885",
@@ -789400,7 +789545,18 @@
   "placed_by": "",
   "cross_shelved": [
    "vouchers-and-discounts--senior-discounts"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Drivers age 50 and older.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=13",
+    "read": "Dec 30, 2026",
+    "words": "For drivers age 50 and older; results in a discount on automobile insurance.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-499",
@@ -795544,7 +795700,18 @@
    "medication-and-coverage--hospital-charity-care"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): People with no insurance or not enough, or who worry they cannot pay for their care.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=19",
+    "read": "Dec 30, 2026",
+    "words": "If you do not have health insurance, are uninsured or underinsured, or worry that you may not be able to pay for part or all of your care, we may be able to help.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-5130",
@@ -796435,7 +796602,17 @@
   "website_was": "https://gobroomecounty.com",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): U.S. residents who meet the financial limits and are approved.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=20",
+    "read": "Dec 30, 2026",
+    "words": "Provides hearing aids to individuals who are residents of the United States, meet financial eligibility criteria, and are approved for assistance.",
+    "own": true
+   }
+  ]
  },
  {
   "id": "P-5150",
@@ -805520,7 +805697,18 @@
    "seniors--senior-centers"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Broome County residents age 60 and older. It is free.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=29",
+    "read": "Dec 30, 2026",
+    "words": "The Virtual Senior Center program is available for free to Broome County residents age 60+.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-5350",
@@ -806970,7 +807158,18 @@
    "seniors--lifelong-learning"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Learners over 50.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=29",
+    "read": "Dec 30, 2026",
+    "words": "Life-long learning opportunities promoting discussion and participation for learners over 50 years of age.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-5381",
@@ -809297,7 +809496,18 @@
   ],
   "date_checked": "2026-12-17",
   "placed_by": "",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Per the Broome County Office for Aging directory (January 2026): Volunteers age 55 and older.",
+    "src": "https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=33",
+    "read": "Dec 30, 2026",
+    "words": "This program which operates through AmeriCorps Seniors matches volunteers aged 55 and older with volunteer opportunities in the community.",
+    "own": true
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-5440",
