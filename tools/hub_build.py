@@ -21,7 +21,10 @@ import glob, html, csv, html, json, os, re, sys
 
 FIELDS_EXTRA = ['qa', 'qa_ask', 'internal_note', 'entry_note', 'shelves', 'date_checked', 'placed_by', 'overview', 'services', 'checked_url', 'fill_note',
                 'official', 'website_status', 'website_check', 'verification', 'added', 'town_source', 'pulled', 'website_was', 'website_parent', 'hide_street',
-                'side_doors', 'search_refresh', 'pulled_was', 'email_source', 'name_was', 'hours_source', 'address_source']
+                'side_doors', 'search_refresh', 'pulled_was', 'email_source', 'name_was', 'hours_source', 'address_source',
+                # Dec 31 Sarge (Tally's phone test): crew-only fields that were shipping in public listings.json
+                'fix_note', 'refresh_card', 'sarge_note', 'hold_note', 'pulled_note', 'verify_status', 'source_note', 'shelf_source',
+                'hours_note', 'website_source', 'hours_checked', 'source_url', 'address_note', 'pull_reason', 'merged_into', 'dir', 'dir_edition', 'dir_page']
 
 GENERIC_WHAT = re.compile(r'^(Park( and picnic area)?|Listing from|Listed under|Business listed|Retail|Restaurant|Food service establishment|Health clinic|Apartment complex|Mobile home park)\b|^[^.]{0,70}\.?$', re.I)
 
