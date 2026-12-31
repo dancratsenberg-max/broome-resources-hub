@@ -12,6 +12,7 @@ python3 tools/install_private_session.py .
 python3 tools/cat_sweep.py
 python3 tools/asked_from_masters.py /tmp/asked_rows.json && python3 tools/asked_build.py . /tmp/asked_rows.json staging/wiki/qfill-returns/rule-rows.json --rules staging/wiki/qfill-returns/RULES.json --date "$D" --install
 python3 tools/ga_tag.py; python3 tools/ga_tag.py --check
+if grep -lE "741741|838255|273-?8255|Veterans press 1|Veterans Crisis Line" sites/*/index.html; then echo "BANNED crisis number on a home page (listed above). Fix before pushing."; exit 1; fi
 python3 tools/staff_names.py
 python3 tools/match/build_match.py
 git checkout -- sites/*/place/h 2>/dev/null; git clean -fdq sites/*/place/h

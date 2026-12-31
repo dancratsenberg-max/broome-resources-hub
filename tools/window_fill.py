@@ -63,6 +63,7 @@ def main():
     for c in ('broome', 'tioga', 'jefferson'):
         for r in json.load(open(os.path.join(ROOT, 'masters', c + '.json'), encoding='utf-8')):
             if r.get('pulled') or not r.get('website') or r.get('qa'): continue
+            if '--cat' in a and a[a.index('--cat') + 1].lower() not in ' '.join(str(x) for x in [r.get('category'), r.get('sub')] + list(r.get('shelves') or [])).lower(): continue
             if C.HOLDS.search(json.dumps(r, ensure_ascii=False)): continue
             if C.FENCE.search(' '.join(str(r.get(k) or '') for k in ('name', 'lane', 'sub', 'shelves', 'category'))): continue
             cards.append(r)
