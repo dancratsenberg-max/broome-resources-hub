@@ -99,6 +99,8 @@ def main():
     qs = [x for x in qs if not re.search(r'(?i)before my first appointment|after 5|are full', x['q'])]   # these draw crisis numbers or rules
     cards = [r for r in csv.DictReader(open(os.path.join(ROOT, 'staging/wiki/qfill-safety/cards.csv'), encoding='utf-8'))
              if r['kind'] in fam['kinds'] and r.get('website')]
+    # cards with the most of their own pages saved go first: one saved home page rarely answers anything (trial 1, Dec 30)
+    cards.sort(key=lambda r: -len(F.site_pages(r['website'])))
     model = pick_model(); print('model:', model, '| family:', family, '| questions:', len(qs))
     rows, done, t0, stats = [], 0, time.time(), {'answers kept': 0, 'said NONE': 0, 'thrown out: not on the page': 0, 'thrown out: rule': 0}
     for r in cards:
