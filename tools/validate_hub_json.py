@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""validate_hub_json.py: the front-door check for any JSON headed to Sarge (Sarge, Dec 31 2026).
+"""validate_hub_json.py: the front-door check for any JSON headed for the site (Dec 31 2026).
 
-REPORT ONLY. It never writes, commits or pushes anything. Sarge and Antigravity run this same copy.
+REPORT ONLY. It never writes, commits or pushes anything. Every checker runs this same copy.
 
   python3 tools/validate_hub_json.py FILE.json [FILE.json ...]      exit 0 = clean, 1 = problems to fix, 2 = not JSON
 
@@ -9,12 +9,12 @@ What it checks, anywhere in the file (any nesting):
   1. It parses as JSON.
   2. Every address field (url, source_url, src, website, link, href) is a full https page, not a bare domain.
      "https://ny.gov" fails; "https://dos.ny.gov/know-your-rights" passes.
-  3. No Dan's-hold names or domains (RISE, A New Hope Center, VACJC); CVAC stays off answers too.
+  3. No held listings (see tools/hub_rules.py).
      A block list inside the file itself (keys hold_ids, hold_entities_and_domains, hold_flags, crisis_tokens,
      global_hard_blocks) is read as a list, not as content, and is compared with the real holds instead.
   4. No banned crisis numbers anywhere (741741, 838255, 800-273-8255, Veterans Crisis Line, Crisis Text Line),
-     and no 911/988 in answer text (only Sarge's crisis boxes carry those).
-  5. Fenced lanes (DV, shelter, overdose, suicide ...) are WARNINGS: Sarge writes those by hand.
+     and no 911/988 in answer text (only the hand-written crisis boxes carry those).
+  5. Fenced lanes (DV, shelter, overdose, suicide ...) are WARNINGS: those are written by hand.
   6. Each answer, rule or block carries a date (as_of_date / date / read / date_checked) and a check flag
      (verification_status / status / marks / verdict). Anything still marked needs_*, pending, unverified,
      or listed in remaining_checks is reported as not signed off.
@@ -22,7 +22,7 @@ What it checks, anywhere in the file (any nesting):
   8. Rule rows (with "words" + "url") need words of at least 8 words, a scope, and a source.
 
 It does NOT prove the words are on the page. That test runs later in asked_build / qa_load against the saved
-copy of the page (Read pages). This file only stops the obvious problems before they reach Sarge.
+copy of the page (Read pages). This file only stops the obvious problems before they go any further.
 """
 import sys, json, re, pathlib
 from urllib.parse import urlparse
@@ -83,9 +83,9 @@ def walk(node, path, out, ctx):
         if SITE_BLOCK.search(node): out['errors'].append(f'{path}: hold or blocked org named: {SITE_BLOCK.search(node).group(0)}')
         if last in TEXT_KEYS:
             m = CRISIS.search(node)
-            if m: out['errors'].append(f'{path}: {m.group(0)} in answer text (crisis numbers go only in Sarge\'s crisis boxes)')
+            if m: out['errors'].append(f'{path}: {m.group(0)} in answer text (crisis numbers go only in the hand-written crisis boxes)')
             f = FENCED.search(node)
-            if f: out['warnings'].append(f'{path}: fenced lane ({f.group(0)}): Sarge writes this by hand')
+            if f: out['warnings'].append(f'{path}: fenced lane ({f.group(0)}): written by hand')
 
 
 def check_unit(d, path, out, ctx):
@@ -125,13 +125,13 @@ def check_file(fp):
         listed = [str(x) for x in ctx['file_holds']]
         extra = [x for x in listed if not HOLDS.search(x)]
         missing = [n for n in REAL_HOLD_NAMES if not any(n.lower() == x.lower() for x in listed)]
-        if extra: out['warnings'].append('hold list in this file names things that are NOT Dan\'s holds (Deeds, Dec 31): ' + ', '.join(extra))
+        if extra: out['warnings'].append('hold list in this file names things that are not on the hold list: ' + ', '.join(extra))
         if missing: out['warnings'].append('hold list in this file is missing: ' + ', '.join(missing))
     print(f'\n== {fp}  ({ctx["units"]} answers/rules checked)')
     for label, key in (('PROBLEM', 'errors'), ('NOT SIGNED OFF', 'notsigned'), ('warning', 'warnings')):
         for line in dict.fromkeys(out[key]): print(f'  {label}: {line}')
     clean = not out['errors'] and not out['notsigned']
-    print('  CLEAN: ready for Sarge' if clean else f'  -> {len(out["errors"])} problem(s), {len(out["notsigned"])} not signed off. Fix and run again.')
+    print('  CLEAN: ready to hand off' if clean else f'  -> {len(out["errors"])} problem(s), {len(out["notsigned"])} not signed off. Fix and run again.')
     return 0 if clean else 1
 
 
