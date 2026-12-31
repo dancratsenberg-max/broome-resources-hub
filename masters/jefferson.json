@@ -15281,8 +15281,8 @@
   "category": "Fire departments",
   "county": "Jefferson",
   "town": "Clayton",
-  "address": "401 Mary St, Clayton, NY 13624-1140",
-  "phone": "315-686-5731; Fax (315) 686-2199",
+  "address": "855 Graves Street, Clayton, NY 13624",
+  "phone": "315-686-5731",
   "source": "http://www.claytonfiredepartment.org",
   "description": "Clayton Fire Company — 'Welcome to the Clayton Fire Company. This is the official website of the Clayton Volunteer Fire Department, Inc., a 501(c)4 non-profit organization. We've been proudly serving Clayton, NY and surrounding communities since 1886, and joined forces with the Depauville V.F.D. in 2023 to form the Town of Clayton Fire Department, which is operationally managed by the Town of Clayton Fire District.' The station is at 855 Graves St., Clayton, NY 13624 (phone 315-686-5731, fax 315-686-2199; 'For Emergencies Dial 911'), and the site links to its member roster, line officers, and",
   "hours": "",
@@ -15306,7 +15306,7 @@
    "government-and-public-services--fire-departments",
    "volunteering-and-giving--volunteer-fire-and-ems"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "checked_url": "https://www.claytonfiredepartment.org/",
   "fill_note": "detail read from the org's own site",
@@ -15332,7 +15332,10 @@
   "shelves_was": [
    "government-and-public-services--fire-departments"
   ],
-  "fix_note": " Dec 27: cross-shelved to Volunteer fire & EMS (Sarge; \"Volunteer\" is in its own registered name)."
+  "fix_note": "Dec 31 (Clara job 1, from https://www.claytonfiredepartment.org/non-emergency-contact.html): Card address was 401 Mary St (Clayton Town Hall/Court); Station 1 is at 855 Graves Street per official non-emergency contact page.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "address_was": "401 Mary St, Clayton, NY 13624-1140"
  },
  {
   "id": "JE-0435",
@@ -38905,7 +38908,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "175 Arsenal Street, County Government Building, Watertown, NY 13601",
-  "phone": "(315) 785-3283; Fax (315) 785-5182",
+  "phone": "(315) 785-3283",
   "source": "https://www.jeffersoncountyny.gov/departments/CommunityServices",
   "description": "Outreach Programs",
   "hours": "",
@@ -38928,11 +38931,15 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.jeffersoncountyny.gov/departments/CommunityServices",
-  "entry_note": "Job 5 phone fixes Dec 22"
+  "entry_note": "Job 5 phone fixes Dec 22",
+  "phone_was": "(315) 785-3283; Fax (315) 785-5182",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/departments/CommunityServices): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "JE-10015",
@@ -42458,7 +42465,7 @@
   "county": "Jefferson",
   "town": null,
   "address": "",
-  "phone": "(315) 434-9161; Fax (315) 437-6013",
+  "phone": "315-434-9161",
   "source": "https://www.5dds.org",
   "description": "Dental care referrals service",
   "hours": "",
@@ -42481,10 +42488,14 @@
   "shelves": [
    "dental-vision-and-hearing--dentists"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "checked_url": "https://www.5dds.org/about/contact/",
-  "entry_note": "Job 5 phone fixes Dec 22"
+  "entry_note": "Job 5 phone fixes Dec 22",
+  "phone_was": "(315) 434-9161; Fax (315) 437-6013",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.5dds.org/about/contact/): Removed fax number (315-437-6013) from phone field; voice number verified on 5DDS Contact Us page."
  },
  {
   "id": "JE-10104",
@@ -43187,7 +43198,7 @@
   "county": "Jefferson",
   "town": null,
   "address": "",
-  "phone": "(315) 434-9161; Fax (315) 437-6013",
+  "phone": "315-434-9161",
   "source": "https://www.5dds.org",
   "description": "Practitioner complaints service",
   "hours": "",
@@ -43210,10 +43221,14 @@
   "shelves": [
    "dental-vision-and-hearing--dentists"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "checked_url": "https://www.5dds.org/about/contact/",
-  "entry_note": "Job 5 phone fixes Dec 22"
+  "entry_note": "Job 5 phone fixes Dec 22",
+  "phone_was": "(315) 434-9161; Fax (315) 437-6013",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.5dds.org/about/contact/): Removed fax number (315-437-6013) from phone field; voice number verified on 5DDS Contact Us page."
  },
  {
   "id": "JE-10123",
@@ -50423,7 +50438,7 @@
  {
   "id": "JE-10300",
   "name": "Advance on your Paycheck",
-  "category": "Counseling",
+  "category": null,
   "county": "Jefferson",
   "town": null,
   "address": "391 San Antonio Rd, 3rd Floor, Mountain View, CA 94040-1213",
@@ -50432,8 +50447,8 @@
   "description": "Personal Financial Counseling",
   "hours": "",
   "schedule": null,
-  "lane": "Mental Health",
-  "sub": "Counseling",
+  "lane": null,
+  "sub": null,
   "delivery": null,
   "title": "Advance on your Paycheck",
   "what": "Personal Financial Counseling",
@@ -50448,16 +50463,25 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "mental-health--counseling"
+   "banking-and-personal-finance--lending-institutions"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "EarnIn offers a service called Beyond Cash Advance. The site describes it as a way to get paid early, including getting paid today for work already completed.",
   "services": [
    "Early payday"
   ],
   "checked_url": "https://www.earnin.com/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "mental-health--counseling"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.earnin.com/products/access-earnings): Wrong shelf: EarnIn (\"Advance on your Paycheck\") is a commercial earned-wage-access app, not mental-health--counseling. Closest existing shelf in masters is banking-and-personal-finance--lending-insti",
+  "category_was": "Counseling",
+  "lane_was": "Mental Health",
+  "sub_was": "Counseling"
  },
  {
   "id": "JE-10301",
@@ -51070,7 +51094,7 @@
  {
   "id": "JE-10315",
   "name": "Credit and Debt Counseling",
-  "category": "Counseling",
+  "category": null,
   "county": "Jefferson",
   "town": null,
   "address": "",
@@ -51079,8 +51103,8 @@
   "description": "Service Cost Payment Assistance",
   "hours": "",
   "schedule": null,
-  "lane": "Mental Health",
-  "sub": "Counseling",
+  "lane": null,
+  "sub": null,
   "delivery": null,
   "title": "Credit and Debt Counseling",
   "what": "Service Cost Payment Assistance",
@@ -51095,10 +51119,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "mental-health--counseling",
-   "money-bills-and-benefits--debt-and-credit-help"
+   "money-bills-and-benefits--debt-and-credit-help",
+   "money-bills-and-benefits--financial-counseling"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "The Financial Counseling Association of America (FCAA) is a group of nonprofit credit counseling agencies that help people explore options for managing debt. Credit counseling includes reviewing a budget, discussing repayment of unsecured debts, and setting financial goals.",
   "services": [
@@ -51110,7 +51134,17 @@
    "Financial education"
   ],
   "checked_url": "https://fcaa.org/debt-counseling/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "mental-health--counseling",
+   "money-bills-and-benefits--debt-and-credit-help"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://fcaa.org/debt-counseling/): Remove mental-health--counseling; this is FCAA credit and debt counseling (keep money-bills-and-benefits--debt-and-credit-help and add money-bills-and-benefits--financial-counseling).",
+  "category_was": "Counseling",
+  "lane_was": "Mental Health",
+  "sub_was": "Counseling"
  },
  {
   "id": "JE-10316",
@@ -89875,7 +89909,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "1398 Gotham St, Watertown, NY 13601",
-  "phone": "(315) 788-7323; Fax (315) 788-9653",
+  "phone": "(315) 788-7323",
   "source": "hospiceofjefferson.org",
   "description": "Hospice founded in 1985 providing specialized end-of-life care and comfort at home or in its 12-bedroom Hospice Residence in Watertown; short-term respite care of up to five days is available for hospice patients to give caretakers relief.",
   "hours": "",
@@ -89898,7 +89932,7 @@
   "shelves": [
    "rehabilitation-and-daily-care--hospice"
   ],
-  "date_checked": "2026-12-18",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health facility list",
@@ -89930,7 +89964,10 @@
    "12-bedroom Hospice Residence",
    "Respite stays up to five days",
    "Nursing, social work, therapy and counseling"
-  ]
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersonhospice.org/about-hospice/employment-opportunities): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-1878",
@@ -115038,7 +115075,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "1571 Washington St, Watertown, NY 13601-9346",
-  "phone": "315-782-7330; Fax (315) 782-5773",
+  "phone": "(315) 782-7330",
   "source": "",
   "description": "Watertown Pediatrics — the practice now operates as Pediatric Wellness of Northern New York (Pediatric Wellness of NNY), 19474 Howell Drive, Watertown; its own site closes with 'We honor our history with the legacy of Watertown Pediatrics' and carries the listing's phone number. The practice provides 'Whole-child medical care with a neurodivergent-informed lens.' Its Neuro Crew program: 'Empowering neurodivergent children and families for Pediatric Wellness of NNY established patients with collaborative care, creative strategies, and a community that understands... Our mission is to deliver ev",
   "hours": "Office hours Mon–Fri 8:00am–4:30pm; 'An on-call nurse is available after 4:30pm to answer any non-emergency questions. For Life-Threatening Emergencies Call 911'",
@@ -115087,7 +115124,7 @@
   "shelves": [
    "healthcare--pediatrics"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Medicaid enrolled provider listing",
@@ -115105,7 +115142,10 @@
    ]
   },
   "phone_was": "315-782-7330",
-  "entry_note": "Fax org-match Dec 22"
+  "entry_note": "Fax org-match Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.pediatricwellnessnny.com/about-us): Removed fax number (315-782-5773) from phone field; note practice renamed to Pediatric Wellness of NNY and moved to 19474 Howell Dr., Watertown, NY 13601."
  },
  {
   "id": "JE-2464",
@@ -118612,7 +118652,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "830 Washington St, Watertown, NY 13601-4034",
-  "phone": "315-785-4000; Fax (315) 779-6678",
+  "phone": "315-785-4000",
   "source": "https://www.samaritanhealth.com",
   "description": "290-bed not-for-profit community medical center in Watertown offering a full spectrum of inpatient and outpatient care, from primary and emergency care to cancer treatment, neonatal intensive care, behavioral health and addiction services and imaging; Samaritan also runs Samaritan Keep Home (272-bed long-term care) and Samaritan Summit Village (288-bed long-term care and assisted living).",
   "hours": "",
@@ -118635,7 +118675,7 @@
   "shelves": [
    "healthcare--hospitals"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health facility list",
@@ -118661,7 +118701,10 @@
   },
   "phone_was": "+13157854000",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Fax recovery seating Dec 22"
+  "entry_note": "Fax recovery seating Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://samaritanhealth.com/locations): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "JE-2540",
@@ -147095,7 +147138,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "53-59 Public Square #301, Watertown, NY 13601",
-  "phone": "315-782-2141; Fax (315) 782-5123",
+  "phone": "315-782-2141",
   "source": "",
   "description": "Hospital or emergency care facility in Watertown",
   "hours": "",
@@ -147118,7 +147161,7 @@
   "shelves": [
    "healthcare--family-and-internal-medicine"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "Federal NPI provider registry (CMS NPPES)",
@@ -147146,7 +147189,10 @@
   "phone_was": "+13157822141",
   "date_checked_was": "2026-12-14",
   "website_check": "found Dec 2026 no-website pass, own source: https://watertowninternists.com/",
-  "sarge_note": "Card number is the practice fax (Otis Dec 26)."
+  "sarge_note": "Card number is the practice fax (Otis Dec 26).",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.watertowninternists.com/PatientPortal/MyPractice.aspx?LType=10&UCID=%7BC3CCA388-41C5-4692-BCEF-D3CC43A7A890%): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-3227",
@@ -187590,7 +187636,7 @@
   "town": "Mannsville",
   "address": "Mannsville, NY 13601",
   "phone": "(315)767-6496",
-  "source": "",
+  "source": "https://www.capcjc.org/programs/head-start/center-locations/",
   "description": "Community Action Planning Council of Jefferson County runs Head Start & Pre-K, a preschool program for eligible children ages 3 and 4 in Jefferson County, and a Child Care Resource Center with resources and support for parents, families, and early childhood professionals throughout Jefferson and Lewis County.",
   "hours": "",
   "schedule": null,
@@ -187612,7 +187658,7 @@
   "shelves": [
    "child-care-children-and-youth--preschool"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS OCFS child care registry",
@@ -187625,7 +187671,11 @@
    ]
   },
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.capcjc.org/programs/head-start/center-locations"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.capcjc.org/programs/head-start/center-locations",
+  "source_was": "",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.capcjc.org/programs/head-start/center-locations/): Filled missing source URL from CAPC Head Start Center Locations page (note: Mannsville site is not listed among current centers; verify if merged into South Jeff / Adams Center at 13180 US Route 11)."
  },
  {
   "id": "JE-4342",
@@ -188469,7 +188519,7 @@
   "town": "Carthage",
   "address": "226 North School St, Carthage, NY 13619",
   "phone": "(315)493-0411",
-  "source": "",
+  "source": "https://www.capcjc.org/programs/head-start/center-locations/",
   "description": "Community Action Planning Council of Jefferson County runs Head Start & Pre-K, a preschool program for eligible children ages 3 and 4 in Jefferson County, and a Child Care Resource Center with resources and support for parents, families, and early childhood professionals throughout Jefferson and Lewis County.",
   "hours": "",
   "schedule": null,
@@ -188491,7 +188541,7 @@
   "shelves": [
    "child-care-children-and-youth--preschool"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS OCFS child care registry",
@@ -188508,7 +188558,11 @@
   "what_was": "Community Action Planning Council of Jefferson County runs Head Start & Pre-K, a preschool program for eligible children ages 3 and 4 in Jefferson County, and a Child Care Resource Center with resources and support for parents, families, and early childhood professionals throughout Jefferson and Lewis County.",
   "date_checked_was": "2026-12-14",
   "entry_note": "READY lane RL4 Dec 22",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.capcjc.org/programs/head-start/center-locations"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.capcjc.org/programs/head-start/center-locations",
+  "source_was": "",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.capcjc.org/programs/head-start/center-locations/): Filled missing source URL from CAPC Head Start Center Locations page; Carthage Center address confirmed."
  },
  {
   "id": "JE-4369",
@@ -188668,7 +188722,7 @@
   "town": "Dexter",
   "address": "Dexter, NY 13634",
   "phone": "(315)639-3600",
-  "source": "",
+  "source": "https://www.capcjc.org/programs/head-start/center-locations/",
   "description": "Community Action Planning Council of Jefferson County runs Head Start & Pre-K, a preschool program for eligible children ages 3 and 4 in Jefferson County, and a Child Care Resource Center with resources and support for parents, families, and early childhood professionals throughout Jefferson and Lewis County.",
   "hours": "",
   "schedule": null,
@@ -188690,7 +188744,7 @@
   "shelves": [
    "child-care-children-and-youth--preschool"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS OCFS child care registry",
@@ -188703,7 +188757,11 @@
    ]
   },
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.capcjc.org/programs/head-start/center-locations"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.capcjc.org/programs/head-start/center-locations",
+  "source_was": "",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.capcjc.org/programs/head-start/center-locations/): Filled missing source URL from CAPC Head Start Center Locations page; exact street address is 415 East Grove Street, Dexter."
  },
  {
   "id": "JE-4375",
@@ -188862,7 +188920,7 @@
   "town": "Evans Mills",
   "address": "Evans Mills, NY 13637",
   "phone": "(315)629-4331",
-  "source": "",
+  "source": "https://www.capcjc.org/programs/head-start/center-locations/",
   "description": "Community Action Planning Council of Jefferson County runs Head Start & Pre-K, a preschool program for eligible children ages 3 and 4 in Jefferson County, and a Child Care Resource Center with resources and support for parents, families, and early childhood professionals throughout Jefferson and Lewis County.",
   "hours": "",
   "schedule": null,
@@ -188884,7 +188942,7 @@
   "shelves": [
    "child-care-children-and-youth--preschool"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS OCFS child care registry",
@@ -188897,7 +188955,11 @@
    ]
   },
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.capcjc.org/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.capcjc.org/",
+  "source_was": "",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.capcjc.org/programs/head-start/center-locations/): Filled missing source URL from CAPC Head Start Center Locations page; exact street address is 8442 S Main Street, Evans Mills."
  },
  {
   "id": "JE-4383",
@@ -192249,7 +192311,17 @@
   },
   "cross_shelved": [
    "starting-from-zero--clothes"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Teens who can't afford prom clothes.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "prom attire for under-resourced teens through Cinderella and Prince Charming's Closet."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-4476",
@@ -192343,7 +192415,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "1000 Coffeen Street, Watertown, NY 13601",
-  "phone": "(315) 786-3651; Fax (315) 786-3679",
+  "phone": "(315) 786-3651",
   "source": "https://jeffersoncountyny.gov/Theworkplace",
   "description": "Public computer access: American Job Center resource room with free computers (Microsoft Office), printer/copier and customer telephone for job search and unemployment claims (beyond-library computer access).",
   "hours": "Mon–Fri 8:30 a.m.–4:30 p.m. (arrive by 3:30 p.m. to register — the first appointment takes about 45–60 minutes).",
@@ -192369,7 +192441,7 @@
    "starting-from-zero--computers-printing-and-charging",
    "employment-and-careers--unemployment-assistance"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "Jefferson County's one-stop Career Center (American Job Center) — the in-person door for job search and for NYS DOL re-employment programs. \"For any questions related to the New York State Department of Labor Re-employment Programs please call: 315-786-3651\". Free. Checked December 2026.",
   "services": [
@@ -192396,7 +192468,9 @@
    "public-facilities-and-utilities--public-computers",
    "starting-from-zero--computers-printing-and-charging"
   ],
-  "refresh_card": true
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/Theworkplace): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-4479",
@@ -192475,7 +192549,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "544 Newell St, Watertown, NY 13601",
-  "phone": "(315) 785-7772; (315) 785-7778; Fax 315-755-9379",
+  "phone": "(315) 785-7772; (315) 785-7778",
   "source": "City of Watertown 2026 CitiBus schedule PDF and FAQ",
   "description": "Community transportation: City of Watertown fixed-route bus service plus paratransit for riders with disabilities.",
   "hours": "Mon–Fri 7 AM–6 PM (last bus 5:40 PM); Sat 9:40 AM–5:30 PM (last bus 5 PM); no Sunday service. No service New Year's Day, Memorial Day, Independence Day, Labor Day, Thanksgiving or Christmas. Regular service Dec 24 and Dec 31.",
@@ -192498,7 +192572,7 @@
   "shelves": [
    "transportation-and-getting-around--public-buses-and-bus-stops"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "phone_was": "(315) 785-7772",
   "what_was": "Community transportation: City of Watertown fixed-route bus service plus paratransit for riders with disabilities.",
@@ -192506,7 +192580,10 @@
   "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | Homepage pile B (Frank fill) Dec 20 Sarge | READY lane RL4 Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
   "hours_was": "Fixed route Mon–Fri 7 AM–6:15 PM; Sat 9:40 AM–5:35 PM. Office Mon–Fri 7 AM–3 PM. No service Christmas Day or New Year's Day; regular service Dec 24 and Dec 31.",
   "source_was": "https://www.watertown-ny.gov",
-  "date_checked_was": "2026-12-18"
+  "date_checked_was": "2026-12-18",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.watertown-ny.gov/directory): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-4481",
@@ -192720,7 +192797,17 @@
     }
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "What does it cost?",
+    "a": "Free, for federal and state returns.",
+    "src": "https://www.capcjc.org/programs/",
+    "read": "Dec 31, 2026",
+    "words": "provide free assistance in filing Federal and State income tax forms."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-4486",
@@ -193362,7 +193449,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "215 Washington Street, Suite 202, Watertown, NY 13601",
-  "phone": "315-955-6700; Fax (315) 735-9118",
+  "phone": "315-955-6700 or 877-777-6152",
   "source": "https://www.lasmny.org",
   "description": "Record sealing / expungement assistance: free civil legal aid for low-income Jefferson County residents; the legal aid organization serving Jefferson County for criminal-record relief (CPL 160.59 / Clean Slate) and related civil legal help - HelpLine 1-877-777-6152",
   "hours": "Monday-Thursday 8:30 am to 5:00 pm",
@@ -193385,7 +193472,7 @@
   "shelves": [
    "legal-help-and-rights--legal-aid"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Legal Aid Society of Mid-New York provides free civil legal aid and support. Its services include assistance through projects focused on older adults, victims, disability advocacy, tenant defense, foreclosure prevention, and agricultural workers.",
   "services": [
@@ -193401,7 +193488,9 @@
   "refresh_card": true,
   "phone_was": "315-955-6700",
   "date_checked_was": "2026-12-14",
-  "entry_note": "502 build pass Dec 22"
+  "entry_note": "502 build pass Dec 22",
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://nycourts.gov/LegacyPDFS/courts/5jd/LegalServiceProviders_5thJD.pdf): Removed fax number (315-735-9118) from phone field; Watertown office line verified on 5th JD directory and helpline 877-777-6152 on NYS DOH directory."
  },
  {
   "id": "JE-4501",
@@ -193410,7 +193499,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "1575 Washington St, Watertown, NY 13601",
-  "phone": "(315) 779-5060; Fax (315) 779-6678",
+  "phone": "(315) 779-5060",
   "source": "https://www.samaritanhealth.com",
   "description": "DWI assessment - clinical screening and assessment services for the impaired driving offender; Samaritan Medical Center is listed for Jefferson County in the OASAS provider search under Providers of Clinical Screening and Assessment Services for the Impaired Driving Offender (screening line (315) 786-7332). Samaritan Addiction Services is at the same address, (315) 779-5074.",
   "hours": "",
@@ -193433,7 +193522,7 @@
   "shelves": [
    "addiction-and-recovery--assessment-and-referral"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Office of Mental Health program directory",
@@ -193448,7 +193537,10 @@
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "(315) 779-5060",
   "date_checked_was": "2026-12-14",
-  "entry_note": "502 build pass Dec 22"
+  "entry_note": "502 build pass Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://samaritanhealth.com/service/behavioral-health): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "JE-4502",
@@ -197867,7 +197959,17 @@
      "date": "2026-12-15"
     }
    ]
-  }
+  },
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "Trained staff help you find registered child care in Jefferson and Lewis counties, with what it costs and who has openings.",
+    "src": "https://www.capcjc.org/programs/",
+    "read": "Dec 31, 2026",
+    "words": "current lists are available for locations of care, cost per family, openings available in Jefferson and Lewis Counties."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-4600",
@@ -198112,7 +198214,38 @@
    "facts": [
     "Licensed by the NYS Department of Health as a hospital; operator: Samaritan Medical Center."
    ]
-  }
+  },
+  "qa": [
+   {
+    "q": "What does it cost?",
+    "a": "Free.",
+    "src": "https://samaritanhealth.com/service/maternity/maternity-classes/",
+    "read": "Dec 31, 2026",
+    "words": "This free series is offered every month for moms-to-be and their partners."
+   },
+   {
+    "q": "When should I go?",
+    "a": "The childbirth class is best around the seventh month, after 28 weeks.",
+    "src": "https://samaritanhealth.com/service/maternity/maternity-classes/",
+    "read": "Dec 31, 2026",
+    "words": "should ideally be taken near the seventh month of pregnancy (after 28 weeks)"
+   },
+   {
+    "q": "Where is it?",
+    "a": "The Car-Freshner Center for Women and Children, off Sherman Street at the back of the hospital. Press the intercom at the main doors, then take the elevator to the 3rd floor.",
+    "src": "https://samaritanhealth.com/service/maternity/maternity-classes/",
+    "read": "Dec 31, 2026",
+    "words": "You will enter the main doors and hit the intercom button to tell the staff you are here, then proceed to the elevators to the 3rd floor."
+   },
+   {
+    "q": "What should I bring or have ready?",
+    "a": "Your support person, and your 28-week paperwork if you want help filling it out.",
+    "src": "https://samaritanhealth.com/service/maternity/maternity-classes/",
+    "read": "Dec 31, 2026",
+    "words": "Feel free to bring your 28-week paperwork; we can also help you fill that out."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-4609",
@@ -199422,7 +199555,17 @@
   "placed_by": "",
   "hours_was": "Saturdays 9:00 AM–12:00 PM",
   "hours_note": "Another day by appointment. Behind St. John's Church, LaFargeville.",
-  "entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)"
+  "entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
+  "qa": [
+   {
+    "q": "Where is it?",
+    "a": "36923 NYS Route 180, LaFargeville, in the old parish center behind St. John's Church.",
+    "src": "https://stmarysclayton.org/community-outreach",
+    "read": "Dec 31, 2026",
+    "words": "Located behind St. John's Church in the former parish center"
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-4643",
@@ -200903,7 +201046,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "175 Arsenal Street, Watertown, NY 13601",
-  "phone": "(315) 785-3053; Fax (315) 785-3371",
+  "phone": "(315) 785-3053",
   "source": "https://co.jefferson.ny.us/departments/DistrictAttorney",
   "description": "Elder justice - District Attorney: investigates and prosecutes crimes on behalf of older adults; coordinates with social workers to provide counseling.",
   "hours": "8:30 a.m. - 4:30 p.m.; 8:00 a.m. - 4:00 p.m. (July - August)",
@@ -200926,7 +201069,7 @@
   "shelves": [
    "professional-and-business-services--attorneys"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Office of Mental Health program directory",
@@ -200945,7 +201088,8 @@
   ],
   "phone_was": "(315) 785-3053",
   "refresh_card": true,
-  "fix_note": "Dec 27 Sarge: second line carried over from merged duplicate JE-7350 (Juno caution 2)."
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/departments/DistrictAttorney): Removed fax number from phone field; voice number verified live on provider page.",
+  "search_refresh": true
  },
  {
   "id": "JE-4680",
@@ -201118,7 +201262,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "175 Arsenal St, 2nd Floor, Watertown, NY 13601",
-  "phone": "(315) 785-3086; Fax (315) 785-3356",
+  "phone": "(315) 785-3086",
   "source": "jeffersoncountyny.gov Veterans; 211 CNY Feb 24, 2026",
   "description": "Veterans benefits - Veterans Service Agency: eligibility information and help applying for VA and local benefits for veterans, their dependents, and survivors.",
   "hours": "Mon–Fri 9 AM–5 PM Sept–June; 8:30 AM–4 PM July–Aug",
@@ -201142,7 +201286,7 @@
    "veterans--veterans",
    "government-and-public-services--county-offices"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Office of Mental Health program directory",
@@ -201183,7 +201327,7 @@
    "veterans--veterans"
   ],
   "refresh_card": true,
-  "fix_note": "Dec 28 2026: also on County offices."
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/media/Office%20for%20Aging/guide-to-services-2026.pdf#page=7): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "JE-4685",
@@ -201522,7 +201666,30 @@
   "phone_was": "(315) 786-3720",
   "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): jeffersoncountyny.gov home health",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "Nurses, home health aides, physical and occupational therapy, a social worker, a dietitian and case management, at home.",
+    "src": "https://www.jeffersoncountyny.gov/departments/publichealth/home-healthcare-services",
+    "read": "Dec 31, 2026",
+    "words": "nursing, home health aides, physical therapy, occupational therapy, medical social worker, registered dietitian and case management"
+   },
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Anyone can refer you. If you have Medicare, your doctor also has to fill out a Face to Face Encounter form. Both forms are on the county page.",
+    "src": "https://www.jeffersoncountyny.gov/departments/publichealth/home-healthcare-services",
+    "read": "Dec 31, 2026",
+    "words": "If the client being referred has Medicare, then a Face to Face Encounter form is required."
+   },
+   {
+    "q": "What if I need them after hours?",
+    "a": "A nurse is on call 24 hours a day.",
+    "src": "https://www.jeffersoncountyny.gov/departments/publichealth/home-healthcare-services",
+    "read": "Dec 31, 2026",
+    "words": "24 hour on-call nurse to address patient issues, take referrals and provide guidance."
+   }
+  ]
  },
  {
   "id": "JE-4692",
@@ -202232,7 +202399,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "749 Leray Street, Watertown, NY 13601",
-  "phone": "(315) 788-0193; Fax (315) 782-3813",
+  "phone": "(315) 788-0193",
   "source": "https://www.lewiscountyopportunities.com/",
   "description": "Housing assistance - Section 8 Housing Assistance Program: limited private rental subsidies (phone as listed in the Jefferson County OFA guide). Administered by Lewis County Opportunities, Inc., 749 Leray Street, Watertown, NY 13601 — the same organization as the Lewis County Opportunities housing assistance record (JE-4787). Per NY HCR's Local Program Administrators table it offers Housing Choice Vouchers, Homeownership, Family Self-Sufficiency (FSS), and Project-Based Vouchers (PBV); its own materials also name the HUD-VASH program for homeless veterans and HAVP vouchers administered for Jefferson and Lewis Counties. Fax (315) 782-3813. Applicants, residents and landlords can use the MyHousing Portal (section8.hcr.ny.gov) to review waiting lists, update applications and view payments/inspections; HCR Call Center (833) 791-2748, Monday–Friday 8:30 am–4:30 pm, TTY (833) 990-4002.",
   "hours": "",
@@ -202260,7 +202427,7 @@
    "housing-vouchers-and-application-help--other-rental-assistance-programs",
    "housing-vouchers-and-application-help--voucher-application-help"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://www.lewiscountyopportunities.com/",
@@ -202277,7 +202444,8 @@
    "vouchers-and-discounts--housing-vouchers"
   ],
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.lewiscountyopportunities.com/contact): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-4711",
@@ -203523,7 +203691,16 @@
   "search_refresh": true,
   "phone_was": "315-782-4900, ext. 222",
   "fix_note": "Dec 29, 2026: corrected from https://www.capcjc.org/programs/food-and-nutrition-assistance/",
-  "hours_was": "Food Pantry hours are Tuesday, Wednesday and Thursday, 10:00 AM – 3:00 PM"
+  "hours_was": "Food Pantry hours are Tuesday, Wednesday and Thursday, 10:00 AM – 3:00 PM",
+  "qa": [
+   {
+    "q": "Is there a limit?",
+    "a": "You get a five-day emergency food package sized for your family.",
+    "src": "https://www.capcjc.org/programs/",
+    "read": "Dec 31, 2026",
+    "words": "Five day emergency food packages are distributed to those in need according to family size."
+   }
+  ]
  },
  {
   "id": "JE-4749",
@@ -203615,7 +203792,23 @@
   "source_was": "https://watertownurbanmission.com/wum/food-pantry/",
   "phone_was": "(315) 782-8840",
   "entry_note": "Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.watertownurbanmission.org/programs"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.watertownurbanmission.org/programs",
+  "qa": [
+   {
+    "q": "How much do I get?",
+    "a": "A five-day supply of food.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "pantry visitors are provided with a five-day supply of food and are connected with other resources for assistance."
+   },
+   {
+    "q": "What if this doesn't work or I'm told no?",
+    "a": "If you need more, the CARE Center in the same building gives out fresh food every Friday, 1 to 3 PM, open to everyone. For anything else, call 315-782-8440.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "The Food Drop is open to all members of the community."
+   }
+  ]
  },
  {
   "id": "JE-4755",
@@ -203965,7 +204158,30 @@
   "town_source": "read from the listing address (Dec 14)",
   "who_staffname_was": "Karen Marcum, Commissioner of Social Services",
   "fix_note": "Dec 28: staff names removed (no staff names on pages).",
-  "refresh_card": true
+  "refresh_card": true,
+  "qa": [
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Use the Temporary Assistance application (form LDSS-2921).",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Apply using the Temporary Assistance application (LDSS-2921). Eligibility is based on household category"
+   },
+   {
+    "q": "Who is it for?",
+    "a": "Households at or below 30% of the area median income. Your household type and size count too.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "income at or below the 30% of area median income."
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "Security deposits, back rent with late fees, back utility bills, rental application fees and moving costs.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "an assistance program for security deposits, rental arrears including late fees, utility arrears, application fees and moving expenses."
+   }
+  ]
  },
  {
   "id": "JE-4763",
@@ -204044,7 +204260,30 @@
   "town_source": "read from the listing address (Dec 14)",
   "who_staffname_was": "Karen Marcum, Commissioner of Social Services",
   "fix_note": "Dec 28: staff names removed (no staff names on pages).",
-  "refresh_card": true
+  "refresh_card": true,
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Families who get or could get TANF and have a job or a real job offer, and working families under 200% of the poverty level who could lose their job without a car.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Non-TA families currently employed and with income under 200% of FPL will also be considered for the program if they are in danger of losing employment due to lack of a vehicle."
+   },
+   {
+    "q": "How do I apply or sign up?",
+    "a": "If you don't get Temporary Assistance, use the TANF Services application (form LDSS-4726).",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Non-TA families will need to apply using the TANF Services Application/Certification (LDSS-4726)."
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "Repairs, inspection, insurance and registration for a car you already have.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "whose vehicle requires repair, inspection, insurance, and registration."
+   }
+  ]
  },
  {
   "id": "JE-4765",
@@ -205569,7 +205808,24 @@
    "medication-and-coverage--medical-cost-funds"
   ],
   "date_checked": "",
-  "placed_by": ""
+  "placed_by": "",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Children through 18 (21 if a dependent or student) with a serious medical condition who live in Jefferson, Lewis or St. Lawrence County, wherever they get care.",
+    "src": "https://samaritanhealth.com/for-patients/financial-information",
+    "read": "Dec 31, 2026",
+    "words": "This program assists children through age 18 (or 21 for dependents and students) who reside in Jefferson, Lewis or St. Lawrence County, regardless of where they receive medical care."
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "Travel to care away from home, medical bills, prescriptions, copays and equipment insurance won't cover.",
+    "src": "https://samaritanhealth.com/for-patients/financial-information",
+    "read": "Dec 31, 2026",
+    "words": "reimbursement of travel costs for medical care away from home, medical bills, prescriptions, copays and medically-necessary equipment not covered by insurance."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-4799",
@@ -206399,7 +206655,24 @@
   "placed_by": "",
   "overview": "This is a Jefferson County website page titled “Adult Services.” The text provided does not describe specific programs or services.",
   "checked_url": "https://www.jeffersoncountyny.gov/departments/socialservices/adult-services",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "People with regular Medicaid who need help with housekeeping because of their health. People on certain Medicaid waivers can also get personal care.",
+    "src": "https://www.jeffersoncountyny.gov/departments/socialservices/adult-services",
+    "read": "Dec 31, 2026",
+    "words": "serves individuals who have straight Medicaid and need housekeeping services due to health issues."
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "You can hire and train your own aide through the consumer directed program, or have the county set up an aide from an agency.",
+    "src": "https://www.jeffersoncountyny.gov/departments/socialservices/adult-services",
+    "read": "Dec 31, 2026",
+    "words": "The Consumer is responsible for hiring, training, and scheduling their own aides."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-4821",
@@ -207949,7 +208222,24 @@
   "how": "Join the waitlist online or by phone Mon–Thu at 315-788-4388. CAPC calls you for an application appointment near the top of the list, then an energy audit, the work and a final inspection.",
   "source_was": "http://www.capcjc.org/programs/housing-and-energy-services/weatherization-assistance-program/",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+  "qa": [
+   {
+    "q": "How do I apply or sign up?",
+    "a": "There's no online application. Join the weatherization waitlist on their page and they'll send you one, or call 315-788-4388 Monday to Thursday.",
+    "src": "https://www.capcjc.org/programs/",
+    "read": "Dec 31, 2026",
+    "words": "There's no online application. Join the Weatherization Waitlist to receive an application, or call 315-788-4388 Monday-Thursday."
+   },
+   {
+    "q": "Who is it for?",
+    "a": "Homeowners and renters who meet the income limits.",
+    "src": "https://www.capcjc.org/programs/",
+    "read": "Dec 31, 2026",
+    "words": "Helps eligible homeowners and renters reduce energy costs"
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-4860",
@@ -232950,7 +233240,17 @@
   "placed_by": "",
   "overview": "This is a Jefferson County page titled STOP-DWI. The text does not state what the program does.",
   "checked_url": "https://www.jeffersoncountyny.gov/stop-dwi",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "qa": [
+   {
+    "q": "What if this doesn't work or I'm told no?",
+    "a": "If you can't pay for the panel, you have to come to the next one. Everyone takes a breath test before going in.",
+    "src": "https://jeffersoncountyny.gov/stop-dwi",
+    "read": "Dec 31, 2026",
+    "words": "If an individual is unable to pay, they will have to come to the next scheduled panel."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-5421",
@@ -235120,7 +235420,7 @@
   "county": "Jefferson",
   "town": "Carthage",
   "address": "CARTHAGE CENTRAL SCHOOL DISTRICT 36500 NYS Rte. 26, Carthage, NY 13619",
-  "phone": "(315) 493-5000; Fax (315) 493-7036",
+  "phone": "(315) 493-5000",
   "source": "https://www.carthagecsd.org/",
   "description": "Category: Education. CARTHAGE CENTRAL SCHOOL DISTRICT 36500 NYS Rte. 26 · Carthage, NY 13619 · 315-493-5000 · https://www.carthagecsd.org/",
   "hours": "",
@@ -235144,7 +235444,7 @@
    "education-and-learning--public-and-private-schools",
    "public-bodies-and-civic-participation--school-boards"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Carthage Central School District.",
   "checked_url": "https://www.carthagecsd.org/en-US",
@@ -235155,7 +235455,9 @@
   "shelves_was": [
    "education-and-learning--public-and-private-schools"
   ],
-  "fix_note": " Dec 27: cross-shelved to School boards (district office is where the Board of Education meets and posts its agenda; same as the Broome district cards) (Sarge)."
+  "fix_note": "Dec 31 (Clara job 1, from https://www.carthagecsd.org/en-US): Removed fax number from phone field; voice number verified live on provider page.",
+  "refresh_card": true,
+  "search_refresh": true
  },
  {
   "id": "JE-5467",
@@ -237883,25 +238185,32 @@
   "website_check": "found Dec 2026 no-website pass, own source: https://www.watertownurbanmission.org/programs",
   "qa": [
    {
-    "q": "Is Food Sense free pantry food or a grocery purchase?",
-    "a": "A monthly discounted grocery box, not the free pantry.",
+    "q": "What does it cost?",
+    "a": "$20.50 a package. You can buy as many as you want.",
     "src": "https://www.watertownurbanmission.org/programs",
     "read": "Dec 31, 2026",
-    "words": "Food Sense provides a monthly box of 12-15 staple grocery items at a discounted price."
+    "words": "Each package costs $20.50 without limitation to the number of packages you may buy."
    },
    {
-    "q": "Do I need to qualify or subscribe to order Food Sense?",
-    "a": "No eligibility or subscription requirement.",
+    "q": "Who is it for?",
+    "a": "Anyone. There's nothing to qualify for and nothing to sign up for.",
     "src": "https://www.watertownurbanmission.org/programs",
     "read": "Dec 31, 2026",
     "words": "There are no qualifications, no subscriptions, and no requirements to participate in Food Sense."
    },
    {
-    "q": "Can I use EBT to pay for my grocery box?",
-    "a": "In-person orders take cash or EBT; credit cards are accepted for online ordering.",
+    "q": "How can I pay?",
+    "a": "In person, cash or EBT only. Credit cards work for online orders.",
     "src": "https://www.watertownurbanmission.org/programs",
     "read": "Dec 31, 2026",
     "words": "Only cash or EBT payments are accepted in person and credit cards may be used for online ordering"
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "12 to 15 staple groceries each month: 4 or 5 meats, 4 or 5 pantry items and 2 kinds of fresh produce.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "Food Sense provides a monthly box of 12-15 staple grocery items at a discounted price."
    }
   ]
  },
@@ -241712,7 +242021,7 @@
   "county": "Jefferson",
   "town": "Fort Drum",
   "address": "10720 Mount Belvedere Boulevard, Fort Drum, NY 13602",
-  "phone": "315-836-4168; (315) 221-5612; leasing (315) 955-6644; main office (315) 291-6043; Fax 315-773-8594",
+  "phone": "315-836-4168; (315) 221-5612; leasing (315) 955-6644; main office (315) 291-6043",
   "source": "https://www.fortdrummch.com",
   "description": "At Fort Drum Mountain Community Homes, we provide residents with the valued benefits and services they deserve from 24/7 professional maintenance, seasonal front and side lawn care, free resident events and programs for all ages, and your basic utilities are included. Our rental homes are designed with you in mind offering a variety of two- to four-bedroom options. Call or visit our website today! | Notice: 24-Hour Maintenance Service: 315-955-6650 RentCafe App: https://apps.apple.com/us/app/rentcafe-resident/id541403633?ls=1 https://play.google.com/store/apps/details?id=com.yardi.systems.rentcafe.resident Resident Advisory Board: https://www.fortdrummch.com/rab | Hours: Sunday: Closed; Monday: 8 a.m. to 5 p.m.; Tuesday: 8 a.m. to 5 p.m.; Wednesday: 8 a.m. to 5 p.m.; Thursday: 8 a.m. to 5 p.m.; Friday: 8 a.m. to 5 p.m.; Saturday: Closed",
   "hours": "Mon–Fri 8:00 AM–5:00 PM",
@@ -241771,7 +242080,7 @@
   "shelves": [
    "veterans--veteran-housing"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of State active corporations",
@@ -241786,7 +242095,10 @@
   "website_status": "the website blocks automated checks, so it was not read for this listing (Dec 15, 2026); details here are not verified from it",
   "phone_was": "315-836-4168; (315) 221-5612",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Scott/desk Ready rows 3687-3819 (Dec 22 Otis)"
+  "entry_note": "Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.fortdrummch.com/fort-drum/fort-drum-mountain/guest-card/contact-us/1): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "JE-5602",
@@ -314124,7 +314436,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "175 Arsenal Street, 4th Floor, Watertown, NY 13601",
-  "phone": "(315) 785-3088; Fax (315) 785-5178",
+  "phone": "(315) 785-3088",
   "source": "https://jeffersoncountyny.gov/directory/countyattorney",
   "description": "Jefferson County government department/office.",
   "hours": "Mon–Fri 9:00 a.m.–5:00 p.m. or by appointment; Jul–Aug 8:30 a.m.–4:00 p.m. or by appointment.",
@@ -314147,7 +314459,7 @@
   "shelves": [
    "government-and-public-services--county-offices"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "The county government's own law office — it advises the Legislature, the Administrator and county departments, and it is also the Tax Enforcement Office: the resident-facing door for delinquent property-tax foreclosure and installment agreements. A resident behind on county property taxes calls this office about an installment agreement before foreclosure — that is the door; general legal advice for private matters is not this office's job (it represents the county). Checked December 2026.",
   "services": [
@@ -314173,7 +314485,9 @@
   "title_was": "County Attorney",
   "what_was": "Jefferson County government department/office.",
   "refresh_card": true,
-  "entry_note": "R4 held shelf additions (Jefferson) Dec 22 | Fax recovery seating Dec 22"
+  "entry_note": "R4 held shelf additions (Jefferson) Dec 22 | Fax recovery seating Dec 22",
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/directory/countyattorney): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-7348",
@@ -315048,7 +315362,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "27138 NYS Route 12, Watertown, NY 13601",
-  "phone": "(315) 786-6900; Fax (315) 786-6982",
+  "phone": "(315) 786-6900",
   "source": "https://jeffersoncountyny.gov/directory/recyclingwastemanagement",
   "description": "Jefferson County government department/office. Kyle Rutigliano",
   "hours": "Recycling Center and Transfer Station — Mon–Fri 7:30 a.m.–3:00 p.m., Sat 7:30 a.m.–1:00 p.m. (commercial and residential).",
@@ -315072,7 +315386,7 @@
    "government-and-public-services--county-offices",
    "who-do-i-call--trash-recycling-and-missed-pickup"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "The county's solid-waste department: it runs the county transfer station and recycling center on Route 12 — the drop-off every county resident can use — plus county-wide recycling collection and solid-waste planning. Bagged household trash → buy the $4 stickers and use the one-way road to the right of the scale house to the recyclables/prepaid-bag drop-off (Building #2 for prepaid bags) so you skip the scale; bulky or mixed loads → weigh in, unload, weigh out and pay (cash, credit, debit or check). Closed major holidays. Checked December 2026.",
   "services": [
@@ -315099,7 +315413,9 @@
   "entry_note": "R4 held shelf additions (Jefferson) Dec 22 | R4 name fixes | Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
   "cross_shelved": [
    "who-do-i-call--trash-recycling-and-missed-pickup"
-  ]
+  ],
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/directory/recyclingwastemanagement): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-7369",
@@ -315690,7 +316006,7 @@
   "county": "Jefferson",
   "town": null,
   "address": "175 Arsenal Street, 3rd Floor, Watertown, NY 13601",
-  "phone": "(315) 785-3074; Fax (315) 785-3377",
+  "phone": "(315) 785-3074",
   "source": "https://jeffersoncountyny.gov/directory/realproperty",
   "description": "Jefferson County department directory listing. Title: Department Main Directory Number. Department: Real Property.",
   "hours": "Mon–Fri 8:00 a.m.–5:00 p.m.; Jul–Aug 8:00 a.m.–4:00 p.m.",
@@ -315713,7 +316029,7 @@
   "shelves": [
    "government-and-public-services--county-offices"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "checked_url": "https://www.jeffersoncountyny.gov/department-directory-listings",
   "fill_note": "detail read from the org's own site",
@@ -315727,7 +316043,9 @@
   "what_was": "Jefferson County department directory listing. Title: Department Main Directory Number. Department: Real Property.",
   "refresh_card": true,
   "entry_note": "R4 held shelf additions (Jefferson) Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "address_was": "175 Arsenal Street, Watertown, NY 13601"
+  "address_was": "175 Arsenal Street, Watertown, NY 13601",
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/media/Office%20for%20Aging/guide-to-services-2026.pdf#page=22): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "JE-7397",
@@ -315820,7 +316138,17 @@
   ],
   "checked_url": "https://www.capcjc.org/programs/head-start/about-head-start/",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Children ages 3 and 4.",
+    "src": "https://www.capcjc.org/programs/",
+    "read": "Dec 31, 2026",
+    "words": "school readiness for children aged 3 and 4."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-7399",
@@ -340816,7 +341144,23 @@
   "refresh_card": true,
   "verification": "Program page per provider (checked Dec 15, 2026; Maxine filing).",
   "phone_was": "(315) 782-0090",
-  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownurbanmission.org"
+  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): watertownurbanmission.org",
+  "qa": [
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Stop in at the Urban Mission or call 315-782-8440 during business hours.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "To discuss your personal situation, please stop into the Urban Mission or call us at 315-782-8440 during business hours."
+   },
+   {
+    "q": "What if this doesn't work or I'm told no?",
+    "a": "Call the CARE Center in the same building, 315-782-0090, Monday to Friday, 9 AM to 4 PM. Several agencies work out of it, and it helps with housing.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "please contact the CARE Center directly at 315-782-0090."
+   }
+  ]
  },
  {
   "id": "JE-8026",
@@ -344852,7 +345196,17 @@
   "how": "No application form — call or walk in during office hours.",
   "source_url": "https://watertownurbanmission.org/",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge"
+  "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "Baby formula, diapers, prescriptions, utility bills, rides, clothing and household items.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "infant formula, diapers, prescriptions, utility assistance, transportation, clothing, household items, and more."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-8217",
@@ -344894,7 +345248,17 @@
   "shelves_was": [
    "community-organizations-leaders-and-groups--nonprofits"
   ],
-  "entry_note": "Placements merged into master (Maxine audit, Dec 18)"
+  "entry_note": "Placements merged into master (Maxine audit, Dec 18)",
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "Baby formula, diapers, prescriptions, utility bills, rides, clothing and household items.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "infant formula, diapers, prescriptions, utility assistance, transportation, clothing, household items, and more."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-8218",
@@ -344939,7 +345303,17 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1969-01-07 (DOS ID 270769; listed as “WATERTOWN URBAN MISSION, INC.”)."
    ]
-  }
+  },
+  "qa": [
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Stop in at the Urban Mission or call 315-782-8440 during business hours.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "To discuss your personal situation, please stop into the Urban Mission or call us at 315-782-8440 during business hours."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-8227",
@@ -363882,7 +364256,17 @@
    "facts": [
     "Registered with the NYS Department of State as a domestic not-for-profit corporation since 1969-01-07 (DOS ID 270769; listed as “WATERTOWN URBAN MISSION, INC.”)."
    ]
-  }
+  },
+  "qa": [
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Stop in at the Urban Mission or call 315-782-8440 during business hours.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "To discuss your personal situation, please stop into the Urban Mission or call us at 315-782-8440 during business hours."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-8722",
@@ -366946,7 +367330,7 @@
   "town": "Watertown",
   "address": "518 Davidson Street, Watertown, NY 13601",
   "phone": "315-782-4900",
-  "source": "",
+  "source": "https://www.capcjc.org/programs/housingutility-services/",
   "description": "Fair housing office for Jefferson County; help paying for housing and utilities when facing eviction, shut-off or need for first month's rent",
   "hours": "Mon-Fri 8:00 AM - 5:00 PM",
   "schedule": null,
@@ -366968,7 +367352,7 @@
   "shelves": [
    "housing--eviction-prevention"
   ],
-  "date_checked": "2026-12-29",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -366990,7 +367374,8 @@
   "refresh_card": true,
   "verification": "Direct extension per capcjc.org/programs/housingutility-services (checked Dec 15, 2026; Maxine filing).",
   "search_refresh": true,
-  "fix_note": "Dec 29, 2026: corrected from https://www.capcjc.org/contact-us/"
+  "fix_note": "Dec 31 (Clara job 1, from https://www.capcjc.org/programs/housingutility-services/): Filled missing source URL from CAPC Housing/Utility Services page.",
+  "source_was": ""
  },
  {
   "id": "JE-8811",
@@ -367220,7 +367605,24 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/departments/socialservices/financialassistanceprograms"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.jeffersoncountyny.gov/departments/socialservices/financialassistanceprograms",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Families with children under 18. If you are raising a child who isn't yours, you may be able to get help too.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Non-parent caregivers, who are caring for children living in their home without their parent, may be eligible for financial assistance or other supports."
+   },
+   {
+    "q": "How long does it last?",
+    "a": "Up to five years.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "operates under the TANF guidelines with time limits of five years."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-8819",
@@ -369074,7 +369476,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "163 Arsenal Street, Watertown, NY 13601",
-  "phone": "(315) 785-3010; 315-570-2950; Fax 315-266-4778",
+  "phone": "(315) 570-2950",
   "source": "",
   "description": "County Courts — Prosecution/Defense/Courts",
   "hours": "",
@@ -369097,11 +369499,14 @@
   "shelves": [
    "government-and-public-services--county-offices"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "(315) 785-3010",
-  "entry_note": "READY lane RL4 Dec 22"
+  "entry_note": "READY lane RL4 Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number (315-266-4778) from phone field; current voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-8880",
@@ -369110,7 +369515,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "175 Arsenal Street, 4th Floor, Watertown, NY 13601",
-  "phone": "(315) 785-3152; Fax (315) 785-5060",
+  "phone": "(315) 785-3152",
   "source": "https://jeffersoncountyny.gov/directory/publicdefender",
   "description": "Public Defense Services — Prosecution/Defense/Courts",
   "hours": "Mon–Fri 8:30 a.m.–4:30 p.m.; night courts as required. (No summer-hours variant published on the office's page.)",
@@ -369135,7 +369540,7 @@
    "coming-home-reentry--public-defenders",
    "legal-help-and-rights--criminal-defense-and-public-defenders"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Office of Mental Health program directory",
@@ -369159,7 +369564,8 @@
    "government-and-public-services--county-offices",
    "coming-home-reentry--public-defenders"
   ],
-  "fix_note": " | Dec 26: cross-shelved to coming-home-reentry--public-defenders (that shelf was empty; this card fits it). | Dec 26: cross-shelved to legal-help-and-rights--criminal-defense-and-public-defenders (that shelf was empty; this card fits it)."
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/PublicDefender): Removed fax number from phone field; voice number verified live on provider page.",
+  "search_refresh": true
  },
  {
   "id": "JE-8881",
@@ -369453,7 +369859,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "317 Washington St, 10th floor, Watertown, NY 13601 (civil and small claims)",
-  "phone": "315-570-2720; Fax 315-266-4783",
+  "phone": "315-570-2720",
   "source": "",
   "description": "City Courts — Prosecution/Defense/Courts",
   "hours": "",
@@ -369476,7 +369882,7 @@
   "shelves": [
    "government-and-public-services--courts"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "address_was": "245 Washington Street, Watertown, NY 13601",
@@ -369487,7 +369893,8 @@
   "refresh_card": true,
   "what_was": "Watertown City Court: civil cases and small claims (up to $5,000) at 317 Washington St, 10th floor, 315-570-2720. The criminal calendar is at a different site. The right court depends on where the other party lives or does business; ask the clerk.",
   "entry_note": "READY lane RL4 Dec 22",
-  "search_refresh": true
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.nycourts.gov/courts/5th-judicial-district/watertown-city-court): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-8890",
@@ -385805,7 +386212,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "175 Arsenal Street, 3rd Floor, Watertown, NY 13601",
-  "phone": "315-785-3074; Fax 315-785-3377",
+  "phone": "315-785-3074",
   "source": "https://www.jeffersoncountyny.gov/departments/RealProperty",
   "description": "Jefferson County Office of Real Property Tax Services: property tax collection agencies service",
   "hours": "Monday - Friday, 8 AM - 5 PM July and August: Monday - Friday, 8 AM - 4 PM",
@@ -385828,7 +386235,7 @@
   "shelves": [
    "money-bills-and-benefits--tax-credits"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "The page identifies Jefferson County's Office of Real Property Tax Services. The provided site text does not describe the office's services.",
   "checked_url": "https://www.jeffersoncountyny.gov/departments/RealProperty",
@@ -385847,7 +386254,10 @@
   "address_was": "175 Arsenal Street, Watertown, NY 13601",
   "phone_was": "315-785-3074",
   "date_checked_was": "2026-12-14",
-  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)"
+  "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857)",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/media/Office%20for%20Aging/guide-to-services-2026.pdf#page=22): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "JE-9292",
@@ -388840,7 +389250,31 @@
     }
    ]
   },
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "Nurses, home health aides, physical and occupational therapy, a social worker, a dietitian and case management, at home.",
+    "src": "https://www.jeffersoncountyny.gov/departments/publichealth/home-healthcare-services",
+    "read": "Dec 31, 2026",
+    "words": "nursing, home health aides, physical therapy, occupational therapy, medical social worker, registered dietitian and case management"
+   },
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Anyone can refer you. If you have Medicare, your doctor also has to fill out a Face to Face Encounter form. Both forms are on the county page.",
+    "src": "https://www.jeffersoncountyny.gov/departments/publichealth/home-healthcare-services",
+    "read": "Dec 31, 2026",
+    "words": "If the client being referred has Medicare, then a Face to Face Encounter form is required."
+   },
+   {
+    "q": "What if I need them after hours?",
+    "a": "A nurse is on call 24 hours a day.",
+    "src": "https://www.jeffersoncountyny.gov/departments/publichealth/home-healthcare-services",
+    "read": "Dec 31, 2026",
+    "words": "24 hour on-call nurse to address patient issues, take referrals and provide guidance."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-9369",
@@ -389691,7 +390125,24 @@
    "Referrals"
   ],
   "checked_url": "https://www.carthagehospital.com/locations/womens-way-to-wellness/",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "Patients 12 and older.",
+    "src": "https://www.carthagehospital.com/services/womens-health/",
+    "read": "Dec 31, 2026",
+    "words": "Women's Way to Wellness welcomes patients aged 12 and older."
+   },
+   {
+    "q": "What does it cost?",
+    "a": "If you're pregnant and have no insurance, they have prenatal care help for you. Call 315-493-3100 and ask what your own cost would be.",
+    "src": "https://www.carthagehospital.com/locations/womens-way-to-wellness/",
+    "read": "Dec 31, 2026",
+    "words": "Prenatal care assistance for uninsured pregnant mothers"
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-9391",
@@ -389728,7 +390179,24 @@
   "website_parent": "https://www.samaritanhealth.com/",
   "overview": "Samaritan Health has a Women's Wellness service page.",
   "checked_url": "https://samaritanhealth.com/service/womens-wellness/",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "What should I bring or have ready?",
+    "a": "A photo ID with your current address (or a utility bill or other mail with it), and any imaging you've had for this problem.",
+    "src": "https://samaritanhealth.com/service/womens-wellness/",
+    "read": "Dec 31, 2026",
+    "words": "If the photo ID does not have a current address, please bring a current utility bill or other correspondence that includes this information."
+   },
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Call 315-779-5200 to schedule. You can book a routine mammogram online, but call if you have a problem now or have needed extra imaging before.",
+    "src": "https://samaritanhealth.com/service/womens-wellness/",
+    "read": "Dec 31, 2026",
+    "words": "should continue to call the scheduling office at 315-779-5200."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-9392",
@@ -389889,7 +390357,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "22867 Brookside Drive, Watertown, NY 13601",
-  "phone": "315-782-0412; Fax 315-755-0755",
+  "phone": "(315) 782-0412",
   "source": "https://townofwatertownny.gov/",
   "description": "Watertown Justice Courts: community courts service",
   "hours": "Administrative hours: Monday - Friday, 8 AM - 3:30 PM Court hours: As needed; call for details",
@@ -389912,7 +390380,7 @@
   "shelves": [
    "legal-help-and-rights--court-forms"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "The Town of Watertown website provides information for the Town Court office. The site lists the court office’s hours and telephone number.",
   "checked_url": "https://townofwatertownny.gov/",
@@ -389921,7 +390389,10 @@
   "phone_was": "315-782-0412",
   "what_was": "Watertown Justice Courts: community courts service",
   "date_checked_was": "2026-12-14",
-  "entry_note": "READY lane RL4 Dec 22"
+  "entry_note": "READY lane RL4 Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number (315-755-0755) from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-9397",
@@ -393028,7 +393499,31 @@
   ],
   "checked_url": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "qa": [
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Send the Application for Certain Benefits and Services (form LDSS-2921) to Jefferson County DSS. You can check if you may qualify first at mybenefits.ny.gov.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "(LDSS-2921) to the Jefferson County Department of Social Services."
+   },
+   {
+    "q": "How long does it last?",
+    "a": "Family Assistance has a five-year limit. Safety Net pays cash for up to two years, then switches to vouchers.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Cash benefits are limited to two-year time limits. After two years, non-cash assistance vouchers are issued."
+   },
+   {
+    "q": "Who is it for?",
+    "a": "Family Assistance is for families with children under 18. Safety Net is for single people, couples without children, and families who used up their five years.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Safety Net Assistance (SN) is for individuals, childless couples, and families who have met their 60-month time limit."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-9479",
@@ -416885,7 +417380,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "104 Paddock Street, Watertown, NY 13601",
-  "phone": "(315) 782-0415; Fax (315) 786-0417",
+  "phone": "(315) 782-0415",
   "source": "",
   "description": "Home health care - certified home health care agency (Medicare certified); also listed for nursing care at home.",
   "hours": "",
@@ -416908,7 +417403,7 @@
   "shelves": [
    "rehabilitation-and-daily-care--home-health"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "official": {
    "registry": "NYS Department of Health facility list",
@@ -416931,7 +417426,10 @@
   "overview": "Samaritan Home Health Care is Samaritan Health's Medicare-certified home health agency at 104 Paddock Street, Watertown, giving skilled care at home across Jefferson County to people recovering from an accident or illness. Care starts with a doctor's referral; a registered nurse makes the first visit and builds the plan with the patient and family. A nurse is available 24 hours a day, 7 days a week. Phone (315) 782-0415.",
   "phone_was": "(315) 782-0415",
   "entry_note": "R1 batches 106-108,112",
-  "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/?sh_office=samaritan-home-health-agency-104-paddock-st"
+  "website_check": "found Dec 2026 no-website pass, own source: https://samaritanhealth.com/?sh_office=samaritan-home-health-agency-104-paddock-st",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://samaritanhealth.com/locations): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "JE-10593",
@@ -433357,12 +433855,11 @@
   "entry_note": "Added from Runt Jefferson food gap fix (Dan approved Dec 17 2026)",
   "qa": [
    {
-    "q": "Who is it for?",
-    "a": "Everyone in the community.",
+    "q": "What will they do for me?",
+    "a": "Usually fruit, vegetables, bread and desserts. It changes every week.",
     "src": "https://www.watertownurbanmission.org/programs",
-    "read": "Dec 30, 2026",
-    "words": "The Food Drop is open to all members of the community.",
-    "own": true
+    "read": "Dec 31, 2026",
+    "words": "Food Drop items vary each week, but usually consist of fruits, vegetables, breads and desserts."
    }
   ],
   "refresh_card": true
@@ -433396,7 +433893,38 @@
   "phone_was": "(315) 782-8440",
   "source_was": "https://www.watertownurbanmission.org/programs",
   "source_url": "https://foodsense.foodbankcny.org/",
-  "date_checked_was": "2026-12-17"
+  "date_checked_was": "2026-12-17",
+  "qa": [
+   {
+    "q": "What does it cost?",
+    "a": "$20.50 a package. You can buy as many as you want.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "Each package costs $20.50 without limitation to the number of packages you may buy."
+   },
+   {
+    "q": "Who is it for?",
+    "a": "Anyone. There's nothing to qualify for and nothing to sign up for.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "There are no qualifications, no subscriptions, and no requirements to participate in Food Sense."
+   },
+   {
+    "q": "How can I pay?",
+    "a": "In person, cash or EBT only. Credit cards work for online orders.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "Only cash or EBT payments are accepted in person and credit cards may be used for online ordering"
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "12 to 15 staple groceries each month: 4 or 5 meats, 4 or 5 pantry items and 2 kinds of fresh produce.",
+    "src": "https://www.watertownurbanmission.org/programs",
+    "read": "Dec 31, 2026",
+    "words": "Food Sense provides a monthly box of 12-15 staple grocery items at a discounted price."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-11303",
@@ -439721,7 +440249,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "210 Court St, Watertown, NY 13601",
-  "phone": "(315) 782-0199; Fax (315) 782-0213",
+  "phone": "(315) 782-0199",
   "shelves": [
    "home-property-and-trades--real-estate-agents"
   ],
@@ -439732,10 +440260,14 @@
   "description": "Real-estate brokerage.",
   "overview": "A G Netto Realty is a real-estate brokerage at 210 Court St, Watertown. Phone (315) 782-0199. Checked December 2026.",
   "source": "https://nnymls.com/properties/realtors.asp",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from License lane Ready seats Dec 22",
-  "id": "JE-11398"
+  "id": "JE-11398",
+  "phone_was": "(315) 782-0199; Fax (315) 782-0213",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://nnymls.com/properties/realtors.asp): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "name": "Above & Beyond Realty",
@@ -440214,7 +440746,7 @@
   "county": "Jefferson",
   "town": "Evans Mills",
   "address": "8650 LeRay St, Evans Mills, NY 13637",
-  "phone": "(315) 629-0228; Fax 315-629-0433",
+  "phone": "(315) 629-0228",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -440227,10 +440759,13 @@
   "source": "https://www.nycourts.gov/courts/5th-judicial-district/leray-town-court",
   "checked_url": "https://www.nycourts.gov/courts/5th-judicial-district/leray-town-court",
   "website": "https://www.nycourts.gov/courts/5th-judicial-district/leray-town-court",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "phone_was": "(315) 629-0228"
+  "phone_was": "(315) 629-0228",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.nycourts.gov/courts/5th-judicial-district/leray-town-court): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-11419",
@@ -440239,7 +440774,7 @@
   "county": "Jefferson",
   "town": "Cape Vincent",
   "address": "1694 NYS Route 12E, Cape Vincent, NY 13618",
-  "phone": "(315) 654-3883; Fax 315-654-3366",
+  "phone": "(315) 654-3883",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -440252,10 +440787,13 @@
   "source": "https://www.nycourts.gov/courts/5th-judicial-district/cape-vincent-town-court",
   "checked_url": "https://www.nycourts.gov/courts/5th-judicial-district/cape-vincent-town-court",
   "website": "https://www.nycourts.gov/courts/5th-judicial-district/cape-vincent-town-court",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "phone_was": "(315) 654-3883"
+  "phone_was": "(315) 654-3883",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.nycourts.gov/courts/5th-judicial-district/cape-vincent-town-court): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-11420",
@@ -440264,7 +440802,7 @@
   "county": "Jefferson",
   "town": "Theresa",
   "address": "215 Riverside Dr, Theresa, NY 13691",
-  "phone": "(315) 628-4148; Fax 315-628-5943",
+  "phone": "(315) 628-4148",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -440277,10 +440815,13 @@
   "source": "https://www.nycourts.gov/courts/5th-judicial-district/theresa-town-court",
   "checked_url": "https://www.nycourts.gov/courts/5th-judicial-district/theresa-town-court",
   "website": "https://www.nycourts.gov/courts/5th-judicial-district/theresa-town-court",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "phone_was": "(315) 628-4148"
+  "phone_was": "(315) 628-4148",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.nycourts.gov/courts/5th-judicial-district/theresa-town-court): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-11421",
@@ -440289,7 +440830,7 @@
   "county": "Jefferson",
   "town": "Carthage",
   "address": "120 South Mechanic St, Carthage, NY 13619",
-  "phone": "(315) 493-2890; Fax 315-493-3485",
+  "phone": "(315) 493-2890",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -440302,11 +440843,14 @@
   "source": "https://www.nycourts.gov/courts/5th-judicial-district/carthage-village-court",
   "checked_url": "https://www.nycourts.gov/courts/5th-judicial-district/carthage-village-court",
   "website": "https://www.nycourts.gov/courts/5th-judicial-district/carthage-village-court",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
   "name_was": "Village of Carthage Justice Court",
-  "phone_was": "(315) 493-2890"
+  "phone_was": "(315) 493-2890",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.nycourts.gov/courts/5th-judicial-district/carthage-village-court): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-11422",
@@ -440315,7 +440859,7 @@
   "county": "Jefferson",
   "town": "Antwerp",
   "address": "45 Main St, Antwerp, NY 13608",
-  "phone": "(315) 659-8989; Fax 315-659-8671",
+  "phone": "(315) 659-8989",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -440328,10 +440872,13 @@
   "source": "https://www.nycourts.gov/courts/5th-judicial-district/antwerp-town-court",
   "checked_url": "https://www.nycourts.gov/courts/5th-judicial-district/antwerp-town-court",
   "website": "https://www.nycourts.gov/courts/5th-judicial-district/antwerp-town-court",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "phone_was": "(315) 659-8989"
+  "phone_was": "(315) 659-8989",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.nycourts.gov/courts/5th-judicial-district/antwerp-town-court): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-11423",
@@ -440512,7 +441059,7 @@
   "county": "Jefferson",
   "town": "Lorraine",
   "address": "17676 County Route 189, Lorraine, NY 13659",
-  "phone": "(315) 232-2548; Fax 315-232-2548",
+  "phone": "(315) 232-2548",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -440525,12 +441072,15 @@
   "source": "http://216.92.126.3/detail.php?id=23195788",
   "checked_url": "http://216.92.126.3/detail.php?id=23195788",
   "website": "http://216.92.126.3/detail.php?id=23195788",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
   "name_was": "Town of Lorraine Justice Court",
   "phone_was": "(315) 232-2548",
-  "sarge_note": "Worth town court 315-232-2548, held at Lorraine municipal building (court directory + Tug Hill, Dec 26)."
+  "sarge_note": "Worth town court 315-232-2548, held at Lorraine municipal building (court directory + Tug Hill, Dec 26).",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://216.92.126.3/detail.php?id=23195788): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-11431",
@@ -440539,7 +441089,7 @@
   "county": "Jefferson",
   "town": "Sackets Harbor",
   "address": "411 W Washington St, Sackets Harbor, NY 13685",
-  "phone": "(315) 646-2741; 315-646-2767; Fax 315-646-2749",
+  "phone": "(315) 646-2741; 315-646-2767",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -440552,10 +441102,13 @@
   "source": "https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information",
   "checked_url": "https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information",
   "website": "https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22 | READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "phone_was": "(315) 646-2741"
+  "phone_was": "(315) 646-2741",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "JE-11432",
@@ -442056,7 +442609,31 @@
   "date_checked": "2026-12-22",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane batch 1 Dec 22",
-  "hide_street": false
+  "hide_street": false,
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "People with no insurance, or whose insurance doesn't cover all the care they need, who can't get Medicaid and who meet the income rules.",
+    "src": "https://samaritanhealth.com/for-patients/financial-information",
+    "read": "Dec 31, 2026",
+    "words": "Your health insurance does not cover all of the medical care you need"
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "Money off medical bills. It covers all medically necessary hospital care.",
+    "src": "https://samaritanhealth.com/for-patients/financial-information",
+    "read": "Dec 31, 2026",
+    "words": "All medically necessary hospital medical services are covered by this program."
+   },
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Download the application in English or Spanish from Samaritan's Financial Information page.",
+    "src": "https://samaritanhealth.com/for-patients/financial-information",
+    "read": "Dec 31, 2026",
+    "words": "Download the Financial Assistance Program Application (English) or Financial Assistance Program Application (Spanish)."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-11490",
@@ -442065,7 +442642,7 @@
   "county": "Jefferson",
   "town": "",
   "address": "22 US Oval Suite 101, Plattsburgh, NY 12903",
-  "phone": "(518) 561-5460; toll-free (866) 324-1183; Fax (518) 561-5468",
+  "phone": "(518) 561-5460 or (866) 324-1183",
   "shelves": [
    "legal-help-and-rights--legal-aid"
   ],
@@ -442078,10 +442655,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1474, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane RL2 Dec 22",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "(518) 561-5460; toll-free (866) 324-1183; Fax (518) 561-5468",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://nycourts.gov/LegacyPDFS/courts/5jd/LegalServiceProviders_5thJD.pdf): Removed fax number (518-561-5468) from phone field; both voice lines verified on NYS Unified Court System directory and rurallawcenter.org."
  },
  {
   "id": "JE-11491",
@@ -442107,7 +442688,24 @@
   "date_checked": "2026-12-22",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane RL3 Dec 22",
-  "hide_street": false
+  "hide_street": false,
+  "qa": [
+   {
+    "q": "Who is it for?",
+    "a": "People facing an emergency such as little or no food, a written eviction, no heating fuel in cold weather, or a utility shut-off or 72-hour notice.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Your utilities are shut-off or are about to be shut-off, or you have a 72-hour disconnect notice."
+   },
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Send the Application for Certain Benefits and Services (form LDSS-2921) to Jefferson County DSS.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "(LDSS-2921) to the Jefferson County Department of Social Services."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-11492",
@@ -442128,11 +442726,15 @@
   "overview": "Free summer meals for children under 18 and disabled persons under 21, county-wide in season, from the Community Action Planning Council.",
   "source": "Verified on the org's own site (HUB INTAKE row 1705, Dec 21)",
   "checked_url": "",
-  "website": "",
-  "date_checked": "2026-12-22",
+  "website": "https://www.capcjc.org/programs/food-and-nutrition-assistance/",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane RL3 Dec 22",
-  "hide_street": false
+  "hide_street": false,
+  "website_was": "",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.capcjc.org/programs/food-and-nutrition-assistance/): Filled missing website URL and replaced plain-text source note with CAPC Food and Nutrition Assistance page."
  },
  {
   "id": "JE-11493",
@@ -442773,7 +443375,7 @@
   "county": "Jefferson",
   "town": "Adams",
   "address": "3 S Main St, Adams, NY 13605",
-  "phone": "315-232-2467; Fax 315-232-3596",
+  "phone": "(315) 232-2467",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442786,10 +443388,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1876, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-232-2467; Fax 315-232-3596",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11519",
@@ -442798,7 +443404,7 @@
   "county": "Jefferson",
   "town": "Dexter",
   "address": "16431 Star School House Rd, Dexter, NY 13634",
-  "phone": "315-639-6266; Fax 315-639-3951",
+  "phone": "(315) 639-6266",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442811,10 +443417,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1876, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-639-6266; Fax 315-639-3951",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11520",
@@ -442823,7 +443433,7 @@
   "county": "Jefferson",
   "town": "Ellisburg",
   "address": "S Main St, Ellisburg, NY 13636",
-  "phone": "315-846-5138 ext. 25; Fax 315-846-5072",
+  "phone": "(315) 846-5138 ext. 25",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442836,10 +443446,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1876, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-846-5138 ext. 25; Fax 315-846-5072",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11521",
@@ -442848,7 +443462,7 @@
   "county": "Jefferson",
   "town": "Henderson",
   "address": "12105 Town Barn Rd, Henderson, NY 13650",
-  "phone": "315-938-5542 ext. 26; Fax 315-938-9278",
+  "phone": "(315) 938-5542 ext. 26",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442861,10 +443475,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1876, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-938-5542 ext. 26; Fax 315-938-9278",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11522",
@@ -442873,7 +443491,7 @@
   "county": "Jefferson",
   "town": "Philadelphia",
   "address": "33019 US Route 11, Philadelphia, NY 13673",
-  "phone": "315-642-3421; Fax 315-642-5742",
+  "phone": "(315) 642-3421",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442886,10 +443504,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1876, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-642-3421; Fax 315-642-5742",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11523",
@@ -442898,7 +443520,7 @@
   "county": "Jefferson",
   "town": "Rodman",
   "address": "12509 School Rd, Rodman, NY 13682",
-  "phone": "315-232-2522; Fax 315-232-3853",
+  "phone": "(315) 232-2522",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442911,10 +443533,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1876, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-232-2522; Fax 315-232-3853",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11524",
@@ -442923,7 +443549,7 @@
   "county": "Jefferson",
   "town": "Black River",
   "address": "28411 NYS Route 126, Black River, NY 13612",
-  "phone": "315-788-3440; Fax 315-788-3446",
+  "phone": "(315) 788-3440",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442936,10 +443562,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1876, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-788-3440; Fax 315-788-3446",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11525",
@@ -442948,7 +443578,7 @@
   "county": "Jefferson",
   "town": "Alexandria Bay",
   "address": "46372 County Route 1, Alexandria Bay, NY 13607",
-  "phone": "315-482-9637; Fax 315-482-8623",
+  "phone": "(315) 482-9637",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442961,10 +443591,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1877, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-482-9637; Fax 315-482-8623",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11526",
@@ -442973,7 +443607,7 @@
   "county": "Jefferson",
   "town": "Carthage",
   "address": "10 N Broad St, Carthage, NY 13619",
-  "phone": "315-493-2687; Fax 315-493-2687 ext. 51",
+  "phone": "(315) 493-2687",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -442986,10 +443620,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1877, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-493-2687; Fax 315-493-2687 ext. 51",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number (ext. 51) from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11527",
@@ -442998,7 +443636,7 @@
   "county": "Jefferson",
   "town": "Clayton",
   "address": "401 Mary St, Clayton, NY 13624",
-  "phone": "315-686-2427; Fax 315-686-2427 ext. 11",
+  "phone": "(315) 686-2427",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -443011,10 +443649,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1877, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-686-2427; Fax 315-686-2427 ext. 11",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number (ext. 11) from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11528",
@@ -443023,7 +443665,7 @@
   "county": "Jefferson",
   "town": "Chaumont",
   "address": "12175 State Route 12E, Chaumont, NY 13622",
-  "phone": "315-498-5009; Fax 315-649-2084",
+  "phone": "(315) 498-5009",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -443036,10 +443678,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1877, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-498-5009; Fax 315-649-2084",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11529",
@@ -443048,7 +443694,7 @@
   "county": "Jefferson",
   "town": "LaFargeville",
   "address": "20558 Sunrise Ave, LaFargeville, NY 13656",
-  "phone": "315-658-2272; Fax 315-658-2065",
+  "phone": "(315) 658-2272",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -443061,10 +443707,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1877, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-658-2272; Fax 315-658-2065",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11530",
@@ -443073,7 +443723,7 @@
   "county": "Jefferson",
   "town": "Watertown",
   "address": "25859 NYS Route 37, Watertown, NY 13601",
-  "phone": "315-785-9794; Fax 315-788-0789",
+  "phone": "(315) 785-9794",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -443086,10 +443736,14 @@
   "source": "Verified on the org's own site (HUB INTAKE row 1877, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "315-785-9794; Fax 315-788-0789",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.jeffersoncountyny.gov/jefferson-county-courts-contact-information): Removed fax number from phone field; voice number verified on Jefferson County Courts page."
  },
  {
   "id": "JE-11531",
@@ -443442,7 +444096,31 @@
   "added": "2026-12-22",
   "entry_note": "Added from Scott/desk Ready rows 3687-3819 (Dec 22 Otis) | fix: unsourced street removed",
   "hide_street": false,
-  "address_was": "830 Washington St, Watertown, NY 13601"
+  "address_was": "830 Washington St, Watertown, NY 13601",
+  "qa": [
+   {
+    "q": "When are they open?",
+    "a": "Monday to Friday, 8 AM to 4:30 PM, at 315-786-4900.",
+    "src": "https://samaritanhealth.com/for-patients/financial-information",
+    "read": "Dec 31, 2026",
+    "words": "Monday through Friday, from 8:00 am until 4:30 pm."
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "They set up short-term payment plans, explain the bill, and can give you an average price before a test or procedure. For a price, have the procedure code from your doctor.",
+    "src": "https://samaritanhealth.com/for-patients/financial-information",
+    "read": "Dec 31, 2026",
+    "words": "our patient account representatives will help you to make short-term payment arrangements, explain hospital billing policies and answer any questions you may have."
+   },
+   {
+    "q": "What if this doesn't work or I'm told no?",
+    "a": "If you can't pay the bill, ask for the Financial Assistance Program. You may also get separate bills from doctors who don't work for Samaritan, such as anesthesia, radiology or the emergency doctors; call the number on that bill.",
+    "src": "https://samaritanhealth.com/for-patients/financial-information",
+    "read": "Dec 31, 2026",
+    "words": "you will receive a separate bill for the providers of these services"
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-11545",
@@ -463026,7 +463704,31 @@
   "description": "Temporary Assistance provides short-term financial help to eligible individuals and families, including cash assistance and help with housing-related costs.",
   "date_checked": "2026-12-24",
   "checked_url": "https://www.jeffersoncountyny.gov/departments/socialservices/temporary-assistance",
-  "fix_note": "Door hunt Dec 24: found on its own page; call ahead"
+  "fix_note": "Door hunt Dec 24: found on its own page; call ahead",
+  "qa": [
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Send the Application for Certain Benefits and Services (form LDSS-2921) to Jefferson County DSS. You can check if you may qualify first at mybenefits.ny.gov.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "(LDSS-2921) to the Jefferson County Department of Social Services."
+   },
+   {
+    "q": "How long does it last?",
+    "a": "Family Assistance has a five-year limit. Safety Net pays cash for up to two years, then switches to vouchers.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Cash benefits are limited to two-year time limits. After two years, non-cash assistance vouchers are issued."
+   },
+   {
+    "q": "Who is it for?",
+    "a": "Family Assistance is for families with children under 18. Safety Net is for single people, couples without children, and families who used up their five years.",
+    "src": "https://www.jeffersoncountyny.gov/departments/SocialServices/temporary-assistance",
+    "read": "Dec 31, 2026",
+    "words": "Safety Net Assistance (SN) is for individuals, childless couples, and families who have met their 60-month time limit."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "JE-G006",

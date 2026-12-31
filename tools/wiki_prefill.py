@@ -82,7 +82,7 @@ def page(c, ids, data):
     if h:
         todo.append('Saved research, unverified, a lead only: ' + ' | '.join(h))
     spec = {'_todo': todo, 'name': x.get('name'), 'slug': slug, 'county': c.title(), 'area': x.get('lane') or x.get('category') or '',
-            'checked': datetime.date.today().strftime('%b %-d, %Y'), 'listing_ids': [r['id'] for r in cards],
+            'checked': (lambda d: f'{d:%b} {d.day}, {d.year}')(datetime.date.today()), 'listing_ids': [r['id'] for r in cards],
             'lead': '', 'infobox': box, 'sections': [{'id': i, 'h': hh, 'items': []} for i, hh, _ in SECTIONS],
             'locations': locs, 'call_ahead': call, 'sources': src}
     return spec, None

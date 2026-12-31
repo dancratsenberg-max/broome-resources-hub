@@ -173,7 +173,7 @@ def main():
     code, _ = run(['tools/asked_from_masters.py', out], log)
     if code: sys.exit('asked_from_masters.py stopped with an error.')
     cmd = ['tools/asked_build.py', '.', out, '--rule-rows', os.path.join(work, 'checked.json'), '--returns', ret,
-           '--date', datetime.date.today().strftime('%b %-d, %Y'), '--install'] + (['--rules', rules] if rules else [])
+           '--date', (lambda d: f'{d:%b} {d.day}, {d.year}')(datetime.date.today()), '--install'] + (['--rules', rules] if rules else [])
     code, _ = run(cmd, log)
     if code: sys.exit('asked_build.py stopped with an error.')
 

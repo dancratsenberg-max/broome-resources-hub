@@ -23,7 +23,7 @@ ASK_MAX = 4
 
 def main(path, write):
     rows = F.check(json.load(open(path, encoding='utf-8')))
-    today = datetime.date.today().strftime('%b %-d, %Y')
+    today = (lambda d: f'{d:%b} {d.day}, {d.year}')(datetime.date.today())
     M, where = {}, {}
     for c in ('broome', 'tioga', 'jefferson'):
         M[c] = json.load(open(os.path.join(ROOT, 'masters', c + '.json'), encoding='utf-8'))

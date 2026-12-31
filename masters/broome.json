@@ -196,9 +196,9 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "477 W State St, Binghamton, NY",
-  "phone": "607-237-0249",
+  "phone": "607-237-0249 or 888-428-4571",
   "source": "https://acbcservices.org",
-  "description": "Who: proof of residence and ID required. - Address: 457 State St, Binghamton\n- Phone: 607-217-5449\n- Hours: 1x/month, Mon–Thu 10 AM–3 PM\n- Cost/eligibility: Free; proof of residence and ID required.",
+  "description": "Health Home Services food help at 477 W. State St, Binghamton. Call 607-237-0249 or 888-428-4571. Hours: 1x/month, Mon-Thu 10 AM-3 PM. Free; proof of residence and ID required.",
   "hours": "1x/month, Mon–Thu 10 AM–3 PM",
   "schedule": [
    {
@@ -240,7 +240,7 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-24",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "The Addiction Center of Broome County provides services for people with substance use disorders and their families. Its listed services include Peer Health Home Care Management and outpatient treatment.",
   "services": [
@@ -257,9 +257,10 @@
   "fill_note": "detail read from the org's own site",
   "phone_was": "607-217-5449",
   "address_was": "457 State St, Binghamton",
-  "fix_note": "Dec 24 safety batch (crew row, Tally audit register group 1): ACBC site",
+  "fix_note": "Dec 31 (Clara job 1, from https://acbcservices.org/contact/): Removes stale embedded address (457 State St) and old phone (607-217-5449) from description so card matches ACBC Contact page.",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "description_was": "Who: proof of residence and ID required. - Address: 457 State St, Binghamton\n- Phone: 607-217-5449\n- Hours: 1x/month, Mon–Thu 10 AM–3 PM\n- Cost/eligibility: Free; proof of residence and ID required."
  },
  {
   "id": "P-006",
@@ -290,9 +291,10 @@
   "fallbackFor": "",
   "shelves": [
    "employment-and-careers--vocational-training",
-   "state-programs--jobs-school-and-training"
+   "state-programs--jobs-school-and-training",
+   "employment-and-careers--career-counseling"
   ],
-  "date_checked": "2026-12-18",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "ACCES-VR assists people with disabilities in achieving and maintaining employment and supporting independent living. Vocational Rehabilitation Counselors guide participants through services to help them reach their employment goals.",
   "services": [
@@ -316,9 +318,13 @@
   "date_checked_was": "2026-12-14",
   "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge",
   "apply_was": "Submit the online referral/application on the ACCES-VR website; an intake meeting (Dan's was by Zoom) follows to build an employment plan.",
-  "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): apply line rewritten.",
+  "fix_note": "Dec 31 (Clara job 1): took in P-9439, P-26240.",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "shelves_was": [
+   "employment-and-careers--vocational-training",
+   "state-programs--jobs-school-and-training"
+  ]
  },
  {
   "id": "P-007",
@@ -1380,7 +1386,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "36-42 Main Street, Binghamton, NY 13905",
-  "phone": "607-778-1100 (Assistance Programs Call Center) or 607-778-3885 (after-hours emergency housing); Employability Medical Review Unit Fax (607) 778-1254",
+  "phone": "607-778-1100 (Assistance Programs Call Center) or 607-778-3885 (after-hours emergency housing); Employability Medical Review Unit",
   "source": "broomecountyny.gov DSS pages; NY OTDA emergency assistance",
   "description": "The Broome County Department of Social Services (DSS) is the county agency administering Temporary Assistance, SNAP, Medicaid, and HEAP in Broome County — cash assistance that may be paid to you or directly to a vendor for shelter, heat, utilities, and other essential needs, based on household composition, income, and resources. Free to apply; for low-income Broome County residents who meet New York State income and resource rules. Spanish: SNAP materials and interpretation are available in Spanish (the county's own DSS information). Water emergencies: ask about Temporary Assistance.",
   "hours": "8 AM to 4 PM – Monday through Friday",
@@ -1403,7 +1409,7 @@
   "shelves": [
    "money-bills-and-benefits--public-benefits"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "Dec 20 Otis batch 4 (HUB INTAKE 1230): Medicaid Excess Income pointer (health.ny.gov)",
   "overview": "The site identifies the Broome County Department of Social Services in Binghamton. The provided text does not describe its services or how to access them.",
   "checked_url": "https://broomecountyny.gov/dss/",
@@ -1416,7 +1422,8 @@
   "entry_note": "Homepage pile B (Frank fill) Dec 20 Sarge | Fax recovery seating Dec 22",
   "email_source": "https://broomecountyny.gov/dss/",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.broomecountyny.gov/sites/default/files/dept/senior/OFA%20Masters/OFA_BCDirectory_2026_newlayout.pdf#page=17): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "P-030",
@@ -1467,7 +1474,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "501 Reynolds Rd, Johnson City, NY 13790",
-  "phone": "Adult SPOA 607-778-1119; admin 607-778-2351; Fax (607) 778-6189",
+  "phone": "Adult SPOA 607-778-1119; admin 607-778-2351",
   "source": "https://broomecountyny.gov/mhd",
   "description": "The county's central intake for intensive mental health services: care management, Assertive Community Treatment, supportive housing referrals, community support programs. Adult SPOA and a separate Children & Youth SPOA.",
   "hours": "",
@@ -1490,7 +1497,7 @@
   "shelves": [
    "mental-health--counseling"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_was": "https://broomecountyny.gov/mhd",
   "official": {
@@ -1514,7 +1521,8 @@
   "date_checked_was": "2026-12-17",
   "entry_note": "Fax recovery seating Dec 22",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://broomecountyny.gov/mh/alcohol&substanceuseservices): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "P-032",
@@ -2442,14 +2450,17 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_parent": "https://www.stfrancisbing.org",
   "overview": "The page is titled Catherine's Cupboard Food Pantry and identifies St. Francis of Assisi Binghamton.",
   "services": [
    "Food pantry"
   ],
-  "checked_url": "https://www.stfrancisbing.org/catherines-cupboard-food-pantry.html"
+  "checked_url": "https://www.stfrancisbing.org/catherines-cupboard-food-pantry.html",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1): took in P-27256."
  },
  {
   "id": "P-051",
@@ -2486,7 +2497,17 @@
   "checked_url": "https://www.catholiccharitiesbc.org",
   "fill_note": "detail read from the org's own site",
   "name_was": "Catholic Charities ACE Program (Access to Community Employment)",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "Help choosing a kind of job, writing a resume, practicing for interviews and meeting employers, then coaching after you start so you can keep the job.",
+    "src": "https://catholiccharitiesbc.org/programs/adults",
+    "read": "Dec 31, 2026",
+    "words": "Once a job is secured, ongoing coaching and follow-up are available to help individuals adjust to the workplace"
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-052",
@@ -55560,7 +55581,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "425 Robinson Street, Binghamton, NY 13904",
-  "phone": "607-724-1391; Fax (607) 773-4387",
+  "phone": "607-724-1391",
   "source": "https://omh.ny.gov/omhweb/facilities/bipc/",
   "description": "State-run (NYS Office of Mental Health) outpatient mental health clinic: psychiatric evaluation, medication management, individual and group therapy; inpatient and crisis services on the same campus.",
   "hours": "Call for an intake screening or get a provider referral",
@@ -55584,7 +55605,7 @@
    "mental-health--counseling",
    "mental-health--medication-management"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "filing pass Dec 14 (unverified)",
   "overview": "Greater Binghamton Health Center provides inpatient and outpatient mental health services for adults and children in New York’s Southern Tier. Its adult outpatient services include clinic services, recovery and vocational services, residential transitional living programs, family care, and a Mobile Integration Team.",
   "services": [
@@ -55608,7 +55629,10 @@
   },
   "phone_was": "607-724-1391",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Fax recovery seating Dec 22"
+  "entry_note": "Fax recovery seating Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://omh.ny.gov/omhweb/facilities/bipc/): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "P-1110",
@@ -74753,7 +74777,23 @@
   "phone_was": "607-798-7117 ext. 332",
   "refresh_card": true,
   "search_refresh": true,
-  "fix_note": "Dec 29, 2026: corrected from https://www.hcaserves.com/"
+  "fix_note": "Dec 29, 2026: corrected from https://www.hcaserves.com/",
+  "qa": [
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Call 607-798-7117, extension 332, for physical or occupational therapy.",
+    "src": "https://www.hcaserves.com/our-services/clinic-therapy-services/",
+    "read": "Dec 31, 2026",
+    "words": "please contact the OT/PT Department Coordinator at (607) 798-7117 x332."
+   },
+   {
+    "q": "Can I be in the room with my child?",
+    "a": "Yes. They want family there, and they teach you how to help at home.",
+    "src": "https://www.hcaserves.com/our-services/clinic-therapy-services/",
+    "read": "Dec 31, 2026",
+    "words": "We also encourage family members to observe therapy sessions and participate in their child's individual treatment program"
+   }
+  ]
  },
  {
   "id": "P-11640",
@@ -86803,7 +86843,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "3 OTSENINGO STREET, BINGHAMTON, NY",
-  "phone": "607-724-9130; Fax (607) 724-9148",
+  "phone": "607-724-9130",
   "source": "https://broomecouncil.net/",
   "description": "Trucking & hauling.",
   "hours": "",
@@ -86826,7 +86866,7 @@
   "shelves": [
    "wholesale-distribution-and-logistics--trucking-and-freight"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "checked_url": "https://broomecouncil.net/",
@@ -86849,7 +86889,10 @@
   },
   "phone_was": "607-724-9130",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Fax recovery seating Dec 22"
+  "entry_note": "Fax recovery seating Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://broomecouncil.net/about/aboutus-2/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-11888",
@@ -223907,7 +223950,23 @@
   "date_checked_was": "2026-12-14",
   "fix_note": "Dec 29, 2026 (Sarge, Tally fixes): card details corrected from the provider's own page (Tally fixes file).",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "A trained visitor comes to your home with toys, books and activities, checks how your child is growing, and connects you to other help.",
+    "src": "https://www.guthrie.org/services-treatments/parents-and-children-together-pact",
+    "read": "Dec 31, 2026",
+    "words": "Home visitors bring toys, books, activities and information to stimulate your child's development."
+   },
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Call 570-867-4201 or 570-867-4195.",
+    "src": "https://www.guthrie.org/services-treatments/parents-and-children-together-pact",
+    "read": "Dec 31, 2026",
+    "words": "Broome County: 570-867-4201 or 570-867-4195"
+   }
+  ]
  },
  {
   "id": "P-15058",
@@ -249892,7 +249951,7 @@
   "county": "Broome",
   "town": "Lisle",
   "address": "3136 US Route 11, Lisle",
-  "phone": "(607) 692-4987; Fax (607) 692-4996",
+  "phone": "(607) 692-4987",
   "source": "http://whitneypointdental.com/",
   "description": "Dental practice serving the northern Broome towns.",
   "hours": "",
@@ -249915,7 +249974,7 @@
   "shelves": [
    "dental-vision-and-hearing--dentists"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Whitney Point Dental is a general and family dental practice at 3136 US Route 11, Lisle, treating patients of all ages, and it is accepting new patients. Call (607) 692-4987 to schedule. Hours are Monday–Thursday 8:00 AM–5:00 PM; Friday hours vary, so call ahead for a Friday.",
   "checked_url": "https://www.whitneypointdental.com/",
@@ -249924,7 +249983,10 @@
   "title_was": "Whitney Point Dental / Mary Ann Carissimo, DDS (Lisle)",
   "phone_was": "(607) 692-4987",
   "overview_was": "Whitney Point Dental is identified on its website as a dentist in Lisle, New York.",
-  "entry_note": "R1 Batch 099"
+  "entry_note": "R1 Batch 099",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.whitneypointdental.com/contact-us/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-15680",
@@ -281539,7 +281601,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "169 Riverside Dr, Binghamton, NY 13905",
-  "phone": "(866) 488-4743; Fax (607) 798-6111",
+  "phone": "(866) 488-4743",
   "source": "https://guthrie.org/locations",
   "description": "Breast care and mammography scheduling — Guthrie Lourdes' own center page carries the scheduling route.",
   "hours": "",
@@ -281562,12 +281624,15 @@
   "shelves": [
    "healthcare--imaging-and-laboratory"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "review_flag": "possible duplicate (same address, phone and similar name) — unsure, kept separate; see Sarge duplicate report Dec 15",
   "phone_was": "(866) 488-4743",
-  "entry_note": "Fax recovery seating Dec 22"
+  "entry_note": "Fax recovery seating Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.guthrie.org/MOM): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "P-16440",
@@ -304570,7 +304635,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "10-42 Mitchell Ave, Binghamton, NY",
-  "phone": "607-762-3288; Fax (607) 203-4532 (referrals)",
+  "phone": "607-762-3288",
   "source": "https://www.nyuhs.org/care-treatment/addiction-medicine/inpatient-treatment-inpatient-new%20horizons",
   "description": "Outpatient treatment & clinics in Binghamton.",
   "hours": "9-11 am Mon-Fri, and 1-3 pm Mon, Tues, Thu, Fri.",
@@ -304593,7 +304658,7 @@
   "shelves": [
    "addiction-and-recovery--outpatient-treatment"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "overview": "New Horizons provides substance use disorder treatment in a 20-bed inpatient unit at UHS Binghamton General Hospital. Care includes medical support, individual and group counseling, structured activities, education, and linkage to follow-up resources.",
@@ -304613,7 +304678,8 @@
   "date_checked_was": "2026-12-17",
   "entry_note": "Fax org-match Dec 22",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.nyuhs.org/care-treatment/addiction-medicine/inpatient-treatment-inpatient-new%20horizons): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "P-16975",
@@ -343292,7 +343358,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "169 Riverside Drive, Binghamton, NY 13905",
-  "phone": "(607) 798-6147; Fax 607-584-0013",
+  "phone": "607-584-0011",
   "source": "https://www.guthrie.org/locations/lourdes-hospital-hyperbaric-oxygen-therapy",
   "description": "A second local hyperbaric oxygen treatment door — for selected conditions/wounds as the clinic determines.",
   "hours": "Mon–Fri 8 AM–4:30 PM",
@@ -343341,7 +343407,7 @@
   "shelves": [
    "healthcare--healthcare"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Lourdes Hospital provides hyperbaric oxygen therapy in a multiplace chamber, where several patients can receive treatment at the same time. Sessions typically last about two hours, and specially trained caregivers stay with patients throughout treatment.",
   "services": [
@@ -343355,7 +343421,10 @@
   "address_was": "169 Riverside Dr, Binghamton",
   "date_checked_was": "2026-12-14",
   "entry_note": "READY lane Dec 22 pass 2 (rows 1846-2857) | Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
-  "hours_was": "its clinic page publishes Mon–Fri 6:45 AM–3:15 PM, weekends closed. CONFLICT KEPT: a clinician profile linked to the same service displays an 8 AM opening — not blended into a third schedule."
+  "hours_was": "its clinic page publishes Mon–Fri 6:45 AM–3:15 PM, weekends closed. CONFLICT KEPT: a clinician profile linked to the same service displays an 8 AM opening — not blended into a third schedule.",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.guthrie.org/locations/lourdes-hospital-hyperbaric-oxygen-therapy): Removed fax number and updated voice phone to 607-584-0011 per Guthrie Lourdes Hyperbaric Oxygen Therapy page (card had 607-798-6147)."
  },
  {
   "id": "P-17721",
@@ -371560,7 +371629,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "10-42 Mitchell Ave Binghamton org-confirmed, walk-in clinic also listed at 33 Mitchell Ave",
-  "phone": "607-762-2200; Fax (607) 762-3298",
+  "phone": "607-762-2200",
   "source": "https://www.nyuhs.org/",
   "description": "UHS Binghamton psychiatric and outpatient mental health services. Call 607-762-2200.",
   "hours": "",
@@ -371583,7 +371652,7 @@
   "shelves": [
    "mental-health--psychiatry"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_parent": "https://www.nyuhs.org/",
   "overview": "UHS Outpatient Mental Health Clinic is located in Binghamton. The page lists psychiatry among its services.",
@@ -371594,7 +371663,10 @@
   "town_source": "read from the listing address (Dec 14)",
   "phone_was": "607-762-2200",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Fax recovery seating Dec 22"
+  "entry_note": "Fax recovery seating Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.nyuhs.org/location-search/uhs-outpatient-mental-health-clinic): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "P-18404",
@@ -441784,7 +441856,23 @@
   "phone_was": "(607) 218-2240",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "What should I bring or have ready?",
+    "a": "Nothing. You don't need ID or papers. They write down your name, age and how many people are in your home.",
+    "src": "https://upcbgm.org/meal",
+    "read": "Dec 31, 2026",
+    "words": "You do not need ID or other documentation, but we will record your name, age, and number of people in your household."
+   },
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Just walk in on Wednesday, noon to 5 PM.",
+    "src": "https://upcbgm.org/meal",
+    "read": "Dec 31, 2026",
+    "words": "Our food pantry is available on Wednesdays, 12-5pm. No appointment is needed."
+   }
+  ]
  },
  {
   "id": "P-20361",
@@ -653676,7 +653764,7 @@
   "county": "Broome",
   "town": "Vestal",
   "address": "4733 VESTAL PARKWAY EAST, VESTAL, NY 13850",
-  "phone": "(607) 723-8361; Fax 607-352-3297",
+  "phone": "(607) 723-8361",
   "source": "",
   "description": "PAYING",
   "hours": "",
@@ -653699,7 +653787,7 @@
   "shelves": [
    "disability-and-accessibility--developmental-disability-services"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "name_was": "NYSARC INC BROOME-TIOGA CTY CHPTR-DBA ACHIEVE",
@@ -653717,7 +653805,11 @@
    "Guardianship"
   ],
   "entry_note": "R1 Batch 104",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.achieveny.org/services/family-support-services/"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.achieveny.org/services/family-support-services/",
+  "phone_was": "(607) 723-8361; Fax 607-352-3297",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.achieveny.org/services/family-support-services/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-25554",
@@ -654472,7 +654564,7 @@
   "county": "Broome",
   "town": "Endicott",
   "address": "500 North Street, Endicott, NY 13760",
-  "phone": "(607) 797-2006; toll-free (800) 287-8986; Fax 607-797-1183",
+  "phone": "(607) 797-2006; toll-free (800) 287-8986",
   "source": "",
   "description": "PAYING",
   "hours": "",
@@ -654495,7 +654587,7 @@
   "shelves": [
    "transportation-and-getting-around--intercity-buses"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -654518,7 +654610,11 @@
   "website_was": "https://southerntiersites.com",
   "address_was": "500 NORTH STREET, ENDICOTT, NY 13760",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Scott/desk Ready rows 3687-3819 (Dec 22 Otis)"
+  "entry_note": "Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
+  "phone_was": "(607) 797-2006; toll-free (800) 287-8986; Fax 607-797-1183",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://shaferbus.com/about/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-25574",
@@ -654857,7 +654953,7 @@
   "county": "Broome",
   "town": "Johnson City",
   "address": "18 BROAD STREET, JOHNSON CITY, NY 13790",
-  "phone": "(607) 798-7117; Fax (607) 798-0074",
+  "phone": "(607) 798-7117",
   "source": "",
   "description": "PAYING",
   "hours": "",
@@ -654880,7 +654976,7 @@
   "shelves": [
    "disability-and-accessibility--developmental-disability-services"
   ],
-  "date_checked": "2026-12-23",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -654912,7 +655008,11 @@
    "Family support, including behavioral support"
   ],
   "entry_note": "R1 Batch 104",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.hcaserves.com"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.hcaserves.com",
+  "phone_was": "(607) 798-7117; Fax (607) 798-0074",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.hcaserves.com/our-services/clinic-therapy-services): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "P-25581",
@@ -671490,7 +671590,7 @@
  {
   "id": "P-25949",
   "name": "Reverse Mortgage Counseling",
-  "category": "Counseling",
+  "category": null,
   "county": "Broome",
   "town": null,
   "address": "",
@@ -671499,8 +671599,8 @@
   "description": "Reverse Mortgage Programs, Money Management",
   "hours": "",
   "schedule": null,
-  "lane": "Mental Health",
-  "sub": "Counseling",
+  "lane": null,
+  "sub": null,
   "delivery": null,
   "title": "Reverse Mortgage Counseling",
   "what": "Reverse Mortgage Programs, Money Management",
@@ -671515,11 +671615,21 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
+   "money-bills-and-benefits--financial-counseling",
+   "housing--housing-help"
+  ],
+  "date_checked": "2026-12-31",
+  "placed_by": "",
+  "website_was": "https://www.ncoa.org/about-ncoa/locations.html",
+  "shelves_was": [
    "mental-health--counseling"
   ],
-  "date_checked": "",
-  "placed_by": "",
-  "website_was": "https://www.ncoa.org/about-ncoa/locations.html"
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.ncoa.org/about-ncoa/locations.html): Wrong shelf: currently mental-health--counseling; NCOA Reverse Mortgage Counseling belongs under financial/housing counseling.",
+  "category_was": "Counseling",
+  "lane_was": "Mental Health",
+  "sub_was": "Counseling"
  },
  {
   "id": "P-2595",
@@ -676593,7 +676703,7 @@
  {
   "id": "P-26064",
   "name": "Counseling Service",
-  "category": "Counseling",
+  "category": null,
   "county": "Broome",
   "town": "Binghamton",
   "address": "21 New Street, Binghamton, NY 13903",
@@ -676602,8 +676712,8 @@
   "description": "Residential Housing Options, Housing Counseling, Housing Issues",
   "hours": "",
   "schedule": null,
-  "lane": "Mental Health",
-  "sub": "Counseling",
+  "lane": null,
+  "sub": null,
   "delivery": null,
   "title": "Counseling Service",
   "what": "Residential Housing Options, Housing Counseling, Housing Issues",
@@ -676618,14 +676728,23 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "mental-health--counseling"
+   "housing--housing-help"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_parent": "https://www.metrointerfaith.org",
   "overview": "The page is titled “Counseling Services” and is on the Metro Interfaith Housing Management and Counseling website.",
   "checked_url": "https://metrointerfaith.org/services/counseling-services/",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "shelves_was": [
+   "mental-health--counseling"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://metrointerfaith.org/services/counseling-services/): Wrong shelf: currently mental-health--counseling; Metro Interfaith Counseling Service is housing counseling.",
+  "category_was": "Counseling",
+  "lane_was": "Mental Health",
+  "sub_was": "Counseling"
  },
  {
   "id": "P-26065",
@@ -684525,7 +684644,7 @@
   "shelves": [
    "employment-and-careers--vocational-training"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "The ACCES-VR Southern Tier District Office provides vocational rehabilitation and related services. It serves Broome, Chemung, Chenango, Delaware, Otsego, Schuyler, Steuben, Tioga, and Tompkins counties.",
   "services": [
@@ -684537,7 +684656,10 @@
   ],
   "checked_url": "https://www.acces.nysed.gov/vr/southern-tier-district-office",
   "fill_note": "detail read from the org's own site",
-  "town_source": "read from the listing address (Dec 14)"
+  "town_source": "read from the listing address (Dec 14)",
+  "pulled": true,
+  "pull_reason": "Dec 31 (Clara job 1, loaded by Sarge): double of P-006. The three active Broome ACCES-VR Southern Tier District Office cards at 44 Hawley St, Binghamton, NY 13901 (607-721-8400 or 800-888-5010 per https://www.acces.nysed.gov/vr/southern-tier-district-offic",
+  "merged_into": "P-006"
  },
  {
   "id": "P-26241",
@@ -703404,7 +703526,24 @@
    "facts": [
     "Holds a NYS Department of Health food service permit (sed satellite feeding site); last inspected 2019-07-15."
    ]
-  }
+  },
+  "qa": [
+   {
+    "q": "What should I bring or have ready?",
+    "a": "Nothing. You don't need ID or papers. They write down your name, age and how many people are in your home.",
+    "src": "https://upcbgm.org/meal",
+    "read": "Dec 31, 2026",
+    "words": "You do not need ID or other documentation, but we will record your name, age, and number of people in your household."
+   },
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Just walk in on Wednesday, noon to 5 PM.",
+    "src": "https://upcbgm.org/meal",
+    "read": "Dec 31, 2026",
+    "words": "Our food pantry is available on Wednesdays, 12-5pm. No appointment is needed."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-2670",
@@ -715353,7 +715492,7 @@
   "county": "Broome",
   "town": "Vestal",
   "address": "450 Plaza Drive, Vestal, NY 13850",
-  "phone": "607-763-9200; Fax (607) 763-9211",
+  "phone": "607-763-9200",
   "source": "https://lgtlegal.com",
   "description": "Elder law including Medicaid, trusts & estates, guardianship, family law, employment law.",
   "hours": "Mon–Fri 8:00 AM–5:30 PM",
@@ -715402,7 +715541,7 @@
   "shelves": [
    "professional-and-business-services--attorneys"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Levene Gouldin & Thompson provides legal counsel to families and businesses.",
   "services": [
@@ -715419,7 +715558,10 @@
   "fill_note": "detail read from the org's own site",
   "phone_was": "607-763-9200",
   "date_checked_was": "2026-12-14",
-  "entry_note": "Fax recovery seating Dec 22"
+  "entry_note": "Fax recovery seating Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.lgtlegal.com/about-us/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-27000",
@@ -718868,7 +719010,7 @@
  {
   "id": "P-27081",
   "name": "Credit and Debt Counseling",
-  "category": "Counseling",
+  "category": null,
   "county": "Broome",
   "town": null,
   "address": "",
@@ -718877,8 +719019,8 @@
   "description": "Service Cost Payment Assistance",
   "hours": "",
   "schedule": null,
-  "lane": "Mental Health",
-  "sub": "Counseling",
+  "lane": null,
+  "sub": null,
   "delivery": null,
   "title": "Credit and Debt Counseling",
   "what": "Service Cost Payment Assistance",
@@ -718893,9 +719035,10 @@
   "fillsGapFor": "",
   "fallbackFor": "",
   "shelves": [
-   "mental-health--counseling"
+   "money-bills-and-benefits--debt-and-credit-help",
+   "money-bills-and-benefits--financial-counseling"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "The Financial Counseling Association of America connects people with nonprofit credit counseling agencies. Credit counseling includes reviewing a budget, discussing repayment of unsecured debts and setting financial goals.",
   "services": [
@@ -718907,7 +719050,16 @@
    "Credit counseling"
   ],
   "checked_url": "https://fcaa.org/debt-counseling/",
-  "fill_note": "detail read from the org's own site"
+  "fill_note": "detail read from the org's own site",
+  "shelves_was": [
+   "mental-health--counseling"
+  ],
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://fcaa.org/debt-counseling/): Wrong shelf: currently mental-health--counseling; FCAA is credit and debt counseling.",
+  "category_was": "Counseling",
+  "lane_was": "Mental Health",
+  "sub_was": "Counseling"
  },
  {
   "id": "P-27082",
@@ -744058,7 +744210,7 @@
   "county": "Broome",
   "town": "Johnson City",
   "address": "256 Harry L Dr, Johnson City, NY 13790",
-  "phone": "607-777-9475; Fax 339-212-8040",
+  "phone": "607-777-9475",
   "source": "http://www.tierpediatrics.com/",
   "description": "Independent pediatric practice — care for newborns through age 21: preventive care, acute and chronic illness, same-day appointments by phone; accepting new patients (the practice's own website).",
   "hours": "Monday–Friday 8:30 AM–5:00 PM, Saturday 9:00 AM–12:00 PM (practice's own website) / Monday 9:00 AM–4:00 PM, Tuesday 9:00 AM–6:00 PM, Wednesday–Friday 9:00 AM–4:",
@@ -744137,7 +744289,7 @@
   "shelves": [
    "healthcare--pediatrics"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "Tier Pediatrics provides pediatric care for children from newborn age through 21. The practice offers preventive care and care for acute and chronic conditions.",
   "services": [
@@ -744176,7 +744328,10 @@
   },
   "phone_was": "607-777-9475",
   "date_checked_was": "2026-12-14",
-  "entry_note": "READY lane RL2 Dec 22"
+  "entry_note": "READY lane RL2 Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.tierpediatrics.com/contact-us/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-3126",
@@ -746971,7 +747126,30 @@
   "checked_url": "https://vinesgardens.org/programs/communitygardens/new-community-gardens/",
   "town_source": "geocoded from the street address (OpenStreetMap, Dec 14) — unverified | spelling (Dec 16 sweep)",
   "town_was": "City Of Binghamton",
-  "refresh_card": true
+  "refresh_card": true,
+  "qa": [
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Sign-up opens to everyone on March 1. If you had a bed last year, it opens February 1.",
+    "src": "https://vinesgardens.org/programs/communitygardens/",
+    "read": "Dec 31, 2026",
+    "words": "General Public Registration begins March 1st"
+   },
+   {
+    "q": "Who is it for?",
+    "a": "Anyone, but people who live near the garden go first.",
+    "src": "https://vinesgardens.org/programs/communitygardens/",
+    "read": "Dec 31, 2026",
+    "words": "Availability is limited and preference is given to people living in the neighborhood of the garden."
+   },
+   {
+    "q": "What will they do for me?",
+    "a": "A raised bed that is built and filled with soil, with water, compost and seeds there.",
+    "src": "https://vinesgardens.org/programs/communitygardens/",
+    "read": "Dec 31, 2026",
+    "words": "Each garden bed comes built and ready for planting with fertile soil and on-site water as well as access to compost, water and seeds."
+   }
+  ]
  },
  {
   "id": "P-338",
@@ -811678,7 +811856,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "400 Plaza Drive, Suite B, Vestal, NY 13850 (call ahead to confirm the suite)",
-  "phone": "(607) 754-5990; Fax (607) 754-7826",
+  "phone": "(607) 754-5990",
   "source": "https://www.pyramidbrokerage.com",
   "description": "Chamber of Commerce member — directory categories: Real Estate · Real Estate Brokerage/Sales.",
   "hours": "",
@@ -811701,7 +811879,7 @@
   "shelves": [
    "home-property-and-trades--real-estate-agents"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "checked_url": "https://www.pyramidbrokerage.com",
   "fill_note": "detail read from the org's own site",
@@ -811710,7 +811888,8 @@
   "date_checked_was": "2026-12-14",
   "entry_note": "Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.pyramidbrokerage.com/contact/): Removed fax number from phone field; Binghamton office voice line verified on Pyramid Brokerage Offices page."
  },
  {
   "id": "P-5454",
@@ -840760,7 +840939,23 @@
   "fix_note": "Dec 29, 2026: corrected from https://mothersandbabies.org/contact/ Dec 29, 2026: corrected from https://mothersandbabies.org/programs/family-support-services/",
   "phone_was": "(607) 771-6334; 607-772-0517",
   "name_was": "Mothers & Babies Perinatal Network — PAL Centers (Parenting And Learning Centers / Family Resource Centers)",
-  "address_was": "Family Resource Centers at 67 Robinson St, Binghamton, and 346 Grand Ave, Johnson City (a Whitney Point site also appears in the organization's own materials — see the Nov 9, 2026 update note)"
+  "address_was": "Family Resource Centers at 67 Robinson St, Binghamton, and 346 Grand Ave, Johnson City (a Whitney Point site also appears in the organization's own materials — see the Nov 9, 2026 update note)",
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "A place to spend time with other families, parenting classes, story time, a weekly dinner with your kids, and a closet with children's clothes.",
+    "src": "https://mothersandbabies.org/programs/family-support-services/",
+    "read": "Dec 31, 2026",
+    "words": "Families can go once a week to enjoy a meal with their kids at our Dinner Bell"
+   },
+   {
+    "q": "Where is it?",
+    "a": "Johnson City: 346 Grand Avenue. Binghamton: 67 Robinson Street. Whitney Point: 2938 US-11.",
+    "src": "https://mothersandbabies.org/programs/family-support-services/",
+    "read": "Dec 31, 2026",
+    "words": "67 Robinson Street Binghamton, NY 13901"
+   }
+  ]
  },
  {
   "id": "P-6160",
@@ -859524,7 +859719,17 @@
   "checked_url": "https://www.guthrie.org/services-treatments/diabetes-center",
   "fill_note": "detail read from the org's own site",
   "phone_was": "607-772-6269; 607-798-6701; 570-887-3372",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "qa": [
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Call 570-887-3372 to ask about diabetes classes, alone or in a group.",
+    "src": "https://guthrie.org/services-treatments/diabetes-center",
+    "read": "Dec 31, 2026",
+    "words": "Individual and group classes are available. Call 570-887-3372 for more information."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-6580",
@@ -869445,7 +869650,7 @@
   "county": "Broome",
   "town": "Johnson City",
   "address": "701 Azon Rd, Johnson City, NY 13790",
-  "phone": "(607) 722-3312; Fax (607) 724-5607",
+  "phone": "607-722-3312",
   "source": "",
   "description": "Electrical contractor.",
   "hours": "",
@@ -869468,10 +869673,13 @@
   "shelves": [
    "home-property-and-trades--electrical"
   ],
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "phone_was": "(607) 722-3312",
-  "entry_note": "502 build pass Dec 22"
+  "entry_note": "502 build pass Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://schuler-haas.com/state-of-the-company-address): Removed fax number from phone field; Binghamton voice number verified on Schuler-Haas website."
  },
  {
   "id": "P-6835",
@@ -914873,7 +915081,7 @@
   "county": "Broome",
   "town": "Endicott",
   "address": "1700 Monroe St Suite 2 Endicott",
-  "phone": "(607) 205-1235; Fax (607) 953-4634",
+  "phone": "(607) 205-1235",
   "source": "https://www.dinodental.com",
   "description": "dinoortho.com",
   "hours": "",
@@ -914896,7 +915104,7 @@
   "shelves": [
    "dental-vision-and-hearing--orthodontics"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
   "official": {
@@ -914932,7 +915140,8 @@
   ],
   "entry_note": "R1 Batch 100",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://dinoortho.com/about-us/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-7937",
@@ -962048,7 +962257,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "Broome County Office Building, Fourth Floor, 60 Hawley Street, Binghamton, NY 13902",
-  "phone": "(607) 778-2411; Fax (607) 778-2316",
+  "phone": "(607) 778-2411",
   "source": "https://www.broomecountyny.gov/senior",
   "description": "The county agency for older adults and caregivers — information and assistance, NY Connects, Meals on Wheels, HEAP, senior centers, caregiver services, and related senior programs. The front door for senior services in Broome County.",
   "hours": "Mon-Fri",
@@ -962071,14 +962280,17 @@
   "shelves": [
    "food-assistance--home-delivered-meals"
   ],
-  "date_checked": "2026-12-21",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "overview": "This is the Broome County Office for Aging. The page text does not describe its services.",
   "checked_url": "https://broomecountyny.gov/senior/",
   "fill_note": "detail read from the org's own site",
   "phone_was": "(607) 778-2411",
   "date_checked_was": "2026-12-15",
-  "entry_note": "Fax recovery seating Dec 22"
+  "entry_note": "Fax recovery seating Dec 22",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://broomecountyny.gov/senior/scc/chenangobridge): Removed fax number from phone field; voice number verified on provider page."
  },
  {
   "id": "P-9269",
@@ -967468,7 +967680,23 @@
   "website_was": "https://guthrie.org",
   "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "What will they do for me?",
+    "a": "A trained visitor comes to your home with toys, books and activities, checks how your child is growing, and connects you to other help.",
+    "src": "https://www.guthrie.org/services-treatments/parents-and-children-together-pact",
+    "read": "Dec 31, 2026",
+    "words": "Home visitors bring toys, books, activities and information to stimulate your child's development."
+   },
+   {
+    "q": "How do I apply or sign up?",
+    "a": "Call 570-867-4201 or 570-867-4195.",
+    "src": "https://www.guthrie.org/services-treatments/parents-and-children-together-pact",
+    "read": "Dec 31, 2026",
+    "words": "Broome County: 570-867-4201 or 570-867-4195"
+   }
+  ]
  },
  {
   "id": "P-9395",
@@ -969228,7 +969456,7 @@
   "shelves": [
    "employment-and-careers--career-counseling"
   ],
-  "date_checked": "2026-12-14",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_parent": "https://acces.nysed.gov",
   "overview": "The Southern Tier District Office serves Broome, Chemung, Chenango, Delaware, Otsego, Schuyler, Steuben, Tioga, and Tompkins counties. It offers vocational rehabilitation and related services.",
@@ -969243,7 +969471,10 @@
   "checked_url": "https://www.acces.nysed.gov/vr/southern-tier-district-office",
   "town_source": "read from the listing address (Dec 14)",
   "refresh_card": true,
-  "search_refresh": true
+  "search_refresh": true,
+  "pulled": true,
+  "pull_reason": "Dec 31 (Clara job 1, loaded by Sarge): double of P-006. The three active Broome ACCES-VR Southern Tier District Office cards at 44 Hawley St, Binghamton, NY 13901 (607-721-8400 or 800-888-5010 per https://www.acces.nysed.gov/vr/southern-tier-district-offic",
+  "merged_into": "P-006"
  },
  {
   "id": "P-944",
@@ -994948,7 +995179,7 @@
   "shelves": [
    "food-assistance--food-pantries"
   ],
-  "date_checked": "2026-12-17",
+  "date_checked": "2026-12-31",
   "placed_by": "",
   "website_parent": "https://stfrancisbing.org",
   "overview": "The page is titled Catherine's Cupboard Food Pantry and identifies St. Francis of Assisi Binghamton.",
@@ -994957,7 +995188,10 @@
   ],
   "checked_url": "https://www.stfrancisbing.org/catherines-cupboard-food-pantry.html",
   "hours_was": "Tue 1:00-3:00 PM and 5:00-7:00 PM (Food Bank partner listing)",
-  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources"
+  "verification": "Sarge listing verification Dec 15-17 (batches 1-168, reports in Pen Pals): fields corrected from official/primary sources",
+  "pulled": true,
+  "pull_reason": "Dec 31 (Clara job 1, loaded by Sarge): double of P-050. Both are Catherine's Cupboard Food Pantry at 1031 Chenango St, Binghamton, NY 13901 (607-722-4388, 1st & 3rd Tue 1-3 PM and 5-7 PM). Keep P-050 (earlier canonical ID with clean name); port full ZIP (1",
+  "merged_into": "P-050"
  },
  {
   "id": "P-27257",
@@ -1039827,7 +1040061,17 @@
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 40495",
   "added": "2026-12-14",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/location-search/uhs-primary-care-clinton-street"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.nyuhs.org/location-search/uhs-primary-care-clinton-street",
+  "qa": [
+   {
+    "q": "When are they open?",
+    "a": "Monday to Friday, 8 AM to 5 PM. Closed weekends.",
+    "src": "https://www.nyuhs.org/location-search/uhs-primary-care-clinton-street",
+    "read": "Dec 31, 2026",
+    "words": "Monday - Friday: 8:00 am-5:00 pm"
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-28477",
@@ -1045528,7 +1045772,7 @@
   "county": "Broome",
   "town": "Johnson City",
   "address": "530 Columbia Drive, Johnson City, NY 13790",
-  "phone": "607-523-3501; Fax 607-729-7574",
+  "phone": "607-523-3501",
   "website": "https://www.sightmd.com/locations/eye-doctor-johnson-city-ny",
   "what": "SightMD location providing durable medical equipment and medical supplies.",
   "description": "SightMD location providing durable medical equipment and medical supplies.",
@@ -1045540,7 +1045784,7 @@
    "dental-vision-and-hearing--optometry-and-ophthalmology"
   ],
   "checked_url": "https://www.sightmd.com/locations/eye-doctor-johnson-city-ny/",
-  "date_checked": "",
+  "date_checked": "2026-12-31",
   "placed_by": "found-not-shown pass 2026-12-14",
   "verification": "VERIFIED by Candidate Checks (own-site check), sheet row 40340",
   "added": "2026-12-14",
@@ -1045556,7 +1045800,10 @@
    "Dry eye care",
    "Oculoplastic and aesthetic treatments"
   ],
-  "entry_note": "R1 Batch 099"
+  "entry_note": "R1 Batch 099",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.sightmd.com/locations/eye-doctor-johnson-city-ny/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-28647",
@@ -1054726,7 +1054973,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "37 Glenwood Ave, Binghamton, NY 13905",
-  "phone": "(607) 770-0005; Fax (607) 777-9860",
+  "phone": "(607) 770-0005",
   "shelves": [
    "home-property-and-trades--real-estate-agents"
   ],
@@ -1054738,10 +1054985,14 @@
   "overview": "Orion Realty of Binghamton, Inc. is a real-estate brokerage at 37 Glenwood Ave, Binghamton. Phone (607) 770-0005. Call for office hours. Checked December 2026.",
   "source": "https://www.greaterbinghamtonmls.com/offices/227/0/orion-realty",
   "checked_url": "https://www.greaterbinghamtonmls.com/offices/227/0/orion-realty",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from License lane Ready seats Dec 22",
-  "id": "P-28821"
+  "id": "P-28821",
+  "phone_was": "(607) 770-0005; Fax (607) 777-9860",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://www.greaterbinghamtonmls.com/offices/227/0/orion-realty): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "name": "Gallagher Law Office",
@@ -1057322,7 +1057573,7 @@
   "county": "Broome",
   "town": "Binghamton",
   "address": "531 Old Front Street, Binghamton, NY 13905",
-  "phone": "(607) 723-9403; Fax (607) 240-5718",
+  "phone": "(607) 723-9403",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -1057335,11 +1057586,15 @@
   "source": "https://townofdickinsonnybc.gov",
   "checked_url": "https://townofdickinsonnybc.gov",
   "website": "https://townofdickinsonnybc.gov",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857) | Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
   "hide_street": false,
-  "hours": "Mon–Thu 9 AM–3 PM, Fri 9 AM–12 PM (no voicemail)"
+  "hours": "Mon–Thu 9 AM–3 PM, Fri 9 AM–12 PM (no voicemail)",
+  "phone_was": "(607) 723-9403; Fax (607) 240-5718",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://townofdickinsonnybc.gov/about_history.aspx): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-28926",
@@ -1057348,7 +1057603,7 @@
   "county": "Broome",
   "town": "Windsor",
   "address": "124 Main St, Windsor, NY 13865",
-  "phone": "(607) 655-1973; Fax (607) 655-4106",
+  "phone": "(607) 655-1973",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -1057361,13 +1057616,16 @@
   "source": "Verified on the org's own site (HUB INTAKE row 2003, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857) | Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
   "hide_street": false,
   "phone_was": "607-655-1973",
   "email": "windsortowncourt@nycourts.gov",
-  "hours": "Window Mon–Wed 9 AM–12 PM and 1–4 PM; court 2nd and 4th Mon 9 AM"
+  "hours": "Window Mon–Wed 9 AM–12 PM and 1–4 PM; court 2nd and 4th Mon 9 AM",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://nycourts.gov/LegacyPDFS/courts/6jd/townvillage/Courts/Broome.pdf): Removed fax number (607-655-4106) from phone field; voice number verified on NYS Unified Court System 6th JD Broome directory."
  },
  {
   "id": "P-28927",
@@ -1057431,7 +1057689,7 @@
   "county": "Broome",
   "town": "Endicott",
   "address": "225 Jefferson Ave, Endicott, NY 13760",
-  "phone": "(607) 757-2483; Fax (607) 240-5392",
+  "phone": "(607) 757-2483",
   "shelves": [
    "government-and-public-services--courts"
   ],
@@ -1057444,13 +1057702,17 @@
   "source": "Verified on the org's own site (HUB INTAKE row 2167, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857) | Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
   "hide_street": false,
   "email": "endicottvillagecourt@nycourts.gov",
   "hours": "Window: Tue 8 AM–12 PM, Thu 12–3 PM. Court: Wed 9:30 AM; 2nd and 4th Fri 8:30 AM.",
-  "what_was": "Village court for the Village of Endicott. Court window Tue–Thu 8:30 AM–3 PM."
+  "what_was": "Village court for the Village of Endicott. Court window Tue–Thu 8:30 AM–3 PM.",
+  "phone_was": "(607) 757-2483; Fax (607) 240-5392",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://nycourts.gov/LegacyPDFS/courts/6jd/townvillage/Courts/Broome.pdf): Removed fax number (607-240-5392) from phone field; voice number verified on NYS Unified Court System 6th JD Broome directory."
  },
  {
   "id": "P-28930",
@@ -1057484,7 +1057746,7 @@
   "county": "Broome",
   "town": "Endwell",
   "address": "860 Hooper Road, Endwell, NY 13760",
-  "phone": "607-231-6600; Fax 607-231-6650",
+  "phone": "607-231-6600",
   "shelves": [
    "home-property-and-trades--concrete"
   ],
@@ -1057497,10 +1057759,14 @@
   "source": "https://deltaprecast.com",
   "checked_url": "https://deltaprecast.com",
   "website": "https://deltaprecast.com",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857)",
-  "hide_street": false
+  "hide_street": false,
+  "phone_was": "607-231-6600; Fax 607-231-6650",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://deltaprecast.com/contact-us/): Removed fax number from phone field; voice number verified live on provider page."
  },
  {
   "id": "P-28932",
@@ -1057612,7 +1057878,7 @@
   "county": "Broome",
   "town": "Vestal",
   "address": "3101 Shippers Road, Vestal, NY 13850",
-  "phone": "607-798-6166; Fax 607-798-6773",
+  "phone": "607-798-6166",
   "shelves": [
    "healthcare--chronic-disease-programs"
   ],
@@ -1057625,12 +1057891,15 @@
   "source": "Verified on the org's own site (HUB INTAKE row 2182, Dec 21)",
   "checked_url": "",
   "website": "",
-  "date_checked": "2026-12-22",
+  "date_checked": "2026-12-31",
   "added": "2026-12-22",
   "entry_note": "Added from READY lane Dec 22 pass 2 (rows 1846-2857) | Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
   "hide_street": false,
   "phone_was": "607-798-6166",
-  "hours": "Mon–Fri 8 AM–4:30 PM"
+  "hours": "Mon–Fri 8 AM–4:30 PM",
+  "refresh_card": true,
+  "search_refresh": true,
+  "fix_note": "Dec 31 (Clara job 1, from https://providers.guthrie.org/location/lourdes-hospital-wound-care-center/loc0000222830): Removed fax number (607-798-6773) from phone field; voice number verified on Guthrie location page."
  },
  {
   "id": "P-28937",
@@ -1058324,7 +1058593,24 @@
   "date_checked": "2026-12-22",
   "added": "2026-12-22",
   "entry_note": "Added from Scott/desk Ready rows 3687-3819 (Dec 22 Otis)",
-  "hide_street": false
+  "hide_street": false,
+  "qa": [
+   {
+    "q": "How do I get in: walk in, or call first?",
+    "a": "Walk in and sit down. They take your order and bring the food to your table.",
+    "src": "https://upcbgm.org/meal",
+    "read": "Dec 31, 2026",
+    "words": "their order is taken, and the food is brought to them at the table."
+   },
+   {
+    "q": "When are they open?",
+    "a": "Dinner is every Tuesday, 5 to 6 PM. The food pantry is Wednesdays, noon to 5 PM.",
+    "src": "https://upcbgm.org/meal",
+    "read": "Dec 31, 2026",
+    "words": "Our food pantry is available on Wednesdays, 12-5pm."
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-28964",

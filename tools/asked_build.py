@@ -77,7 +77,7 @@ def main():
     if len(a) < 2: sys.exit(__doc__)
     root = pathlib.Path(a[0]); install = '--install' in a; here = pathlib.Path(__file__).parent
     returns = pathlib.Path(a[a.index('--returns') + 1]) if '--returns' in a else None
-    date = a[a.index('--date') + 1] if '--date' in a else datetime.date.today().strftime('%b %-d, %Y')
+    date = a[a.index('--date') + 1] if '--date' in a else (lambda d: f'{d:%b} {d.day}, {d.year}')(datetime.date.today())
     rules_path = a[a.index('--rules') + 1] if '--rules' in a else None
     skip = {'--install'} | ({a[a.index('--returns') + 1], '--returns'} if returns else set()) | ({a[a.index('--date') + 1], '--date'} if '--date' in a else set())
     if rules_path: skip |= {'--rules', rules_path}
