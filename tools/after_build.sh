@@ -2,6 +2,7 @@
 # after_build.sh (Sarge, Dec 30 2026): the steps that follow every hub_build, in order, so they are typed once.
 # Run from the repo root after the county builds finish. It never commits or pushes.
 set -u
+if pgrep -f "hub_build.py build" >/dev/null; then echo "A county build is still running. Wait for it; nothing done."; exit 1; fi
 D="${1:-$(date '+%b %-d, %Y')}"
 python3 tools/unlink_pulled.py broome tioga jefferson
 python3 tools/sitemap_pages.py
