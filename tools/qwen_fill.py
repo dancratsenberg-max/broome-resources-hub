@@ -10,15 +10,30 @@ A sentence that is not on the page is thrown away here, before anything else see
   python tools/qwen_fill.py --cards 50 --family "Shelters tonight" --out staging/wiki/qfill-qwen/shelter-01.json
 
 It only writes its --out file and a report next to it. It never touches masters or the sites, never commits, never pushes.
-No keys, no spending, no web: it talks only to http://localhost:11434 on this computer.
+No keys, no spending, no web: it talks only to Ollama on this computer (at OLLAMA_HOST if that is set, else localhost:11434).
 Needs: Ollama running (open the Ollama app, or `ollama serve`) and a Qwen model pulled (`ollama list` shows it)."""
-import csv, json, os, re, sys, time, urllib.request, urllib.error
+import csv, json, os, re, socket, sys, time, urllib.request, urllib.error, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import wiki_fill_check as F, wiki_check as C
 
-OLLAMA = 'http://localhost:11434'
+
+def ollama_url():
+    """Where Ollama listens: OLLAMA_HOST, the same setting Ollama itself reads, else localhost. Refuses another computer."""
+    h = os.environ.get('OLLAMA_HOST', '').strip().strip('"\'') or 'localhost'
+    u = urllib.parse.urlsplit(h if '://' in h else 'http://' + h)
+    host, port = u.hostname or 'localhost', u.port or 11434
+    if host in ('0.0.0.0', '::'): host = 'localhost'      # "listen everywhere" is not an address to call
+    try:                                                  # only an address of this computer can be bound
+        fam, kind, proto, _, addr = socket.getaddrinfo(host, 0, type=socket.SOCK_STREAM)[0]
+        with socket.socket(fam, kind, proto) as s: s.bind(addr)
+    except OSError:
+        sys.exit(f'OLLAMA_HOST is {h}, which is not this computer. This script only talks to Ollama on this computer.')
+    return f'{u.scheme}://{"[" + host + "]" if ":" in host else host}:{port}'
+
+
+OLLAMA = ollama_url()
 MAX_TEXT = 14000          # characters of page text per card (a small local model loses the thread past this)
 
 
