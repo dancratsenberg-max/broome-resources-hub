@@ -12,6 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 KEY = os.environ.get('JINA_API_KEY', '').strip()
 PAUSE = 0.15 if KEY else 3.2   # stay under 500/min with the key, 20/min without
 MAX_PER_RUN = int(os.environ.get('MAX_PAGES', '300'))
+RETRY = os.environ.get('RETRY_FAILED', '') == '1'
 def slug(u):
     s = re.sub(r'^https?://(www\.)?', '', u); s = re.sub(r'[^A-Za-z0-9]+', '-', s).strip('-').lower()
     return s[:80] or 'page'
@@ -53,6 +54,7 @@ def run(listfile, budget):
     done = 0
     for i, u in enumerate(urls, 1):
         if idx.get(u, {}).get('ok') or budget <= 0: continue
+        if u in idx and not RETRY: continue   # tried before and failed: not tried again unless RETRY_FAILED=1 (it was eating most of each run)
         name = f'{i:03d}-{slug(u)}.md'
         try:
             txt = read_c4(u) if engine == 'crawl4ai' else read(u); dead = re.search(r'Target URL returned error (4\d\d|5\d\d)', txt[:600]); ok = len(txt.strip()) > 50 and not dead
