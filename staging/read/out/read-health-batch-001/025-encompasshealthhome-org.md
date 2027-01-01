@@ -1,0 +1,3 @@
+<!-- read 2027-01-01 from https://www.encompasshealthhome.org via Crawl4AI -->
+![](https://l.cdn-fileserver.com/bping.php?vgd_rpth=%2Fola&gdpr=0&crid=458144546&lper=100&mspa=0&wshp=0&r=1798783809498&vgd_cage=1&vgd_l2type=dmola&vgd_oresf=one&vgd_bid=465032&ugd=4&wsip=170762927&requrl=https%3A%2F%2Fencompasshealthhome.org&vgd_setup=c21&vgd_wlstp=0&vi=1798783809924371753&hvsid=00001798783809495003466391049043&sc=AZ&vgd_asn=8075&vgd_tsce=L1461&vgd_cdv=O4294&vgd_oreqf=one&prid=8PR11258V&cid=8CUHL418T&lf=6&cc=US&ssld=%7B%22QQNN%22%3A%22Pb%22%2C%22QQN75%22%3A%22EwmJz8-%22%2C%22QQ8E%22%3A%22%22%2C%22QQQN%22%3A%22K2%22%2C%22QQl8E%22%3A%22%22%7D&vgd_len=580&vgd_end=1)
+[Do Not Sell or Share My Personal Information](https://www.encompasshealthhome.org/)

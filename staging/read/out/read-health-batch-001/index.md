@@ -1,0 +1,304 @@
+# read-health-batch-001
+
+Read 271 of 300 pages. Failed: 29. Not tried yet: 0.
+
+- OK — https://cornerstonefamilyhealthcare.org/ → 001-cornerstonefamilyhealthcare-org.md
+- OK — https://sthearingservices.com/ → 002-sthearingservices-com.md
+- OK — https://www.nyuhs.org/care-treatment/audiology → 003-nyuhs-org-care-treatment-audiology.md
+- OK — https://allergistdocs.com/ → 004-allergistdocs-com.md
+- OK — https://smithallergy.com/ → 005-smithallergy-com.md
+- OK — https://www.valleydentalpediatrics.com/ → 006-valleydentalpediatrics-com.md
+- OK — https://dinodental.com/ → 007-dinodental-com.md
+- OK — https://www.health.ny.gov/regulations/medical_indemnity_fund/enroll_forms.htm → 008-health-ny-gov-regulations-medical-indemnity-fund-enroll-forms-htm.md
+- OK — https://www.mirabitostores.com/location/mirabito-convenience-store-102/ → 009-mirabitostores-com-location-mirabito-convenience-store-102.md
+- OK — https://saccoeyegroup.com/ → 010-saccoeyegroup-com.md
+- OK — https://www.vestaleyecare.com/pediatric.html → 011-vestaleyecare-com-pediatric-html.md
+- OK — https://www.guthrie.org/locations/lourdes-hospital-rehabilitation-services → 012-guthrie-org-locations-lourdes-hospital-rehabilitation-services.md
+- OK — https://www.caregiveraction.org → 013-caregiveraction-org.md
+- OK — https://alzfdn.org → 014-alzfdn-org.md
+- OK — https://www.guthrie.org/locations/binghamton-pharmacy → 015-guthrie-org-locations-binghamton-pharmacy.md
+- OK — https://www.nyuhs.org/location-search/uhs-dental-center-binghamton → 016-nyuhs-org-location-search-uhs-dental-center-binghamton.md
+- OK — https://www.guthrie.org/locations/binghamton-robinson-street-family-medicine → 017-guthrie-org-locations-binghamton-robinson-street-family-medicine.md
+- OK — https://www.va.gov/syracuse-health-care/contact-us/ → 018-va-gov-syracuse-health-care-contact-us.md
+- OK — https://www.endicottuniontransportation.net/ → 019-endicottuniontransportation-net.md
+- OK — https://www.ctf.org → 020-ctf-org.md
+- OK — https://autoimmune.org/about-us/aarda-faqs/ → 021-autoimmune-org-about-us-aarda-faqs.md
+- OK — http://www.vestaldental.com/ → 022-vestaldental-com.md
+- OK — https://cornerstonefamilyhealthcare.org/location/chenango-street-binghamton/ → 023-cornerstonefamilyhealthcare-org-location-chenango-street-binghamton.md
+- OK — https://www.eyecontactbykathy.com/about → 024-eyecontactbykathy-com-about.md
+- OK — https://www.encompasshealthhome.org → 025-encompasshealthhome-org.md
+- OK — https://providers.guthrie.org/provider/shabana-jamil/4223925 → 026-providers-guthrie-org-provider-shabana-jamil-4223925.md
+- OK — https://timothylee06d.dr-leonardo.com/ → 027-timothylee06d-dr-leonardo-com.md
+- OK — http://binghamtontmjandsleep.com/ → 028-binghamtontmjandsleep-com.md
+- OK — http://www.giordanodental.com/ → 029-giordanodental-com.md
+- OK — https://www.hillside.com → 030-hillside-com.md
+- OK — http://reachprojectinc.org → 031-reachprojectinc-org.md
+- OK — https://binghamtondentalimplants.com/ → 032-binghamtondentalimplants-com.md
+- OK — https://dentalsolutionsbinghamton.com/about-ronald-sambursky-dmd/ → 033-dentalsolutionsbinghamton-com-about-ronald-sambursky-dmd.md
+- OK — http://www.drbillkucko.com/ → 034-drbillkucko-com.md
+- OK — http://vingelisleedentistry.com/ → 035-vingelisleedentistry-com.md
+- FAILED (Blocked by anti-bot protection: HTTP 429 Too Many Requests) — https://www.affordabledentures.com
+- FAILED (Blocked by anti-bot protection: HTTP 429 Too Many Requests) — https://www.affordabledentures.com/locations/ny/binghamton-vestal
+- OK — https://www.health.ny.gov/contact/doh800.htm → 038-health-ny-gov-contact-doh800-htm.md
+- OK — https://providers.guthrie.org/provider/david-e-sperber/4223833 → 039-providers-guthrie-org-provider-david-e-sperber-4223833.md
+- OK — https://milanlaser.com/locations/ny/binghamton/3134-vestal-pkwy-e?utm_source=fblisting&utm_medium=SOCI → 040-milanlaser-com-locations-ny-binghamton-3134-vestal-pkwy-e-utm-source-fblisting-u.md
+- OK — https://www.goodshepherdcommunities.org/communities/good-shepherd-village-at-endwell/ → 041-goodshepherdcommunities-org-communities-good-shepherd-village-at-endwell.md
+- OK — https://www.nyuhs.org/choose-a-provider/kristen-tarbox-np → 042-nyuhs-org-choose-a-provider-kristen-tarbox-np.md
+- OK — https://hearinglife.com → 043-hearinglife-com.md
+- OK — https://www.schweigerderm.com/providers/colleen-crandell-d-o → 044-schweigerderm-com-providers-colleen-crandell-d-o.md
+- OK — https://www.schweigerderm.com/providers/heather-fisher-fnp-c → 045-schweigerderm-com-providers-heather-fisher-fnp-c.md
+- OK — https://www.schweigerderm.com/providers/melissa-roe-rpa-c-msed → 046-schweigerderm-com-providers-melissa-roe-rpa-c-msed.md
+- OK — https://www.schweigerderm.com/providers/sphoorthi-jinna-md-faad → 047-schweigerderm-com-providers-sphoorthi-jinna-md-faad.md
+- OK — https://www.schweigerderm.com/providers/patrick-crandell-pa-c/ → 048-schweigerderm-com-providers-patrick-crandell-pa-c.md
+- OK — https://www.schweigerderm.com/providers/curt-fenkl-do → 049-schweigerderm-com-providers-curt-fenkl-do.md
+- OK — https://bitly.com/ → 050-bitly-com.md
+- OK — https://progressivedentalny.com/meet-us/your-dentists/ → 051-progressivedentalny-com-meet-us-your-dentists.md
+- OK — http://www.progressivedentalny.com/ → 052-progressivedentalny-com.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://stephenkmorrisondmd.com
+- OK — https://gentledental.org → 054-gentledental-org.md
+- OK — http://provider.kareo.com/jacqueline-ponticiello → 055-provider-kareo-com-jacqueline-ponticiello.md
+- OK — http://provider.kareo.com/michelle-drake → 056-provider-kareo-com-michelle-drake.md
+- OK — https://www.guthrie.org/locations/vestal-shippers-road-family-medicine → 057-guthrie-org-locations-vestal-shippers-road-family-medicine.md
+- OK — https://www.guthrie.org/locations/vestal-shippers-road-walk-care?utm_source=facebook&utm_medium=listing&utm_campaign=yext → 058-guthrie-org-locations-vestal-shippers-road-walk-care-utm-source-facebook-utm-med.md
+- OK — https://snoringisntsexy.com → 059-snoringisntsexy-com.md
+- FAILED (Blocked by anti-bot protection: Cloudflare JS challenge) — http://www.desantisoralsurgery.com
+- FAILED (Blocked by anti-bot protection: Cloudflare JS challenge) — https://agents.allstate.com/edward-valdes-johnson-city-ny.html
+- FAILED (Blocked by anti-bot protection: Cloudflare JS challenge) — http://www.carpathiandental.com/
+- OK — https://www.nyuhs.org/find-a-provider/profile/maria-bertini → 063-nyuhs-org-find-a-provider-profile-maria-bertini.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — http://avicennacare.com
+- OK — https://www.uhs.net/find-a-provider/profile/amr-shady → 065-uhs-net-find-a-provider-profile-amr-shady.md
+- OK — https://www.nyuhs.org/choose-a-provider/gabrielle-aviles-pa → 066-nyuhs-org-choose-a-provider-gabrielle-aviles-pa.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — http://www.binghamtoneyedoctor.com
+- OK — https://www.columbiadentalgrp.com/dr-james-marusich-dds → 068-columbiadentalgrp-com-dr-james-marusich-dds.md
+- FAILED (Blocked by anti-bot protection: Cloudflare JS challenge) — https://www.vestaloms.com/
+- OK — https://back-to-bright-teeth-whitening.square.site/ → 070-back-to-bright-teeth-whitening-square-site.md
+- OK — https://riversidefamilychiropractic.my.canva.site/ → 071-riversidefamilychiropractic-my-canva-site.md
+- FAILED (Blocked by anti-bot protection: HTTP 403 with HTML content (4706 bytes)) — https://www.southerntiersurgical.com
+- OK — https://www.nyuhs.org/find-a-provider/profile/kristen-lewis → 073-nyuhs-org-find-a-provider-profile-kristen-lewis.md
+- OK — https://southerntierpulmonary.com → 074-southerntierpulmonary-com.md
+- OK — https://www.nyuhs.org/choose-a-provider/sandeep-sirsi-md → 075-nyuhs-org-choose-a-provider-sandeep-sirsi-md.md
+- OK — http://neuromedical.org/ → 076-neuromedical-org.md
+- OK — http://stmri.com → 077-stmri-com.md
+- OK — https://upstatedentalimplant.com/ → 078-upstatedentalimplant-com.md
+- OK — https://www.nyuhs.org/location-search/twin-tier-orthopedics → 079-nyuhs-org-location-search-twin-tier-orthopedics.md
+- OK — https://aspendental.com/dayofservice → 080-aspendental-com-dayofservice.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — http://agelessmedicinemd.com/
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — http://blitzfamilydental.com
+- OK — https://www.nyuhs.org/location-search/uhs-outpatient-surgery-wilson-place → 083-nyuhs-org-location-search-uhs-outpatient-surgery-wilson-place.md
+- FAILED (Blocked by anti-bot protection: Cloudflare JS challenge) — http://www.drjerryfarrell.com
+- OK — https://www.nyuhs.org/location-search/ob-gyn-associates-southern-tier → 085-nyuhs-org-location-search-ob-gyn-associates-southern-tier.md
+- OK — https://www.nyuhs.org/location-search/tier-orthopedics → 086-nyuhs-org-location-search-tier-orthopedics.md
+- OK — https://dol.ny.gov/ → 087-dol-ny-gov.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://tierentassociates.com
+- OK — https://www.nyuhs.org/choose-a-provider/robert-c-philips-dpm → 089-nyuhs-org-choose-a-provider-robert-c-philips-dpm.md
+- OK — http://www.nyfootcarecenter.com → 090-nyfootcarecenter-com.md
+- OK — https://www.guthrie.org/locations/binghamton-riverside-drive-pulmonary → 091-guthrie-org-locations-binghamton-riverside-drive-pulmonary.md
+- OK — https://providers.guthrie.org/provider/thomas-oven/4226668 → 092-providers-guthrie-org-provider-thomas-oven-4226668.md
+- OK — https://oralsurgeryassociatesny.com/about-us/ → 093-oralsurgeryassociatesny-com-about-us.md
+- OK — https://www.guthrie.org/locations/binghamton-riverside-drive-internal-medicine → 094-guthrie-org-locations-binghamton-riverside-drive-internal-medicine.md
+- OK — https://www.guthrie.org/locations/binghamton-riverside-drive → 095-guthrie-org-locations-binghamton-riverside-drive.md
+- OK — https://www.guthrie.org/locations/binghamton-riverside-drive-endocrinology → 096-guthrie-org-locations-binghamton-riverside-drive-endocrinology.md
+- OK — https://www.guthrie.org/locations/lourdes-hospital-general-surgery → 097-guthrie-org-locations-lourdes-hospital-general-surgery.md
+- OK — https://www.guthrie.org/locations/lourdes-hospital-breast-care-center → 098-guthrie-org-locations-lourdes-hospital-breast-care-center.md
+- OK — http://broomeoncology.com → 099-broomeoncology-com.md
+- OK — https://www.guthrie.org/provider/michelle-kutalek-fnp → 100-guthrie-org-provider-michelle-kutalek-fnp.md
+- OK — https://e.guthrie.org/mychart/openscheduling/standalone?id=42158 → 101-e-guthrie-org-mychart-openscheduling-standalone-id-42158.md
+- FAILED (Blocked by anti-bot protection: Access Denied on short page (HTTP 403, 884728 bytes)) — https://www.guthrie.org/locations/lourdes-hospital-cardiac-rehabilitation?utm_source=facebook&utm_medium=listing&utm_campaign=yext
+- OK — https://www.guthrie.org/locations/lourdes-hospital-palliative-care → 103-guthrie-org-locations-lourdes-hospital-palliative-care.md
+- OK — https://www.nyuhs.org/find-a-provider/profile/jocelyn-young/ → 104-nyuhs-org-find-a-provider-profile-jocelyn-young.md
+- OK — http://www.jasonmdiaz.com → 105-jasonmdiaz-com.md
+- OK — http://www.binghamtondental.com → 106-binghamtondental-com.md
+- OK — https://gotdme.org → 107-gotdme-org.md
+- OK — https://www.lionsclubs.org/en/explore-our-clubs/eyeglasses-and-hearing-aids-recycling → 108-lionsclubs-org-en-explore-our-clubs-eyeglasses-and-hearing-aids-recycling.md
+- OK — https://stardentny.com/ → 109-stardentny-com.md
+- OK — https://meganisimaging.com/ → 110-meganisimaging-com.md
+- OK — https://www.binghamtoneyeassociates.com/ → 111-binghamtoneyeassociates-com.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — http://kceye.com
+- FAILED (Blocked by anti-bot protection: Structural: minimal_text on small page (2426 bytes, 48 chars visible)) — https://garbarinoconsulting.com
+- OK — https://nyuhs.org/classes-events → 114-nyuhs-org-classes-events.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — http://www.orthodonticssoutherntier.com
+- OK — https://healthdev.org → 116-healthdev-org.md
+- OK — https://www.triplecitycpr.com/ → 117-triplecitycpr-com.md
+- OK — https://providers.guthrie.org/location/binghamton-pennsylvania-avenue-orthopedics/loc0000222677 → 118-providers-guthrie-org-location-binghamton-pennsylvania-avenue-orthopedics-loc000.md
+- OK — https://www.nysvc.com → 119-nysvc-com.md
+- OK — https://www.schweigerderm.com/providers/eric-dohner-md-abvlm/ → 120-schweigerderm-com-providers-eric-dohner-md-abvlm.md
+- OK — https://www.guthrie.org/locations/binghamton-pennsylvania-avenue-physical-therapy → 121-guthrie-org-locations-binghamton-pennsylvania-avenue-physical-therapy.md
+- OK — http://www.primarycareak.com → 122-primarycareak-com.md
+- OK — https://www.uhs.net/locations/uhs-binghamton-general-hospital → 123-uhs-net-locations-uhs-binghamton-general-hospital.md
+- OK — https://www.nyuhs.org/choose-a-provider/kirill-davidov-md → 124-nyuhs-org-choose-a-provider-kirill-davidov-md.md
+- OK — https://wilsondentalny.com → 125-wilsondentalny-com.md
+- OK — https://www.medanswering.com → 126-medanswering-com.md
+- OK — https://www.flowercityhealthcare.com → 127-flowercityhealthcare-com.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://wilsonsdental.com
+- OK — http://lalordental.com/ → 129-lalordental-com.md
+- OK — https://summitdentalarts.com/ → 130-summitdentalarts-com.md
+- FAILED (Blocked by anti-bot protection: Structural: minimal_text on small page (168 bytes, 16 chars visible)) — https://binghamtondentalanddenture.com
+- OK — http://www.riversidedentalassociates.net/ → 132-riversidedentalassociates-net.md
+- OK — https://thomasjluciadentalpc.com/endicott-ny/ → 133-thomasjluciadentalpc-com-endicott-ny.md
+- OK — http://www.bleierdental.com/ → 134-bleierdental-com.md
+- OK — https://www.nyuhs.org/choose-a-provider/marco-frias-md → 135-nyuhs-org-choose-a-provider-marco-frias-md.md
+- OK — http://www.hatalaortho.com/ → 136-hatalaortho-com.md
+- OK — http://www.uniteddentalny.com/ → 137-uniteddentalny-com.md
+- FAILED (Blocked by anti-bot protection: HTTP 403 with HTML content (923 bytes)) — https://www.aspendental.com/dentist/ny/vestal/2549-vestal-parkway-east-ste-4
+- OK — https://www.nydentalgroup.com/ → 139-nydentalgroup-com.md
+- OK — https://www.nyuhs.org/find-a-provider/profile/frank-eder → 140-nyuhs-org-find-a-provider-profile-frank-eder.md
+- OK — https://www.nyuhs.org/choose-a-provider/ryan-little-fnp-bc → 141-nyuhs-org-choose-a-provider-ryan-little-fnp-bc.md
+- OK — https://www.muenchorthodontics.com/ → 142-muenchorthodontics-com.md
+- OK — https://www.nyuhs.org/choose-a-provider/emily-chao-md → 143-nyuhs-org-choose-a-provider-emily-chao-md.md
+- FAILED (Blocked by anti-bot protection: Cloudflare JS challenge) — http://whitneypointdental.com/
+- OK — https://nyuhs.org/choose-a-provider → 145-nyuhs-org-choose-a-provider.md
+- OK — https://providers.guthrie.org → 146-providers-guthrie-org.md
+- OK — https://guthrie.org/locations → 147-guthrie-org-locations.md
+- OK — https://health.data.ny.gov/Health/Medicaid-Enrolled-Provider-Listing/keti-qx5t → 148-health-data-ny-gov-health-medicaid-enrolled-provider-listing-keti-qx5t.md
+- OK — https://pndslookup.health.ny.gov → 149-pndslookup-health-ny-gov.md
+- OK — https://www.excellusbcbs.com/find-a-doctor/cancer-centers → 150-excellusbcbs-com-find-a-doctor-cancer-centers.md
+- OK — https://cdphp.com → 151-cdphp-com.md
+- OK — https://www.uhc.com/find-a-doctor → 152-uhc-com-find-a-doctor.md
+- OK — https://nydoctorprofile.com → 153-nydoctorprofile-com.md
+- OK — https://health.ny.gov/health_care/medicaid/redesign/ndpp/ → 154-health-ny-gov-health-care-medicaid-redesign-ndpp.md
+- OK — https://www.nyuhs.org/location-search/uhs-primary-care-vestal → 155-nyuhs-org-location-search-uhs-primary-care-vestal.md
+- OK — https://www.endwellfamily.com/ → 156-endwellfamily-com.md
+- OK — https://www.nyuhs.org/location-search/uhs-walk-in-vestal → 157-nyuhs-org-location-search-uhs-walk-in-vestal.md
+- OK — https://www.sightmd.com/locations/eye-doctor-johnson-city-ny/ → 158-sightmd-com-locations-eye-doctor-johnson-city-ny.md
+- OK — https://www.guthrie.org/locations/binghamton-specialty-eye-care → 159-guthrie-org-locations-binghamton-specialty-eye-care.md
+- OK — https://www.nyuhs.org/location-search/uhs-heart-vascular-institute-johnson-city → 160-nyuhs-org-location-search-uhs-heart-vascular-institute-johnson-city.md
+- OK — https://www.guthrie.org/locations/binghamton-riverside-drive-cardiology → 161-guthrie-org-locations-binghamton-riverside-drive-cardiology.md
+- OK — https://www.nyuhs.org/location-search/uhs-sleep-neurodiagnostic-center → 162-nyuhs-org-location-search-uhs-sleep-neurodiagnostic-center.md
+- OK — http://www.howardjwarnerdds.com/ → 163-howardjwarnerdds-com.md
+- OK — https://www.nyuhs.org/location-search/uhs-neurology → 164-nyuhs-org-location-search-uhs-neurology.md
+- OK — https://progressivedentalny.com/dentist-offices-kirkwood-endwell-norwich-montrose-contact-us → 165-progressivedentalny-com-dentist-offices-kirkwood-endwell-norwich-montrose-contac.md
+- OK — https://www.nyuhs.org/location-search/uhs-neurointerventional-surgery-stroke-clinic → 166-nyuhs-org-location-search-uhs-neurointerventional-surgery-stroke-clinic.md
+- OK — https://www.nyuhs.org/location-search/uhs-gastroenterology-binghamton → 167-nyuhs-org-location-search-uhs-gastroenterology-binghamton.md
+- OK — https://www.nyuhs.org/location-search/uhs-nephrology-binghamton → 168-nyuhs-org-location-search-uhs-nephrology-binghamton.md
+- OK — https://www.freseniuskidneycare.com/dialysis-centers/new-york/7363 → 169-freseniuskidneycare-com-dialysis-centers-new-york-7363.md
+- OK — https://www.nyuhs.org/location-search/uhs-urology → 170-nyuhs-org-location-search-uhs-urology.md
+- OK — https://www.nyuhs.org/location-search/uhs-orthopedic-center → 171-nyuhs-org-location-search-uhs-orthopedic-center.md
+- OK — https://www.guthrie.org/locations/johnson-city-orthopedics-and-sports-medicine → 172-guthrie-org-locations-johnson-city-orthopedics-and-sports-medicine.md
+- OK — https://www.guthrie.org/locations/binghamton-riverside-drive-rheumatology → 173-guthrie-org-locations-binghamton-riverside-drive-rheumatology.md
+- OK — http://www.anewdermatology.com/ → 174-anewdermatology-com.md
+- OK — https://www.schweigerderm.com/location/new-york/vestal/ → 175-schweigerderm-com-location-new-york-vestal.md
+- OK — https://www.nyuhs.org/care-treatment/orthopedics-sports-medicine/sports-medicine → 176-nyuhs-org-care-treatment-orthopedics-sports-medicine-sports-medicine.md
+- OK — https://www.nyuhs.org/location-search/uhs-surgery → 177-nyuhs-org-location-search-uhs-surgery.md
+- OK — https://www.rillorazaplasticsurgerypllc.com/face-surgery → 178-rillorazaplasticsurgerypllc-com-face-surgery.md
+- OK — https://www.mercymedical.org → 179-mercymedical-org.md
+- OK — https://www.nyuhs.org/location-search/uhs-medical-oncology-binghamton → 180-nyuhs-org-location-search-uhs-medical-oncology-binghamton.md
+- OK — https://www.nyuhs.org/location-search/uhs-breast-center → 181-nyuhs-org-location-search-uhs-breast-center.md
+- OK — https://www.nyuhs.org/location-search/uhs-imaging-vestal → 182-nyuhs-org-location-search-uhs-imaging-vestal.md
+- OK — https://www.nyuhs.org/location-search/uhs-infusion-center → 183-nyuhs-org-location-search-uhs-infusion-center.md
+- OK — https://www.nyuhs.org/location-search/uhs-center-advanced-wound-care → 184-nyuhs-org-location-search-uhs-center-advanced-wound-care.md
+- OK — https://www.nyuhs.org/location-search/uhs-lab-services-endicott → 185-nyuhs-org-location-search-uhs-lab-services-endicott.md
+- OK — https://www.nyuhs.org/find-a-provider/profile/john-j-giannone → 186-nyuhs-org-find-a-provider-profile-john-j-giannone.md
+- OK — https://www.nyuhs.org/choose-a-provider/lacey-diemer-np → 187-nyuhs-org-choose-a-provider-lacey-diemer-np.md
+- OK — https://www.nyuhs.org/choose-a-provider/stefanie-berg-rpa-c → 188-nyuhs-org-choose-a-provider-stefanie-berg-rpa-c.md
+- OK — https://www.nyuhs.org/choose-a-provider/karena-trimbell-np → 189-nyuhs-org-choose-a-provider-karena-trimbell-np.md
+- OK — https://www.guthrie.org/services-treatments/hereditary-cancer-risk-clinic → 190-guthrie-org-services-treatments-hereditary-cancer-risk-clinic.md
+- OK — https://www.unitedhealthgroup.com → 191-unitedhealthgroup-com.md
+- OK — https://adapthealth.com → 192-adapthealth-com.md
+- OK — https://apria.com → 193-apria-com.md
+- OK — http://riversidedentallab.com → 194-riversidedentallab-com.md
+- OK — https://hangerclinic.com/clinics/NY/johnson-city/main-st/ → 195-hangerclinic-com-clinics-ny-johnson-city-main-st.md
+- OK — https://www.guthrie.org/locations/endicott-east-main-street → 196-guthrie-org-locations-endicott-east-main-street.md
+- OK — https://www.alltogetheraba.com → 197-alltogetheraba-com.md
+- OK — https://rehabsupply.org → 198-rehabsupply-org.md
+- OK — https://www.health.ny.gov/health_care/medicaid/program/dental/member/index.htm → 199-health-ny-gov-health-care-medicaid-program-dental-member-index-htm.md
+- OK — https://absolutcenter.com/ → 200-absolutcenter-com.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://carmanfamilydentistry.com
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — https://www.thesmiledesigners.com
+- OK — https://preventivefamilycare.com/ → 203-preventivefamilycare-com.md
+- OK — https://www.southerntierwomenshealth.com/ → 204-southerntierwomenshealth-com.md
+- OK — https://www.guthrie.org/locations/whitney-point → 205-guthrie-org-locations-whitney-point.md
+- OK — https://gbossny.com/ → 206-gbossny-com.md
+- OK — https://www.guthrie.org/services-treatments/mobile-mammography-van → 207-guthrie-org-services-treatments-mobile-mammography-van.md
+- OK — https://www.guthrie.org/locations/binghamton-pennsylvania-avenue?utm_source=bing&utm_medium=listing&utm_campaign=yext → 208-guthrie-org-locations-binghamton-pennsylvania-avenue-utm-source-bing-utm-medium-.md
+- OK — https://careforthehomeless.org/ → 209-careforthehomeless-org.md
+- OK — https://www.nyuhs.org/location-search/uhs-primary-care-deposit → 210-nyuhs-org-location-search-uhs-primary-care-deposit.md
+- OK — https://www.unitedmethodisthomes.org/ → 211-unitedmethodisthomes-org.md
+- OK — https://www.nyuhs.org/care-treatment/uhs-student-health/vestal-campus → 212-nyuhs-org-care-treatment-uhs-student-health-vestal-campus.md
+- OK — https://www.brookdale.com/en/communities/brookdale-castle-gardens.html → 213-brookdale-com-en-communities-brookdale-castle-gardens-html.md
+- OK — https://www.nyuhs.org/location-search/uhs-senior-living-ideal → 214-nyuhs-org-location-search-uhs-senior-living-ideal.md
+- OK — https://www.guthrie.org/locations/binghamton-riverside-drive-pediatrics?utm_source=facebook&utm_medium=listing&utm_campaign=yext → 215-guthrie-org-locations-binghamton-riverside-drive-pediatrics-utm-source-facebook-.md
+- OK — https://www.guthrie.org/locations/binghamton-robinson-street?utm_source=facebook&utm_medium=listing&utm_campaign=yext → 216-guthrie-org-locations-binghamton-robinson-street-utm-source-facebook-utm-medium-.md
+- OK — https://www.gbeyesurgery.com/ → 217-gbeyesurgery-com.md
+- OK — https://livinglegendshealth.com/susquehanna/ → 218-livinglegendshealth-com-susquehanna.md
+- OK — https://www.lourdeshospitalfoundation.com/projects-1 → 219-lourdeshospitalfoundation-com-projects-1.md
+- OK — https://www.guthrie.org/locations/vestal-shippers-road → 220-guthrie-org-locations-vestal-shippers-road.md
+- OK — https://metrointerfaith.org/services/supportive-services/ → 221-metrointerfaith-org-services-supportive-services.md
+- OK — https://www.nyuhs.org/location-search/uhs-dermatology → 222-nyuhs-org-location-search-uhs-dermatology.md
+- OK — https://www.nyuhs.org/location-search/uhs-primary-care-windsor → 223-nyuhs-org-location-search-uhs-primary-care-windsor.md
+- OK — https://www.nyuhs.org/care-treatment/home-care → 224-nyuhs-org-care-treatment-home-care.md
+- OK — https://willowpointrehab.com → 225-willowpointrehab-com.md
+- OK — https://www.freseniuskidneycare.com/dialysis-centers/new-york/7365 → 226-freseniuskidneycare-com-dialysis-centers-new-york-7365.md
+- OK — https://www.vet.cornell.edu/hospitals/janet-l-swanson-wildlife-hospital → 227-vet-cornell-edu-hospitals-janet-l-swanson-wildlife-hospital.md
+- OK — https://www.vet.cornell.edu/hospitals/nemo-farm-animal-hospital → 228-vet-cornell-edu-hospitals-nemo-farm-animal-hospital.md
+- OK — https://www.nyuhs.org/location-search/uhs-infectious-disease → 229-nyuhs-org-location-search-uhs-infectious-disease.md
+- OK — https://www.mcdonalds.com/us/en-us/location/ny/windsor/30-north-rd/25811.html → 230-mcdonalds-com-us-en-us-location-ny-windsor-30-north-rd-25811-html.md
+- OK — https://www.nyuhs.org/location-search/uhs-school-based-health-center-franklin → 231-nyuhs-org-location-search-uhs-school-based-health-center-franklin.md
+- OK — https://www.audionova.com/clinics/ny/vestal → 232-audionova-com-clinics-ny-vestal.md
+- OK — https://www.nyuhs.org/location-search/uhs-imaging-binghamton-general-hospital → 233-nyuhs-org-location-search-uhs-imaging-binghamton-general-hospital.md
+- OK — https://www.nyuhs.org/location-search/uhs-outpatient-surgery-binghamton → 234-nyuhs-org-location-search-uhs-outpatient-surgery-binghamton.md
+- OK — https://www.cancer.gov/contact → 235-cancer-gov-contact.md
+- OK — https://www.health.ny.gov/diseases/cancer/services/ → 236-health-ny-gov-diseases-cancer-services.md
+- OK — https://www.nyuhs.org/care-treatment/laboratory-services → 237-nyuhs-org-care-treatment-laboratory-services.md
+- OK — https://www.guthrie.org/locations/lourdes-hospital-urology → 238-guthrie-org-locations-lourdes-hospital-urology.md
+- OK — https://www.guthrie.org/locations/lourdes-hospital-hyperbaric-oxygen-therapy → 239-guthrie-org-locations-lourdes-hospital-hyperbaric-oxygen-therapy.md
+- OK — https://cardiometabolicmed.com → 240-cardiometabolicmed-com.md
+- OK — https://www.guthrie.org/services-treatments/weight-loss-surgery → 241-guthrie-org-services-treatments-weight-loss-surgery.md
+- OK — https://www.nyuhs.org/care-treatment/pre-admission-testing → 242-nyuhs-org-care-treatment-pre-admission-testing.md
+- OK — https://getlabs.com → 243-getlabs-com.md
+- OK — https://mobilebloodlabs.com → 244-mobilebloodlabs-com.md
+- OK — https://health.ny.gov/facilities/long_term_care/ → 245-health-ny-gov-facilities-long-term-care.md
+- OK — https://www.health.ny.gov/health_care/medicaid/redesign/mrt90/mltc_policy/2025/25-04.htm → 246-health-ny-gov-health-care-medicaid-redesign-mrt90-mltc-policy-2025-25-04-htm.md
+- OK — https://broomecountyny.gov/csp/ → 247-broomecountyny-gov-csp.md
+- OK — https://www.nyuhs.org/location-search/adult-community-free-clinic-uhs-primary-care-binghamton → 248-nyuhs-org-location-search-adult-community-free-clinic-uhs-primary-care-binghamto.md
+- OK — https://www.gobroomecounty.com/hd/childpassengersafety/ → 249-gobroomecounty-com-hd-childpassengersafety.md
+- OK — https://www.binghamtoneyeassociates.com/eye-care-services → 250-binghamtoneyeassociates-com-eye-care-services.md
+- FAILED (empty page) — https://locations.visionworks.com/ll/US/NY/Vestal/3900-Vestal-Pkwy-E
+- OK — https://fyzical.com/Binghamton → 252-fyzical-com-binghamton.md
+- OK — https://www.nysmokefree.com → 253-nysmokefree-com.md
+- OK — https://fyzical.com/johnson-city → 254-fyzical-com-johnson-city.md
+- OK — https://fyzical.com/Riverside-NY → 255-fyzical-com-riverside-ny.md
+- OK — https://valley-eye.com → 256-valley-eye-com.md
+- OK — https://vireohealth.com/ny/dispensaries/johnson-city → 257-vireohealth-com-ny-dispensaries-johnson-city.md
+- OK — http://uscaresystems.com/ → 258-uscaresystems-com.md
+- OK — https://painsolutionsnny.com/ → 259-painsolutionsnny-com.md
+- OK — https://www.acces.nysed.gov/vr/southern-tier-district-office → 260-acces-nysed-gov-vr-southern-tier-district-office.md
+- OK — https://hairweshare.org/apply-for-a-wig/ → 261-hairweshare-org-apply-for-a-wig.md
+- OK — https://e-clubhouse.org/sites/binghamton_ny → 262-e-clubhouse-org-sites-binghamton-ny.md
+- OK — https://www.health-street.net/location/binghamton-ny-dna-testing/ → 263-health-street-net-location-binghamton-ny-dna-testing.md
+- OK — https://facednatest.com/location/dna-testing-binghamton-ny/ → 264-facednatest-com-location-dna-testing-binghamton-ny.md
+- OK — https://broomecountyny.gov/solidwaste/sharp-disposal-amp-unwanted-medications/ → 265-broomecountyny-gov-solidwaste-sharp-disposal-amp-unwanted-medications.md
+- OK — https://broomecodev.wpenginepowered.com/hd/rentalregistry/ → 266-broomecodev-wpenginepowered-com-hd-rentalregistry.md
+- OK — https://broomecountyny.gov/eh/healthyhomes → 267-broomecountyny-gov-eh-healthyhomes.md
+- OK — https://www.nyuhs.org/location-search/uhs-walk-in-endicott → 268-nyuhs-org-location-search-uhs-walk-in-endicott.md
+- OK — https://www.guthrie.org/locations/vestal-sleep-care → 269-guthrie-org-locations-vestal-sleep-care.md
+- OK — https://bwrehab.com → 270-bwrehab-com.md
+- OK — https://www.srems.com/ → 271-srems-com.md
+- OK — https://rhnscny.org/ → 272-rhnscny-org.md
+- OK — https://kdham.com/usa/ → 273-kdham-com-usa.md
+- OK — https://care-compass.org/ → 274-care-compass-org.md
+- OK — https://livelikemeganfoundation.com/ → 275-livelikemeganfoundation-com.md
+- OK — https://pnascny.org/ → 276-pnascny-org.md
+- OK — https://www.mcdonalds.com/us/en-us/location/NY/BINGHAMTON/488-490TH-COURT-ST/3790.html → 277-mcdonalds-com-us-en-us-location-ny-binghamton-488-490th-court-st-3790-html.md
+- OK — https://familyenrichment.org/ → 278-familyenrichment-org.md
+- OK — https://acuitylaservision.com/custom-lasik-the-latest-in-laser-eye-surgery/ → 279-acuitylaservision-com-custom-lasik-the-latest-in-laser-eye-surgery.md
+- OK — https://oakdaleptb.com → 280-oakdaleptb-com.md
+- OK — http://Visionaryoutcomes.com/ → 281-visionaryoutcomes-com.md
+- OK — https://www.guthrie.org/locations/southern-tier-medical-care-occupational-health?utm_source=facebook&utm_medium=listing&utm_campaign=yext → 282-guthrie-org-locations-southern-tier-medical-care-occupational-health-utm-source-.md
+- OK — http://www.PullanoPT.com/ → 283-pullanopt-com.md
+- OK — http://www.coreessentialspt.com/ → 284-coreessentialspt-com.md
+- FAILED (Blocked by anti-bot protection: HTTP 403 with HTML content (14344 bytes)) — https://lucidhearing.com/local-hearing-center-in-vestal-ny/
+- OK — https://www.columbiadentalgrp.com/ → 286-columbiadentalgrp-com.md
+- OK — http://www.southerntiersmiles.com/ → 287-southerntiersmiles-com.md
+- OK — http://www.tri-cityhearing.com/ → 288-tri-cityhearing-com.md
+- OK — https://stpta.com/ → 289-stpta-com.md
+- OK — https://www.uhs.net/find-a-provider/profile/parker-m-gennett → 290-uhs-net-find-a-provider-profile-parker-m-gennett.md
+- FAILED (Blocked by anti-bot protection: Structural: minimal_text, no_content_elements, script_heavy_shell (5160 bytes, 10 chars ) — http://www.stptofbinghamton.com/
+- OK — https://dhr.ny.gov → 292-dhr-ny-gov.md
+- OK — https://velocityclinicaltrials.com/locations/velocity-clinical-research-binghamton/ → 293-velocityclinicaltrials-com-locations-velocity-clinical-research-binghamton.md
+- FAILED (Blocked by anti-bot protection: Cloudflare JS challenge) — http://www.upstate.edu/healthcare/providers/location.php?clinicID=2381
+- OK — https://deeleypt.com → 295-deeleypt-com.md
+- OK — https://www.nyuhs.org/location-search/uhs-physical-therapy-and-rehabilitation-chenango-bridge → 296-nyuhs-org-location-search-uhs-physical-therapy-and-rehabilitation-chenango-bridg.md
+- FAILED (Unexpected error in _crawl_web at line 814 in _crawl_web (../../../../../opt/hostedtoolcache/Python/3.12.16/x64/lib/pyth) — http://www.chenangobridgedental.com/
+- OK — https://firstpresjc.com → 298-firstpresjc-com.md
+- OK — https://www.nyuhs.org/quality/medical-education → 299-nyuhs-org-quality-medical-education.md
+- OK — https://gettherescny.org → 300-gettherescny-org.md
