@@ -440698,7 +440698,7 @@
   "source": "https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/",
   "checked_url": "https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/",
   "website": "https://www.va.gov/syracuse-health-care/locations/watertown-va-clinic/",
-  "date_checked": "2026-12-31",
+  "date_checked": "2027-01-01",
   "added": "2026-12-22",
   "entry_note": "Added from 502 build pass Dec 22",
   "qa": [
@@ -440712,9 +440712,11 @@
    }
   ],
   "refresh_card": true,
-  "pulled": true,
-  "pull_reason": "Dec 31 (Sarge): double of JE-3737. va.gov Watertown VA Clinic page (Dec 31) gives 1222 Arsenal Street, Suite 10A; the 144 Eastern Blvd card was outdated and the primary-care line card was a phone line of the same clinic.",
-  "merged_into": "JE-3737"
+  "pulled": false,
+  "pulled_was": true,
+  "pull_reason_was": "Dec 31 (Sarge): double of JE-3737. va.gov Watertown VA Clinic page (Dec 31) gives 1222 Arsenal Street, Suite 10A; the 144 Eastern Blvd card was outdated and the primary-care line card was a phone line of the same clinic.",
+  "search_refresh": true,
+  "fix_note": "Jan 1 (Sarge): restored. A distinct service line is not a duplicate of its building (Dan's fan-out rule; Maxine's Jan 1 audit). Dec 31 merge undone."
  },
  {
   "id": "JE-11414",
