@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths: ["staging/read/*.txt"]
   workflow_dispatch: {}
+  schedule:
+    - cron: '17,47 * * * *'   # twice an hour: keeps reading queued lists (300 pages a run) until every address is saved. Dan approved Jan 1, 2027.
 permissions:
   contents: write
 concurrency:
