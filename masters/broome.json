@@ -4269,8 +4269,8 @@
   },
   "qa": [
    {
-    "q": "Who is it for: ages, residents, income limits?",
-    "a": "It mainly serves people who live in Broome County and nearby areas.",
+    "q": "Do I need ID, proof of address, or to live in a specific ZIP/town?",
+    "a": "This Day seeks to alleviate physical, emotional, and spiritual hunger through services that provide relief for critically unmet basic needs. This Day primarily serves residents of Broome County and surrounding areas. The program freely provides food, clothing, showers, personal hygiene products, small household items, and advocacy.",
     "src": "https://firstpresjc.com/this-day",
     "read": "Dec 31, 2026",
     "words": "This Day primarily serves residents of Broome County and surrounding areas."
@@ -447045,7 +447045,16 @@
   "town_was": "City Of Binghamton",
   "refresh_card": true,
   "hours_was": "Pick up will be on Tuesday's anytime between 1 - 3:30 p.m.",
-  "search_refresh": true
+  "search_refresh": true,
+  "qa": [
+   {
+    "q": "Is this a recurring weekly/monthly schedule or a one-time dated distribution?",
+    "a": "Pickup : Pick up will be on the first and third Tuesday of the month, anytime between 1 - 3:30 p.m. outside of the side middle school doors. Placing a Food Order: Order forms will open after each pickup day, and will close on the first and third Monday of each month, for pickup on the first and third Tuesday of the month. Families must place a new order for each pickup day.",
+    "src": "https://www.cforks.org/forks-food-center",
+    "read": "Dec 31, 2026",
+    "words": "Placing a Food Order: Order forms will open after each pickup day, and will close on the first and third Monday of each month, for pickup on the first and third Tuesday of the month."
+   }
+  ]
  },
  {
   "id": "P-20484",
@@ -462176,11 +462185,18 @@
   "fix_note": "Dec 29, 2026: corrected from https://www.calvarycommunity.us/ministries/food-pantry",
   "qa": [
    {
-    "q": "Who is it for: ages, residents, income limits?",
-    "a": "Anyone in need can use the pantry.",
+    "q": "Is this a recurring weekly/monthly schedule or a one-time dated distribution?",
+    "a": "Made possible by faithful volunteers. The Pop-Up Food Bank is powered by generous donations and volunteers who distribute food, greet guests, and help with setup and cleanup. We'd love to have you join our team.",
     "src": "https://www.calvarycommunity.us/ministries/food-pantry",
     "read": "Dec 31, 2026",
-    "words": "Our pantry is open to anyone in need."
+    "words": "The Pop-Up Food Bank is powered by generous donations and volunteers who distribute food, greet guests, and help with setup and cleanup."
+   },
+   {
+    "q": "How often can I go (once a week, once a month)?",
+    "a": "You simply need a helping hand this week. A bag of groceries—different every week.",
+    "src": "https://www.calvarycommunity.us/ministries/food-pantry",
+    "read": "Dec 31, 2026",
+    "words": "A bag of groceries—different every week."
    }
   ]
  },
@@ -471535,7 +471551,17 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "town_source": "read from the listing address (Dec 14)",
-  "website_check": "found Dec 2026 no-website pass, own source: https://www.memorialparkbaptist.com/food-pantry.html"
+  "website_check": "found Dec 2026 no-website pass, own source: https://www.memorialparkbaptist.com/food-pantry.html",
+  "qa": [
+   {
+    "q": "What kind of groceries do they give out (canned food, fresh vegetables, meat, milk, eggs, bread)?",
+    "a": "Donated nonperishable food items.",
+    "src": "https://www.memorialparkbaptist.com/food-pantry.html",
+    "read": "Dec 31, 2026",
+    "words": "donated nonperishable food items"
+   }
+  ],
+  "refresh_card": true
  },
  {
   "id": "P-21220",
@@ -472031,12 +472057,18 @@
   "search_refresh": true,
   "qa": [
    {
-    "q": "Is it free, and if not, what does it cost?",
-    "a": "$30 for an in-ground plot or a raised bed, $15 for a tall raised bed.",
-    "src": "https://vinesgardens.org/programs/communitygardens",
-    "read": "Dec 30, 2026",
-    "words": "Garden Rental Fees:****$30 per i n ground plot (20×20 ft), $30 per raised bed (4×12 feet), and $15 per tall Raised Bed (4×12 feet).",
-    "own": true
+    "q": "Who is allowed to get a garden plot here?",
+    "a": "Availability is limited and preference is given to people living in the neighborhood of the garden.",
+    "src": "https://vinesgardens.org/programs/communitygardens/",
+    "read": "Dec 31, 2026",
+    "words": "Availability is limited and preference is given to people living in the neighborhood of the garden."
+   },
+   {
+    "q": "How does watering work (shared hoses, rain barrels, or haul my own)?",
+    "a": "Each garden bed comes built and ready for planting with fertile soil and on-site water as well as access to compost, water and seeds.",
+    "src": "https://vinesgardens.org/programs/communitygardens/",
+    "read": "Dec 31, 2026",
+    "words": "Each garden bed comes built and ready for planting with fertile soil and on-site water as well as access to compost, water and seeds."
    }
   ]
  },
@@ -710599,18 +710631,25 @@
   "refresh_card": true,
   "qa": [
    {
-    "q": "What areas does the garden program serve?",
-    "a": "People who live in the City of Binghamton, Johnson City, Endwell or Endicott can apply. Ask them for this year's application dates.",
+    "q": "Is this just for seniors, low-income families, or veterans?",
+    "a": "Anyone who lives in the City of Binghamton, Johnson City, Endwell, or Endicott is eligible for the program, with priority given to households facing barriers such as no personal vehicle.",
     "src": "https://vinesgardens.org/programs/build-a-garden/",
     "read": "Dec 31, 2026",
-    "words": "Anyone who lives in the City of Binghamton, Johnson City, Endwell, or Endicott is eligible for the program"
+    "words": "Anyone who lives in the City of Binghamton, Johnson City, Endwell, or Endicott is eligible for the program, but we do have limited funds and will prioritize people who:"
    },
    {
-    "q": "Is there an orientation?",
-    "a": "An in-person or online introductory gardening workshop is required.",
+    "q": "Does it have raised beds or paved paths for wheelchairs or people who can't kneel?",
+    "a": "A 4 foot x 10 foot raised bed (~16 inches tall) constructed with pressure treated lumber.",
     "src": "https://vinesgardens.org/programs/build-a-garden/",
     "read": "Dec 31, 2026",
-    "words": "must attend an online or in person introduction to gardening workshop session"
+    "words": "A 4 foot x 10 foot raised bed (~16 inches tall) constructed with pressure treated lumber."
+   },
+   {
+    "q": "What if I've never gardened before and don't know what I'm doing?",
+    "a": "Gardeners in this program must attend an online or in person introduction to gardening workshop session and complete a post-season survey.",
+    "src": "https://vinesgardens.org/programs/build-a-garden/",
+    "read": "Dec 31, 2026",
+    "words": "Gardeners in this program must attend an online or in person introduction to gardening workshop session and complete a post-season survey."
    }
   ]
  },
@@ -928181,7 +928220,16 @@
   "date_checked": "2026-12-23",
   "placed_by": "",
   "refresh_card": true,
-  "website_check": "found Dec 2026 no-website pass, own source: https://townofconklin.gov/volunteers-needed-for-free-food-distribution"
+  "website_check": "found Dec 2026 no-website pass, own source: https://townofconklin.gov/volunteers-needed-for-free-food-distribution",
+  "qa": [
+   {
+    "q": "How often can I go (once a week, once a month)?",
+    "a": "Volunteers Needed For Free Food Distribution The Food Bank of the Southern Tier provides food for families in need in our community once a month with a free food distribution at the Fair Committee parking lot, 942 Conklin Road, sponsored by the Conklin Kiwanis Club and the Town of Conklin. This month the food distribution, which occurs the third Monday of each month, helps approximately 200 families.",
+    "src": "https://townofconklin.gov/volunteers-needed-for-free-food-distribution",
+    "read": "Dec 31, 2026",
+    "words": "The Food Bank of the Southern Tier provides food for families in need in our community once a month with a free food distribution at the Fair Committee parking lot, 942 Conklin Road, sponsored by the Conklin Kiwanis Club and the Town of Conklin."
+   }
+  ]
  },
  {
   "id": "P-8239",
@@ -999774,11 +999822,18 @@
   "placed_by": "",
   "qa": [
    {
-    "q": "When is the seed library normally available?",
-    "a": "The seed library opens in February and runs until the seeds are gone.",
+    "q": "Who takes care of the garden when I'm out of town or sick?",
+    "a": "The garden is lovingly maintained by the Friends of the Vestal Public Library.",
     "src": "https://www.vestalpubliclibrary.org/grow",
     "read": "Dec 31, 2026",
-    "words": "is open from February until empty"
+    "words": "The garden is lovingly maintained by the Friends of the Vestal Public Library."
+   },
+   {
+    "q": "What if I've never gardened before and don't know what I'm doing?",
+    "a": "Ask to join our Gardening Club Facebook group to hear about events, share articles, ask questions, and learn from other gardeners.",
+    "src": "https://www.vestalpubliclibrary.org/grow",
+    "read": "Dec 31, 2026",
+    "words": "Ask to join our Gardening Club Facebook group to hear about events, share articles, ask questions, and learn from other gardeners."
    }
   ],
   "qa_ask": [
@@ -1018714,7 +1018769,23 @@
   "shelves": [],
   "date_checked": "",
   "placed_by": "",
-  "refresh_card": true
+  "refresh_card": true,
+  "qa": [
+   {
+    "q": "Is this just for seniors, veterans, or families with kids?",
+    "a": "The Produce Prescription Program of South Central NY (PRx) works with healthcare providers throughout the Southern Tier to create better health outcomes for patients diagnosed with cardiovascular disease, Type 2 diabetes, and prediabetes",
+    "src": "https://rhnscny.org/food/",
+    "read": "Dec 31, 2026",
+    "words": "The Produce Prescription Program of South Central NY (PRx) works with healthcare providers throughout the Southern Tier to create better health outcomes for patients diagnosed with cardiovascular disease, Type 2 diabetes, and prediabetes"
+   },
+   {
+    "q": "How does pickup work (walk-in, drive-thru, pre-packed box, or pick my own)?",
+    "a": "the Produce Prescription Program (PRx) program vouchers can be used at local farmers' markets and farm stands",
+    "src": "https://rhnscny.org/food/",
+    "read": "Dec 31, 2026",
+    "words": "the Produce Prescription Program (PRx) program vouchers can be used at local farmers' markets and farm stands"
+   }
+  ]
  },
  {
   "id": "P-27772",
